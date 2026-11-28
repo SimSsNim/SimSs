@@ -1,0 +1,1726 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-11-29-L3",
+  "date": "2026-11-29",
+  "level": 3,
+  "title": "The Queen Bee",
+  "titleKo": "여왕벌",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy tale"
+  ],
+  "source": {
+    "work": "Grimms' Fairy Tales (The Queen Bee)",
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Edgar Taylor and Marian Edwardes",
+    "year": 1823,
+    "edition": "Project Gutenberg #2591",
+    "url": "https://www.gutenberg.org/ebooks/2591",
+    "license": "public-domain",
+    "excerptNote": "'The Queen Bee'('여왕벌') 셋째~다섯째 단락 전체 (‘At length the three brothers came to a castle…’부터 ‘…will be turned into marble.’’까지, 223단어). 앞 단락에서 막내 난쟁이가 형들을 말려 개미·오리·벌을 살려 준 뒤, 세 형제가 모든 것이 대리석으로 변한 성에 이르러 회색 머리 노인의 대접을 받고, 다음 날 아침 성의 마법을 푸는 방법이 적힌 석판 세 개 중 첫 번째 과제(이끼 밑 공주의 진주 천 개 찾기)를 읽는 데까지. 첫 단락(155단어)과 둘째 단락(105단어)을 합치면 260단어로 레벨 범위(200~250)를 넘고 첫 단락만으로는 모자라, 성에 도착하는 장면부터 단락 단위로 발췌함. gutenberg.org가 점검 중(503)이라 archive.org에 보관된 같은 전자책(PG #2591, grimm10.txt, 항목 grimmsfairytales02591gut)의 텍스트 보기 페이지에서 가져왔고, 줄바꿈만 공백으로 이음. 곧은 작은따옴표, grey·bed-chamber, if one be missing 같은 옛 표현·영국식 철자는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/grimms_english_librivox/grimm_38_queenbee.mp3",
+    "mp3Low": "https://www.archive.org/download/grimms_english_librivox/grimm_38_queenbee_64kb.mp3",
+    "pageUrl": "https://librivox.org/fairy-tales-by-the-brothers-grimm/",
+    "reader": "jskinner",
+    "durationSec": 290,
+    "startSec": 95,
+    "endSec": 165,
+    "note": "LibriVox Grimms' Fairy Tales (Version 1), 트랙 38 'The Queen Bee'(전체 4:50, 낭독 jskinner). 지문은 이야기 셋째~다섯째 단락으로, 약 1:35~2:45 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 223,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "마침내 세 형제는 어느 성에 이르렀어요. 마구간 옆을 지나가는데 훌륭한 말들이 서 있는 것이 보였지만, 모두 대리석으로 되어 있었고 사람은 한 명도 보이지 않았어요. 그래서 형제들은 방을 모두 지나 자물쇠가 세 개 달린 문 앞까지 갔어요. 그런데 문 한가운데에 작은 쪽문이 있어서 옆방을 들여다볼 수 있었어요. 그곳에는 몸집이 작고 머리가 하얗게 센 노인이 탁자에 앉아 있었어요. 형제들이 한두 번 불렀지만 노인은 듣지 못했어요. 그런데 세 번째로 부르자 그제야 노인이 일어나 형제들에게 나왔어요."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "노인은 아무 말도 하지 않고 형제들을 붙잡아 온갖 좋은 음식이 차려진 멋진 식탁으로 데려갔어요. 그리고 형제들이 먹고 마시고 나자, 한 사람씩 침실로 안내해 주었어요."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s5",
+        "s6"
+      ],
+      "ko": "다음 날 아침 노인은 맏형에게 와서 그를 대리석 탁자로 데려갔어요. 그 탁자 위에는 석판이 세 개 있었는데, 성에 걸린 마법을 풀 수 있는 방법이 적혀 있었어요. 첫 번째 석판에는 이렇게 쓰여 있었어요. '숲속 이끼 밑에 공주의 진주 천 개가 흩어져 있다. 그것을 모두 찾아야 한다. 만약 해가 질 때까지 하나라도 모자라면, 진주를 찾는 자는 대리석으로 변하리라.'"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "At length the three brothers came to a castle: and as they passed by the stables they saw fine horses standing there, but all were of marble, and no man was to be seen.",
+      "ko": "마침내 세 형제는 어느 성에 이르렀어요. 마구간 옆을 지나가는데 훌륭한 말들이 서 있는 것이 보였지만, 모두 대리석으로 되어 있었고 사람은 한 명도 보이지 않았어요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Then they went through all the rooms, till they came to a door on which were three locks: but in the middle of the door was a wicket, so that they could look into the next room.",
+      "ko": "그래서 형제들은 방을 모두 지나 자물쇠가 세 개 달린 문 앞까지 갔어요. 그런데 문 한가운데에 작은 쪽문이 있어서 옆방을 들여다볼 수 있었어요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "There they saw a little grey old man sitting at a table; and they called to him once or twice, but he did not hear: however, they called a third time, and then he rose and came out to them.",
+      "ko": "그곳에는 몸집이 작고 머리가 하얗게 센 노인이 탁자에 앉아 있었어요. 형제들이 한두 번 불렀지만 노인은 듣지 못했어요. 그런데 세 번째로 부르자 그제야 노인이 일어나 형제들에게 나왔어요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "He said nothing, but took hold of them and led them to a beautiful table covered with all sorts of good things: and when they had eaten and drunk, he showed each of them to a bed-chamber.",
+      "ko": "노인은 아무 말도 하지 않고 형제들을 붙잡아 온갖 좋은 음식이 차려진 멋진 식탁으로 데려갔어요. 그리고 형제들이 먹고 마시고 나자, 한 사람씩 침실로 안내해 주었어요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "The next morning he came to the eldest and took him to a marble table, where there were three tablets, containing an account of the means by which the castle might be disenchanted.",
+      "ko": "다음 날 아침 노인은 맏형에게 와서 그를 대리석 탁자로 데려갔어요. 그 탁자 위에는 석판이 세 개 있었는데, 성에 걸린 마법을 풀 수 있는 방법이 적혀 있었어요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "The first tablet said: 'In the wood, under the moss, lie the thousand pearls belonging to the king's daughter; they must all be found: and if one be missing by set of sun, he who seeks them will be turned into marble.'",
+      "ko": "첫 번째 석판에는 이렇게 쓰여 있었어요. '숲속 이끼 밑에 공주의 진주 천 개가 흩어져 있다. 그것을 모두 찾아야 한다. 만약 해가 질 때까지 하나라도 모자라면, 진주를 찾는 자는 대리석으로 변하리라.'",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "at length",
+      "pos": "idiom",
+      "meaningKo": "마침내, 드디어 (한참 걸린 끝에)",
+      "ipa": "/æt lɛŋkθ/",
+      "synonyms": [
+        "at last",
+        "finally",
+        "eventually"
+      ],
+      "matchText": "At length",
+      "sentenceId": "s1",
+      "example": {
+        "en": "At length the long winter ended and spring came.",
+        "ko": "마침내 긴 겨울이 끝나고 봄이 왔다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "wicket",
+      "pos": "noun",
+      "meaningKo": "(큰 문에 달린) 작은 쪽문, 들여다보는 창",
+      "ipa": "/ˈwɪkɪt/",
+      "synonyms": [
+        "small door",
+        "hatch",
+        "peephole"
+      ],
+      "matchText": "wicket",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The guard looked at us through a wicket in the gate.",
+        "ko": "경비원이 대문에 난 작은 쪽문으로 우리를 내다보았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "take hold of",
+      "pos": "phrase",
+      "meaningKo": "~을 붙잡다, 움켜쥐다",
+      "ipa": "/teɪk hoʊld ʌv/",
+      "synonyms": [
+        "grab",
+        "seize",
+        "grasp"
+      ],
+      "matchText": "took hold of",
+      "sentenceId": "s4",
+      "example": {
+        "en": "She took hold of my arm so that she wouldn't fall.",
+        "ko": "그녀는 넘어지지 않으려고 내 팔을 붙잡았다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "account",
+      "pos": "noun",
+      "meaningKo": "(어떤 일에 대한) 설명, 기록",
+      "ipa": "/əˈkaʊnt/",
+      "synonyms": [
+        "description",
+        "record",
+        "report"
+      ],
+      "matchText": "account",
+      "sentenceId": "s5",
+      "example": {
+        "en": "He gave a detailed account of the accident.",
+        "ko": "그는 그 사고에 대해 자세히 설명했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "disenchant",
+      "pos": "verb",
+      "meaningKo": "마법(주문)을 풀다; 환상을 깨다",
+      "ipa": "/ˌdɪsɪnˈtʃænt/",
+      "synonyms": [
+        "free from a spell",
+        "release",
+        "break the spell"
+      ],
+      "matchText": "disenchanted",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Only a kiss could disenchant the sleeping princess.",
+        "ko": "오직 입맞춤만이 잠든 공주의 마법을 풀 수 있었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "Then",
+          "role": "M",
+          "sub": false,
+          "ko": "그러고 나서"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "went",
+          "role": "V",
+          "sub": false,
+          "ko": "갔다"
+        },
+        {
+          "text": "through all the rooms,",
+          "role": "M",
+          "sub": false,
+          "ko": "모든 방을 지나"
+        },
+        {
+          "text": "till",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~할 때까지"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "came",
+          "role": "V",
+          "sub": true,
+          "ko": "왔다"
+        },
+        {
+          "text": "to a door",
+          "role": "M",
+          "sub": true,
+          "ko": "어떤 문에"
+        },
+        {
+          "text": "on which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 위에"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": true,
+          "ko": "있었다"
+        },
+        {
+          "text": "three locks:",
+          "role": "S",
+          "sub": true,
+          "ko": "자물쇠 세 개가"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데"
+        },
+        {
+          "text": "in the middle of the door",
+          "role": "M",
+          "sub": false,
+          "ko": "문 한가운데에"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "있었다"
+        },
+        {
+          "text": "a wicket,",
+          "role": "S",
+          "sub": false,
+          "ko": "작은 쪽문이"
+        },
+        {
+          "text": "so that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서 ~할 수 있도록"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "could look",
+          "role": "V",
+          "sub": true,
+          "ko": "볼 수 있었다"
+        },
+        {
+          "text": "into the next room.",
+          "role": "M",
+          "sub": true,
+          "ko": "옆방 안을"
+        }
+      ],
+      "skeleton": "they went through all the rooms, but in the middle of the door was a wicket",
+      "explanation": "but을 기준으로 두 덩어리로 나뉜다. 앞 덩어리는 they went(그들은 갔다)가 뼈대이고, till 이하가 '~에 이를 때까지'라는 시간 부사절이다. 이 부사절 안의 on which were three locks는 a door를 꾸미는 관계절인데, '전치사 + which' 뒤에서 주어 three locks와 동사 were의 자리가 바뀌었다(= on which three locks were). 뒤 덩어리 in the middle of the door was a wicket도 장소 부사구가 앞으로 나오면서 주어 a wicket이 동사 was 뒤로 간 도치 구문이다. 끝의 so that ~ could는 결과·목적('그래서 ~할 수 있었다')을 나타낸다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "He",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "nothing,",
+          "role": "O",
+          "sub": false,
+          "ko": "아무것도 (말하지 않았다)"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "took hold of",
+          "role": "V",
+          "sub": false,
+          "ko": "붙잡았다"
+        },
+        {
+          "text": "them",
+          "role": "O",
+          "sub": false,
+          "ko": "그들을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "led",
+          "role": "V",
+          "sub": false,
+          "ko": "데려갔다"
+        },
+        {
+          "text": "them",
+          "role": "O",
+          "sub": false,
+          "ko": "그들을"
+        },
+        {
+          "text": "to a beautiful table",
+          "role": "M",
+          "sub": false,
+          "ko": "멋진 식탁으로"
+        },
+        {
+          "text": "covered with all sorts of good things:",
+          "role": "M",
+          "sub": false,
+          "ko": "온갖 좋은 것들로 덮인"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "had eaten and drunk,",
+          "role": "V",
+          "sub": true,
+          "ko": "먹고 마신"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "showed",
+          "role": "V",
+          "sub": false,
+          "ko": "안내했다"
+        },
+        {
+          "text": "each of them",
+          "role": "O",
+          "sub": false,
+          "ko": "그들 각자를"
+        },
+        {
+          "text": "to a bed-chamber.",
+          "role": "M",
+          "sub": false,
+          "ko": "침실로"
+        }
+      ],
+      "skeleton": "He said nothing, but took hold of them and led them; he showed each of them to a bed-chamber",
+      "explanation": "주어 He 하나에 동사 said, took hold of, led가 but과 and로 이어진다. covered with all sorts of good things는 과거분사구로 앞의 a beautiful table을 뒤에서 꾸며 '온갖 좋은 음식으로 덮인(차려진) 식탁'이라는 뜻이다. 콜론 뒤에서는 when they had eaten and drunk(그들이 다 먹고 마셨을 때)가 시간 부사절이고, 주절은 he showed each of them(그는 각자를 안내했다)이다. 여기서 show는 '보여 주다'가 아니라 'show + 사람 + to 장소: ~를 …로 안내하다'라는 뜻이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "The next morning",
+          "role": "M",
+          "sub": false,
+          "ko": "다음 날 아침"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "came",
+          "role": "V",
+          "sub": false,
+          "ko": "왔다"
+        },
+        {
+          "text": "to the eldest",
+          "role": "M",
+          "sub": false,
+          "ko": "맏형에게"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "took",
+          "role": "V",
+          "sub": false,
+          "ko": "데려갔다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그를"
+        },
+        {
+          "text": "to a marble table,",
+          "role": "M",
+          "sub": false,
+          "ko": "대리석 탁자로"
+        },
+        {
+          "text": "where",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그런데 그곳에는"
+        },
+        {
+          "text": "there were",
+          "role": "V",
+          "sub": true,
+          "ko": "있었다"
+        },
+        {
+          "text": "three tablets,",
+          "role": "S",
+          "sub": true,
+          "ko": "석판 세 개가"
+        },
+        {
+          "text": "containing an account of the means",
+          "role": "M",
+          "sub": true,
+          "ko": "방법에 대한 설명을 담고 있는"
+        },
+        {
+          "text": "by which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그것에 의해"
+        },
+        {
+          "text": "the castle",
+          "role": "S",
+          "sub": true,
+          "ko": "그 성이"
+        },
+        {
+          "text": "might be disenchanted.",
+          "role": "V",
+          "sub": true,
+          "ko": "마법에서 풀려날 수 있는"
+        }
+      ],
+      "skeleton": "he came to the eldest and took him to a marble table",
+      "explanation": "뼈대는 he came ... and took him(그는 와서 그를 데려갔다)이다. 쉼표 뒤의 where는 계속적 용법의 관계부사로 a marble table을 받아 '그런데 그 탁자에는'이라고 이어 준다. containing ~은 현재분사구로 three tablets를 꾸며 '~을 담고 있는 석판'이 된다. 마지막 by which ~는 the means를 꾸미는 관계절로, '그 방법으로 성이 마법에서 풀려날 수 있는'이라는 뜻이다(might be disenchanted는 조동사 + 수동태)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "be to 용법 + 수동태: was to be seen",
+      "tags": [
+        "to부정사",
+        "수동태"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "no man was to be seen"
+      ],
+      "explanation": "'be + to부정사'는 예정·의무·가능·운명 등을 나타내는데, 특히 부정문에서 수동형 to be p.p.와 함께 쓰이면 '가능'(~될 수 있다)의 뜻이 된다. no man was to be seen은 '사람은 한 명도 보일 수 없었다', 즉 '사람이라곤 아무도 보이지 않았다'는 뜻이다. no man(아무도 ~않다)이 주어라 not 없이도 부정문이 된다.",
+      "example": {
+        "en": "Not a star was to be seen in the cloudy sky.",
+        "ko": "구름 낀 하늘에는 별 하나 보이지 않았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "장소 부사구 도치: In the wood ... lie the pearls",
+      "tags": [
+        "도치"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "In the wood, under the moss, lie the thousand pearls"
+      ],
+      "explanation": "장소나 방향을 나타내는 부사구가 문장 앞으로 나오면 '부사구 + 동사 + 주어' 순서로 주어와 동사가 뒤바뀔 수 있다. 원래 어순은 The thousand pearls lie in the wood, under the moss.이다. 주어가 복수(the thousand pearls)이므로 동사도 lie(현재형, 복수)이다. 이렇게 장소를 먼저 말하면 듣는 사람이 장면을 먼저 떠올리게 되어 예언이나 묘사에 긴장감이 생긴다. 1단락의 in the middle of the door was a wicket도 같은 도치다.",
+      "example": {
+        "en": "On the hill stands an old church.",
+        "ko": "언덕 위에 오래된 교회가 서 있다."
+      },
+      "note": "lie(놓여 있다, 있다)-lay-lain과 lay(놓다)-laid-laid를 헷갈리지 않도록 주의."
+    },
+    {
+      "id": "g3",
+      "title": "조건절의 동사원형(가정법 현재): if one be missing",
+      "tags": [
+        "가정법",
+        "조동사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "if one be missing",
+        "they must all be found"
+      ],
+      "explanation": "옛 영어나 격식체에서는 조건절(if절)에 is 대신 동사원형 be를 써서 '혹시라도 ~라면'이라는 불확실한 가정을 나타냈다. 이를 가정법 현재라고 하며, 현대 영어라면 if one is missing이라고 쓴다. 앞의 they must all be found는 '조동사 must + be + 과거분사'의 수동태로 '그것들은 모두 발견되어야 한다'는 의무를 나타낸다. 주절 he who seeks them will be turned into marble에서는 who seeks them이 he를 꾸며 '진주를 찾는 자'가 된다.",
+      "example": {
+        "en": "If any student be absent, the teacher must be told.",
+        "ko": "혹시 결석하는 학생이 있다면 선생님께 알려야 한다. (격식체·옛 표현; 현대 영어로는 is absent)"
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (at length: 마침내; at a table: 탁자에)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "length": {
+      "lemma": "length",
+      "pos": "noun",
+      "ko": "길이 (at length: 마침내)",
+      "form": null,
+      "synonyms": [
+        "duration",
+        "extent"
+      ],
+      "ipa": "/lɛŋkθ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "셋, 세 개의",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "brothers": {
+      "lemma": "brother",
+      "pos": "noun",
+      "ko": "형제",
+      "form": "복수형",
+      "synonyms": [
+        "siblings"
+      ],
+      "ipa": "/ˈbrʌðərz/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다, 이르다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived",
+        "reached"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~으로, ~에게; (to부정사) ~할",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "castle": {
+      "lemma": "castle",
+      "pos": "noun",
+      "ko": "성",
+      "form": null,
+      "synonyms": [
+        "palace",
+        "fortress"
+      ],
+      "ipa": "/ˈkæsəl/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때, ~하면서",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들 (세 형제)",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "verb",
+      "ko": "지나가다 (pass by: ~ 옆을 지나가다)",
+      "form": "과거형",
+      "synonyms": [
+        "went past",
+        "walked by"
+      ],
+      "ipa": "/pæst/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~ 옆을; ~에 의해; ~까지 (by set of sun)",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "stables": {
+      "lemma": "stable",
+      "pos": "noun",
+      "ko": "마구간",
+      "form": "복수형",
+      "synonyms": [
+        "barn",
+        "stall"
+      ],
+      "ipa": "/ˈsteɪbəlz/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거형",
+      "synonyms": [
+        "noticed",
+        "spotted"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "훌륭한, 멋진",
+      "form": null,
+      "synonyms": [
+        "splendid",
+        "handsome"
+      ],
+      "ipa": "/faɪn/"
+    },
+    "horses": {
+      "lemma": "horse",
+      "pos": "noun",
+      "ko": "말",
+      "form": "복수형",
+      "synonyms": [
+        "steeds"
+      ],
+      "ipa": "/ˈhɔːrsəz/"
+    },
+    "standing": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "서 있다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "staying upright"
+      ],
+      "ipa": "/ˈstændɪŋ/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에; (there were) ~이 있었다",
+      "form": null,
+      "synonyms": [
+        "in that place"
+      ],
+      "ipa": "/ðɛr/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든; 모두 (all were: 모두 ~였다)",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다; 있었다",
+      "form": "과거형(복수)",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/wɜːr/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의; ~으로 된 (of marble: 대리석으로 된)",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "marble": {
+      "lemma": "marble",
+      "pos": "noun",
+      "ko": "대리석",
+      "form": null,
+      "synonyms": [
+        "stone"
+      ],
+      "ipa": "/ˈmɑːrbəl/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "하나도 없는 (no man: 아무도 ~않다)",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람, 남자",
+      "form": null,
+      "synonyms": [
+        "person",
+        "soul"
+      ],
+      "ipa": "/mæn/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다; 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다 (to be seen, be found, be missing)",
+      "form": null,
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/biː/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다 (to be seen: 보이다)",
+      "form": "과거분사",
+      "synonyms": [
+        "noticed",
+        "spotted"
+      ],
+      "ipa": "/siːn/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러고 나서, 그제야",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterwards"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": "과거형",
+      "synonyms": [
+        "moved",
+        "traveled"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 지나, ~을 통과하여",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "rooms": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방",
+      "form": "복수형",
+      "synonyms": [
+        "chambers"
+      ],
+      "ipa": "/ruːmz/"
+    },
+    "till": {
+      "lemma": "till",
+      "pos": "conjunction",
+      "ko": "~할 때까지",
+      "form": null,
+      "ipa": "/tɪl/"
+    },
+    "door": {
+      "lemma": "door",
+      "pos": "noun",
+      "ko": "문",
+      "form": null,
+      "synonyms": [
+        "gate",
+        "entrance"
+      ],
+      "ipa": "/dɔːr/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에 (on which: 그 문에)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것 (on which, by which)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "locks": {
+      "lemma": "lock",
+      "pos": "noun",
+      "ko": "자물쇠",
+      "form": "복수형",
+      "synonyms": [
+        "padlocks",
+        "bolts"
+      ],
+      "ipa": "/lɑːks/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "noun",
+      "ko": "가운데, 한가운데",
+      "form": null,
+      "synonyms": [
+        "center",
+        "heart"
+      ],
+      "ipa": "/ˈmɪdəl/"
+    },
+    "wicket": {
+      "lemma": "wicket",
+      "pos": "noun",
+      "ko": "(큰 문에 달린) 작은 쪽문",
+      "form": null,
+      "synonyms": [
+        "small door",
+        "hatch"
+      ],
+      "ipa": "/ˈwɪkət/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "(so that) 그래서 ~할 수 있도록",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "(so that) ~하도록, 그래서",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "보다, 들여다보다 (look into)",
+      "form": null,
+      "synonyms": [
+        "peer",
+        "peep"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로; ~으로 (변하여)",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "옆의; 다음의",
+      "form": null,
+      "synonyms": [
+        "adjoining",
+        "following"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방",
+      "form": null,
+      "synonyms": [
+        "chamber"
+      ],
+      "ipa": "/ruːm/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은, 몸집이 작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "grey": {
+      "lemma": "grey",
+      "pos": "adjective",
+      "ko": "(머리가) 센, 회색의 (영국식 철자, 미국식 gray)",
+      "form": null,
+      "synonyms": [
+        "gray",
+        "white-haired"
+      ],
+      "ipa": "/ɡreɪ/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은, 나이 든",
+      "form": null,
+      "synonyms": [
+        "aged",
+        "elderly"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "sitting": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉아 있다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "seated"
+      ],
+      "ipa": "/ˈsɪtɪŋ/"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "ko": "탁자, 식탁",
+      "form": null,
+      "synonyms": [
+        "desk",
+        "board"
+      ],
+      "ipa": "/ˈteɪbəl/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "부르다, 소리쳐 부르다",
+      "form": "과거형",
+      "synonyms": [
+        "shouted",
+        "cried out"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한 번 (once or twice: 한두 번)",
+      "form": null,
+      "synonyms": [
+        "one time"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는, ~이나",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "ko": "두 번",
+      "form": null,
+      "synonyms": [
+        "two times"
+      ],
+      "ipa": "/twaɪs/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (노인/형제)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사) did not: ~하지 않았다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다 (부정)",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "hear": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다, 들리다",
+      "form": null,
+      "synonyms": [
+        "catch",
+        "notice"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "synonyms": [
+        "but",
+        "yet",
+        "nevertheless"
+      ],
+      "ipa": "/ˌhaʊˈɛvər/"
+    },
+    "third": {
+      "lemma": "third",
+      "pos": "adjective",
+      "ko": "세 번째의",
+      "form": null,
+      "synonyms": [
+        "third-time"
+      ],
+      "ipa": "/θɜːrd/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "번, 회 (a third time: 세 번째로)",
+      "form": null,
+      "synonyms": [
+        "occasion"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "ko": "일어나다",
+      "form": "과거형",
+      "synonyms": [
+        "got up",
+        "stood up"
+      ],
+      "ipa": "/roʊz/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로 (come out: 나오다)",
+      "form": null,
+      "synonyms": [
+        "outside"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을, 그들에게; 그것들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다; (글에) 쓰여 있다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "read"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~않다",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "잡다 (take hold of); 데려가다 (take A to B)",
+      "form": "과거형",
+      "synonyms": [
+        "grabbed",
+        "brought"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "noun",
+      "ko": "붙잡음 (take hold of: ~을 붙잡다)",
+      "form": null,
+      "synonyms": [
+        "grip",
+        "grasp"
+      ],
+      "ipa": "/hoʊld/"
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "verb",
+      "ko": "이끌다, 데려가다",
+      "form": "과거형",
+      "synonyms": [
+        "guided",
+        "took"
+      ],
+      "ipa": "/lɛd/"
+    },
+    "beautiful": {
+      "lemma": "beautiful",
+      "pos": "adjective",
+      "ko": "아름다운, 멋진",
+      "form": null,
+      "synonyms": [
+        "lovely",
+        "splendid"
+      ],
+      "ipa": "/ˈbjuːtəfəl/"
+    },
+    "covered": {
+      "lemma": "cover",
+      "pos": "verb",
+      "ko": "덮다 (covered with: ~으로 덮인, ~이 차려진)",
+      "form": "과거분사",
+      "synonyms": [
+        "spread",
+        "laden"
+      ],
+      "ipa": "/ˈkʌvərd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로, ~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "sorts": {
+      "lemma": "sort",
+      "pos": "noun",
+      "ko": "종류 (all sorts of: 온갖)",
+      "form": "복수형",
+      "synonyms": [
+        "kinds",
+        "types"
+      ],
+      "ipa": "/sɔːrts/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은, 맛있는",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "tasty"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "것, 물건 (여기서는 음식)",
+      "form": "복수형",
+      "synonyms": [
+        "items",
+        "dishes"
+      ],
+      "ipa": "/θɪŋz/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때, ~하고 나서",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사: 과거완료) 이미 ~했다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "eaten": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": "과거분사",
+      "synonyms": [
+        "dined",
+        "consumed"
+      ],
+      "ipa": "/ˈiːtən/"
+    },
+    "drunk": {
+      "lemma": "drink",
+      "pos": "verb",
+      "ko": "마시다",
+      "form": "과거분사",
+      "synonyms": [
+        "sipped",
+        "consumed"
+      ],
+      "ipa": "/drʌŋk/"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "ko": "안내하다 (show A to B: A를 B로 안내하다)",
+      "form": "과거형",
+      "synonyms": [
+        "guided",
+        "led",
+        "directed"
+      ],
+      "ipa": "/ʃoʊd/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "pronoun",
+      "ko": "각자, 각각 (each of them: 그들 각자)",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "bed-chamber": {
+      "lemma": "bed-chamber",
+      "pos": "noun",
+      "ko": "침실 (옛 표현)",
+      "form": null,
+      "synonyms": [
+        "bedroom",
+        "chamber"
+      ],
+      "ipa": "/bɛd-ˈtʃeɪmbər/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "synonyms": [
+        "dawn",
+        "daybreak"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "eldest": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "(형제 중) 가장 나이가 많은 (the eldest: 맏형)",
+      "form": "최상급",
+      "synonyms": [
+        "oldest",
+        "firstborn"
+      ],
+      "ipa": "/ˈɛldəst/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "(관계부사) 그런데 그곳에는",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "tablets": {
+      "lemma": "tablet",
+      "pos": "noun",
+      "ko": "(글을 새긴) 판, 석판",
+      "form": "복수형",
+      "synonyms": [
+        "slabs",
+        "plaques"
+      ],
+      "ipa": "/ˈtæbləts/"
+    },
+    "containing": {
+      "lemma": "contain",
+      "pos": "verb",
+      "ko": "담고 있다, 포함하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "holding",
+        "including"
+      ],
+      "ipa": "/kənˈteɪnɪŋ/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사, 모음 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "ko": "설명, 기록",
+      "form": null,
+      "synonyms": [
+        "description",
+        "record",
+        "report"
+      ],
+      "ipa": "/əˈkaʊnt/"
+    },
+    "means": {
+      "lemma": "means",
+      "pos": "noun",
+      "ko": "방법, 수단 (단수·복수 같은 꼴)",
+      "form": null,
+      "synonyms": [
+        "way",
+        "method"
+      ],
+      "ipa": "/miːnz/"
+    },
+    "might": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할 수 있을지도 모르다, ~될 수 있다",
+      "form": "과거형",
+      "ipa": "/maɪt/"
+    },
+    "disenchanted": {
+      "lemma": "disenchant",
+      "pos": "verb",
+      "ko": "마법을 풀다 (be disenchanted: 마법에서 풀려나다)",
+      "form": "과거분사",
+      "synonyms": [
+        "freed from a spell",
+        "released"
+      ],
+      "ipa": "/dɪsɪnˈtʃæntɪd/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adjective",
+      "ko": "첫 번째의",
+      "form": null,
+      "synonyms": [
+        "initial"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "tablet": {
+      "lemma": "tablet",
+      "pos": "noun",
+      "ko": "(글을 새긴) 판, 석판",
+      "form": null,
+      "synonyms": [
+        "slab",
+        "plaque"
+      ],
+      "ipa": "/ˈtæblət/"
+    },
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "ko": "숲 (the wood)",
+      "form": null,
+      "synonyms": [
+        "forest",
+        "woodland"
+      ],
+      "ipa": "/wʊd/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 밑에, ~ 아래에",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "moss": {
+      "lemma": "moss",
+      "pos": "noun",
+      "ko": "이끼",
+      "form": null,
+      "synonyms": [
+        "lichen"
+      ],
+      "ipa": "/mɔːs/"
+    },
+    "lie": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "(어떤 곳에) 놓여 있다, 있다",
+      "form": null,
+      "synonyms": [
+        "rest",
+        "be located"
+      ],
+      "ipa": "/laɪ/"
+    },
+    "thousand": {
+      "lemma": "thousand",
+      "pos": "number",
+      "ko": "천, 1000의",
+      "form": null,
+      "ipa": "/ˈθaʊzənd/"
+    },
+    "pearls": {
+      "lemma": "pearl",
+      "pos": "noun",
+      "ko": "진주",
+      "form": "복수형",
+      "synonyms": [
+        "gems",
+        "beads"
+      ],
+      "ipa": "/pɜːrlz/"
+    },
+    "belonging": {
+      "lemma": "belong",
+      "pos": "verb",
+      "ko": "~의 것이다 (belong to)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "owned by"
+      ],
+      "ipa": "/bɪˈlɔːŋɪŋ/"
+    },
+    "king's": {
+      "lemma": "king",
+      "pos": "noun",
+      "ko": "왕의 (the king's daughter: 공주)",
+      "form": "소유격",
+      "synonyms": [
+        "monarch's",
+        "ruler's"
+      ],
+      "ipa": "/kɪŋz/"
+    },
+    "daughter": {
+      "lemma": "daughter",
+      "pos": "noun",
+      "ko": "딸",
+      "form": null,
+      "synonyms": [
+        "girl",
+        "child"
+      ],
+      "ipa": "/ˈdɔːtər/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "~해야 한다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "찾다, 발견하다 (be found: 발견되다)",
+      "form": "과거분사",
+      "synonyms": [
+        "discovered",
+        "located"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나 (진주 한 알)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "missing": {
+      "lemma": "missing",
+      "pos": "adjective",
+      "ko": "없어진, 모자라는",
+      "form": null,
+      "synonyms": [
+        "lost",
+        "absent",
+        "lacking"
+      ],
+      "ipa": "/ˈmɪsɪŋ/"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "noun",
+      "ko": "(해·달이) 짐 (set of sun: 해 질 녘, 일몰)",
+      "form": null,
+      "synonyms": [
+        "setting",
+        "sunset"
+      ],
+      "ipa": "/sɛt/"
+    },
+    "sun": {
+      "lemma": "sun",
+      "pos": "noun",
+      "ko": "해, 태양",
+      "form": null,
+      "synonyms": [
+        "daylight"
+      ],
+      "ipa": "/sʌn/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 사람 (he who: ~하는 자)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "seeks": {
+      "lemma": "seek",
+      "pos": "verb",
+      "ko": "찾다, 구하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "searches for",
+        "looks for"
+      ],
+      "ipa": "/siːks/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다, ~하리라",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "변하게 하다 (be turned into: ~으로 변하다)",
+      "form": "과거분사",
+      "synonyms": [
+        "changed",
+        "transformed"
+      ],
+      "ipa": "/tɜːrnd/"
+    }
+  }
+}
