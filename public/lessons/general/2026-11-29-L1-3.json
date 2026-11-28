@@ -1,0 +1,1020 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-11-29-L1-3",
+  "date": "2026-11-29",
+  "level": 1,
+  "title": "The Ant",
+  "titleKo": "개미",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://gutenberg.org/files/11339/11339-h/11339-h.htm",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_nine_librivox/fables_09_02_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_nine_librivox/fables_09_02_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-9-fables-201-225",
+    "reader": "OldakQuill",
+    "durationSec": 71,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 09, 02번 트랙(전체 202번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 110,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "개미는 옛날에 사람이었고, 땅을 갈아 농사를 지으며 먹고살았다. 그러나 그들은 자기가 일해서 얻은 것에 만족하지 못하고, 늘 이웃의 곡식과 열매를 탐내는 눈길로 바라보았다. 그리고 기회만 생기면 그것을 훔쳐 자기 곳간에 보탰다. 마침내 그들의 탐욕에 유피테르가 몹시 화가 나서 그들을 개미로 바꾸어 버렸다. 하지만 모습은 바뀌었어도 본성은 그대로였다. 그래서 오늘날까지도 개미들은 밀밭 사이를 돌아다니며 남들이 애써 얻은 열매를 모아 자기들이 쓰려고 쌓아 둔다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5"
+      ],
+      "ko": "도둑을 벌할 수는 있어도, 그 버릇은 남는다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Ants were once men and made their living by tilling the soil.",
+      "ko": "개미는 옛날에 사람이었고, 땅을 갈아 농사를 지으며 먹고살았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "But, not content with the results of their own work, they were always casting longing eyes upon the crops and fruits of their neighbours, which they stole, whenever they got the chance, and added to their own store.",
+      "ko": "그러나 그들은 자기가 일해서 얻은 것에 만족하지 못하고, 늘 이웃의 곡식과 열매를 탐내는 눈길로 바라보았다. 그리고 기회만 생기면 그것을 훔쳐 자기 곳간에 보탰다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "At last their covetousness made Jupiter so angry that he changed them into Ants.",
+      "ko": "마침내 그들의 탐욕에 유피테르가 몹시 화가 나서 그들을 개미로 바꾸어 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "But, though their forms were changed, their nature remained the same: and so, to this day, they go about among the cornfields and gather the fruits of others' labour, and store them up for their own use.",
+      "ko": "하지만 모습은 바뀌었어도 본성은 그대로였다. 그래서 오늘날까지도 개미들은 밀밭 사이를 돌아다니며 남들이 애써 얻은 열매를 모아 자기들이 쓰려고 쌓아 둔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "You may punish a thief, but his bent remains.",
+      "ko": "도둑을 벌할 수는 있어도, 그 버릇은 남는다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "make a living",
+      "pos": "phrase",
+      "meaningKo": "생계를 꾸리다, 먹고살다",
+      "ipa": "/meɪk ə ˈlɪvɪŋ/",
+      "synonyms": [
+        "earn a living",
+        "support oneself"
+      ],
+      "matchText": "made their living",
+      "sentenceId": "s1",
+      "example": {
+        "en": "He makes a living by selling fish.",
+        "ko": "그는 생선을 팔아서 먹고산다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "content with",
+      "pos": "phrase",
+      "meaningKo": "~에 만족하는",
+      "ipa": "/kənˈtɛnt wɪθ/",
+      "synonyms": [
+        "satisfied with",
+        "happy with"
+      ],
+      "matchText": "content with",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She is content with her small house.",
+        "ko": "그녀는 작은 집에 만족한다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "at last",
+      "pos": "phrase",
+      "meaningKo": "마침내, 결국",
+      "ipa": "/æt læst/",
+      "synonyms": [
+        "finally",
+        "in the end"
+      ],
+      "matchText": "At last",
+      "sentenceId": "s3",
+      "example": {
+        "en": "At last, the long winter was over.",
+        "ko": "마침내 긴 겨울이 끝났다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "to this day",
+      "pos": "phrase",
+      "meaningKo": "오늘날까지도",
+      "ipa": "/tu ðɪs deɪ/",
+      "synonyms": [
+        "even now",
+        "still"
+      ],
+      "matchText": "to this day",
+      "sentenceId": "s4",
+      "example": {
+        "en": "To this day, nobody knows who wrote the letter.",
+        "ko": "오늘날까지도 그 편지를 누가 썼는지 아무도 모른다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "store up",
+      "pos": "phrasal-verb",
+      "meaningKo": "(나중을 위해) 쌓아 두다, 저장하다",
+      "ipa": "/stɔr ʌp/",
+      "synonyms": [
+        "save",
+        "stock up",
+        "keep"
+      ],
+      "matchText": "store them up",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Squirrels store up nuts for the winter.",
+        "ko": "다람쥐는 겨울을 위해 도토리를 쌓아 둔다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "At last",
+          "role": "M",
+          "sub": false,
+          "ko": "마침내"
+        },
+        {
+          "text": "their covetousness",
+          "role": "S",
+          "sub": false,
+          "ko": "그들의 탐욕이"
+        },
+        {
+          "text": "made",
+          "role": "V",
+          "sub": false,
+          "ko": "만들었다"
+        },
+        {
+          "text": "Jupiter",
+          "role": "O",
+          "sub": false,
+          "ko": "유피테르를"
+        },
+        {
+          "text": "so angry",
+          "role": "OC",
+          "sub": false,
+          "ko": "너무 화나게"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "changed",
+          "role": "V",
+          "sub": true,
+          "ko": "바꾸었다"
+        },
+        {
+          "text": "them",
+          "role": "O",
+          "sub": true,
+          "ko": "그들을"
+        },
+        {
+          "text": "into Ants.",
+          "role": "M",
+          "sub": true,
+          "ko": "개미로."
+        }
+      ],
+      "skeleton": "their covetousness(S) + made(V) + Jupiter(O) + so angry(OC)",
+      "explanation": "make + 목적어 + 형용사는 '~을 …하게 만들다'이다. 여기에 so ~ that 구문이 더해져 '너무 화나게 만들어서 (그 결과) 개미로 바꾸었다'가 된다. 우리말로는 '탐욕 때문에 유피테르가 화가 나서'처럼 풀면 자연스럽다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "You",
+          "role": "S",
+          "sub": false,
+          "ko": "너는"
+        },
+        {
+          "text": "may punish",
+          "role": "V",
+          "sub": false,
+          "ko": "벌할 수는 있다"
+        },
+        {
+          "text": "a thief,",
+          "role": "O",
+          "sub": false,
+          "ko": "도둑을,"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "his bent",
+          "role": "S",
+          "sub": false,
+          "ko": "그의 버릇은"
+        },
+        {
+          "text": "remains.",
+          "role": "V",
+          "sub": false,
+          "ko": "남는다."
+        }
+      ],
+      "skeleton": "You(S) + may punish(V) + a thief(O) / his bent(S) + remains(V)",
+      "explanation": "짧은 두 문장을 but으로 이었다. 앞은 3형식(주어+동사+목적어), 뒤는 1형식(주어+동사)이다. may는 여기서 '~할 수는 있다(하지만…)'라는 양보의 느낌을 준다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "by + 동명사(-ing): ~함으로써",
+      "tags": [
+        "동명사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "by tilling the soil"
+      ],
+      "explanation": "전치사 by 뒤에는 동사의 -ing(동명사)가 온다. 'by + -ing'는 '~해서, ~함으로써'라는 방법을 나타낸다.",
+      "example": {
+        "en": "You can learn English by reading every day.",
+        "ko": "너는 매일 읽음으로써 영어를 배울 수 있다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "so + 형용사 + that ~: 너무 …해서 ~하다",
+      "tags": [
+        "접속사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "so angry that"
+      ],
+      "explanation": "so 뒤에 형용사, 그 뒤에 that절이 오면 '너무 …해서 (그 결과) ~하다'라는 뜻이다.",
+      "example": {
+        "en": "The box was so heavy that I couldn't lift it.",
+        "ko": "상자가 너무 무거워서 나는 들 수 없었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "수동태 be + 과거분사",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "were changed"
+      ],
+      "explanation": "their forms were changed는 '그들의 모습이 바뀌었다(바뀜을 당했다)'라는 수동태다. 누가 바꿨는지(유피테르)는 앞에 나와서 생략했다.",
+      "example": {
+        "en": "The window was broken last night.",
+        "ko": "어젯밤 창문이 깨졌다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "ants": {
+      "lemma": "ant",
+      "pos": "noun",
+      "ko": "개미",
+      "form": "복수형",
+      "ipa": "/ænts/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "옛날에, 한때",
+      "form": null,
+      "synonyms": [
+        "formerly",
+        "long ago"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람",
+      "form": "복수형",
+      "synonyms": [
+        "people",
+        "humans"
+      ],
+      "ipa": "/mɛn/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make a living) 생계를 꾸렸다; ~하게 만들었다",
+      "form": "과거형",
+      "synonyms": [
+        "earned",
+        "caused"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "living": {
+      "lemma": "living",
+      "pos": "noun",
+      "ko": "생계, 살림",
+      "form": null,
+      "synonyms": [
+        "livelihood",
+        "income"
+      ],
+      "ipa": "/ˈlɪvɪŋ/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~으로, ~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "tilling": {
+      "lemma": "till",
+      "pos": "verb",
+      "ko": "(땅을) 갈다, 경작하다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "plowing",
+        "farming"
+      ],
+      "ipa": "/ˈtɪlɪŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "soil": {
+      "lemma": "soil",
+      "pos": "noun",
+      "ko": "흙, 땅",
+      "form": null,
+      "synonyms": [
+        "earth",
+        "ground"
+      ],
+      "ipa": "/sɔɪl/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "content": {
+      "lemma": "content",
+      "pos": "adjective",
+      "ko": "만족하는",
+      "form": null,
+      "synonyms": [
+        "satisfied",
+        "happy"
+      ],
+      "ipa": "/ˈkɑːntɛnt/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "results": {
+      "lemma": "result",
+      "pos": "noun",
+      "ko": "결과, 성과",
+      "form": "복수형",
+      "synonyms": [
+        "outcomes",
+        "fruits"
+      ],
+      "ipa": "/rɪˈzʌlts/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "synonyms": [
+        "personal"
+      ],
+      "ipa": "/oʊn/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "ko": "일, 노동",
+      "form": null,
+      "synonyms": [
+        "labor",
+        "toil"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "항상, 늘",
+      "form": null,
+      "synonyms": [
+        "constantly",
+        "forever"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "casting": {
+      "lemma": "cast",
+      "pos": "verb",
+      "ko": "(눈길을) 보내다, 던지다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "throwing",
+        "directing"
+      ],
+      "ipa": "/ˈkæstɪŋ/"
+    },
+    "longing": {
+      "lemma": "longing",
+      "pos": "adjective",
+      "ko": "몹시 탐내는, 갈망하는",
+      "form": null,
+      "synonyms": [
+        "yearning",
+        "eager"
+      ],
+      "ipa": "/ˈlɔːŋɪŋ/"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈, 눈길",
+      "form": "복수형",
+      "synonyms": [
+        "gaze",
+        "looks"
+      ],
+      "ipa": "/aɪz/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~ 위에 (= on)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "crops": {
+      "lemma": "crop",
+      "pos": "noun",
+      "ko": "농작물, 곡식",
+      "form": "복수형",
+      "synonyms": [
+        "harvest",
+        "produce"
+      ],
+      "ipa": "/krɑːps/"
+    },
+    "fruits": {
+      "lemma": "fruit",
+      "pos": "noun",
+      "ko": "열매, 과일; 결실",
+      "form": "복수형",
+      "synonyms": [
+        "produce",
+        "rewards"
+      ],
+      "ipa": "/fruːts/"
+    },
+    "neighbours": {
+      "lemma": "neighbour",
+      "pos": "noun",
+      "ko": "이웃",
+      "form": "복수형(영국식 철자)",
+      "synonyms": [
+        "neighbors"
+      ],
+      "ipa": "/ˈneɪbərz/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 (것)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "stole": {
+      "lemma": "steal",
+      "pos": "verb",
+      "ko": "훔쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "took",
+        "robbed"
+      ],
+      "ipa": "/stoʊl/"
+    },
+    "whenever": {
+      "lemma": "whenever",
+      "pos": "conjunction",
+      "ko": "~할 때마다",
+      "form": null,
+      "ipa": "/wɛˈnɛvər/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻었다, 생겼다",
+      "form": "과거형",
+      "synonyms": [
+        "had",
+        "obtained"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "chance": {
+      "lemma": "chance",
+      "pos": "noun",
+      "ko": "기회",
+      "form": null,
+      "synonyms": [
+        "opportunity"
+      ],
+      "ipa": "/tʃæns/"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "ko": "보탰다, 더했다",
+      "form": "과거형",
+      "synonyms": [
+        "put in",
+        "joined"
+      ],
+      "ipa": "/ˈædəd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "store": {
+      "lemma": "store",
+      "pos": "noun",
+      "ko": "저장해 둔 것, 비축물; (동사 store up) 쌓아 두다",
+      "form": null,
+      "synonyms": [
+        "stock",
+        "supply"
+      ],
+      "ipa": "/stɔːr/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "(at last) 마침내",
+      "form": null,
+      "synonyms": [
+        "end"
+      ],
+      "ipa": "/læst/"
+    },
+    "covetousness": {
+      "lemma": "covetousness",
+      "pos": "noun",
+      "ko": "탐욕, 남의 것을 탐냄",
+      "form": null,
+      "synonyms": [
+        "greed",
+        "envy"
+      ],
+      "ipa": "/ˈkʌvɪtəsnəs/"
+    },
+    "jupiter": {
+      "lemma": "Jupiter",
+      "pos": "proper-noun",
+      "ko": "유피테르 (로마 신화의 최고신, 그리스의 제우스)",
+      "form": null,
+      "ipa": "/ˈdʒuːpətər/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "(so ~ that) 너무 ~해서; 그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "angry": {
+      "lemma": "angry",
+      "pos": "adjective",
+      "ko": "화난",
+      "form": null,
+      "synonyms": [
+        "furious",
+        "mad"
+      ],
+      "ipa": "/ˈæŋɡri/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "ko": "바꾸었다; 바뀐",
+      "form": "과거형",
+      "synonyms": [
+        "turned",
+        "transformed"
+      ],
+      "ipa": "/tʃeɪndʒd/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "conjunction",
+      "ko": "비록 ~이지만",
+      "form": null,
+      "ipa": "/ðoʊ/"
+    },
+    "forms": {
+      "lemma": "form",
+      "pos": "noun",
+      "ko": "모습, 형태",
+      "form": "복수형",
+      "synonyms": [
+        "shapes",
+        "bodies"
+      ],
+      "ipa": "/fɔːrmz/"
+    },
+    "nature": {
+      "lemma": "nature",
+      "pos": "noun",
+      "ko": "본성, 천성",
+      "form": null,
+      "synonyms": [
+        "character",
+        "temperament"
+      ],
+      "ipa": "/ˈneɪtʃər/"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "ko": "남아 있었다, 그대로였다",
+      "form": "과거형",
+      "synonyms": [
+        "stayed",
+        "continued"
+      ],
+      "ipa": "/rɪˈmeɪnd/"
+    },
+    "same": {
+      "lemma": "same",
+      "pos": "adjective",
+      "ko": "같은",
+      "form": null,
+      "synonyms": [
+        "identical",
+        "unchanged"
+      ],
+      "ipa": "/seɪm/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날 (to this day: 오늘날까지)",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(go about) 돌아다니다",
+      "form": null,
+      "synonyms": [
+        "move around",
+        "wander"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "여기저기, 돌아다니며",
+      "form": null,
+      "synonyms": [
+        "around"
+      ],
+      "ipa": "/əˈbaʊt/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "~ 사이에, ~ 가운데",
+      "form": null,
+      "ipa": "/əˈmʌŋ/"
+    },
+    "cornfields": {
+      "lemma": "cornfield",
+      "pos": "noun",
+      "ko": "곡식밭, 밀밭",
+      "form": "복수형",
+      "synonyms": [
+        "wheat fields",
+        "grain fields"
+      ],
+      "ipa": "/ˈkɔːrnˈfiːldz/"
+    },
+    "gather": {
+      "lemma": "gather",
+      "pos": "verb",
+      "ko": "모으다",
+      "form": null,
+      "synonyms": [
+        "collect",
+        "pick"
+      ],
+      "ipa": "/ˈɡæðər/"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 사람들",
+      "form": "복수형",
+      "ipa": "/ˈʌðərz/"
+    },
+    "labour": {
+      "lemma": "labour",
+      "pos": "noun",
+      "ko": "노동, 수고 (영국식 철자 = labor)",
+      "form": null,
+      "synonyms": [
+        "work",
+        "toil"
+      ],
+      "ipa": "/ˈleɪbər/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~을 찾아",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "ko": "사용, 쓰임",
+      "form": null,
+      "synonyms": [
+        "purpose",
+        "benefit"
+      ],
+      "ipa": "/juːs/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~해도 된다, ~할 수 있다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "punish": {
+      "lemma": "punish",
+      "pos": "verb",
+      "ko": "벌하다",
+      "form": null,
+      "synonyms": [
+        "penalize",
+        "discipline"
+      ],
+      "ipa": "/ˈpʌnɪʃ/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "thief": {
+      "lemma": "thief",
+      "pos": "noun",
+      "ko": "도둑",
+      "form": null,
+      "synonyms": [
+        "robber",
+        "burglar"
+      ],
+      "ipa": "/θiːf/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "bent": {
+      "lemma": "bent",
+      "pos": "noun",
+      "ko": "타고난 성향, 버릇",
+      "form": null,
+      "synonyms": [
+        "tendency",
+        "inclination",
+        "habit"
+      ],
+      "ipa": "/bɛnt/"
+    },
+    "remains": {
+      "lemma": "remain",
+      "pos": "verb",
+      "ko": "남다, 그대로이다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "stays",
+        "lasts"
+      ],
+      "ipa": "/rɪˈmeɪnz/"
+    }
+  }
+}
