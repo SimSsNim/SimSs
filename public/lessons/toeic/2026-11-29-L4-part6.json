@@ -1,0 +1,1618 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part6",
+  "id": "2026-11-29-L4-part6",
+  "date": "2026-11-29",
+  "level": 4,
+  "title": "Callback Option Memo",
+  "titleKo": "콜백 서비스 도입 사내 메모",
+  "genre": "memo",
+  "tags": [
+    "TOEIC Part 6",
+    "회람",
+    "고객 서비스"
+  ],
+  "source": {
+    "work": "TOEIC-style practice passage",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 158,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "수신: 고객 지원팀 전 직원"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "발신: 로절린드 악터버그, 고객 경험 담당 이사"
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "날짜: 4월 14일"
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "제목: 새로운 콜백 서비스"
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "ko": "지난 분기 동안 상담원과 연결되기 전에 전화를 끊은 고객의 비율이 거의 18퍼센트까지 올랐습니다. 이 문제를 해결하기 위해 5월 1일부터 콜백 서비스를 도입합니다. 전화를 건 사람은 대기하는 대신 번호를 남기고, 다음으로 응대 가능한 상담원에게서 전화를 받을 수 있게 됩니다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s8",
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "ko": "상담원은 요청 후 30분 이내에 각 전화에 회신해야 합니다. 모든 콜백은 자동으로 기록되어 관리자가 응답 시간을 면밀히 확인할 수 있습니다. 30분 목표를 계속 지키지 못하는 상담원은 추가 코칭을 받게 됩니다. 콜백이 연결되지 않으면 요청을 종료하기 전에 한 번 더 시도해야 합니다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s12",
+        "s13"
+      ],
+      "ko": "새 소프트웨어에 관한 짧은 교육이 4월 28일에 열립니다. 걸려 오는 전화를 받는 모든 직원은 근무 교대조와 관계없이 반드시 참석해야 합니다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "To: All Customer Support Staff",
+      "ko": "수신: 고객 지원팀 전 직원",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "From: Rosalind Achterberg, Director of Customer Experience",
+      "ko": "발신: 로절린드 악터버그, 고객 경험 담당 이사",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "Date: April 14",
+      "ko": "날짜: 4월 14일",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p4",
+      "en": "Subject: New Callback Option",
+      "ko": "제목: 새로운 콜백 서비스",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p5",
+      "en": "Over the past quarter, the number of customers who hung up before reaching an agent has risen to nearly eighteen percent.",
+      "ko": "지난 분기 동안 상담원과 연결되기 전에 전화를 끊은 고객의 비율이 거의 18퍼센트까지 올랐습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p5",
+      "en": "To address this problem, we will introduce a callback option beginning on May 1.",
+      "ko": "이 문제를 해결하기 위해 5월 1일부터 콜백 서비스를 도입합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p5",
+      "en": "Rather than waiting on hold, callers will be able to leave their number and receive a call from the next available agent.",
+      "ko": "전화를 건 사람은 대기하는 대신 번호를 남기고, 다음으로 응대 가능한 상담원에게서 전화를 받을 수 있게 됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p6",
+      "en": "Agents are expected to return each call within thirty minutes of the request.",
+      "ko": "상담원은 요청 후 30분 이내에 각 전화에 회신해야 합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p6",
+      "en": "Every callback will be logged automatically, allowing supervisors to monitor response times closely.",
+      "ko": "모든 콜백은 자동으로 기록되어 관리자가 응답 시간을 면밀히 확인할 수 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p6",
+      "en": "Agents who repeatedly miss the thirty-minute target will receive additional coaching.",
+      "ko": "30분 목표를 계속 지키지 못하는 상담원은 추가 코칭을 받게 됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p6",
+      "en": "Should a callback fail to connect, a second attempt must be made before the request is closed.",
+      "ko": "콜백이 연결되지 않으면 요청을 종료하기 전에 한 번 더 시도해야 합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p7",
+      "en": "A brief training session on the new software will be held on April 28.",
+      "ko": "새 소프트웨어에 관한 짧은 교육이 4월 28일에 열립니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p7",
+      "en": "Attendance is mandatory for all staff who handle incoming calls, regardless of their shift.",
+      "ko": "걸려 오는 전화를 받는 모든 직원은 근무 교대조와 관계없이 반드시 참석해야 합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "hang up",
+      "pos": "phrase",
+      "meaningKo": "전화를 끊다",
+      "ipa": "/ˌhæŋ ˈʌp/",
+      "synonyms": [
+        "end the call",
+        "disconnect"
+      ],
+      "matchText": "hung up",
+      "sentenceId": "s5",
+      "example": {
+        "en": "He hung up before I could explain.",
+        "ko": "내가 설명하기도 전에 그는 전화를 끊었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "on hold",
+      "pos": "phrase",
+      "meaningKo": "(전화) 대기 중인",
+      "ipa": "/ɑːn ˈhoʊld/",
+      "synonyms": [
+        "waiting",
+        "on the line"
+      ],
+      "matchText": "on hold",
+      "sentenceId": "s7",
+      "example": {
+        "en": "I was on hold for twenty minutes.",
+        "ko": "나는 20분 동안 통화 대기 상태였다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "log",
+      "pos": "verb",
+      "meaningKo": "(기록부에) 기록하다",
+      "ipa": "/lɔːɡ/",
+      "synonyms": [
+        "record",
+        "register"
+      ],
+      "matchText": "logged",
+      "sentenceId": "s9",
+      "example": {
+        "en": "All visitors are logged at the front desk.",
+        "ko": "모든 방문객은 안내 데스크에서 기록된다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "monitor",
+      "pos": "verb",
+      "meaningKo": "감시하다, 계속 확인하다",
+      "ipa": "/ˈmɑːnɪtər/",
+      "synonyms": [
+        "track",
+        "oversee"
+      ],
+      "matchText": "monitor",
+      "sentenceId": "s9",
+      "example": {
+        "en": "Managers monitor sales figures every week.",
+        "ko": "관리자들은 매주 매출 수치를 확인한다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "regardless of",
+      "pos": "phrase",
+      "meaningKo": "~와 관계없이",
+      "ipa": "/rɪˈɡɑːrdləs əv/",
+      "synonyms": [
+        "irrespective of",
+        "no matter"
+      ],
+      "matchText": "regardless of",
+      "sentenceId": "s13",
+      "example": {
+        "en": "The fee is the same regardless of age.",
+        "ko": "요금은 나이와 관계없이 같다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "Over the past quarter,",
+          "role": "M",
+          "ko": "지난 분기 동안"
+        },
+        {
+          "text": "the number of customers",
+          "role": "S",
+          "ko": "고객의 수가"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "ko": "~한",
+          "sub": true
+        },
+        {
+          "text": "hung up",
+          "role": "V",
+          "ko": "전화를 끊은",
+          "sub": true
+        },
+        {
+          "text": "before reaching an agent",
+          "role": "M",
+          "ko": "상담원과 연결되기 전에",
+          "sub": true
+        },
+        {
+          "text": "has risen",
+          "role": "V",
+          "ko": "올랐다"
+        },
+        {
+          "text": "to nearly eighteen percent.",
+          "role": "M",
+          "ko": "거의 18퍼센트까지"
+        }
+      ],
+      "skeleton": "S(the number of + 복수 명사 + 관계절) + has p.p.",
+      "explanation": "주어의 핵심은 the number(수)이므로 단수 동사 has risen. who hung up …은 customers를 꾸미는 관계절이라 주어와 동사 사이가 멀어졌다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s11",
+      "chunks": [
+        {
+          "text": "Should",
+          "role": "CONJ",
+          "ko": "혹시 ~하면"
+        },
+        {
+          "text": "a callback",
+          "role": "S",
+          "ko": "콜백이",
+          "sub": true
+        },
+        {
+          "text": "fail to connect,",
+          "role": "V",
+          "ko": "연결되지 않다",
+          "sub": true
+        },
+        {
+          "text": "a second attempt",
+          "role": "S",
+          "ko": "두 번째 시도가"
+        },
+        {
+          "text": "must be made",
+          "role": "V",
+          "ko": "이루어져야 한다"
+        },
+        {
+          "text": "before the request is closed.",
+          "role": "M",
+          "ko": "요청이 종료되기 전에"
+        }
+      ],
+      "skeleton": "Should + S + 동사원형, S + must be p.p. + before절",
+      "explanation": "If a callback should fail에서 If를 생략하고 Should를 앞으로 보낸 도치 조건절. 주절은 조동사 수동태 must be made."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "수 일치: the number of + 복수 명사 + 단수 동사",
+      "tags": [
+        "일치"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "the number of customers",
+        "has risen"
+      ],
+      "explanation": "the number of ~(~의 수)는 '수' 하나를 말하므로 단수 동사. 반대로 a number of ~(많은 ~)는 복수 동사를 쓴다.",
+      "example": {
+        "en": "The number of applicants has doubled this year.",
+        "ko": "올해 지원자 수가 두 배가 되었다."
+      },
+      "note": "주어와 동사 사이에 관계절이 끼어 있으면 핵심 주어를 먼저 찾는다."
+    },
+    {
+      "id": "g2",
+      "title": "결과를 나타내는 분사구문 (, allowing ~)",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "allowing supervisors to monitor"
+      ],
+      "explanation": "콤마 뒤 allowing ~은 앞 문장 전체의 결과(그래서 ~할 수 있게 한다)를 덧붙인다. which allows ~로 바꿔 쓸 수 있다.",
+      "example": {
+        "en": "The bridge was widened, allowing more cars to pass.",
+        "ko": "다리가 넓어져서 더 많은 차가 지나갈 수 있게 되었다."
+      },
+      "note": "allow + 목적어 + to부정사. 콤마 뒤 결과 분사구문 자리에는 동사(allows)가 아니라 -ing."
+    },
+    {
+      "id": "g3",
+      "title": "Rather than + -ing",
+      "tags": [
+        "동명사",
+        "전치사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "Rather than waiting on hold"
+      ],
+      "explanation": "Rather than은 '~하는 대신에'. 문장 앞에서는 보통 동명사(-ing)를 받는다.",
+      "example": {
+        "en": "Rather than driving, she took the train.",
+        "ko": "운전하는 대신 그녀는 기차를 탔다."
+      },
+      "note": "Instead는 단독 부사라 뒤에 바로 -ing가 올 수 없다(Instead of + -ing)."
+    }
+  ],
+  "glossary": {
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게; (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "customer": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "고객",
+      "form": null,
+      "synonyms": [
+        "client",
+        "consumer"
+      ],
+      "ipa": "/ˈkʌstəmər/"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "noun",
+      "ko": "지원",
+      "form": null,
+      "synonyms": [
+        "service",
+        "assistance"
+      ],
+      "ipa": "/səˈpɔːrt/"
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "noun",
+      "ko": "직원",
+      "form": null,
+      "synonyms": [
+        "employees",
+        "personnel"
+      ],
+      "ipa": "/stæf/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~로부터, ~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "rosalind": {
+      "lemma": "Rosalind",
+      "pos": "proper-noun",
+      "ko": "로절린드 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈrɑːzəlɪnd/"
+    },
+    "achterberg": {
+      "lemma": "Achterberg",
+      "pos": "proper-noun",
+      "ko": "악터버그 (사람 성)",
+      "form": null,
+      "ipa": "/ˈæktərbərɡ/"
+    },
+    "director": {
+      "lemma": "director",
+      "pos": "noun",
+      "ko": "이사, 책임자",
+      "form": null,
+      "synonyms": [
+        "head",
+        "manager"
+      ],
+      "ipa": "/dəˈrɛktər/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "experience": {
+      "lemma": "experience",
+      "pos": "noun",
+      "ko": "경험",
+      "form": null,
+      "synonyms": [
+        "satisfaction",
+        "journey"
+      ],
+      "ipa": "/ɪkˈspɪriəns/"
+    },
+    "date": {
+      "lemma": "date",
+      "pos": "noun",
+      "ko": "날짜",
+      "form": null,
+      "synonyms": [
+        "day"
+      ],
+      "ipa": "/deɪt/"
+    },
+    "april": {
+      "lemma": "April",
+      "pos": "proper-noun",
+      "ko": "4월",
+      "form": null,
+      "ipa": "/ˈeɪprəl/"
+    },
+    "subject": {
+      "lemma": "subject",
+      "pos": "noun",
+      "ko": "제목, 주제",
+      "form": null,
+      "synonyms": [
+        "topic",
+        "title"
+      ],
+      "ipa": "/səbˈdʒɛkt/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "fresh",
+        "latest"
+      ],
+      "ipa": "/nuː/"
+    },
+    "callback": {
+      "lemma": "callback",
+      "pos": "noun",
+      "ko": "콜백, 회신 전화",
+      "form": null,
+      "synonyms": [
+        "return call",
+        "call-back"
+      ],
+      "ipa": "/ˈkɔːlˌbæk/"
+    },
+    "option": {
+      "lemma": "option",
+      "pos": "noun",
+      "ko": "선택 사항, 서비스",
+      "form": null,
+      "synonyms": [
+        "choice",
+        "feature"
+      ],
+      "ipa": "/ˈɑːpʃən/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "~ 동안에 걸쳐",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "past": {
+      "lemma": "past",
+      "pos": "adjective",
+      "ko": "지난",
+      "form": null,
+      "synonyms": [
+        "previous",
+        "last"
+      ],
+      "ipa": "/pæst/"
+    },
+    "quarter": {
+      "lemma": "quarter",
+      "pos": "noun",
+      "ko": "분기",
+      "form": null,
+      "synonyms": [
+        "three months",
+        "period"
+      ],
+      "ipa": "/ˈkwɔːrtər/"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "ko": "수; 전화번호",
+      "form": null,
+      "synonyms": [
+        "count",
+        "total"
+      ],
+      "ipa": "/ˈnʌmbər/"
+    },
+    "customers": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "고객",
+      "form": "복수형",
+      "synonyms": [
+        "client",
+        "caller"
+      ],
+      "ipa": "/ˈkʌstəmərz/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "hung": {
+      "lemma": "hang",
+      "pos": "verb",
+      "ko": "(hang up) 전화를 끊다",
+      "form": "과거형",
+      "synonyms": [
+        "end the call"
+      ],
+      "ipa": "/hʌŋ/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(hang up) 끊다",
+      "form": null,
+      "synonyms": [
+        "off"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "preposition",
+      "ko": "~ 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "reaching": {
+      "lemma": "reach",
+      "pos": "verb",
+      "ko": "연결되다, ~에 닿다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "get through to",
+        "contact"
+      ],
+      "ipa": "/ˈriːtʃɪŋ/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "agent": {
+      "lemma": "agent",
+      "pos": "noun",
+      "ko": "상담원",
+      "form": null,
+      "synonyms": [
+        "representative",
+        "operator"
+      ],
+      "ipa": "/ˈeɪdʒənt/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~해 왔다",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "risen": {
+      "lemma": "rise",
+      "pos": "verb",
+      "ko": "오르다, 증가하다",
+      "form": "과거분사",
+      "synonyms": [
+        "increase",
+        "climb"
+      ],
+      "ipa": "/ˈrɪzən/"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "almost",
+        "close to"
+      ],
+      "ipa": "/ˈnɪrli/"
+    },
+    "eighteen": {
+      "lemma": "eighteen",
+      "pos": "number",
+      "ko": "18, 열여덟",
+      "form": null,
+      "ipa": "/eɪˈtiːn/"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "ko": "퍼센트",
+      "form": null,
+      "synonyms": [
+        "per cent"
+      ],
+      "ipa": "/pərˈsɛnt/"
+    },
+    "address": {
+      "lemma": "address",
+      "pos": "verb",
+      "ko": "(문제를) 해결하다, 다루다",
+      "form": null,
+      "synonyms": [
+        "tackle",
+        "deal with"
+      ],
+      "ipa": "/ˈæˌdrɛs/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이 (것)",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "problem": {
+      "lemma": "problem",
+      "pos": "noun",
+      "ko": "문제",
+      "form": null,
+      "synonyms": [
+        "issue",
+        "difficulty"
+      ],
+      "ipa": "/ˈprɑːbləm/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "introduce": {
+      "lemma": "introduce",
+      "pos": "verb",
+      "ko": "도입하다",
+      "form": null,
+      "synonyms": [
+        "launch",
+        "bring in"
+      ],
+      "ipa": "/ˌɪntrəˈduːs/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "beginning": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "start",
+        "commence"
+      ],
+      "ipa": "/bɪˈɡɪnɪŋ/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에, ~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "may": {
+      "lemma": "May",
+      "pos": "proper-noun",
+      "ko": "5월",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "rather": {
+      "lemma": "rather",
+      "pos": "adverb",
+      "ko": "(rather than) ~하는 대신에",
+      "form": null,
+      "synonyms": [
+        "instead"
+      ],
+      "ipa": "/ˈræðər/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "waiting": {
+      "lemma": "wait",
+      "pos": "verb",
+      "ko": "기다리다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "hold",
+        "stay"
+      ],
+      "ipa": "/ˈweɪtɪŋ/"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "noun",
+      "ko": "(on hold) 통화 대기",
+      "form": null,
+      "synonyms": [
+        "wait",
+        "pause"
+      ],
+      "ipa": "/hoʊld/"
+    },
+    "callers": {
+      "lemma": "caller",
+      "pos": "noun",
+      "ko": "전화를 건 사람",
+      "form": "복수형",
+      "synonyms": [
+        "customer",
+        "phone user"
+      ],
+      "ipa": "/ˈkɔːlərz/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "ko": "~할 수 있는",
+      "form": null,
+      "synonyms": [
+        "capable"
+      ],
+      "ipa": "/ˈeɪbəl/"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "남기다",
+      "form": null,
+      "synonyms": [
+        "provide",
+        "give"
+      ],
+      "ipa": "/liːv/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "ko": "받다",
+      "form": null,
+      "synonyms": [
+        "get",
+        "obtain"
+      ],
+      "ipa": "/rəˈsiːv/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "noun",
+      "ko": "전화",
+      "form": null,
+      "synonyms": [
+        "phone call",
+        "ring"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following",
+        "subsequent"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "available": {
+      "lemma": "available",
+      "pos": "adjective",
+      "ko": "(상담원이) 응대 가능한",
+      "form": null,
+      "synonyms": [
+        "free",
+        "unoccupied"
+      ],
+      "ipa": "/əˈveɪləbəl/"
+    },
+    "agents": {
+      "lemma": "agent",
+      "pos": "noun",
+      "ko": "상담원",
+      "form": "복수형",
+      "synonyms": [
+        "representative",
+        "operator"
+      ],
+      "ipa": "/ˈeɪdʒənts/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "복수 현재",
+      "ipa": "/ɑːr/"
+    },
+    "expected": {
+      "lemma": "expect",
+      "pos": "verb",
+      "ko": "기대하다, 요구하다",
+      "form": "과거분사",
+      "synonyms": [
+        "require",
+        "anticipate"
+      ],
+      "ipa": "/ɪkˈspɛktəd/"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "verb",
+      "ko": "(전화에) 회신하다",
+      "form": null,
+      "synonyms": [
+        "respond to",
+        "answer"
+      ],
+      "ipa": "/rɪˈtɜːrn/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각의",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~ 이내에",
+      "form": null,
+      "ipa": "/wɪˈðɪn/"
+    },
+    "thirty": {
+      "lemma": "thirty",
+      "pos": "number",
+      "ko": "30, 서른",
+      "form": null,
+      "ipa": "/ˈθɜːrˌdiː/"
+    },
+    "minutes": {
+      "lemma": "minute",
+      "pos": "noun",
+      "ko": "분",
+      "form": "복수형",
+      "synonyms": [
+        "moment"
+      ],
+      "ipa": "/ˈmɪnəts/"
+    },
+    "request": {
+      "lemma": "request",
+      "pos": "noun",
+      "ko": "요청",
+      "form": null,
+      "synonyms": [
+        "demand",
+        "application"
+      ],
+      "ipa": "/rɪˈkwɛst/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "logged": {
+      "lemma": "log",
+      "pos": "verb",
+      "ko": "기록하다",
+      "form": "과거분사",
+      "synonyms": [
+        "record",
+        "register"
+      ],
+      "ipa": "/lɔːɡd/"
+    },
+    "automatically": {
+      "lemma": "automatically",
+      "pos": "adverb",
+      "ko": "자동으로",
+      "form": null,
+      "synonyms": [
+        "mechanically",
+        "by itself"
+      ],
+      "ipa": "/ˌɔːtəˈmætɪkli/"
+    },
+    "allowing": {
+      "lemma": "allow",
+      "pos": "verb",
+      "ko": "~하게 해 주다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "enable",
+        "permit"
+      ],
+      "ipa": "/əˈlaʊɪŋ/"
+    },
+    "supervisors": {
+      "lemma": "supervisor",
+      "pos": "noun",
+      "ko": "관리자, 감독",
+      "form": "복수형",
+      "synonyms": [
+        "manager",
+        "team leader"
+      ],
+      "ipa": "/ˌsuːpərˈvaɪzərz/"
+    },
+    "monitor": {
+      "lemma": "monitor",
+      "pos": "verb",
+      "ko": "감시하다, 확인하다",
+      "form": null,
+      "synonyms": [
+        "track",
+        "oversee"
+      ],
+      "ipa": "/ˈmɑːnətər/"
+    },
+    "response": {
+      "lemma": "response",
+      "pos": "noun",
+      "ko": "응답",
+      "form": null,
+      "synonyms": [
+        "reply",
+        "answer"
+      ],
+      "ipa": "/rɪˈspɑːns/"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간",
+      "form": "복수형",
+      "synonyms": [
+        "duration",
+        "period"
+      ],
+      "ipa": "/taɪmz/"
+    },
+    "closely": {
+      "lemma": "closely",
+      "pos": "adverb",
+      "ko": "면밀히",
+      "form": null,
+      "synonyms": [
+        "carefully",
+        "attentively"
+      ],
+      "ipa": "/ˈkloʊsli/"
+    },
+    "repeatedly": {
+      "lemma": "repeatedly",
+      "pos": "adverb",
+      "ko": "반복해서, 계속",
+      "form": null,
+      "synonyms": [
+        "frequently",
+        "again and again"
+      ],
+      "ipa": "/rɪˈpiːtɪdli/"
+    },
+    "miss": {
+      "lemma": "miss",
+      "pos": "verb",
+      "ko": "(목표를) 놓치다, 못 맞추다",
+      "form": null,
+      "synonyms": [
+        "fail to meet",
+        "fall short of"
+      ],
+      "ipa": "/mɪs/"
+    },
+    "thirty-minute": {
+      "lemma": "thirty-minute",
+      "pos": "adjective",
+      "ko": "30분의",
+      "form": null,
+      "synonyms": [
+        "half-hour"
+      ],
+      "ipa": "/ˈθɜːrˌdiː-ˈmɪnət/"
+    },
+    "target": {
+      "lemma": "target",
+      "pos": "noun",
+      "ko": "목표",
+      "form": null,
+      "synonyms": [
+        "goal",
+        "objective"
+      ],
+      "ipa": "/ˈtɑːrɡət/"
+    },
+    "additional": {
+      "lemma": "additional",
+      "pos": "adjective",
+      "ko": "추가의",
+      "form": null,
+      "synonyms": [
+        "extra",
+        "further"
+      ],
+      "ipa": "/əˈdɪʃənəl/"
+    },
+    "coaching": {
+      "lemma": "coaching",
+      "pos": "noun",
+      "ko": "코칭, 지도",
+      "form": null,
+      "synonyms": [
+        "training",
+        "guidance"
+      ],
+      "ipa": "/ˈkoʊtʃɪŋ/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "~해야 한다; 혹시 ~하면",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "fail": {
+      "lemma": "fail",
+      "pos": "verb",
+      "ko": "~하지 못하다",
+      "form": null,
+      "synonyms": [
+        "be unable",
+        "not manage"
+      ],
+      "ipa": "/feɪl/"
+    },
+    "connect": {
+      "lemma": "connect",
+      "pos": "verb",
+      "ko": "(전화가) 연결되다",
+      "form": null,
+      "synonyms": [
+        "get through",
+        "link up"
+      ],
+      "ipa": "/kəˈnɛkt/"
+    },
+    "second": {
+      "lemma": "second",
+      "pos": "adjective",
+      "ko": "두 번째의",
+      "form": null,
+      "synonyms": [
+        "another",
+        "further"
+      ],
+      "ipa": "/ˈsɛkənd/"
+    },
+    "attempt": {
+      "lemma": "attempt",
+      "pos": "noun",
+      "ko": "시도",
+      "form": null,
+      "synonyms": [
+        "try",
+        "effort"
+      ],
+      "ipa": "/əˈtɛmpt/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "~해야 한다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "하다 (make an attempt: 시도하다)",
+      "form": "과거분사",
+      "synonyms": [
+        "carry out",
+        "perform"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "3인칭 단수 현재",
+      "ipa": "/ɪz/"
+    },
+    "closed": {
+      "lemma": "close",
+      "pos": "verb",
+      "ko": "종료하다, 닫다",
+      "form": "과거분사",
+      "synonyms": [
+        "end",
+        "finish"
+      ],
+      "ipa": "/kloʊzd/"
+    },
+    "brief": {
+      "lemma": "brief",
+      "pos": "adjective",
+      "ko": "짧은, 간단한",
+      "form": null,
+      "synonyms": [
+        "short",
+        "quick"
+      ],
+      "ipa": "/briːf/"
+    },
+    "training": {
+      "lemma": "training",
+      "pos": "noun",
+      "ko": "교육, 훈련",
+      "form": null,
+      "synonyms": [
+        "instruction",
+        "coaching"
+      ],
+      "ipa": "/ˈtreɪnɪŋ/"
+    },
+    "session": {
+      "lemma": "session",
+      "pos": "noun",
+      "ko": "(교육 등의) 시간, 회",
+      "form": null,
+      "synonyms": [
+        "class",
+        "meeting"
+      ],
+      "ipa": "/ˈsɛʃən/"
+    },
+    "software": {
+      "lemma": "software",
+      "pos": "noun",
+      "ko": "소프트웨어",
+      "form": null,
+      "synonyms": [
+        "program",
+        "system"
+      ],
+      "ipa": "/ˈsɔːfˌtwɛr/"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "ko": "(행사를) 열다",
+      "form": "과거분사",
+      "synonyms": [
+        "conduct",
+        "host"
+      ],
+      "ipa": "/hɛld/"
+    },
+    "attendance": {
+      "lemma": "attendance",
+      "pos": "noun",
+      "ko": "참석",
+      "form": null,
+      "synonyms": [
+        "presence",
+        "participation"
+      ],
+      "ipa": "/əˈtɛndəns/"
+    },
+    "mandatory": {
+      "lemma": "mandatory",
+      "pos": "adjective",
+      "ko": "의무적인, 필수의",
+      "form": null,
+      "synonyms": [
+        "required",
+        "compulsory"
+      ],
+      "ipa": "/ˈmændəˌtɔːri/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~ 동안",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "handle": {
+      "lemma": "handle",
+      "pos": "verb",
+      "ko": "처리하다, 응대하다",
+      "form": null,
+      "synonyms": [
+        "deal with",
+        "manage"
+      ],
+      "ipa": "/ˈhændəl/"
+    },
+    "incoming": {
+      "lemma": "incoming",
+      "pos": "adjective",
+      "ko": "걸려 오는, 들어오는",
+      "form": null,
+      "synonyms": [
+        "inbound",
+        "arriving"
+      ],
+      "ipa": "/ˈɪnˌkʌmɪŋ/"
+    },
+    "calls": {
+      "lemma": "call",
+      "pos": "noun",
+      "ko": "전화",
+      "form": "복수형",
+      "synonyms": [
+        "phone call"
+      ],
+      "ipa": "/kɔːlz/"
+    },
+    "regardless": {
+      "lemma": "regardless",
+      "pos": "adverb",
+      "ko": "(regardless of) ~와 관계없이",
+      "form": null,
+      "synonyms": [
+        "irrespective"
+      ],
+      "ipa": "/rəˈɡɑːrdləs/"
+    },
+    "shift": {
+      "lemma": "shift",
+      "pos": "noun",
+      "ko": "교대 근무(조)",
+      "form": null,
+      "synonyms": [
+        "work period",
+        "rotation"
+      ],
+      "ipa": "/ʃɪft/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s5",
+        "answerText": "has risen"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "have risen"
+        },
+        {
+          "key": "B",
+          "text": "are rising"
+        },
+        {
+          "key": "C",
+          "text": "has risen"
+        },
+        {
+          "key": "D",
+          "text": "to rise"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "주어는 the number(수)라 단수. 'Over the past quarter(지난 분기 동안)'와 함께 지금까지의 변화를 말하므로 현재완료 단수 has risen.",
+      "choiceNotesKo": {
+        "A": "have는 복수 주어(customers)에 맞춘 함정이다. 진짜 주어는 the number.",
+        "B": "are도 복수 동사다.",
+        "D": "to부정사로는 문장의 동사가 없다."
+      },
+      "skill": "수 일치(the number of) + 현재완료"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s7",
+        "answerText": "Rather than"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "Instead"
+        },
+        {
+          "key": "B",
+          "text": "Rather than"
+        },
+        {
+          "key": "C",
+          "text": "So as"
+        },
+        {
+          "key": "D",
+          "text": "Moreover"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "빈칸 뒤 waiting on hold(동명사구)를 받아 '대기하는 대신에'라는 뜻을 만드는 Rather than.",
+      "choiceNotesKo": {
+        "A": "Instead는 부사라 Instead of waiting이 되어야 한다.",
+        "C": "So as는 so as to + 동사원형으로 쓴다.",
+        "D": "Moreover(게다가)는 접속부사로 뒤에 -ing구를 받지 않는다."
+      },
+      "skill": "Rather than + -ing"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s8",
+        "answerText": "within"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "during"
+        },
+        {
+          "key": "B",
+          "text": "since"
+        },
+        {
+          "key": "C",
+          "text": "within"
+        },
+        {
+          "key": "D",
+          "text": "between"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "'요청 후 30분 이내에' 회신해야 한다는 기한의 뜻. within + 기간 + of ~ = ~로부터 … 이내에.",
+      "choiceNotesKo": {
+        "A": "during은 '~ 동안'으로 특정 기간 이름(the meeting 등)과 쓰고 '이내' 뜻이 없다.",
+        "B": "since는 과거 시점부터 지금까지를 말한다.",
+        "D": "between은 A and B 두 대상이 필요하다."
+      },
+      "skill": "전치사(within + 기간)"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s9",
+        "answerText": "allowing"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "allowed"
+        },
+        {
+          "key": "B",
+          "text": "allows"
+        },
+        {
+          "key": "C",
+          "text": "allowance"
+        },
+        {
+          "key": "D",
+          "text": "allowing"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "콤마 앞이 완전한 문장이고 접속사가 없으므로 빈칸은 결과를 나타내는 분사구문 자리. 콜백 기록이 관리자가 확인하도록 '허용하는' 능동이라 allowing.",
+      "choiceNotesKo": {
+        "B": "allows는 동사라 접속사 없이 동사가 두 개가 된다.",
+        "A": "allowed는 수동이 되어 뒤의 목적어 supervisors와 맞지 않는다.",
+        "C": "명사 allowance(수당)는 뜻과 자리 모두 맞지 않는다."
+      },
+      "skill": "분사구문(결과)"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part6-sentence",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s10",
+        "answerText": "Agents who repeatedly miss the thirty-minute target will receive additional coaching."
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "Our new office in Leeds will open next spring."
+        },
+        {
+          "key": "B",
+          "text": "Agents who repeatedly miss the thirty-minute target will receive additional coaching."
+        },
+        {
+          "key": "C",
+          "text": "Many customers prefer to contact us by e-mail instead."
+        },
+        {
+          "key": "D",
+          "text": "The callback option was discontinued last year due to low demand."
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "앞에서 '30분 이내 회신'과 '관리자가 응답 시간을 확인한다'고 했다. 그 확인 결과 목표를 놓치는 상담원은 코칭을 받는다는 B가 자연스럽게 이어진다. the thirty-minute target이 앞 문장의 thirty minutes를 받는 단서다.",
+      "choiceNotesKo": {
+        "D": "콜백은 이번에 새로 도입하는 것이라 작년에 중단되었다는 말은 흐름과 모순된다.",
+        "C": "이메일 선호 이야기는 전화 콜백 절차 설명과 이어지지 않는다.",
+        "A": "새 사무실 개점은 메모 주제와 관계없다."
+      },
+      "skill": "문장 넣기(앞 문장 핵심어 반복)"
+    }
+  ]
+}
