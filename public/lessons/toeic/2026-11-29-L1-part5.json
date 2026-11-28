@@ -1,0 +1,1562 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part5",
+  "id": "2026-11-29-L1-part5",
+  "date": "2026-11-29",
+  "level": 1,
+  "title": "Part 5 Practice Set",
+  "titleKo": "Part 5 단문 빈칸 10문제",
+  "genre": "sentences",
+  "tags": [
+    "TOEIC Part 5"
+  ],
+  "source": {
+    "work": "TOEIC-style practice set",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 104,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "새 회의실의 의자들은 매우 편안하다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "Patel 씨가 새 사무실 디자인에 대한 최종 승인을 내릴 것이다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "우리 팀원들은 고객 문의가 왔는지 공용 받은편지함을 정기적으로 확인한다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "연례 영업 회의에는 사전 등록이 필요하다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s5"
+      ],
+      "ko": "Kim 씨는 어제 모든 고객에게 수정된 가격표를 보냈다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "모든 소포는 창고를 떠나기 전에 꼼꼼히 검사된다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "Lopez 씨는 혼자서 예산 보고서를 준비했다."
+    },
+    {
+      "id": "p8",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "교육 시간 동안에는 휴대전화를 꺼 주세요."
+    },
+    {
+      "id": "p9",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "Chen 씨가 점심 식사에서 돌아오는 대로 다시 전화드릴 것입니다."
+    },
+    {
+      "id": "p10",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "Main 가에 있는 그 식당은 단체 예약을 받는다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "The chairs in the new meeting room are very comfortable.",
+      "ko": "새 회의실의 의자들은 매우 편안하다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "Ms. Patel will give the final approval for the new office design.",
+      "ko": "Patel 씨가 새 사무실 디자인에 대한 최종 승인을 내릴 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "Our team members regularly check the shared inbox for customer questions.",
+      "ko": "우리 팀원들은 고객 문의가 왔는지 공용 받은편지함을 정기적으로 확인한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p4",
+      "en": "Early registration is required for the annual sales conference.",
+      "ko": "연례 영업 회의에는 사전 등록이 필요하다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p5",
+      "en": "Mr. Kim sent the updated price list to all clients yesterday.",
+      "ko": "Kim 씨는 어제 모든 고객에게 수정된 가격표를 보냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p6",
+      "en": "All packages are checked carefully before they leave the warehouse.",
+      "ko": "모든 소포는 창고를 떠나기 전에 꼼꼼히 검사된다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p7",
+      "en": "Ms. Lopez prepared the budget report by herself.",
+      "ko": "Lopez 씨는 혼자서 예산 보고서를 준비했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p8",
+      "en": "Please turn off your mobile phones during the training session.",
+      "ko": "교육 시간 동안에는 휴대전화를 꺼 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p9",
+      "en": "Ms. Chen will call you back as soon as she returns from lunch.",
+      "ko": "Chen 씨가 점심 식사에서 돌아오는 대로 다시 전화드릴 것입니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p10",
+      "en": "The restaurant on Main Street accepts reservations for large groups.",
+      "ko": "Main 가에 있는 그 식당은 단체 예약을 받는다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "comfortable",
+      "pos": "adjective",
+      "meaningKo": "편안한",
+      "ipa": "/ˈkʌmftɚbəl/",
+      "synonyms": [
+        "cozy",
+        "relaxing"
+      ],
+      "matchText": "comfortable",
+      "sentenceId": "s1",
+      "example": {
+        "en": "These shoes are very comfortable.",
+        "ko": "이 신발은 아주 편하다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "approval",
+      "pos": "noun",
+      "meaningKo": "승인, 허가",
+      "ipa": "/əˈpruːvəl/",
+      "synonyms": [
+        "permission",
+        "consent"
+      ],
+      "matchText": "approval",
+      "sentenceId": "s2",
+      "example": {
+        "en": "We need the manager's approval first.",
+        "ko": "먼저 매니저의 승인이 필요하다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "registration",
+      "pos": "noun",
+      "meaningKo": "등록",
+      "ipa": "/ˌrɛdʒɪˈstreɪʃən/",
+      "synonyms": [
+        "sign-up",
+        "enrollment"
+      ],
+      "matchText": "registration",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Registration closes on Friday.",
+        "ko": "등록은 금요일에 마감된다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "as soon as",
+      "pos": "conjunction",
+      "meaningKo": "~하자마자, ~하는 대로",
+      "ipa": "/æz ˈsuːn æz/",
+      "synonyms": [
+        "once",
+        "right after"
+      ],
+      "matchText": "as soon as",
+      "sentenceId": "s9",
+      "example": {
+        "en": "I will e-mail you as soon as I arrive.",
+        "ko": "도착하자마자 이메일을 보낼게요."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "accept",
+      "pos": "verb",
+      "meaningKo": "받아 주다, 수락하다",
+      "ipa": "/əkˈsɛpt/",
+      "synonyms": [
+        "take",
+        "receive"
+      ],
+      "matchText": "accepts",
+      "sentenceId": "s10",
+      "example": {
+        "en": "We accept credit cards.",
+        "ko": "저희는 신용카드를 받습니다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "All packages",
+          "role": "S",
+          "ko": "모든 소포는"
+        },
+        {
+          "text": "are checked",
+          "role": "V",
+          "ko": "검사된다"
+        },
+        {
+          "text": "carefully",
+          "role": "M",
+          "ko": "꼼꼼히"
+        },
+        {
+          "text": "before",
+          "role": "CONJ",
+          "ko": "~하기 전에"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "ko": "그것들이",
+          "sub": true
+        },
+        {
+          "text": "leave",
+          "role": "V",
+          "ko": "떠나다",
+          "sub": true
+        },
+        {
+          "text": "the warehouse.",
+          "role": "O",
+          "ko": "창고를",
+          "sub": true
+        }
+      ],
+      "skeleton": "All packages are checked.",
+      "explanation": "주어(All packages)가 스스로 검사하는 게 아니라 '검사되는' 것이므로 수동태 are checked. before 뒤에는 주어+동사(they leave)가 오는 절이 이어진다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "Ms. Chen",
+          "role": "S",
+          "ko": "Chen 씨가"
+        },
+        {
+          "text": "will call",
+          "role": "V",
+          "ko": "전화할 것이다"
+        },
+        {
+          "text": "you",
+          "role": "O",
+          "ko": "당신에게"
+        },
+        {
+          "text": "back",
+          "role": "M",
+          "ko": "다시"
+        },
+        {
+          "text": "as soon as",
+          "role": "CONJ",
+          "ko": "~하자마자"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "ko": "그녀가",
+          "sub": true
+        },
+        {
+          "text": "returns",
+          "role": "V",
+          "ko": "돌아오다",
+          "sub": true
+        },
+        {
+          "text": "from lunch.",
+          "role": "M",
+          "ko": "점심 식사에서",
+          "sub": true
+        }
+      ],
+      "skeleton": "Ms. Chen will call you back.",
+      "explanation": "as soon as는 접속사라 뒤에 주어+동사가 온다. 미래 일이지만 시간 부사절 안에서는 현재 시제(returns)를 쓴다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "현재 수동태 (are + p.p.)",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "are checked"
+      ],
+      "explanation": "주어가 동작을 '받는' 쪽이면 be동사 + 과거분사. 소포는 스스로 검사하지 못하므로 are checked.",
+      "example": {
+        "en": "The rooms are cleaned every day.",
+        "ko": "객실은 매일 청소된다."
+      },
+      "note": "빈칸 뒤에 목적어가 없고 주어가 사물이면 수동태를 먼저 의심하자."
+    },
+    {
+      "id": "g2",
+      "title": "시간 접속사 as soon as + 현재 시제",
+      "tags": [
+        "접속사",
+        "시제"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "as soon as she returns"
+      ],
+      "explanation": "as soon as(~하자마자)는 접속사라 뒤에 '주어 + 동사'가 온다. 앞으로 일어날 일이어도 시간 부사절에서는 현재 시제를 쓴다.",
+      "example": {
+        "en": "Please call me as soon as you finish.",
+        "ko": "끝나자마자 전화 주세요."
+      },
+      "note": "in order to, because of처럼 뒤에 명사·동사원형이 오는 표현과 구별하자."
+    },
+    {
+      "id": "g3",
+      "title": "재귀대명사 by oneself (혼자서)",
+      "tags": [
+        "대명사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "by herself"
+      ],
+      "explanation": "by + 재귀대명사(-self)는 '혼자서, 스스로'라는 뜻의 관용 표현이다.",
+      "example": {
+        "en": "He fixed the printer by himself.",
+        "ko": "그는 혼자서 프린터를 고쳤다."
+      },
+      "note": "by 뒤 빈칸에 대명사를 고르는 문제라면 herself, himself 같은 재귀대명사가 정답인 경우가 많다."
+    }
+  ],
+  "glossary": {
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "chairs": {
+      "lemma": "chair",
+      "pos": "noun",
+      "ko": "의자",
+      "form": "복수형",
+      "synonyms": [
+        "seat"
+      ],
+      "ipa": "/tʃɛrz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "recent",
+        "latest"
+      ],
+      "ipa": "/nuː/"
+    },
+    "meeting": {
+      "lemma": "meeting",
+      "pos": "noun",
+      "ko": "회의",
+      "form": null,
+      "synonyms": [
+        "conference",
+        "session"
+      ],
+      "ipa": "/ˈmiːtɪŋ/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방, -실",
+      "form": null,
+      "synonyms": [
+        "space",
+        "hall"
+      ],
+      "ipa": "/ruːm/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다; (수동태) ~되다",
+      "form": "현재형(복수)",
+      "ipa": "/ɑːr/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "synonyms": [
+        "really",
+        "quite"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "comfortable": {
+      "lemma": "comfortable",
+      "pos": "adjective",
+      "ko": "편안한",
+      "form": null,
+      "synonyms": [
+        "cozy",
+        "relaxing"
+      ],
+      "ipa": "/ˈkʌmfərtəbəl/"
+    },
+    "ms": {
+      "lemma": "Ms.",
+      "pos": "noun",
+      "ko": "~씨 (여성 존칭)",
+      "form": "줄임말",
+      "ipa": "/mɪz/"
+    },
+    "patel": {
+      "lemma": "Patel",
+      "pos": "proper-noun",
+      "ko": "파텔(사람 성)",
+      "form": null,
+      "ipa": "/pəˈtɛl/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다, (승인을) 하다",
+      "form": null,
+      "synonyms": [
+        "provide",
+        "grant"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "final": {
+      "lemma": "final",
+      "pos": "adjective",
+      "ko": "최종의",
+      "form": null,
+      "synonyms": [
+        "last",
+        "ultimate"
+      ],
+      "ipa": "/ˈfaɪnəl/"
+    },
+    "approval": {
+      "lemma": "approval",
+      "pos": "noun",
+      "ko": "승인",
+      "form": null,
+      "synonyms": [
+        "permission",
+        "consent"
+      ],
+      "ipa": "/əˈpruːvəl/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~에 대한, ~을 위한",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실",
+      "form": null,
+      "synonyms": [
+        "workplace"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "design": {
+      "lemma": "design",
+      "pos": "noun",
+      "ko": "디자인, 설계",
+      "form": null,
+      "synonyms": [
+        "layout",
+        "plan"
+      ],
+      "ipa": "/dɪˈzaɪn/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "ko": "팀",
+      "form": null,
+      "synonyms": [
+        "group",
+        "staff"
+      ],
+      "ipa": "/tiːm/"
+    },
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "ko": "구성원, 일원",
+      "form": "복수형",
+      "synonyms": [
+        "staff",
+        "colleague"
+      ],
+      "ipa": "/ˈmɛmbərz/"
+    },
+    "regularly": {
+      "lemma": "regularly",
+      "pos": "adverb",
+      "ko": "정기적으로",
+      "form": null,
+      "synonyms": [
+        "routinely",
+        "often"
+      ],
+      "ipa": "/ˈrɛɡjələrli/"
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "verb",
+      "ko": "확인하다",
+      "form": null,
+      "synonyms": [
+        "review",
+        "examine"
+      ],
+      "ipa": "/tʃɛk/"
+    },
+    "shared": {
+      "lemma": "share",
+      "pos": "adjective",
+      "ko": "공유하는, 공용의",
+      "form": "과거분사형 형용사",
+      "synonyms": [
+        "common",
+        "joint"
+      ],
+      "ipa": "/ʃɛrd/"
+    },
+    "inbox": {
+      "lemma": "inbox",
+      "pos": "noun",
+      "ko": "받은편지함",
+      "form": null,
+      "synonyms": [
+        "mailbox"
+      ],
+      "ipa": "/ˈɪnˌbɑːks/"
+    },
+    "customer": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "고객",
+      "form": null,
+      "synonyms": [
+        "client",
+        "buyer"
+      ],
+      "ipa": "/ˈkʌstəmər/"
+    },
+    "questions": {
+      "lemma": "question",
+      "pos": "noun",
+      "ko": "질문, 문의",
+      "form": "복수형",
+      "synonyms": [
+        "inquiry",
+        "query"
+      ],
+      "ipa": "/ˈkwɛstʃənz/"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "ko": "이른, 사전의",
+      "form": null,
+      "synonyms": [
+        "advance",
+        "prior"
+      ],
+      "ipa": "/ˈɜːrli/"
+    },
+    "registration": {
+      "lemma": "registration",
+      "pos": "noun",
+      "ko": "등록",
+      "form": null,
+      "synonyms": [
+        "sign-up",
+        "enrollment"
+      ],
+      "ipa": "/ˌrɛdʒɪˈstreɪʃən/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다; (수동태) ~되다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "required": {
+      "lemma": "require",
+      "pos": "verb",
+      "ko": "요구되다, 필수이다",
+      "form": "과거분사",
+      "synonyms": [
+        "needed",
+        "necessary"
+      ],
+      "ipa": "/riˈkwaɪərd/"
+    },
+    "annual": {
+      "lemma": "annual",
+      "pos": "adjective",
+      "ko": "연례의, 해마다의",
+      "form": null,
+      "synonyms": [
+        "yearly"
+      ],
+      "ipa": "/ˈænjuəl/"
+    },
+    "sales": {
+      "lemma": "sales",
+      "pos": "noun",
+      "ko": "판매, 영업",
+      "form": null,
+      "synonyms": [
+        "selling"
+      ],
+      "ipa": "/seɪlz/"
+    },
+    "conference": {
+      "lemma": "conference",
+      "pos": "noun",
+      "ko": "회의, 학회",
+      "form": null,
+      "synonyms": [
+        "meeting",
+        "convention"
+      ],
+      "ipa": "/ˈkɑːnfərəns/"
+    },
+    "mr": {
+      "lemma": "Mr.",
+      "pos": "noun",
+      "ko": "~씨 (남성 존칭)",
+      "form": "줄임말",
+      "ipa": "/ˈmɪstər/"
+    },
+    "kim": {
+      "lemma": "Kim",
+      "pos": "proper-noun",
+      "ko": "김(사람 성)",
+      "form": null,
+      "ipa": "/kɪm/"
+    },
+    "sent": {
+      "lemma": "send",
+      "pos": "verb",
+      "ko": "보내다",
+      "form": "과거형",
+      "synonyms": [
+        "mail",
+        "deliver"
+      ],
+      "ipa": "/sɛnt/"
+    },
+    "updated": {
+      "lemma": "update",
+      "pos": "adjective",
+      "ko": "최신의, 수정된",
+      "form": "과거분사형 형용사",
+      "synonyms": [
+        "revised",
+        "current"
+      ],
+      "ipa": "/əpˈdeɪtɪd/"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "ko": "가격",
+      "form": null,
+      "synonyms": [
+        "cost",
+        "rate"
+      ],
+      "ipa": "/praɪs/"
+    },
+    "list": {
+      "lemma": "list",
+      "pos": "noun",
+      "ko": "목록, 표",
+      "form": null,
+      "synonyms": [
+        "catalog",
+        "sheet"
+      ],
+      "ipa": "/lɪst/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "clients": {
+      "lemma": "client",
+      "pos": "noun",
+      "ko": "고객",
+      "form": "복수형",
+      "synonyms": [
+        "customer"
+      ],
+      "ipa": "/ˈklaɪənts/"
+    },
+    "yesterday": {
+      "lemma": "yesterday",
+      "pos": "adverb",
+      "ko": "어제",
+      "form": null,
+      "ipa": "/ˈjɛstərˌdeɪ/"
+    },
+    "packages": {
+      "lemma": "package",
+      "pos": "noun",
+      "ko": "소포, 꾸러미",
+      "form": "복수형",
+      "synonyms": [
+        "parcel",
+        "box"
+      ],
+      "ipa": "/ˈpækədʒəz/"
+    },
+    "checked": {
+      "lemma": "check",
+      "pos": "verb",
+      "ko": "검사하다, 확인하다",
+      "form": "과거분사",
+      "synonyms": [
+        "inspected",
+        "examined"
+      ],
+      "ipa": "/tʃɛkt/"
+    },
+    "carefully": {
+      "lemma": "carefully",
+      "pos": "adverb",
+      "ko": "꼼꼼히, 주의 깊게",
+      "form": null,
+      "synonyms": [
+        "closely",
+        "thoroughly"
+      ],
+      "ipa": "/ˈkɛrfəli/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들(소포)",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "떠나다, 나가다",
+      "form": null,
+      "synonyms": [
+        "exit",
+        "depart"
+      ],
+      "ipa": "/liːv/"
+    },
+    "warehouse": {
+      "lemma": "warehouse",
+      "pos": "noun",
+      "ko": "창고",
+      "form": null,
+      "synonyms": [
+        "storehouse",
+        "depot"
+      ],
+      "ipa": "/ˈwɛrˌhaʊs/"
+    },
+    "lopez": {
+      "lemma": "Lopez",
+      "pos": "proper-noun",
+      "ko": "로페즈(사람 성)",
+      "form": null,
+      "ipa": "/ˈloʊpɛz/"
+    },
+    "prepared": {
+      "lemma": "prepare",
+      "pos": "verb",
+      "ko": "준비하다, 작성하다",
+      "form": "과거형",
+      "synonyms": [
+        "draft",
+        "arrange"
+      ],
+      "ipa": "/priˈpɛrd/"
+    },
+    "budget": {
+      "lemma": "budget",
+      "pos": "noun",
+      "ko": "예산",
+      "form": null,
+      "synonyms": [
+        "funds"
+      ],
+      "ipa": "/ˈbʌdʒɪt/"
+    },
+    "report": {
+      "lemma": "report",
+      "pos": "noun",
+      "ko": "보고서",
+      "form": null,
+      "synonyms": [
+        "document",
+        "statement"
+      ],
+      "ipa": "/riˈpɔːrt/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "(by oneself) 혼자서",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "herself": {
+      "lemma": "herself",
+      "pos": "pronoun",
+      "ko": "그녀 자신",
+      "form": null,
+      "ipa": "/hərˈsɛlf/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "부디, ~해 주세요",
+      "form": null,
+      "ipa": "/pliːz/"
+    },
+    "turn": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "(turn off) 끄다",
+      "form": null,
+      "synonyms": [
+        "switch"
+      ],
+      "ipa": "/tɜːrn/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "(turn off) 꺼서, 떨어져",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의, 여러분의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "mobile": {
+      "lemma": "mobile",
+      "pos": "adjective",
+      "ko": "이동식의, 휴대용의",
+      "form": null,
+      "synonyms": [
+        "portable"
+      ],
+      "ipa": "/ˈmoʊbəl/"
+    },
+    "phones": {
+      "lemma": "phone",
+      "pos": "noun",
+      "ko": "전화기",
+      "form": "복수형",
+      "synonyms": [
+        "cell phone"
+      ],
+      "ipa": "/foʊnz/"
+    },
+    "during": {
+      "lemma": "during",
+      "pos": "preposition",
+      "ko": "~ 동안",
+      "form": null,
+      "ipa": "/ˈdʊrɪŋ/"
+    },
+    "training": {
+      "lemma": "training",
+      "pos": "noun",
+      "ko": "교육, 연수",
+      "form": null,
+      "synonyms": [
+        "instruction",
+        "coaching"
+      ],
+      "ipa": "/ˈtreɪnɪŋ/"
+    },
+    "session": {
+      "lemma": "session",
+      "pos": "noun",
+      "ko": "(특정 활동) 시간, 강좌",
+      "form": null,
+      "synonyms": [
+        "class",
+        "meeting"
+      ],
+      "ipa": "/ˈsɛʃən/"
+    },
+    "chen": {
+      "lemma": "Chen",
+      "pos": "proper-noun",
+      "ko": "첸(사람 성)",
+      "form": null,
+      "ipa": "/tʃɛn/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "전화하다",
+      "form": null,
+      "synonyms": [
+        "phone",
+        "ring"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신(에게)",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "다시, 답하여",
+      "form": null,
+      "ipa": "/bæk/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "(as soon as) ~하자마자",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧 (as soon as: ~하자마자)",
+      "form": null,
+      "synonyms": [
+        "shortly"
+      ],
+      "ipa": "/suːn/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "returns": {
+      "lemma": "return",
+      "pos": "verb",
+      "ko": "돌아오다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "come back"
+      ],
+      "ipa": "/rɪˈtɜːrnz/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "lunch": {
+      "lemma": "lunch",
+      "pos": "noun",
+      "ko": "점심 식사",
+      "form": null,
+      "synonyms": [
+        "midday meal"
+      ],
+      "ipa": "/lʌntʃ/"
+    },
+    "restaurant": {
+      "lemma": "restaurant",
+      "pos": "noun",
+      "ko": "식당",
+      "form": null,
+      "synonyms": [
+        "eatery",
+        "diner"
+      ],
+      "ipa": "/ˈrɛstəˌrɑːnt/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "(거리 이름 앞) ~에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "main": {
+      "lemma": "Main",
+      "pos": "proper-noun",
+      "ko": "메인(거리 이름, Main Street)",
+      "form": null,
+      "ipa": "/meɪn/"
+    },
+    "street": {
+      "lemma": "street",
+      "pos": "noun",
+      "ko": "거리, 가",
+      "form": null,
+      "synonyms": [
+        "road",
+        "avenue"
+      ],
+      "ipa": "/striːt/"
+    },
+    "accepts": {
+      "lemma": "accept",
+      "pos": "verb",
+      "ko": "받다, 수락하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "take",
+        "receive"
+      ],
+      "ipa": "/ækˈsɛpts/"
+    },
+    "reservations": {
+      "lemma": "reservation",
+      "pos": "noun",
+      "ko": "예약",
+      "form": "복수형",
+      "synonyms": [
+        "booking"
+      ],
+      "ipa": "/ˌrɛzərˈveɪʃənz/"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "큰, 많은 인원의",
+      "form": null,
+      "synonyms": [
+        "big"
+      ],
+      "ipa": "/lɑːrdʒ/"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "ko": "단체, 무리",
+      "form": "복수형",
+      "synonyms": [
+        "party",
+        "team"
+      ],
+      "ipa": "/ɡruːps/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part5-word-form",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s1",
+        "answerText": "comfortable"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "comfort"
+        },
+        {
+          "key": "B",
+          "text": "comfortably"
+        },
+        {
+          "key": "C",
+          "text": "comfortable"
+        },
+        {
+          "key": "D",
+          "text": "comforts"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "be동사(are) + very 뒤는 주어를 설명하는 형용사 자리. comfortable(편안한)이 정답.",
+      "choiceNotesKo": {
+        "A": "comfort는 명사·동사(편안함, 위로하다)라 very 뒤에 올 수 없다.",
+        "B": "comfortably는 부사라 be동사의 보어가 될 수 없다."
+      },
+      "skill": "형용사 자리(be동사 + very 뒤)"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part5-word-form",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s2",
+        "answerText": "approval"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "approval"
+        },
+        {
+          "key": "B",
+          "text": "approve"
+        },
+        {
+          "key": "C",
+          "text": "approves"
+        },
+        {
+          "key": "D",
+          "text": "approved"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "관사(the) + 형용사(final) 뒤, 전치사(for) 앞은 명사 자리. approval(승인)이 정답.",
+      "choiceNotesKo": {
+        "B": "approve는 동사(승인하다)라 형용사 뒤에 올 수 없다.",
+        "D": "approved는 과거형·과거분사라 명사 자리에 맞지 않는다."
+      },
+      "skill": "명사 자리(관사 + 형용사 뒤)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part5-word-form",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s3",
+        "answerText": "regularly"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "regular"
+        },
+        {
+          "key": "B",
+          "text": "regularity"
+        },
+        {
+          "key": "C",
+          "text": "regulars"
+        },
+        {
+          "key": "D",
+          "text": "regularly"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "주어(Our team members)와 동사(check) 사이는 동사를 꾸미는 부사 자리. regularly(정기적으로)가 정답.",
+      "choiceNotesKo": {
+        "A": "regular는 형용사라 동사를 꾸미지 못한다.",
+        "B": "regularity는 명사(규칙성)."
+      },
+      "skill": "부사 자리(주어와 동사 사이)"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part5-word-form",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s4",
+        "answerText": "registration"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "register"
+        },
+        {
+          "key": "B",
+          "text": "registration"
+        },
+        {
+          "key": "C",
+          "text": "registered"
+        },
+        {
+          "key": "D",
+          "text": "registers"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "형용사(Early) 뒤, 동사(is) 앞은 주어가 되는 명사 자리. registration(등록)이 정답.",
+      "choiceNotesKo": {
+        "A": "register는 주로 동사(등록하다)로 쓰인다.",
+        "D": "registers는 복수형이라 단수 동사 is와 맞지 않는다."
+      },
+      "skill": "명사 자리(형용사 뒤 주어)"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part5-grammar",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s5",
+        "answerText": "sent"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "sends"
+        },
+        {
+          "key": "B",
+          "text": "will send"
+        },
+        {
+          "key": "C",
+          "text": "is sending"
+        },
+        {
+          "key": "D",
+          "text": "sent"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "문장 끝의 yesterday(어제)는 과거를 나타내는 단서. 과거 시제 sent가 정답.",
+      "choiceNotesKo": {
+        "B": "will send는 미래라 yesterday와 함께 쓸 수 없다.",
+        "C": "is sending은 지금 진행 중인 일을 말한다."
+      },
+      "skill": "과거 시제(yesterday)"
+    },
+    {
+      "id": "q6",
+      "number": 6,
+      "type": "part5-grammar",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s6",
+        "answerText": "are checked"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "check"
+        },
+        {
+          "key": "B",
+          "text": "are checked"
+        },
+        {
+          "key": "C",
+          "text": "checks"
+        },
+        {
+          "key": "D",
+          "text": "checking"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "소포(packages)는 검사를 '받는' 대상이고, 빈칸 뒤에 목적어도 없다. 수동태 are checked가 정답.",
+      "choiceNotesKo": {
+        "A": "check는 능동이라 '소포가 검사한다'는 뜻이 되어 어색하다.",
+        "D": "checking만으로는 동사가 될 수 없다."
+      },
+      "skill": "현재 수동태"
+    },
+    {
+      "id": "q7",
+      "number": 7,
+      "type": "part5-grammar",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s7",
+        "answerText": "herself"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "herself"
+        },
+        {
+          "key": "B",
+          "text": "she"
+        },
+        {
+          "key": "C",
+          "text": "her"
+        },
+        {
+          "key": "D",
+          "text": "hers"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "by + 재귀대명사는 '혼자서'라는 뜻. 주어가 Ms. Lopez(여성)이므로 herself가 정답.",
+      "choiceNotesKo": {
+        "C": "by her는 '그녀 옆에서'처럼 들려 '혼자서'의 뜻이 안 된다.",
+        "D": "hers는 '그녀의 것'이라는 뜻."
+      },
+      "skill": "재귀대명사(by oneself)"
+    },
+    {
+      "id": "q8",
+      "number": 8,
+      "type": "part5-connector",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s8",
+        "answerText": "during"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "while"
+        },
+        {
+          "key": "B",
+          "text": "between"
+        },
+        {
+          "key": "C",
+          "text": "during"
+        },
+        {
+          "key": "D",
+          "text": "onto"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "빈칸 뒤에 명사구(the training session)만 있으므로 전치사가 필요하다. '~ 동안'을 뜻하는 during이 정답.",
+      "choiceNotesKo": {
+        "A": "while은 접속사라 뒤에 주어 + 동사가 와야 한다.",
+        "B": "between은 'A and B'나 복수 명사가 와야 한다.",
+        "D": "onto는 '~ 위로'라는 방향을 나타낸다."
+      },
+      "skill": "전치사 vs 접속사(during)"
+    },
+    {
+      "id": "q9",
+      "number": 9,
+      "type": "part5-connector",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s9",
+        "answerText": "as soon as"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "in order to"
+        },
+        {
+          "key": "B",
+          "text": "because of"
+        },
+        {
+          "key": "C",
+          "text": "according to"
+        },
+        {
+          "key": "D",
+          "text": "as soon as"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "빈칸 뒤에 주어(she) + 동사(returns)가 이어지므로 접속사가 필요하다. 보기 중 접속사는 as soon as(~하자마자)뿐.",
+      "choiceNotesKo": {
+        "A": "in order to 뒤에는 동사원형이 온다.",
+        "B": "because of는 전치사라 뒤에 명사가 온다.",
+        "C": "according to도 전치사(~에 따르면)."
+      },
+      "skill": "부사절 접속사(as soon as)"
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "type": "part5-vocabulary",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s10",
+        "answerText": "accepts"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "agrees"
+        },
+        {
+          "key": "B",
+          "text": "accepts"
+        },
+        {
+          "key": "C",
+          "text": "arrives"
+        },
+        {
+          "key": "D",
+          "text": "belongs"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "빈칸 뒤에 목적어(reservations)가 바로 온다. '예약을 받다'는 accept reservations. accepts가 정답.",
+      "choiceNotesKo": {
+        "A": "agree는 agree to/with처럼 전치사가 필요하다.",
+        "C": "arrive는 목적어를 갖지 않는 자동사.",
+        "D": "belong은 belong to(~에 속하다)로 쓴다."
+      },
+      "skill": "동사 어휘(accept reservations)"
+    }
+  ]
+}
