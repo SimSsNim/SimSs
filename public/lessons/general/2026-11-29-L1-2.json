@@ -1,0 +1,1098 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-11-29-L1-2",
+  "date": "2026-11-29",
+  "level": 1,
+  "title": "The Frogs and the Well",
+  "titleKo": "개구리 두 마리와 우물",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://gutenberg.org/files/11339/11339-h/11339-h.htm",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_nine_librivox/fables_09_03_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_nine_librivox/fables_09_03_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-9-fables-201-225",
+    "reader": "OldakQuill",
+    "durationSec": 67,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 09, 03번 트랙(전체 203번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 108,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "개구리 두 마리가 늪에서 함께 살았다. 그런데 어느 더운 여름, 늪이 바싹 말라 버려서 그들은 늪을 떠나 살 만한 다른 곳을 찾아 나섰다. 개구리는 할 수만 있다면 축축한 곳을 좋아하기 때문이다. 얼마 뒤 그들은 깊은 우물에 이르렀고, 한 마리가 우물 안을 내려다보며 다른 개구리에게 말했다. \"여기 멋지고 시원한 곳 같아. 뛰어들어서 여기 자리 잡고 살자.\" 그러나 생각이 더 깊은 다른 개구리가 대답했다. \"서두르지 마, 친구야. 만약 이 우물도 늪처럼 말라 버리면 우리가 어떻게 다시 나오겠니?\""
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5"
+      ],
+      "ko": "행동하기 전에 두 번 생각하라."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Two Frogs lived together in a marsh.",
+      "ko": "개구리 두 마리가 늪에서 함께 살았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "But one hot summer the marsh dried up, and they left it to look for another place to live in: for frogs like damp places if they can get them.",
+      "ko": "그런데 어느 더운 여름, 늪이 바싹 말라 버려서 그들은 늪을 떠나 살 만한 다른 곳을 찾아 나섰다. 개구리는 할 수만 있다면 축축한 곳을 좋아하기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "By and by they came to a deep well, and one of them looked down into it, and said to the other, \"This looks a nice cool place: let us jump in and settle here.\"",
+      "ko": "얼마 뒤 그들은 깊은 우물에 이르렀고, 한 마리가 우물 안을 내려다보며 다른 개구리에게 말했다. \"여기 멋지고 시원한 곳 같아. 뛰어들어서 여기 자리 잡고 살자.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "But the other, who had a wiser head on his shoulders, replied, \"Not so fast, my friend: supposing this well dried up like the marsh, how should we get out again?\"",
+      "ko": "그러나 생각이 더 깊은 다른 개구리가 대답했다. \"서두르지 마, 친구야. 만약 이 우물도 늪처럼 말라 버리면 우리가 어떻게 다시 나오겠니?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "Think twice before you act.",
+      "ko": "행동하기 전에 두 번 생각하라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "dry up",
+      "pos": "phrasal-verb",
+      "meaningKo": "바싹 마르다, 말라붙다",
+      "ipa": "/draɪ ʌp/",
+      "synonyms": [
+        "run dry",
+        "wither"
+      ],
+      "matchText": "dried up",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The river dried up during the long summer.",
+        "ko": "긴 여름 동안 강이 바싹 말라 버렸다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "look for",
+      "pos": "phrasal-verb",
+      "meaningKo": "~을 찾다",
+      "ipa": "/lʊk fɔr/",
+      "synonyms": [
+        "search for",
+        "seek"
+      ],
+      "matchText": "look for",
+      "sentenceId": "s2",
+      "example": {
+        "en": "I am looking for my lost key.",
+        "ko": "나는 잃어버린 열쇠를 찾고 있다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "by and by",
+      "pos": "idiom",
+      "meaningKo": "머지않아, 얼마 뒤",
+      "ipa": "/baɪ ən baɪ/",
+      "synonyms": [
+        "soon",
+        "before long",
+        "after a while"
+      ],
+      "matchText": "By and by",
+      "sentenceId": "s3",
+      "example": {
+        "en": "By and by, the rain stopped.",
+        "ko": "얼마 뒤 비가 그쳤다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "settle",
+      "pos": "verb",
+      "meaningKo": "자리 잡고 살다, 정착하다",
+      "ipa": "/ˈsɛtəl/",
+      "synonyms": [
+        "make a home",
+        "stay"
+      ],
+      "matchText": "settle",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Many families settled near the river.",
+        "ko": "많은 가족이 강 근처에 자리 잡고 살았다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "have a wise head on one's shoulders",
+      "pos": "idiom",
+      "meaningKo": "생각이 깊다, 분별력이 있다",
+      "ipa": "/hæv ə waɪz hɛd ɑn wʌnz ˈʃoʊldərz/",
+      "synonyms": [
+        "be sensible",
+        "be wise"
+      ],
+      "matchText": "had a wiser head on his shoulders",
+      "sentenceId": "s4",
+      "example": {
+        "en": "She is young, but she has a wise head on her shoulders.",
+        "ko": "그녀는 어리지만 생각이 깊다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데"
+        },
+        {
+          "text": "one hot summer",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 더운 여름"
+        },
+        {
+          "text": "the marsh",
+          "role": "S",
+          "sub": false,
+          "ko": "늪이"
+        },
+        {
+          "text": "dried up,",
+          "role": "V",
+          "sub": false,
+          "ko": "바싹 말랐다,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "left",
+          "role": "V",
+          "sub": false,
+          "ko": "떠났다"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": false,
+          "ko": "그곳을"
+        },
+        {
+          "text": "to look for another place to live in:",
+          "role": "M",
+          "sub": false,
+          "ko": "살 다른 곳을 찾으려고:"
+        },
+        {
+          "text": "for",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "frogs",
+          "role": "S",
+          "sub": true,
+          "ko": "개구리들은"
+        },
+        {
+          "text": "like",
+          "role": "V",
+          "sub": true,
+          "ko": "좋아한다"
+        },
+        {
+          "text": "damp places",
+          "role": "O",
+          "sub": true,
+          "ko": "축축한 곳을"
+        },
+        {
+          "text": "if they can get them.",
+          "role": "M",
+          "sub": true,
+          "ko": "그런 곳을 얻을 수 있다면."
+        }
+      ],
+      "skeleton": "the marsh(S) + dried up(V) / they(S) + left(V) + it(O)",
+      "explanation": "두 문장이 and로 이어져 있다. to look for ~는 '~을 찾으려고'라는 목적을 나타내고, another place to live in에서 to live in은 앞의 place를 꾸며 '살 곳'이라는 뜻이다. 콜론 뒤의 for는 '왜냐하면'이라는 이유를 덧붙인다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "the other,",
+          "role": "S",
+          "sub": false,
+          "ko": "다른 개구리가,"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "(그 개구리는)"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": true,
+          "ko": "가지고 있었다"
+        },
+        {
+          "text": "a wiser head on his shoulders,",
+          "role": "O",
+          "sub": true,
+          "ko": "더 지혜로운 머리를,"
+        },
+        {
+          "text": "replied,",
+          "role": "V",
+          "sub": false,
+          "ko": "대답했다,"
+        },
+        {
+          "text": "\"Not so fast, my friend:",
+          "role": "M",
+          "sub": false,
+          "ko": "\"서두르지 마, 친구야:"
+        },
+        {
+          "text": "supposing",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "만약 ~라면"
+        },
+        {
+          "text": "this well",
+          "role": "S",
+          "sub": true,
+          "ko": "이 우물이"
+        },
+        {
+          "text": "dried up",
+          "role": "V",
+          "sub": true,
+          "ko": "말라 버리면"
+        },
+        {
+          "text": "like the marsh,",
+          "role": "M",
+          "sub": true,
+          "ko": "늪처럼,"
+        },
+        {
+          "text": "how",
+          "role": "M",
+          "sub": false,
+          "ko": "어떻게"
+        },
+        {
+          "text": "should",
+          "role": "V",
+          "sub": false,
+          "ko": "~하겠는가"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": false,
+          "ko": "우리가"
+        },
+        {
+          "text": "get out",
+          "role": "V",
+          "sub": false,
+          "ko": "빠져나오다"
+        },
+        {
+          "text": "again?\"",
+          "role": "M",
+          "sub": false,
+          "ko": "다시?\""
+        }
+      ],
+      "skeleton": "the other(S) + replied(V)",
+      "explanation": "who ~ shoulders는 the other를 설명하는 삽입 관계절이다. 따옴표 속에서는 supposing이 if처럼 조건절을 이끌고, 주절은 의문문 'how should we get out again?(어떻게 다시 나오겠어?)'이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "to부정사의 형용사적 용법",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "another place to live in"
+      ],
+      "explanation": "to live in이 앞의 명사 place를 꾸며 '살 곳'이 된다. live in a place(어떤 곳에 살다)라서 전치사 in이 끝에 남는다.",
+      "example": {
+        "en": "I need a chair to sit on.",
+        "ko": "나는 앉을 의자가 필요하다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "let us(let's) + 동사원형: ~하자",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "let us jump in and settle here"
+      ],
+      "explanation": "let us + 동사원형은 '우리 ~하자'라는 제안이다. 보통 줄여서 let's라고 쓴다. 동사 두 개(jump in, settle)가 and로 이어졌다.",
+      "example": {
+        "en": "Let's go to the park after school.",
+        "ko": "방과 후에 공원에 가자."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "look + 명사/형용사: ~처럼 보이다",
+      "tags": [
+        "품사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "This looks a nice cool place"
+      ],
+      "explanation": "look 뒤에 보어가 와서 '~처럼 보이다'라는 뜻이 된다. 요즘 영어에서는 명사 앞에 like를 넣어 looks like a nice place라고 더 많이 쓴다.",
+      "example": {
+        "en": "The sky looks dark today.",
+        "ko": "오늘 하늘이 어두워 보인다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "frogs": {
+      "lemma": "frog",
+      "pos": "noun",
+      "ko": "개구리",
+      "form": "복수형",
+      "synonyms": [
+        "toads"
+      ],
+      "ipa": "/frɑːɡz/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살았다",
+      "form": "과거형",
+      "synonyms": [
+        "dwelt",
+        "resided"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "side by side",
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "marsh": {
+      "lemma": "marsh",
+      "pos": "noun",
+      "ko": "늪, 습지",
+      "form": null,
+      "synonyms": [
+        "swamp",
+        "bog"
+      ],
+      "ipa": "/mɑːrʃ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그런데, 그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나, 한 (마리)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "hot": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "ko": "더운",
+      "form": null,
+      "synonyms": [
+        "warm",
+        "sweltering"
+      ],
+      "ipa": "/hɑːt/"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "ko": "여름",
+      "form": null,
+      "synonyms": [
+        "summertime"
+      ],
+      "ipa": "/ˈsʌmər/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "dried": {
+      "lemma": "dry",
+      "pos": "verb",
+      "ko": "(dry up) 바싹 말랐다",
+      "form": "과거형",
+      "synonyms": [
+        "parched",
+        "withered"
+      ],
+      "ipa": "/draɪd/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(dry up) 완전히, 바싹",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "떠났다",
+      "form": "과거형",
+      "synonyms": [
+        "departed",
+        "quit"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(look for) ~을 찾다",
+      "form": null,
+      "synonyms": [
+        "search",
+        "seek"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 찾아; (접속사처럼) 왜냐하면",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "determiner",
+      "ko": "또 다른",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "ko": "곳, 장소",
+      "form": null,
+      "synonyms": [
+        "spot",
+        "location"
+      ],
+      "ipa": "/pleɪs/"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": null,
+      "synonyms": [
+        "dwell",
+        "reside"
+      ],
+      "ipa": "/laɪv/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "좋아하다",
+      "form": null,
+      "synonyms": [
+        "love",
+        "enjoy"
+      ],
+      "ipa": "/laɪk/"
+    },
+    "damp": {
+      "lemma": "damp",
+      "pos": "adjective",
+      "ko": "축축한",
+      "form": null,
+      "synonyms": [
+        "moist",
+        "wet"
+      ],
+      "ipa": "/dæmp/"
+    },
+    "places": {
+      "lemma": "place",
+      "pos": "noun",
+      "ko": "곳, 장소",
+      "form": "복수형",
+      "synonyms": [
+        "spots"
+      ],
+      "ipa": "/ˈpleɪsəz/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻다, 차지하다; (get out) 빠져나오다",
+      "form": null,
+      "synonyms": [
+        "obtain",
+        "gain"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "adverb",
+      "ko": "(by and by) 머지않아, 얼마 뒤",
+      "form": null,
+      "synonyms": [
+        "soon",
+        "before long"
+      ],
+      "ipa": "/baɪ/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "ko": "깊은",
+      "form": null,
+      "synonyms": [
+        "bottomless"
+      ],
+      "ipa": "/diːp/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "noun",
+      "ko": "우물",
+      "form": null,
+      "synonyms": [
+        "shaft",
+        "spring"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(look down) 내려다보았다",
+      "form": "과거형",
+      "synonyms": [
+        "peered",
+        "gazed"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "(the other) 다른 하나 (나머지 한 마리)",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "looks": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "~처럼 보이다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "seems",
+        "appears"
+      ],
+      "ipa": "/lʊks/"
+    },
+    "nice": {
+      "lemma": "nice",
+      "pos": "adjective",
+      "ko": "멋진, 좋은",
+      "form": null,
+      "synonyms": [
+        "pleasant",
+        "lovely"
+      ],
+      "ipa": "/naɪs/"
+    },
+    "cool": {
+      "lemma": "cool",
+      "pos": "adjective",
+      "ko": "시원한",
+      "form": null,
+      "synonyms": [
+        "chilly",
+        "fresh"
+      ],
+      "ipa": "/kuːl/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "(let us) ~하자",
+      "form": null,
+      "synonyms": [
+        "allow"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리를",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    },
+    "jump": {
+      "lemma": "jump",
+      "pos": "verb",
+      "ko": "뛰어들다, 뛰다",
+      "form": null,
+      "synonyms": [
+        "leap",
+        "hop"
+      ],
+      "ipa": "/dʒʌmp/"
+    },
+    "settle": {
+      "lemma": "settle",
+      "pos": "verb",
+      "ko": "자리 잡고 살다, 정착하다",
+      "form": null,
+      "synonyms": [
+        "stay",
+        "make a home"
+      ],
+      "ipa": "/ˈsɛtəl/"
+    },
+    "here": {
+      "lemma": "here",
+      "pos": "adverb",
+      "ko": "여기에",
+      "form": null,
+      "synonyms": [
+        "in this place"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는, 그런데 그는",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "possessed",
+        "owned"
+      ],
+      "ipa": "/hæd/"
+    },
+    "wiser": {
+      "lemma": "wise",
+      "pos": "adjective",
+      "ko": "더 지혜로운",
+      "form": "비교급",
+      "synonyms": [
+        "smarter",
+        "more sensible"
+      ],
+      "ipa": "/ˈwaɪzər/"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리, 두뇌",
+      "form": null,
+      "synonyms": [
+        "mind",
+        "brain"
+      ],
+      "ipa": "/hɛd/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "shoulders": {
+      "lemma": "shoulder",
+      "pos": "noun",
+      "ko": "어깨",
+      "form": "복수형",
+      "ipa": "/ˈʃoʊldərz/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답했다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "fast": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "ko": "빨리 (Not so fast: 서두르지 마)",
+      "form": null,
+      "synonyms": [
+        "quickly",
+        "hastily"
+      ],
+      "ipa": "/fæst/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "friend": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": null,
+      "synonyms": [
+        "pal",
+        "buddy"
+      ],
+      "ipa": "/frɛnd/"
+    },
+    "supposing": {
+      "lemma": "suppose",
+      "pos": "conjunction",
+      "ko": "만약 ~라면 (= if)",
+      "form": "현재분사(-ing)",
+      "ipa": "/səˈpoʊzɪŋ/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "어떻게",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "~해야 하다, (의문문) 어떻게 ~하겠는가",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "synonyms": [
+        "once more"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": null,
+      "synonyms": [
+        "consider",
+        "reflect"
+      ],
+      "ipa": "/θɪŋk/"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "ko": "두 번",
+      "form": null,
+      "synonyms": [
+        "two times"
+      ],
+      "ipa": "/twaɪs/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "act": {
+      "lemma": "act",
+      "pos": "verb",
+      "ko": "행동하다",
+      "form": null,
+      "synonyms": [
+        "do something",
+        "take action"
+      ],
+      "ipa": "/ækt/"
+    }
+  }
+}

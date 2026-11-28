@@ -1,0 +1,1464 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-11-29-L2-3",
+  "date": "2026-11-29",
+  "level": 2,
+  "title": "The Wolf and the Boy",
+  "titleKo": "늑대와 소년",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://gutenberg.org/files/11339/11339-h/11339-h.htm",
+    "license": "public-domain",
+    "excerptNote": "본문 전체"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_seven_librivox/fables_07_21_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_seven_librivox/fables_07_21_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-7-fables-151-175",
+    "reader": "Desdemona",
+    "durationSec": 64,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 07, 21번 트랙(전체 171번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 146,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "배불리 먹고 장난기가 돈 늑대 한 마리가 땅에 납작 엎드려 있는 소년을 보았다. 늑대는 소년이 숨으려 한다는 것, 그리고 그렇게 하는 까닭이 자기가 무서워서라는 것을 알아차리고는 다가가 말했다. \"아하, 찾았다. 하지만 아무도 반박할 수 없는 진실 세 가지를 나한테 말할 수 있다면 목숨은 살려 주마.\" 소년은 용기를 내어 잠시 생각하더니 이렇게 말했다. \"첫째, 당신이 나를 본 것은 안타까운 일이에요. 둘째, 내가 들키다니 바보였어요. 셋째, 늑대들은 늘 이유 없이 우리 양 떼를 덮치니까 우리는 모두 늑대를 미워해요.\" 늑대가 대답했다. \"그래, 네 입장에서 보면 네 말이 다 맞구나. 그러니 가도 좋다.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Wolf, who had just enjoyed a good meal and was in a playful mood, caught sight of a Boy lying flat upon the ground, and, realising that he was trying to hide, and that it was fear of himself that made him do this, he went up to him and said, \"Aha, I've found you, you see; but if you can say three things to me, the truth of which cannot be disputed, I will spare your life.\"",
+      "ko": "배불리 먹고 장난기가 돈 늑대 한 마리가 땅에 납작 엎드려 있는 소년을 보았다. 늑대는 소년이 숨으려 한다는 것, 그리고 그렇게 하는 까닭이 자기가 무서워서라는 것을 알아차리고는 다가가 말했다. \"아하, 찾았다. 하지만 아무도 반박할 수 없는 진실 세 가지를 나한테 말할 수 있다면 목숨은 살려 주마.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The Boy plucked up courage and thought for a moment, and then he said, \"First, it is a pity you saw me; secondly, I was a fool to let myself be seen; and thirdly, we all hate wolves because they are always making unprovoked attacks upon our flocks.\"",
+      "ko": "소년은 용기를 내어 잠시 생각하더니 이렇게 말했다. \"첫째, 당신이 나를 본 것은 안타까운 일이에요. 둘째, 내가 들키다니 바보였어요. 셋째, 늑대들은 늘 이유 없이 우리 양 떼를 덮치니까 우리는 모두 늑대를 미워해요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The Wolf replied, \"Well, what you say is true enough from your point of view; so you may go.\"",
+      "ko": "늑대가 대답했다. \"그래, 네 입장에서 보면 네 말이 다 맞구나. 그러니 가도 좋다.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "catch sight of",
+      "pos": "phrase",
+      "meaningKo": "~을 언뜻 보다, 발견하다",
+      "ipa": "/kætʃ saɪt əv/",
+      "synonyms": [
+        "spot",
+        "glimpse",
+        "notice"
+      ],
+      "matchText": "caught sight of",
+      "sentenceId": "s1",
+      "example": {
+        "en": "I caught sight of a deer in the forest.",
+        "ko": "나는 숲에서 사슴 한 마리를 언뜻 보았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "spare",
+      "pos": "verb",
+      "meaningKo": "(목숨을) 살려 주다, 해치지 않다",
+      "ipa": "/spɛr/",
+      "synonyms": [
+        "save",
+        "let live"
+      ],
+      "matchText": "spare",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The king spared the prisoner's life.",
+        "ko": "왕은 죄수의 목숨을 살려 주었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "pluck up courage",
+      "pos": "idiom",
+      "meaningKo": "용기를 내다",
+      "ipa": "/plʌk ʌp ˈkɜrɪdʒ/",
+      "synonyms": [
+        "gather courage",
+        "be brave"
+      ],
+      "matchText": "plucked up courage",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She plucked up courage and spoke to the teacher.",
+        "ko": "그녀는 용기를 내어 선생님께 말을 걸었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "unprovoked",
+      "pos": "adjective",
+      "meaningKo": "이유 없는, 먼저 건드리지 않았는데 하는",
+      "ipa": "/ˌʌnprəˈvoʊkt/",
+      "synonyms": [
+        "groundless",
+        "uncalled-for"
+      ],
+      "matchText": "unprovoked",
+      "sentenceId": "s2",
+      "example": {
+        "en": "It was an unprovoked attack on a peaceful village.",
+        "ko": "그것은 평화로운 마을을 이유 없이 공격한 것이었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "point of view",
+      "pos": "phrase",
+      "meaningKo": "관점, 입장",
+      "ipa": "/pɔɪnt əv vju/",
+      "synonyms": [
+        "viewpoint",
+        "perspective",
+        "standpoint"
+      ],
+      "matchText": "point of view",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Try to see the problem from my point of view.",
+        "ko": "내 입장에서 그 문제를 보려고 해 봐."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Wolf,",
+          "role": "S",
+          "sub": false,
+          "ko": "늑대 한 마리가,"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "(그 늑대는)"
+        },
+        {
+          "text": "had just enjoyed",
+          "role": "V",
+          "sub": true,
+          "ko": "막 즐겼다"
+        },
+        {
+          "text": "a good meal",
+          "role": "O",
+          "sub": true,
+          "ko": "푸짐한 식사를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "in a playful mood,",
+          "role": "C",
+          "sub": true,
+          "ko": "장난기 도는 기분인,"
+        },
+        {
+          "text": "caught sight of",
+          "role": "V",
+          "sub": false,
+          "ko": "보았다"
+        },
+        {
+          "text": "a Boy",
+          "role": "O",
+          "sub": false,
+          "ko": "소년을"
+        },
+        {
+          "text": "lying flat upon the ground,",
+          "role": "M",
+          "sub": false,
+          "ko": "땅에 납작 엎드려 있는,"
+        },
+        {
+          "text": "and,",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고,"
+        },
+        {
+          "text": "realising",
+          "role": "M",
+          "sub": false,
+          "ko": "알아차리고"
+        },
+        {
+          "text": "that he was trying to hide,",
+          "role": "O",
+          "sub": true,
+          "ko": "그가 숨으려 한다는 것을,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "that it was fear of himself that made him do this,",
+          "role": "O",
+          "sub": true,
+          "ko": "그렇게 하게 만든 것이 자기에 대한 두려움이라는 것을,"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "went up to",
+          "role": "V",
+          "sub": false,
+          "ko": "다가갔다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그에게"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "said,",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다,"
+        },
+        {
+          "text": "\"Aha, I've found you, you see;",
+          "role": "O",
+          "sub": false,
+          "ko": "\"아하, 찾았다;"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "if you can say three things to me,",
+          "role": "M",
+          "sub": true,
+          "ko": "네가 나에게 세 가지를 말할 수 있다면,"
+        },
+        {
+          "text": "the truth of which cannot be disputed,",
+          "role": "M",
+          "sub": true,
+          "ko": "그 진실성을 반박할 수 없는,"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "will spare",
+          "role": "V",
+          "sub": false,
+          "ko": "살려 주겠다"
+        },
+        {
+          "text": "your life.\"",
+          "role": "O",
+          "sub": false,
+          "ko": "네 목숨을.\""
+        }
+      ],
+      "skeleton": "A Wolf(S) + caught sight of(V) + a Boy(O) … he(S) + went up to / said(V)",
+      "explanation": "아주 긴 문장이지만 뼈대는 '늑대가 소년을 보았다 → 알아차리고 → 다가가 말했다'이다. who ~ mood는 늑대를 설명하는 삽입절, realising ~ this는 분사구문(알아차리고서)이다. 앞에 A Wolf가 있는데 뒤에서 he로 주어를 한 번 더 받았다. the truth of which ~는 three things를 꾸미는 관계절이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "The Boy",
+          "role": "S",
+          "sub": false,
+          "ko": "소년은"
+        },
+        {
+          "text": "plucked up",
+          "role": "V",
+          "sub": false,
+          "ko": "냈다"
+        },
+        {
+          "text": "courage",
+          "role": "O",
+          "sub": false,
+          "ko": "용기를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "thought",
+          "role": "V",
+          "sub": false,
+          "ko": "생각했다"
+        },
+        {
+          "text": "for a moment,",
+          "role": "M",
+          "sub": false,
+          "ko": "잠시,"
+        },
+        {
+          "text": "and then",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러고 나서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "said,",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다,"
+        },
+        {
+          "text": "\"First,",
+          "role": "M",
+          "sub": false,
+          "ko": "\"첫째,"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "(가주어)"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "a pity",
+          "role": "C",
+          "sub": false,
+          "ko": "안타까운 일"
+        },
+        {
+          "text": "you saw me;",
+          "role": "S",
+          "sub": true,
+          "ko": "당신이 나를 본 것은;"
+        },
+        {
+          "text": "secondly,",
+          "role": "M",
+          "sub": false,
+          "ko": "둘째,"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "a fool",
+          "role": "C",
+          "sub": false,
+          "ko": "바보"
+        },
+        {
+          "text": "to let myself be seen;",
+          "role": "M",
+          "sub": false,
+          "ko": "내가 들키게 두다니;"
+        },
+        {
+          "text": "and thirdly,",
+          "role": "M",
+          "sub": false,
+          "ko": "그리고 셋째,"
+        },
+        {
+          "text": "we all",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는 모두"
+        },
+        {
+          "text": "hate",
+          "role": "V",
+          "sub": false,
+          "ko": "미워한다"
+        },
+        {
+          "text": "wolves",
+          "role": "O",
+          "sub": false,
+          "ko": "늑대를"
+        },
+        {
+          "text": "because",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "are always making",
+          "role": "V",
+          "sub": true,
+          "ko": "늘 하고 있다"
+        },
+        {
+          "text": "unprovoked attacks",
+          "role": "O",
+          "sub": true,
+          "ko": "이유 없는 공격을"
+        },
+        {
+          "text": "upon our flocks.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "우리 양 떼에게.\""
+        }
+      ],
+      "skeleton": "The Boy(S) + plucked up(V) + courage(O) … he(S) + said(V)",
+      "explanation": "소년의 대답은 세미콜론(;)으로 나뉜 세 문장이다. ① it is a pity (that) you saw me: it은 가주어, that이 생략된 절이 진주어. ② I was a fool to ~: to부정사가 '~하다니'라는 판단의 근거. ③ because절이 늑대를 미워하는 이유를 말한다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "분사구문 (-ing ~, 주절)",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "realising that he was trying to hide"
+      ],
+      "explanation": "realising ~은 'as he realised ~(~을 알아차리고서)'를 짧게 줄인 분사구문이다. 주절의 주어(he = 늑대)가 알아차린 주체다.",
+      "example": {
+        "en": "Hearing the bell, the students ran outside.",
+        "ko": "종소리를 듣고 학생들은 밖으로 뛰어나갔다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "사역동사 make + 목적어 + 동사원형",
+      "tags": [
+        "기타"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "made him do this"
+      ],
+      "explanation": "make + 사람 + 동사원형은 '~에게 …하게 하다(시키다)'이다. 여기서는 '두려움이 그를 그렇게 하게 만들었다'는 뜻이다. let myself be seen의 let도 같은 꼴로 '내가 보이게 두다'가 된다.",
+      "example": {
+        "en": "My mom made me clean my room.",
+        "ko": "엄마는 내게 방 청소를 시켰다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "to부정사: 판단의 근거 (~하다니)",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "I was a fool to let myself be seen"
+      ],
+      "explanation": "감정·판단을 나타내는 말(a fool, foolish, kind 등) 뒤의 to부정사는 '~하다니 …하다'라는 판단의 근거를 나타낸다.",
+      "example": {
+        "en": "You were kind to help me.",
+        "ko": "나를 도와주다니 너는 친절했어."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "wolf": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대",
+      "form": null,
+      "ipa": "/wʊlf/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는, 그런데 그는",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사) 과거완료",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "막, 방금",
+      "form": null,
+      "synonyms": [
+        "recently"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "enjoyed": {
+      "lemma": "enjoy",
+      "pos": "verb",
+      "ko": "맛있게 먹었다, 즐겼다",
+      "form": "과거분사",
+      "synonyms": [
+        "relished",
+        "savored"
+      ],
+      "ipa": "/ˌɛnˈdʒɔɪd/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "푸짐한, 좋은",
+      "form": null,
+      "synonyms": [
+        "hearty",
+        "big"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "meal": {
+      "lemma": "meal",
+      "pos": "noun",
+      "ko": "식사, 한 끼",
+      "form": null,
+      "synonyms": [
+        "dinner",
+        "feast"
+      ],
+      "ipa": "/miːl/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "playful": {
+      "lemma": "playful",
+      "pos": "adjective",
+      "ko": "장난기 있는, 놀고 싶은",
+      "form": null,
+      "synonyms": [
+        "frisky",
+        "lively"
+      ],
+      "ipa": "/ˈpleɪfəl/"
+    },
+    "mood": {
+      "lemma": "mood",
+      "pos": "noun",
+      "ko": "기분",
+      "form": null,
+      "synonyms": [
+        "humor",
+        "spirits"
+      ],
+      "ipa": "/muːd/"
+    },
+    "caught": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "(catch sight of) ~을 언뜻 보았다",
+      "form": "과거형",
+      "synonyms": [
+        "spotted",
+        "glimpsed"
+      ],
+      "ipa": "/kɑːt/"
+    },
+    "sight": {
+      "lemma": "sight",
+      "pos": "noun",
+      "ko": "봄, 보기 (catch sight of: ~을 보게 되다)",
+      "form": null,
+      "synonyms": [
+        "glimpse",
+        "view"
+      ],
+      "ipa": "/saɪt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "boy": {
+      "lemma": "boy",
+      "pos": "noun",
+      "ko": "소년",
+      "form": null,
+      "synonyms": [
+        "lad",
+        "youngster"
+      ],
+      "ipa": "/bɔɪ/"
+    },
+    "lying": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "누워 있는, 엎드려 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "resting",
+        "stretched out"
+      ],
+      "ipa": "/ˈlaɪɪŋ/"
+    },
+    "flat": {
+      "lemma": "flat",
+      "pos": "adverb",
+      "ko": "납작하게, 바닥에 딱 붙어",
+      "form": null,
+      "synonyms": [
+        "flatly",
+        "prone"
+      ],
+      "ipa": "/flæt/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~ 위에 (= on)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅, 지면",
+      "form": null,
+      "synonyms": [
+        "earth",
+        "soil"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "realising": {
+      "lemma": "realise",
+      "pos": "verb",
+      "ko": "깨닫다, 알아차리다 (영국식 철자 = realizing)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "noticing",
+        "understanding"
+      ],
+      "ipa": "/ˈriəˌlaɪzɪŋ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "trying": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "(try to) ~하려고 애쓰다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "attempting",
+        "striving"
+      ],
+      "ipa": "/ˈtraɪɪŋ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "hide": {
+      "lemma": "hide",
+      "pos": "verb",
+      "ko": "숨다",
+      "form": null,
+      "synonyms": [
+        "conceal oneself",
+        "lie low"
+      ],
+      "ipa": "/haɪd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것; (가주어) ",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "fear": {
+      "lemma": "fear",
+      "pos": "noun",
+      "ko": "두려움, 무서움",
+      "form": null,
+      "synonyms": [
+        "dread",
+        "terror"
+      ],
+      "ipa": "/fɪr/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make + 목적어 + 동사원형) ~하게 했다",
+      "form": "과거형",
+      "synonyms": [
+        "caused",
+        "forced"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(go up to) ~에게 다가갔다",
+      "form": "과거형",
+      "synonyms": [
+        "approached",
+        "walked"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "aha": {
+      "lemma": "aha",
+      "pos": "interjection",
+      "ko": "아하! (알아챘을 때 내는 소리)",
+      "form": null,
+      "ipa": "/ˌɑːˈhɑː/"
+    },
+    "i've": {
+      "lemma": "I have",
+      "pos": "phrase",
+      "ko": "나는 ~했다 (현재완료)",
+      "form": "줄임말",
+      "ipa": "/aɪv/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "찾아냈다",
+      "form": "과거분사",
+      "synonyms": [
+        "discovered",
+        "caught"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다, 알다",
+      "form": null,
+      "synonyms": [
+        "notice",
+        "understand"
+      ],
+      "ipa": "/siː/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "tell",
+        "state"
+      ],
+      "ipa": "/seɪ/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "셋, 세",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "것, 일",
+      "form": "복수형",
+      "synonyms": [
+        "facts",
+        "statements"
+      ],
+      "ipa": "/θɪŋz/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "truth": {
+      "lemma": "truth",
+      "pos": "noun",
+      "ko": "진실, 사실",
+      "form": null,
+      "synonyms": [
+        "fact",
+        "reality"
+      ],
+      "ipa": "/truːθ/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 (것)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "cannot": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 없다",
+      "form": "부정형(can not)",
+      "ipa": "/ˈkænɑt/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "disputed": {
+      "lemma": "dispute",
+      "pos": "verb",
+      "ko": "반박하다, 이의를 제기하다",
+      "form": "과거분사",
+      "synonyms": [
+        "denied",
+        "challenged",
+        "questioned"
+      ],
+      "ipa": "/dɪsˈpjuːtəd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "spare": {
+      "lemma": "spare",
+      "pos": "verb",
+      "ko": "(목숨을) 살려 주다",
+      "form": null,
+      "synonyms": [
+        "save",
+        "let live"
+      ],
+      "ipa": "/spɛr/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너의, 당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "목숨",
+      "form": null,
+      "ipa": "/laɪf/"
+    },
+    "plucked": {
+      "lemma": "pluck",
+      "pos": "verb",
+      "ko": "(pluck up courage) 용기를 냈다",
+      "form": "과거형",
+      "synonyms": [
+        "gathered",
+        "mustered"
+      ],
+      "ipa": "/plʌkt/"
+    },
+    "courage": {
+      "lemma": "courage",
+      "pos": "noun",
+      "ko": "용기",
+      "form": null,
+      "synonyms": [
+        "bravery",
+        "nerve"
+      ],
+      "ipa": "/ˈkɜːrədʒ/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각했다",
+      "form": "과거형",
+      "synonyms": [
+        "considered",
+        "reflected"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~을 찾아",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "moment": {
+      "lemma": "moment",
+      "pos": "noun",
+      "ko": "잠깐, 순간",
+      "form": null,
+      "synonyms": [
+        "instant",
+        "second"
+      ],
+      "ipa": "/ˈmoʊmənt/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러고 나서",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterward"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adverb",
+      "ko": "첫째로",
+      "form": null,
+      "synonyms": [
+        "firstly",
+        "to begin with"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수 현재형",
+      "ipa": "/ɪz/"
+    },
+    "pity": {
+      "lemma": "pity",
+      "pos": "noun",
+      "ko": "안타까운 일, 유감",
+      "form": null,
+      "synonyms": [
+        "shame"
+      ],
+      "ipa": "/ˈpɪti/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보았다",
+      "form": "과거형",
+      "synonyms": [
+        "noticed",
+        "spotted"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "secondly": {
+      "lemma": "secondly",
+      "pos": "adverb",
+      "ko": "둘째로",
+      "form": null,
+      "synonyms": [
+        "second",
+        "next"
+      ],
+      "ipa": "/ˈsɛkəndli/"
+    },
+    "fool": {
+      "lemma": "fool",
+      "pos": "noun",
+      "ko": "바보",
+      "form": null,
+      "synonyms": [
+        "idiot",
+        "dunce"
+      ],
+      "ipa": "/fuːl/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 두다 (let myself be seen: 내가 보이게 두다)",
+      "form": null,
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "myself": {
+      "lemma": "myself",
+      "pos": "pronoun",
+      "ko": "나 자신",
+      "form": null,
+      "ipa": "/ˌmaɪˈsɛlf/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보인",
+      "form": "과거분사",
+      "synonyms": [
+        "noticed",
+        "spotted"
+      ],
+      "ipa": "/siːn/"
+    },
+    "thirdly": {
+      "lemma": "thirdly",
+      "pos": "adverb",
+      "ko": "셋째로",
+      "form": null,
+      "synonyms": [
+        "third",
+        "finally"
+      ],
+      "ipa": "/ˈθɜːrdli/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든, 모두",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "hate": {
+      "lemma": "hate",
+      "pos": "verb",
+      "ko": "미워하다",
+      "form": null,
+      "synonyms": [
+        "detest",
+        "loathe"
+      ],
+      "ipa": "/heɪt/"
+    },
+    "wolves": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대",
+      "form": "복수형",
+      "ipa": "/wʊlvz/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "항상, 늘",
+      "form": null,
+      "synonyms": [
+        "constantly"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make an attack) 공격하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "launching",
+        "carrying out"
+      ],
+      "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "unprovoked": {
+      "lemma": "unprovoked",
+      "pos": "adjective",
+      "ko": "이유 없는, 도발받지 않은",
+      "form": null,
+      "synonyms": [
+        "groundless",
+        "uncalled-for"
+      ],
+      "ipa": "/ˌʌnprəˈvoʊkt/"
+    },
+    "attacks": {
+      "lemma": "attack",
+      "pos": "noun",
+      "ko": "공격",
+      "form": "복수형",
+      "synonyms": [
+        "raids",
+        "assaults"
+      ],
+      "ipa": "/əˈtæks/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "flocks": {
+      "lemma": "flock",
+      "pos": "noun",
+      "ko": "(양) 떼",
+      "form": "복수형",
+      "synonyms": [
+        "herds"
+      ],
+      "ipa": "/flɑːks/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답했다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "interjection",
+      "ko": "글쎄, 그래 (말을 꺼낼 때)",
+      "form": null,
+      "ipa": "/wɛl/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "~하는 것 (what you say: 네가 하는 말)",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "ko": "맞는, 사실인",
+      "form": null,
+      "synonyms": [
+        "correct",
+        "right"
+      ],
+      "ipa": "/truː/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "ko": "충분히, 꽤",
+      "form": null,
+      "synonyms": [
+        "quite",
+        "fairly"
+      ],
+      "ipa": "/ɪˈnʌf/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "ko": "(point of view) 관점",
+      "form": null,
+      "synonyms": [
+        "standpoint"
+      ],
+      "ipa": "/pɔɪnt/"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "ko": "견해, 시각 (point of view: 관점)",
+      "form": null,
+      "synonyms": [
+        "opinion",
+        "perspective"
+      ],
+      "ipa": "/vjuː/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~해도 된다, ~할 수 있다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "synonyms": [
+        "leave",
+        "depart"
+      ],
+      "ipa": "/ɡoʊ/"
+    }
+  }
+}
