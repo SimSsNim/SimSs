@@ -1,0 +1,1414 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-11-30-L2",
+  "date": "2026-11-30",
+  "level": 2,
+  "title": "The Fox and the Goat",
+  "titleKo": "여우와 염소",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. gutenberg.org가 점검 중(503)이라 archive.org에 보관된 같은 전자책(PG #19994 'The Aesop for Children'(그림 Milo Winter, 1919), 항목 theaesopforchild19994gut의 19994.txt)에서 가져왔고, 줄바꿈만 공백으로 이음. 끝의 교훈 한 줄은 원문에서 이탤릭이며 표시 없이 글자만 옮김"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_19_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_19_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Susan Morin",
+    "durationSec": 436,
+    "startSec": 20,
+    "endSec": 120,
+    "note": "LibriVox The Aesop for Children, 19번 트랙(우화 73~76번 묶음, 7:15) 중 첫 번째 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 183,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "여우 한 마리가 우물에 빠졌는데, 우물이 그리 깊지는 않았지만 여우는 다시 밖으로 나갈 수가 없었다. 여우가 우물 속에 한참 동안 있은 뒤, 목마른 염소 한 마리가 지나가다 다가왔다. 염소는 여우가 물을 마시러 내려갔다고 생각했고, 그래서 물이 좋으냐고 물었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "\"온 나라에서 제일 좋은 물이지.\" 교활한 여우가 말했다. \"뛰어들어서 마셔 봐. 우리 둘이 마시고도 남을 만큼 많아.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6",
+        "s7"
+      ],
+      "ko": "목마른 염소는 곧바로 뛰어들어 물을 마시기 시작했다. 여우는 그만큼 재빨리 염소의 등에 뛰어오르더니, 염소의 뿔 끝을 딛고 우물 밖으로 훌쩍 뛰어나갔다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8",
+        "s9"
+      ],
+      "ko": "어리석은 염소는 그제야 자신이 얼마나 곤란한 처지에 빠졌는지 깨닫고, 여우에게 꺼내 달라고 애원했다. 그러나 여우는 이미 숲으로 가는 길이었다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "\"이봐, 영감, 자네가 수염만큼 지혜도 많았더라면,\" 여우는 달려가면서 말했다. \"뛰어들기 전에 다시 나올 방법부터 더 조심스럽게 찾아보았을 텐데.\""
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s11"
+      ],
+      "ko": "뛰기 전에 살펴보라."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Fox fell into a well, and though it was not very deep, he found that he could not get out again.",
+      "ko": "여우 한 마리가 우물에 빠졌는데, 우물이 그리 깊지는 않았지만 여우는 다시 밖으로 나갈 수가 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "After he had been in the well a long time, a thirsty Goat came by.",
+      "ko": "여우가 우물 속에 한참 동안 있은 뒤, 목마른 염소 한 마리가 지나가다 다가왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The Goat thought the Fox had gone down to drink, and so he asked if the water was good.",
+      "ko": "염소는 여우가 물을 마시러 내려갔다고 생각했고, 그래서 물이 좋으냐고 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"The finest in the whole country,\" said the crafty Fox, \"jump in and try it.",
+      "ko": "\"온 나라에서 제일 좋은 물이지.\" 교활한 여우가 말했다. \"뛰어들어서 마셔 봐.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "There is more than enough for both of us.\"",
+      "ko": "우리 둘이 마시고도 남을 만큼 많아.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "The thirsty Goat immediately jumped in and began to drink.",
+      "ko": "목마른 염소는 곧바로 뛰어들어 물을 마시기 시작했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "The Fox just as quickly jumped on the Goat's back and leaped from the tip of the Goat's horns out of the well.",
+      "ko": "여우는 그만큼 재빨리 염소의 등에 뛰어오르더니, 염소의 뿔 끝을 딛고 우물 밖으로 훌쩍 뛰어나갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "The foolish Goat now saw what a plight he had got into, and begged the Fox to help him out.",
+      "ko": "어리석은 염소는 그제야 자신이 얼마나 곤란한 처지에 빠졌는지 깨닫고, 여우에게 꺼내 달라고 애원했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "But the Fox was already on his way to the woods.",
+      "ko": "그러나 여우는 이미 숲으로 가는 길이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p5",
+      "en": "\"If you had as much sense as you have beard, old fellow,\" he said as he ran, \"you would have been more cautious about finding a way to get out again before you jumped in.\"",
+      "ko": "\"이봐, 영감, 자네가 수염만큼 지혜도 많았더라면,\" 여우는 달려가면서 말했다. \"뛰어들기 전에 다시 나올 방법부터 더 조심스럽게 찾아보았을 텐데.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p6",
+      "en": "Look before you leap.",
+      "ko": "뛰기 전에 살펴보라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "crafty",
+      "pos": "adjective",
+      "meaningKo": "교활한, 꾀가 많은",
+      "ipa": "/ˈkræfti/",
+      "synonyms": [
+        "sly",
+        "cunning",
+        "tricky"
+      ],
+      "matchText": "crafty",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The crafty fox tricked the hen.",
+        "ko": "교활한 여우가 암탉을 속였다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "immediately",
+      "pos": "adverb",
+      "meaningKo": "즉시, 곧바로",
+      "ipa": "/ɪˈmidiətli/",
+      "synonyms": [
+        "at once",
+        "right away"
+      ],
+      "matchText": "immediately",
+      "sentenceId": "s6",
+      "example": {
+        "en": "When the bell rang, the students immediately stood up.",
+        "ko": "종이 울리자 학생들은 곧바로 일어섰다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "plight",
+      "pos": "noun",
+      "meaningKo": "곤경, 어려운 처지",
+      "ipa": "/plaɪt/",
+      "synonyms": [
+        "trouble",
+        "difficulty",
+        "predicament"
+      ],
+      "matchText": "plight",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Everyone felt sorry for the plight of the lost puppy.",
+        "ko": "모두가 길 잃은 강아지의 딱한 처지를 안쓰러워했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "on one's way to",
+      "pos": "phrase",
+      "meaningKo": "~로 가는 길에",
+      "ipa": "/ɑn wʌnz weɪ tu/",
+      "synonyms": [
+        "heading for",
+        "going to"
+      ],
+      "matchText": "on his way to",
+      "sentenceId": "s9",
+      "example": {
+        "en": "I met my teacher on my way to school.",
+        "ko": "학교 가는 길에 선생님을 만났다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "cautious",
+      "pos": "adjective",
+      "meaningKo": "조심스러운, 신중한",
+      "ipa": "/ˈkɔʃəs/",
+      "synonyms": [
+        "careful",
+        "wary"
+      ],
+      "matchText": "cautious",
+      "sentenceId": "s10",
+      "example": {
+        "en": "Be cautious when you cross the road.",
+        "ko": "길을 건널 때는 조심해라."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Fox",
+          "role": "S",
+          "sub": false,
+          "ko": "여우 한 마리가"
+        },
+        {
+          "text": "fell",
+          "role": "V",
+          "sub": false,
+          "ko": "빠졌다"
+        },
+        {
+          "text": "into a well,",
+          "role": "M",
+          "sub": false,
+          "ko": "우물에,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "though",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "비록 ~지만"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "그것(우물)이"
+        },
+        {
+          "text": "was not",
+          "role": "V",
+          "sub": true,
+          "ko": "~이 아니었다"
+        },
+        {
+          "text": "very deep,",
+          "role": "C",
+          "sub": true,
+          "ko": "매우 깊은,"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "found",
+          "role": "V",
+          "sub": false,
+          "ko": "알게 되었다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~라는 것을"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "could not get out",
+          "role": "V",
+          "sub": true,
+          "ko": "나갈 수 없다는"
+        },
+        {
+          "text": "again.",
+          "role": "M",
+          "sub": true,
+          "ko": "다시."
+        }
+      ],
+      "skeleton": "A Fox(S) + fell(V) / he(S) + found(V) + that ~(O)",
+      "explanation": "앞 문장 A Fox fell into a well(여우가 우물에 빠졌다)과 뒤 문장 he found that ~(그는 ~을 알게 되었다)이 and로 이어진다. though ~ deep은 \"깊지 않았지만\"이라는 양보의 부사절이고, that 이하는 found의 목적어(명사절)이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "\"If",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "\"만약"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "자네가"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": true,
+          "ko": "가졌더라면"
+        },
+        {
+          "text": "as much sense",
+          "role": "O",
+          "sub": true,
+          "ko": "그만큼 많은 분별력을"
+        },
+        {
+          "text": "as you have beard,",
+          "role": "M",
+          "sub": true,
+          "ko": "자네가 가진 수염만큼,"
+        },
+        {
+          "text": "old fellow,\"",
+          "role": "M",
+          "sub": false,
+          "ko": "이봐 영감,\""
+        },
+        {
+          "text": "he said",
+          "role": "M",
+          "sub": false,
+          "ko": "그가 말했다"
+        },
+        {
+          "text": "as he ran,",
+          "role": "M",
+          "sub": false,
+          "ko": "달리면서,"
+        },
+        {
+          "text": "\"you",
+          "role": "S",
+          "sub": false,
+          "ko": "\"자네는"
+        },
+        {
+          "text": "would have been",
+          "role": "V",
+          "sub": false,
+          "ko": "~였을 텐데"
+        },
+        {
+          "text": "more cautious",
+          "role": "C",
+          "sub": false,
+          "ko": "더 조심스러운"
+        },
+        {
+          "text": "about finding a way",
+          "role": "M",
+          "sub": false,
+          "ko": "방법을 찾는 데"
+        },
+        {
+          "text": "to get out again",
+          "role": "M",
+          "sub": false,
+          "ko": "다시 나갈"
+        },
+        {
+          "text": "before you jumped in.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "뛰어들기 전에.\""
+        }
+      ],
+      "skeleton": "you(S) + would have been(V) + more cautious(C)",
+      "explanation": "중간의 he said as he ran(그가 달리며 말했다)을 빼고 보면, If you had ~, you would have been ~(만약 ~했더라면 …했을 텐데)라는 가정법 문장이다. as much sense as you have beard는 \"가진 수염만큼 많은 분별력\"이라는 비교 표현이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "The Fox",
+          "role": "S",
+          "sub": false,
+          "ko": "여우는"
+        },
+        {
+          "text": "just as quickly",
+          "role": "M",
+          "sub": false,
+          "ko": "꼭 그만큼 재빨리"
+        },
+        {
+          "text": "jumped",
+          "role": "V",
+          "sub": false,
+          "ko": "뛰어올랐다"
+        },
+        {
+          "text": "on the Goat's back",
+          "role": "M",
+          "sub": false,
+          "ko": "염소의 등 위로"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "leaped",
+          "role": "V",
+          "sub": false,
+          "ko": "뛰어나갔다"
+        },
+        {
+          "text": "from the tip of the Goat's horns",
+          "role": "M",
+          "sub": false,
+          "ko": "염소의 뿔 끝에서"
+        },
+        {
+          "text": "out of the well.",
+          "role": "M",
+          "sub": false,
+          "ko": "우물 밖으로."
+        }
+      ],
+      "skeleton": "The Fox(S) + jumped(V) and leaped(V)",
+      "explanation": "주어 The Fox에 동사 jumped와 leaped가 and로 이어진다. 뒤의 전치사구들(on ~, from ~, out of ~)이 \"어디로, 어디에서\" 뛰었는지를 차례로 알려 준다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "가정법 과거완료: If you had ~, you would have been ...",
+      "tags": [
+        "가정법"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "If you had",
+        "you would have been more cautious"
+      ],
+      "explanation": "과거 사실과 반대되는 일을 상상할 때 If + 주어 + had(과거형/과거완료), 주어 + would have + 과거분사를 쓴다. \"자네가 분별력이 있었더라면 더 조심했을 텐데(실제로는 조심하지 않았다)\"라는 뜻이다. 여기서 If절의 had는 \"가지다\"라는 본동사이다.",
+      "example": {
+        "en": "If I had left earlier, I would have caught the bus.",
+        "ko": "조금 더 일찍 나왔더라면 버스를 탔을 텐데."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "원급 비교: as much A as B",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "as much sense as you have beard"
+      ],
+      "explanation": "as much A as B는 \"B만큼 많은 A\"라는 뜻이다. 염소는 수염(beard)은 길지만 분별력(sense)은 없다는 것을 놀리는 말이다.",
+      "example": {
+        "en": "She has as much money as her brother.",
+        "ko": "그녀는 오빠만큼 돈이 많다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "과거완료: had been / had gone",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "had been in the well a long time"
+      ],
+      "explanation": "had + 과거분사(과거완료)는 과거의 어느 때보다 더 먼저 일어난 일을 나타낸다. 염소가 온 것(came)보다 여우가 우물에 있었던 것(had been)이 먼저이다. s3의 had gone down도 같다.",
+      "example": {
+        "en": "When I arrived, the movie had already started.",
+        "ko": "내가 도착했을 때 영화는 이미 시작했었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "fox": {
+      "lemma": "fox",
+      "pos": "noun",
+      "ko": "여우",
+      "form": null,
+      "ipa": "/fɑːks/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "빠졌다, 떨어졌다",
+      "form": "과거형",
+      "synonyms": [
+        "dropped",
+        "tumbled"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "noun",
+      "ko": "우물",
+      "form": null,
+      "synonyms": [
+        "pit",
+        "shaft"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "conjunction",
+      "ko": "비록 ~이지만",
+      "form": null,
+      "ipa": "/ðoʊ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (우물, 물)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "ko": "깊은",
+      "form": null,
+      "synonyms": [
+        "bottomless"
+      ],
+      "ipa": "/diːp/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (여우, 염소)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "알게 되었다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered",
+        "realized"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get out) 나가다",
+      "form": null,
+      "synonyms": [
+        "go",
+        "climb"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "ipa": "/əˈɡɛn/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "conjunction",
+      "ko": "~한 후에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다; (If you had) 가졌더라면",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에; (jump in) 안으로",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴, 오랜",
+      "form": null,
+      "synonyms": [
+        "lengthy"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간",
+      "form": null,
+      "synonyms": [
+        "while",
+        "period"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "thirsty": {
+      "lemma": "thirsty",
+      "pos": "adjective",
+      "ko": "목마른",
+      "form": null,
+      "synonyms": [
+        "parched",
+        "dry"
+      ],
+      "ipa": "/ˈθɜːrsti/"
+    },
+    "goat": {
+      "lemma": "goat",
+      "pos": "noun",
+      "ko": "염소",
+      "form": null,
+      "ipa": "/ɡoʊt/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다 (came by: 지나가다 들렀다)",
+      "form": "과거형",
+      "synonyms": [
+        "arrived",
+        "passed"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "adverb",
+      "ko": "곁을 지나",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각했다",
+      "form": "과거형",
+      "synonyms": [
+        "believed",
+        "supposed"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "gone": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "갔다",
+      "form": "과거분사",
+      "synonyms": [
+        "went"
+      ],
+      "ipa": "/ɡɔːn/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to+동사원형) ~하려고; ~로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "drink": {
+      "lemma": "drink",
+      "pos": "verb",
+      "ko": "마시다",
+      "form": null,
+      "synonyms": [
+        "sip",
+        "gulp"
+      ],
+      "ipa": "/drɪŋk/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "물었다",
+      "form": "과거형",
+      "synonyms": [
+        "inquired",
+        "questioned"
+      ],
+      "ipa": "/æskt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "~인지; 만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물",
+      "form": null,
+      "ipa": "/ˈwɔːtər/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "nice"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "finest": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "가장 좋은",
+      "form": "최상급",
+      "synonyms": [
+        "best",
+        "purest"
+      ],
+      "ipa": "/ˈfaɪnəst/"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "ko": "전체의, 온",
+      "form": null,
+      "synonyms": [
+        "entire",
+        "complete"
+      ],
+      "ipa": "/hoʊl/"
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "ko": "나라, 지방",
+      "form": null,
+      "synonyms": [
+        "land",
+        "region"
+      ],
+      "ipa": "/ˈkʌntri/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "replied",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "crafty": {
+      "lemma": "crafty",
+      "pos": "adjective",
+      "ko": "교활한",
+      "form": null,
+      "synonyms": [
+        "sly",
+        "cunning",
+        "tricky"
+      ],
+      "ipa": "/ˈkræfti/"
+    },
+    "jump": {
+      "lemma": "jump",
+      "pos": "verb",
+      "ko": "뛰다, 뛰어들다",
+      "form": null,
+      "synonyms": [
+        "leap",
+        "spring"
+      ],
+      "ipa": "/dʒʌmp/"
+    },
+    "try": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "(맛을) 보다, 해 보다",
+      "form": null,
+      "synonyms": [
+        "taste",
+        "sample"
+      ],
+      "ipa": "/traɪ/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there is) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더 (more than enough: 충분하고도 남는)",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "pronoun",
+      "ko": "충분한 양",
+      "form": null,
+      "ipa": "/ɪˈnʌf/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위한",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "pronoun",
+      "ko": "둘 다",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "us": {
+      "lemma": "us",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/ʌs/"
+    },
+    "immediately": {
+      "lemma": "immediately",
+      "pos": "adverb",
+      "ko": "즉시, 곧바로",
+      "form": null,
+      "synonyms": [
+        "at once",
+        "instantly"
+      ],
+      "ipa": "/ˌɪˈmiːˌdiːətli/"
+    },
+    "jumped": {
+      "lemma": "jump",
+      "pos": "verb",
+      "ko": "뛰었다",
+      "form": "과거형",
+      "synonyms": [
+        "leaped",
+        "sprang"
+      ],
+      "ipa": "/dʒʌmpt/"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작했다",
+      "form": "과거형",
+      "synonyms": [
+        "started"
+      ],
+      "ipa": "/bɪˈɡæn/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "(just as) 꼭, 바로",
+      "form": null,
+      "ipa": "/dʒʌst/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "(as ~ as) ~만큼; (as he ran) ~하면서",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "quickly": {
+      "lemma": "quickly",
+      "pos": "adverb",
+      "ko": "재빨리",
+      "form": null,
+      "synonyms": [
+        "rapidly",
+        "swiftly"
+      ],
+      "ipa": "/ˈkwɪkli/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에; (on his way) ~ 가는 길에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "goat's": {
+      "lemma": "goat",
+      "pos": "noun",
+      "ko": "염소의",
+      "form": "소유격",
+      "ipa": "/ɡoʊts/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "noun",
+      "ko": "등",
+      "form": null,
+      "ipa": "/bæk/"
+    },
+    "leaped": {
+      "lemma": "leap",
+      "pos": "verb",
+      "ko": "뛰어올랐다, 훌쩍 뛰었다",
+      "form": "과거형",
+      "synonyms": [
+        "jumped",
+        "sprang"
+      ],
+      "ipa": "/lɛpt/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "tip": {
+      "lemma": "tip",
+      "pos": "noun",
+      "ko": "끝, 끝부분",
+      "form": null,
+      "synonyms": [
+        "end",
+        "point"
+      ],
+      "ipa": "/tɪp/"
+    },
+    "horns": {
+      "lemma": "horn",
+      "pos": "noun",
+      "ko": "뿔",
+      "form": "복수형",
+      "ipa": "/hɔːrnz/"
+    },
+    "foolish": {
+      "lemma": "foolish",
+      "pos": "adjective",
+      "ko": "어리석은",
+      "form": null,
+      "synonyms": [
+        "silly",
+        "stupid"
+      ],
+      "ipa": "/ˈfuːlɪʃ/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 그제야",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "알았다, 깨달았다",
+      "form": "과거형",
+      "synonyms": [
+        "realized",
+        "understood"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "determiner",
+      "ko": "얼마나 (감탄), 어떤",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "plight": {
+      "lemma": "plight",
+      "pos": "noun",
+      "ko": "곤경",
+      "form": null,
+      "synonyms": [
+        "trouble",
+        "predicament"
+      ],
+      "ipa": "/plaɪt/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get into) ~에 빠지다",
+      "form": "과거분사",
+      "synonyms": [
+        "fallen"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "begged": {
+      "lemma": "beg",
+      "pos": "verb",
+      "ko": "애원했다",
+      "form": "과거형",
+      "synonyms": [
+        "pleaded",
+        "implored"
+      ],
+      "ipa": "/bɛɡd/"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "ko": "돕다",
+      "form": null,
+      "synonyms": [
+        "assist",
+        "aid"
+      ],
+      "ipa": "/hɛlp/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "already": {
+      "lemma": "already",
+      "pos": "adverb",
+      "ko": "이미",
+      "form": null,
+      "ipa": "/ɔlˈrɛdi/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길; 방법",
+      "form": null,
+      "synonyms": [
+        "road",
+        "path",
+        "method"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "woods": {
+      "lemma": "wood",
+      "pos": "noun",
+      "ko": "숲",
+      "form": "복수형",
+      "synonyms": [
+        "forest"
+      ],
+      "ipa": "/wʊdz/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 자네",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "sense": {
+      "lemma": "sense",
+      "pos": "noun",
+      "ko": "분별력, 지각",
+      "form": null,
+      "synonyms": [
+        "wisdom",
+        "judgment"
+      ],
+      "ipa": "/sɛns/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다; (would have) ~했을",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "beard": {
+      "lemma": "beard",
+      "pos": "noun",
+      "ko": "턱수염",
+      "form": null,
+      "ipa": "/bɪrd/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은 (old fellow: 이봐, 영감)",
+      "form": null,
+      "synonyms": [
+        "aged"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "fellow": {
+      "lemma": "fellow",
+      "pos": "noun",
+      "ko": "녀석, 친구, 사내",
+      "form": null,
+      "synonyms": [
+        "chap",
+        "guy"
+      ],
+      "ipa": "/ˈfɛloʊ/"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달렸다",
+      "form": "과거형",
+      "synonyms": [
+        "dashed",
+        "raced"
+      ],
+      "ipa": "/ræn/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "(would have p.p.) ~했을 텐데",
+      "form": null,
+      "ipa": "/wʊd/"
+    },
+    "cautious": {
+      "lemma": "cautious",
+      "pos": "adjective",
+      "ko": "조심스러운",
+      "form": null,
+      "synonyms": [
+        "careful",
+        "wary"
+      ],
+      "ipa": "/ˈkɔːʃəs/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 관해, ~하는 데",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "finding": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "찾는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "discovering",
+        "seeking"
+      ],
+      "ipa": "/ˈfaɪndɪŋ/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "살펴보다",
+      "form": null,
+      "synonyms": [
+        "watch",
+        "check"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "leap": {
+      "lemma": "leap",
+      "pos": "verb",
+      "ko": "뛰다",
+      "form": null,
+      "synonyms": [
+        "jump",
+        "spring"
+      ],
+      "ipa": "/liːp/"
+    }
+  }
+}
