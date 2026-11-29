@@ -1,0 +1,1580 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-11-30-L2-2",
+  "date": "2026-11-30",
+  "level": 2,
+  "title": "The Two Pots",
+  "titleKo": "두 개의 항아리",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. gutenberg.org가 점검 중(503)이라 archive.org에 보관된 같은 전자책(PG #19994 'The Aesop for Children'(그림 Milo Winter, 1919), 항목 theaesopforchild19994gut의 19994.txt)에서 가져왔고, 줄바꿈만 공백으로 이음. 끝의 교훈 한 줄은 원문에서 이탤릭이며 표시 없이 글자만 옮김"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_20_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_20_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "lewildesen",
+    "durationSec": 418,
+    "startSec": 245,
+    "endSec": 345,
+    "note": "LibriVox The Aesop for Children, 20번 트랙(우화 77~80번 묶음, 6:58) 중 세 번째 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 188,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "항아리 두 개가 있었는데, 하나는 놋쇠로, 다른 하나는 진흙으로 만든 것이었다. 둘은 벽난로 바닥돌 위에 나란히 놓여 있었다. 어느 날 놋쇠 항아리가 질그릇 항아리에게 함께 넓은 세상으로 나가 보자고 제안했다. 그러나 질그릇 항아리는 불가의 구석에 그냥 있는 편이 자기에게는 더 현명하겠다며 사양했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "\"나는 아주 작은 일에도 깨질 수 있어.\" 그가 말했다. \"내가 얼마나 약한지 너도 알잖아. 조금만 부딪혀도 틀림없이 산산조각 날 거야!\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "\"그런 것 때문에 집에만 있지는 마.\" 놋쇠 항아리가 졸랐다. \"내가 너를 아주 잘 돌봐 줄게. 혹시 딱딱한 것을 만나게 되면 내가 사이에 들어가서 너를 지켜 줄게.\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "그래서 질그릇 항아리는 마침내 승낙했고, 둘은 나란히 길을 나섰다. 짧고 뭉툭한 세 다리로 이쪽으로 저쪽으로 덜컹거리며 걸어가는 동안, 둘은 걸음마다 서로 부딪쳤다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s11",
+        "s12"
+      ],
+      "ko": "질그릇 항아리는 그런 동행을 오래 견딜 수 없었다. 열 걸음도 채 가기 전에 질그릇 항아리는 금이 갔고, 다음번 덜컹거림에 산산이 부서져 천 조각으로 흩어졌다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s13"
+      ],
+      "ko": "비슷한 사람끼리 가장 좋은 친구가 된다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Two Pots, one of brass and the other of clay, stood together on the hearthstone.",
+      "ko": "항아리 두 개가 있었는데, 하나는 놋쇠로, 다른 하나는 진흙으로 만든 것이었다. 둘은 벽난로 바닥돌 위에 나란히 놓여 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "One day the Brass Pot proposed to the Earthen Pot that they go out into the world together.",
+      "ko": "어느 날 놋쇠 항아리가 질그릇 항아리에게 함께 넓은 세상으로 나가 보자고 제안했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "But the Earthen Pot excused himself, saying that it would be wiser for him to stay in the corner by the fire.",
+      "ko": "그러나 질그릇 항아리는 불가의 구석에 그냥 있는 편이 자기에게는 더 현명하겠다며 사양했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"It would take so little to break me,\" he said.",
+      "ko": "\"나는 아주 작은 일에도 깨질 수 있어.\" 그가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "\"You know how fragile I am.",
+      "ko": "\"내가 얼마나 약한지 너도 알잖아.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "The least shock is sure to shatter me!\"",
+      "ko": "조금만 부딪혀도 틀림없이 산산조각 날 거야!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "\"Don't let that keep you at home,\" urged the Brass Pot.",
+      "ko": "\"그런 것 때문에 집에만 있지는 마.\" 놋쇠 항아리가 졸랐다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "\"I shall take very good care of you.",
+      "ko": "\"내가 너를 아주 잘 돌봐 줄게.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "If we should happen to meet anything hard I will step between and save you.\"",
+      "ko": "혹시 딱딱한 것을 만나게 되면 내가 사이에 들어가서 너를 지켜 줄게.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "So the Earthen Pot at last consented, and the two set out side by side, jolting along on three stubby legs first to this side, then to that, and bumping into each other at every step.",
+      "ko": "그래서 질그릇 항아리는 마침내 승낙했고, 둘은 나란히 길을 나섰다. 짧고 뭉툭한 세 다리로 이쪽으로 저쪽으로 덜컹거리며 걸어가는 동안, 둘은 걸음마다 서로 부딪쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p5",
+      "en": "The Earthen Pot could not survive that sort of companionship very long.",
+      "ko": "질그릇 항아리는 그런 동행을 오래 견딜 수 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p5",
+      "en": "They had not gone ten paces before the Earthen Pot cracked, and at the next jolt he flew into a thousand pieces.",
+      "ko": "열 걸음도 채 가기 전에 질그릇 항아리는 금이 갔고, 다음번 덜컹거림에 산산이 부서져 천 조각으로 흩어졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p6",
+      "en": "Equals make the best friends.",
+      "ko": "비슷한 사람끼리 가장 좋은 친구가 된다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "propose",
+      "pos": "verb",
+      "meaningKo": "제안하다",
+      "ipa": "/prəˈpoʊz/",
+      "synonyms": [
+        "suggest",
+        "offer"
+      ],
+      "matchText": "proposed",
+      "sentenceId": "s2",
+      "example": {
+        "en": "My friend proposed that we go to the park.",
+        "ko": "친구가 공원에 가자고 제안했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "fragile",
+      "pos": "adjective",
+      "meaningKo": "깨지기 쉬운, 연약한",
+      "ipa": "/ˈfrædʒəl/",
+      "synonyms": [
+        "delicate",
+        "breakable"
+      ],
+      "matchText": "fragile",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Be careful with that glass. It is very fragile.",
+        "ko": "그 유리잔 조심해. 아주 잘 깨지거든."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "take care of",
+      "pos": "phrase",
+      "meaningKo": "~을 돌보다, 보살피다",
+      "ipa": "/teɪk kɛr ʌv/",
+      "synonyms": [
+        "look after",
+        "care for"
+      ],
+      "matchText": "take very good care of",
+      "sentenceId": "s8",
+      "example": {
+        "en": "I take care of my little sister after school.",
+        "ko": "나는 방과 후에 여동생을 돌본다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "consent",
+      "pos": "verb",
+      "meaningKo": "동의하다, 승낙하다",
+      "ipa": "/kənˈsɛnt/",
+      "synonyms": [
+        "agree",
+        "accept"
+      ],
+      "matchText": "consented",
+      "sentenceId": "s10",
+      "example": {
+        "en": "Her parents finally consented to the trip.",
+        "ko": "그녀의 부모님은 마침내 여행을 허락했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "side by side",
+      "pos": "phrase",
+      "meaningKo": "나란히",
+      "ipa": "/saɪd baɪ saɪd/",
+      "synonyms": [
+        "together",
+        "next to each other"
+      ],
+      "matchText": "side by side",
+      "sentenceId": "s10",
+      "example": {
+        "en": "The two friends walked side by side.",
+        "ko": "두 친구는 나란히 걸었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "One day",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 날"
+        },
+        {
+          "text": "the Brass Pot",
+          "role": "S",
+          "sub": false,
+          "ko": "놋쇠 항아리가"
+        },
+        {
+          "text": "proposed",
+          "role": "V",
+          "sub": false,
+          "ko": "제안했다"
+        },
+        {
+          "text": "to the Earthen Pot",
+          "role": "M",
+          "sub": false,
+          "ko": "질그릇 항아리에게"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하자고"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "go out",
+          "role": "V",
+          "sub": true,
+          "ko": "나가자"
+        },
+        {
+          "text": "into the world",
+          "role": "M",
+          "sub": true,
+          "ko": "세상으로"
+        },
+        {
+          "text": "together.",
+          "role": "M",
+          "sub": true,
+          "ko": "함께."
+        }
+      ],
+      "skeleton": "the Brass Pot(S) + proposed(V) + that ~(O)",
+      "explanation": "뼈대는 the Brass Pot proposed that ~(놋쇠 항아리가 ~하자고 제안했다)이다. that 이하가 제안한 내용(목적어 명사절)이다. propose(제안하다) 뒤의 that절에서는 동사원형 go를 쓴다(they went가 아니라 they go)."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s12",
+      "chunks": [
+        {
+          "text": "They",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "had not gone",
+          "role": "V",
+          "sub": false,
+          "ko": "가지 못했다"
+        },
+        {
+          "text": "ten paces",
+          "role": "M",
+          "sub": false,
+          "ko": "열 걸음을"
+        },
+        {
+          "text": "before",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하기 전에"
+        },
+        {
+          "text": "the Earthen Pot",
+          "role": "S",
+          "sub": true,
+          "ko": "질그릇 항아리가"
+        },
+        {
+          "text": "cracked,",
+          "role": "V",
+          "sub": true,
+          "ko": "금이 갔다,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "at the next jolt",
+          "role": "M",
+          "sub": false,
+          "ko": "다음 덜컹거림에"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "flew",
+          "role": "V",
+          "sub": false,
+          "ko": "날아갔다"
+        },
+        {
+          "text": "into a thousand pieces.",
+          "role": "M",
+          "sub": false,
+          "ko": "천 조각으로."
+        }
+      ],
+      "skeleton": "They(S) + had not gone(V) / he(S) + flew(V)",
+      "explanation": "They had not gone ten paces before ~는 \"열 걸음도 가기 전에 ~했다\"는 뜻으로, 일이 아주 빨리 일어났음을 강조한다. 뒤의 he flew into a thousand pieces는 \"산산조각이 났다\"는 생생한 표현이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "the Earthen Pot",
+          "role": "S",
+          "sub": false,
+          "ko": "질그릇 항아리는"
+        },
+        {
+          "text": "excused",
+          "role": "V",
+          "sub": false,
+          "ko": "사양했다"
+        },
+        {
+          "text": "himself,",
+          "role": "O",
+          "sub": false,
+          "ko": "자기 자신을,"
+        },
+        {
+          "text": "saying",
+          "role": "M",
+          "sub": false,
+          "ko": "말하면서"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~라고"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "(가주어) 그것은"
+        },
+        {
+          "text": "would be",
+          "role": "V",
+          "sub": true,
+          "ko": "~일 것이다"
+        },
+        {
+          "text": "wiser",
+          "role": "C",
+          "sub": true,
+          "ko": "더 현명한"
+        },
+        {
+          "text": "for him",
+          "role": "M",
+          "sub": true,
+          "ko": "그에게는"
+        },
+        {
+          "text": "to stay",
+          "role": "S",
+          "sub": true,
+          "ko": "머무는 것이"
+        },
+        {
+          "text": "in the corner by the fire.",
+          "role": "M",
+          "sub": true,
+          "ko": "불가의 구석에."
+        }
+      ],
+      "skeleton": "the Earthen Pot(S) + excused(V) + himself(O)",
+      "explanation": "excuse oneself는 \"사양하다, 양해를 구하다\"라는 뜻이다. saying that ~은 \"~라고 말하면서\"라는 분사구문이다. that절 안의 it would be wiser for him to stay ~에서 it은 가짜 주어이고, 진짜 주어는 to stay ~(머무는 것)이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "가주어 it ~ for 사람 to부정사",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "it would be wiser for him to stay"
+      ],
+      "explanation": "to부정사 주어가 길면 앞에 가짜 주어 it을 두고 진짜 주어(to stay ~)는 뒤로 보낸다. for him은 \"그에게는(그가)\"이라는 뜻으로, to부정사의 행동을 하는 사람을 알려 준다.",
+      "example": {
+        "en": "It is hard for me to wake up early.",
+        "ko": "나는 일찍 일어나기가 힘들다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "If we should ~: 혹시 ~한다면",
+      "tags": [
+        "가정법",
+        "조동사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "If we should happen to meet anything hard"
+      ],
+      "explanation": "If 뒤에 should를 쓰면 \"혹시라도 ~한다면\"이라는 뜻으로, 일어날 가능성이 낮은 일을 가정한다. happen to + 동사원형은 \"우연히 ~하다\"이다.",
+      "example": {
+        "en": "If you should see Tom, please say hello.",
+        "ko": "혹시 톰을 보게 되면 안부 전해 줘."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "분사구문: jolting along ~, bumping into ~",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "jolting along",
+        "bumping into each other"
+      ],
+      "explanation": "동사에 -ing를 붙인 jolting, bumping이 앞 문장(the two set out)에 이어져 \"~하면서\"라는 뜻을 더한다. 둘이 길을 나서면서 덜컹거리고, 서로 부딪쳤다는 모습을 함께 그려 준다.",
+      "example": {
+        "en": "The children ran down the street, laughing loudly.",
+        "ko": "아이들은 큰 소리로 웃으면서 거리를 달려 내려갔다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두 개",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "pots": {
+      "lemma": "pot",
+      "pos": "noun",
+      "ko": "항아리, 단지",
+      "form": "복수형",
+      "synonyms": [
+        "jars",
+        "vessels"
+      ],
+      "ipa": "/pɑːts/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나; (one day) 어느",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~으로 만든; ~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "brass": {
+      "lemma": "brass",
+      "pos": "noun",
+      "ko": "놋쇠, 황동",
+      "form": null,
+      "synonyms": [
+        "bronze",
+        "metal"
+      ],
+      "ipa": "/bræs/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "(the other) 다른 하나",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "clay": {
+      "lemma": "clay",
+      "pos": "noun",
+      "ko": "진흙, 점토",
+      "form": null,
+      "synonyms": [
+        "earth",
+        "mud"
+      ],
+      "ipa": "/kleɪ/"
+    },
+    "stood": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "놓여 있었다, 서 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "rested",
+        "sat"
+      ],
+      "ipa": "/stʊd/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께, 나란히",
+      "form": null,
+      "synonyms": [
+        "side by side"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에; ~으로",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "hearthstone": {
+      "lemma": "hearthstone",
+      "pos": "noun",
+      "ko": "벽난로 바닥돌",
+      "form": null,
+      "synonyms": [
+        "hearth",
+        "fireplace"
+      ],
+      "ipa": "/ˈhɑrθˌstoʊn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "pot": {
+      "lemma": "pot",
+      "pos": "noun",
+      "ko": "항아리",
+      "form": null,
+      "synonyms": [
+        "jar",
+        "vessel"
+      ],
+      "ipa": "/pɑːt/"
+    },
+    "proposed": {
+      "lemma": "propose",
+      "pos": "verb",
+      "ko": "제안했다",
+      "form": "과거형",
+      "synonyms": [
+        "suggested",
+        "offered"
+      ],
+      "ipa": "/prəˈpoʊzd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게; (to+동사원형) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "earthen": {
+      "lemma": "earthen",
+      "pos": "adjective",
+      "ko": "흙으로 만든, 질그릇의",
+      "form": null,
+      "synonyms": [
+        "clay"
+      ],
+      "ipa": "/ˈɜːrθən/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라고, ~하자고; (that sort) 그런",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들 (두 항아리)",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "synonyms": [
+        "travel",
+        "set out"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로; (set out) 출발하여",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로; (into pieces) ~ 상태로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세상",
+      "form": null,
+      "synonyms": [
+        "earth"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "excused": {
+      "lemma": "excuse",
+      "pos": "verb",
+      "ko": "(excuse oneself) 사양했다",
+      "form": "과거형",
+      "synonyms": [
+        "declined",
+        "begged off"
+      ],
+      "ipa": "/ɪksˈkjuːzd/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "saying": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하면서",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "stating",
+        "explaining"
+      ],
+      "ipa": "/ˈseɪɪŋ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "(가주어) 그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~일 것이다, ~할 것이다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "wiser": {
+      "lemma": "wise",
+      "pos": "adjective",
+      "ko": "더 현명한",
+      "form": "비교급",
+      "synonyms": [
+        "smarter",
+        "more sensible"
+      ],
+      "ipa": "/ˈwaɪzər/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~에게는, ~에게",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "ko": "머물다",
+      "form": null,
+      "synonyms": [
+        "remain",
+        "keep"
+      ],
+      "ipa": "/steɪ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "corner": {
+      "lemma": "corner",
+      "pos": "noun",
+      "ko": "구석, 모퉁이",
+      "form": null,
+      "synonyms": [
+        "nook"
+      ],
+      "ipa": "/ˈkɔːrnər/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~ 옆의; (side by side) 나란히",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "fire": {
+      "lemma": "fire",
+      "pos": "noun",
+      "ko": "불, 난롯불",
+      "form": null,
+      "synonyms": [
+        "flame",
+        "hearth"
+      ],
+      "ipa": "/ˈfaɪər/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(시간·힘이) 들다; (take care of) 돌보다",
+      "form": null,
+      "synonyms": [
+        "need",
+        "require"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게, 아주; (So) 그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "ko": "(so little) 아주 조금",
+      "form": null,
+      "ipa": "/ˈlɪtəl/"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "verb",
+      "ko": "깨뜨리다",
+      "form": null,
+      "synonyms": [
+        "crack",
+        "smash"
+      ],
+      "ipa": "/breɪk/"
+    },
+    "me": {
+      "lemma": "me",
+      "pos": "pronoun",
+      "ko": "나를",
+      "form": null,
+      "ipa": "/miː/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (질그릇 항아리)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "replied"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "realize"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "얼마나",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "fragile": {
+      "lemma": "fragile",
+      "pos": "adjective",
+      "ko": "깨지기 쉬운",
+      "form": null,
+      "synonyms": [
+        "delicate",
+        "breakable"
+      ],
+      "ipa": "/ˈfrædʒəl/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수",
+      "ipa": "/æm/"
+    },
+    "least": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "가장 작은, 아주 조금의",
+      "form": "최상급",
+      "synonyms": [
+        "smallest",
+        "slightest"
+      ],
+      "ipa": "/liːst/"
+    },
+    "shock": {
+      "lemma": "shock",
+      "pos": "noun",
+      "ko": "충격",
+      "form": null,
+      "synonyms": [
+        "blow",
+        "bump",
+        "impact"
+      ],
+      "ipa": "/ʃɑːk/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "sure": {
+      "lemma": "sure",
+      "pos": "adjective",
+      "ko": "(be sure to) 틀림없이 ~하다",
+      "form": null,
+      "synonyms": [
+        "certain",
+        "bound"
+      ],
+      "ipa": "/ʃʊr/"
+    },
+    "shatter": {
+      "lemma": "shatter",
+      "pos": "verb",
+      "ko": "산산조각 내다",
+      "form": null,
+      "synonyms": [
+        "smash",
+        "break"
+      ],
+      "ipa": "/ˈʃætər/"
+    },
+    "don't": {
+      "lemma": "do not",
+      "pos": "auxiliary",
+      "ko": "~하지 마라",
+      "form": "줄임말",
+      "ipa": "/doʊnt/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 하다",
+      "form": null,
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "(keep A at home) A를 집에 붙잡아 두다",
+      "form": null,
+      "synonyms": [
+        "hold",
+        "detain"
+      ],
+      "ipa": "/kiːp/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "ipa": "/hoʊm/"
+    },
+    "urged": {
+      "lemma": "urge",
+      "pos": "verb",
+      "ko": "재촉했다, 졸랐다",
+      "form": "과거형",
+      "synonyms": [
+        "pressed",
+        "encouraged"
+      ],
+      "ipa": "/ɜːrdʒd/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (I shall: 내가 ~하겠다)",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은, 충분한",
+      "form": null,
+      "synonyms": [
+        "great",
+        "proper"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "care": {
+      "lemma": "care",
+      "pos": "noun",
+      "ko": "(take care of) 돌봄, 보살핌",
+      "form": null,
+      "synonyms": [
+        "attention",
+        "protection"
+      ],
+      "ipa": "/kɛr/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "should": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "(if ~ should) 혹시 ~한다면",
+      "form": "과거형",
+      "ipa": "/ʃʊd/"
+    },
+    "happen": {
+      "lemma": "happen",
+      "pos": "verb",
+      "ko": "(happen to) 우연히 ~하다",
+      "form": null,
+      "synonyms": [
+        "chance"
+      ],
+      "ipa": "/ˈhæpən/"
+    },
+    "meet": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만나다, 마주치다",
+      "form": null,
+      "synonyms": [
+        "encounter",
+        "come across"
+      ],
+      "ipa": "/miːt/"
+    },
+    "anything": {
+      "lemma": "anything",
+      "pos": "pronoun",
+      "ko": "무엇이든, 어떤 것",
+      "form": null,
+      "ipa": "/ˈɛniˌθɪŋ/"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "ko": "단단한, 딱딱한",
+      "form": null,
+      "synonyms": [
+        "solid",
+        "firm"
+      ],
+      "ipa": "/hɑːrd/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~하겠다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "step": {
+      "lemma": "step",
+      "pos": "verb",
+      "ko": "(step between) 사이에 끼어들다; 걸음",
+      "form": null,
+      "synonyms": [
+        "move",
+        "walk"
+      ],
+      "ipa": "/stɛp/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "adverb",
+      "ko": "사이에",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "save": {
+      "lemma": "save",
+      "pos": "verb",
+      "ko": "구하다, 지키다",
+      "form": null,
+      "synonyms": [
+        "protect",
+        "rescue"
+      ],
+      "ipa": "/seɪv/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "(at last) 마침내",
+      "form": null,
+      "synonyms": [
+        "finally"
+      ],
+      "ipa": "/læst/"
+    },
+    "consented": {
+      "lemma": "consent",
+      "pos": "verb",
+      "ko": "승낙했다",
+      "form": "과거형",
+      "synonyms": [
+        "agreed",
+        "accepted"
+      ],
+      "ipa": "/kənˈsɛntɪd/"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "(set out) 길을 나섰다",
+      "form": "과거형",
+      "synonyms": [
+        "started",
+        "departed"
+      ],
+      "ipa": "/sɛt/"
+    },
+    "side": {
+      "lemma": "side",
+      "pos": "noun",
+      "ko": "옆, 쪽",
+      "form": null,
+      "synonyms": [
+        "direction"
+      ],
+      "ipa": "/saɪd/"
+    },
+    "jolting": {
+      "lemma": "jolt",
+      "pos": "verb",
+      "ko": "덜컹거리며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "bumping",
+        "jerking"
+      ],
+      "ipa": "/ˈdʒoʊltɪŋ/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "adverb",
+      "ko": "앞으로 (계속)",
+      "form": null,
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "셋, 세 개",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "stubby": {
+      "lemma": "stubby",
+      "pos": "adjective",
+      "ko": "짧고 뭉툭한",
+      "form": null,
+      "synonyms": [
+        "short",
+        "stumpy"
+      ],
+      "ipa": "/ˈstʌbi/"
+    },
+    "legs": {
+      "lemma": "leg",
+      "pos": "noun",
+      "ko": "다리",
+      "form": "복수형",
+      "ipa": "/lɛɡz/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adverb",
+      "ko": "처음에, 먼저",
+      "form": null,
+      "ipa": "/fɜːrst/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것, 이쪽",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에",
+      "form": null,
+      "ipa": "/ðɛn/"
+    },
+    "bumping": {
+      "lemma": "bump",
+      "pos": "verb",
+      "ko": "부딪치며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "knocking",
+        "banging"
+      ],
+      "ipa": "/ˈbʌmpɪŋ/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "pronoun",
+      "ko": "(each other) 서로",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든, ~마다",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "survive": {
+      "lemma": "survive",
+      "pos": "verb",
+      "ko": "견뎌 내다, 살아남다",
+      "form": null,
+      "synonyms": [
+        "endure",
+        "outlast"
+      ],
+      "ipa": "/sərˈvaɪv/"
+    },
+    "sort": {
+      "lemma": "sort",
+      "pos": "noun",
+      "ko": "종류",
+      "form": null,
+      "synonyms": [
+        "kind",
+        "type"
+      ],
+      "ipa": "/sɔːrt/"
+    },
+    "companionship": {
+      "lemma": "companionship",
+      "pos": "noun",
+      "ko": "동행, 함께 지냄",
+      "form": null,
+      "synonyms": [
+        "company",
+        "friendship"
+      ],
+      "ipa": "/kəmˈpænjənˌʃɪp/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "오래",
+      "form": null,
+      "synonyms": [
+        "for long"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "gone": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "갔다",
+      "form": "과거분사",
+      "synonyms": [
+        "traveled",
+        "walked"
+      ],
+      "ipa": "/ɡɔːn/"
+    },
+    "ten": {
+      "lemma": "ten",
+      "pos": "number",
+      "ko": "열, 10",
+      "form": null,
+      "ipa": "/tɛn/"
+    },
+    "paces": {
+      "lemma": "pace",
+      "pos": "noun",
+      "ko": "걸음",
+      "form": "복수형",
+      "synonyms": [
+        "steps",
+        "strides"
+      ],
+      "ipa": "/ˈpeɪsɪz/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "cracked": {
+      "lemma": "crack",
+      "pos": "verb",
+      "ko": "금이 갔다",
+      "form": "과거형",
+      "synonyms": [
+        "split",
+        "broke"
+      ],
+      "ipa": "/krækt/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "jolt": {
+      "lemma": "jolt",
+      "pos": "noun",
+      "ko": "덜컹거림, 충격",
+      "form": null,
+      "synonyms": [
+        "bump",
+        "jerk"
+      ],
+      "ipa": "/dʒoʊlt/"
+    },
+    "flew": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "(flew into pieces) 산산이 흩어졌다",
+      "form": "과거형",
+      "synonyms": [
+        "burst",
+        "broke"
+      ],
+      "ipa": "/fluː/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (a thousand: 천)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "thousand": {
+      "lemma": "thousand",
+      "pos": "number",
+      "ko": "천, 1000",
+      "form": null,
+      "ipa": "/ˈθaʊzənd/"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "ko": "조각",
+      "form": "복수형",
+      "synonyms": [
+        "bits",
+        "fragments"
+      ],
+      "ipa": "/ˈpiːsəz/"
+    },
+    "equals": {
+      "lemma": "equal",
+      "pos": "noun",
+      "ko": "대등한 사람, 비슷한 사람끼리",
+      "form": "복수형",
+      "synonyms": [
+        "peers",
+        "matches"
+      ],
+      "ipa": "/ˈiːkwəlz/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~이 되다",
+      "form": null,
+      "synonyms": [
+        "become"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "best": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "가장 좋은",
+      "form": "최상급",
+      "synonyms": [
+        "finest"
+      ],
+      "ipa": "/bɛst/"
+    },
+    "friends": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": "복수형",
+      "synonyms": [
+        "companions",
+        "pals"
+      ],
+      "ipa": "/frɛndz/"
+    }
+  }
+}
