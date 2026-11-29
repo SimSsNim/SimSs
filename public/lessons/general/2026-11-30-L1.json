@@ -1,0 +1,1018 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-11-30-L1",
+  "date": "2026-11-30",
+  "level": 1,
+  "title": "Mercury and the Sculptor",
+  "titleKo": "메르쿠리우스와 조각가",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://gutenberg.org/files/11339/11339-h/11339-h.htm",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. gutenberg.org가 점검 중(503)이라 archive.org에 보관된 같은 전자책(PG #11339, 항목 aesopsfablesanew11339gut의 11339.txt)에서 가져왔고, 줄바꿈만 공백으로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_four_librivox/fables_04_13_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_four_librivox/fables_04_13_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-4-fables-76-100",
+    "reader": "Patti McCoy",
+    "durationSec": 79,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 04, 13번 트랙(전체 88번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 122,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "메르쿠리우스는 사람들이 자신을 얼마나 높이 평가하는지 무척 알고 싶었다. 그래서 그는 사람으로 변장하고 한 조각가의 작업실로 걸어 들어갔는데, 그곳에는 완성되어 팔 준비가 된 조각상이 여러 개 있었다. 다른 조각상들 사이에서 유피테르의 조각상을 보고, 그는 그 값을 물었다. \"1크라운입니다.\" 조각가가 말했다. \"그것뿐이오?\" 그는 웃으며 말했다. \"그럼\" (유노의 조각상 하나를 가리키며) \"저건 얼마요?\" \"그건 반 크라운입니다.\" 하는 대답이 돌아왔다. \"그럼 저기 저것은 얼마나 받으실 생각이오?\" 그는 자기 자신의 조각상을 가리키며 말을 이었다. \"저거요?\" 조각가가 말했다. \"아, 다른 두 개를 사시면 그건 공짜로 얹어 드리지요.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Mercury was very anxious to know in what estimation he was held by mankind; so he disguised himself as a man and walked into a Sculptor's studio, where there were a number of statues finished and ready for sale.",
+      "ko": "메르쿠리우스는 사람들이 자신을 얼마나 높이 평가하는지 무척 알고 싶었다. 그래서 그는 사람으로 변장하고 한 조각가의 작업실로 걸어 들어갔는데, 그곳에는 완성되어 팔 준비가 된 조각상이 여러 개 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Seeing a statue of Jupiter among the rest, he inquired the price of it.",
+      "ko": "다른 조각상들 사이에서 유피테르의 조각상을 보고, 그는 그 값을 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "\"A crown,\" said the Sculptor.",
+      "ko": "\"1크라운입니다.\" 조각가가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "\"Is that all?\"",
+      "ko": "\"그것뿐이오?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "said he, laughing; \"and\" (pointing to one of Juno) \"how much is that one?\"",
+      "ko": "그는 웃으며 말했다. \"그럼\" (유노의 조각상 하나를 가리키며) \"저건 얼마요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "\"That,\" was the reply, \"is half a crown.\"",
+      "ko": "\"그건 반 크라운입니다.\" 하는 대답이 돌아왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p1",
+      "en": "\"And how much might you be wanting for that one over there, now?\"",
+      "ko": "\"그럼 저기 저것은 얼마나 받으실 생각이오?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p1",
+      "en": "he continued, pointing to a statue of himself.",
+      "ko": "그는 자기 자신의 조각상을 가리키며 말을 이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p1",
+      "en": "\"That one?\"",
+      "ko": "\"저거요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p1",
+      "en": "said the Sculptor; \"Oh, I'll throw him in for nothing if you'll buy the other two.\"",
+      "ko": "조각가가 말했다. \"아, 다른 두 개를 사시면 그건 공짜로 얹어 드리지요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "anxious",
+      "pos": "adjective",
+      "meaningKo": "~하고 싶어 하는, 몹시 바라는 (anxious to+동사)",
+      "ipa": "/ˈæŋkʃəs/",
+      "synonyms": [
+        "eager",
+        "keen"
+      ],
+      "matchText": "anxious",
+      "sentenceId": "s1",
+      "example": {
+        "en": "She was anxious to meet her new teacher.",
+        "ko": "그녀는 새 선생님을 무척 만나고 싶어 했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "disguise oneself as",
+      "pos": "phrase",
+      "meaningKo": "~으로 변장하다",
+      "ipa": "/dɪsˈɡaɪz wʌnˈsɛlf æz/",
+      "synonyms": [
+        "dress up as",
+        "pose as"
+      ],
+      "matchText": "disguised himself as",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The king disguised himself as a poor farmer.",
+        "ko": "왕은 가난한 농부로 변장했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "inquire",
+      "pos": "verb",
+      "meaningKo": "묻다, 문의하다",
+      "ipa": "/ɪnˈkwaɪər/",
+      "synonyms": [
+        "ask",
+        "question"
+      ],
+      "matchText": "inquired",
+      "sentenceId": "s2",
+      "example": {
+        "en": "He inquired the way to the station.",
+        "ko": "그는 역으로 가는 길을 물었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "price",
+      "pos": "noun",
+      "meaningKo": "값, 가격",
+      "ipa": "/praɪs/",
+      "synonyms": [
+        "cost",
+        "charge"
+      ],
+      "matchText": "price",
+      "sentenceId": "s2",
+      "example": {
+        "en": "What is the price of this bag?",
+        "ko": "이 가방은 값이 얼마예요?"
+      }
+    },
+    {
+      "id": "v5",
+      "term": "throw in",
+      "pos": "phrasal-verb",
+      "meaningKo": "덤으로 얹어 주다",
+      "ipa": "/θroʊ ɪn/",
+      "synonyms": [
+        "add for free",
+        "include"
+      ],
+      "matchText": "throw him in",
+      "sentenceId": "s10",
+      "example": {
+        "en": "If you buy two shirts, I will throw in a hat.",
+        "ko": "셔츠 두 벌을 사시면 모자를 덤으로 드릴게요."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "Seeing a statue of Jupiter",
+          "role": "M",
+          "sub": false,
+          "ko": "유피테르의 조각상을 보고"
+        },
+        {
+          "text": "among the rest,",
+          "role": "M",
+          "sub": false,
+          "ko": "다른 것들 사이에서,"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "inquired",
+          "role": "V",
+          "sub": false,
+          "ko": "물었다"
+        },
+        {
+          "text": "the price of it.",
+          "role": "O",
+          "sub": false,
+          "ko": "그것의 값을."
+        }
+      ],
+      "skeleton": "he(S) + inquired(V) + the price of it(O)",
+      "explanation": "뼈대는 he inquired the price(그는 값을 물었다)이다. 앞의 Seeing ~은 \"~을 보고\"라는 뜻의 분사구문으로, 언제·왜 물었는지를 알려 준다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "the Sculptor;",
+          "role": "S",
+          "sub": false,
+          "ko": "조각가가;"
+        },
+        {
+          "text": "\"Oh,",
+          "role": "M",
+          "sub": false,
+          "ko": "\"아,"
+        },
+        {
+          "text": "I'll throw",
+          "role": "V",
+          "sub": false,
+          "ko": "(나는) 얹어 드리겠다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을"
+        },
+        {
+          "text": "in",
+          "role": "M",
+          "sub": false,
+          "ko": "덤으로"
+        },
+        {
+          "text": "for nothing",
+          "role": "M",
+          "sub": false,
+          "ko": "공짜로"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "만약"
+        },
+        {
+          "text": "you'll buy",
+          "role": "V",
+          "sub": true,
+          "ko": "당신이 산다면"
+        },
+        {
+          "text": "the other two.\"",
+          "role": "O",
+          "sub": true,
+          "ko": "다른 두 개를.\""
+        }
+      ],
+      "skeleton": "I(S) + will throw(V) + him(O) + in",
+      "explanation": "\"said the Sculptor\"는 주어와 동사의 순서가 바뀐 형태(=the Sculptor said)이다. 따옴표 안의 뼈대는 I'll throw him in(그것을 덤으로 주겠다)이고, if 이하는 조건(~하면)을 나타낸다. 여기서 him은 메르쿠리우스의 조각상을 가리킨다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "분사구문: Seeing ~ (~을 보고)",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "Seeing a statue of Jupiter"
+      ],
+      "explanation": "동사에 -ing를 붙인 Seeing으로 문장을 시작하면 \"~을 보고, ~을 보자\"라는 뜻이 된다. When he saw a statue of Jupiter를 짧게 줄인 것이라고 생각하면 쉽다.",
+      "example": {
+        "en": "Seeing the dog, the cat ran away.",
+        "ko": "개를 보자 고양이는 달아났다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "\"said he\": 주어와 동사의 자리 바꿈",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "said he"
+      ],
+      "explanation": "이야기 글에서는 따옴표 말 뒤에 he said 대신 said he, said the Sculptor처럼 동사를 먼저 쓰기도 한다. 뜻은 똑같이 \"그가 말했다\"이다.",
+      "example": {
+        "en": "\"Come in,\" said the teacher.",
+        "ko": "\"들어오렴.\" 선생님이 말했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "if 조건절: if you'll buy ~",
+      "tags": [
+        "접속사"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "if you'll buy the other two"
+      ],
+      "explanation": "if는 \"만약 ~하면\"이라는 뜻이다. 보통 if 뒤에는 현재형(if you buy)을 쓰지만, 여기서는 \"사 주시겠다면\"처럼 상대의 뜻을 묻는 느낌으로 will('ll)을 썼다.",
+      "example": {
+        "en": "If you help me, I will finish early.",
+        "ko": "네가 도와주면 나는 일찍 끝낼 거야."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "mercury": {
+      "lemma": "Mercury",
+      "pos": "proper-noun",
+      "ko": "메르쿠리우스 (로마 신화의 전령의 신, 그리스의 헤르메스)",
+      "form": null,
+      "ipa": "/ˈmɜːrkjəri/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, (수동태) ~되었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우, 무척",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "anxious": {
+      "lemma": "anxious",
+      "pos": "adjective",
+      "ko": "몹시 ~하고 싶어 하는",
+      "form": null,
+      "synonyms": [
+        "eager",
+        "keen"
+      ],
+      "ipa": "/ˈæŋkʃəs/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to+동사원형) ~하는 것, ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "learn",
+        "find out"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~ 속에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "determiner",
+      "ko": "어떤, 얼마만큼의",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "estimation": {
+      "lemma": "estimation",
+      "pos": "noun",
+      "ko": "평가, 존경",
+      "form": null,
+      "synonyms": [
+        "regard",
+        "opinion",
+        "esteem"
+      ],
+      "ipa": "/ˌɛstəˈmeɪʃən/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (메르쿠리우스)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "ko": "(어떻게) 여기다, 평가하다",
+      "form": "과거분사",
+      "synonyms": [
+        "regarded",
+        "considered"
+      ],
+      "ipa": "/hɛld/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "mankind": {
+      "lemma": "mankind",
+      "pos": "noun",
+      "ko": "인류, 사람들",
+      "form": null,
+      "synonyms": [
+        "humanity",
+        "people"
+      ],
+      "ipa": "/ˈmænˈkaɪnd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "disguised": {
+      "lemma": "disguise",
+      "pos": "verb",
+      "ko": "변장시켰다",
+      "form": "과거형",
+      "synonyms": [
+        "dressed up",
+        "masked"
+      ],
+      "ipa": "/dɪsˈɡaɪzd/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "preposition",
+      "ko": "~으로, ~처럼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람, 남자",
+      "form": null,
+      "synonyms": [
+        "person",
+        "human"
+      ],
+      "ipa": "/mæn/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "walked": {
+      "lemma": "walk",
+      "pos": "verb",
+      "ko": "걸어갔다",
+      "form": "과거형",
+      "synonyms": [
+        "went",
+        "stepped"
+      ],
+      "ipa": "/wɔːkt/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "sculptor's": {
+      "lemma": "sculptor",
+      "pos": "noun",
+      "ko": "조각가의",
+      "form": "소유격",
+      "ipa": "/ˈskʌlptərz/"
+    },
+    "studio": {
+      "lemma": "studio",
+      "pos": "noun",
+      "ko": "작업실, 작업장",
+      "form": null,
+      "synonyms": [
+        "workshop",
+        "workroom"
+      ],
+      "ipa": "/ˈstuːdiˌoʊ/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "(관계부사) 그곳에서는",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there were) ~이 있었다; 저기",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "ko": "(a number of) 여러 개, 수",
+      "form": null,
+      "synonyms": [
+        "lot",
+        "quantity"
+      ],
+      "ipa": "/ˈnʌmbər/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "statues": {
+      "lemma": "statue",
+      "pos": "noun",
+      "ko": "조각상, 동상",
+      "form": "복수형",
+      "synonyms": [
+        "figure",
+        "sculpture"
+      ],
+      "ipa": "/ˈstæˌtʃuːz/"
+    },
+    "finished": {
+      "lemma": "finish",
+      "pos": "verb",
+      "ko": "완성된",
+      "form": "과거분사",
+      "synonyms": [
+        "completed",
+        "done"
+      ],
+      "ipa": "/ˈfɪnɪʃt/"
+    },
+    "ready": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "ko": "준비가 된",
+      "form": null,
+      "synonyms": [
+        "prepared",
+        "set"
+      ],
+      "ipa": "/ˈrɛdi/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해; (for nothing) 공짜로",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "sale": {
+      "lemma": "sale",
+      "pos": "noun",
+      "ko": "판매",
+      "form": null,
+      "synonyms": [
+        "selling"
+      ],
+      "ipa": "/seɪl/"
+    },
+    "seeing": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보고, 보자",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "spotting",
+        "noticing"
+      ],
+      "ipa": "/ˈsiːɪŋ/"
+    },
+    "statue": {
+      "lemma": "statue",
+      "pos": "noun",
+      "ko": "조각상",
+      "form": null,
+      "synonyms": [
+        "figure",
+        "sculpture"
+      ],
+      "ipa": "/ˈstæˌtʃuː/"
+    },
+    "jupiter": {
+      "lemma": "Jupiter",
+      "pos": "proper-noun",
+      "ko": "유피테르 (로마 신화의 최고신, 그리스의 제우스)",
+      "form": null,
+      "ipa": "/ˈdʒuːpətər/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "~ 사이에서",
+      "form": null,
+      "ipa": "/əˈmʌŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "ko": "(the rest) 나머지",
+      "form": null,
+      "synonyms": [
+        "remainder",
+        "others"
+      ],
+      "ipa": "/rɛst/"
+    },
+    "inquired": {
+      "lemma": "inquire",
+      "pos": "verb",
+      "ko": "물었다",
+      "form": "과거형",
+      "synonyms": [
+        "asked",
+        "questioned"
+      ],
+      "ipa": "/ˌɪnˈkwaɪərd/"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "ko": "값, 가격",
+      "form": null,
+      "synonyms": [
+        "cost",
+        "charge"
+      ],
+      "ipa": "/praɪs/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "crown": {
+      "lemma": "crown",
+      "pos": "noun",
+      "ko": "크라운 (옛 영국 은화, 5실링)",
+      "form": null,
+      "synonyms": [
+        "coin"
+      ],
+      "ipa": "/kraʊn/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "replied",
+        "answered"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "sculptor": {
+      "lemma": "sculptor",
+      "pos": "noun",
+      "ko": "조각가",
+      "form": null,
+      "synonyms": [
+        "carver",
+        "artist"
+      ],
+      "ipa": "/ˈskʌlptər/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것, 저것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "전부, (Is that all?) 그것뿐인가?",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "laughing": {
+      "lemma": "laugh",
+      "pos": "verb",
+      "ko": "웃으며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "chuckling",
+        "smiling"
+      ],
+      "ipa": "/ˈlæfɪŋ/"
+    },
+    "pointing": {
+      "lemma": "point",
+      "pos": "verb",
+      "ko": "가리키며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "indicating",
+        "gesturing"
+      ],
+      "ipa": "/ˈpɔɪntɪŋ/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나, 것",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "juno": {
+      "lemma": "Juno",
+      "pos": "proper-noun",
+      "ko": "유노 (로마 신화의 여신, 유피테르의 아내, 그리스의 헤라)",
+      "form": null,
+      "ipa": "/ˈdʒuːnoʊ/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "얼마나",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "많이 (how much: 얼마)",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "reply": {
+      "lemma": "reply",
+      "pos": "noun",
+      "ko": "대답",
+      "form": null,
+      "synonyms": [
+        "answer",
+        "response"
+      ],
+      "ipa": "/rɪˈplaɪ/"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "determiner",
+      "ko": "절반의, 반",
+      "form": null,
+      "ipa": "/hæf/"
+    },
+    "might": {
+      "lemma": "might",
+      "pos": "auxiliary",
+      "ko": "~할지도 모른다 (공손한 물음)",
+      "form": null,
+      "ipa": "/maɪt/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 너",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다 (be wanting: 원하고 있다)",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "wanting": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하는, 받고 싶은",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "asking",
+        "expecting"
+      ],
+      "ipa": "/ˈwɑːntɪŋ/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "adverb",
+      "ko": "(over there) 저쪽에",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "자, 그런데 (말을 이을 때)",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "continued": {
+      "lemma": "continue",
+      "pos": "verb",
+      "ko": "말을 이었다, 계속했다",
+      "form": "과거형",
+      "synonyms": [
+        "went on",
+        "carried on"
+      ],
+      "ipa": "/kənˈtɪnjud/"
+    },
+    "oh": {
+      "lemma": "oh",
+      "pos": "interjection",
+      "ko": "아, 오",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "i'll": {
+      "lemma": "I will",
+      "pos": "pronoun",
+      "ko": "나는 ~하겠다",
+      "form": "줄임말",
+      "ipa": "/aɪl/"
+    },
+    "throw": {
+      "lemma": "throw",
+      "pos": "verb",
+      "ko": "(throw in) 덤으로 주다; 던지다",
+      "form": null,
+      "synonyms": [
+        "add",
+        "toss"
+      ],
+      "ipa": "/θroʊ/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그것 (메르쿠리우스의 조각상을 가리킴)",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "(for nothing) 공짜로; 아무것도 없음",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~하면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "you'll": {
+      "lemma": "you will",
+      "pos": "pronoun",
+      "ko": "당신이 ~할 것이다",
+      "form": "줄임말",
+      "ipa": "/juːl/"
+    },
+    "buy": {
+      "lemma": "buy",
+      "pos": "verb",
+      "ko": "사다",
+      "form": null,
+      "synonyms": [
+        "purchase",
+        "get"
+      ],
+      "ipa": "/baɪ/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른 (the other two: 나머지 두 개)",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두 개",
+      "form": null,
+      "ipa": "/tuː/"
+    }
+  }
+}
