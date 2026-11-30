@@ -1,0 +1,1104 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-01-L1-2",
+  "date": "2026-12-01",
+  "level": 1,
+  "title": "The Boasting Traveller",
+  "titleKo": "허풍쟁이 여행자",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "boasting",
+    "actions"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://gutenberg.org/files/11339/11339-h/11339-h.htm",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. gutenberg.org가 점검 중(503)이라 archive.org에 보관된 같은 전자책(PG #11339, 항목 aesopsfablesanew11339gut의 11339.txt)에서 가져와 원문과 글자 단위로 대조했고, 줄바꿈만 공백으로 이음. 끝의 교훈 한 줄(Deeds, not words.)까지 포함"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_two_librivox/fables_02_24_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_two_librivox/fables_02_24_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-2-fables-26-50",
+    "reader": "Patrick McNeal",
+    "durationSec": 56,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 02, 24번 트랙(전체 49번 우화). 앞부분에 LibriVox 안내 멘트가 있음. 끝에 교훈 한 줄이 낭독됨"
+  },
+  "wordCount": 108,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "한 남자가 어느 날 외국으로 여행을 떠났는데, 집에 돌아왔을 때 그는 외국에서 자기가 했던 일들에 대해 들려줄 놀라운 이야기가 많았다. 무엇보다도 그는 로도스섬에서 열린 멀리뛰기 시합에 나가 아무도 이길 수 없는 엄청난 점프를 했다고 말했다. \"로도스에 가서 물어보기만 해 봐.\" 그가 말했다. \"모두가 그게 사실이라고 말해 줄 거야.\" 하지만 듣고 있던 사람들 중 한 명이 말했다. \"네가 그렇게 잘 뛸 수 있다면, 그걸 증명하러 로도스까지 갈 필요는 없어. 잠깐 여기가 로도스라고 상상해 보자. 자, 이제 뛰어 봐!\""
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "말이 아니라 행동으로 보여라."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Man once went abroad on his travels, and when he came home he had wonderful tales to tell of the things he had done in foreign countries.",
+      "ko": "한 남자가 어느 날 외국으로 여행을 떠났는데, 집에 돌아왔을 때 그는 외국에서 자기가 했던 일들에 대해 들려줄 놀라운 이야기가 많았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Among other things, he said he had taken part in a jumping-match at Rhodes, and had done a wonderful jump which no one could beat.",
+      "ko": "무엇보다도 그는 로도스섬에서 열린 멀리뛰기 시합에 나가 아무도 이길 수 없는 엄청난 점프를 했다고 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "\"Just go to Rhodes and ask them,\" he said; \"every one will tell you it's true.\"",
+      "ko": "\"로도스에 가서 물어보기만 해 봐.\" 그가 말했다. \"모두가 그게 사실이라고 말해 줄 거야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "But one of those who were listening said, \"If you can jump as well as all that, we needn't go to Rhodes to prove it.",
+      "ko": "하지만 듣고 있던 사람들 중 한 명이 말했다. \"네가 그렇게 잘 뛸 수 있다면, 그걸 증명하러 로도스까지 갈 필요는 없어.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "Let's just imagine this is Rhodes for a minute: and now--jump!\"",
+      "ko": "잠깐 여기가 로도스라고 상상해 보자. 자, 이제 뛰어 봐!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Deeds, not words.",
+      "ko": "말이 아니라 행동으로 보여라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "abroad",
+      "pos": "adverb",
+      "meaningKo": "외국으로, 해외에",
+      "ipa": "/əˈbrɔd/",
+      "synonyms": [
+        "overseas",
+        "to another country"
+      ],
+      "matchText": "abroad",
+      "sentenceId": "s1",
+      "example": {
+        "en": "My uncle went abroad to study.",
+        "ko": "삼촌은 공부하러 외국에 갔다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "foreign",
+      "pos": "adjective",
+      "meaningKo": "외국의",
+      "ipa": "/ˈfɔrən/",
+      "synonyms": [
+        "overseas",
+        "international"
+      ],
+      "matchText": "foreign",
+      "sentenceId": "s1",
+      "example": {
+        "en": "She can speak three foreign languages.",
+        "ko": "그녀는 외국어를 세 개 할 수 있다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "take part in",
+      "pos": "phrase",
+      "meaningKo": "~에 참가하다",
+      "ipa": "/teɪk pɑrt ɪn/",
+      "synonyms": [
+        "join",
+        "participate in"
+      ],
+      "matchText": "taken part in",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Many students took part in the race.",
+        "ko": "많은 학생이 그 경주에 참가했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "prove",
+      "pos": "verb",
+      "meaningKo": "증명하다",
+      "ipa": "/pruv/",
+      "synonyms": [
+        "show",
+        "demonstrate"
+      ],
+      "matchText": "prove",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Can you prove that you were at home?",
+        "ko": "네가 집에 있었다는 걸 증명할 수 있니?"
+      }
+    },
+    {
+      "id": "v5",
+      "term": "imagine",
+      "pos": "verb",
+      "meaningKo": "상상하다",
+      "ipa": "/ɪˈmædʒɪn/",
+      "synonyms": [
+        "picture",
+        "suppose"
+      ],
+      "matchText": "imagine",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Imagine you are a bird in the sky.",
+        "ko": "네가 하늘을 나는 새라고 상상해 봐."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Man",
+          "role": "S",
+          "sub": false,
+          "ko": "한 남자가"
+        },
+        {
+          "text": "once",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 날"
+        },
+        {
+          "text": "went",
+          "role": "V",
+          "sub": false,
+          "ko": "갔다"
+        },
+        {
+          "text": "abroad",
+          "role": "M",
+          "sub": false,
+          "ko": "외국으로"
+        },
+        {
+          "text": "on his travels,",
+          "role": "M",
+          "sub": false,
+          "ko": "여행을 떠나,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "came",
+          "role": "V",
+          "sub": true,
+          "ko": "왔다"
+        },
+        {
+          "text": "home",
+          "role": "M",
+          "sub": true,
+          "ko": "집에"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "가지고 있었다"
+        },
+        {
+          "text": "wonderful tales",
+          "role": "O",
+          "sub": false,
+          "ko": "놀라운 이야기들을"
+        },
+        {
+          "text": "to tell",
+          "role": "M",
+          "sub": false,
+          "ko": "들려줄"
+        },
+        {
+          "text": "of the things",
+          "role": "M",
+          "sub": false,
+          "ko": "일들에 대해"
+        },
+        {
+          "text": "he had done",
+          "role": "M",
+          "sub": true,
+          "ko": "그가 했던"
+        },
+        {
+          "text": "in foreign countries.",
+          "role": "M",
+          "sub": true,
+          "ko": "외국에서."
+        }
+      ],
+      "skeleton": "A Man(S) + went(V) ~, and he(S) + had(V) + wonderful tales(O)",
+      "explanation": "and를 사이에 두고 두 문장이 이어진다. 뒤 문장 앞에는 when이 이끄는 부사절(집에 돌아왔을 때)이 있다. to tell은 tales를 꾸며 '들려줄 이야기', he had done은 앞의 the things를 꾸며 '그가 했던 일들'이 된다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "one of those",
+          "role": "S",
+          "sub": false,
+          "ko": "그들 중 한 명이"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하던"
+        },
+        {
+          "text": "were listening",
+          "role": "V",
+          "sub": true,
+          "ko": "듣고 있던"
+        },
+        {
+          "text": "said,",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다,"
+        },
+        {
+          "text": "\"If",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "\"만약"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "네가"
+        },
+        {
+          "text": "can jump",
+          "role": "V",
+          "sub": true,
+          "ko": "뛸 수 있다면"
+        },
+        {
+          "text": "as well as all that,",
+          "role": "M",
+          "sub": true,
+          "ko": "그렇게 잘,"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "needn't go",
+          "role": "V",
+          "sub": false,
+          "ko": "갈 필요가 없다"
+        },
+        {
+          "text": "to Rhodes",
+          "role": "M",
+          "sub": false,
+          "ko": "로도스로"
+        },
+        {
+          "text": "to prove it.",
+          "role": "M",
+          "sub": false,
+          "ko": "그것을 증명하기 위해."
+        }
+      ],
+      "skeleton": "one(S) + said(V) + \"we(S) + needn't go(V) ~\"",
+      "explanation": "주어는 one of those(그들 중 한 명)이고 who were listening이 those를 꾸민다. 따옴표 안에서는 If절(만약 ~라면)이 먼저 나오고 we needn't go가 뼈대다. to prove it은 '증명하기 위해'라는 목적을 나타낸다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거완료 had + 과거분사: 더 먼저 일어난 일",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "had done"
+      ],
+      "explanation": "집에 돌아온 것(came)보다 외국에서 한 일이 더 먼저 일어났으므로 had done(과거완료)을 썼다. 과거의 어느 때보다 더 앞선 일을 말할 때 had + 과거분사를 쓴다.",
+      "example": {
+        "en": "When I arrived, the movie had started.",
+        "ko": "내가 도착했을 때 영화는 이미 시작했었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "needn't: ~할 필요가 없다",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "needn't go"
+      ],
+      "explanation": "needn't는 need not의 줄임말로 '~할 필요가 없다'는 뜻이며 뒤에 동사원형이 온다. 요즘은 don't need to를 더 많이 쓴다.",
+      "example": {
+        "en": "You needn't bring anything to the party.",
+        "ko": "파티에 아무것도 가져올 필요 없어."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "Let's + 동사원형: ~하자",
+      "tags": [
+        "조동사",
+        "어순"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "Let's just imagine"
+      ],
+      "explanation": "Let's는 Let us의 줄임말로, 함께 무언가를 하자고 제안할 때 쓴다. 뒤에는 동사원형(imagine)이 온다.",
+      "example": {
+        "en": "Let's go to the park after lunch.",
+        "ko": "점심 먹고 공원에 가자."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "synonyms": [
+        "person",
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "어느 날, 한때",
+      "form": null,
+      "synonyms": [
+        "one day"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "갔다",
+      "form": "과거형",
+      "synonyms": [
+        "traveled",
+        "left"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "abroad": {
+      "lemma": "abroad",
+      "pos": "adverb",
+      "ko": "외국으로",
+      "form": null,
+      "synonyms": [
+        "overseas"
+      ],
+      "ipa": "/əˈbrɔːd/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "(on one's travels) ~을 하러",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "travels": {
+      "lemma": "travel",
+      "pos": "noun",
+      "ko": "여행",
+      "form": "복수형",
+      "synonyms": [
+        "journeys",
+        "trips"
+      ],
+      "ipa": "/ˈtrævəlz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~했을 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "returned",
+        "arrived"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "ko": "집으로",
+      "form": null,
+      "synonyms": [
+        "back"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다; (had + 과거분사) ~했었다",
+      "form": "과거형",
+      "synonyms": [
+        "possessed",
+        "owned"
+      ],
+      "ipa": "/hæd/"
+    },
+    "wonderful": {
+      "lemma": "wonderful",
+      "pos": "adjective",
+      "ko": "놀라운, 굉장한",
+      "form": null,
+      "synonyms": [
+        "amazing",
+        "marvelous"
+      ],
+      "ipa": "/ˈwʌndərfəl/"
+    },
+    "tales": {
+      "lemma": "tale",
+      "pos": "noun",
+      "ko": "이야기",
+      "form": "복수형",
+      "synonyms": [
+        "stories",
+        "accounts"
+      ],
+      "ipa": "/teɪlz/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to + 동사) ~할; ~로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다, 들려주다",
+      "form": null,
+      "synonyms": [
+        "say",
+        "relate"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~에 대해; ~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "일, 것",
+      "form": "복수형",
+      "synonyms": [
+        "deeds",
+        "matters"
+      ],
+      "ipa": "/θɪŋz/"
+    },
+    "done": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "한",
+      "form": "과거분사",
+      "synonyms": [
+        "performed",
+        "achieved"
+      ],
+      "ipa": "/dʌn/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "foreign": {
+      "lemma": "foreign",
+      "pos": "adjective",
+      "ko": "외국의",
+      "form": null,
+      "synonyms": [
+        "overseas",
+        "international"
+      ],
+      "ipa": "/ˈfɔːrən/"
+    },
+    "countries": {
+      "lemma": "country",
+      "pos": "noun",
+      "ko": "나라",
+      "form": "복수형",
+      "synonyms": [
+        "nations",
+        "lands"
+      ],
+      "ipa": "/ˈkʌntriz/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "(among other things) 무엇보다, 그 밖에도",
+      "form": null,
+      "ipa": "/əˈmʌŋ/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "different",
+        "additional"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "stated"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take part in) 참가한",
+      "form": "과거분사",
+      "synonyms": [
+        "joined"
+      ],
+      "ipa": "/ˈteɪkən/"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "ko": "(take part in) 참가, 역할",
+      "form": null,
+      "synonyms": [
+        "role",
+        "share"
+      ],
+      "ipa": "/pɑːrt/"
+    },
+    "jumping-match": {
+      "lemma": "jumping-match",
+      "pos": "noun",
+      "ko": "멀리뛰기(점프) 시합",
+      "form": null,
+      "synonyms": [
+        "jumping contest"
+      ],
+      "ipa": "/ˈdʒʌmpɪŋ-mætʃ/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "rhodes": {
+      "lemma": "Rhodes",
+      "pos": "proper-noun",
+      "ko": "로도스 (그리스의 섬)",
+      "form": null,
+      "ipa": "/roʊdz/"
+    },
+    "jump": {
+      "lemma": "jump",
+      "pos": "noun",
+      "ko": "점프, 뛰기 / 뛰다",
+      "form": null,
+      "synonyms": [
+        "leap",
+        "spring"
+      ],
+      "ipa": "/dʒʌmp/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "아무 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "사람, 하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "beat": {
+      "lemma": "beat",
+      "pos": "verb",
+      "ko": "이기다, 능가하다",
+      "form": null,
+      "synonyms": [
+        "defeat",
+        "outdo"
+      ],
+      "ipa": "/biːt/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "그냥, 그저",
+      "form": null,
+      "synonyms": [
+        "simply",
+        "only"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "synonyms": [
+        "travel",
+        "head"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "ask": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "묻다",
+      "form": null,
+      "synonyms": [
+        "inquire",
+        "question"
+      ],
+      "ipa": "/æsk/"
+    },
+    "them": {
+      "lemma": "them",
+      "pos": "pronoun",
+      "ko": "그들에게",
+      "form": null,
+      "ipa": "/ðɛm/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든 (every one 모든 사람)",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너에게",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "it's": {
+      "lemma": "it is",
+      "pos": "verb",
+      "ko": "그것은 ~이다",
+      "form": "줄임말",
+      "synonyms": [
+        "that's"
+      ],
+      "ipa": "/ɪts/"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "ko": "사실인",
+      "form": null,
+      "synonyms": [
+        "real",
+        "correct"
+      ],
+      "ipa": "/truː/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "those": {
+      "lemma": "those",
+      "pos": "pronoun",
+      "ko": "사람들, 그들",
+      "form": null,
+      "ipa": "/ðoʊz/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(were + -ing) ~하고 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "listening": {
+      "lemma": "listen",
+      "pos": "verb",
+      "ko": "듣고 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "hearing",
+        "paying attention"
+      ],
+      "ipa": "/ˈlɪsənɪŋ/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "(as well as) ~만큼",
+      "form": null,
+      "synonyms": [
+        "so"
+      ],
+      "ipa": "/æz/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "잘",
+      "form": null,
+      "synonyms": [
+        "skillfully",
+        "ably"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "(all that) 그렇게까지",
+      "form": null,
+      "synonyms": [
+        "so"
+      ],
+      "ipa": "/ɔːl/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것, 그만큼",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "needn't": {
+      "lemma": "need not",
+      "pos": "auxiliary",
+      "ko": "~할 필요가 없다",
+      "form": "줄임말",
+      "ipa": "/ˈniːdənt/"
+    },
+    "prove": {
+      "lemma": "prove",
+      "pos": "verb",
+      "ko": "증명하다",
+      "form": null,
+      "synonyms": [
+        "show",
+        "demonstrate"
+      ],
+      "ipa": "/pruːv/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "let's": {
+      "lemma": "let us",
+      "pos": "verb",
+      "ko": "~하자",
+      "form": "줄임말",
+      "synonyms": [
+        "we should"
+      ],
+      "ipa": "/lɛts/"
+    },
+    "imagine": {
+      "lemma": "imagine",
+      "pos": "verb",
+      "ko": "상상하다",
+      "form": null,
+      "synonyms": [
+        "picture",
+        "suppose"
+      ],
+      "ipa": "/ˌɪˈmædʒən/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이곳, 이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "equals"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 동안",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "minute": {
+      "lemma": "minute",
+      "pos": "noun",
+      "ko": "잠깐, 1분",
+      "form": null,
+      "synonyms": [
+        "moment",
+        "second"
+      ],
+      "ipa": "/ˈmɪnət/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 자",
+      "form": null,
+      "synonyms": [
+        "right away"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "deeds": {
+      "lemma": "deed",
+      "pos": "noun",
+      "ko": "행동, 행위",
+      "form": "복수형",
+      "synonyms": [
+        "actions",
+        "acts"
+      ],
+      "ipa": "/diːdz/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~이 아니라",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "ko": "말",
+      "form": "복수형",
+      "synonyms": [
+        "talk",
+        "speech"
+      ],
+      "ipa": "/wɜːrdz/"
+    }
+  }
+}
