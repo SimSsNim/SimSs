@@ -1,0 +1,1250 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-01-L1-3",
+  "date": "2026-12-01",
+  "level": 1,
+  "title": "The Lion, the Fox, and the Ass",
+  "titleKo": "사자와 여우와 당나귀",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "wisdom",
+    "learning"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://gutenberg.org/files/11339/11339-h/11339-h.htm",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. gutenberg.org가 점검 중(503)이라 archive.org에 보관된 같은 전자책(PG #11339, 항목 aesopsfablesanew11339gut의 11339.txt)에서 가져와 원문과 글자 단위로 대조했고, 줄바꿈만 공백으로 이음. 끝의 교훈 한 줄까지 포함"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_ten_librivox/fables_10_21_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_ten_librivox/fables_10_21_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-10-fables-226-250",
+    "reader": "Nikolle Doolin",
+    "durationSec": 97,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 10, 21번 트랙(전체 246번 우화). 앞부분에 LibriVox 안내 멘트가 있음. 끝에 교훈 한 줄이 낭독됨"
+  },
+  "wordCount": 134,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "사자와 여우와 당나귀가 함께 사냥을 나갔다. 그들은 곧 많은 사냥감을 잡았고, 사자는 당나귀에게 그것을 셋이서 나누라고 했다. 당나귀는 그것을 모두 똑같이 세 몫으로 나누고는 다른 둘에게 먼저 고르라고 공손하게 청했다. 그러자 사자는 불같이 화를 내며 당나귀에게 달려들어 갈기갈기 찢어 버렸다. 그러고 나서 사자는 여우를 노려보며 새로 나누라고 명령했다. 여우는 거의 전부를 커다란 한 무더기로 모아 사자의 몫으로 두고, 자기 몫으로는 아주 작은 한 조각만 남겼다. \"내 친구여,\" 사자가 말했다. \"어떻게 그렇게 요령을 잘 터득했나?\" 여우가 대답했다. \"저요? 아, 당나귀한테 한 수 배웠지요.\""
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "남의 불행을 보고 배우는 사람은 행복하다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Lion, a Fox, and an Ass went out hunting together.",
+      "ko": "사자와 여우와 당나귀가 함께 사냥을 나갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "They had soon taken a large booty, which the Lion requested the Ass to divide between them.",
+      "ko": "그들은 곧 많은 사냥감을 잡았고, 사자는 당나귀에게 그것을 셋이서 나누라고 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The Ass divided it all into three equal parts, and modestly begged the others to take their choice; at which the Lion, bursting with fury, sprang upon the Ass and tore him to pieces.",
+      "ko": "당나귀는 그것을 모두 똑같이 세 몫으로 나누고는 다른 둘에게 먼저 고르라고 공손하게 청했다. 그러자 사자는 불같이 화를 내며 당나귀에게 달려들어 갈기갈기 찢어 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Then, glaring at the Fox, he bade him make a fresh division.",
+      "ko": "그러고 나서 사자는 여우를 노려보며 새로 나누라고 명령했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "The Fox gathered almost the whole in one great heap for the Lion's share, leaving only the smallest possible morsel for himself.",
+      "ko": "여우는 거의 전부를 커다란 한 무더기로 모아 사자의 몫으로 두고, 자기 몫으로는 아주 작은 한 조각만 남겼다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "\"My dear friend,\" said the Lion, \"how did you get the knack of it so well?\"",
+      "ko": "\"내 친구여,\" 사자가 말했다. \"어떻게 그렇게 요령을 잘 터득했나?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p1",
+      "en": "The Fox replied, \"Me?",
+      "ko": "여우가 대답했다. \"저요?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p1",
+      "en": "Oh, I took a lesson from the Ass.\"",
+      "ko": "아, 당나귀한테 한 수 배웠지요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "Happy is he who learns from the misfortunes of others.",
+      "ko": "남의 불행을 보고 배우는 사람은 행복하다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "divide",
+      "pos": "verb",
+      "meaningKo": "나누다",
+      "ipa": "/dɪˈvaɪd/",
+      "synonyms": [
+        "split",
+        "share out"
+      ],
+      "matchText": "divide",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Let's divide the pizza into eight pieces.",
+        "ko": "피자를 여덟 조각으로 나누자."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "equal",
+      "pos": "adjective",
+      "meaningKo": "똑같은, 동등한",
+      "ipa": "/ˈikwəl/",
+      "synonyms": [
+        "same",
+        "even"
+      ],
+      "matchText": "equal",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Cut the cake into four equal pieces.",
+        "ko": "케이크를 똑같은 네 조각으로 잘라라."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "tear to pieces",
+      "pos": "phrase",
+      "meaningKo": "갈기갈기 찢다",
+      "ipa": "/tɛr tə ˈpisɪz/",
+      "synonyms": [
+        "rip apart",
+        "shred"
+      ],
+      "matchText": "tore him to pieces",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The dog tore the newspaper to pieces.",
+        "ko": "개가 신문을 갈기갈기 찢어 놓았다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "share",
+      "pos": "noun",
+      "meaningKo": "몫",
+      "ipa": "/ʃɛr/",
+      "synonyms": [
+        "portion",
+        "part"
+      ],
+      "matchText": "share",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Everyone got a fair share of the money.",
+        "ko": "모두가 그 돈에서 공평한 몫을 받았다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "misfortune",
+      "pos": "noun",
+      "meaningKo": "불행, 불운",
+      "ipa": "/mɪsˈfɔrtʃən/",
+      "synonyms": [
+        "bad luck",
+        "trouble"
+      ],
+      "matchText": "misfortunes",
+      "sentenceId": "s9",
+      "example": {
+        "en": "We should help people in misfortune.",
+        "ko": "우리는 불행에 처한 사람들을 도와야 한다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "They",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "had soon taken",
+          "role": "V",
+          "sub": false,
+          "ko": "곧 잡았다"
+        },
+        {
+          "text": "a large booty,",
+          "role": "O",
+          "sub": false,
+          "ko": "많은 사냥감을,"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고 그것을"
+        },
+        {
+          "text": "the Lion",
+          "role": "S",
+          "sub": true,
+          "ko": "사자는"
+        },
+        {
+          "text": "requested",
+          "role": "V",
+          "sub": true,
+          "ko": "요청했다"
+        },
+        {
+          "text": "the Ass",
+          "role": "O",
+          "sub": true,
+          "ko": "당나귀에게"
+        },
+        {
+          "text": "to divide between them.",
+          "role": "OC",
+          "sub": true,
+          "ko": "그들 사이에서 나누라고."
+        }
+      ],
+      "skeleton": "They(S) + had taken(V) + a large booty(O)",
+      "explanation": "뼈대는 '그들은 많은 사냥감을 잡았다'. 쉼표 뒤의 which는 a large booty를 받아 '그리고 그것을'로 읽는다. request + 사람 + to 동사 = '~에게 …하라고 요청하다'."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "The Fox",
+          "role": "S",
+          "sub": false,
+          "ko": "여우는"
+        },
+        {
+          "text": "gathered",
+          "role": "V",
+          "sub": false,
+          "ko": "모았다"
+        },
+        {
+          "text": "almost the whole",
+          "role": "O",
+          "sub": false,
+          "ko": "거의 전부를"
+        },
+        {
+          "text": "in one great heap",
+          "role": "M",
+          "sub": false,
+          "ko": "커다란 한 무더기로"
+        },
+        {
+          "text": "for the Lion's share,",
+          "role": "M",
+          "sub": false,
+          "ko": "사자의 몫으로,"
+        },
+        {
+          "text": "leaving",
+          "role": "M",
+          "sub": false,
+          "ko": "남기면서"
+        },
+        {
+          "text": "only the smallest possible morsel",
+          "role": "M",
+          "sub": false,
+          "ko": "가능한 한 가장 작은 조각만"
+        },
+        {
+          "text": "for himself.",
+          "role": "M",
+          "sub": false,
+          "ko": "자기 몫으로."
+        }
+      ],
+      "skeleton": "The Fox(S) + gathered(V) + almost the whole(O)",
+      "explanation": "뼈대는 '여우는 거의 전부를 모았다'. leaving 이하는 '그리고 ~을 남겼다'는 뜻으로 동시에 일어난 일을 덧붙이는 분사구문이다. the smallest possible은 '될 수 있는 한 가장 작은'."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "최상급: the + -est",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "the smallest possible morsel"
+      ],
+      "explanation": "small의 최상급 smallest 앞에 the를 붙여 '가장 작은'이 된다. possible을 덧붙이면 '가능한 한 가장 작은'으로 뜻이 더 강해진다.",
+      "example": {
+        "en": "This is the biggest tree in the park.",
+        "ko": "이것은 공원에서 가장 큰 나무다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "bid(bade) + 목적어 + 동사원형: ~에게 …하라고 명하다",
+      "tags": [
+        "어휘",
+        "어순"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "bade him make"
+      ],
+      "explanation": "bade는 bid(명령하다)의 옛 과거형이다. bid + 사람 + 동사원형은 '~에게 …하라고 명령하다'라는 뜻으로, 요즘 말로는 told him to make에 해당한다.",
+      "example": {
+        "en": "The teacher told us to sit down.",
+        "ko": "선생님은 우리에게 앉으라고 했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "관계대명사 who: ~하는 사람",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "he who learns"
+      ],
+      "explanation": "he who learns ~는 '~을 배우는 사람'이라는 뜻의 옛 표현이다. who 이하가 앞의 he를 꾸민다. 문장 순서도 Happy is he로, 보어(Happy)가 앞으로 나와 강조되었다.",
+      "example": {
+        "en": "He who laughs last laughs best.",
+        "ko": "마지막에 웃는 사람이 가장 잘 웃는다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "lion": {
+      "lemma": "lion",
+      "pos": "noun",
+      "ko": "사자",
+      "form": null,
+      "synonyms": [
+        "big cat"
+      ],
+      "ipa": "/ˈlaɪən/"
+    },
+    "fox": {
+      "lemma": "fox",
+      "pos": "noun",
+      "ko": "여우",
+      "form": null,
+      "synonyms": [
+        "vixen"
+      ],
+      "ipa": "/fɑːks/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (모음 앞 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "ass": {
+      "lemma": "ass",
+      "pos": "noun",
+      "ko": "당나귀",
+      "form": null,
+      "synonyms": [
+        "donkey"
+      ],
+      "ipa": "/æs/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "갔다",
+      "form": "과거형",
+      "synonyms": [
+        "set out",
+        "left"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "synonyms": [
+        "away"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "hunting": {
+      "lemma": "hunt",
+      "pos": "verb",
+      "ko": "사냥하러",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "chasing",
+        "stalking"
+      ],
+      "ipa": "/ˈhʌntɪŋ/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "synonyms": [
+        "quickly",
+        "shortly"
+      ],
+      "ipa": "/suːn/"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "잡은, 얻은",
+      "form": "과거분사",
+      "synonyms": [
+        "caught",
+        "captured"
+      ],
+      "ipa": "/ˈteɪkən/"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "많은, 큰",
+      "form": null,
+      "synonyms": [
+        "big",
+        "huge"
+      ],
+      "ipa": "/lɑːrdʒ/"
+    },
+    "booty": {
+      "lemma": "booty",
+      "pos": "noun",
+      "ko": "(사냥·약탈로 얻은) 전리품",
+      "form": null,
+      "synonyms": [
+        "loot",
+        "spoils"
+      ],
+      "ipa": "/ˈbuːti/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "그리고 그것을 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "requested": {
+      "lemma": "request",
+      "pos": "verb",
+      "ko": "요청했다",
+      "form": "과거형",
+      "synonyms": [
+        "asked",
+        "told"
+      ],
+      "ipa": "/rɪˈkwɛstɪd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to + 동사) ~하라고",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "divide": {
+      "lemma": "divide",
+      "pos": "verb",
+      "ko": "나누다",
+      "form": null,
+      "synonyms": [
+        "split",
+        "share out"
+      ],
+      "ipa": "/dɪˈvaɪd/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~ 사이에서",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "them": {
+      "lemma": "them",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðɛm/"
+    },
+    "divided": {
+      "lemma": "divide",
+      "pos": "verb",
+      "ko": "나누었다",
+      "form": "과거형",
+      "synonyms": [
+        "split",
+        "cut up"
+      ],
+      "ipa": "/dɪˈvaɪdɪd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "전부, 모두",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~으로 (나누다)",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "셋",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "equal": {
+      "lemma": "equal",
+      "pos": "adjective",
+      "ko": "똑같은",
+      "form": null,
+      "synonyms": [
+        "same",
+        "even"
+      ],
+      "ipa": "/ˈiːkwəl/"
+    },
+    "parts": {
+      "lemma": "part",
+      "pos": "noun",
+      "ko": "부분, 몫",
+      "form": "복수형",
+      "synonyms": [
+        "portions",
+        "pieces"
+      ],
+      "ipa": "/pɑːrts/"
+    },
+    "modestly": {
+      "lemma": "modestly",
+      "pos": "adverb",
+      "ko": "공손하게, 겸손하게",
+      "form": null,
+      "synonyms": [
+        "humbly",
+        "politely"
+      ],
+      "ipa": "/ˈmɑːdəstli/"
+    },
+    "begged": {
+      "lemma": "beg",
+      "pos": "verb",
+      "ko": "간청했다, 청했다",
+      "form": "과거형",
+      "synonyms": [
+        "asked",
+        "pleaded"
+      ],
+      "ipa": "/bɛɡd/"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 이들",
+      "form": "복수형",
+      "ipa": "/ˈʌðərz/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "가지다, 고르다",
+      "form": null,
+      "synonyms": [
+        "pick",
+        "choose"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "pronoun",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "ko": "선택",
+      "form": null,
+      "synonyms": [
+        "pick",
+        "option"
+      ],
+      "ipa": "/tʃɔɪs/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at which) 그러자",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "bursting": {
+      "lemma": "burst",
+      "pos": "verb",
+      "ko": "(화가) 터질 듯한",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "exploding",
+        "boiling"
+      ],
+      "ipa": "/ˈbɜːrstɪŋ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "fury": {
+      "lemma": "fury",
+      "pos": "noun",
+      "ko": "분노, 격노",
+      "form": null,
+      "synonyms": [
+        "rage",
+        "anger"
+      ],
+      "ipa": "/ˈfjʊri/"
+    },
+    "sprang": {
+      "lemma": "spring",
+      "pos": "verb",
+      "ko": "달려들었다",
+      "form": "과거형",
+      "synonyms": [
+        "leaped",
+        "jumped"
+      ],
+      "ipa": "/spræŋ/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~에게로, ~ 위로",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "tore": {
+      "lemma": "tear",
+      "pos": "verb",
+      "ko": "찢었다",
+      "form": "과거형",
+      "synonyms": [
+        "ripped",
+        "shredded"
+      ],
+      "ipa": "/tɔːr/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "ko": "조각",
+      "form": "복수형",
+      "synonyms": [
+        "bits",
+        "fragments"
+      ],
+      "ipa": "/ˈpiːsəz/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러고 나서",
+      "form": null,
+      "synonyms": [
+        "next",
+        "after that"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "glaring": {
+      "lemma": "glare",
+      "pos": "verb",
+      "ko": "노려보며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "staring",
+        "scowling"
+      ],
+      "ipa": "/ˈɡlɛrɪŋ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "bade": {
+      "lemma": "bid",
+      "pos": "verb",
+      "ko": "명령했다",
+      "form": "과거형",
+      "synonyms": [
+        "ordered",
+        "told"
+      ],
+      "ipa": "/beɪd/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "하다, 만들다",
+      "form": null,
+      "synonyms": [
+        "do",
+        "carry out"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "fresh": {
+      "lemma": "fresh",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "new",
+        "another"
+      ],
+      "ipa": "/frɛʃ/"
+    },
+    "division": {
+      "lemma": "division",
+      "pos": "noun",
+      "ko": "나누기, 분배",
+      "form": null,
+      "synonyms": [
+        "sharing",
+        "split"
+      ],
+      "ipa": "/dɪˈvɪʒən/"
+    },
+    "gathered": {
+      "lemma": "gather",
+      "pos": "verb",
+      "ko": "모았다",
+      "form": "과거형",
+      "synonyms": [
+        "collected",
+        "piled"
+      ],
+      "ipa": "/ˈɡæðərd/"
+    },
+    "almost": {
+      "lemma": "almost",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "nearly"
+      ],
+      "ipa": "/ˈɔːlˌmoʊst/"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "noun",
+      "ko": "전부",
+      "form": null,
+      "synonyms": [
+        "all",
+        "total"
+      ],
+      "ipa": "/hoʊl/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~의 형태로",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "커다란",
+      "form": null,
+      "synonyms": [
+        "big",
+        "huge"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "heap": {
+      "lemma": "heap",
+      "pos": "noun",
+      "ko": "무더기, 더미",
+      "form": null,
+      "synonyms": [
+        "pile",
+        "mound"
+      ],
+      "ipa": "/hiːp/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~의 몫으로, ~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "lion's": {
+      "lemma": "lion",
+      "pos": "noun",
+      "ko": "사자의",
+      "form": "소유격",
+      "ipa": "/ˈlaɪənz/"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "ko": "몫",
+      "form": null,
+      "synonyms": [
+        "portion",
+        "part"
+      ],
+      "ipa": "/ʃɛr/"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "남기면서",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "keeping",
+        "setting aside"
+      ],
+      "ipa": "/ˈliːvɪŋ/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, ~만",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "smallest": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "가장 작은",
+      "form": "최상급",
+      "synonyms": [
+        "tiniest",
+        "least"
+      ],
+      "ipa": "/ˈsmɔːləst/"
+    },
+    "possible": {
+      "lemma": "possible",
+      "pos": "adjective",
+      "ko": "가능한 (한)",
+      "form": null,
+      "synonyms": [
+        "conceivable"
+      ],
+      "ipa": "/ˈpɑːsəbəl/"
+    },
+    "morsel": {
+      "lemma": "morsel",
+      "pos": "noun",
+      "ko": "작은 조각, 한 입",
+      "form": null,
+      "synonyms": [
+        "bit",
+        "scrap"
+      ],
+      "ipa": "/ˈmɔːrsəl/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "자기 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "pronoun",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "친애하는",
+      "form": null,
+      "synonyms": [
+        "beloved",
+        "good"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "friend": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": null,
+      "synonyms": [
+        "companion",
+        "pal"
+      ],
+      "ipa": "/frɛnd/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "remarked",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "어떻게",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(의문문) ~했나",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻다, 터득하다",
+      "form": null,
+      "synonyms": [
+        "learn",
+        "acquire"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "knack": {
+      "lemma": "knack",
+      "pos": "noun",
+      "ko": "요령, 솜씨",
+      "form": null,
+      "synonyms": [
+        "skill",
+        "trick"
+      ],
+      "ipa": "/næk/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의; ~ 중에서",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게",
+      "form": null,
+      "synonyms": [
+        "that"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "잘",
+      "form": null,
+      "synonyms": [
+        "skillfully",
+        "nicely"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답했다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "me": {
+      "lemma": "me",
+      "pos": "pronoun",
+      "ko": "저, 나",
+      "form": null,
+      "ipa": "/miː/"
+    },
+    "oh": {
+      "lemma": "oh",
+      "pos": "interjection",
+      "ko": "아, 오",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take a lesson) 배웠다",
+      "form": "과거형",
+      "synonyms": [
+        "learned",
+        "got"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "lesson": {
+      "lemma": "lesson",
+      "pos": "noun",
+      "ko": "교훈, 가르침",
+      "form": null,
+      "synonyms": [
+        "teaching",
+        "example"
+      ],
+      "ipa": "/ˈlɛsən/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "happy": {
+      "lemma": "happy",
+      "pos": "adjective",
+      "ko": "행복한",
+      "form": null,
+      "synonyms": [
+        "fortunate",
+        "lucky"
+      ],
+      "ipa": "/ˈhæpi/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "remains"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "learns": {
+      "lemma": "learn",
+      "pos": "verb",
+      "ko": "배운다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "studies",
+        "picks up"
+      ],
+      "ipa": "/lɜːrnz/"
+    },
+    "misfortunes": {
+      "lemma": "misfortune",
+      "pos": "noun",
+      "ko": "불행",
+      "form": "복수형",
+      "synonyms": [
+        "troubles",
+        "bad luck"
+      ],
+      "ipa": "/mɪsˈfɔːrtʃənz/"
+    }
+  }
+}
