@@ -1,0 +1,1427 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-02-L2-2",
+  "date": "2026-12-02",
+  "level": 2,
+  "title": "The Rabbit, the Weasel, and the Cat",
+  "titleKo": "토끼와 족제비와 고양이",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children",
+    "quarrels",
+    "power"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. gutenberg.org가 점검 중(503)이라 같은 전자책(PG #19994 'The Aesop for Children'(그림 Milo Winter, 1919))의 GitHub 사본(GITenberg 저장소의 19994.txt)에서 가져와 archive.org 보관본(theaesopforchild19994gut)과 대조했고, 줄바꿈만 공백으로 이음. 이탤릭으로 된 끝의 교훈 한 줄은 표시 없이 글자만 옮김. 'quite angry--for a Rabbit--,'의 대시(--)와 쉼표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_16_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_16_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Lee Smalley",
+    "durationSec": 226,
+    "startSec": 164,
+    "endSec": 221,
+    "note": "LibriVox The Aesop for Children, 16번 트랙(우화 61~64번 묶음, 3:46, 네 번째(마지막) 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 161,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "토끼 한 마리가 어느 날 클로버로 저녁을 먹으려고 집을 나섰다. 그런데 토끼는 집 문 걸쇠를 거는 것을 잊어버렸고, 토끼가 나가 있는 동안 족제비 한 마리가 걸어 들어와 태연하게 제집처럼 자리를 잡았다. 토끼가 돌아와 보니, 토끼 자기 집 출입구 밖으로 족제비의 코가 쑥 나와 좋은 공기를 킁킁 맡고 있었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "토끼는 꽤 화가 났고(토끼치고는 말이다), 족제비에게 나가 달라고 요구했다. 하지만 족제비는 아주 만족스러워했다. 아예 눌러앉아 버린 것이다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "지혜로운 늙은 고양이 한 마리가 그 다툼을 듣고 해결해 주겠다고 나섰다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8",
+        "s9"
+      ],
+      "ko": "\"가까이 오너라.\" 고양이가 말했다. \"내가 귀가 아주 어둡단다. 사실대로 이야기하는 동안 입을 내 귀에 바짝 대렴.\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s10",
+        "s11"
+      ],
+      "ko": "아무 의심도 하지 않은 둘은 시키는 대로 했고, 순식간에 고양이는 둘 다 발톱 아래에 붙잡았다. 다툼이 확실하게 해결되었다는 것은 아무도 부정할 수 없었다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s12"
+      ],
+      "ko": "힘센 자는 문제를 자기에게 유리하게 해결하기 쉽다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Rabbit left his home one day for a dinner of clover.",
+      "ko": "토끼 한 마리가 어느 날 클로버로 저녁을 먹으려고 집을 나섰다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "But he forgot to latch the door of his house and while he was gone a Weasel walked in and calmly made himself at home.",
+      "ko": "그런데 토끼는 집 문 걸쇠를 거는 것을 잊어버렸고, 토끼가 나가 있는 동안 족제비 한 마리가 걸어 들어와 태연하게 제집처럼 자리를 잡았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "When the Rabbit returned, there was the Weasel's nose sticking out of the Rabbit's own doorway, sniffing the fine air.",
+      "ko": "토끼가 돌아와 보니, 토끼 자기 집 출입구 밖으로 족제비의 코가 쑥 나와 좋은 공기를 킁킁 맡고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "The Rabbit was quite angry--for a Rabbit--, and requested the Weasel to move out.",
+      "ko": "토끼는 꽤 화가 났고(토끼치고는 말이다), 족제비에게 나가 달라고 요구했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "But the Weasel was perfectly content.",
+      "ko": "하지만 족제비는 아주 만족스러워했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "He was settled down for good.",
+      "ko": "아예 눌러앉아 버린 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "A wise old Cat heard the dispute and offered to settle it.",
+      "ko": "지혜로운 늙은 고양이 한 마리가 그 다툼을 듣고 해결해 주겠다고 나섰다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "\"Come close to me,\" said the Cat, \"I am very deaf.",
+      "ko": "\"가까이 오너라.\" 고양이가 말했다. \"내가 귀가 아주 어둡단다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "Put your mouths close to my ears while you tell me the facts.\"",
+      "ko": "사실대로 이야기하는 동안 입을 내 귀에 바짝 대렴.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p5",
+      "en": "The unsuspecting pair did as they were told and in an instant the Cat had them both under her claws.",
+      "ko": "아무 의심도 하지 않은 둘은 시키는 대로 했고, 순식간에 고양이는 둘 다 발톱 아래에 붙잡았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p5",
+      "en": "No one could deny that the dispute had been definitely settled.",
+      "ko": "다툼이 확실하게 해결되었다는 것은 아무도 부정할 수 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p6",
+      "en": "The strong are apt to settle questions to their own advantage.",
+      "ko": "힘센 자는 문제를 자기에게 유리하게 해결하기 쉽다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "make oneself at home",
+      "pos": "idiom",
+      "meaningKo": "제집처럼 편히 지내다",
+      "ipa": "/meɪk wʌnˈsɛlf ət hoʊm/",
+      "synonyms": [
+        "settle in",
+        "get comfortable"
+      ],
+      "matchText": "made himself at home",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Please come in and make yourself at home.",
+        "ko": "들어와서 편히 계세요."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "request",
+      "pos": "verb",
+      "meaningKo": "요청하다, 요구하다",
+      "ipa": "/rɪˈkwɛst/",
+      "synonyms": [
+        "ask",
+        "demand"
+      ],
+      "matchText": "requested",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The teacher requested us to be quiet.",
+        "ko": "선생님은 우리에게 조용히 해 달라고 요청하셨다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "for good",
+      "pos": "idiom",
+      "meaningKo": "영원히, 아주",
+      "ipa": "/fər ɡʊd/",
+      "synonyms": [
+        "forever",
+        "permanently"
+      ],
+      "matchText": "for good",
+      "sentenceId": "s6",
+      "example": {
+        "en": "He left his hometown for good.",
+        "ko": "그는 고향을 영원히 떠났다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "settle",
+      "pos": "verb",
+      "meaningKo": "(다툼·문제를) 해결하다",
+      "ipa": "/ˈsɛtəl/",
+      "synonyms": [
+        "resolve",
+        "solve",
+        "end"
+      ],
+      "matchText": "settle",
+      "sentenceId": "s7",
+      "example": {
+        "en": "They settled the argument by talking.",
+        "ko": "그들은 대화로 말다툼을 해결했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "be apt to",
+      "pos": "phrase",
+      "meaningKo": "~하기 쉽다, ~하는 경향이 있다",
+      "ipa": "/bi æpt tuː/",
+      "synonyms": [
+        "tend to",
+        "be likely to"
+      ],
+      "matchText": "are apt to",
+      "sentenceId": "s12",
+      "example": {
+        "en": "Young children are apt to catch colds.",
+        "ko": "어린아이들은 감기에 걸리기 쉽다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "forgot",
+          "role": "V",
+          "sub": false,
+          "ko": "잊어버렸다"
+        },
+        {
+          "text": "to latch the door of his house",
+          "role": "O",
+          "sub": false,
+          "ko": "자기 집 문에 걸쇠를 거는 것을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "while",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는 동안"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "was gone",
+          "role": "V",
+          "sub": true,
+          "ko": "나가 있었다"
+        },
+        {
+          "text": "a Weasel",
+          "role": "S",
+          "sub": false,
+          "ko": "족제비 한 마리가"
+        },
+        {
+          "text": "walked in",
+          "role": "V",
+          "sub": false,
+          "ko": "걸어 들어왔다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "calmly",
+          "role": "M",
+          "sub": false,
+          "ko": "태연하게"
+        },
+        {
+          "text": "made",
+          "role": "V",
+          "sub": false,
+          "ko": "만들었다"
+        },
+        {
+          "text": "himself",
+          "role": "O",
+          "sub": false,
+          "ko": "자기 자신을"
+        },
+        {
+          "text": "at home.",
+          "role": "OC",
+          "sub": false,
+          "ko": "제집에 있는 것처럼."
+        }
+      ],
+      "skeleton": "he(S) + forgot(V) + to latch ~(O) / and + a Weasel(S) + walked in(V) + and made(V) + himself(O) + at home(OC)",
+      "explanation": "and로 두 문장이 이어진다. 앞은 '토끼가 문 걸쇠 거는 것을 잊었다'(forget to ~ = ~할 것을 잊다). 뒤 문장 앞의 while he was gone은 '그가 나가 있는 동안'이라는 부사절이고, 주어는 a Weasel. make oneself at home은 '제집처럼 편히 있다'."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "the Rabbit",
+          "role": "S",
+          "sub": true,
+          "ko": "토끼가"
+        },
+        {
+          "text": "returned,",
+          "role": "V",
+          "sub": true,
+          "ko": "돌아왔다,"
+        },
+        {
+          "text": "there",
+          "role": "M",
+          "sub": false,
+          "ko": "(유도부사) 거기에"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "있었다"
+        },
+        {
+          "text": "the Weasel's nose",
+          "role": "S",
+          "sub": false,
+          "ko": "족제비의 코가"
+        },
+        {
+          "text": "sticking out of the Rabbit's own doorway,",
+          "role": "M",
+          "sub": false,
+          "ko": "토끼 자신의 출입구 밖으로 삐죽 나온 채,"
+        },
+        {
+          "text": "sniffing the fine air.",
+          "role": "M",
+          "sub": false,
+          "ko": "좋은 공기를 킁킁 맡으며."
+        }
+      ],
+      "skeleton": "there + was(V) + the Weasel's nose(S)",
+      "explanation": "there was + 주어는 '~이 있었다'. 주어는 the Weasel's nose이고, 뒤의 sticking out ~ 과 sniffing ~ 은 그 코가 어떤 모습인지 보여 주는 현재분사구다. 토끼 '자신의(own)' 집이라는 말로 억울함을 강조한다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "forget + to부정사: ~할 것을 잊다",
+      "tags": [
+        "to부정사",
+        "동명사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "forgot to latch"
+      ],
+      "explanation": "forget + to부정사는 '(앞으로) ~해야 할 것을 잊다', forget + 동명사(-ing)는 '(이미) ~한 것을 잊다'. 토끼는 문 걸쇠를 '걸어야 하는 것'을 잊었으므로 to latch를 썼다.",
+      "example": {
+        "en": "Don't forget to lock the door.",
+        "ko": "문 잠그는 것 잊지 마."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "과거완료 수동태: had been settled",
+      "tags": [
+        "시제",
+        "수동태"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "had been definitely settled"
+      ],
+      "explanation": "had been + 과거분사는 '(그때까지) ~되어 있었다'는 과거완료 수동태다. 아무도 부정할 수 없던 시점보다 다툼이 '해결된' 것이 먼저 일어났기 때문에 과거완료를 썼다.",
+      "example": {
+        "en": "When I arrived, the cake had been eaten.",
+        "ko": "내가 도착했을 때 케이크는 이미 다 먹힌 뒤였다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "the + 형용사 = ~한 사람들",
+      "tags": [
+        "품사"
+      ],
+      "sentenceId": "s12",
+      "highlight": [
+        "The strong"
+      ],
+      "explanation": "the + 형용사는 '~한 사람들(것들)'이라는 복수 명사처럼 쓰인다. The strong은 '강한 자들'이라서 동사도 복수형 are를 쓴다. 예: the rich(부자들), the poor(가난한 사람들).",
+      "example": {
+        "en": "The young should respect the old.",
+        "ko": "젊은이들은 노인들을 공경해야 한다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사); (a dinner) 한 끼의",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "rabbit": {
+      "lemma": "rabbit",
+      "pos": "noun",
+      "ko": "토끼",
+      "form": null,
+      "synonyms": [
+        "bunny",
+        "hare"
+      ],
+      "ipa": "/ˈræbət/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "떠났다, 나섰다",
+      "form": "과거형",
+      "synonyms": [
+        "departed",
+        "went out of"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집 (at home: 제집처럼 편히)",
+      "form": null,
+      "synonyms": [
+        "house",
+        "burrow"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "(one day) 어느",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~을 먹으러; (for a Rabbit) ~치고는; (for good) 영원히",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "dinner": {
+      "lemma": "dinner",
+      "pos": "noun",
+      "ko": "저녁 식사",
+      "form": null,
+      "synonyms": [
+        "supper",
+        "meal"
+      ],
+      "ipa": "/ˈdɪnər/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~로 된; (out of) ~ 밖으로",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "clover": {
+      "lemma": "clover",
+      "pos": "noun",
+      "ko": "클로버, 토끼풀",
+      "form": null,
+      "ipa": "/ˈkloʊvər/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그런데, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (토끼 또는 족제비)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "forgot": {
+      "lemma": "forget",
+      "pos": "verb",
+      "ko": "잊었다",
+      "form": "과거형",
+      "synonyms": [
+        "failed to remember",
+        "neglected"
+      ],
+      "ipa": "/fərˈɡɑːt/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~하는 것; ~에게, ~로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "latch": {
+      "lemma": "latch",
+      "pos": "verb",
+      "ko": "걸쇠를 걸다",
+      "form": null,
+      "synonyms": [
+        "lock",
+        "fasten"
+      ],
+      "ipa": "/lætʃ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사); (the strong) ~한 자들",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "door": {
+      "lemma": "door",
+      "pos": "noun",
+      "ko": "문",
+      "form": null,
+      "ipa": "/dɔːr/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "home",
+        "burrow"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "conjunction",
+      "ko": "~하는 동안",
+      "form": null,
+      "ipa": "/waɪl/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "synonyms": [
+        "remained"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "gone": {
+      "lemma": "go",
+      "pos": "adjective",
+      "ko": "(be gone) 나가고 없는",
+      "form": "과거분사",
+      "synonyms": [
+        "away",
+        "out"
+      ],
+      "ipa": "/ɡɔːn/"
+    },
+    "weasel": {
+      "lemma": "weasel",
+      "pos": "noun",
+      "ko": "족제비",
+      "form": null,
+      "synonyms": [
+        "stoat",
+        "ferret"
+      ],
+      "ipa": "/ˈwiːzəl/"
+    },
+    "walked": {
+      "lemma": "walk",
+      "pos": "verb",
+      "ko": "걸었다 (walk in: 걸어 들어오다)",
+      "form": "과거형",
+      "synonyms": [
+        "strolled",
+        "stepped"
+      ],
+      "ipa": "/wɔːkt/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "adverb",
+      "ko": "안으로; (in an instant) 순식간에",
+      "form": null,
+      "synonyms": [
+        "inside"
+      ],
+      "ipa": "/ɪn/"
+    },
+    "calmly": {
+      "lemma": "calmly",
+      "pos": "adverb",
+      "ko": "태연하게, 침착하게",
+      "form": null,
+      "synonyms": [
+        "coolly",
+        "quietly"
+      ],
+      "ipa": "/ˈkɑːmli/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make oneself at home) 제집처럼 편히 지냈다",
+      "form": "과거형",
+      "synonyms": [
+        "settled"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "자기 자신을",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at home) 집에, 편히",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~했을 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "returned": {
+      "lemma": "return",
+      "pos": "verb",
+      "ko": "돌아왔다",
+      "form": "과거형",
+      "synonyms": [
+        "came back",
+        "got back"
+      ],
+      "ipa": "/rɪˈtɜːrnd/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there was) ~이 있었다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "weasel's": {
+      "lemma": "weasel",
+      "pos": "noun",
+      "ko": "족제비의",
+      "form": "소유격",
+      "ipa": "/ˈwiːzəlz/"
+    },
+    "nose": {
+      "lemma": "nose",
+      "pos": "noun",
+      "ko": "코",
+      "form": null,
+      "synonyms": [
+        "snout"
+      ],
+      "ipa": "/noʊz/"
+    },
+    "sticking": {
+      "lemma": "stick",
+      "pos": "verb",
+      "ko": "(stick out) 삐죽 나와 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "poking",
+        "jutting"
+      ],
+      "ipa": "/ˈstɪkɪŋ/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로 (move out: 이사 나가다)",
+      "form": null,
+      "synonyms": [
+        "outside"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "rabbit's": {
+      "lemma": "rabbit",
+      "pos": "noun",
+      "ko": "토끼의",
+      "form": "소유격",
+      "ipa": "/ˈræbɪts/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "synonyms": [
+        "personal"
+      ],
+      "ipa": "/oʊn/"
+    },
+    "doorway": {
+      "lemma": "doorway",
+      "pos": "noun",
+      "ko": "출입구",
+      "form": null,
+      "synonyms": [
+        "entrance",
+        "door"
+      ],
+      "ipa": "/ˈdɔːrˌweɪ/"
+    },
+    "sniffing": {
+      "lemma": "sniff",
+      "pos": "verb",
+      "ko": "킁킁 냄새 맡으며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "smelling",
+        "breathing in"
+      ],
+      "ipa": "/ˈsnɪfɪŋ/"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "좋은, 상쾌한",
+      "form": null,
+      "synonyms": [
+        "fresh",
+        "pleasant"
+      ],
+      "ipa": "/faɪn/"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "ko": "공기",
+      "form": null,
+      "ipa": "/ɛr/"
+    },
+    "quite": {
+      "lemma": "quite",
+      "pos": "adverb",
+      "ko": "꽤, 상당히",
+      "form": null,
+      "synonyms": [
+        "rather",
+        "very"
+      ],
+      "ipa": "/kwaɪt/"
+    },
+    "angry": {
+      "lemma": "angry",
+      "pos": "adjective",
+      "ko": "화난",
+      "form": null,
+      "synonyms": [
+        "mad",
+        "upset"
+      ],
+      "ipa": "/ˈæŋɡri/"
+    },
+    "requested": {
+      "lemma": "request",
+      "pos": "verb",
+      "ko": "요청했다, 요구했다",
+      "form": "과거형",
+      "synonyms": [
+        "asked",
+        "demanded"
+      ],
+      "ipa": "/rɪˈkwɛstɪd/"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "ko": "(move out) 이사 나가다, 나가다",
+      "form": null,
+      "synonyms": [
+        "leave",
+        "go"
+      ],
+      "ipa": "/muːv/"
+    },
+    "perfectly": {
+      "lemma": "perfectly",
+      "pos": "adverb",
+      "ko": "완전히, 아주",
+      "form": null,
+      "synonyms": [
+        "completely",
+        "totally"
+      ],
+      "ipa": "/ˈpɜːrfəktli/"
+    },
+    "content": {
+      "lemma": "content",
+      "pos": "adjective",
+      "ko": "만족하는",
+      "form": null,
+      "synonyms": [
+        "satisfied",
+        "happy"
+      ],
+      "ipa": "/ˈkɑːntɛnt/"
+    },
+    "settled": {
+      "lemma": "settle",
+      "pos": "verb",
+      "ko": "자리 잡은(settled down); 해결된(had been settled)",
+      "form": "과거분사",
+      "synonyms": [
+        "established",
+        "resolved"
+      ],
+      "ipa": "/ˈsɛtəld/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "(settle down) 자리 잡고",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "noun",
+      "ko": "(for good) 영원히",
+      "form": null,
+      "synonyms": [
+        "ever"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "wise": {
+      "lemma": "wise",
+      "pos": "adjective",
+      "ko": "지혜로운",
+      "form": null,
+      "synonyms": [
+        "clever",
+        "smart"
+      ],
+      "ipa": "/waɪz/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은",
+      "form": null,
+      "synonyms": [
+        "aged",
+        "elderly"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "cat": {
+      "lemma": "cat",
+      "pos": "noun",
+      "ko": "고양이",
+      "form": null,
+      "ipa": "/kæt/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "들었다",
+      "form": "과거형",
+      "synonyms": [
+        "listened to",
+        "learned of"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "dispute": {
+      "lemma": "dispute",
+      "pos": "noun",
+      "ko": "다툼, 분쟁",
+      "form": null,
+      "synonyms": [
+        "quarrel",
+        "argument"
+      ],
+      "ipa": "/dɪsˈpjuːt/"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "ko": "~하겠다고 나섰다, 제안했다",
+      "form": "과거형",
+      "synonyms": [
+        "volunteered",
+        "proposed"
+      ],
+      "ipa": "/ˈɔːfərd/"
+    },
+    "settle": {
+      "lemma": "settle",
+      "pos": "verb",
+      "ko": "해결하다",
+      "form": null,
+      "synonyms": [
+        "resolve",
+        "solve"
+      ],
+      "ipa": "/ˈsɛtəl/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (그 다툼)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": null,
+      "synonyms": [
+        "approach"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adverb",
+      "ko": "가까이",
+      "form": null,
+      "synonyms": [
+        "near",
+        "nearby"
+      ],
+      "ipa": "/kloʊs/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나에게, 나를",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/æm/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "synonyms": [
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "deaf": {
+      "lemma": "deaf",
+      "pos": "adjective",
+      "ko": "귀가 먹은, 잘 안 들리는",
+      "form": null,
+      "synonyms": [
+        "hard of hearing"
+      ],
+      "ipa": "/dɛf/"
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "두다, 대다",
+      "form": null,
+      "synonyms": [
+        "place",
+        "set"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "pronoun",
+      "ko": "너희의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "mouths": {
+      "lemma": "mouth",
+      "pos": "noun",
+      "ko": "입",
+      "form": "복수형",
+      "ipa": "/maʊðz/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "pronoun",
+      "ko": "나의",
+      "form": "소유격",
+      "ipa": "/maɪ/"
+    },
+    "ears": {
+      "lemma": "ear",
+      "pos": "noun",
+      "ko": "귀",
+      "form": "복수형",
+      "ipa": "/ɪrz/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너희",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다, 이야기하다",
+      "form": null,
+      "synonyms": [
+        "say",
+        "explain"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "facts": {
+      "lemma": "fact",
+      "pos": "noun",
+      "ko": "사실",
+      "form": "복수형",
+      "synonyms": [
+        "truth",
+        "details"
+      ],
+      "ipa": "/fækts/"
+    },
+    "unsuspecting": {
+      "lemma": "unsuspecting",
+      "pos": "adjective",
+      "ko": "의심하지 않는",
+      "form": null,
+      "synonyms": [
+        "trusting",
+        "unaware"
+      ],
+      "ipa": "/ˌʌnsəˈspɛktɪŋ/"
+    },
+    "pair": {
+      "lemma": "pair",
+      "pos": "noun",
+      "ko": "둘, 한 쌍",
+      "form": null,
+      "synonyms": [
+        "couple",
+        "two"
+      ],
+      "ipa": "/pɛr/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "했다",
+      "form": "과거형",
+      "synonyms": [
+        "acted"
+      ],
+      "ipa": "/dɪd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~하는 대로",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(수동태를 만듦) ~되었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "(be told) ~하라는 말을 들은",
+      "form": "과거분사",
+      "synonyms": [
+        "instructed",
+        "ordered"
+      ],
+      "ipa": "/toʊld/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (in an instant: 순식간에)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "instant": {
+      "lemma": "instant",
+      "pos": "noun",
+      "ko": "순간",
+      "form": null,
+      "synonyms": [
+        "moment",
+        "second"
+      ],
+      "ipa": "/ˈɪnstənt/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다, 붙잡았다; (had been) 과거완료",
+      "form": "과거형",
+      "synonyms": [
+        "held",
+        "caught"
+      ],
+      "ipa": "/hæd/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "pronoun",
+      "ko": "둘 다",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래에",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀의 (고양이의)",
+      "form": "소유격",
+      "ipa": "/hɜːr/"
+    },
+    "claws": {
+      "lemma": "claw",
+      "pos": "noun",
+      "ko": "발톱",
+      "form": "복수형",
+      "synonyms": [
+        "talons",
+        "nails"
+      ],
+      "ipa": "/klɔːz/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "(no one) 아무도 ~ 않다",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "deny": {
+      "lemma": "deny",
+      "pos": "verb",
+      "ko": "부정하다",
+      "form": null,
+      "synonyms": [
+        "dispute",
+        "contradict"
+      ],
+      "ipa": "/dɪˈnaɪ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(had been settled) ~되어 있었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "definitely": {
+      "lemma": "definitely",
+      "pos": "adverb",
+      "ko": "확실히, 분명히",
+      "form": null,
+      "synonyms": [
+        "clearly",
+        "certainly"
+      ],
+      "ipa": "/ˈdɛfənətli/"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "ko": "강한 (the strong: 강한 자들)",
+      "form": null,
+      "synonyms": [
+        "powerful",
+        "mighty"
+      ],
+      "ipa": "/strɔːŋ/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형",
+      "ipa": "/ɑːr/"
+    },
+    "apt": {
+      "lemma": "apt",
+      "pos": "adjective",
+      "ko": "(be apt to) ~하기 쉬운",
+      "form": null,
+      "synonyms": [
+        "likely",
+        "inclined"
+      ],
+      "ipa": "/æpt/"
+    },
+    "questions": {
+      "lemma": "question",
+      "pos": "noun",
+      "ko": "문제, 사안",
+      "form": "복수형",
+      "synonyms": [
+        "issues",
+        "matters"
+      ],
+      "ipa": "/ˈkwɛstʃənz/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "pronoun",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "ko": "이익, 유리함 (to one's advantage: ~에게 유리하게)",
+      "form": null,
+      "synonyms": [
+        "benefit",
+        "gain"
+      ],
+      "ipa": "/ædˈvæntɪdʒ/"
+    }
+  }
+}
