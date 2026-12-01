@@ -1,0 +1,1622 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-02-L3",
+  "date": "2026-12-02",
+  "level": 3,
+  "title": "The Goose-Girl",
+  "titleKo": "거위 치는 소녀",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy tale"
+  ],
+  "source": {
+    "work": "Grimms' Fairy Tales (The Goose-Girl)",
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Edgar Taylor and Marian Edwardes",
+    "year": 1823,
+    "edition": "Project Gutenberg #2591",
+    "url": "https://www.gutenberg.org/ebooks/2591",
+    "license": "public-domain",
+    "excerptNote": "'The Goose-Girl'('거위 치는 소녀') 첫 단락 전체와 둘째 단락의 첫 문장 (‘The king of a great land died…’부터 ‘…of use to you on the road.'’까지, 226단어). 먼 나라 왕자와 약혼한 공주가 말하는 말 팔라다와 시녀를 데리고 길을 떠나고, 요정이 머리카락 한 타래를 부적으로 주는 도입부 (공주가 작별하고 떠나는 둘째 단락 끝 문장부터는 뺌). 첫 두 단락을 다 넣으면 260단어로 레벨 범위(200~250)를 넘어 문장 경계에서 끊음. gutenberg.org가 점검 중(503)이고 archive.org는 이 환경에서 접속이 막혀, 같은 전자책의 GitHub 사본(GITenberg 저장소의 2591.txt)에서 가져왔고, 줄바꿈만 공백 하나로 이음. 곧은 작은따옴표, the queen her mother, 뒤의 쉼표 같은 원문 표기는 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/grimms_english_librivox/grimm_14_goosegirl.mp3",
+    "mp3Low": "https://www.archive.org/download/grimms_english_librivox/grimm_14_goosegirl_64kb.mp3",
+    "pageUrl": "https://librivox.org/fairy-tales-by-the-brothers-grimm/",
+    "reader": "Kara Shallenberg",
+    "durationSec": 838,
+    "startSec": 15,
+    "endSec": 105,
+    "note": "LibriVox Grimms' Fairy Tales (Version 1, 낭독 대본 PG #2591), 트랙 14 'The Goose Girl'(전체 13:58, 낭독 Kara Shallenberg). 지문은 이야기 첫머리로, LibriVox 안내 멘트·제목 뒤 약 0:15~1:45 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 226,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "ko": "어느 큰 나라의 왕이 세상을 떠나면서, 하나뿐인 자식을 왕비에게 맡겼다. 그 아이는 딸이었는데 무척 아름다웠다. 어머니는 딸을 몹시 사랑했고 딸에게 아주 다정했다. 그리고 공주를 아끼는 착한 요정도 한 명 있어서, 어머니가 공주를 돌보는 것을 도왔다. 공주는 자라서 아주 먼 곳에 사는 왕자와 약혼했다. 결혼할 때가 다가오자, 공주는 왕자의 나라로 여행을 떠날 채비를 했다. 그러자 어머니인 왕비는 값비싼 물건들을 아주 많이 꾸렸다. 보석과 금과 은, 장신구와 고운 옷들, 한마디로 왕실의 신부에게 어울리는 모든 것을 챙겼다. 그리고 공주와 함께 말을 타고 가서 공주를 신랑에게 넘겨줄 시녀 한 명을 딸려 보냈다. 두 사람은 여행길에 탈 말을 한 마리씩 가졌다. 그런데 공주의 말은 요정이 준 선물이었는데, 이름은 팔라다였고 말을 할 줄 알았다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "떠날 때가 되자 요정은 자기 침실로 들어가 작은 칼을 집어 들더니, 자기 머리카락 한 타래를 잘라 공주에게 주며 말했다. \"잘 간직하렴, 얘야. 이건 길에서 너에게 쓸모가 있을지도 모르는 부적이란다.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "The king of a great land died, and left his queen to take care of their only child.",
+      "ko": "어느 큰 나라의 왕이 세상을 떠나면서, 하나뿐인 자식을 왕비에게 맡겼다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "This child was a daughter, who was very beautiful; and her mother loved her dearly, and was very kind to her.",
+      "ko": "그 아이는 딸이었는데 무척 아름다웠다. 어머니는 딸을 몹시 사랑했고 딸에게 아주 다정했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "And there was a good fairy too, who was fond of the princess, and helped her mother to watch over her.",
+      "ko": "그리고 공주를 아끼는 착한 요정도 한 명 있어서, 어머니가 공주를 돌보는 것을 도왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "When she grew up, she was betrothed to a prince who lived a great way off; and as the time drew near for her to be married, she got ready to set off on her journey to his country.",
+      "ko": "공주는 자라서 아주 먼 곳에 사는 왕자와 약혼했다. 결혼할 때가 다가오자, 공주는 왕자의 나라로 여행을 떠날 채비를 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "Then the queen her mother, packed up a great many costly things; jewels, and gold, and silver; trinkets, fine dresses, and in short everything that became a royal bride.",
+      "ko": "그러자 어머니인 왕비는 값비싼 물건들을 아주 많이 꾸렸다. 보석과 금과 은, 장신구와 고운 옷들, 한마디로 왕실의 신부에게 어울리는 모든 것을 챙겼다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "And she gave her a waiting-maid to ride with her, and give her into the bridegroom's hands; and each had a horse for the journey.",
+      "ko": "그리고 공주와 함께 말을 타고 가서 공주를 신랑에게 넘겨줄 시녀 한 명을 딸려 보냈다. 두 사람은 여행길에 탈 말을 한 마리씩 가졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p1",
+      "en": "Now the princess's horse was the fairy's gift, and it was called Falada, and could speak.",
+      "ko": "그런데 공주의 말은 요정이 준 선물이었는데, 이름은 팔라다였고 말을 할 줄 알았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "When the time came for them to set out, the fairy went into her bed-chamber, and took a little knife, and cut off a lock of her hair, and gave it to the princess, and said, 'Take care of it, dear child; for it is a charm that may be of use to you on the road.'",
+      "ko": "떠날 때가 되자 요정은 자기 침실로 들어가 작은 칼을 집어 들더니, 자기 머리카락 한 타래를 잘라 공주에게 주며 말했다. \"잘 간직하렴, 얘야. 이건 길에서 너에게 쓸모가 있을지도 모르는 부적이란다.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "betroth",
+      "pos": "verb",
+      "meaningKo": "(be betrothed to) ~와 약혼하다 (옛 표현)",
+      "ipa": "/bɪˈtroʊð/",
+      "synonyms": [
+        "engage",
+        "promise in marriage"
+      ],
+      "matchText": "betrothed",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The princess was betrothed to a prince from a faraway land.",
+        "ko": "그 공주는 먼 나라에서 온 왕자와 약혼했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "set off",
+      "pos": "phrasal-verb",
+      "meaningKo": "출발하다, 길을 떠나다",
+      "ipa": "/sɛt ˈɔːf/",
+      "synonyms": [
+        "depart",
+        "start out",
+        "head off"
+      ],
+      "matchText": "set off",
+      "sentenceId": "s4",
+      "example": {
+        "en": "We set off early in the morning to avoid the traffic.",
+        "ko": "우리는 교통 체증을 피하려고 아침 일찍 출발했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "costly",
+      "pos": "adjective",
+      "meaningKo": "값비싼, 비용이 많이 드는",
+      "ipa": "/ˈkɔːstli/",
+      "synonyms": [
+        "expensive",
+        "precious",
+        "valuable"
+      ],
+      "matchText": "costly",
+      "sentenceId": "s5",
+      "example": {
+        "en": "She wore a costly necklace to the party.",
+        "ko": "그녀는 파티에 값비싼 목걸이를 하고 갔다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "become",
+      "pos": "verb",
+      "meaningKo": "(옷·물건 등이) ~에게 어울리다, 걸맞다",
+      "ipa": "/bɪˈkʌm/",
+      "synonyms": [
+        "suit",
+        "befit"
+      ],
+      "matchText": "became",
+      "sentenceId": "s5",
+      "example": {
+        "en": "That blue dress really becomes you.",
+        "ko": "그 파란 드레스가 너한테 정말 잘 어울린다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "be of use",
+      "pos": "phrase",
+      "meaningKo": "쓸모가 있다, 도움이 되다 (= be useful)",
+      "ipa": "/bi əv ˈjuːs/",
+      "synonyms": [
+        "be useful",
+        "be helpful",
+        "come in handy"
+      ],
+      "matchText": "be of use",
+      "sentenceId": "s8",
+      "example": {
+        "en": "This old map may be of use on our trip.",
+        "ko": "이 낡은 지도가 우리 여행에 쓸모가 있을지도 몰라."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "The king of a great land",
+          "role": "S",
+          "sub": false,
+          "ko": "어느 큰 나라의 왕이"
+        },
+        {
+          "text": "died,",
+          "role": "V",
+          "sub": false,
+          "ko": "죽었다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "left",
+          "role": "V",
+          "sub": false,
+          "ko": "남겼다(맡겼다)"
+        },
+        {
+          "text": "his queen",
+          "role": "O",
+          "sub": false,
+          "ko": "그의 왕비에게"
+        },
+        {
+          "text": "to take care of their only child.",
+          "role": "OC",
+          "sub": false,
+          "ko": "그들의 하나뿐인 아이를 돌보도록"
+        }
+      ],
+      "skeleton": "The king died, and left his queen to take care of their only child.",
+      "explanation": "주어 The king of a great land 하나에 동사 died와 left가 and로 이어진다. left는 leave + 목적어 + to부정사(…가 ~하도록 남겨 두다) 형태로, his queen이 목적어, to take care of ~ 가 목적격 보어다. '왕이 죽으면서 왕비가 아이를 돌보게 남겼다', 즉 아이를 왕비에게 맡겼다는 뜻이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀가"
+        },
+        {
+          "text": "grew up,",
+          "role": "V",
+          "sub": true,
+          "ko": "자랐다"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "was betrothed",
+          "role": "V",
+          "sub": false,
+          "ko": "약혼했다"
+        },
+        {
+          "text": "to a prince",
+          "role": "M",
+          "sub": false,
+          "ko": "한 왕자와"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그런데 그는"
+        },
+        {
+          "text": "lived",
+          "role": "V",
+          "sub": true,
+          "ko": "살았다"
+        },
+        {
+          "text": "a great way off;",
+          "role": "M",
+          "sub": true,
+          "ko": "아주 먼 곳에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~함에 따라"
+        },
+        {
+          "text": "the time",
+          "role": "S",
+          "sub": true,
+          "ko": "때가"
+        },
+        {
+          "text": "drew near",
+          "role": "V",
+          "sub": true,
+          "ko": "다가왔다"
+        },
+        {
+          "text": "for her to be married,",
+          "role": "M",
+          "sub": true,
+          "ko": "그녀가 결혼할"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "got",
+          "role": "V",
+          "sub": false,
+          "ko": "되었다"
+        },
+        {
+          "text": "ready",
+          "role": "C",
+          "sub": false,
+          "ko": "준비된 상태가"
+        },
+        {
+          "text": "to set off",
+          "role": "M",
+          "sub": false,
+          "ko": "떠날"
+        },
+        {
+          "text": "on her journey",
+          "role": "M",
+          "sub": false,
+          "ko": "여행길에"
+        },
+        {
+          "text": "to his country.",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 나라로"
+        }
+      ],
+      "skeleton": "She was betrothed to a prince; and she got ready to set off.",
+      "explanation": "세미콜론(;)과 and로 두 문장이 이어진다. 앞 문장은 When she grew up(그녀가 자랐을 때)이라는 부사절 뒤에 주절 she was betrothed to a prince가 오고, who lived a great way off가 prince를 꾸민다. 뒤 문장은 as ~ married(결혼할 때가 다가오자)라는 부사절 뒤에 주절 she got ready(준비가 되었다)가 오며, to set off ~ 가 무엇을 할 준비인지 알려 준다. for her to be married에서 for her는 to부정사의 의미상 주어다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "Then",
+          "role": "M",
+          "sub": false,
+          "ko": "그러자"
+        },
+        {
+          "text": "the queen her mother,",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀의 어머니인 왕비는"
+        },
+        {
+          "text": "packed up",
+          "role": "V",
+          "sub": false,
+          "ko": "꾸렸다"
+        },
+        {
+          "text": "a great many costly things;",
+          "role": "O",
+          "sub": false,
+          "ko": "아주 많은 값비싼 물건들을"
+        },
+        {
+          "text": "jewels, and gold, and silver; trinkets, fine dresses,",
+          "role": "O",
+          "sub": false,
+          "ko": "(곧) 보석, 금, 은, 장신구, 고운 옷들"
+        },
+        {
+          "text": "and in short",
+          "role": "M",
+          "sub": false,
+          "ko": "그리고 한마디로"
+        },
+        {
+          "text": "everything",
+          "role": "O",
+          "sub": false,
+          "ko": "모든 것을"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는"
+        },
+        {
+          "text": "became",
+          "role": "V",
+          "sub": true,
+          "ko": "어울렸다"
+        },
+        {
+          "text": "a royal bride.",
+          "role": "O",
+          "sub": true,
+          "ko": "왕실의 신부에게"
+        }
+      ],
+      "skeleton": "The queen packed up a great many costly things.",
+      "explanation": "뼈대는 The queen packed up things(왕비는 물건들을 꾸렸다)이다. the queen her mother는 '그녀의 어머니인 왕비'라는 동격 표현이다. 세미콜론 뒤 jewels ~ dresses는 costly things가 무엇인지 하나하나 늘어놓은 것이고, in short everything ~ 은 그것을 '한마디로 모든 것'으로 묶어 말한다. that became a royal bride는 everything을 꾸미는 관계대명사절로, 이때 become은 '~에게 어울리다'라는 뜻이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "수동태: be betrothed to / be married",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "was betrothed to",
+        "to be married"
+      ],
+      "explanation": "be + 과거분사는 수동태로 '~되다, ~한 상태이다'를 뜻한다. be betrothed to ~ 는 '~와 약혼하다'로, 약혼 상대는 with가 아니라 to로 나타낸다(be engaged to와 같은 꼴). be married도 '결혼한 상태가 되다'라는 뜻으로 자주 수동형으로 쓴다. 여기서 to be married는 to부정사라서 be가 원형으로 쓰였다.",
+      "example": {
+        "en": "My sister is engaged to a doctor, and they will be married in May.",
+        "ko": "우리 언니는 의사와 약혼했고, 그들은 5월에 결혼할 것이다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "to부정사의 의미상 주어 for + 목적격",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "for them to set out"
+      ],
+      "explanation": "to부정사의 행동을 하는 사람이 문장의 주어와 다를 때는 to부정사 앞에 for + 목적격을 써서 나타낸다. the time came for them to set out은 '그들이 출발할 때가 왔다'로, 출발하는 사람은 them(공주와 시녀)이다. 앞 문장의 the time drew near for her to be married(그녀가 결혼할 때가 다가왔다)도 같은 구조다.",
+      "example": {
+        "en": "It is time for us to go home.",
+        "ko": "우리가 집에 갈 시간이다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "of + 추상명사 = 형용사",
+      "tags": [
+        "전치사"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "of use"
+      ],
+      "explanation": "of + 추상명사는 형용사처럼 쓰인다. of use = useful(쓸모 있는), of importance = important(중요한), of value = valuable(가치 있는). 그래서 a charm that may be of use to you는 a charm that may be useful to you(너에게 쓸모 있을지도 모르는 부적)와 같은 뜻이다.",
+      "example": {
+        "en": "This book will be of great help to beginners.",
+        "ko": "이 책은 초보자들에게 큰 도움이 될 것이다."
+      },
+      "note": "of 앞에 great, much, no 같은 말을 붙여 정도를 나타낼 수 있다: of no use(전혀 쓸모없는)."
+    }
+  ],
+  "glossary": {
+    "the": {
+      "form": null,
+      "ko": "그 (정관사)",
+      "lemma": "the",
+      "pos": "determiner",
+      "ipa": "/ðə/"
+    },
+    "king": {
+      "form": null,
+      "ko": "왕",
+      "lemma": "king",
+      "pos": "noun",
+      "synonyms": [
+        "ruler",
+        "monarch"
+      ],
+      "ipa": "/kɪŋ/"
+    },
+    "of": {
+      "form": null,
+      "ko": "~의",
+      "lemma": "of",
+      "pos": "preposition",
+      "ipa": "/ʌv/"
+    },
+    "a": {
+      "form": null,
+      "ko": "한, 어떤 (부정관사)",
+      "lemma": "a",
+      "pos": "determiner",
+      "ipa": "/ə/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰; (a great way off) 아주 먼; (a great many) 아주 많은",
+      "form": null,
+      "synonyms": [
+        "large",
+        "vast"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "land": {
+      "lemma": "land",
+      "pos": "noun",
+      "ko": "나라, 영토",
+      "form": null,
+      "synonyms": [
+        "country",
+        "kingdom",
+        "realm"
+      ],
+      "ipa": "/lænd/"
+    },
+    "died": {
+      "lemma": "die",
+      "pos": "verb",
+      "ko": "죽다, 세상을 떠나다",
+      "form": "과거형",
+      "synonyms": [
+        "passed away",
+        "perished"
+      ],
+      "ipa": "/daɪd/"
+    },
+    "and": {
+      "form": null,
+      "ko": "그리고",
+      "lemma": "and",
+      "pos": "conjunction",
+      "ipa": "/ənd/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "남기다, 맡기다",
+      "form": "과거형",
+      "synonyms": [
+        "entrusted",
+        "handed over"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "his": {
+      "form": null,
+      "ko": "그의",
+      "lemma": "his",
+      "pos": "determiner",
+      "ipa": "/hɪz/"
+    },
+    "queen": {
+      "lemma": "queen",
+      "pos": "noun",
+      "ko": "왕비",
+      "form": null,
+      "synonyms": [
+        "consort"
+      ],
+      "ipa": "/kwiːn/"
+    },
+    "to": {
+      "form": null,
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "lemma": "to",
+      "pos": "preposition",
+      "ipa": "/tuː/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take care of) ~을 돌보다, 간직하다",
+      "form": null,
+      "synonyms": [
+        "look after",
+        "keep"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "care": {
+      "lemma": "care",
+      "pos": "noun",
+      "ko": "(take care of) 돌봄, 보살핌",
+      "form": null,
+      "synonyms": [
+        "attention",
+        "protection"
+      ],
+      "ipa": "/kɛr/"
+    },
+    "their": {
+      "form": null,
+      "ko": "그들의",
+      "lemma": "their",
+      "pos": "determiner",
+      "ipa": "/ðɛr/"
+    },
+    "only": {
+      "form": null,
+      "ko": "유일한",
+      "lemma": "only",
+      "pos": "adjective",
+      "synonyms": [
+        "sole",
+        "single"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "child": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "자식, 아이; (dear child) 얘야",
+      "form": null,
+      "synonyms": [
+        "offspring",
+        "kid"
+      ],
+      "ipa": "/tʃaɪld/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이, 그 (앞서 말한)",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "was": {
+      "form": "과거형",
+      "ko": "~이었다",
+      "lemma": "be",
+      "pos": "verb",
+      "ipa": "/wɑːz/"
+    },
+    "daughter": {
+      "form": null,
+      "ko": "딸",
+      "lemma": "daughter",
+      "pos": "noun",
+      "synonyms": [
+        "girl",
+        "child"
+      ],
+      "ipa": "/ˈdɔːtər/"
+    },
+    "who": {
+      "form": null,
+      "ko": "~하는 (사람) (관계대명사)",
+      "lemma": "who",
+      "pos": "pronoun",
+      "ipa": "/huː/"
+    },
+    "very": {
+      "form": null,
+      "ko": "매우",
+      "lemma": "very",
+      "pos": "adverb",
+      "ipa": "/ˈvɛri/"
+    },
+    "beautiful": {
+      "form": null,
+      "ko": "아름다운",
+      "lemma": "beautiful",
+      "pos": "adjective",
+      "synonyms": [
+        "lovely",
+        "pretty"
+      ],
+      "ipa": "/ˈbjuːtəfəl/"
+    },
+    "her": {
+      "form": null,
+      "ko": "그녀의",
+      "lemma": "her",
+      "pos": "determiner",
+      "ipa": "/hɜːr/"
+    },
+    "mother": {
+      "form": null,
+      "ko": "어머니",
+      "lemma": "mother",
+      "pos": "noun",
+      "synonyms": [
+        "mom",
+        "parent"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "loved": {
+      "lemma": "love",
+      "pos": "verb",
+      "ko": "사랑하다",
+      "form": "과거형",
+      "synonyms": [
+        "adored",
+        "cherished"
+      ],
+      "ipa": "/lʌvd/"
+    },
+    "dearly": {
+      "lemma": "dearly",
+      "pos": "adverb",
+      "ko": "몹시, 진심으로",
+      "form": null,
+      "synonyms": [
+        "deeply",
+        "tenderly"
+      ],
+      "ipa": "/ˈdɪrli/"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "adjective",
+      "ko": "다정한, 친절한",
+      "form": null,
+      "synonyms": [
+        "gentle",
+        "caring"
+      ],
+      "ipa": "/kaɪnd/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there was ~) ~이 있었다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "good": {
+      "form": null,
+      "ko": "착한, 선량한",
+      "lemma": "good",
+      "pos": "adjective",
+      "synonyms": [
+        "kind",
+        "decent"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "fairy": {
+      "lemma": "fairy",
+      "pos": "noun",
+      "ko": "요정",
+      "form": null,
+      "synonyms": [
+        "sprite"
+      ],
+      "ipa": "/ˈfɛri/"
+    },
+    "too": {
+      "form": null,
+      "ko": "~도 또한",
+      "lemma": "too",
+      "pos": "adverb",
+      "synonyms": [
+        "also",
+        "as well"
+      ],
+      "ipa": "/tuː/"
+    },
+    "fond": {
+      "form": null,
+      "ko": "(be fond of) ~을 좋아하는",
+      "lemma": "fond",
+      "pos": "adjective",
+      "synonyms": [
+        "loving",
+        "attached",
+        "devoted"
+      ],
+      "ipa": "/fɑːnd/"
+    },
+    "princess": {
+      "form": null,
+      "ko": "공주",
+      "lemma": "princess",
+      "pos": "noun",
+      "synonyms": [
+        "royal daughter"
+      ],
+      "ipa": "/ˈprɪnsɛs/"
+    },
+    "helped": {
+      "lemma": "help",
+      "pos": "verb",
+      "ko": "돕다",
+      "form": "과거형",
+      "synonyms": [
+        "assisted",
+        "aided"
+      ],
+      "ipa": "/hɛlpt/"
+    },
+    "watch": {
+      "lemma": "watch",
+      "pos": "verb",
+      "ko": "(watch over) ~을 지켜보다, 돌보다",
+      "form": null,
+      "synonyms": [
+        "guard",
+        "look after"
+      ],
+      "ipa": "/wɑːtʃ/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "(watch over) ~을 지키며 돌보다",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "when": {
+      "form": null,
+      "ko": "~할 때",
+      "lemma": "when",
+      "pos": "conjunction",
+      "ipa": "/wɛn/"
+    },
+    "she": {
+      "form": null,
+      "ko": "그녀",
+      "lemma": "she",
+      "pos": "pronoun",
+      "ipa": "/ʃiː/"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "(grow up) 자라다, 성장하다",
+      "form": "과거형",
+      "synonyms": [
+        "matured"
+      ],
+      "ipa": "/ɡruː/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(grow up) 다 자라; (pack up) 싸서 꾸려",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "betrothed": {
+      "lemma": "betroth",
+      "pos": "verb",
+      "ko": "(be betrothed to) ~와 약혼하다",
+      "form": "과거분사",
+      "synonyms": [
+        "engaged",
+        "promised"
+      ],
+      "ipa": "/bɪˈtroʊðd/"
+    },
+    "prince": {
+      "form": null,
+      "ko": "왕자",
+      "lemma": "prince",
+      "pos": "noun",
+      "synonyms": [
+        "royal son"
+      ],
+      "ipa": "/prɪns/"
+    },
+    "lived": {
+      "form": "과거형",
+      "ko": "살다",
+      "lemma": "live",
+      "pos": "verb",
+      "synonyms": [
+        "dwelt",
+        "resided"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "(a great way off) 거리; 아주 먼 곳",
+      "form": null,
+      "synonyms": [
+        "distance"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "떨어져, 멀리; (set off) 출발하여; (cut off) 잘라 내어",
+      "form": null,
+      "synonyms": [
+        "away"
+      ],
+      "ipa": "/ɔːf/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때, ~함에 따라",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시기",
+      "form": null,
+      "synonyms": [
+        "moment",
+        "hour"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "drew": {
+      "lemma": "draw",
+      "pos": "verb",
+      "ko": "(draw near) 다가오다",
+      "form": "과거형",
+      "synonyms": [
+        "approached",
+        "came closer"
+      ],
+      "ipa": "/druː/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "adverb",
+      "ko": "(draw near) 가까이",
+      "form": null,
+      "synonyms": [
+        "close"
+      ],
+      "ipa": "/nɪr/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위한; (for+사람+to부정사) ~이 …할",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "be": {
+      "form": null,
+      "ko": "~이다",
+      "lemma": "be",
+      "pos": "verb",
+      "ipa": "/biː/"
+    },
+    "married": {
+      "form": "과거분사",
+      "ko": "(be married) 결혼하다",
+      "lemma": "marry",
+      "pos": "verb",
+      "synonyms": [
+        "wed"
+      ],
+      "ipa": "/ˈmɛrid/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get ready) 준비하다, ~한 상태가 되다",
+      "form": "과거형",
+      "synonyms": [
+        "became"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "ready": {
+      "form": null,
+      "ko": "준비된",
+      "lemma": "ready",
+      "pos": "adjective",
+      "synonyms": [
+        "prepared",
+        "set"
+      ],
+      "ipa": "/ˈrɛdi/"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "(set off/set out) 출발하다, 길을 떠나다",
+      "form": null,
+      "synonyms": [
+        "depart",
+        "start"
+      ],
+      "ipa": "/sɛt/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "(on one's journey) ~길에; (on the road) 길에서",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "journey": {
+      "form": null,
+      "ko": "여행, 여정",
+      "lemma": "journey",
+      "pos": "noun",
+      "synonyms": [
+        "trip",
+        "travel"
+      ],
+      "ipa": "/ˈdʒɜːrni/"
+    },
+    "country": {
+      "form": null,
+      "ko": "나라",
+      "lemma": "country",
+      "pos": "noun",
+      "synonyms": [
+        "nation",
+        "land"
+      ],
+      "ipa": "/ˈkʌntri/"
+    },
+    "then": {
+      "form": null,
+      "ko": "그러고 나서",
+      "lemma": "then",
+      "pos": "adverb",
+      "synonyms": [
+        "next",
+        "afterward"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "packed": {
+      "lemma": "pack",
+      "pos": "verb",
+      "ko": "(pack up) 짐을 싸다, 꾸리다",
+      "form": "과거형",
+      "synonyms": [
+        "bundled",
+        "loaded"
+      ],
+      "ipa": "/pækt/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "(a great many) 아주 많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "costly": {
+      "form": null,
+      "ko": "값비싼",
+      "lemma": "costly",
+      "pos": "adjective",
+      "synonyms": [
+        "expensive",
+        "precious"
+      ],
+      "ipa": "/ˈkɑːstli/"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "물건",
+      "form": "복수형",
+      "synonyms": [
+        "objects",
+        "items"
+      ],
+      "ipa": "/θɪŋz/"
+    },
+    "jewels": {
+      "form": "복수형",
+      "ko": "보석",
+      "lemma": "jewel",
+      "pos": "noun",
+      "synonyms": [
+        "gems"
+      ],
+      "ipa": "/ˈdʒuːəlz/"
+    },
+    "gold": {
+      "lemma": "gold",
+      "pos": "noun",
+      "ko": "금",
+      "form": null,
+      "synonyms": [
+        "bullion"
+      ],
+      "ipa": "/ɡoʊld/"
+    },
+    "silver": {
+      "lemma": "silver",
+      "pos": "noun",
+      "ko": "은, 은제품",
+      "form": null,
+      "synonyms": [
+        "silverware"
+      ],
+      "ipa": "/ˈsɪlvər/"
+    },
+    "trinkets": {
+      "form": "복수형",
+      "ko": "자질구레한 물건, 싸구려 장신구",
+      "lemma": "trinket",
+      "pos": "noun",
+      "synonyms": [
+        "knick-knacks",
+        "baubles",
+        "trifles"
+      ],
+      "ipa": "/ˈtrɪŋkəts/"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "고운, 좋은",
+      "form": null,
+      "synonyms": [
+        "elegant",
+        "splendid"
+      ],
+      "ipa": "/faɪn/"
+    },
+    "dresses": {
+      "lemma": "dress",
+      "pos": "noun",
+      "ko": "드레스, 옷",
+      "form": "복수형",
+      "synonyms": [
+        "gowns",
+        "clothes"
+      ],
+      "ipa": "/ˈdrɛsəz/"
+    },
+    "in": {
+      "form": null,
+      "ko": "~ 안에, ~에서",
+      "lemma": "in",
+      "pos": "preposition",
+      "ipa": "/ɪn/"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "ko": "(in short) 한마디로, 요컨대",
+      "form": null,
+      "synonyms": [
+        "brief"
+      ],
+      "ipa": "/ʃɔːrt/"
+    },
+    "everything": {
+      "form": null,
+      "ko": "모든 것",
+      "lemma": "everything",
+      "pos": "pronoun",
+      "ipa": "/ˈɛvriˌθɪŋ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "ko": "~에 어울리다, 걸맞다",
+      "form": "과거형",
+      "synonyms": [
+        "suited",
+        "befitted"
+      ],
+      "ipa": "/bɪˈkeɪm/"
+    },
+    "royal": {
+      "lemma": "royal",
+      "pos": "adjective",
+      "ko": "왕실의, 왕족의",
+      "form": null,
+      "synonyms": [
+        "regal",
+        "princely"
+      ],
+      "ipa": "/ˈrɔɪəl/"
+    },
+    "bride": {
+      "form": null,
+      "ko": "신부",
+      "lemma": "bride",
+      "pos": "noun",
+      "synonyms": [
+        "wife-to-be"
+      ],
+      "ipa": "/braɪd/"
+    },
+    "gave": {
+      "form": "과거형",
+      "ko": "주다",
+      "lemma": "give",
+      "pos": "verb",
+      "synonyms": [
+        "handed",
+        "provided"
+      ],
+      "ipa": "/ɡeɪv/"
+    },
+    "waiting-maid": {
+      "lemma": "waiting-maid",
+      "pos": "noun",
+      "ko": "시녀, 몸종",
+      "form": null,
+      "synonyms": [
+        "maid",
+        "servant",
+        "attendant"
+      ],
+      "ipa": "/ˈweɪtɪŋ-meɪd/"
+    },
+    "ride": {
+      "form": null,
+      "ko": "(말을) 타고 가다",
+      "lemma": "ride",
+      "pos": "verb",
+      "synonyms": [
+        "travel",
+        "go"
+      ],
+      "ipa": "/raɪd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "(give A into B's hands) A를 B에게 넘겨주다",
+      "form": null,
+      "synonyms": [
+        "hand over",
+        "deliver"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "into": {
+      "form": null,
+      "ko": "~ 안으로",
+      "lemma": "into",
+      "pos": "preposition",
+      "ipa": "/ˈɪntu/"
+    },
+    "bridegroom's": {
+      "lemma": "bridegroom",
+      "pos": "noun",
+      "ko": "신랑의",
+      "form": "소유격",
+      "synonyms": [
+        "groom's"
+      ],
+      "ipa": "/ˈbraɪdˌɡruːmz/"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손; (into one's hands) ~의 손에, ~에게",
+      "form": "복수형",
+      "synonyms": [
+        "care",
+        "keeping"
+      ],
+      "ipa": "/hændz/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "pronoun",
+      "ko": "각자, 각각",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다",
+      "form": "과거형",
+      "synonyms": [
+        "owned",
+        "possessed"
+      ],
+      "ipa": "/hæd/"
+    },
+    "horse": {
+      "form": null,
+      "ko": "말",
+      "lemma": "horse",
+      "pos": "noun",
+      "synonyms": [
+        "steed",
+        "mount"
+      ],
+      "ipa": "/hɔːrs/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "그런데 (이야기를 이어 갈 때)",
+      "form": null,
+      "synonyms": [
+        "well"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "princess's": {
+      "lemma": "princess",
+      "pos": "noun",
+      "ko": "공주의",
+      "form": "소유격",
+      "synonyms": [
+        "royal daughter's"
+      ],
+      "ipa": "/ˈprɪnsɛsɪz/"
+    },
+    "fairy's": {
+      "form": "소유격",
+      "ko": "요정의",
+      "lemma": "fairy",
+      "pos": "noun",
+      "synonyms": [
+        "sprite's"
+      ],
+      "ipa": "/ˈfɛriz/"
+    },
+    "gift": {
+      "form": null,
+      "ko": "선물",
+      "lemma": "gift",
+      "pos": "noun",
+      "synonyms": [
+        "present"
+      ],
+      "ipa": "/ɡɪft/"
+    },
+    "it": {
+      "form": null,
+      "ko": "그것",
+      "lemma": "it",
+      "pos": "pronoun",
+      "ipa": "/ɪt/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "~라고 부르다",
+      "form": "과거분사",
+      "synonyms": [
+        "named"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "falada": {
+      "lemma": "Falada",
+      "pos": "proper-noun",
+      "ko": "팔라다 (공주의 말 이름)",
+      "form": null,
+      "ipa": "/fəˈlɑːdə/"
+    },
+    "could": {
+      "form": "과거형",
+      "ko": "~할 수 있었다",
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ipa": "/kʊd/"
+    },
+    "speak": {
+      "form": null,
+      "ko": "말하다",
+      "lemma": "speak",
+      "pos": "verb",
+      "synonyms": [
+        "talk"
+      ],
+      "ipa": "/spiːk/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "them": {
+      "form": "목적격",
+      "ko": "그들을",
+      "lemma": "they",
+      "pos": "pronoun",
+      "ipa": "/ðɛm/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(set out) 길을 떠나",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": "과거형",
+      "synonyms": [
+        "walked",
+        "headed"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "bed-chamber": {
+      "form": null,
+      "ko": "침실 (옛 표현)",
+      "lemma": "bed-chamber",
+      "pos": "noun",
+      "synonyms": [
+        "bedroom",
+        "chamber"
+      ],
+      "ipa": "/bɛd-ˈtʃeɪmbər/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "집어 들다",
+      "form": "과거형",
+      "synonyms": [
+        "picked up",
+        "grabbed"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "little": {
+      "form": null,
+      "ko": "작은",
+      "lemma": "little",
+      "pos": "adjective",
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "knife": {
+      "form": null,
+      "ko": "칼",
+      "lemma": "knife",
+      "pos": "noun",
+      "synonyms": [
+        "blade"
+      ],
+      "ipa": "/naɪf/"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "verb",
+      "ko": "(cut off) 잘라 내다",
+      "form": "과거형",
+      "synonyms": [
+        "snipped",
+        "clipped"
+      ],
+      "ipa": "/kʌt/"
+    },
+    "lock": {
+      "lemma": "lock",
+      "pos": "noun",
+      "ko": "(머리카락) 한 타래, 한 다발",
+      "form": null,
+      "synonyms": [
+        "tress",
+        "curl"
+      ],
+      "ipa": "/lɑːk/"
+    },
+    "hair": {
+      "form": null,
+      "ko": "머리카락",
+      "lemma": "hair",
+      "pos": "noun",
+      "synonyms": [
+        "locks"
+      ],
+      "ipa": "/hɛr/"
+    },
+    "said": {
+      "form": "과거형",
+      "ko": "말했다",
+      "lemma": "say",
+      "pos": "verb",
+      "synonyms": [
+        "told",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "dear": {
+      "form": null,
+      "ko": "사랑하는, 소중한",
+      "lemma": "dear",
+      "pos": "adjective",
+      "synonyms": [
+        "beloved",
+        "darling"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "is": {
+      "form": "3인칭 단수",
+      "ko": "~이다",
+      "lemma": "be",
+      "pos": "verb",
+      "ipa": "/ɪz/"
+    },
+    "charm": {
+      "lemma": "charm",
+      "pos": "noun",
+      "ko": "부적, 마법의 물건",
+      "form": null,
+      "synonyms": [
+        "amulet",
+        "talisman"
+      ],
+      "ipa": "/tʃɑːrm/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~일지도 모른다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "ko": "(be of use) 쓸모, 도움",
+      "form": null,
+      "synonyms": [
+        "help",
+        "benefit"
+      ],
+      "ipa": "/juːs/"
+    },
+    "you": {
+      "form": null,
+      "ko": "너, 당신",
+      "lemma": "you",
+      "pos": "pronoun",
+      "ipa": "/juː/"
+    },
+    "road": {
+      "lemma": "road",
+      "pos": "noun",
+      "ko": "길, 여행길",
+      "form": null,
+      "synonyms": [
+        "way",
+        "journey"
+      ],
+      "ipa": "/roʊd/"
+    }
+  }
+}
