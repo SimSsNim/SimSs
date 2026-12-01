@@ -1,0 +1,2138 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-02-L3-news",
+  "date": "2026-12-02",
+  "level": 3,
+  "title": "NASA Launches Foundation Model to Support Medical Research",
+  "titleKo": "NASA, 의학 연구를 돕는 기반 모델 공개",
+  "genre": "news",
+  "tags": [
+    "NASA",
+    "health",
+    "AI",
+    "biology",
+    "medicine"
+  ],
+  "source": {
+    "work": "NASA Launches Foundation Model to Support Medical Research",
+    "author": "NASA",
+    "translator": null,
+    "year": 2026,
+    "edition": "NASA News",
+    "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+    "license": "us-government-work",
+    "excerptNote": "첫 5단락 발췌"
+  },
+  "audio": null,
+  "wordCount": 269,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "NASA의 과학자들이 생물학 데이터로 학습한 오픈소스 머신러닝 모델인 BridgeRNA를 만들었으며, 이로써 우주와 지구에서 건강 결과를 개선할 수 있는 연구의 문이 열렸다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "BridgeRNA는 연구자들이 우주비행 환경이 우주비행사에게 어떤 영향을 줄 수 있는지 조사하고, 환자의 생존 결과를 연구하고, 여러 질환과 관련된 유전자를 찾아내고, 여러 암 종류에 걸쳐 약물 민감도를 예측하도록 도울 수 있는 기반 모델이다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3",
+        "s4"
+      ],
+      "ko": "이 모델은 이제 Hugging Face 플랫폼에 공개되어 누구나 내려받아 쓸 수 있으며, 전체 코드베이스는 GitHub에 공개되어 있다. 사용자들은 BridgeRNA 시각화 포털을 방문해 샘플 단위로 모델을 직접 다뤄 볼 수 있다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s5",
+        "s6"
+      ],
+      "ko": "“NASA 기반 모델의 목적은 그것들을 커뮤니티에 공개해 더 많은 혁신과 개발, 탐구를 촉진하는 것입니다.”라고 워싱턴 NASA 본부 최고과학데이터책임자실의 데이터 과학 혁신 책임자 맷 매클루어는 말했다. “테스트에서 본 결과를 바탕으로, 우리는 BridgeRNA가 다른 종류의 장애나 질병, 암에 대한 새로운 치료법이나 치료 방법을 찾는 데 유용할 수 있기를 기대하고 있습니다.”"
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "NASA 팀은 BridgeRNA에게 유전자를 분류하게 하면서 그 정확도를 다른 머신러닝 모델들과 비교하는 방식으로 BridgeRNA를 시험했다. 한 테스트에서는 일부 데이터를 일부러 가린 종양 프로필을 BridgeRNA에게 평가하게 해, 그래도 데이터 세트의 나머지를 채울 수 있는지 확인했다. 팀이 데이터의 70%를 지웠을 때에도 이 모델은 예측한 유전자 발현과 실제로 측정한 유전자 발현 사이에서 거의 0.90의 상관관계(1.0이 완벽한 상관관계)를 유지했다. 이는 BridgeRNA보다 세 배 넘게 큰 모델 하나를 포함해, 함께 시험한 다른 모델들보다 더 뛰어난 성능이다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "ko": "NASA의 과학자들이 생물학 데이터로 학습한 오픈소스 머신러닝 모델인 BridgeRNA를 만들었으며, 이로써 우주와 지구에서 건강 결과를 개선할 수 있는 연구의 문이 열렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, study patient survival outcomes, identify genes associated with different conditions, and predict drug sensitivity across different cancer types.",
+      "ko": "BridgeRNA는 연구자들이 우주비행 환경이 우주비행사에게 어떤 영향을 줄 수 있는지 조사하고, 환자의 생존 결과를 연구하고, 여러 질환과 관련된 유전자를 찾아내고, 여러 암 종류에 걸쳐 약물 민감도를 예측하도록 도울 수 있는 기반 모델이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "The model is now publicly available on the platform Hugging Face for anyone to download and use, with the complete codebase published on GitHub.",
+      "ko": "이 모델은 이제 Hugging Face 플랫폼에 공개되어 누구나 내려받아 쓸 수 있으며, 전체 코드베이스는 GitHub에 공개되어 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p3",
+      "en": "Users can visit the BridgeRNA visualization portal to interact with the model at the sample level.",
+      "ko": "사용자들은 BridgeRNA 시각화 포털을 방문해 샘플 단위로 모델을 직접 다뤄 볼 수 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p4",
+      "en": "“The purpose of NASA’s foundation models is to release them to the community to spur further innovation, development, and exploration,” said Matt McClure, data science innovation lead at the Office of the Chief Science Data Officer, NASA Headquarters, Washington.",
+      "ko": "“NASA 기반 모델의 목적은 그것들을 커뮤니티에 공개해 더 많은 혁신과 개발, 탐구를 촉진하는 것입니다.”라고 워싱턴 NASA 본부 최고과학데이터책임자실의 데이터 과학 혁신 책임자 맷 매클루어는 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p4",
+      "en": "“We’re hoping, based on what we’ve seen in our testing, that BridgeRNA can potentially be useful for identifying new therapies or treatments to other types of disorders, diseases, or cancers.”",
+      "ko": "“테스트에서 본 결과를 바탕으로, 우리는 BridgeRNA가 다른 종류의 장애나 질병, 암에 대한 새로운 치료법이나 치료 방법을 찾는 데 유용할 수 있기를 기대하고 있습니다.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p5",
+      "en": "The NASA team tested BridgeRNA by making it classify genes while comparing its accuracy to other machine learning models.",
+      "ko": "NASA 팀은 BridgeRNA에게 유전자를 분류하게 하면서 그 정확도를 다른 머신러닝 모델들과 비교하는 방식으로 BridgeRNA를 시험했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p5",
+      "en": "In one test, BridgeRNA was asked to evaluate tumor profiles with some data purposely masked to see if it could still fill in the rest of the dataset.",
+      "ko": "한 테스트에서는 일부 데이터를 일부러 가린 종양 프로필을 BridgeRNA에게 평가하게 해, 그래도 데이터 세트의 나머지를 채울 수 있는지 확인했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p5",
+      "en": "The model maintained a correlation of nearly 0.90 between predicted and measured gene expression (with 1.0 being a perfect correlation), even when the team removed 70% of the data.",
+      "ko": "팀이 데이터의 70%를 지웠을 때에도 이 모델은 예측한 유전자 발현과 실제로 측정한 유전자 발현 사이에서 거의 0.90의 상관관계(1.0이 완벽한 상관관계)를 유지했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p5",
+      "en": "This represents stronger performance compared to other models tested, including one that was over three times as large as BridgeRNA.",
+      "ko": "이는 BridgeRNA보다 세 배 넘게 큰 모델 하나를 포함해, 함께 시험한 다른 모델들보다 더 뛰어난 성능이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "open-source",
+      "pos": "adjective",
+      "meaningKo": "소스 코드가 공개된, 누구나 쓰고 고칠 수 있는",
+      "ipa": "/ˈoʊpən ˌsɔrs/",
+      "synonyms": [
+        "publicly available",
+        "free to use"
+      ],
+      "matchText": "open-source",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Many students learn to code with open-source software.",
+        "ko": "많은 학생들이 오픈소스 소프트웨어로 코딩을 배운다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "investigate",
+      "pos": "verb",
+      "meaningKo": "조사하다, 연구하다",
+      "ipa": "/ɪnˈvɛstəˌɡeɪt/",
+      "synonyms": [
+        "examine",
+        "study",
+        "look into"
+      ],
+      "matchText": "investigate",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Doctors are investigating why the patient feels tired.",
+        "ko": "의사들은 그 환자가 왜 피곤함을 느끼는지 조사하고 있다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "spur",
+      "pos": "verb",
+      "meaningKo": "자극하다, 촉진하다",
+      "ipa": "/spɝ/",
+      "synonyms": [
+        "encourage",
+        "boost",
+        "drive"
+      ],
+      "matchText": "spur",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Lower prices could spur more people to buy electric cars.",
+        "ko": "가격이 내려가면 더 많은 사람이 전기차를 사도록 자극할 수 있다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "purposely",
+      "pos": "adverb",
+      "meaningKo": "일부러, 고의로",
+      "ipa": "/ˈpɝpəsli/",
+      "synonyms": [
+        "deliberately",
+        "intentionally",
+        "on purpose"
+      ],
+      "matchText": "purposely",
+      "sentenceId": "s8",
+      "example": {
+        "en": "She purposely left the door open for the cat.",
+        "ko": "그녀는 고양이를 위해 일부러 문을 열어 두었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "correlation",
+      "pos": "noun",
+      "meaningKo": "상관관계",
+      "ipa": "/ˌkɔrəˈleɪʃən/",
+      "synonyms": [
+        "connection",
+        "relationship",
+        "link"
+      ],
+      "matchText": "correlation",
+      "sentenceId": "s9",
+      "example": {
+        "en": "There is a strong correlation between sleep and memory.",
+        "ko": "수면과 기억력 사이에는 강한 상관관계가 있다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "Scientists at NASA",
+          "role": "S",
+          "sub": false,
+          "ko": "NASA의 과학자들이"
+        },
+        {
+          "text": "have created",
+          "role": "V",
+          "sub": false,
+          "ko": "만들었다"
+        },
+        {
+          "text": "BridgeRNA,",
+          "role": "O",
+          "sub": false,
+          "ko": "BridgeRNA를,"
+        },
+        {
+          "text": "an open-source machine learning model trained on biological data,",
+          "role": "M",
+          "sub": false,
+          "ko": "(즉) 생물학 데이터로 학습된 오픈소스 머신러닝 모델을,"
+        },
+        {
+          "text": "opening the door for studies",
+          "role": "M",
+          "sub": false,
+          "ko": "(그리고) 연구의 문을 열면서"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그 연구는)"
+        },
+        {
+          "text": "could improve",
+          "role": "V",
+          "sub": true,
+          "ko": "개선할 수 있는"
+        },
+        {
+          "text": "health outcomes",
+          "role": "O",
+          "sub": true,
+          "ko": "건강 결과를"
+        },
+        {
+          "text": "in space and on Earth.",
+          "role": "M",
+          "sub": true,
+          "ko": "우주와 지구에서"
+        }
+      ],
+      "skeleton": "Scientists have created BridgeRNA",
+      "explanation": "핵심은 'Scientists ... have created BridgeRNA(과학자들이 BridgeRNA를 만들었다)'이다. 쉼표 뒤 'an open-source ... data'는 BridgeRNA가 무엇인지 풀어 주는 동격 설명이고, 그 안의 trained는 '학습된'이라는 뜻으로 model을 꾸민다. 'opening the door ...'는 앞 내용의 결과를 덧붙이는 분사구문이며, that 이하는 studies를 꾸미는 관계사절이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "In one test,",
+          "role": "M",
+          "sub": false,
+          "ko": "한 테스트에서"
+        },
+        {
+          "text": "BridgeRNA",
+          "role": "S",
+          "sub": false,
+          "ko": "BridgeRNA는"
+        },
+        {
+          "text": "was asked",
+          "role": "V",
+          "sub": false,
+          "ko": "요청받았다"
+        },
+        {
+          "text": "to evaluate tumor profiles",
+          "role": "C",
+          "sub": false,
+          "ko": "종양 프로필을 평가하도록"
+        },
+        {
+          "text": "with some data purposely masked",
+          "role": "M",
+          "sub": false,
+          "ko": "일부 데이터가 일부러 가려진 채로"
+        },
+        {
+          "text": "to see",
+          "role": "M",
+          "sub": false,
+          "ko": "확인하기 위해"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~인지"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "그것이"
+        },
+        {
+          "text": "could still fill in",
+          "role": "V",
+          "sub": true,
+          "ko": "여전히 채울 수 있는지"
+        },
+        {
+          "text": "the rest of the dataset.",
+          "role": "O",
+          "sub": true,
+          "ko": "데이터 세트의 나머지를"
+        }
+      ],
+      "skeleton": "BridgeRNA was asked to evaluate tumor profiles",
+      "explanation": "'ask A to B(A에게 B하라고 요청하다)'가 수동태가 되어 'A was asked to B(A는 B하도록 요청받았다)'가 되었다. 'with + 명사 + 과거분사'는 '~가 …된 채로'라는 뜻의 부대상황이다. 'to see'는 목적(~하기 위해)을 나타내고, 'if ~'는 '~인지 아닌지'라는 명사절로 see의 목적어 역할을 한다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "This",
+          "role": "S",
+          "sub": false,
+          "ko": "이것은"
+        },
+        {
+          "text": "represents",
+          "role": "V",
+          "sub": false,
+          "ko": "나타낸다"
+        },
+        {
+          "text": "stronger performance",
+          "role": "O",
+          "sub": false,
+          "ko": "더 강한 성능을"
+        },
+        {
+          "text": "compared to other models tested,",
+          "role": "M",
+          "sub": false,
+          "ko": "시험된 다른 모델들과 비교해"
+        },
+        {
+          "text": "including one",
+          "role": "M",
+          "sub": false,
+          "ko": "하나를 포함해서"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그것은)"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "over three times as large as BridgeRNA.",
+          "role": "C",
+          "sub": true,
+          "ko": "BridgeRNA보다 세 배 넘게 큰"
+        }
+      ],
+      "skeleton": "This represents stronger performance",
+      "explanation": "주어 This는 앞 문장의 결과 전체를 가리킨다. 'compared to ~'는 '~와 비교하여', 'models tested'는 과거분사 tested가 뒤에서 models를 꾸며 '시험된 모델들'이 된다. 'including one that ~'에서 one은 model을 대신하고, that 이하 관계사절이 그 모델을 설명한다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "현재완료 have + 과거분사 (have created)",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "have created"
+      ],
+      "explanation": "'have created'는 현재완료로, 과거에 만든 일이 지금까지 이어져 '이제 결과물이 있다'는 느낌을 준다. 뉴스 첫 문장에서 '최근에 ~했다(그래서 지금 ~가 있다)'를 알릴 때 자주 쓴다. 특정한 과거 시점(yesterday, in 2020 등)과는 함께 쓰지 않는다.",
+      "example": {
+        "en": "Our school has opened a new library.",
+        "ko": "우리 학교가 새 도서관을 열었다(그래서 지금 있다)."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "배수 비교 (three times as large as)",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "three times as large as"
+      ],
+      "explanation": "'숫자 + times + as 형용사 as A'는 'A보다 ~배 …한'이라는 뜻이다. 'three times as large as BridgeRNA'는 'BridgeRNA보다 세 배 큰'이다. 앞의 over는 '~이 넘는'이라는 뜻이라 '세 배가 넘게 큰'이 된다. 두 배는 보통 twice를 써서 'twice as large as'라고 한다.",
+      "example": {
+        "en": "This room is twice as large as my bedroom.",
+        "ko": "이 방은 내 침실보다 두 배 크다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "전치사 by + 동명사 (by making ~)",
+      "tags": [
+        "동명사",
+        "전치사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "by making it classify genes"
+      ],
+      "explanation": "'by + -ing'는 '~함으로써, ~하는 방식으로'라는 뜻으로 방법을 나타낸다. 전치사 뒤에는 동사원형이 아니라 동명사(-ing)가 온다. 또 'make + 목적어 + 동사원형'은 '~가 …하게 하다'라는 사역 구문이라 'making it classify genes'는 '그것(BridgeRNA)이 유전자를 분류하게 함으로써'가 된다.",
+      "example": {
+        "en": "You can improve your English by reading every day.",
+        "ko": "매일 읽음으로써 영어 실력을 늘릴 수 있다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "scientists": {
+      "lemma": "scientist",
+      "pos": "noun",
+      "ko": "과학자들",
+      "form": "복수형",
+      "synonyms": [
+        "researcher",
+        "expert"
+      ],
+      "ipa": "/ˈsaɪəntɪsts/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서, ~의 (소속)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "nasa": {
+      "lemma": "NASA",
+      "pos": "proper-noun",
+      "ko": "나사 (미국 항공우주국)",
+      "form": null,
+      "ipa": "/ˈnæsə/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "~했다 (현재완료)",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "created": {
+      "lemma": "create",
+      "pos": "verb",
+      "ko": "만들다, 개발하다",
+      "form": "과거분사",
+      "synonyms": [
+        "build",
+        "develop",
+        "make"
+      ],
+      "ipa": "/kriˈeɪtəd/"
+    },
+    "bridgerna": {
+      "lemma": "BridgeRNA",
+      "pos": "proper-noun",
+      "ko": "브리지RNA (NASA의 생물학 기반 AI 모델 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "open-source": {
+      "lemma": "open-source",
+      "pos": "adjective",
+      "ko": "오픈소스의, 소스 코드가 공개된",
+      "form": null,
+      "synonyms": [
+        "publicly available",
+        "free"
+      ],
+      "ipa": "/ˈoʊpən-sɔːrs/"
+    },
+    "machine": {
+      "lemma": "machine",
+      "pos": "noun",
+      "ko": "기계 (machine learning: 머신러닝)",
+      "form": null,
+      "synonyms": [
+        "computer",
+        "device"
+      ],
+      "ipa": "/məˈʃiːn/"
+    },
+    "learning": {
+      "lemma": "learning",
+      "pos": "noun",
+      "ko": "학습 (machine learning: 머신러닝)",
+      "form": null,
+      "synonyms": [
+        "training",
+        "study"
+      ],
+      "ipa": "/ˈlɜːrnɪŋ/"
+    },
+    "model": {
+      "lemma": "model",
+      "pos": "noun",
+      "ko": "모델 (AI 프로그램)",
+      "form": null,
+      "synonyms": [
+        "system",
+        "program"
+      ],
+      "ipa": "/ˈmɑːdəl/"
+    },
+    "trained": {
+      "lemma": "train",
+      "pos": "verb",
+      "ko": "학습시키다, 훈련시키다",
+      "form": "과거분사",
+      "synonyms": [
+        "teach",
+        "educate"
+      ],
+      "ipa": "/treɪnd/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~로 (바탕), ~에서, ~에 (플랫폼)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "biological": {
+      "lemma": "biological",
+      "pos": "adjective",
+      "ko": "생물학의, 생물의",
+      "form": null,
+      "synonyms": [
+        "living",
+        "life-science"
+      ],
+      "ipa": "/ˌbaɪəˈlɑːdʒɪkəl/"
+    },
+    "data": {
+      "lemma": "data",
+      "pos": "noun",
+      "ko": "데이터, 자료",
+      "form": null,
+      "synonyms": [
+        "information",
+        "figures"
+      ],
+      "ipa": "/ˈdeɪtə/"
+    },
+    "opening": {
+      "lemma": "open",
+      "pos": "verb",
+      "ko": "열다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "unlock",
+        "start"
+      ],
+      "ipa": "/ˈoʊpənɪŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "door": {
+      "lemma": "door",
+      "pos": "noun",
+      "ko": "문 (open the door: 길을 열다)",
+      "form": null,
+      "synonyms": [
+        "gateway",
+        "way"
+      ],
+      "ipa": "/dɔːr/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위한, ~에게",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "studies": {
+      "lemma": "study",
+      "pos": "noun",
+      "ko": "연구들",
+      "form": "복수형",
+      "synonyms": [
+        "research",
+        "investigation"
+      ],
+      "ipa": "/ˈstʌdiz/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사), ~라는 것 (접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "could": {
+      "lemma": "could",
+      "pos": "auxiliary",
+      "ko": "~할 수 있을 것이다",
+      "form": null,
+      "ipa": "/kʊd/"
+    },
+    "improve": {
+      "lemma": "improve",
+      "pos": "verb",
+      "ko": "개선하다, 향상시키다",
+      "form": null,
+      "synonyms": [
+        "better",
+        "enhance",
+        "boost"
+      ],
+      "ipa": "/ˌɪmˈpruːv/"
+    },
+    "health": {
+      "lemma": "health",
+      "pos": "noun",
+      "ko": "건강",
+      "form": null,
+      "synonyms": [
+        "wellness",
+        "well-being"
+      ],
+      "ipa": "/hɛlθ/"
+    },
+    "outcomes": {
+      "lemma": "outcome",
+      "pos": "noun",
+      "ko": "결과",
+      "form": "복수형",
+      "synonyms": [
+        "result",
+        "effect"
+      ],
+      "ipa": "/ˈaʊtˌkʌmz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "space": {
+      "lemma": "space",
+      "pos": "noun",
+      "ko": "우주",
+      "form": null,
+      "synonyms": [
+        "outer space",
+        "cosmos"
+      ],
+      "ipa": "/speɪs/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "earth": {
+      "lemma": "Earth",
+      "pos": "proper-noun",
+      "ko": "지구",
+      "form": null,
+      "ipa": "/ɜːrθ/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "foundation": {
+      "lemma": "foundation",
+      "pos": "noun",
+      "ko": "기반, 토대 (foundation model: 기반 모델)",
+      "form": null,
+      "synonyms": [
+        "base",
+        "basis"
+      ],
+      "ipa": "/faʊnˈdeɪʃən/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "ko": "돕다",
+      "form": null,
+      "synonyms": [
+        "assist",
+        "support",
+        "aid"
+      ],
+      "ipa": "/hɛlp/"
+    },
+    "researchers": {
+      "lemma": "researcher",
+      "pos": "noun",
+      "ko": "연구자들",
+      "form": "복수형",
+      "synonyms": [
+        "scientist",
+        "investigator"
+      ],
+      "ipa": "/ˈriːsərtʃərz/"
+    },
+    "investigate": {
+      "lemma": "investigate",
+      "pos": "verb",
+      "ko": "조사하다, 연구하다",
+      "form": null,
+      "synonyms": [
+        "examine",
+        "study",
+        "look into"
+      ],
+      "ipa": "/ˌɪnˈvɛstəˌɡeɪt/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "어떻게, 얼마나",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "spaceflight": {
+      "lemma": "spaceflight",
+      "pos": "noun",
+      "ko": "우주비행",
+      "form": null,
+      "synonyms": [
+        "space travel"
+      ],
+      "ipa": null
+    },
+    "conditions": {
+      "lemma": "condition",
+      "pos": "noun",
+      "ko": "환경, 조건 / 질환, 병",
+      "form": "복수형",
+      "synonyms": [
+        "environment",
+        "disease"
+      ],
+      "ipa": "/kənˈdɪʃənz/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할 수도 있다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "affect": {
+      "lemma": "affect",
+      "pos": "verb",
+      "ko": "영향을 주다",
+      "form": null,
+      "synonyms": [
+        "influence",
+        "impact"
+      ],
+      "ipa": "/əˈfɛkt/"
+    },
+    "astronauts": {
+      "lemma": "astronaut",
+      "pos": "noun",
+      "ko": "우주비행사들",
+      "form": "복수형",
+      "synonyms": [
+        "spaceman",
+        "cosmonaut"
+      ],
+      "ipa": "/ˈæstrəˌnɔːts/"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "verb",
+      "ko": "연구하다",
+      "form": null,
+      "synonyms": [
+        "examine",
+        "research"
+      ],
+      "ipa": "/ˈstʌdi/"
+    },
+    "patient": {
+      "lemma": "patient",
+      "pos": "noun",
+      "ko": "환자",
+      "form": null,
+      "synonyms": [
+        "sick person"
+      ],
+      "ipa": "/ˈpeɪʃənt/"
+    },
+    "survival": {
+      "lemma": "survival",
+      "pos": "noun",
+      "ko": "생존",
+      "form": null,
+      "synonyms": [
+        "living",
+        "staying alive"
+      ],
+      "ipa": "/sərˈvaɪvəl/"
+    },
+    "identify": {
+      "lemma": "identify",
+      "pos": "verb",
+      "ko": "찾아내다, 확인하다",
+      "form": null,
+      "synonyms": [
+        "find",
+        "detect",
+        "pinpoint"
+      ],
+      "ipa": "/aɪˈdɛntəˌfaɪ/"
+    },
+    "genes": {
+      "lemma": "gene",
+      "pos": "noun",
+      "ko": "유전자들",
+      "form": "복수형",
+      "synonyms": [
+        "DNA unit"
+      ],
+      "ipa": "/dʒiːnz/"
+    },
+    "associated": {
+      "lemma": "associate",
+      "pos": "verb",
+      "ko": "연관시키다 (associated with: ~와 관련된)",
+      "form": "과거분사",
+      "synonyms": [
+        "connect",
+        "link"
+      ],
+      "ipa": "/əˈsoʊsiˌeɪtɪd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와, ~을 가지고, ~한 채로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "ko": "다양한, 서로 다른",
+      "form": null,
+      "synonyms": [
+        "various",
+        "diverse"
+      ],
+      "ipa": "/ˈdɪfərənt/"
+    },
+    "predict": {
+      "lemma": "predict",
+      "pos": "verb",
+      "ko": "예측하다",
+      "form": null,
+      "synonyms": [
+        "forecast",
+        "estimate"
+      ],
+      "ipa": "/prɪˈdɪkt/"
+    },
+    "drug": {
+      "lemma": "drug",
+      "pos": "noun",
+      "ko": "약, 약물",
+      "form": null,
+      "synonyms": [
+        "medicine",
+        "medication"
+      ],
+      "ipa": "/drʌɡ/"
+    },
+    "sensitivity": {
+      "lemma": "sensitivity",
+      "pos": "noun",
+      "ko": "민감도, 반응성",
+      "form": null,
+      "synonyms": [
+        "responsiveness",
+        "susceptibility"
+      ],
+      "ipa": "/ˌsɛnsɪˈtɪvɪti/"
+    },
+    "across": {
+      "lemma": "across",
+      "pos": "preposition",
+      "ko": "~에 걸쳐",
+      "form": null,
+      "ipa": "/əˈkrɔːs/"
+    },
+    "cancer": {
+      "lemma": "cancer",
+      "pos": "noun",
+      "ko": "암",
+      "form": null,
+      "synonyms": [
+        "tumor",
+        "malignancy"
+      ],
+      "ipa": "/ˈkænsər/"
+    },
+    "types": {
+      "lemma": "type",
+      "pos": "noun",
+      "ko": "종류, 유형",
+      "form": "복수형",
+      "synonyms": [
+        "kind",
+        "sort"
+      ],
+      "ipa": "/taɪps/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 지금",
+      "form": null,
+      "synonyms": [
+        "currently",
+        "presently"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "publicly": {
+      "lemma": "publicly",
+      "pos": "adverb",
+      "ko": "공개적으로, 누구나 볼 수 있게",
+      "form": null,
+      "synonyms": [
+        "openly"
+      ],
+      "ipa": "/ˈpʌblɪkli/"
+    },
+    "available": {
+      "lemma": "available",
+      "pos": "adjective",
+      "ko": "이용할 수 있는",
+      "form": null,
+      "synonyms": [
+        "accessible",
+        "obtainable"
+      ],
+      "ipa": "/əˈveɪləbəl/"
+    },
+    "platform": {
+      "lemma": "platform",
+      "pos": "noun",
+      "ko": "플랫폼 (서비스 공간)",
+      "form": null,
+      "synonyms": [
+        "site",
+        "service"
+      ],
+      "ipa": "/ˈplætˌfɔːrm/"
+    },
+    "hugging": {
+      "lemma": "Hugging Face",
+      "pos": "proper-noun",
+      "ko": "허깅 (Hugging Face: AI 모델 공유 플랫폼 이름)",
+      "form": null,
+      "ipa": "/ˈhʌɡɪŋ/"
+    },
+    "face": {
+      "lemma": "Hugging Face",
+      "pos": "proper-noun",
+      "ko": "페이스 (Hugging Face: AI 모델 공유 플랫폼 이름)",
+      "form": null,
+      "ipa": "/feɪs/"
+    },
+    "anyone": {
+      "lemma": "anyone",
+      "pos": "pronoun",
+      "ko": "누구나",
+      "form": null,
+      "ipa": "/ˈɛniˌwʌn/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기 위해, ~하는 것 (to부정사), ~에게, ~로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "download": {
+      "lemma": "download",
+      "pos": "verb",
+      "ko": "내려받다, 다운로드하다",
+      "form": null,
+      "synonyms": [
+        "get",
+        "save"
+      ],
+      "ipa": "/ˈdaʊnˌloʊd/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "사용하다",
+      "form": null,
+      "synonyms": [
+        "utilize",
+        "employ"
+      ],
+      "ipa": "/juːs/"
+    },
+    "complete": {
+      "lemma": "complete",
+      "pos": "adjective",
+      "ko": "전체의, 완전한",
+      "form": null,
+      "synonyms": [
+        "full",
+        "entire",
+        "whole"
+      ],
+      "ipa": "/kəmˈpliːt/"
+    },
+    "codebase": {
+      "lemma": "codebase",
+      "pos": "noun",
+      "ko": "코드베이스 (프로그램 소스 코드 전체)",
+      "form": null,
+      "synonyms": [
+        "source code"
+      ],
+      "ipa": "/ˈkoʊdˌbeɪs/"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "ko": "공개하다, 발표하다",
+      "form": "과거분사",
+      "synonyms": [
+        "release",
+        "post"
+      ],
+      "ipa": "/ˈpʌblɪʃt/"
+    },
+    "github": {
+      "lemma": "GitHub",
+      "pos": "proper-noun",
+      "ko": "깃허브 (코드 공유 사이트)",
+      "form": null,
+      "ipa": "/ˈɡɪthəb/"
+    },
+    "users": {
+      "lemma": "user",
+      "pos": "noun",
+      "ko": "사용자들",
+      "form": "복수형",
+      "synonyms": [
+        "people",
+        "visitor"
+      ],
+      "ipa": "/ˈjuːzərz/"
+    },
+    "visit": {
+      "lemma": "visit",
+      "pos": "verb",
+      "ko": "방문하다",
+      "form": null,
+      "synonyms": [
+        "go to",
+        "access"
+      ],
+      "ipa": "/ˈvɪzɪt/"
+    },
+    "visualization": {
+      "lemma": "visualization",
+      "pos": "noun",
+      "ko": "시각화",
+      "form": null,
+      "synonyms": [
+        "display",
+        "graphic"
+      ],
+      "ipa": "/ˌvɪʒwələˈzeɪʃən/"
+    },
+    "portal": {
+      "lemma": "portal",
+      "pos": "noun",
+      "ko": "포털 (웹 사이트 입구)",
+      "form": null,
+      "synonyms": [
+        "website",
+        "gateway"
+      ],
+      "ipa": "/ˈpɔːrtəl/"
+    },
+    "interact": {
+      "lemma": "interact",
+      "pos": "verb",
+      "ko": "상호작용하다, 직접 다뤄 보다",
+      "form": null,
+      "synonyms": [
+        "engage",
+        "work with"
+      ],
+      "ipa": "/ˌɪntəˈrækt/"
+    },
+    "sample": {
+      "lemma": "sample",
+      "pos": "noun",
+      "ko": "샘플, 표본",
+      "form": null,
+      "synonyms": [
+        "specimen",
+        "example"
+      ],
+      "ipa": "/ˈsæmpəl/"
+    },
+    "level": {
+      "lemma": "level",
+      "pos": "noun",
+      "ko": "수준, 단위",
+      "form": null,
+      "synonyms": [
+        "scale",
+        "degree"
+      ],
+      "ipa": "/ˈlɛvəl/"
+    },
+    "purpose": {
+      "lemma": "purpose",
+      "pos": "noun",
+      "ko": "목적",
+      "form": null,
+      "synonyms": [
+        "aim",
+        "goal"
+      ],
+      "ipa": "/ˈpɜːrpəs/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "nasa's": {
+      "lemma": "NASA",
+      "pos": "proper-noun",
+      "ko": "나사의 (미국 항공우주국)",
+      "form": "소유격",
+      "ipa": "/ˈnæsəz/"
+    },
+    "models": {
+      "lemma": "model",
+      "pos": "noun",
+      "ko": "모델들",
+      "form": "복수형",
+      "synonyms": [
+        "system",
+        "program"
+      ],
+      "ipa": "/ˈmɑːdəlz/"
+    },
+    "release": {
+      "lemma": "release",
+      "pos": "verb",
+      "ko": "공개하다, 내놓다",
+      "form": null,
+      "synonyms": [
+        "publish",
+        "share"
+      ],
+      "ipa": "/riˈliːs/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "community": {
+      "lemma": "community",
+      "pos": "noun",
+      "ko": "커뮤니티, 공동체",
+      "form": null,
+      "synonyms": [
+        "public",
+        "group"
+      ],
+      "ipa": "/kəˈmjuːnəti/"
+    },
+    "spur": {
+      "lemma": "spur",
+      "pos": "verb",
+      "ko": "자극하다, 촉진하다",
+      "form": null,
+      "synonyms": [
+        "encourage",
+        "boost",
+        "drive"
+      ],
+      "ipa": "/spɜːr/"
+    },
+    "further": {
+      "lemma": "further",
+      "pos": "adjective",
+      "ko": "더 많은, 추가의",
+      "form": null,
+      "synonyms": [
+        "more",
+        "additional"
+      ],
+      "ipa": "/ˈfɜːrðər/"
+    },
+    "innovation": {
+      "lemma": "innovation",
+      "pos": "noun",
+      "ko": "혁신",
+      "form": null,
+      "synonyms": [
+        "invention",
+        "new idea"
+      ],
+      "ipa": "/ˌɪnəˈveɪʃən/"
+    },
+    "development": {
+      "lemma": "development",
+      "pos": "noun",
+      "ko": "개발, 발전",
+      "form": null,
+      "synonyms": [
+        "growth",
+        "progress"
+      ],
+      "ipa": "/dɪˈvɛləpmənt/"
+    },
+    "exploration": {
+      "lemma": "exploration",
+      "pos": "noun",
+      "ko": "탐구, 탐사",
+      "form": null,
+      "synonyms": [
+        "discovery",
+        "investigation"
+      ],
+      "ipa": "/ˌɛkspləˈreɪʃən/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "state",
+        "tell"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "matt": {
+      "lemma": "Matt",
+      "pos": "proper-noun",
+      "ko": "맷 (사람 이름)",
+      "form": null,
+      "ipa": "/mæt/"
+    },
+    "mcclure": {
+      "lemma": "McClure",
+      "pos": "proper-noun",
+      "ko": "매클루어 (성)",
+      "form": null,
+      "ipa": "/məˈkluːr/"
+    },
+    "science": {
+      "lemma": "science",
+      "pos": "noun",
+      "ko": "과학",
+      "form": null,
+      "synonyms": [
+        "research",
+        "study"
+      ],
+      "ipa": "/ˈsaɪəns/"
+    },
+    "lead": {
+      "lemma": "lead",
+      "pos": "noun",
+      "ko": "책임자, 리더",
+      "form": null,
+      "synonyms": [
+        "leader",
+        "head"
+      ],
+      "ipa": "/lɛd/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실, 부서 (Office: ~실)",
+      "form": null,
+      "synonyms": [
+        "department",
+        "bureau"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "chief": {
+      "lemma": "chief",
+      "pos": "adjective",
+      "ko": "최고의, 수석의",
+      "form": null,
+      "synonyms": [
+        "head",
+        "top",
+        "main"
+      ],
+      "ipa": "/tʃiːf/"
+    },
+    "officer": {
+      "lemma": "officer",
+      "pos": "noun",
+      "ko": "책임자, 임원",
+      "form": null,
+      "synonyms": [
+        "official",
+        "executive"
+      ],
+      "ipa": "/ˈɔːfəsər/"
+    },
+    "headquarters": {
+      "lemma": "headquarters",
+      "pos": "noun",
+      "ko": "본부",
+      "form": null,
+      "synonyms": [
+        "head office",
+        "main office"
+      ],
+      "ipa": "/ˈhɛdˌkwɔːrtərz/"
+    },
+    "washington": {
+      "lemma": "Washington",
+      "pos": "proper-noun",
+      "ko": "워싱턴 (미국 수도)",
+      "form": null,
+      "ipa": "/ˈwɑːʃɪŋtən/"
+    },
+    "we're": {
+      "lemma": "we are",
+      "pos": "pronoun",
+      "ko": "우리는 ~하고 있다",
+      "form": "줄임말",
+      "ipa": "/wiːr/"
+    },
+    "hoping": {
+      "lemma": "hope",
+      "pos": "verb",
+      "ko": "바라다, 기대하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "wish",
+        "expect"
+      ],
+      "ipa": "/ˈhoʊpɪŋ/"
+    },
+    "based": {
+      "lemma": "base",
+      "pos": "verb",
+      "ko": "~에 근거하다 (based on: ~을 바탕으로)",
+      "form": "과거분사",
+      "synonyms": [
+        "ground",
+        "build"
+      ],
+      "ipa": "/beɪst/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "~하는 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "we've": {
+      "lemma": "we have",
+      "pos": "pronoun",
+      "ko": "우리는 ~했다",
+      "form": "줄임말",
+      "ipa": "/wiːv/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거분사",
+      "synonyms": [
+        "observe",
+        "notice"
+      ],
+      "ipa": "/siːn/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "testing": {
+      "lemma": "testing",
+      "pos": "noun",
+      "ko": "테스트, 시험",
+      "form": null,
+      "synonyms": [
+        "trial",
+        "check"
+      ],
+      "ipa": "/ˈtɛstɪŋ/"
+    },
+    "potentially": {
+      "lemma": "potentially",
+      "pos": "adverb",
+      "ko": "잠재적으로, 어쩌면",
+      "form": null,
+      "synonyms": [
+        "possibly",
+        "perhaps"
+      ],
+      "ipa": "/pəˈtɛnʃəli/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~가 되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "useful": {
+      "lemma": "useful",
+      "pos": "adjective",
+      "ko": "유용한, 쓸모 있는",
+      "form": null,
+      "synonyms": [
+        "helpful",
+        "valuable"
+      ],
+      "ipa": "/ˈjuːsfəl/"
+    },
+    "identifying": {
+      "lemma": "identify",
+      "pos": "verb",
+      "ko": "찾아내다, 밝혀내다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "find",
+        "discover"
+      ],
+      "ipa": "/aɪˈdɛntəˌfaɪɪŋ/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "novel",
+        "fresh"
+      ],
+      "ipa": "/nuː/"
+    },
+    "therapies": {
+      "lemma": "therapy",
+      "pos": "noun",
+      "ko": "치료법들",
+      "form": "복수형",
+      "synonyms": [
+        "treatment",
+        "cure"
+      ],
+      "ipa": "/ˈθɛrəpiz/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "treatments": {
+      "lemma": "treatment",
+      "pos": "noun",
+      "ko": "치료, 치료 방법",
+      "form": "복수형",
+      "synonyms": [
+        "therapy",
+        "remedy"
+      ],
+      "ipa": "/ˈtriːtmənts/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "another",
+        "different"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "disorders": {
+      "lemma": "disorder",
+      "pos": "noun",
+      "ko": "장애, 질환",
+      "form": "복수형",
+      "synonyms": [
+        "illness",
+        "condition"
+      ],
+      "ipa": "/dɪˈsɔːrdərz/"
+    },
+    "diseases": {
+      "lemma": "disease",
+      "pos": "noun",
+      "ko": "질병들",
+      "form": "복수형",
+      "synonyms": [
+        "illness",
+        "sickness"
+      ],
+      "ipa": "/dɪˈziːzəz/"
+    },
+    "cancers": {
+      "lemma": "cancer",
+      "pos": "noun",
+      "ko": "암 (여러 종류)",
+      "form": "복수형",
+      "synonyms": [
+        "tumor"
+      ],
+      "ipa": "/ˈkænsərz/"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "ko": "팀",
+      "form": null,
+      "synonyms": [
+        "group",
+        "crew"
+      ],
+      "ipa": "/tiːm/"
+    },
+    "tested": {
+      "lemma": "test",
+      "pos": "verb",
+      "ko": "시험하다",
+      "form": "과거형",
+      "synonyms": [
+        "try out",
+        "check",
+        "examine"
+      ],
+      "ipa": "/ˈtɛstɪd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~함으로써 (방법)",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 하다 (사역)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "have",
+        "get"
+      ],
+      "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "classify": {
+      "lemma": "classify",
+      "pos": "verb",
+      "ko": "분류하다",
+      "form": null,
+      "synonyms": [
+        "sort",
+        "group",
+        "categorize"
+      ],
+      "ipa": "/ˈklæsəˌfaɪ/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "conjunction",
+      "ko": "~하면서, ~하는 동안",
+      "form": null,
+      "ipa": "/waɪl/"
+    },
+    "comparing": {
+      "lemma": "compare",
+      "pos": "verb",
+      "ko": "비교하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "contrast",
+        "measure against"
+      ],
+      "ipa": "/kəmˈpɛrɪŋ/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "accuracy": {
+      "lemma": "accuracy",
+      "pos": "noun",
+      "ko": "정확도",
+      "form": null,
+      "synonyms": [
+        "precision",
+        "correctness"
+      ],
+      "ipa": "/ˈækjərəsi/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나, 하나의 (것)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "test": {
+      "lemma": "test",
+      "pos": "noun",
+      "ko": "테스트, 시험",
+      "form": null,
+      "synonyms": [
+        "trial",
+        "experiment"
+      ],
+      "ipa": "/tɛst/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다 (수동태: ~되었다)",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "요청하다, 요구하다",
+      "form": "과거분사",
+      "synonyms": [
+        "request",
+        "tell"
+      ],
+      "ipa": "/æskt/"
+    },
+    "evaluate": {
+      "lemma": "evaluate",
+      "pos": "verb",
+      "ko": "평가하다",
+      "form": null,
+      "synonyms": [
+        "assess",
+        "judge",
+        "analyze"
+      ],
+      "ipa": "/ɪˈvæljuˌeɪt/"
+    },
+    "tumor": {
+      "lemma": "tumor",
+      "pos": "noun",
+      "ko": "종양",
+      "form": null,
+      "synonyms": [
+        "growth",
+        "lump"
+      ],
+      "ipa": "/ˈtuːmər/"
+    },
+    "profiles": {
+      "lemma": "profile",
+      "pos": "noun",
+      "ko": "프로필, 특징 자료",
+      "form": "복수형",
+      "synonyms": [
+        "record",
+        "description"
+      ],
+      "ipa": "/ˈproʊˌfaɪlz/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "일부의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "purposely": {
+      "lemma": "purposely",
+      "pos": "adverb",
+      "ko": "일부러, 고의로",
+      "form": null,
+      "synonyms": [
+        "deliberately",
+        "intentionally",
+        "on purpose"
+      ],
+      "ipa": "/ˈpɜːrpəsli/"
+    },
+    "masked": {
+      "lemma": "mask",
+      "pos": "verb",
+      "ko": "가리다, 숨기다",
+      "form": "과거분사",
+      "synonyms": [
+        "hide",
+        "cover",
+        "conceal"
+      ],
+      "ipa": "/mæskt/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "알아보다, 확인하다",
+      "form": null,
+      "synonyms": [
+        "check",
+        "find out"
+      ],
+      "ipa": "/siː/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "~인지 (아닌지)",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "여전히, 그래도",
+      "form": null,
+      "synonyms": [
+        "yet",
+        "nevertheless"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "fill": {
+      "lemma": "fill",
+      "pos": "verb",
+      "ko": "채우다 (fill in: 빈 곳을 채우다)",
+      "form": null,
+      "synonyms": [
+        "complete",
+        "supply"
+      ],
+      "ipa": "/fɪl/"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "ko": "나머지",
+      "form": null,
+      "synonyms": [
+        "remainder",
+        "remaining part"
+      ],
+      "ipa": "/rɛst/"
+    },
+    "dataset": {
+      "lemma": "dataset",
+      "pos": "noun",
+      "ko": "데이터 세트, 자료 묶음",
+      "form": null,
+      "synonyms": [
+        "data collection"
+      ],
+      "ipa": "/ˈdeɪtəˌsɛt/"
+    },
+    "maintained": {
+      "lemma": "maintain",
+      "pos": "verb",
+      "ko": "유지하다",
+      "form": "과거형",
+      "synonyms": [
+        "keep",
+        "preserve",
+        "sustain"
+      ],
+      "ipa": "/meɪnˈteɪnd/"
+    },
+    "correlation": {
+      "lemma": "correlation",
+      "pos": "noun",
+      "ko": "상관관계",
+      "form": null,
+      "synonyms": [
+        "connection",
+        "relationship",
+        "link"
+      ],
+      "ipa": "/ˌkɔːrəˈleɪʃən/"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "almost",
+        "about"
+      ],
+      "ipa": "/ˈnɪrli/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~사이에",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "predicted": {
+      "lemma": "predict",
+      "pos": "verb",
+      "ko": "예측하다",
+      "form": "과거분사",
+      "synonyms": [
+        "forecast",
+        "estimate"
+      ],
+      "ipa": "/prɪˈdɪktɪd/"
+    },
+    "measured": {
+      "lemma": "measure",
+      "pos": "verb",
+      "ko": "측정하다",
+      "form": "과거분사",
+      "synonyms": [
+        "gauge",
+        "record"
+      ],
+      "ipa": "/ˈmɛʒərd/"
+    },
+    "gene": {
+      "lemma": "gene",
+      "pos": "noun",
+      "ko": "유전자",
+      "form": null,
+      "synonyms": [
+        "DNA unit"
+      ],
+      "ipa": "/dʒiːn/"
+    },
+    "expression": {
+      "lemma": "expression",
+      "pos": "noun",
+      "ko": "(유전자) 발현",
+      "form": null,
+      "synonyms": [
+        "activity",
+        "manifestation"
+      ],
+      "ipa": "/ɪkˈsprɛʃən/"
+    },
+    "being": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~인 (with 1.0 being: 1.0이 ~인 경우)",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    "perfect": {
+      "lemma": "perfect",
+      "pos": "adjective",
+      "ko": "완벽한",
+      "form": null,
+      "synonyms": [
+        "ideal",
+        "flawless"
+      ],
+      "ipa": "/pərˈfɛkt/"
+    },
+    "even": {
+      "lemma": "even",
+      "pos": "adverb",
+      "ko": "~조차, ~때에도",
+      "form": null,
+      "ipa": "/ˈiːvɪn/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "removed": {
+      "lemma": "remove",
+      "pos": "verb",
+      "ko": "제거하다, 지우다",
+      "form": "과거형",
+      "synonyms": [
+        "delete",
+        "take out"
+      ],
+      "ipa": "/riˈmuːvd/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "represents": {
+      "lemma": "represent",
+      "pos": "verb",
+      "ko": "나타내다, ~에 해당하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "show",
+        "stand for",
+        "mean"
+      ],
+      "ipa": "/ˌrɛprɪˈzɛnts/"
+    },
+    "stronger": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "ko": "더 강한, 더 뛰어난",
+      "form": "비교급",
+      "synonyms": [
+        "better",
+        "superior"
+      ],
+      "ipa": "/ˈstrɔːŋər/"
+    },
+    "performance": {
+      "lemma": "performance",
+      "pos": "noun",
+      "ko": "성능",
+      "form": null,
+      "synonyms": [
+        "results",
+        "effectiveness"
+      ],
+      "ipa": "/pərˈfɔːrməns/"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "ko": "비교하다 (compared to: ~와 비교하여)",
+      "form": "과거분사",
+      "synonyms": [
+        "contrast",
+        "measure"
+      ],
+      "ipa": "/kəmˈpɛrd/"
+    },
+    "including": {
+      "lemma": "include",
+      "pos": "preposition",
+      "ko": "~을 포함하여",
+      "form": null,
+      "ipa": "/ˌɪnˈkluːdɪŋ/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "~이 넘는, ~이상",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "셋, 3",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "배 (three times: 세 배)",
+      "form": "복수형",
+      "synonyms": [
+        "fold"
+      ],
+      "ipa": "/taɪmz/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "~만큼 (as ~ as: ~만큼 …한)",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "big",
+        "huge"
+      ],
+      "ipa": "/lɑːrdʒ/"
+    }
+  }
+}
