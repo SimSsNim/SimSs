@@ -1,0 +1,2120 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-02-L4",
+  "date": "2026-12-02",
+  "level": 4,
+  "title": "The Brief Debut of Tildy",
+  "titleKo": "틸디의 짧은 데뷔",
+  "genre": "short-story",
+  "tags": [
+    "O. Henry",
+    "short story"
+  ],
+  "source": {
+    "work": "The Four Million (The Brief Debut of Tildy)",
+    "author": "O. Henry",
+    "translator": null,
+    "year": 1906,
+    "edition": "Project Gutenberg #2776",
+    "url": "https://www.gutenberg.org/ebooks/2776",
+    "license": "public-domain",
+    "excerptNote": "'The Brief Debut of Tildy'(「틸디의 짧은 데뷔」, 단편집 The Four Million의 마지막 작품) 첫 3개 단락 전체 (‘If you do not know Bogle's Chop House and Family Restaurant…’부터 ‘…There you have Bogle's sentiments.’까지, 271단어). 뉴욕 8번가의 값싼 식당 '보글네'의 테이블과 양념병, 무뚝뚝한 주인 보글을 익살스럽게 소개하는 도입부 (두 웨이트리스 에일린과 틸디가 나오는 넷째 단락부터는 뺌). gutenberg.org가 점검 중(503)이고 archive.org는 이 환경에서 접속이 막혀, 같은 전자책의 GitHub 사본(GITenberg 저장소의 2776.txt)에서 가져왔고, 줄바꿈만 공백 하나로 이음. 이탤릭(_bourgeoisie_)은 표시 없이 글자만 옮김. smouldering 같은 영국식 철자, 대시 --, 곧은 큰따옴표, would better 같은 옛 표현은 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/fourmillion_2603_librivox/fourmillion_25_henry.mp3",
+    "mp3Low": "https://www.archive.org/download/fourmillion_2603_librivox/fourmillion_25_henry_64kb.mp3",
+    "pageUrl": "https://librivox.org/four-million-version-3-by-o-henry/",
+    "reader": "valroth",
+    "durationSec": 890,
+    "startSec": 15,
+    "endSec": 125,
+    "note": "LibriVox The Four Million (version 3), 트랙 25 'The Brief Début of Tildy'(전체 14:50, 낭독 valroth). 지문은 이야기 첫 세 단락으로, LibriVox 안내 멘트·제목 뒤 약 0:15~2:05 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 271,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "보글의 찹 하우스 앤드 패밀리 레스토랑을 모른다면, 그건 당신 손해다. 왜냐하면 당신이 돈을 펑펑 들여 식사하는 운 좋은 사람들 중 하나라면, 나머지 절반의 사람들은 어떻게 끼니를 때우는지 알고 싶어 해야 마땅하니까. 그리고 당신이 웨이터가 내미는 계산서가 중대한 문제인 쪽 절반에 속한다면, 보글네를 알아 둬야 한다. 그곳에서는 낸 돈만큼의 값어치를 얻으니까. 적어도 양으로는."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "보글네는 저 중산층의 큰길, 브라운·존스·로빈슨 같은 평범한 사람들의 대로인 8번가에 자리 잡고 있다. 가게 안에는 테이블이 두 줄로 놓여 있고, 한 줄에 여섯 개씩이다. 테이블마다 양념병 받침대가 하나씩 있고, 거기에는 조미료와 양념을 담은 작은 병들이 꽂혀 있다. 후추 병을 흔들면 화산재처럼 아무 맛도 없고 우울한 무언가가 구름처럼 뿌옇게 나올 것이다. 소금 병에서는 아무것도 기대할 수 없다. 설령 창백한 순무에서 핏물을 짜낼 수 있는 사람이라 해도, 보글네 양념병에서 소금을 억지로 빼내려 할 때는 그 솜씨도 꺾이고 말 것이다. 또 테이블마다 \"인도의 한 귀족의 조리법으로\" 만들었다는 그 순한 소스의 가짜가 놓여 있다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16"
+      ],
+      "ko": "계산대에는 차갑고, 인색하고, 굼뜨고, 속으로 부글부글 끓는 보글이 앉아서 당신의 돈을 받는다. 이쑤시개 더미 뒤에서 그는 거스름돈을 내주고, 계산서를 꽂아 정리하고, 두꺼비처럼 날씨에 관한 말 한마디를 당신에게 툭 내뱉는다. 그의 날씨 이야기에 맞장구치는 것 이상은 감히 나서지 않는 편이 좋다. 당신은 보글의 친구가 아니다. 배를 채우고 스쳐 가는 손님일 뿐이고, 당신과 그는 대천사 가브리엘이 '저녁 식사 나팔'을 불 때까지(세상이 끝날 때까지) 다시는 못 만날지도 모른다. 그러니 거스름돈을 받아서 가라. 원한다면 지옥으로라도. 이것이 바로 보글의 속마음이다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "If you do not know Bogle's Chop House and Family Restaurant it is your loss.",
+      "ko": "보글의 찹 하우스 앤드 패밀리 레스토랑을 모른다면, 그건 당신 손해다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "For if you are one of the fortunate ones who dine expensively you should be interested to know how the other half consumes provisions.",
+      "ko": "왜냐하면 당신이 돈을 펑펑 들여 식사하는 운 좋은 사람들 중 하나라면, 나머지 절반의 사람들은 어떻게 끼니를 때우는지 알고 싶어 해야 마땅하니까.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "And if you belong to the half to whom waiters' checks are things of moment, you should know Bogle's, for there you get your money's worth--in quantity, at least.",
+      "ko": "그리고 당신이 웨이터가 내미는 계산서가 중대한 문제인 쪽 절반에 속한다면, 보글네를 알아 둬야 한다. 그곳에서는 낸 돈만큼의 값어치를 얻으니까. 적어도 양으로는.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Bogle's is situated in that highway of bourgeoisie, that boulevard of Brown-Jones-and-Robinson, Eighth Avenue.",
+      "ko": "보글네는 저 중산층의 큰길, 브라운·존스·로빈슨 같은 평범한 사람들의 대로인 8번가에 자리 잡고 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "There are two rows of tables in the room, six in each row.",
+      "ko": "가게 안에는 테이블이 두 줄로 놓여 있고, 한 줄에 여섯 개씩이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "On each table is a caster-stand, containing cruets of condiments and seasons.",
+      "ko": "테이블마다 양념병 받침대가 하나씩 있고, 거기에는 조미료와 양념을 담은 작은 병들이 꽂혀 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "From the pepper cruet you may shake a cloud of something tasteless and melancholy, like volcanic dust.",
+      "ko": "후추 병을 흔들면 화산재처럼 아무 맛도 없고 우울한 무언가가 구름처럼 뿌옇게 나올 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "From the salt cruet you may expect nothing.",
+      "ko": "소금 병에서는 아무것도 기대할 수 없다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "Though a man should extract a sanguinary stream from the pallid turnip, yet will his prowess be balked when he comes to wrest salt from Bogle's cruets.",
+      "ko": "설령 창백한 순무에서 핏물을 짜낼 수 있는 사람이라 해도, 보글네 양념병에서 소금을 억지로 빼내려 할 때는 그 솜씨도 꺾이고 말 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p2",
+      "en": "Also upon each table stands the counterfeit of that benign sauce made \"from the recipe of a nobleman in India.\"",
+      "ko": "또 테이블마다 \"인도의 한 귀족의 조리법으로\" 만들었다는 그 순한 소스의 가짜가 놓여 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p3",
+      "en": "At the cashier's desk sits Bogle, cold, sordid, slow, smouldering, and takes your money.",
+      "ko": "계산대에는 차갑고, 인색하고, 굼뜨고, 속으로 부글부글 끓는 보글이 앉아서 당신의 돈을 받는다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p3",
+      "en": "Behind a mountain of toothpicks he makes your change, files your check, and ejects at you, like a toad, a word about the weather.",
+      "ko": "이쑤시개 더미 뒤에서 그는 거스름돈을 내주고, 계산서를 꽂아 정리하고, 두꺼비처럼 날씨에 관한 말 한마디를 당신에게 툭 내뱉는다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p3",
+      "en": "Beyond a corroboration of his meteorological statement you would better not venture.",
+      "ko": "그의 날씨 이야기에 맞장구치는 것 이상은 감히 나서지 않는 편이 좋다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p3",
+      "en": "You are not Bogle's friend; you are a fed, transient customer, and you and he may not meet again until the blowing of Gabriel's dinner horn.",
+      "ko": "당신은 보글의 친구가 아니다. 배를 채우고 스쳐 가는 손님일 뿐이고, 당신과 그는 대천사 가브리엘이 '저녁 식사 나팔'을 불 때까지(세상이 끝날 때까지) 다시는 못 만날지도 모른다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p3",
+      "en": "So take your change and go--to the devil if you like.",
+      "ko": "그러니 거스름돈을 받아서 가라. 원한다면 지옥으로라도.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s16",
+      "paragraphId": "p3",
+      "en": "There you have Bogle's sentiments.",
+      "ko": "이것이 바로 보글의 속마음이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "of moment",
+      "pos": "phrase",
+      "meaningKo": "중요한 (= important, 옛 표현)",
+      "ipa": "/əv ˈmoʊmənt/",
+      "synonyms": [
+        "important",
+        "significant",
+        "weighty"
+      ],
+      "matchText": "of moment",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The election is a matter of great moment for the whole country.",
+        "ko": "그 선거는 온 나라에 매우 중요한 문제다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "get one's money's worth",
+      "pos": "idiom",
+      "meaningKo": "낸 돈만큼의 값어치를 얻다, 본전을 뽑다",
+      "ipa": "/ˈɡɛt wʌnz ˈmʌniz ˈwɜːrθ/",
+      "synonyms": [
+        "get good value",
+        "get a bargain"
+      ],
+      "matchText": "money's worth",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The buffet was huge, so we really got our money's worth.",
+        "ko": "뷔페가 엄청나서 우리는 정말 본전을 뽑았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "situated",
+      "pos": "adjective",
+      "meaningKo": "(~에) 위치한, 자리 잡은",
+      "ipa": "/ˈsɪtʃueɪtɪd/",
+      "synonyms": [
+        "located",
+        "placed",
+        "set"
+      ],
+      "matchText": "situated",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The hotel is situated near the beach.",
+        "ko": "그 호텔은 해변 근처에 자리 잡고 있다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "venture",
+      "pos": "verb",
+      "meaningKo": "감히 (말·행동을) 하다, 위험을 무릅쓰고 나서다",
+      "ipa": "/ˈvɛntʃər/",
+      "synonyms": [
+        "dare",
+        "risk"
+      ],
+      "matchText": "venture",
+      "sentenceId": "s13",
+      "example": {
+        "en": "Nobody ventured to ask the angry teacher a question.",
+        "ko": "아무도 화난 선생님에게 감히 질문하지 못했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "transient",
+      "pos": "adjective",
+      "meaningKo": "잠시 머무는, 일시적인, 뜨내기의",
+      "ipa": "/ˈtrænʃənt/",
+      "synonyms": [
+        "passing",
+        "temporary",
+        "short-lived"
+      ],
+      "matchText": "transient",
+      "sentenceId": "s14",
+      "example": {
+        "en": "The town is full of transient workers in the summer.",
+        "ko": "그 마을은 여름이면 잠시 머물다 가는 일꾼들로 가득하다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "For",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "만약 ~라면"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "당신이"
+        },
+        {
+          "text": "are",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "one of the fortunate ones",
+          "role": "C",
+          "sub": true,
+          "ko": "운 좋은 사람들 중 하나"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는"
+        },
+        {
+          "text": "dine",
+          "role": "V",
+          "sub": true,
+          "ko": "식사하다"
+        },
+        {
+          "text": "expensively",
+          "role": "M",
+          "sub": true,
+          "ko": "비싸게"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": false,
+          "ko": "당신은"
+        },
+        {
+          "text": "should be",
+          "role": "V",
+          "sub": false,
+          "ko": "~해야 마땅하다"
+        },
+        {
+          "text": "interested",
+          "role": "C",
+          "sub": false,
+          "ko": "관심을 가진"
+        },
+        {
+          "text": "to know",
+          "role": "M",
+          "sub": false,
+          "ko": "알기를"
+        },
+        {
+          "text": "how",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "어떻게"
+        },
+        {
+          "text": "the other half",
+          "role": "S",
+          "sub": true,
+          "ko": "나머지 절반이"
+        },
+        {
+          "text": "consumes",
+          "role": "V",
+          "sub": true,
+          "ko": "먹어 치우는지"
+        },
+        {
+          "text": "provisions.",
+          "role": "O",
+          "sub": true,
+          "ko": "식량을"
+        }
+      ],
+      "skeleton": "If you are one of the fortunate ones, you should be interested to know how the other half consumes provisions.",
+      "explanation": "For는 앞 문장(모르면 손해다)의 이유를 대는 접속사다. if절(조건) 안에서 who dine expensively가 the fortunate ones를 꾸민다. 쉼표 없이 바로 주절 you should be interested to know ~ 가 이어지는데, be interested to know는 '알고 싶어 하다'이고, how 이하는 know의 목적어인 간접의문문(나머지 절반이 어떻게 먹고 사는지)이다. the other half는 '처지가 다른 나머지 사람들', 여기서는 돈 없는 서민을 가리킨다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "Though",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "설령 ~일지라도"
+        },
+        {
+          "text": "a man",
+          "role": "S",
+          "sub": true,
+          "ko": "어떤 사람이"
+        },
+        {
+          "text": "should extract",
+          "role": "V",
+          "sub": true,
+          "ko": "짜낸다"
+        },
+        {
+          "text": "a sanguinary stream",
+          "role": "O",
+          "sub": true,
+          "ko": "핏빛 물줄기를"
+        },
+        {
+          "text": "from the pallid turnip,",
+          "role": "M",
+          "sub": true,
+          "ko": "창백한 순무에서"
+        },
+        {
+          "text": "yet",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래도"
+        },
+        {
+          "text": "will",
+          "role": "V",
+          "sub": false,
+          "ko": "~할 것이다"
+        },
+        {
+          "text": "his prowess",
+          "role": "S",
+          "sub": false,
+          "ko": "그의 솜씨는"
+        },
+        {
+          "text": "be balked",
+          "role": "V",
+          "sub": false,
+          "ko": "꺾이게"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "comes to wrest",
+          "role": "V",
+          "sub": true,
+          "ko": "억지로 빼내려 하다"
+        },
+        {
+          "text": "salt",
+          "role": "O",
+          "sub": true,
+          "ko": "소금을"
+        },
+        {
+          "text": "from Bogle's cruets.",
+          "role": "M",
+          "sub": true,
+          "ko": "보글네 양념병에서"
+        }
+      ],
+      "skeleton": "Though a man should extract a stream from the turnip, yet will his prowess be balked.",
+      "explanation": "Though + 주어 + should ~ 는 '설령 ~한다 할지라도'라는 강한 양보의 부사절이다. 주절은 yet(그래도)으로 시작하면서 조동사 will이 주어 his prowess 앞으로 나온 도치 문장이다(원래 어순: yet his prowess will be balked). be balked는 '좌절되다'라는 수동태다. '순무에서 피를 짜낼 수는 없다(You can't get blood from a turnip)'는 속담을 비틀어, 그런 기적을 부리는 사람도 보글네 소금 병에서는 소금을 못 얻는다고 과장한 유머다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s12",
+      "chunks": [
+        {
+          "text": "Behind a mountain of toothpicks",
+          "role": "M",
+          "sub": false,
+          "ko": "이쑤시개 더미 뒤에서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "makes",
+          "role": "V",
+          "sub": false,
+          "ko": "내준다"
+        },
+        {
+          "text": "your change,",
+          "role": "O",
+          "sub": false,
+          "ko": "당신의 거스름돈을"
+        },
+        {
+          "text": "files",
+          "role": "V",
+          "sub": false,
+          "ko": "꽂아 정리한다"
+        },
+        {
+          "text": "your check,",
+          "role": "O",
+          "sub": false,
+          "ko": "당신의 계산서를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "ejects",
+          "role": "V",
+          "sub": false,
+          "ko": "내뱉는다"
+        },
+        {
+          "text": "at you,",
+          "role": "M",
+          "sub": false,
+          "ko": "당신에게"
+        },
+        {
+          "text": "like a toad,",
+          "role": "M",
+          "sub": false,
+          "ko": "두꺼비처럼"
+        },
+        {
+          "text": "a word about the weather.",
+          "role": "O",
+          "sub": false,
+          "ko": "날씨에 관한 말 한마디를"
+        }
+      ],
+      "skeleton": "He makes your change, files your check, and ejects a word about the weather.",
+      "explanation": "주어 he 하나에 동사 세 개(makes, files, ejects)가 이어진다. 마지막 ejects의 목적어 a word about the weather는 수식어 at you, like a toad 뒤로 밀려나 문장 끝에 왔다. 목적어가 길 때 짧은 수식어를 먼저 두는 영어의 습관 덕분에, 두꺼비가 혀를 날름하듯 말 한마디를 '툭' 내뱉는 모습이 마지막에 강조된다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "장소 부사구 + 동사 + 주어 (도치)",
+      "tags": [
+        "도치"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "At the cashier's desk sits Bogle"
+      ],
+      "explanation": "장소를 나타내는 부사구가 문장 맨 앞에 오면 동사가 주어 앞으로 나오는 경우가 많다. At the cashier's desk sits Bogle은 Bogle sits at the cashier's desk를 뒤집어, 손님의 시선을 따라 '계산대에 앉은 사람은 바로 보글'이라고 소개하는 효과를 낸다. 이 지문의 On each table is a caster-stand, upon each table stands the counterfeit ~ 도 같은 도치다.",
+      "example": {
+        "en": "On the hill stands an old church.",
+        "ko": "언덕 위에 오래된 교회가 서 있다."
+      },
+      "note": "주어가 대명사(he, it 등)일 때는 이렇게 도치하지 않는다: On the hill it stands (O) / On the hill stands it (X)."
+    },
+    {
+      "id": "g2",
+      "title": "Though ~ should (설령 ~할지라도) + yet 뒤 도치",
+      "tags": [
+        "조동사",
+        "도치"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "Though a man should extract",
+        "yet will his prowess be balked"
+      ],
+      "explanation": "Though/Even if + 주어 + should + 동사원형은 '설령 ~한다 할지라도'라는 뜻으로, 일어날 가능성이 거의 없는 일을 가정하며 양보할 때 쓴다. 주절 앞의 yet은 '그래도, 그런데도'라는 뜻이고, 옛 문체에서는 yet 뒤에 조동사(will)를 주어 앞으로 내는 도치가 자주 쓰였다.",
+      "example": {
+        "en": "Even if the sun should rise in the west, I would not change my mind.",
+        "ko": "설령 해가 서쪽에서 뜬다 해도 나는 마음을 바꾸지 않겠다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "would better = had better (~하는 편이 낫다)",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s13",
+      "highlight": [
+        "you would better not venture"
+      ],
+      "explanation": "had better + 동사원형은 '~하는 편이 낫다(안 그러면 곤란하다)'라는 충고·경고의 표현이고, 부정은 had better not + 동사원형이다. would better는 옛 표현으로 같은 뜻이다. 또 이 문장은 목적어 역할을 하는 Beyond ~ statement(그의 날씨 이야기에 맞장구치는 것 이상으로)를 강조하려고 문장 앞으로 낸 어순이다: You would better not venture beyond a corroboration of ~.",
+      "example": {
+        "en": "You had better not go out in this storm.",
+        "ko": "이런 폭풍에는 밖에 나가지 않는 게 좋겠다."
+      },
+      "note": "현대 영어에서는 had better (줄여서 'd better)를 쓴다."
+    }
+  ],
+  "glossary": {
+    "if": {
+      "form": null,
+      "ko": "만약 ~라면",
+      "lemma": "if",
+      "pos": "conjunction",
+      "ipa": "/ɪf/"
+    },
+    "you": {
+      "form": null,
+      "ko": "너, 당신",
+      "lemma": "you",
+      "pos": "pronoun",
+      "ipa": "/juː/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "not": {
+      "form": null,
+      "ko": "~ 않다",
+      "lemma": "not",
+      "pos": "adverb",
+      "ipa": "/nɑːt/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "be familiar with"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "bogle's": {
+      "lemma": "Bogle",
+      "pos": "proper-noun",
+      "ko": "보글의; 보글네 (식당 주인 이름, 그 식당)",
+      "form": "소유격",
+      "ipa": "/ˈboʊɡəlz/"
+    },
+    "chop": {
+      "lemma": "chop",
+      "pos": "noun",
+      "ko": "(두툼한) 고기 토막 (Chop House: 고기 요리 식당)",
+      "form": null,
+      "synonyms": [
+        "cutlet",
+        "steak"
+      ],
+      "ipa": "/tʃɑːp/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "(Chop House) 식당, 음식점",
+      "form": null,
+      "synonyms": [
+        "eatery"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "and": {
+      "form": null,
+      "ko": "그리고",
+      "lemma": "and",
+      "pos": "conjunction",
+      "ipa": "/ənd/"
+    },
+    "family": {
+      "lemma": "family",
+      "pos": "noun",
+      "ko": "가족 (Family Restaurant: 가족 식당)",
+      "form": null,
+      "synonyms": [
+        "household"
+      ],
+      "ipa": "/ˈfæməli/"
+    },
+    "restaurant": {
+      "form": null,
+      "ko": "식당",
+      "lemma": "restaurant",
+      "pos": "noun",
+      "synonyms": [
+        "eatery",
+        "diner"
+      ],
+      "ipa": "/ˈrɛstəˌrɑːnt/"
+    },
+    "it": {
+      "form": null,
+      "ko": "그것",
+      "lemma": "it",
+      "pos": "pronoun",
+      "ipa": "/ɪt/"
+    },
+    "is": {
+      "form": "3인칭 단수",
+      "ko": "~이다",
+      "lemma": "be",
+      "pos": "verb",
+      "ipa": "/ɪz/"
+    },
+    "your": {
+      "form": null,
+      "ko": "너의",
+      "lemma": "your",
+      "pos": "determiner",
+      "ipa": "/jɔːr/"
+    },
+    "loss": {
+      "lemma": "loss",
+      "pos": "noun",
+      "ko": "손해",
+      "form": null,
+      "synonyms": [
+        "disadvantage",
+        "pity"
+      ],
+      "ipa": "/lɔːs/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "conjunction",
+      "ko": "왜냐하면 ~이니까",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "are": {
+      "form": "복수 현재형",
+      "ko": "~이다",
+      "lemma": "be",
+      "pos": "verb",
+      "ipa": "/ɑːr/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(one of ~) ~ 중 하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "of": {
+      "form": null,
+      "ko": "~의",
+      "lemma": "of",
+      "pos": "preposition",
+      "ipa": "/ʌv/"
+    },
+    "the": {
+      "form": null,
+      "ko": "그 (정관사)",
+      "lemma": "the",
+      "pos": "determiner",
+      "ipa": "/ðə/"
+    },
+    "fortunate": {
+      "lemma": "fortunate",
+      "pos": "adjective",
+      "ko": "운 좋은, 형편이 넉넉한",
+      "form": null,
+      "synonyms": [
+        "lucky",
+        "well-off"
+      ],
+      "ipa": "/ˈfɔːrtʃənət/"
+    },
+    "ones": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "사람들 (the fortunate ones: 운 좋은 사람들)",
+      "form": "복수형",
+      "ipa": "/wʌnz/"
+    },
+    "who": {
+      "form": null,
+      "ko": "~하는 (사람) (관계대명사)",
+      "lemma": "who",
+      "pos": "pronoun",
+      "ipa": "/huː/"
+    },
+    "dine": {
+      "form": null,
+      "ko": "식사하다",
+      "lemma": "dine",
+      "pos": "verb",
+      "synonyms": [
+        "eat",
+        "have dinner"
+      ],
+      "ipa": "/daɪn/"
+    },
+    "expensively": {
+      "lemma": "expensively",
+      "pos": "adverb",
+      "ko": "비싸게, 돈을 많이 들여",
+      "form": null,
+      "synonyms": [
+        "lavishly",
+        "extravagantly"
+      ],
+      "ipa": "/ˌɛkˈspɛnsɪvli/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "~해야 마땅하다; (Though ~ should) 설령 ~한다 해도",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "be": {
+      "form": null,
+      "ko": "~이다",
+      "lemma": "be",
+      "pos": "verb",
+      "ipa": "/biː/"
+    },
+    "interested": {
+      "lemma": "interested",
+      "pos": "adjective",
+      "ko": "관심이 있는 (be interested to know: 알고 싶어 하다)",
+      "form": null,
+      "synonyms": [
+        "curious",
+        "eager"
+      ],
+      "ipa": "/ˈɪntrəstɪd/"
+    },
+    "to": {
+      "form": null,
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "lemma": "to",
+      "pos": "preposition",
+      "ipa": "/tuː/"
+    },
+    "how": {
+      "form": null,
+      "ko": "어떻게",
+      "lemma": "how",
+      "pos": "adverb",
+      "ipa": "/haʊ/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "(the other half) 나머지, 다른 쪽의",
+      "form": null,
+      "synonyms": [
+        "remaining"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "ko": "절반 (the other half: 나머지 절반, 처지가 다른 사람들)",
+      "form": null,
+      "synonyms": [
+        "portion",
+        "part"
+      ],
+      "ipa": "/hæf/"
+    },
+    "consumes": {
+      "lemma": "consume",
+      "pos": "verb",
+      "ko": "먹다, 소비하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "eats",
+        "devours"
+      ],
+      "ipa": "/kənˈsuːmz/"
+    },
+    "provisions": {
+      "lemma": "provision",
+      "pos": "noun",
+      "ko": "식량, 먹을거리",
+      "form": "복수형",
+      "synonyms": [
+        "food",
+        "supplies"
+      ],
+      "ipa": "/prəˈvɪʒənz/"
+    },
+    "belong": {
+      "lemma": "belong",
+      "pos": "verb",
+      "ko": "(belong to) ~에 속하다",
+      "form": null,
+      "synonyms": [
+        "be part of"
+      ],
+      "ipa": "/bɪˈlɔːŋ/"
+    },
+    "whom": {
+      "form": null,
+      "ko": "~하는 그 사람들을 (목적격 관계대명사)",
+      "lemma": "whom",
+      "pos": "pronoun",
+      "ipa": "/huːm/"
+    },
+    "waiters": {
+      "lemma": "waiter",
+      "pos": "noun",
+      "ko": "웨이터들의 (waiters' checks: 웨이터가 내미는 계산서)",
+      "form": "복수 소유격",
+      "synonyms": [
+        "servers"
+      ],
+      "ipa": "/ˈweɪtərz/"
+    },
+    "checks": {
+      "lemma": "check",
+      "pos": "noun",
+      "ko": "(식당의) 계산서",
+      "form": "복수형",
+      "synonyms": [
+        "bills",
+        "tabs"
+      ],
+      "ipa": "/tʃɛks/"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "일, 문제",
+      "form": "복수형",
+      "synonyms": [
+        "matters",
+        "concerns"
+      ],
+      "ipa": "/θɪŋz/"
+    },
+    "moment": {
+      "lemma": "moment",
+      "pos": "noun",
+      "ko": "(of moment) 중요성",
+      "form": null,
+      "synonyms": [
+        "importance",
+        "significance"
+      ],
+      "ipa": "/ˈmoʊmənt/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "그곳에서; (there are ~) ~이 있다; (There you have ~) 이것이 바로 ~이다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻다 (get one's money's worth: 낸 돈만큼 얻다)",
+      "form": null,
+      "synonyms": [
+        "receive",
+        "obtain"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "money's": {
+      "lemma": "money",
+      "pos": "noun",
+      "ko": "돈의 (money's worth: 낸 돈만큼의 가치)",
+      "form": "소유격",
+      "synonyms": [
+        "cash's"
+      ],
+      "ipa": "/ˈmʌniz/"
+    },
+    "worth": {
+      "lemma": "worth",
+      "pos": "noun",
+      "ko": "(money's worth) 값어치, 그만한 가치",
+      "form": null,
+      "synonyms": [
+        "value"
+      ],
+      "ipa": "/wɜːrθ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서; ~의 면에서 (in quantity: 양으로는)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "quantity": {
+      "lemma": "quantity",
+      "pos": "noun",
+      "ko": "양",
+      "form": null,
+      "synonyms": [
+        "amount",
+        "volume"
+      ],
+      "ipa": "/ˈkwɑːntəti/"
+    },
+    "at": {
+      "form": null,
+      "ko": "~에서",
+      "lemma": "at",
+      "pos": "preposition",
+      "ipa": "/æt/"
+    },
+    "least": {
+      "form": "최상급",
+      "ko": "(at least) 적어도",
+      "lemma": "least",
+      "pos": "adverb",
+      "ipa": "/liːst/"
+    },
+    "situated": {
+      "lemma": "situated",
+      "pos": "adjective",
+      "ko": "~에 위치한, 자리 잡은",
+      "form": null,
+      "synonyms": [
+        "located",
+        "placed"
+      ],
+      "ipa": "/ˈsɪtʃuˌeɪtɪd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "저, 그 (that highway of ~: 저 ~의 큰길)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "highway": {
+      "lemma": "highway",
+      "pos": "noun",
+      "ko": "큰길, 대로",
+      "form": null,
+      "synonyms": [
+        "main road",
+        "thoroughfare"
+      ],
+      "ipa": "/ˈhaɪˌweɪ/"
+    },
+    "bourgeoisie": {
+      "lemma": "bourgeoisie",
+      "pos": "noun",
+      "ko": "중산층, 부르주아 계층",
+      "form": null,
+      "synonyms": [
+        "middle class"
+      ],
+      "ipa": "/ˌbʊrʒˌwɑːˈziː/"
+    },
+    "boulevard": {
+      "lemma": "boulevard",
+      "pos": "noun",
+      "ko": "대로, 넓은 가로수길",
+      "form": null,
+      "synonyms": [
+        "avenue",
+        "parkway"
+      ],
+      "ipa": "/ˈbʊləˌvɑːrd/"
+    },
+    "brown-jones-and-robinson": {
+      "lemma": "Brown-Jones-and-Robinson",
+      "pos": "proper-noun",
+      "ko": "브라운·존스·로빈슨 (흔한 성을 이어 붙인 말로, 평범한 서민들을 가리킴)",
+      "form": null,
+      "ipa": "/braʊn-dʒoʊnz-ənd-ˈrɑːbənsən/"
+    },
+    "eighth": {
+      "lemma": "eighth",
+      "pos": "number",
+      "ko": "여덟 번째 (Eighth Avenue: 뉴욕 맨해튼의 8번가)",
+      "form": null,
+      "ipa": "/eɪtθ/"
+    },
+    "avenue": {
+      "lemma": "avenue",
+      "pos": "noun",
+      "ko": "대로, 거리 (Eighth Avenue: 8번가)",
+      "form": null,
+      "synonyms": [
+        "boulevard",
+        "street"
+      ],
+      "ipa": "/ˈævəˌnuː/"
+    },
+    "two": {
+      "form": null,
+      "ko": "둘, 두",
+      "lemma": "two",
+      "pos": "number",
+      "ipa": "/tuː/"
+    },
+    "rows": {
+      "form": "복수형",
+      "ko": "줄, 열",
+      "lemma": "row",
+      "pos": "noun",
+      "synonyms": [
+        "lines",
+        "ranks"
+      ],
+      "ipa": "/roʊz/"
+    },
+    "tables": {
+      "lemma": "table",
+      "pos": "noun",
+      "ko": "탁자, 테이블",
+      "form": "복수형",
+      "synonyms": [
+        "dining tables"
+      ],
+      "ipa": "/ˈteɪbəlz/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방, 실내 (여기서는 가게 안)",
+      "form": null,
+      "synonyms": [
+        "hall",
+        "interior"
+      ],
+      "ipa": "/ruːm/"
+    },
+    "six": {
+      "form": null,
+      "ko": "여섯, 6",
+      "lemma": "six",
+      "pos": "number",
+      "ipa": "/sɪks/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각의, ~마다",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "row": {
+      "lemma": "row",
+      "pos": "noun",
+      "ko": "줄, 열",
+      "form": null,
+      "synonyms": [
+        "line"
+      ],
+      "ipa": "/roʊ/"
+    },
+    "on": {
+      "form": null,
+      "ko": "~ 위에",
+      "lemma": "on",
+      "pos": "preposition",
+      "ipa": "/ɑːn/"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "ko": "탁자, 테이블",
+      "form": null,
+      "synonyms": [
+        "dining table"
+      ],
+      "ipa": "/ˈteɪbəl/"
+    },
+    "a": {
+      "form": null,
+      "ko": "한, 어떤 (부정관사)",
+      "lemma": "a",
+      "pos": "determiner",
+      "ipa": "/ə/"
+    },
+    "caster-stand": {
+      "lemma": "caster-stand",
+      "pos": "noun",
+      "ko": "양념병 받침대 (식탁용 양념병 세트를 꽂아 두는 틀)",
+      "form": null,
+      "synonyms": [
+        "cruet stand"
+      ],
+      "ipa": "/ˈkæstər-stænd/"
+    },
+    "containing": {
+      "form": "현재분사(-ing)",
+      "ko": "담고 있다, 포함하다",
+      "lemma": "contain",
+      "pos": "verb",
+      "synonyms": [
+        "holding",
+        "including"
+      ],
+      "ipa": "/kənˈteɪnɪŋ/"
+    },
+    "cruets": {
+      "lemma": "cruet",
+      "pos": "noun",
+      "ko": "(식탁용) 양념병",
+      "form": "복수형",
+      "synonyms": [
+        "condiment bottles",
+        "shakers"
+      ],
+      "ipa": "/ˈkruːɪts/"
+    },
+    "condiments": {
+      "lemma": "condiment",
+      "pos": "noun",
+      "ko": "조미료, 양념",
+      "form": "복수형",
+      "synonyms": [
+        "seasonings",
+        "relishes"
+      ],
+      "ipa": "/ˈkɑːndəmənts/"
+    },
+    "seasons": {
+      "lemma": "season",
+      "pos": "noun",
+      "ko": "양념 (= seasonings, 옛 표현)",
+      "form": "복수형",
+      "synonyms": [
+        "seasonings",
+        "spices"
+      ],
+      "ipa": "/ˈsiːzənz/"
+    },
+    "from": {
+      "form": null,
+      "ko": "~에서, ~로부터",
+      "lemma": "from",
+      "pos": "preposition",
+      "ipa": "/frʌm/"
+    },
+    "pepper": {
+      "form": null,
+      "ko": "후추",
+      "lemma": "pepper",
+      "pos": "noun",
+      "synonyms": [
+        "spice"
+      ],
+      "ipa": "/ˈpɛpər/"
+    },
+    "cruet": {
+      "lemma": "cruet",
+      "pos": "noun",
+      "ko": "(식탁용) 양념병",
+      "form": null,
+      "synonyms": [
+        "shaker",
+        "condiment bottle"
+      ],
+      "ipa": "/ˈkruːɪt/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다, ~일지도 모른다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "shake": {
+      "lemma": "shake",
+      "pos": "verb",
+      "ko": "흔들어 뿌리다",
+      "form": null,
+      "synonyms": [
+        "sprinkle",
+        "dust"
+      ],
+      "ipa": "/ʃeɪk/"
+    },
+    "cloud": {
+      "lemma": "cloud",
+      "pos": "noun",
+      "ko": "(먼지 등의) 구름, 자욱한 덩어리",
+      "form": null,
+      "synonyms": [
+        "puff",
+        "haze"
+      ],
+      "ipa": "/klaʊd/"
+    },
+    "something": {
+      "form": null,
+      "ko": "어떤 것, 무언가",
+      "lemma": "something",
+      "pos": "pronoun",
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "tasteless": {
+      "lemma": "tasteless",
+      "pos": "adjective",
+      "ko": "아무 맛도 없는",
+      "form": null,
+      "synonyms": [
+        "flavorless",
+        "bland",
+        "insipid"
+      ],
+      "ipa": "/ˈteɪstləs/"
+    },
+    "melancholy": {
+      "form": null,
+      "ko": "우울한, 침울한",
+      "lemma": "melancholy",
+      "pos": "adjective",
+      "synonyms": [
+        "gloomy",
+        "sad",
+        "sorrowful"
+      ],
+      "ipa": "/ˈmɛlənˌkɑːli/"
+    },
+    "like": {
+      "form": null,
+      "ko": "~처럼",
+      "lemma": "like",
+      "pos": "preposition",
+      "ipa": "/laɪk/"
+    },
+    "volcanic": {
+      "form": null,
+      "ko": "화산의",
+      "lemma": "volcanic",
+      "pos": "adjective",
+      "synonyms": [
+        "eruptive"
+      ],
+      "ipa": "/vɑlˈkænɪk/"
+    },
+    "dust": {
+      "lemma": "dust",
+      "pos": "noun",
+      "ko": "먼지, 재 (volcanic dust: 화산재)",
+      "form": null,
+      "synonyms": [
+        "ash",
+        "powder"
+      ],
+      "ipa": "/dʌst/"
+    },
+    "salt": {
+      "form": null,
+      "ko": "소금",
+      "lemma": "salt",
+      "pos": "noun",
+      "synonyms": [
+        "sea salt"
+      ],
+      "ipa": "/sɔːlt/"
+    },
+    "expect": {
+      "form": null,
+      "ko": "기대하다",
+      "lemma": "expect",
+      "pos": "verb",
+      "synonyms": [
+        "anticipate",
+        "hope for"
+      ],
+      "ipa": "/ɪkˈspɛkt/"
+    },
+    "nothing": {
+      "form": null,
+      "ko": "아무것도 (~ 없다)",
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "conjunction",
+      "ko": "설령 ~일지라도",
+      "form": null,
+      "ipa": "/ðoʊ/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람",
+      "form": null,
+      "synonyms": [
+        "person",
+        "one"
+      ],
+      "ipa": "/mæn/"
+    },
+    "extract": {
+      "lemma": "extract",
+      "pos": "verb",
+      "ko": "짜내다, 뽑아내다",
+      "form": null,
+      "synonyms": [
+        "draw out",
+        "squeeze"
+      ],
+      "ipa": "/ˈɛkˌstrækt/"
+    },
+    "sanguinary": {
+      "lemma": "sanguinary",
+      "pos": "adjective",
+      "ko": "피의, 핏빛의 (= bloody)",
+      "form": null,
+      "synonyms": [
+        "bloody",
+        "blood-red"
+      ],
+      "ipa": "/ˈsæŋɡwəˌnɛri/"
+    },
+    "stream": {
+      "lemma": "stream",
+      "pos": "noun",
+      "ko": "줄기, 흐름",
+      "form": null,
+      "synonyms": [
+        "flow",
+        "trickle"
+      ],
+      "ipa": "/striːm/"
+    },
+    "pallid": {
+      "lemma": "pallid",
+      "pos": "adjective",
+      "ko": "창백한, 핏기 없는",
+      "form": null,
+      "synonyms": [
+        "pale",
+        "colorless",
+        "wan"
+      ],
+      "ipa": "/ˈpæləd/"
+    },
+    "turnip": {
+      "lemma": "turnip",
+      "pos": "noun",
+      "ko": "순무",
+      "form": null,
+      "synonyms": [
+        "root vegetable"
+      ],
+      "ipa": "/ˈtɜːrnəp/"
+    },
+    "yet": {
+      "lemma": "yet",
+      "pos": "conjunction",
+      "ko": "그래도, 그런데도",
+      "form": null,
+      "ipa": "/jɛt/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "his": {
+      "form": null,
+      "ko": "그의",
+      "lemma": "his",
+      "pos": "determiner",
+      "ipa": "/hɪz/"
+    },
+    "prowess": {
+      "form": null,
+      "ko": "솜씨, 기량",
+      "lemma": "prowess",
+      "pos": "noun",
+      "synonyms": [
+        "skill",
+        "ability"
+      ],
+      "ipa": "/ˈpraʊəs/"
+    },
+    "balked": {
+      "lemma": "balk",
+      "pos": "verb",
+      "ko": "(be balked) 좌절되다, 가로막히다",
+      "form": "과거분사",
+      "synonyms": [
+        "thwarted",
+        "foiled",
+        "blocked"
+      ],
+      "ipa": "/bɔːkt/"
+    },
+    "when": {
+      "form": null,
+      "ko": "~할 때",
+      "lemma": "when",
+      "pos": "conjunction",
+      "ipa": "/wɛn/"
+    },
+    "he": {
+      "form": null,
+      "ko": "그",
+      "lemma": "he",
+      "pos": "pronoun",
+      "ipa": "/hiː/"
+    },
+    "comes": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(come to + 동사) ~하게 되다, ~하려 하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "tries",
+        "goes"
+      ],
+      "ipa": "/kʌmz/"
+    },
+    "wrest": {
+      "ko": "비틀어 빼앗다, 억지로 떼어내다",
+      "lemma": "wrest",
+      "pos": "verb",
+      "synonyms": [
+        "wrench",
+        "wrestle",
+        "seize"
+      ],
+      "ipa": "/rɛst/"
+    },
+    "also": {
+      "form": null,
+      "ko": "또한",
+      "lemma": "also",
+      "pos": "adverb",
+      "synonyms": [
+        "too",
+        "as well"
+      ],
+      "ipa": "/ˈɔːlsoʊ/"
+    },
+    "upon": {
+      "form": null,
+      "ko": "~ 위에 (= on)",
+      "lemma": "upon",
+      "pos": "preposition",
+      "ipa": "/əˈpɑːn/"
+    },
+    "stands": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "놓여 있다, 서 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "sits",
+        "rests"
+      ],
+      "ipa": "/stændz/"
+    },
+    "counterfeit": {
+      "lemma": "counterfeit",
+      "pos": "noun",
+      "ko": "가짜, 모조품",
+      "form": null,
+      "synonyms": [
+        "fake",
+        "imitation",
+        "forgery"
+      ],
+      "ipa": "/ˈkaʊntərˌfɪt/"
+    },
+    "benign": {
+      "lemma": "benign",
+      "pos": "adjective",
+      "ko": "순한, 온화한",
+      "form": null,
+      "synonyms": [
+        "mild",
+        "gentle"
+      ],
+      "ipa": "/bɪˈnaɪn/"
+    },
+    "sauce": {
+      "lemma": "sauce",
+      "pos": "noun",
+      "ko": "소스",
+      "form": null,
+      "synonyms": [
+        "dressing",
+        "relish"
+      ],
+      "ipa": "/sɔːs/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "만들다",
+      "form": "과거분사",
+      "synonyms": [
+        "prepared",
+        "produced"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "recipe": {
+      "lemma": "recipe",
+      "pos": "noun",
+      "ko": "조리법, 요리법",
+      "form": null,
+      "synonyms": [
+        "formula",
+        "directions"
+      ],
+      "ipa": "/ˈrɛsəpi/"
+    },
+    "nobleman": {
+      "lemma": "nobleman",
+      "pos": "noun",
+      "ko": "귀족",
+      "form": null,
+      "synonyms": [
+        "aristocrat",
+        "lord",
+        "peer"
+      ],
+      "ipa": "/ˈnoʊbəlmən/"
+    },
+    "india": {
+      "lemma": "India",
+      "pos": "proper-noun",
+      "ko": "인도 (나라)",
+      "form": null,
+      "ipa": "/ˈɪndiə/"
+    },
+    "cashier's": {
+      "lemma": "cashier",
+      "pos": "noun",
+      "ko": "계산원의 (cashier's desk: 계산대)",
+      "form": "소유격",
+      "synonyms": [
+        "teller's"
+      ],
+      "ipa": "/kæˈʃɪrz/"
+    },
+    "desk": {
+      "lemma": "desk",
+      "pos": "noun",
+      "ko": "(계산)대",
+      "form": null,
+      "synonyms": [
+        "counter"
+      ],
+      "ipa": "/dɛsk/"
+    },
+    "sits": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉아 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "is seated",
+        "perches"
+      ],
+      "ipa": "/sɪts/"
+    },
+    "bogle": {
+      "lemma": "Bogle",
+      "pos": "proper-noun",
+      "ko": "보글 (식당 주인 이름)",
+      "form": null,
+      "ipa": "/ˈboʊɡəl/"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "ko": "차가운, 냉담한",
+      "form": null,
+      "synonyms": [
+        "chilly",
+        "unfriendly"
+      ],
+      "ipa": "/koʊld/"
+    },
+    "sordid": {
+      "lemma": "sordid",
+      "pos": "adjective",
+      "ko": "인색한, 탐욕스러운; 지저분한",
+      "form": null,
+      "synonyms": [
+        "mean",
+        "stingy",
+        "grasping"
+      ],
+      "ipa": "/ˈsɔːrdəd/"
+    },
+    "slow": {
+      "lemma": "slow",
+      "pos": "adjective",
+      "ko": "느린, 굼뜬",
+      "form": null,
+      "synonyms": [
+        "sluggish"
+      ],
+      "ipa": "/sloʊ/"
+    },
+    "smouldering": {
+      "lemma": "smoulder",
+      "pos": "verb",
+      "ko": "(불이) 연기만 내며 타다; 속으로 (불만이) 부글부글 끓다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "seething",
+        "fuming"
+      ],
+      "ipa": "/ˈsmoʊldərɪŋ/"
+    },
+    "takes": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "받다, 가져가다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "receives",
+        "collects"
+      ],
+      "ipa": "/teɪks/"
+    },
+    "money": {
+      "lemma": "money",
+      "pos": "noun",
+      "ko": "돈",
+      "form": null,
+      "synonyms": [
+        "cash",
+        "payment"
+      ],
+      "ipa": "/ˈmʌni/"
+    },
+    "behind": {
+      "form": null,
+      "ko": "~ 뒤에",
+      "lemma": "behind",
+      "pos": "preposition",
+      "ipa": "/bɪˈhaɪnd/"
+    },
+    "mountain": {
+      "lemma": "mountain",
+      "pos": "noun",
+      "ko": "산더미 (a mountain of: 산더미 같은)",
+      "form": null,
+      "synonyms": [
+        "heap",
+        "pile"
+      ],
+      "ipa": "/ˈmaʊntən/"
+    },
+    "toothpicks": {
+      "lemma": "toothpick",
+      "pos": "noun",
+      "ko": "이쑤시개",
+      "form": "복수형",
+      "synonyms": [
+        "picks"
+      ],
+      "ipa": "/ˈtuːθˌpɪks/"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make change) 거스름돈을 내주다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "gives",
+        "counts out"
+      ],
+      "ipa": "/meɪks/"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "ko": "거스름돈",
+      "form": null,
+      "synonyms": [
+        "coins",
+        "balance"
+      ],
+      "ipa": "/tʃeɪndʒ/"
+    },
+    "files": {
+      "lemma": "file",
+      "pos": "verb",
+      "ko": "(서류를) 철하다, 꽂아 정리하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "puts away",
+        "stores"
+      ],
+      "ipa": "/faɪlz/"
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "noun",
+      "ko": "(식당의) 계산서",
+      "form": null,
+      "synonyms": [
+        "bill",
+        "tab"
+      ],
+      "ipa": "/tʃɛk/"
+    },
+    "ejects": {
+      "lemma": "eject",
+      "pos": "verb",
+      "ko": "내뱉다, 내쏘다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "spits out",
+        "emits"
+      ],
+      "ipa": "/ɪˈdʒɛkts/"
+    },
+    "toad": {
+      "lemma": "toad",
+      "pos": "noun",
+      "ko": "두꺼비",
+      "form": null,
+      "synonyms": [
+        "frog"
+      ],
+      "ipa": "/toʊd/"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "ko": "한마디 말",
+      "form": null,
+      "synonyms": [
+        "remark",
+        "comment"
+      ],
+      "ipa": "/wɜːrd/"
+    },
+    "about": {
+      "form": null,
+      "ko": "~에 대해",
+      "lemma": "about",
+      "pos": "preposition",
+      "ipa": "/əˈbaʊt/"
+    },
+    "weather": {
+      "form": null,
+      "ko": "날씨",
+      "lemma": "weather",
+      "pos": "noun",
+      "synonyms": [
+        "climate"
+      ],
+      "ipa": "/ˈwɛðər/"
+    },
+    "beyond": {
+      "lemma": "beyond",
+      "pos": "preposition",
+      "ko": "~ 이상으로, ~을 넘어",
+      "form": null,
+      "ipa": "/bɪˈɑːnd/"
+    },
+    "corroboration": {
+      "lemma": "corroboration",
+      "pos": "noun",
+      "ko": "맞장구, 확인 (상대의 말이 맞다고 거들어 주는 것)",
+      "form": null,
+      "synonyms": [
+        "confirmation",
+        "agreement"
+      ],
+      "ipa": "/kəˌrɔːbəˈreɪʃən/"
+    },
+    "meteorological": {
+      "lemma": "meteorological",
+      "pos": "adjective",
+      "ko": "기상의, 날씨에 관한",
+      "form": null,
+      "synonyms": [
+        "weather-related",
+        "climatic"
+      ],
+      "ipa": "/ˌmiːtiˌɔːrəˈlɑːdʒɪkəl/"
+    },
+    "statement": {
+      "lemma": "statement",
+      "pos": "noun",
+      "ko": "말, 진술",
+      "form": null,
+      "synonyms": [
+        "remark",
+        "comment"
+      ],
+      "ipa": "/ˈsteɪtmənt/"
+    },
+    "would": {
+      "lemma": "would",
+      "pos": "auxiliary",
+      "ko": "(would better = had better) ~하는 편이 낫다",
+      "form": null,
+      "ipa": "/wʊd/"
+    },
+    "better": {
+      "lemma": "better",
+      "pos": "adverb",
+      "ko": "(would better) ~하는 편이 낫다",
+      "form": "비교급",
+      "ipa": "/ˈbɛtər/"
+    },
+    "venture": {
+      "lemma": "venture",
+      "pos": "verb",
+      "ko": "감히 (말·행동을) 하다, 나서다",
+      "form": null,
+      "synonyms": [
+        "dare",
+        "risk"
+      ],
+      "ipa": "/ˈvɛntʃər/"
+    },
+    "friend": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": null,
+      "synonyms": [
+        "pal",
+        "companion"
+      ],
+      "ipa": "/frɛnd/"
+    },
+    "fed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "ko": "(fed customer) 배를 채운, 식사를 마친",
+      "form": "과거분사",
+      "synonyms": [
+        "nourished",
+        "satisfied"
+      ],
+      "ipa": "/fɛd/"
+    },
+    "transient": {
+      "lemma": "transient",
+      "pos": "adjective",
+      "ko": "잠시 머무는, 뜨내기의",
+      "form": null,
+      "synonyms": [
+        "passing",
+        "temporary"
+      ],
+      "ipa": "/ˈtrænʒənt/"
+    },
+    "customer": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "손님, 고객",
+      "form": null,
+      "synonyms": [
+        "patron",
+        "client"
+      ],
+      "ipa": "/ˈkʌstəmər/"
+    },
+    "meet": {
+      "form": null,
+      "ko": "만나다",
+      "lemma": "meet",
+      "pos": "verb",
+      "synonyms": [
+        "see",
+        "join"
+      ],
+      "ipa": "/miːt/"
+    },
+    "again": {
+      "form": null,
+      "ko": "다시",
+      "lemma": "again",
+      "pos": "adverb",
+      "synonyms": [
+        "once more"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "until": {
+      "lemma": "until",
+      "pos": "preposition",
+      "ko": "~까지",
+      "form": null,
+      "ipa": "/ənˈtɪl/"
+    },
+    "blowing": {
+      "lemma": "blow",
+      "pos": "verb",
+      "ko": "(나팔을) 불다 (the blowing of ~: ~을 부는 것)",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "sounding"
+      ],
+      "ipa": "/ˈbloʊɪŋ/"
+    },
+    "gabriel's": {
+      "lemma": "Gabriel",
+      "pos": "proper-noun",
+      "ko": "가브리엘의 (성경의 대천사. 세상의 마지막 날 나팔을 분다고 함)",
+      "form": "소유격",
+      "ipa": "/ˈɡeɪbriəlz/"
+    },
+    "dinner": {
+      "lemma": "dinner",
+      "pos": "noun",
+      "ko": "저녁 식사",
+      "form": null,
+      "synonyms": [
+        "supper",
+        "meal"
+      ],
+      "ipa": "/ˈdɪnər/"
+    },
+    "horn": {
+      "lemma": "horn",
+      "pos": "noun",
+      "ko": "나팔",
+      "form": null,
+      "synonyms": [
+        "trumpet",
+        "bugle"
+      ],
+      "ipa": "/hɔːrn/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그러니, 그러므로",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "받다, 챙기다",
+      "form": null,
+      "synonyms": [
+        "collect",
+        "pick up"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다, 떠나다",
+      "form": null,
+      "synonyms": [
+        "leave",
+        "depart"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "devil": {
+      "lemma": "devil",
+      "pos": "noun",
+      "ko": "악마 (go to the devil: 지옥에나 가라, 꺼져라)",
+      "form": null,
+      "synonyms": [
+        "demon",
+        "fiend"
+      ],
+      "ipa": "/ˈdɛvəl/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(There you have ~) 이것이 바로 ~이다",
+      "form": null,
+      "synonyms": [
+        "see"
+      ],
+      "ipa": "/hæv/"
+    },
+    "sentiments": {
+      "lemma": "sentiment",
+      "pos": "noun",
+      "ko": "생각, 감정, 속마음",
+      "form": "복수형",
+      "synonyms": [
+        "feelings",
+        "views",
+        "attitude"
+      ],
+      "ipa": "/ˈsɛntəmənts/"
+    }
+  }
+}
