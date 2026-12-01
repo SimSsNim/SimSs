@@ -1,0 +1,1766 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-02-L3-2",
+  "date": "2026-12-02",
+  "level": 3,
+  "title": "The Elderbush",
+  "titleKo": "딱총나무",
+  "genre": "fairy-tale",
+  "tags": [
+    "Andersen",
+    "fairy tale"
+  ],
+  "source": {
+    "work": "The Elderbush (in Andersen's Fairy Tales)",
+    "author": "Hans Christian Andersen",
+    "translator": null,
+    "year": 1844,
+    "edition": "Project Gutenberg #1597",
+    "url": "https://www.gutenberg.org/ebooks/1597",
+    "license": "public-domain",
+    "excerptNote": "'The Elderbush'('딱총나무') 첫머리 1~8단락 전체 (‘Once upon a time there was a little boy who had taken cold.’부터 ‘…but I don't know any more.\"’까지, 239단어). 발이 젖어 감기에 걸린 소년과, 위층에 사는 이야기꾼 할아버지가 '젖은 발'이 어디서 왔는지 알아내는 도입부 (소년이 '보는 것마다 이야기가 된다'고 조르는 9단락부터는 뺌). PG #1597 영어 번역 (Gutenberg에 번역자 표기 없음). gutenberg.org가 점검 중(503)이고 archive.org는 이 환경에서 접속이 막혀, 같은 전자책의 GitHub 사본(GITenberg 저장소의 1597.txt)에서 가져왔고, 줄바꿈만 공백 하나로 이음. 대시 --, 곧은 큰따옴표, a-top 같은 옛 표현은 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/andersens_fairytales_librivox/fairytales_08_andersen.mp3",
+    "mp3Low": "https://www.archive.org/download/andersens_fairytales_librivox/fairytales_08_andersen_64kb.mp3",
+    "pageUrl": "https://librivox.org/andersens-fairy-tales-by-hc-andersen/",
+    "reader": "scrappylibrarian",
+    "durationSec": 971,
+    "startSec": 15,
+    "endSec": 110,
+    "note": "LibriVox 'Andersen's Fairy Tales'(PG #1597 낭독) 8번 트랙 'The Elderbush'(전체 16:11, 낭독 scrappylibrarian). 지문은 이야기 첫 여덟 단락으로, 안내 멘트·제목 뒤 약 0:15~1:50 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 239,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "옛날에 감기에 걸린 어린 소년이 있었다. 소년은 밖에 나갔다가 발이 젖었다. 그런데 날씨가 아주 맑고 건조했기 때문에, 어쩌다 그렇게 됐는지 아무도 짐작할 수 없었다. 그래서 어머니는 소년의 옷을 벗기고 침대에 눕힌 다음, 딱총나무꽃 차를 맛있게 한 잔 끓여 주려고 찻주전자를 가져오게 했다. 바로 그때 그 집 맨 꼭대기 층에 혼자 사는 쾌활한 할아버지가 들어왔다. 할아버지는 아내도 자식도 없었지만 아이들을 무척 좋아했고, 옛날이야기를 아주 많이 알아서 함께 있으면 정말 즐거웠다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5"
+      ],
+      "ko": "\"자, 차를 마시렴.\" 소년의 어머니가 말했다. \"그러면 어쩌면 옛날이야기를 들을 수 있을 거야.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6",
+        "s7"
+      ],
+      "ko": "\"뭔가 새로 들려줄 이야기가 있기만 하면 좋겠는데.\" 할아버지가 말했다. \"그런데 아이 발은 어쩌다 젖었나요?\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "\"바로 그게 아무도 알 수 없는 일이에요.\" 어머니가 말했다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s9",
+        "s10"
+      ],
+      "ko": "\"저 옛날이야기 들을 수 있어요?\" 어린 소년이 물었다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s11"
+      ],
+      "ko": "\"그럼. 네가 학교 갈 때 지나가는 건너편 작은 골목의 도랑이 얼마나 깊은지 정확히 말해 줄 수 있다면 말이야. 그걸 먼저 알아야 하거든.\""
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s12"
+      ],
+      "ko": "\"딱 제 장화 중간까지요.\" 아이가 말했다. \"그런데 그러려면 깊은 웅덩이에 들어가야 해요.\""
+    },
+    {
+      "id": "p8",
+      "sentenceIds": [
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "ko": "\"아하! 발이 젖은 게 바로 거기서였구나.\" 할아버지가 말했다. \"이제 이야기를 하나 해 줘야 하는데, 더는 아는 이야기가 없구나.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Once upon a time there was a little boy who had taken cold.",
+      "ko": "옛날에 감기에 걸린 어린 소년이 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "He had gone out and got his feet wet; though nobody could imagine how it had happened, for it was quite dry weather.",
+      "ko": "소년은 밖에 나갔다가 발이 젖었다. 그런데 날씨가 아주 맑고 건조했기 때문에, 어쩌다 그렇게 됐는지 아무도 짐작할 수 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "So his mother undressed him, put him to bed, and had the tea-pot brought in, to make him a good cup of Elderflower tea.",
+      "ko": "그래서 어머니는 소년의 옷을 벗기고 침대에 눕힌 다음, 딱총나무꽃 차를 맛있게 한 잔 끓여 주려고 찻주전자를 가져오게 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Just at that moment the merry old man came in who lived up a-top of the house all alone; for he had neither wife nor children--but he liked children very much, and knew so many fairy tales, that it was quite delightful.",
+      "ko": "바로 그때 그 집 맨 꼭대기 층에 혼자 사는 쾌활한 할아버지가 들어왔다. 할아버지는 아내도 자식도 없었지만 아이들을 무척 좋아했고, 옛날이야기를 아주 많이 알아서 함께 있으면 정말 즐거웠다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "\"Now drink your tea,\" said the boy's mother; \"then, perhaps, you may hear a fairy tale.\"",
+      "ko": "\"자, 차를 마시렴.\" 소년의 어머니가 말했다. \"그러면 어쩌면 옛날이야기를 들을 수 있을 거야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "\"If I had but something new to tell,\" said the old man.",
+      "ko": "\"뭔가 새로 들려줄 이야기가 있기만 하면 좋겠는데.\" 할아버지가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "\"But how did the child get his feet wet?\"",
+      "ko": "\"그런데 아이 발은 어쩌다 젖었나요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "\"That is the very thing that nobody can make out,\" said his mother.",
+      "ko": "\"바로 그게 아무도 알 수 없는 일이에요.\" 어머니가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p5",
+      "en": "\"Am I to hear a fairy tale?\"",
+      "ko": "\"저 옛날이야기 들을 수 있어요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p5",
+      "en": "asked the little boy.",
+      "ko": "어린 소년이 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p6",
+      "en": "\"Yes, if you can tell me exactly--for I must know that first--how deep the gutter is in the little street opposite, that you pass through in going to school.\"",
+      "ko": "\"그럼. 네가 학교 갈 때 지나가는 건너편 작은 골목의 도랑이 얼마나 깊은지 정확히 말해 줄 수 있다면 말이야. 그걸 먼저 알아야 하거든.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p7",
+      "en": "\"Just up to the middle of my boot,\" said the child; \"but then I must go into the deep hole.\"",
+      "ko": "\"딱 제 장화 중간까지요.\" 아이가 말했다. \"그런데 그러려면 깊은 웅덩이에 들어가야 해요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p8",
+      "en": "\"Ah, ah!",
+      "ko": "\"아하!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p8",
+      "en": "That's where the wet feet came from,\" said the old man.",
+      "ko": "발이 젖은 게 바로 거기서였구나.\" 할아버지가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p8",
+      "en": "\"I ought now to tell you a story; but I don't know any more.\"",
+      "ko": "\"이제 이야기를 하나 해 줘야 하는데, 더는 아는 이야기가 없구나.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "take cold",
+      "pos": "phrase",
+      "meaningKo": "감기에 걸리다 (옛 표현, = catch (a) cold)",
+      "ipa": "/teɪk ˈkoʊld/",
+      "synonyms": [
+        "catch cold",
+        "catch a chill"
+      ],
+      "matchText": "taken cold",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Put on your coat, or you will take cold.",
+        "ko": "외투를 입어라, 안 그러면 감기 걸린다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "merry",
+      "pos": "adjective",
+      "meaningKo": "쾌활한, 즐거운",
+      "ipa": "/ˈmɛri/",
+      "synonyms": [
+        "cheerful",
+        "jolly",
+        "lively"
+      ],
+      "matchText": "merry",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The merry children sang songs all the way home.",
+        "ko": "즐거운 아이들은 집에 오는 내내 노래를 불렀다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "make out",
+      "pos": "phrasal-verb",
+      "meaningKo": "알아내다, 이해하다",
+      "ipa": "/meɪk ˈaʊt/",
+      "synonyms": [
+        "figure out",
+        "understand",
+        "work out"
+      ],
+      "matchText": "make out",
+      "sentenceId": "s8",
+      "example": {
+        "en": "I couldn't make out what he was trying to say.",
+        "ko": "나는 그가 무슨 말을 하려는 건지 알아들을 수 없었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "gutter",
+      "pos": "noun",
+      "meaningKo": "(길가의) 도랑, 배수로",
+      "ipa": "/ˈɡʌtər/",
+      "synonyms": [
+        "ditch",
+        "drain",
+        "channel"
+      ],
+      "matchText": "gutter",
+      "sentenceId": "s11",
+      "example": {
+        "en": "Rainwater ran down the gutter beside the road.",
+        "ko": "빗물이 길가 도랑을 따라 흘러내렸다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "ought to",
+      "pos": "phrase",
+      "meaningKo": "~해야 한다, ~하는 게 마땅하다",
+      "ipa": "/ˈɔːt tə/",
+      "synonyms": [
+        "should",
+        "must"
+      ],
+      "matchText": "ought",
+      "sentenceId": "s15",
+      "example": {
+        "en": "You ought to thank her for her help.",
+        "ko": "너는 그녀가 도와준 것에 고마워해야 해."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "He",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "had gone out",
+          "role": "V",
+          "sub": false,
+          "ko": "밖에 나갔었다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "got",
+          "role": "V",
+          "sub": false,
+          "ko": "만들었다"
+        },
+        {
+          "text": "his feet",
+          "role": "O",
+          "sub": false,
+          "ko": "그의 발을"
+        },
+        {
+          "text": "wet;",
+          "role": "OC",
+          "sub": false,
+          "ko": "젖은 상태로"
+        },
+        {
+          "text": "though",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그런데"
+        },
+        {
+          "text": "nobody",
+          "role": "S",
+          "sub": true,
+          "ko": "아무도"
+        },
+        {
+          "text": "could imagine",
+          "role": "V",
+          "sub": true,
+          "ko": "짐작할 수 없었다"
+        },
+        {
+          "text": "how",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "어떻게"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "그 일이"
+        },
+        {
+          "text": "had happened,",
+          "role": "V",
+          "sub": true,
+          "ko": "일어났는지"
+        },
+        {
+          "text": "for",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "(날씨가)"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "quite dry weather.",
+          "role": "C",
+          "sub": true,
+          "ko": "아주 건조한 날씨"
+        }
+      ],
+      "skeleton": "He had gone out and got his feet wet.",
+      "explanation": "뼈대는 He had gone out and got his feet wet(그는 밖에 나가서 발이 젖었다)이다. got his feet wet은 get + 목적어 + 형용사(…을 ~한 상태로 만들다) 형태다. though 이하는 '그런데 ~'라고 덧붙이는 절로, nobody could imagine의 목적어가 how it had happened(그 일이 어떻게 일어났는지)라는 간접의문문이다. 마지막 for는 '왜냐하면'이라는 뜻의 접속사로, 왜 아무도 짐작하지 못했는지 이유를 댄다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "So",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "his mother",
+          "role": "S",
+          "sub": false,
+          "ko": "그의 어머니는"
+        },
+        {
+          "text": "undressed",
+          "role": "V",
+          "sub": false,
+          "ko": "옷을 벗겼다"
+        },
+        {
+          "text": "him,",
+          "role": "O",
+          "sub": false,
+          "ko": "그의"
+        },
+        {
+          "text": "put",
+          "role": "V",
+          "sub": false,
+          "ko": "눕혔다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그를"
+        },
+        {
+          "text": "to bed,",
+          "role": "M",
+          "sub": false,
+          "ko": "침대에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "~하게 했다"
+        },
+        {
+          "text": "the tea-pot",
+          "role": "O",
+          "sub": false,
+          "ko": "찻주전자를"
+        },
+        {
+          "text": "brought in,",
+          "role": "OC",
+          "sub": false,
+          "ko": "들여오도록"
+        },
+        {
+          "text": "to make him a good cup of Elderflower tea.",
+          "role": "M",
+          "sub": false,
+          "ko": "그에게 맛있는 딱총나무꽃 차 한 잔을 끓여 주려고"
+        }
+      ],
+      "skeleton": "His mother undressed him, put him to bed, and had the tea-pot brought in.",
+      "explanation": "주어 his mother 하나에 동사 세 개(undressed, put, had)가 쉼표와 and로 이어진다. had the tea-pot brought in은 have + 목적어 + 과거분사(…이 ~되게 하다) 사역 구문으로, 찻주전자가 '가져와지는' 쪽이라 과거분사 brought를 썼다. 마지막 to make ~ 는 '~하려고'라는 목적을 나타내는 to부정사이고, make him a cup of tea는 make + 사람 + 물건(누구에게 무엇을 만들어 주다) 형태다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "\"That",
+          "role": "S",
+          "sub": false,
+          "ko": "그것이"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "the very thing",
+          "role": "C",
+          "sub": false,
+          "ko": "바로 그 일"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는"
+        },
+        {
+          "text": "nobody",
+          "role": "S",
+          "sub": true,
+          "ko": "아무도"
+        },
+        {
+          "text": "can make out,\"",
+          "role": "V",
+          "sub": true,
+          "ko": "알아낼 수 없다"
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "his mother.",
+          "role": "S",
+          "sub": false,
+          "ko": "그의 어머니가"
+        }
+      ],
+      "skeleton": "That is the very thing, said his mother.",
+      "explanation": "따옴표 안이 말한 내용이고, said his mother는 주어와 동사의 순서가 바뀐 형태다(인용문 뒤에서는 said + 주어 어순을 자주 쓴다). 따옴표 안의 뼈대는 That is the very thing(그게 바로 그 일이다)이고, that nobody can make out은 thing을 꾸미는 관계대명사절이다. the very + 명사는 '바로 그 ~'라는 강조 표현이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "사역 have + 목적어 + 과거분사",
+      "tags": [
+        "분사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "had the tea-pot brought in"
+      ],
+      "explanation": "have + 목적어 + 과거분사는 '…이 ~되게 하다(시키다)'라는 뜻이다. 목적어(the tea-pot)가 직접 움직이는 게 아니라 다른 사람에 의해 '가져와지는' 것이므로 과거분사 brought를 쓴다. 어머니가 누군가에게 찻주전자를 가져오게 한 것이다. 목적어가 직접 행동하면 have + 목적어 + 동사원형을 쓴다(have him bring the tea-pot).",
+      "example": {
+        "en": "I had my hair cut yesterday.",
+        "ko": "나는 어제 머리를 잘랐다(미용사에게 자르게 했다)."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "과거완료 had + 과거분사",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "had gone out",
+        "had happened"
+      ],
+      "explanation": "had + 과거분사는 과거의 어느 때보다 더 먼저 일어난 일을 나타낸다. 이야기의 '지금'은 소년이 감기에 걸려 누워 있는 때이고, 밖에 나가 발이 젖은 일은 그보다 앞서 일어났으므로 had gone out, had happened를 썼다. 첫 문장의 had taken cold(감기에 걸려 있었다)도 같은 과거완료다.",
+      "example": {
+        "en": "When I got to the station, the train had already left.",
+        "ko": "내가 역에 도착했을 때, 기차는 이미 떠나 버렸다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "If + 과거형 (가정법 과거) + but = only",
+      "tags": [
+        "가정법"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "If I had but something new to tell"
+      ],
+      "explanation": "If + 주어 + 과거형은 지금 사실과 반대되는 일을 가정하거나 바랄 때 쓴다(가정법 과거). If I had something new to tell은 '새로 들려줄 이야기가 있다면 (좋을 텐데)'로, 실제로는 없다는 뜻이 숨어 있다. 여기의 but은 '그러나'가 아니라 only(단지, ~만)라는 뜻의 옛 표현이라서, '뭔가 새 이야기가 있기만 하다면'으로 읽는다. 뒷부분(I would tell it)이 생략되어 아쉬움을 나타내는 말이 되었다.",
+      "example": {
+        "en": "If I only had more time, I could finish this book.",
+        "ko": "시간만 더 있다면 이 책을 다 읽을 수 있을 텐데."
+      },
+      "note": "현대 영어에서는 If only I had ~ 로 더 자주 쓴다."
+    }
+  ],
+  "glossary": {
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(once upon a time) 옛날 옛적에",
+      "form": null,
+      "synonyms": [
+        "long ago"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "(once upon a time) 옛날 옛적에",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "a": {
+      "form": null,
+      "ko": "한, 어떤 (부정관사)",
+      "lemma": "a",
+      "pos": "determiner",
+      "ipa": "/ə/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "(once upon a time) 때, 시절",
+      "form": null,
+      "synonyms": [
+        "age",
+        "period"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there was ~) ~이 있었다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "was": {
+      "form": "과거형",
+      "ko": "~이었다",
+      "lemma": "be",
+      "pos": "verb",
+      "ipa": "/wɑːz/"
+    },
+    "little": {
+      "form": null,
+      "ko": "작은",
+      "lemma": "little",
+      "pos": "adjective",
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "boy": {
+      "form": null,
+      "ko": "소년",
+      "lemma": "boy",
+      "pos": "noun",
+      "synonyms": [
+        "lad",
+        "youngster"
+      ],
+      "ipa": "/bɔɪ/"
+    },
+    "who": {
+      "form": null,
+      "ko": "~하는 (사람) (관계대명사)",
+      "lemma": "who",
+      "pos": "pronoun",
+      "ipa": "/huː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사) ~했었다; 가지다; (have + 목적어 + 과거분사) ~하게 하다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take cold) 감기에 걸리다",
+      "form": "과거분사",
+      "synonyms": [
+        "caught"
+      ],
+      "ipa": "/ˈteɪkən/"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "noun",
+      "ko": "감기",
+      "form": null,
+      "synonyms": [
+        "chill"
+      ],
+      "ipa": "/koʊld/"
+    },
+    "he": {
+      "form": null,
+      "ko": "그",
+      "lemma": "he",
+      "pos": "pronoun",
+      "ipa": "/hiː/"
+    },
+    "gone": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(go out) 밖에 나가다",
+      "form": "과거분사",
+      "synonyms": [
+        "went"
+      ],
+      "ipa": "/ɡɔːn/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로 (go out); (make out) 알아내다",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "and": {
+      "form": null,
+      "ko": "그리고",
+      "lemma": "and",
+      "pos": "conjunction",
+      "ipa": "/ənd/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get + 목적어 + 형용사) ~을 …하게 만들다",
+      "form": "과거형",
+      "synonyms": [
+        "made"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "his": {
+      "form": null,
+      "ko": "그의",
+      "lemma": "his",
+      "pos": "determiner",
+      "ipa": "/hɪz/"
+    },
+    "feet": {
+      "form": "복수형",
+      "ko": "발",
+      "lemma": "foot",
+      "pos": "noun",
+      "ipa": "/fiːt/"
+    },
+    "wet": {
+      "form": null,
+      "ko": "축축한, 젖은",
+      "lemma": "wet",
+      "pos": "adjective",
+      "synonyms": [
+        "damp",
+        "soggy"
+      ],
+      "ipa": "/wɛt/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "conjunction",
+      "ko": "~이긴 하지만, 그런데",
+      "form": null,
+      "ipa": "/ðoʊ/"
+    },
+    "nobody": {
+      "form": null,
+      "ko": "아무도 ~않다",
+      "lemma": "nobody",
+      "pos": "pronoun",
+      "ipa": "/ˈnoʊˌbɑːˌdiː/"
+    },
+    "could": {
+      "form": "과거형",
+      "ko": "~할 수 있었다",
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ipa": "/kʊd/"
+    },
+    "imagine": {
+      "lemma": "imagine",
+      "pos": "verb",
+      "ko": "짐작하다, 상상하다",
+      "form": null,
+      "synonyms": [
+        "guess",
+        "picture"
+      ],
+      "ipa": "/ˌɪˈmædʒən/"
+    },
+    "how": {
+      "form": null,
+      "ko": "어떻게",
+      "lemma": "how",
+      "pos": "adverb",
+      "ipa": "/haʊ/"
+    },
+    "it": {
+      "form": null,
+      "ko": "그것",
+      "lemma": "it",
+      "pos": "pronoun",
+      "ipa": "/ɪt/"
+    },
+    "happened": {
+      "form": "과거형",
+      "ko": "일어났다",
+      "lemma": "happen",
+      "pos": "verb",
+      "synonyms": [
+        "occurred",
+        "took place"
+      ],
+      "ipa": "/ˈhæpənd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "conjunction",
+      "ko": "왜냐하면 ~이니까",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "quite": {
+      "lemma": "quite",
+      "pos": "adverb",
+      "ko": "아주, 완전히",
+      "form": null,
+      "synonyms": [
+        "completely",
+        "entirely"
+      ],
+      "ipa": "/kwaɪt/"
+    },
+    "dry": {
+      "lemma": "dry",
+      "pos": "adjective",
+      "ko": "건조한, 비가 오지 않는",
+      "form": null,
+      "synonyms": [
+        "rainless",
+        "fine"
+      ],
+      "ipa": "/draɪ/"
+    },
+    "weather": {
+      "form": null,
+      "ko": "날씨",
+      "lemma": "weather",
+      "pos": "noun",
+      "synonyms": [
+        "climate"
+      ],
+      "ipa": "/ˈwɛðər/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서; (so many ~ that) 너무 ~해서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "mother": {
+      "form": null,
+      "ko": "어머니",
+      "lemma": "mother",
+      "pos": "noun",
+      "synonyms": [
+        "mom",
+        "parent"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "undressed": {
+      "lemma": "undress",
+      "pos": "verb",
+      "ko": "옷을 벗기다",
+      "form": "과거형",
+      "synonyms": [
+        "stripped",
+        "unclothed"
+      ],
+      "ipa": "/ənˈdrɛst/"
+    },
+    "him": {
+      "form": "목적격",
+      "ko": "그를, 그에게",
+      "lemma": "he",
+      "pos": "pronoun",
+      "ipa": "/hɪm/"
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "(put to bed) 재우다, 침대에 눕히다",
+      "form": "과거형",
+      "synonyms": [
+        "laid",
+        "placed"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "to": {
+      "form": null,
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "lemma": "to",
+      "pos": "preposition",
+      "ipa": "/tuː/"
+    },
+    "bed": {
+      "lemma": "bed",
+      "pos": "noun",
+      "ko": "침대",
+      "form": null,
+      "synonyms": [
+        "cot"
+      ],
+      "ipa": "/bɛd/"
+    },
+    "the": {
+      "form": null,
+      "ko": "그 (정관사)",
+      "lemma": "the",
+      "pos": "determiner",
+      "ipa": "/ðə/"
+    },
+    "tea-pot": {
+      "lemma": "tea-pot",
+      "pos": "noun",
+      "ko": "찻주전자",
+      "form": null,
+      "synonyms": [
+        "teapot",
+        "kettle"
+      ],
+      "ipa": "/ˈtiːˌpɑːt/"
+    },
+    "brought": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "(bring in) 들여오다, 가져오다",
+      "form": "과거분사",
+      "synonyms": [
+        "carried",
+        "fetched"
+      ],
+      "ipa": "/brɔːt/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "adverb",
+      "ko": "안으로 (bring in: 들여오다, come in: 들어오다); ~하는 (in going: 가는 길에)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(차를) 끓여 주다, 만들다; (make out) 알아내다",
+      "form": null,
+      "synonyms": [
+        "prepare",
+        "fix"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은, 맛있는",
+      "form": null,
+      "synonyms": [
+        "nice",
+        "fine"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "cup": {
+      "form": null,
+      "ko": "잔, 컵",
+      "lemma": "cup",
+      "pos": "noun",
+      "synonyms": [
+        "mug",
+        "goblet"
+      ],
+      "ipa": "/kʌp/"
+    },
+    "of": {
+      "form": null,
+      "ko": "~의",
+      "lemma": "of",
+      "pos": "preposition",
+      "ipa": "/ʌv/"
+    },
+    "elderflower": {
+      "lemma": "elderflower",
+      "pos": "noun",
+      "ko": "딱총나무꽃 (엘더플라워)",
+      "form": null,
+      "synonyms": [
+        "elder blossom"
+      ],
+      "ipa": "/ˈɛldərˌflaʊər/"
+    },
+    "tea": {
+      "lemma": "tea",
+      "pos": "noun",
+      "ko": "차",
+      "form": null,
+      "synonyms": [
+        "brew",
+        "infusion"
+      ],
+      "ipa": "/tiː/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "바로, 딱",
+      "form": null,
+      "synonyms": [
+        "exactly",
+        "right"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "at": {
+      "form": null,
+      "ko": "~에서",
+      "lemma": "at",
+      "pos": "preposition",
+      "ipa": "/æt/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "그; (관계대명사) ~하는; 그것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "moment": {
+      "form": null,
+      "ko": "잠깐, 순간",
+      "lemma": "moment",
+      "pos": "noun",
+      "synonyms": [
+        "instant",
+        "second"
+      ],
+      "ipa": "/ˈmoʊmənt/"
+    },
+    "merry": {
+      "form": null,
+      "ko": "쾌활한, 즐거운",
+      "lemma": "merry",
+      "pos": "adjective",
+      "synonyms": [
+        "cheerful",
+        "jolly",
+        "lively"
+      ],
+      "ipa": "/ˈmɛri/"
+    },
+    "old": {
+      "form": null,
+      "ko": "늙은, 나이 든",
+      "lemma": "old",
+      "pos": "adjective",
+      "synonyms": [
+        "aged",
+        "elderly"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "man": {
+      "form": null,
+      "ko": "남자, 사람",
+      "lemma": "man",
+      "pos": "noun",
+      "synonyms": [
+        "person",
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다 (come in: 들어오다; come from: ~에서 생기다)",
+      "form": "과거형",
+      "synonyms": [
+        "arrived",
+        "entered"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "lived": {
+      "form": "과거형",
+      "ko": "살다",
+      "lemma": "live",
+      "pos": "verb",
+      "synonyms": [
+        "dwelt",
+        "resided"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위에 (up a-top of: ~의 맨 꼭대기에); (up to) ~까지",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "a-top": {
+      "lemma": "a-top",
+      "pos": "preposition",
+      "ko": "(up a-top of) ~의 꼭대기에 (옛 표현, = atop)",
+      "form": null,
+      "ipa": "/əˈtɑːp/"
+    },
+    "house": {
+      "form": null,
+      "ko": "집",
+      "lemma": "house",
+      "pos": "noun",
+      "synonyms": [
+        "home",
+        "dwelling"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "(all alone) 완전히 혼자",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "ko": "혼자",
+      "form": null,
+      "synonyms": [
+        "by himself",
+        "solitary"
+      ],
+      "ipa": "/əˈloʊn/"
+    },
+    "neither": {
+      "form": null,
+      "ko": "(neither A nor B) A도 B도 아닌",
+      "lemma": "neither",
+      "pos": "conjunction",
+      "ipa": "/ˈniːðər/"
+    },
+    "wife": {
+      "form": null,
+      "ko": "아내",
+      "lemma": "wife",
+      "pos": "noun",
+      "synonyms": [
+        "spouse",
+        "partner"
+      ],
+      "ipa": "/waɪf/"
+    },
+    "nor": {
+      "form": null,
+      "ko": "~도 또한 아니다",
+      "lemma": "nor",
+      "pos": "conjunction",
+      "ipa": "/nɔːr/"
+    },
+    "children": {
+      "form": "복수형",
+      "ko": "아이들",
+      "lemma": "child",
+      "pos": "noun",
+      "synonyms": [
+        "kids",
+        "youngsters"
+      ],
+      "ipa": "/ˈtʃɪldrən/"
+    },
+    "but": {
+      "form": null,
+      "ko": "그러나",
+      "lemma": "but",
+      "pos": "conjunction",
+      "ipa": "/bʌt/"
+    },
+    "liked": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "좋아하다",
+      "form": "과거형",
+      "synonyms": [
+        "loved",
+        "was fond of"
+      ],
+      "ipa": "/laɪkt/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우; (the very ~) 바로 그",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "(very much) 매우, 무척",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": "과거형",
+      "synonyms": [
+        "was familiar with"
+      ],
+      "ipa": "/nuː/"
+    },
+    "many": {
+      "form": null,
+      "ko": "많은",
+      "lemma": "many",
+      "pos": "determiner",
+      "ipa": "/ˈmɛni/"
+    },
+    "fairy": {
+      "lemma": "fairy",
+      "pos": "noun",
+      "ko": "요정; (fairy tale) 동화, 옛날이야기",
+      "form": null,
+      "synonyms": [
+        "sprite"
+      ],
+      "ipa": "/ˈfɛri/"
+    },
+    "tales": {
+      "form": "복수형",
+      "ko": "이야기",
+      "lemma": "tale",
+      "pos": "noun",
+      "synonyms": [
+        "stories",
+        "accounts"
+      ],
+      "ipa": "/teɪlz/"
+    },
+    "delightful": {
+      "form": null,
+      "ko": "아주 즐거운, 기분 좋은",
+      "lemma": "delightful",
+      "pos": "adjective",
+      "synonyms": [
+        "pleasant",
+        "lovely"
+      ],
+      "ipa": "/dɪˈlaɪtfəl/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "자 (권유할 때); 이제",
+      "form": null,
+      "synonyms": [
+        "well",
+        "at this point"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "drink": {
+      "form": null,
+      "ko": "마시다",
+      "lemma": "drink",
+      "pos": "verb",
+      "synonyms": [
+        "sip",
+        "gulp"
+      ],
+      "ipa": "/drɪŋk/"
+    },
+    "your": {
+      "form": null,
+      "ko": "너의",
+      "lemma": "your",
+      "pos": "determiner",
+      "ipa": "/jɔːr/"
+    },
+    "said": {
+      "form": "과거형",
+      "ko": "말했다",
+      "lemma": "say",
+      "pos": "verb",
+      "synonyms": [
+        "told",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "boy's": {
+      "lemma": "boy",
+      "pos": "noun",
+      "ko": "소년의",
+      "form": "소유격",
+      "synonyms": [
+        "lad's"
+      ],
+      "ipa": "/bɔɪz/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러면, 그렇다면; 그런데",
+      "form": null,
+      "synonyms": [
+        "in that case"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "perhaps": {
+      "form": null,
+      "ko": "어쩌면, 아마",
+      "lemma": "perhaps",
+      "pos": "adverb",
+      "synonyms": [
+        "maybe",
+        "possibly"
+      ],
+      "ipa": "/pərˈhæps/"
+    },
+    "you": {
+      "form": null,
+      "ko": "너, 당신",
+      "lemma": "you",
+      "pos": "pronoun",
+      "ipa": "/juː/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할 수 있을지도 모른다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "hear": {
+      "form": null,
+      "ko": "듣다",
+      "lemma": "hear",
+      "pos": "verb",
+      "synonyms": [
+        "listen to"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "tale": {
+      "form": null,
+      "ko": "이야기",
+      "lemma": "tale",
+      "pos": "noun",
+      "synonyms": [
+        "story",
+        "fable"
+      ],
+      "ipa": "/teɪl/"
+    },
+    "if": {
+      "form": null,
+      "ko": "만약 ~라면",
+      "lemma": "if",
+      "pos": "conjunction",
+      "ipa": "/ɪf/"
+    },
+    "i": {
+      "form": null,
+      "ko": "나",
+      "lemma": "I",
+      "pos": "pronoun",
+      "ipa": "/aɪ/"
+    },
+    "something": {
+      "form": null,
+      "ko": "어떤 것, 무언가",
+      "lemma": "something",
+      "pos": "pronoun",
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "new": {
+      "form": null,
+      "ko": "새로운",
+      "lemma": "new",
+      "pos": "adjective",
+      "synonyms": [
+        "fresh",
+        "novel"
+      ],
+      "ipa": "/nuː/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다, 이야기해 주다",
+      "form": null,
+      "synonyms": [
+        "relate",
+        "narrate"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(의문문을 만드는 조동사)",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "child": {
+      "form": null,
+      "ko": "아이",
+      "lemma": "child",
+      "pos": "noun",
+      "synonyms": [
+        "kid",
+        "little one"
+      ],
+      "ipa": "/tʃaɪld/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get + 목적어 + 형용사) ~을 …하게 만들다",
+      "form": null,
+      "synonyms": [
+        "make"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "is": {
+      "form": "3인칭 단수",
+      "ko": "~이다",
+      "lemma": "be",
+      "pos": "verb",
+      "ipa": "/ɪz/"
+    },
+    "thing": {
+      "form": null,
+      "ko": "것, 물건",
+      "lemma": "thing",
+      "pos": "noun",
+      "synonyms": [
+        "object",
+        "item"
+      ],
+      "ipa": "/θɪŋ/"
+    },
+    "can": {
+      "form": null,
+      "ko": "~할 수 있다",
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ipa": "/kæn/"
+    },
+    "am": {
+      "form": "1인칭 단수 현재형",
+      "ko": "~이다",
+      "lemma": "be",
+      "pos": "verb",
+      "ipa": "/æm/"
+    },
+    "asked": {
+      "form": "과거형",
+      "ko": "묻다",
+      "lemma": "ask",
+      "pos": "verb",
+      "synonyms": [
+        "inquire"
+      ],
+      "ipa": "/æskt/"
+    },
+    "yes": {
+      "form": null,
+      "ko": "그래, 응",
+      "lemma": "yes",
+      "pos": "interjection",
+      "ipa": "/jɛs/"
+    },
+    "me": {
+      "form": "목적격",
+      "ko": "나를, 나에게",
+      "lemma": "I",
+      "pos": "pronoun",
+      "ipa": "/miː/"
+    },
+    "exactly": {
+      "lemma": "exactly",
+      "pos": "adverb",
+      "ko": "정확히",
+      "form": null,
+      "synonyms": [
+        "precisely"
+      ],
+      "ipa": "/ɪɡˈzæktli/"
+    },
+    "must": {
+      "form": null,
+      "ko": "~해야 한다",
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ipa": "/mʌst/"
+    },
+    "know": {
+      "form": null,
+      "ko": "알다",
+      "lemma": "know",
+      "pos": "verb",
+      "synonyms": [
+        "understand",
+        "realize"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adverb",
+      "ko": "먼저, 우선",
+      "form": null,
+      "synonyms": [
+        "beforehand",
+        "to begin with"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "ko": "깊은",
+      "form": null,
+      "synonyms": [
+        "bottomless"
+      ],
+      "ipa": "/diːp/"
+    },
+    "gutter": {
+      "lemma": "gutter",
+      "pos": "noun",
+      "ko": "도랑, 배수로",
+      "form": null,
+      "synonyms": [
+        "ditch",
+        "drain"
+      ],
+      "ipa": "/ˈɡʌtər/"
+    },
+    "street": {
+      "lemma": "street",
+      "pos": "noun",
+      "ko": "거리, 골목",
+      "form": null,
+      "synonyms": [
+        "lane",
+        "road"
+      ],
+      "ipa": "/striːt/"
+    },
+    "opposite": {
+      "lemma": "opposite",
+      "pos": "adjective",
+      "ko": "맞은편의, 건너편의",
+      "form": null,
+      "synonyms": [
+        "facing",
+        "across the way"
+      ],
+      "ipa": "/ˈɑːpəzət/"
+    },
+    "pass": {
+      "lemma": "pass",
+      "pos": "verb",
+      "ko": "(pass through) ~을 지나가다",
+      "form": null,
+      "synonyms": [
+        "go through",
+        "cross"
+      ],
+      "ipa": "/pæs/"
+    },
+    "through": {
+      "form": null,
+      "ko": "~을 통해",
+      "lemma": "through",
+      "pos": "preposition",
+      "ipa": "/θruː/"
+    },
+    "going": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다 (in going to school: 학교 가는 길에)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "walking"
+      ],
+      "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "school": {
+      "lemma": "school",
+      "pos": "noun",
+      "ko": "학교",
+      "form": null,
+      "synonyms": [
+        "schoolhouse"
+      ],
+      "ipa": "/skuːl/"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "noun",
+      "ko": "한가운데, 중간",
+      "form": null,
+      "synonyms": [
+        "center",
+        "midpoint"
+      ],
+      "ipa": "/ˈmɪdəl/"
+    },
+    "my": {
+      "form": null,
+      "ko": "나의",
+      "lemma": "my",
+      "pos": "determiner",
+      "ipa": "/maɪ/"
+    },
+    "boot": {
+      "lemma": "boot",
+      "pos": "noun",
+      "ko": "장화, 부츠",
+      "form": null,
+      "synonyms": [
+        "wellington"
+      ],
+      "ipa": "/buːt/"
+    },
+    "go": {
+      "form": null,
+      "ko": "가다",
+      "lemma": "go",
+      "pos": "verb",
+      "synonyms": [
+        "travel",
+        "head"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "into": {
+      "form": null,
+      "ko": "~ 안으로",
+      "lemma": "into",
+      "pos": "preposition",
+      "ipa": "/ˈɪntu/"
+    },
+    "hole": {
+      "lemma": "hole",
+      "pos": "noun",
+      "ko": "구덩이, 웅덩이",
+      "form": null,
+      "synonyms": [
+        "pit",
+        "hollow"
+      ],
+      "ipa": "/hoʊl/"
+    },
+    "ah": {
+      "ko": "아! (감탄)",
+      "lemma": "ah",
+      "pos": "interjection",
+      "ipa": "/ɑː/"
+    },
+    "that's": {
+      "form": "줄임말",
+      "ko": "그것은 ~이다",
+      "lemma": "that is",
+      "pos": "phrase",
+      "ipa": "/ðæts/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "~하는 곳 (관계부사)",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "from": {
+      "form": null,
+      "ko": "~에서, ~로부터",
+      "lemma": "from",
+      "pos": "preposition",
+      "ipa": "/frʌm/"
+    },
+    "ought": {
+      "form": null,
+      "ko": "(ought to) ~해야 한다",
+      "lemma": "ought",
+      "pos": "auxiliary",
+      "ipa": "/ɔːt/"
+    },
+    "story": {
+      "form": null,
+      "ko": "이야기",
+      "lemma": "story",
+      "pos": "noun",
+      "synonyms": [
+        "tale",
+        "narrative"
+      ],
+      "ipa": "/ˈstɔːri/"
+    },
+    "don't": {
+      "form": "줄임말",
+      "ko": "~하지 않다",
+      "lemma": "do not",
+      "pos": "auxiliary",
+      "ipa": "/doʊnt/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "adverb",
+      "ko": "(not ~ any more) 더 이상",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "(not ~ any more) 더 이상",
+      "form": null,
+      "ipa": "/mɔːr/"
+    }
+  }
+}
