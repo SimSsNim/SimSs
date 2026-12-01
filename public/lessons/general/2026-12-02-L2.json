@@ -1,0 +1,1328 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-02-L2",
+  "date": "2026-12-02",
+  "level": 2,
+  "title": "The Heron",
+  "titleKo": "왜가리",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children",
+    "pickiness",
+    "greed"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. gutenberg.org가 점검 중(503)이라 같은 전자책(PG #19994 'The Aesop for Children'(그림 Milo Winter, 1919))의 GitHub 사본(GITenberg 저장소의 19994.txt)에서 가져와 archive.org 보관본(theaesopforchild19994gut)과 대조했고, 줄바꿈만 공백으로 이음. 이탤릭으로 된 끝의 교훈 한 줄은 표시 없이 글자만 옮김"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_17_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_17_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Lee Smalley",
+    "durationSec": 297,
+    "startSec": 154,
+    "endSec": 222,
+    "note": "LibriVox The Aesop for Children, 17번 트랙(우화 65~68번 묶음, 4:57, 세 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 153,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "왜가리 한 마리가 맑은 물을 내려다보며 시냇가 둑을 따라 점잖게 걷고 있었다. 길쭉한 목과 뾰족한 부리는 아침거리로 그럴듯한 먹이 한 입을 낚아챌 준비가 되어 있었다. 맑은 물에는 물고기가 바글거렸지만, 왜가리 나리는 그날 아침 입맛을 맞추기가 어려웠다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4"
+      ],
+      "ko": "\"자잘한 물고기는 사양이야.\" 왜가리가 말했다. \"이런 보잘것없는 음식은 왜가리에게 어울리지 않아.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s5"
+      ],
+      "ko": "이번에는 잘생긴 어린 농어 한 마리가 가까이 헤엄쳐 왔다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s6",
+        "s7"
+      ],
+      "ko": "\"어림없지.\" 왜가리가 말했다. \"저런 것 때문에 부리를 벌리는 수고조차 하지 않겠어!\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s8",
+        "s9"
+      ],
+      "ko": "해가 떠오르자 물고기들은 물가의 얕은 물을 떠나 가운데 쪽 시원하고 깊은 곳으로 내려가 버렸다. 왜가리는 더 이상 물고기를 보지 못했고, 결국 아주 작은 달팽이 한 마리로 아침을 때울 수 있어서 무척 기뻐했다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "너무 까다롭게 굴지 마라. 그러다가는 가장 나쁜 것으로, 아니면 아무것도 없이 만족해야 할지도 모른다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Heron was walking sedately along the bank of a stream, his eyes on the clear water, and his long neck and pointed bill ready to snap up a likely morsel for his breakfast.",
+      "ko": "왜가리 한 마리가 맑은 물을 내려다보며 시냇가 둑을 따라 점잖게 걷고 있었다. 길쭉한 목과 뾰족한 부리는 아침거리로 그럴듯한 먹이 한 입을 낚아챌 준비가 되어 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The clear water swarmed with fish, but Master Heron was hard to please that morning.",
+      "ko": "맑은 물에는 물고기가 바글거렸지만, 왜가리 나리는 그날 아침 입맛을 맞추기가 어려웠다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"No small fry for me,\" he said.",
+      "ko": "\"자잘한 물고기는 사양이야.\" 왜가리가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"Such scanty fare is not fit for a Heron.\"",
+      "ko": "\"이런 보잘것없는 음식은 왜가리에게 어울리지 않아.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "Now a fine young Perch swam near.",
+      "ko": "이번에는 잘생긴 어린 농어 한 마리가 가까이 헤엄쳐 왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p4",
+      "en": "\"No indeed,\" said the Heron.",
+      "ko": "\"어림없지.\" 왜가리가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p4",
+      "en": "\"I wouldn't even trouble to open my beak for anything like that!\"",
+      "ko": "\"저런 것 때문에 부리를 벌리는 수고조차 하지 않겠어!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p5",
+      "en": "As the sun rose, the fish left the shallow water near the shore and swam below into the cool depths toward the middle.",
+      "ko": "해가 떠오르자 물고기들은 물가의 얕은 물을 떠나 가운데 쪽 시원하고 깊은 곳으로 내려가 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p5",
+      "en": "The Heron saw no more fish, and very glad was he at last to breakfast on a tiny Snail.",
+      "ko": "왜가리는 더 이상 물고기를 보지 못했고, 결국 아주 작은 달팽이 한 마리로 아침을 때울 수 있어서 무척 기뻐했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p6",
+      "en": "Do not be too hard to suit or you may have to be content with the worst or with nothing at all.",
+      "ko": "너무 까다롭게 굴지 마라. 그러다가는 가장 나쁜 것으로, 아니면 아무것도 없이 만족해야 할지도 모른다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "snap up",
+      "pos": "phrasal-verb",
+      "meaningKo": "덥석 낚아채다, 잽싸게 잡다",
+      "ipa": "/snæp ʌp/",
+      "synonyms": [
+        "grab",
+        "seize",
+        "catch"
+      ],
+      "matchText": "snap up",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The dog snapped up the piece of meat.",
+        "ko": "개가 고기 조각을 덥석 물었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "swarm with",
+      "pos": "phrasal-verb",
+      "meaningKo": "~으로 바글거리다, 가득 차다",
+      "ipa": "/swɔːrm wɪð/",
+      "synonyms": [
+        "be full of",
+        "teem with",
+        "be crowded with"
+      ],
+      "matchText": "swarmed with",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The beach swarmed with tourists.",
+        "ko": "해변은 관광객으로 바글거렸다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "hard to please",
+      "pos": "phrase",
+      "meaningKo": "비위 맞추기 어려운, 까다로운",
+      "ipa": "/hɑːrd tə pliːz/",
+      "synonyms": [
+        "picky",
+        "fussy",
+        "choosy"
+      ],
+      "matchText": "hard to please",
+      "sentenceId": "s2",
+      "example": {
+        "en": "My grandfather is hard to please about food.",
+        "ko": "우리 할아버지는 음식에 까다로우시다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "scanty",
+      "pos": "adjective",
+      "meaningKo": "빈약한, 얼마 안 되는",
+      "ipa": "/ˈskænti/",
+      "synonyms": [
+        "meager",
+        "poor",
+        "small"
+      ],
+      "matchText": "scanty",
+      "sentenceId": "s4",
+      "example": {
+        "en": "We had only a scanty meal of bread.",
+        "ko": "우리는 빵으로 된 빈약한 식사밖에 못 했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "shallow",
+      "pos": "adjective",
+      "meaningKo": "얕은",
+      "ipa": "/ˈʃæloʊ/",
+      "synonyms": [
+        "not deep"
+      ],
+      "matchText": "shallow",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Children played in the shallow end of the pool.",
+        "ko": "아이들은 수영장의 얕은 쪽에서 놀았다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Heron",
+          "role": "S",
+          "sub": false,
+          "ko": "왜가리 한 마리가"
+        },
+        {
+          "text": "was walking",
+          "role": "V",
+          "sub": false,
+          "ko": "걷고 있었다"
+        },
+        {
+          "text": "sedately",
+          "role": "M",
+          "sub": false,
+          "ko": "점잖게"
+        },
+        {
+          "text": "along the bank of a stream,",
+          "role": "M",
+          "sub": false,
+          "ko": "시냇가 둑을 따라,"
+        },
+        {
+          "text": "his eyes on the clear water,",
+          "role": "M",
+          "sub": false,
+          "ko": "(그의) 눈은 맑은 물에 두고,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "his long neck and pointed bill",
+          "role": "M",
+          "sub": false,
+          "ko": "(그의) 긴 목과 뾰족한 부리는"
+        },
+        {
+          "text": "ready to snap up a likely morsel",
+          "role": "M",
+          "sub": false,
+          "ko": "그럴듯한 먹이 한 입을 낚아챌 준비가 된 채로"
+        },
+        {
+          "text": "for his breakfast.",
+          "role": "M",
+          "sub": false,
+          "ko": "아침거리로."
+        }
+      ],
+      "skeleton": "A Heron(S) + was walking(V)",
+      "explanation": "뼈대는 '왜가리가 걷고 있었다'뿐이다. 쉼표 뒤 his eyes on ~, his long neck ~ ready to ~ 는 동사가 없는 '독립 분사구문(with 없는 부대상황)'으로, '눈은 ~에 둔 채, 목과 부리는 ~할 준비가 된 채'처럼 걷는 모습을 덧붙여 그린다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "The Heron",
+          "role": "S",
+          "sub": false,
+          "ko": "왜가리는"
+        },
+        {
+          "text": "saw",
+          "role": "V",
+          "sub": false,
+          "ko": "보았다"
+        },
+        {
+          "text": "no more fish,",
+          "role": "O",
+          "sub": false,
+          "ko": "더 이상의 물고기는 못 (보았다),"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "very glad",
+          "role": "C",
+          "sub": false,
+          "ko": "무척 기뻤다"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "at last",
+          "role": "M",
+          "sub": false,
+          "ko": "결국"
+        },
+        {
+          "text": "to breakfast on a tiny Snail.",
+          "role": "M",
+          "sub": false,
+          "ko": "아주 작은 달팽이로 아침을 먹게 되어."
+        }
+      ],
+      "skeleton": "The Heron(S) + saw(V) + no more fish(O) / and + he(S) + was(V) + very glad(C)",
+      "explanation": "and 뒤 문장은 원래 he was very glad at last to breakfast ~ 인데, 보어 very glad를 강조하려고 앞으로 보내면서 was he로 순서가 바뀌었다(도치). to breakfast on ~ 은 기쁜 이유(~해서)를 나타내는 to부정사다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "보어 도치: very glad was he",
+      "tags": [
+        "도치",
+        "강조"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "very glad was he"
+      ],
+      "explanation": "강조하고 싶은 보어(very glad)를 문장 앞으로 보내면 '동사 + 주어' 순서로 바뀌기도 한다. he was very glad를 very glad was he로 써서 '그토록 까다롭던 왜가리가 달팽이 하나에도 기뻐했다'는 반전을 강조한다.",
+      "example": {
+        "en": "Happy were the children on Christmas morning.",
+        "ko": "크리스마스 아침에 아이들은 정말 행복했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "명령문 + or: ~해라, 그렇지 않으면 …",
+      "tags": [
+        "접속사"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "Do not be too hard to suit or"
+      ],
+      "explanation": "명령문 뒤에 or가 오면 '~해라(하지 마라), 그렇지 않으면 …할 것이다'라는 뜻이 된다. 반대로 명령문 + and는 '~해라, 그러면 …할 것이다'.",
+      "example": {
+        "en": "Hurry up, or you'll miss the bus.",
+        "ko": "서둘러, 그렇지 않으면 버스를 놓칠 거야."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "too + 형용사 + to부정사: ~하기에 너무 …한",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "too hard to suit"
+      ],
+      "explanation": "hard to suit는 '맞춰 주기 어려운(까다로운)'이라는 뜻으로, to부정사가 형용사 hard를 꾸민다. too가 붙어 '너무 까다로운'이 된다. 같은 꼴의 hard to please(s2)도 '비위 맞추기 어려운'이라는 뜻이다.",
+      "example": {
+        "en": "This box is hard to carry.",
+        "ko": "이 상자는 나르기 어렵다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "heron": {
+      "lemma": "heron",
+      "pos": "noun",
+      "ko": "왜가리",
+      "form": null,
+      "synonyms": [
+        "wading bird"
+      ],
+      "ipa": "/ˈhɛrən/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다; (진행형을 만듦)",
+      "form": "과거형",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "walking": {
+      "lemma": "walk",
+      "pos": "verb",
+      "ko": "걷고 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "strolling",
+        "stepping"
+      ],
+      "ipa": "/ˈwɔːkɪŋ/"
+    },
+    "sedately": {
+      "lemma": "sedately",
+      "pos": "adverb",
+      "ko": "점잖게, 침착하게",
+      "form": null,
+      "synonyms": [
+        "calmly",
+        "slowly"
+      ],
+      "ipa": "/sɪˈdeɪtli/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "preposition",
+      "ko": "~을 따라",
+      "form": null,
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "bank": {
+      "lemma": "bank",
+      "pos": "noun",
+      "ko": "둑, 강기슭",
+      "form": null,
+      "synonyms": [
+        "shore",
+        "edge"
+      ],
+      "ipa": "/bæŋk/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "stream": {
+      "lemma": "stream",
+      "pos": "noun",
+      "ko": "시내, 개울",
+      "form": null,
+      "synonyms": [
+        "brook",
+        "creek"
+      ],
+      "ipa": "/striːm/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈",
+      "form": "복수형",
+      "synonyms": [
+        "gaze"
+      ],
+      "ipa": "/aɪz/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에 (두고); (breakfast on) ~을 먹고",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "clear": {
+      "lemma": "clear",
+      "pos": "adjective",
+      "ko": "맑은, 투명한",
+      "form": null,
+      "synonyms": [
+        "clean",
+        "transparent"
+      ],
+      "ipa": "/klɪr/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물",
+      "form": null,
+      "ipa": "/ˈwɔːtər/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴",
+      "form": null,
+      "synonyms": [
+        "lengthy"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "neck": {
+      "lemma": "neck",
+      "pos": "noun",
+      "ko": "목",
+      "form": null,
+      "ipa": "/nɛk/"
+    },
+    "pointed": {
+      "lemma": "pointed",
+      "pos": "adjective",
+      "ko": "뾰족한",
+      "form": null,
+      "synonyms": [
+        "sharp"
+      ],
+      "ipa": "/ˈpɔɪntɪd/"
+    },
+    "bill": {
+      "lemma": "bill",
+      "pos": "noun",
+      "ko": "(새의) 부리",
+      "form": null,
+      "synonyms": [
+        "beak"
+      ],
+      "ipa": "/bɪl/"
+    },
+    "ready": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "ko": "준비된",
+      "form": null,
+      "synonyms": [
+        "prepared",
+        "set"
+      ],
+      "ipa": "/ˈrɛdi/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~하는, ~하기에; ~ 쪽으로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "snap": {
+      "lemma": "snap",
+      "pos": "verb",
+      "ko": "(snap up) 덥석 낚아채다",
+      "form": null,
+      "synonyms": [
+        "grab",
+        "bite"
+      ],
+      "ipa": "/snæp/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(snap up) 덥석",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "likely": {
+      "lemma": "likely",
+      "pos": "adjective",
+      "ko": "그럴듯한, 괜찮아 보이는",
+      "form": null,
+      "synonyms": [
+        "promising",
+        "suitable"
+      ],
+      "ipa": "/ˈlaɪkli/"
+    },
+    "morsel": {
+      "lemma": "morsel",
+      "pos": "noun",
+      "ko": "한 입, 소량의 음식",
+      "form": null,
+      "synonyms": [
+        "bite",
+        "mouthful"
+      ],
+      "ipa": "/ˈmɔːrsəl/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~으로, ~을 위해; ~에게",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "breakfast": {
+      "lemma": "breakfast",
+      "pos": "noun",
+      "ko": "아침 식사; (동사) 아침을 먹다",
+      "form": null,
+      "synonyms": [
+        "morning meal"
+      ],
+      "ipa": "/ˈbrɛkfəst/"
+    },
+    "swarmed": {
+      "lemma": "swarm",
+      "pos": "verb",
+      "ko": "(swarm with) ~으로 바글거렸다",
+      "form": "과거형",
+      "synonyms": [
+        "teemed",
+        "crawled"
+      ],
+      "ipa": "/swɔːrmd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로, ~에",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "fish": {
+      "lemma": "fish",
+      "pos": "noun",
+      "ko": "물고기",
+      "form": null,
+      "ipa": "/fɪʃ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "noun",
+      "ko": "~ 나리, ~ 님 (장난스러운 호칭)",
+      "form": null,
+      "synonyms": [
+        "mister",
+        "sir"
+      ],
+      "ipa": "/ˈmæstər/"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "ko": "어려운",
+      "form": null,
+      "synonyms": [
+        "difficult",
+        "tough"
+      ],
+      "ipa": "/hɑːrd/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "verb",
+      "ko": "기쁘게 하다, 만족시키다",
+      "form": null,
+      "synonyms": [
+        "satisfy",
+        "delight"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "그 (that morning: 그날 아침); 저런 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "~ 없는, ~은 사양 (No indeed: 어림없지)",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "작은 (small fry: 자잘한 물고기)",
+      "form": null,
+      "synonyms": [
+        "little",
+        "tiny"
+      ],
+      "ipa": "/smɔːl/"
+    },
+    "fry": {
+      "lemma": "fry",
+      "pos": "noun",
+      "ko": "치어, 어린 물고기 (small fry: 하찮은 것)",
+      "form": null,
+      "synonyms": [
+        "young fish",
+        "minnows"
+      ],
+      "ipa": "/fraɪ/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (여기서는 왜가리)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "remarked",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "이런, 그런",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "scanty": {
+      "lemma": "scanty",
+      "pos": "adjective",
+      "ko": "빈약한, 얼마 안 되는",
+      "form": null,
+      "synonyms": [
+        "meager",
+        "poor"
+      ],
+      "ipa": "/ˈskænti/"
+    },
+    "fare": {
+      "lemma": "fare",
+      "pos": "noun",
+      "ko": "음식, 먹을거리",
+      "form": null,
+      "synonyms": [
+        "food",
+        "meals"
+      ],
+      "ipa": "/fɛr/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "seems"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "fit": {
+      "lemma": "fit",
+      "pos": "adjective",
+      "ko": "적합한, 어울리는",
+      "form": null,
+      "synonyms": [
+        "suitable",
+        "proper"
+      ],
+      "ipa": "/fɪt/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이번에는, 그런데",
+      "form": null,
+      "synonyms": [
+        "then",
+        "next"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "훌륭한, 잘생긴",
+      "form": null,
+      "synonyms": [
+        "good",
+        "handsome"
+      ],
+      "ipa": "/faɪn/"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "어린",
+      "form": null,
+      "synonyms": [
+        "little",
+        "small"
+      ],
+      "ipa": "/jʌŋ/"
+    },
+    "perch": {
+      "lemma": "perch",
+      "pos": "noun",
+      "ko": "농어(류의 민물고기)",
+      "form": null,
+      "synonyms": [
+        "fish"
+      ],
+      "ipa": "/pɜːrtʃ/"
+    },
+    "swam": {
+      "lemma": "swim",
+      "pos": "verb",
+      "ko": "헤엄쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "glided",
+        "moved"
+      ],
+      "ipa": "/swæm/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "adverb",
+      "ko": "가까이; (near the shore) ~ 근처의",
+      "form": null,
+      "synonyms": [
+        "close",
+        "nearby"
+      ],
+      "ipa": "/nɪr/"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "ko": "(No indeed) 천만에, 어림없다",
+      "form": null,
+      "synonyms": [
+        "certainly",
+        "really"
+      ],
+      "ipa": "/ˌɪnˈdiːd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "wouldn't": {
+      "lemma": "would not",
+      "pos": "auxiliary",
+      "ko": "~하지 않겠다",
+      "form": "줄임말",
+      "ipa": "/ˈwʊdənt/"
+    },
+    "even": {
+      "lemma": "even",
+      "pos": "adverb",
+      "ko": "~조차",
+      "form": null,
+      "ipa": "/ˈiːvɪn/"
+    },
+    "trouble": {
+      "lemma": "trouble",
+      "pos": "verb",
+      "ko": "수고하다, 애쓰다",
+      "form": null,
+      "synonyms": [
+        "bother",
+        "take the trouble"
+      ],
+      "ipa": "/ˈtrʌbəl/"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "verb",
+      "ko": "열다, 벌리다",
+      "form": null,
+      "synonyms": [
+        "part"
+      ],
+      "ipa": "/ˈoʊpən/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "pronoun",
+      "ko": "나의",
+      "form": "소유격",
+      "ipa": "/maɪ/"
+    },
+    "beak": {
+      "lemma": "beak",
+      "pos": "noun",
+      "ko": "부리",
+      "form": null,
+      "synonyms": [
+        "bill"
+      ],
+      "ipa": "/biːk/"
+    },
+    "anything": {
+      "lemma": "anything",
+      "pos": "pronoun",
+      "ko": "무엇이든, 어떤 것",
+      "form": null,
+      "ipa": "/ˈɛniˌθɪŋ/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~ 같은",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때, ~하자",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "sun": {
+      "lemma": "sun",
+      "pos": "noun",
+      "ko": "해, 태양",
+      "form": null,
+      "ipa": "/sʌn/"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "ko": "(해가) 떴다",
+      "form": "과거형",
+      "synonyms": [
+        "came up"
+      ],
+      "ipa": "/roʊz/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "떠났다",
+      "form": "과거형",
+      "synonyms": [
+        "departed",
+        "quit"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "shallow": {
+      "lemma": "shallow",
+      "pos": "adjective",
+      "ko": "얕은",
+      "form": null,
+      "synonyms": [
+        "not deep"
+      ],
+      "ipa": "/ˈʃæloʊ/"
+    },
+    "shore": {
+      "lemma": "shore",
+      "pos": "noun",
+      "ko": "물가, 기슭",
+      "form": null,
+      "synonyms": [
+        "bank",
+        "edge"
+      ],
+      "ipa": "/ʃɔːr/"
+    },
+    "below": {
+      "lemma": "below",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "synonyms": [
+        "down",
+        "beneath"
+      ],
+      "ipa": "/bɪˈloʊ/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "cool": {
+      "lemma": "cool",
+      "pos": "adjective",
+      "ko": "시원한, 서늘한",
+      "form": null,
+      "synonyms": [
+        "chilly",
+        "fresh"
+      ],
+      "ipa": "/kuːl/"
+    },
+    "depths": {
+      "lemma": "depth",
+      "pos": "noun",
+      "ko": "깊은 곳",
+      "form": "복수형",
+      "synonyms": [
+        "deep water",
+        "bottom"
+      ],
+      "ipa": "/dɛpθs/"
+    },
+    "toward": {
+      "lemma": "toward",
+      "pos": "preposition",
+      "ko": "~ 쪽으로",
+      "form": null,
+      "ipa": "/təˈwɔːrd/"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "noun",
+      "ko": "가운데",
+      "form": null,
+      "synonyms": [
+        "center"
+      ],
+      "ipa": "/ˈmɪdəl/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보았다",
+      "form": "과거형",
+      "synonyms": [
+        "spotted",
+        "noticed"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "determiner",
+      "ko": "(no more) 더 이상 ~ 없는",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "glad": {
+      "lemma": "glad",
+      "pos": "adjective",
+      "ko": "기쁜",
+      "form": null,
+      "synonyms": [
+        "happy",
+        "pleased"
+      ],
+      "ipa": "/ɡlæd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at last) 마침내, 결국",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "(at last) 마침내, 결국",
+      "form": null,
+      "synonyms": [
+        "end"
+      ],
+      "ipa": "/læst/"
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "pos": "adjective",
+      "ko": "아주 작은",
+      "form": null,
+      "synonyms": [
+        "little",
+        "small"
+      ],
+      "ipa": "/ˈtaɪni/"
+    },
+    "snail": {
+      "lemma": "snail",
+      "pos": "noun",
+      "ko": "달팽이",
+      "form": null,
+      "ipa": "/sneɪl/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(Do not ~) ~하지 마라",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~하다",
+      "form": "원형",
+      "synonyms": [
+        "become"
+      ],
+      "ipa": "/biː/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "너무",
+      "form": null,
+      "synonyms": [
+        "overly"
+      ],
+      "ipa": "/tuː/"
+    },
+    "suit": {
+      "lemma": "suit",
+      "pos": "verb",
+      "ko": "(~의 마음에) 맞추다, 만족시키다",
+      "form": null,
+      "synonyms": [
+        "please",
+        "satisfy"
+      ],
+      "ipa": "/suːt/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "그렇지 않으면; 또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할지도 모른다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(have to) ~해야 하다",
+      "form": "원형",
+      "synonyms": [
+        "need"
+      ],
+      "ipa": "/hæv/"
+    },
+    "content": {
+      "lemma": "content",
+      "pos": "adjective",
+      "ko": "만족하는",
+      "form": null,
+      "synonyms": [
+        "satisfied",
+        "happy"
+      ],
+      "ipa": "/ˈkɑːntɛnt/"
+    },
+    "worst": {
+      "lemma": "bad",
+      "pos": "adjective",
+      "ko": "가장 나쁜 (것)",
+      "form": "최상급",
+      "synonyms": [
+        "poorest",
+        "least"
+      ],
+      "ipa": "/wɜːrst/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~ 아닌 것",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "(nothing at all) 전혀 아무것도",
+      "form": null,
+      "synonyms": [
+        "whatsoever"
+      ],
+      "ipa": "/ɔːl/"
+    }
+  }
+}
