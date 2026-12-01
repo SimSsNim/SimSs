@@ -1,0 +1,1266 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part7",
+  "id": "2026-12-02-L1-part7",
+  "date": "2026-12-02",
+  "level": 1,
+  "title": "Annual Staff Picnic",
+  "titleKo": "연례 직원 야유회 안내",
+  "genre": "announcement",
+  "tags": [
+    "TOEIC Part 7",
+    "공고",
+    "회의·행사"
+  ],
+  "source": {
+    "work": "TOEIC-style practice passage",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 123,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "연례 직원 야유회"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "Greenline Logistics는 올해 직원 야유회가 8월 17일 토요일 Lakeside 공원에서 열린다는 것을 알리게 되어 기쁩니다. 행사는 오전 11시에 시작해서 오후 4시에 끝납니다. 직원들은 가족을 얼마든지 데려와도 됩니다. 회사가 점심, 시원한 음료, 그리고 아이들을 위한 게임을 제공합니다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6",
+        "s7"
+      ],
+      "ko": "올해는 관심 있는 분을 위해 호수에서 짧은 보트 타기도 있습니다. 보트는 한 번에 20명만 탈 수 있으므로 8월 9일까지 안내 데스크에서 신청해 주세요."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8",
+        "s9"
+      ],
+      "ko": "비가 오면 야유회는 그다음 토요일로 옮겨집니다. 자세한 내용은 인사부의 Tom Reyes에게 문의해 주세요."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Annual Staff Picnic",
+      "ko": "연례 직원 야유회",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "Greenline Logistics is happy to announce that this year's staff picnic will take place on Saturday, August 17, at Lakeside Park.",
+      "ko": "Greenline Logistics는 올해 직원 야유회가 8월 17일 토요일 Lakeside 공원에서 열린다는 것을 알리게 되어 기쁩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "The event will begin at 11 o'clock in the morning and end at 4 o'clock in the afternoon.",
+      "ko": "행사는 오전 11시에 시작해서 오후 4시에 끝납니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Employees are welcome to bring their families.",
+      "ko": "직원들은 가족을 얼마든지 데려와도 됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "The company will provide lunch, cold drinks, and games for children.",
+      "ko": "회사가 점심, 시원한 음료, 그리고 아이들을 위한 게임을 제공합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "This year, there will also be a short boat ride on the lake for anyone who is interested.",
+      "ko": "올해는 관심 있는 분을 위해 호수에서 짧은 보트 타기도 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "The boat can carry only twenty people at a time, so please sign up at the front desk by August 9.",
+      "ko": "보트는 한 번에 20명만 탈 수 있으므로 8월 9일까지 안내 데스크에서 신청해 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "If it rains, the picnic will be moved to the following Saturday.",
+      "ko": "비가 오면 야유회는 그다음 토요일로 옮겨집니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "For more information, please contact Tom Reyes in the Human Resources Department.",
+      "ko": "자세한 내용은 인사부의 Tom Reyes에게 문의해 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "take place",
+      "pos": "verb",
+      "meaningKo": "(행사가) 열리다, 개최되다",
+      "ipa": "/teɪk pleɪs/",
+      "synonyms": [
+        "be held",
+        "happen"
+      ],
+      "matchText": "take place",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The meeting will take place in Room 3.",
+        "ko": "회의는 3번 방에서 열린다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "be welcome to",
+      "pos": "phrase",
+      "meaningKo": "마음껏 ~해도 된다",
+      "ipa": "/bi ˈwɛlkəm tu/",
+      "synonyms": [
+        "be free to",
+        "be invited to"
+      ],
+      "matchText": "are welcome to",
+      "sentenceId": "s4",
+      "example": {
+        "en": "You are welcome to use the kitchen.",
+        "ko": "부엌을 마음껏 쓰셔도 됩니다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "provide",
+      "pos": "verb",
+      "meaningKo": "제공하다",
+      "ipa": "/prəˈvaɪd/",
+      "synonyms": [
+        "supply",
+        "offer"
+      ],
+      "matchText": "provide",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The hotel provides free breakfast.",
+        "ko": "그 호텔은 무료 아침 식사를 제공한다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "sign up",
+      "pos": "verb",
+      "meaningKo": "신청하다, 등록하다",
+      "ipa": "/saɪn ʌp/",
+      "synonyms": [
+        "register",
+        "enroll"
+      ],
+      "matchText": "sign up",
+      "sentenceId": "s7",
+      "example": {
+        "en": "I signed up for the cooking class.",
+        "ko": "나는 요리 수업에 신청했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "following",
+      "pos": "adjective",
+      "meaningKo": "그다음의",
+      "ipa": "/ˈfɑloʊɪŋ/",
+      "synonyms": [
+        "next",
+        "subsequent"
+      ],
+      "matchText": "following",
+      "sentenceId": "s8",
+      "example": {
+        "en": "The package arrived the following day.",
+        "ko": "소포는 그다음 날 도착했다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "Greenline Logistics",
+          "role": "S",
+          "ko": "Greenline Logistics는"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "ko": "~이다"
+        },
+        {
+          "text": "happy",
+          "role": "C",
+          "ko": "기쁜"
+        },
+        {
+          "text": "to announce",
+          "role": "M",
+          "ko": "알리게 되어"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "ko": "~라는 것을"
+        },
+        {
+          "text": "this year's staff picnic",
+          "role": "S",
+          "ko": "올해 직원 야유회가",
+          "sub": true
+        },
+        {
+          "text": "will take place",
+          "role": "V",
+          "ko": "열릴 것이다",
+          "sub": true
+        },
+        {
+          "text": "on Saturday, August 17,",
+          "role": "M",
+          "ko": "8월 17일 토요일에",
+          "sub": true
+        },
+        {
+          "text": "at Lakeside Park.",
+          "role": "M",
+          "ko": "Lakeside 공원에서",
+          "sub": true
+        }
+      ],
+      "skeleton": "Greenline Logistics is happy to announce that the picnic will take place.",
+      "explanation": "be happy to announce(알리게 되어 기쁘다) 뒤에 that절이 announce의 목적어로 온다. that절 안의 주어는 this year's staff picnic, 동사는 will take place."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "The boat",
+          "role": "S",
+          "ko": "보트는"
+        },
+        {
+          "text": "can carry",
+          "role": "V",
+          "ko": "태울 수 있다"
+        },
+        {
+          "text": "only twenty people",
+          "role": "O",
+          "ko": "20명만"
+        },
+        {
+          "text": "at a time,",
+          "role": "M",
+          "ko": "한 번에"
+        },
+        {
+          "text": "so",
+          "role": "CONJ",
+          "ko": "그래서"
+        },
+        {
+          "text": "please sign up",
+          "role": "V",
+          "ko": "신청해 주세요"
+        },
+        {
+          "text": "at the front desk",
+          "role": "M",
+          "ko": "안내 데스크에서"
+        },
+        {
+          "text": "by August 9.",
+          "role": "M",
+          "ko": "8월 9일까지"
+        }
+      ],
+      "skeleton": "The boat can carry twenty people, so please sign up.",
+      "explanation": "so(그래서) 앞은 이유(자리가 20명뿐), 뒤는 결과(미리 신청하라). 뒤쪽은 please로 시작하는 명령문."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "조건절 현재 시제 + 미래 수동태",
+      "tags": [
+        "부사절",
+        "수동태"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "If it rains",
+        "will be moved"
+      ],
+      "explanation": "if가 이끄는 조건절에서는 미래 일이라도 현재 시제(rains)를 쓴다. 야유회는 '옮겨지는' 대상이라 주절은 will be moved(미래 수동태).",
+      "example": {
+        "en": "If it snows, the event will be canceled.",
+        "ko": "눈이 오면 행사는 취소될 것이다."
+      },
+      "note": "if/when 조건·시간 부사절 안에는 will을 쓰지 않는다."
+    },
+    {
+      "id": "g2",
+      "title": "be welcome to + 동사원형",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "are welcome to bring"
+      ],
+      "explanation": "be welcome to do는 '마음껏 ~해도 된다'는 허락·권유 표현. to 뒤에는 동사원형이 온다.",
+      "example": {
+        "en": "Guests are welcome to join the tour.",
+        "ko": "손님들은 자유롭게 투어에 참여해도 된다."
+      },
+      "note": "공지·광고에서 허용되는 일을 말할 때 자주 나온다."
+    },
+    {
+      "id": "g3",
+      "title": "시간 전치사 by (~까지)",
+      "tags": [
+        "전치사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "by August 9"
+      ],
+      "explanation": "by는 '그때까지 끝내야 하는' 마감 시점을 나타낸다. 계속되는 상태의 '~까지'는 until.",
+      "example": {
+        "en": "Please send the report by noon.",
+        "ko": "정오까지 보고서를 보내 주세요."
+      },
+      "note": "신청·제출 마감에는 by, 계속(open until 6)에는 until."
+    }
+  ],
+  "glossary": {
+    "annual": {
+      "lemma": "annual",
+      "pos": "adjective",
+      "ko": "연례의, 해마다 하는",
+      "form": null,
+      "synonyms": [
+        "yearly",
+        "once-a-year"
+      ],
+      "ipa": "/ˈænjuəl/"
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "noun",
+      "ko": "직원",
+      "form": null,
+      "synonyms": [
+        "employee",
+        "worker"
+      ],
+      "ipa": "/stæf/"
+    },
+    "picnic": {
+      "lemma": "picnic",
+      "pos": "noun",
+      "ko": "야유회, 소풍",
+      "form": null,
+      "synonyms": [
+        "outing",
+        "gathering"
+      ],
+      "ipa": "/ˈpɪkˌnɪk/"
+    },
+    "greenline": {
+      "lemma": "Greenline",
+      "pos": "proper-noun",
+      "ko": "그린라인 (회사 이름의 일부)",
+      "form": null,
+      "ipa": null
+    },
+    "logistics": {
+      "lemma": "Logistics",
+      "pos": "proper-noun",
+      "ko": "로지스틱스 (회사 이름의 일부, 물류)",
+      "form": null,
+      "ipa": "/ləˈdʒɪstɪks/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "happy": {
+      "lemma": "happy",
+      "pos": "adjective",
+      "ko": "기쁜",
+      "form": null,
+      "synonyms": [
+        "glad",
+        "pleased"
+      ],
+      "ipa": "/ˈhæpi/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기 위해; ~에게, ~로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "announce": {
+      "lemma": "announce",
+      "pos": "verb",
+      "ko": "알리다, 발표하다",
+      "form": null,
+      "synonyms": [
+        "inform",
+        "declare"
+      ],
+      "ipa": "/əˈnaʊns/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이, 이번",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "year's": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "올해의",
+      "form": "소유격",
+      "synonyms": [
+        "annual"
+      ],
+      "ipa": "/jɪrz/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take place) 일어나다, 열리다",
+      "form": null,
+      "synonyms": [
+        "hold"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "ko": "(take place) 개최",
+      "form": null,
+      "synonyms": [
+        "venue"
+      ],
+      "ipa": "/pleɪs/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에 (날짜); ~ 위에서",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "saturday": {
+      "lemma": "Saturday",
+      "pos": "noun",
+      "ko": "토요일",
+      "form": null,
+      "synonyms": [
+        "weekend day"
+      ],
+      "ipa": "/ˈsætərdi/"
+    },
+    "august": {
+      "lemma": "August",
+      "pos": "noun",
+      "ko": "8월",
+      "form": null,
+      "synonyms": [
+        "month"
+      ],
+      "ipa": "/ˈɑːɡəst/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서; ~에 (시각)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "lakeside": {
+      "lemma": "Lakeside",
+      "pos": "proper-noun",
+      "ko": "레이크사이드 (공원 이름)",
+      "form": null,
+      "ipa": "/ˈleɪkˌsaɪd/"
+    },
+    "park": {
+      "lemma": "park",
+      "pos": "noun",
+      "ko": "공원",
+      "form": null,
+      "synonyms": [
+        "garden",
+        "green space"
+      ],
+      "ipa": "/pɑːrk/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "event": {
+      "lemma": "event",
+      "pos": "noun",
+      "ko": "행사",
+      "form": null,
+      "synonyms": [
+        "occasion",
+        "function"
+      ],
+      "ipa": "/ɪˈvɛnt/"
+    },
+    "begin": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작하다",
+      "form": null,
+      "synonyms": [
+        "start",
+        "open"
+      ],
+      "ipa": "/bɪˈɡɪn/"
+    },
+    "o'clock": {
+      "lemma": "o'clock",
+      "pos": "adverb",
+      "ko": "~시 (정각)",
+      "form": null,
+      "synonyms": [
+        "sharp"
+      ],
+      "ipa": "/əˈklɑːk/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에; ~의",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침, 오전",
+      "form": null,
+      "synonyms": [
+        "forenoon"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "verb",
+      "ko": "끝나다",
+      "form": null,
+      "synonyms": [
+        "finish",
+        "close"
+      ],
+      "ipa": "/ɛnd/"
+    },
+    "afternoon": {
+      "lemma": "afternoon",
+      "pos": "noun",
+      "ko": "오후",
+      "form": null,
+      "synonyms": [
+        "p.m."
+      ],
+      "ipa": "/ˌæftərˈnuːn/"
+    },
+    "employees": {
+      "lemma": "employee",
+      "pos": "noun",
+      "ko": "직원",
+      "form": "복수형",
+      "synonyms": [
+        "worker",
+        "staff member"
+      ],
+      "ipa": "/ɛmˈplɔɪiz/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "복수형",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/ɑːr/"
+    },
+    "welcome": {
+      "lemma": "welcome",
+      "pos": "adjective",
+      "ko": "(be welcome to) 마음껏 ~해도 되는",
+      "form": null,
+      "synonyms": [
+        "free",
+        "invited"
+      ],
+      "ipa": "/ˈwɛlkəm/"
+    },
+    "bring": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "데려오다",
+      "form": null,
+      "synonyms": [
+        "take along",
+        "invite"
+      ],
+      "ipa": "/brɪŋ/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "families": {
+      "lemma": "family",
+      "pos": "noun",
+      "ko": "가족",
+      "form": "복수형",
+      "synonyms": [
+        "relatives",
+        "household"
+      ],
+      "ipa": "/ˈfæməliz/"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "ko": "회사",
+      "form": null,
+      "synonyms": [
+        "firm",
+        "business"
+      ],
+      "ipa": "/ˈkʌmpəˌniː/"
+    },
+    "provide": {
+      "lemma": "provide",
+      "pos": "verb",
+      "ko": "제공하다",
+      "form": null,
+      "synonyms": [
+        "supply",
+        "offer"
+      ],
+      "ipa": "/prəˈvaɪd/"
+    },
+    "lunch": {
+      "lemma": "lunch",
+      "pos": "noun",
+      "ko": "점심",
+      "form": null,
+      "synonyms": [
+        "midday meal"
+      ],
+      "ipa": "/lʌntʃ/"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "ko": "차가운",
+      "form": null,
+      "synonyms": [
+        "chilled",
+        "cool"
+      ],
+      "ipa": "/koʊld/"
+    },
+    "drinks": {
+      "lemma": "drink",
+      "pos": "noun",
+      "ko": "음료",
+      "form": "복수형",
+      "synonyms": [
+        "beverage"
+      ],
+      "ipa": "/drɪŋks/"
+    },
+    "games": {
+      "lemma": "game",
+      "pos": "noun",
+      "ko": "게임, 놀이",
+      "form": "복수형",
+      "synonyms": [
+        "activity",
+        "play"
+      ],
+      "ipa": "/ɡeɪmz/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위한",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이들",
+      "form": "복수형",
+      "synonyms": [
+        "kid"
+      ],
+      "ipa": "/ˈtʃɪldrən/"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "해, 연도",
+      "form": null,
+      "synonyms": [
+        "twelve months"
+      ],
+      "ipa": "/jɪr/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "pronoun",
+      "ko": "(there will be) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "also": {
+      "lemma": "also",
+      "pos": "adverb",
+      "ko": "또한",
+      "form": null,
+      "synonyms": [
+        "too",
+        "as well"
+      ],
+      "ipa": "/ˈɔːlsoʊ/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있다, ~이다",
+      "form": null,
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/biː/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "ko": "짧은",
+      "form": null,
+      "synonyms": [
+        "brief",
+        "quick"
+      ],
+      "ipa": "/ʃɔːrt/"
+    },
+    "boat": {
+      "lemma": "boat",
+      "pos": "noun",
+      "ko": "보트, 배",
+      "form": null,
+      "synonyms": [
+        "ship",
+        "vessel"
+      ],
+      "ipa": "/boʊt/"
+    },
+    "ride": {
+      "lemma": "ride",
+      "pos": "noun",
+      "ko": "타기, 탑승",
+      "form": null,
+      "synonyms": [
+        "trip",
+        "cruise"
+      ],
+      "ipa": "/raɪd/"
+    },
+    "lake": {
+      "lemma": "lake",
+      "pos": "noun",
+      "ko": "호수",
+      "form": null,
+      "synonyms": [
+        "pond",
+        "reservoir"
+      ],
+      "ipa": "/leɪk/"
+    },
+    "anyone": {
+      "lemma": "anyone",
+      "pos": "pronoun",
+      "ko": "누구든지",
+      "form": null,
+      "ipa": "/ˈɛniˌwʌn/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "interested": {
+      "lemma": "interested",
+      "pos": "adjective",
+      "ko": "관심 있는",
+      "form": null,
+      "synonyms": [
+        "curious",
+        "keen"
+      ],
+      "ipa": "/ˈɪntrəstɪd/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "(사람을) 태우다, 나르다",
+      "form": null,
+      "synonyms": [
+        "hold",
+        "transport"
+      ],
+      "ipa": "/ˈkæri/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, 겨우",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "twenty": {
+      "lemma": "twenty",
+      "pos": "number",
+      "ko": "스물, 20",
+      "form": null,
+      "ipa": "/ˈtwɛnti/"
+    },
+    "people": {
+      "lemma": "person",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": "복수형",
+      "synonyms": [
+        "individual"
+      ],
+      "ipa": "/ˈpiːpəl/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "번, 회 (at a time: 한 번에)",
+      "form": null,
+      "synonyms": [
+        "occasion",
+        "turn"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "부디, ~해 주세요",
+      "form": null,
+      "synonyms": [
+        "kindly"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "sign": {
+      "lemma": "sign",
+      "pos": "verb",
+      "ko": "(sign up) 신청하다",
+      "form": null,
+      "synonyms": [
+        "register",
+        "enroll"
+      ],
+      "ipa": "/saɪn/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(sign up) 신청하여",
+      "form": null,
+      "synonyms": [
+        "in"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "front": {
+      "lemma": "front",
+      "pos": "adjective",
+      "ko": "앞쪽의",
+      "form": null,
+      "synonyms": [
+        "main",
+        "entrance"
+      ],
+      "ipa": "/frʌnt/"
+    },
+    "desk": {
+      "lemma": "desk",
+      "pos": "noun",
+      "ko": "데스크",
+      "form": null,
+      "synonyms": [
+        "counter",
+        "reception"
+      ],
+      "ipa": "/dɛsk/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~까지",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "(날씨를 나타내는 주어)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "rains": {
+      "lemma": "rain",
+      "pos": "verb",
+      "ko": "비가 오다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "pour",
+        "shower"
+      ],
+      "ipa": "/reɪnz/"
+    },
+    "moved": {
+      "lemma": "move",
+      "pos": "verb",
+      "ko": "옮기다",
+      "form": "과거분사",
+      "synonyms": [
+        "change",
+        "shift"
+      ],
+      "ipa": "/muːvd/"
+    },
+    "following": {
+      "lemma": "following",
+      "pos": "adjective",
+      "ko": "그다음의",
+      "form": null,
+      "synonyms": [
+        "next",
+        "subsequent"
+      ],
+      "ipa": "/ˈfɑːloʊɪŋ/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "determiner",
+      "ko": "더 많은",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "information": {
+      "lemma": "information",
+      "pos": "noun",
+      "ko": "정보",
+      "form": null,
+      "synonyms": [
+        "details",
+        "facts"
+      ],
+      "ipa": "/ˌɪnfərˈmeɪʃən/"
+    },
+    "contact": {
+      "lemma": "contact",
+      "pos": "verb",
+      "ko": "연락하다",
+      "form": null,
+      "synonyms": [
+        "reach",
+        "call"
+      ],
+      "ipa": "/ˈkɑːnˌtækt/"
+    },
+    "tom": {
+      "lemma": "Tom",
+      "pos": "proper-noun",
+      "ko": "톰 (남자 이름)",
+      "form": null,
+      "ipa": "/tɑːm/"
+    },
+    "reyes": {
+      "lemma": "Reyes",
+      "pos": "proper-noun",
+      "ko": "레예스 (사람 성)",
+      "form": null,
+      "ipa": "/ˈreɪɪs/"
+    },
+    "human": {
+      "lemma": "human",
+      "pos": "adjective",
+      "ko": "인간의 (Human Resources: 인사부)",
+      "form": null,
+      "synonyms": [
+        "personnel",
+        "people"
+      ],
+      "ipa": "/ˈhjuːmən/"
+    },
+    "resources": {
+      "lemma": "resource",
+      "pos": "noun",
+      "ko": "자원 (Human Resources: 인사부)",
+      "form": "복수형",
+      "synonyms": [
+        "personnel",
+        "staff"
+      ],
+      "ipa": "/ˈriːsɔrsɪz/"
+    },
+    "department": {
+      "lemma": "department",
+      "pos": "noun",
+      "ko": "부서",
+      "form": null,
+      "synonyms": [
+        "division",
+        "section"
+      ],
+      "ipa": "/dɪˈpɑːrtmənt/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part7-purpose",
+      "prompt": "What is the main purpose of the announcement?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To introduce a new employee"
+        },
+        {
+          "key": "B",
+          "text": "To give details about a company event"
+        },
+        {
+          "key": "C",
+          "text": "To describe a new delivery service"
+        },
+        {
+          "key": "D",
+          "text": "To ask employees to work on a weekend"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "s2에서 올해 직원 야유회의 날짜와 장소를 알리고, 이어서 시간·음식·보트 타기 등을 안내한다. staff picnic을 company event로 바꿔 말한 B가 정답.",
+      "choiceNotesKo": {
+        "D": "토요일 행사이지만 일을 하라는 내용이 아니다."
+      },
+      "skill": "글의 목적",
+      "evidenceSentenceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part7-detail",
+      "prompt": "What should employees do if they want to go on the boat ride?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Pay a small fee"
+        },
+        {
+          "key": "B",
+          "text": "Arrive at the park early"
+        },
+        {
+          "key": "C",
+          "text": "Register in advance"
+        },
+        {
+          "key": "D",
+          "text": "Bring their own life jacket"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "s7에서 '8월 9일까지 안내 데스크에서 신청하라(sign up ... by August 9)'고 한다. sign up by ~를 register in advance(미리 등록하다)로 바꿔 말한 C가 정답.",
+      "choiceNotesKo": {
+        "B": "일찍 도착하라는 말은 없다."
+      },
+      "skill": "세부 사항(패러프레이징)",
+      "evidenceSentenceIds": [
+        "s7"
+      ]
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part7-inference",
+      "prompt": "What is suggested about the picnic?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Only employees may attend it."
+        },
+        {
+          "key": "B",
+          "text": "Employees must pay for their lunch."
+        },
+        {
+          "key": "C",
+          "text": "It will be held at the company office."
+        },
+        {
+          "key": "D",
+          "text": "It could be postponed because of the weather."
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "s8에서 '비가 오면 그다음 토요일로 옮긴다'고 했으므로 날씨 때문에 연기될 수 있다. moved to the following Saturday = postponed.",
+      "choiceNotesKo": {
+        "A": "s4에서 가족도 데려올 수 있다고 했다.",
+        "B": "s5에서 회사가 점심을 제공한다."
+      },
+      "skill": "추론(패러프레이징)",
+      "evidenceSentenceIds": [
+        "s8"
+      ]
+    }
+  ]
+}
