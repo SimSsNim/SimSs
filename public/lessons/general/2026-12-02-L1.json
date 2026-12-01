@@ -1,0 +1,1046 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-02-L1",
+  "date": "2026-12-02",
+  "level": 1,
+  "title": "The Lion and the Hare",
+  "titleKo": "사자와 산토끼",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "greed",
+    "contentment"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://gutenberg.org/files/11339/11339-h/11339-h.htm",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. gutenberg.org가 점검 중(503)이라 같은 전자책(PG #11339)의 GitHub 사본(GITenberg 저장소의 11339.txt)에서 가져와 archive.org 보관본과 대조했고, 줄바꿈만 공백으로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_08_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_08_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-8-fables-176-200",
+    "reader": "Kim Braun",
+    "durationSec": 69,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 08, 08번 트랙(전체 183번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 103,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "사자 한 마리가 굴에서 자고 있는 산토끼를 발견하고 막 잡아먹으려던 참에, 지나가는 수사슴 한 마리를 보았다. 사자는 산토끼를 내려놓고 곧장 더 큰 사냥감을 쫓아갔다. 하지만 한참을 쫓아간 끝에 수사슴을 따라잡을 수 없다는 것을 알게 되자, 사자는 포기하고 산토끼에게 돌아왔다. 그런데 그 자리에 도착해 보니 산토끼는 어디에도 보이지 않았고, 사자는 저녁을 굶어야 했다. \"그래도 싸지.\" 사자가 말했다. \"더 좋은 먹잇감을 탐내지 말고 이미 가진 것으로 만족했어야 했어.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Lion found a Hare sleeping in her form, and was just going to devour her when he caught sight of a passing stag.",
+      "ko": "사자 한 마리가 굴에서 자고 있는 산토끼를 발견하고 막 잡아먹으려던 참에, 지나가는 수사슴 한 마리를 보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Dropping the Hare, he at once made for the bigger game; but finding, after a long chase, that he could not overtake the stag, he abandoned the attempt and came back for the Hare.",
+      "ko": "사자는 산토끼를 내려놓고 곧장 더 큰 사냥감을 쫓아갔다. 하지만 한참을 쫓아간 끝에 수사슴을 따라잡을 수 없다는 것을 알게 되자, 사자는 포기하고 산토끼에게 돌아왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "When he reached the spot, however, he found she was nowhere to be seen, and he had to go without his dinner.",
+      "ko": "그런데 그 자리에 도착해 보니 산토끼는 어디에도 보이지 않았고, 사자는 저녁을 굶어야 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "\"It serves me right,\" he said; \"I should have been content with what I had got, instead of hankering after a better prize.\"",
+      "ko": "\"그래도 싸지.\" 사자가 말했다. \"더 좋은 먹잇감을 탐내지 말고 이미 가진 것으로 만족했어야 했어.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "devour",
+      "pos": "verb",
+      "meaningKo": "게걸스럽게 먹다, 잡아먹다",
+      "ipa": "/dɪˈvaʊər/",
+      "synonyms": [
+        "eat up",
+        "gobble"
+      ],
+      "matchText": "devour",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The hungry boy devoured three sandwiches.",
+        "ko": "배고픈 소년은 샌드위치 세 개를 먹어 치웠다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "catch sight of",
+      "pos": "phrase",
+      "meaningKo": "~을 (언뜻) 보다, 발견하다",
+      "ipa": "/kætʃ saɪt əv/",
+      "synonyms": [
+        "spot",
+        "notice",
+        "see"
+      ],
+      "matchText": "caught sight of",
+      "sentenceId": "s1",
+      "example": {
+        "en": "I caught sight of my teacher at the market.",
+        "ko": "나는 시장에서 선생님을 언뜻 보았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "overtake",
+      "pos": "verb",
+      "meaningKo": "따라잡다, 앞지르다",
+      "ipa": "/ˌoʊvərˈteɪk/",
+      "synonyms": [
+        "catch up with",
+        "pass"
+      ],
+      "matchText": "overtake",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The fast car overtook the bus.",
+        "ko": "빠른 차가 버스를 앞질렀다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "go without",
+      "pos": "phrasal-verb",
+      "meaningKo": "~ 없이 지내다, ~을 굶다",
+      "ipa": "/ɡoʊ wɪˈðaʊt/",
+      "synonyms": [
+        "do without",
+        "skip"
+      ],
+      "matchText": "go without",
+      "sentenceId": "s3",
+      "example": {
+        "en": "We had to go without lunch today.",
+        "ko": "우리는 오늘 점심을 굶어야 했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "content",
+      "pos": "adjective",
+      "meaningKo": "만족하는",
+      "ipa": "/kənˈtɛnt/",
+      "synonyms": [
+        "satisfied",
+        "happy"
+      ],
+      "matchText": "content",
+      "sentenceId": "s4",
+      "example": {
+        "en": "She is content with her small room.",
+        "ko": "그녀는 자기의 작은 방에 만족한다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Lion",
+          "role": "S",
+          "sub": false,
+          "ko": "사자 한 마리가"
+        },
+        {
+          "text": "found",
+          "role": "V",
+          "sub": false,
+          "ko": "발견했다"
+        },
+        {
+          "text": "a Hare",
+          "role": "O",
+          "sub": false,
+          "ko": "산토끼를"
+        },
+        {
+          "text": "sleeping in her form,",
+          "role": "OC",
+          "sub": false,
+          "ko": "굴에서 자고 있는,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "was just going to devour",
+          "role": "V",
+          "sub": false,
+          "ko": "막 잡아먹으려 했다"
+        },
+        {
+          "text": "her",
+          "role": "O",
+          "sub": false,
+          "ko": "그녀(산토끼)를"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "caught sight of",
+          "role": "V",
+          "sub": true,
+          "ko": "보았다"
+        },
+        {
+          "text": "a passing stag.",
+          "role": "O",
+          "sub": true,
+          "ko": "지나가는 수사슴을."
+        }
+      ],
+      "skeleton": "A Lion(S) + found(V) + a Hare(O) + sleeping(OC) / and + was going to devour(V) + her(O)",
+      "explanation": "주어 A Lion에 동사 두 개(found, was going to devour)가 and로 이어진다. found a Hare sleeping은 '산토끼가 자고 있는 것을 발견했다'로, sleeping이 목적어의 상태를 보충한다(목적격 보어). when 이하는 '~할 때'라는 부사절로, '막 ~하려던 참에 …했다'의 흐름을 만든다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "reached",
+          "role": "V",
+          "sub": true,
+          "ko": "도착했다"
+        },
+        {
+          "text": "the spot,",
+          "role": "O",
+          "sub": true,
+          "ko": "그 자리에,"
+        },
+        {
+          "text": "however,",
+          "role": "M",
+          "sub": false,
+          "ko": "그런데,"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "found",
+          "role": "V",
+          "sub": false,
+          "ko": "알았다"
+        },
+        {
+          "text": "she was nowhere to be seen,",
+          "role": "O",
+          "sub": false,
+          "ko": "그녀가 어디에도 보이지 않는다는 것을,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "had to go without",
+          "role": "V",
+          "sub": false,
+          "ko": "굶어야 했다"
+        },
+        {
+          "text": "his dinner.",
+          "role": "O",
+          "sub": false,
+          "ko": "그의 저녁을."
+        }
+      ],
+      "skeleton": "he(S) + found(V) + (that) she was nowhere to be seen(O) / and + he(S) + had to go without(V) + his dinner(O)",
+      "explanation": "When ~ spot까지가 때를 나타내는 부사절이고, however는 '그런데'라는 연결어다. found 뒤에 that이 생략된 명사절 she was nowhere to be seen이 목적어다. nowhere to be seen은 '어디에서도 보이지 않는'이라는 뜻의 표현이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "be going to: 막 ~하려던 참이다",
+      "tags": [
+        "시제",
+        "조동사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "was just going to devour"
+      ],
+      "explanation": "be going to + 동사원형은 '~할 것이다, ~하려고 하다'라는 뜻이다. 과거형 was going to는 '(그때) 막 ~하려던 참이었다'는 뜻으로, 하려던 일이 다른 일 때문에 일어나지 않았을 때 자주 쓴다. just가 들어가 '바로 그 순간'이라는 느낌이 강해졌다.",
+      "example": {
+        "en": "I was just going to call you!",
+        "ko": "막 너한테 전화하려던 참이었어!"
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "should have + 과거분사: ~했어야 했는데",
+      "tags": [
+        "조동사",
+        "가정법"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "should have been"
+      ],
+      "explanation": "should have + 과거분사는 '~했어야 했다(그런데 하지 않았다)'는 뜻으로, 지난 일에 대한 후회나 아쉬움을 나타낸다. 사자는 산토끼로 만족하지 않은 것을 후회하고 있다.",
+      "example": {
+        "en": "I should have studied harder.",
+        "ko": "나는 더 열심히 공부했어야 했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "분사구문: Dropping the Hare",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "Dropping the Hare"
+      ],
+      "explanation": "동사-ing로 시작하는 구가 문장 앞에 와서 '~하고(나서), ~하면서'라는 뜻을 더한다. Dropping the Hare는 'he dropped the Hare and ~'와 같은 뜻으로, 사자가 산토끼를 내려놓고 곧바로 수사슴을 쫓아갔다는 뜻이다.",
+      "example": {
+        "en": "Opening the door, she saw her friend.",
+        "ko": "문을 열자 그녀는 친구를 보았다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "lion": {
+      "lemma": "lion",
+      "pos": "noun",
+      "ko": "사자",
+      "form": null,
+      "synonyms": [
+        "big cat"
+      ],
+      "ipa": "/ˈlaɪən/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "발견했다; 알게 되었다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered",
+        "came upon"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "hare": {
+      "lemma": "hare",
+      "pos": "noun",
+      "ko": "산토끼",
+      "form": null,
+      "synonyms": [
+        "rabbit"
+      ],
+      "ipa": "/hɛr/"
+    },
+    "sleeping": {
+      "lemma": "sleep",
+      "pos": "verb",
+      "ko": "자고 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "resting",
+        "napping"
+      ],
+      "ipa": "/ˈsliːpɪŋ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀의; 그녀를 (여기서는 산토끼)",
+      "form": "소유격·목적격",
+      "ipa": "/hɜːr/"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "ko": "(산토끼의) 굴, 잠자리",
+      "form": null,
+      "synonyms": [
+        "nest",
+        "lair"
+      ],
+      "ipa": "/fɔːrm/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다; (진행형·be going to를 만듦)",
+      "form": "과거형",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "막, 바로",
+      "form": null,
+      "synonyms": [
+        "right",
+        "exactly"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "going": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(be going to) ~하려고 하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "about",
+        "planning"
+      ],
+      "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; (to부정사) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "devour": {
+      "lemma": "devour",
+      "pos": "verb",
+      "ko": "잡아먹다, 게걸스럽게 먹다",
+      "form": null,
+      "synonyms": [
+        "eat up",
+        "gobble"
+      ],
+      "ipa": "/dɪˈvaʊər/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (여기서는 사자)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "caught": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "(catch sight of) 보았다",
+      "form": "과거형",
+      "synonyms": [
+        "got"
+      ],
+      "ipa": "/kɑːt/"
+    },
+    "sight": {
+      "lemma": "sight",
+      "pos": "noun",
+      "ko": "봄, 시야",
+      "form": null,
+      "synonyms": [
+        "view",
+        "glimpse"
+      ],
+      "ipa": "/saɪt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~을",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "passing": {
+      "lemma": "pass",
+      "pos": "verb",
+      "ko": "지나가는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "going by",
+        "moving past"
+      ],
+      "ipa": "/ˈpæsɪŋ/"
+    },
+    "stag": {
+      "lemma": "stag",
+      "pos": "noun",
+      "ko": "수사슴",
+      "form": null,
+      "synonyms": [
+        "deer",
+        "buck"
+      ],
+      "ipa": "/stæɡ/"
+    },
+    "dropping": {
+      "lemma": "drop",
+      "pos": "verb",
+      "ko": "떨어뜨리고, 내려놓고",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "letting go of",
+        "releasing"
+      ],
+      "ipa": "/ˈdrɑːpɪŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at once) 곧, 즉시",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(at once) 즉시",
+      "form": null,
+      "synonyms": [
+        "immediately"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make for) ~ 쪽으로 향했다, 쫓아갔다",
+      "form": "과거형",
+      "synonyms": [
+        "headed",
+        "went"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 향해; ~을 얻으러",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "bigger": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "더 큰",
+      "form": "비교급",
+      "synonyms": [
+        "larger"
+      ],
+      "ipa": "/ˈbɪɡər/"
+    },
+    "game": {
+      "lemma": "game",
+      "pos": "noun",
+      "ko": "사냥감",
+      "form": null,
+      "synonyms": [
+        "prey",
+        "quarry"
+      ],
+      "ipa": "/ɡeɪm/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "finding": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "알게 되고",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "discovering",
+        "realizing"
+      ],
+      "ipa": "/ˈfaɪndɪŋ/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~ 후에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴, 오랜",
+      "form": null,
+      "synonyms": [
+        "lengthy"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "chase": {
+      "lemma": "chase",
+      "pos": "noun",
+      "ko": "추격, 쫓기",
+      "form": null,
+      "synonyms": [
+        "pursuit",
+        "hunt"
+      ],
+      "ipa": "/tʃeɪs/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (명사절)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "overtake": {
+      "lemma": "overtake",
+      "pos": "verb",
+      "ko": "따라잡다",
+      "form": null,
+      "synonyms": [
+        "catch up with",
+        "pass"
+      ],
+      "ipa": "/ˈoʊvərˌteɪk/"
+    },
+    "abandoned": {
+      "lemma": "abandon",
+      "pos": "verb",
+      "ko": "포기했다",
+      "form": "과거형",
+      "synonyms": [
+        "gave up",
+        "dropped"
+      ],
+      "ipa": "/əˈbændənd/"
+    },
+    "attempt": {
+      "lemma": "attempt",
+      "pos": "noun",
+      "ko": "시도",
+      "form": null,
+      "synonyms": [
+        "try",
+        "effort"
+      ],
+      "ipa": "/əˈtɛmpt/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다 (came back: 돌아왔다)",
+      "form": "과거형",
+      "synonyms": [
+        "returned"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "다시, 뒤로",
+      "form": null,
+      "synonyms": [
+        "again"
+      ],
+      "ipa": "/bæk/"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "ko": "도착했다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived at",
+        "got to"
+      ],
+      "ipa": "/riːtʃt/"
+    },
+    "spot": {
+      "lemma": "spot",
+      "pos": "noun",
+      "ko": "장소, 자리",
+      "form": null,
+      "synonyms": [
+        "place",
+        "location"
+      ],
+      "ipa": "/spɑːt/"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "ko": "그러나, 그런데",
+      "form": null,
+      "synonyms": [
+        "but",
+        "yet"
+      ],
+      "ipa": "/ˌhaʊˈɛvər/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀 (여기서는 산토끼)",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "nowhere": {
+      "lemma": "nowhere",
+      "pos": "adverb",
+      "ko": "어디에도 ~ 없는",
+      "form": null,
+      "synonyms": [
+        "not anywhere"
+      ],
+      "ipa": "/ˈnoʊˌwɛr/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(to be seen) 보이다",
+      "form": "원형",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/biː/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보이는 (수동)",
+      "form": "과거분사",
+      "synonyms": [
+        "spotted",
+        "found"
+      ],
+      "ipa": "/siːn/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(had to) ~해야 했다; (had got) 가지고 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "needed",
+        "owned"
+      ],
+      "ipa": "/hæd/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(go without) ~ 없이 지내다",
+      "form": "원형",
+      "synonyms": [
+        "do"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "without": {
+      "lemma": "without",
+      "pos": "preposition",
+      "ko": "~ 없이",
+      "form": null,
+      "ipa": "/wɪˈθaʊt/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "dinner": {
+      "lemma": "dinner",
+      "pos": "noun",
+      "ko": "저녁 식사",
+      "form": null,
+      "synonyms": [
+        "supper",
+        "meal"
+      ],
+      "ipa": "/ˈdɪnər/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (상황)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "serves": {
+      "lemma": "serve",
+      "pos": "verb",
+      "ko": "(It serves me right) 그래도 싸다, 당해도 싸다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "treats"
+      ],
+      "ipa": "/sɜːrvz/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adverb",
+      "ko": "당연하게, 마땅하게",
+      "form": null,
+      "synonyms": [
+        "properly",
+        "correctly"
+      ],
+      "ipa": "/raɪt/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "(should have + p.p.) ~했어야 했다",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(완료형을 만듦)",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다 (should have been: ~였어야 했다)",
+      "form": "과거분사",
+      "synonyms": [
+        "remained"
+      ],
+      "ipa": "/bɪn/"
+    },
+    "content": {
+      "lemma": "content",
+      "pos": "adjective",
+      "ko": "만족하는",
+      "form": null,
+      "synonyms": [
+        "satisfied",
+        "pleased"
+      ],
+      "ipa": "/ˈkɑːntɛnt/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~에, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "~한 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻었다, 가졌다",
+      "form": "과거분사",
+      "synonyms": [
+        "obtained",
+        "gained"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "ko": "(instead of) ~ 대신에",
+      "form": null,
+      "synonyms": [
+        "rather"
+      ],
+      "ipa": "/ˌɪnˈstɛd/"
+    },
+    "hankering": {
+      "lemma": "hanker",
+      "pos": "verb",
+      "ko": "(hanker after) 갈망하다, 탐내다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "longing",
+        "yearning"
+      ],
+      "ipa": "/ˈhæŋkərɪŋ/"
+    },
+    "better": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "더 좋은",
+      "form": "비교급",
+      "synonyms": [
+        "finer",
+        "greater"
+      ],
+      "ipa": "/ˈbɛtər/"
+    },
+    "prize": {
+      "lemma": "prize",
+      "pos": "noun",
+      "ko": "상, 노획물 (여기서는 먹잇감)",
+      "form": null,
+      "synonyms": [
+        "reward",
+        "catch"
+      ],
+      "ipa": "/praɪz/"
+    }
+  }
+}
