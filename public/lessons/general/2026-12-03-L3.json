@@ -1,0 +1,1351 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-03-L3",
+  "date": "2026-12-03",
+  "level": 3,
+  "title": "The Water of Life",
+  "titleKo": "생명의 물",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy-tale",
+    "quest",
+    "brothers"
+  ],
+  "source": {
+    "work": "Grimms' Fairy Tales (The Water of Life)",
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Edgar Taylor and Marian Edwardes",
+    "year": 1823,
+    "edition": "Project Gutenberg #2591",
+    "url": "https://www.gutenberg.org/ebooks/2591",
+    "license": "public-domain",
+    "excerptNote": "'The Water of Life'('생명의 물') 첫 단락 전체 (‘Long before you or I were born…’부터 ‘…sole heir to his kingdom.'’까지, 220단어). 병든 왕을 살릴 '생명의 물' 이야기를 들은 맏아들이 왕국을 물려받을 욕심으로 길을 나서겠다고 조르는 도입부 (맏아들이 길에서 난쟁이를 만나는 둘째 단락부터는 뺌). gutenberg.org가 점검 중(503)이라 같은 전자책의 GitHub 사본(GITenberg 저장소의 2591.txt)에서 가져왔고, 줄바꿈만 공백 하나로 이음. 대시 --, 곧은 작은따옴표, I had rather 같은 옛 표현은 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/grimms_english_librivox/grimm_51_the_water_of_life.mp3",
+    "mp3Low": "https://www.archive.org/download/grimms_english_librivox/grimm_51_the_water_of_life_64kb.mp3",
+    "pageUrl": "https://librivox.org/fairy-tales-by-the-brothers-grimm/",
+    "reader": "Jon Ingram",
+    "durationSec": 1089,
+    "startSec": 15,
+    "endSec": 100,
+    "note": "LibriVox Grimms' Fairy Tales (Version 1, 낭독 대본 PG #2591), 트랙 51 'The Water of Life'(전체 18:09, 낭독 Jon Ingram). 지문은 이야기 첫 단락으로, LibriVox 안내 멘트·제목 뒤 약 0:15~1:40 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 220,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "아주 먼 옛날, 너나 내가 태어나기 훨씬 전에, 멀리 떨어진 어느 나라에 아들 셋을 둔 왕이 다스리고 있었다. 이 왕이 한번은 몹시 아팠는데, 너무 아파서 아무도 그가 살 수 있으리라 생각하지 않았다. 아들들은 아버지의 병을 무척 슬퍼했다. 그리고 그들이 궁전 정원을 아주 슬프게 함께 거닐고 있을 때, 작은 노인 하나가 그들을 만나 무슨 일이냐고 물었다. 그들은 노인에게 아버지가 매우 아프시고, 아무것도 아버지를 구하지 못할까 봐 두렵다고 말했다. \"살릴 수 있는 것을 내가 알지.\" 작은 노인이 말했다. \"그건 생명의 물이라네. 그걸 한 모금 마시면 다시 건강해질 걸세. 하지만 그건 구하기가 아주 어렵지.\" 그러자 맏아들이 \"제가 금방 찾아오겠습니다\"라고 말하고는 병든 왕에게 가서, 그것만이 아버지를 살릴 유일한 것이니 생명의 물을 찾으러 가게 해 달라고 간청했다. \"안 된다.\" 왕이 말했다. \"네가 여행길에서 마주칠 그런 큰 위험 속으로 너를 보내느니 차라리 내가 죽겠다.\" 하지만 그가 너무도 간절히 조르는 바람에 왕은 그를 보내 주었다. 그리고 왕자는 속으로 생각했다. '내가 아버지께 이 물을 가져다 드리면, 아버지는 나를 왕국의 단독 후계자로 삼으실 거야.'"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Long before you or I were born, there reigned, in a country a great way off, a king who had three sons.",
+      "ko": "아주 먼 옛날, 너나 내가 태어나기 훨씬 전에, 멀리 떨어진 어느 나라에 아들 셋을 둔 왕이 다스리고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "This king once fell very ill--so ill that nobody thought he could live.",
+      "ko": "이 왕이 한번은 몹시 아팠는데, 너무 아파서 아무도 그가 살 수 있으리라 생각하지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "His sons were very much grieved at their father's sickness; and as they were walking together very mournfully in the garden of the palace, a little old man met them and asked what was the matter.",
+      "ko": "아들들은 아버지의 병을 무척 슬퍼했다. 그리고 그들이 궁전 정원을 아주 슬프게 함께 거닐고 있을 때, 작은 노인 하나가 그들을 만나 무슨 일이냐고 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "They told him that their father was very ill, and that they were afraid nothing could save him.",
+      "ko": "그들은 노인에게 아버지가 매우 아프시고, 아무것도 아버지를 구하지 못할까 봐 두렵다고 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "'I know what would,' said the little old man; 'it is the Water of Life.",
+      "ko": "\"살릴 수 있는 것을 내가 알지.\" 작은 노인이 말했다. \"그건 생명의 물이라네.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "If he could have a draught of it he would be well again; but it is very hard to get.'",
+      "ko": "그걸 한 모금 마시면 다시 건강해질 걸세. 하지만 그건 구하기가 아주 어렵지.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p1",
+      "en": "Then the eldest son said, 'I will soon find it': and he went to the sick king, and begged that he might go in search of the Water of Life, as it was the only thing that could save him.",
+      "ko": "그러자 맏아들이 \"제가 금방 찾아오겠습니다\"라고 말하고는 병든 왕에게 가서, 그것만이 아버지를 살릴 유일한 것이니 생명의 물을 찾으러 가게 해 달라고 간청했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p1",
+      "en": "'No,' said the king.",
+      "ko": "\"안 된다.\" 왕이 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p1",
+      "en": "'I had rather die than place you in such great danger as you must meet with in your journey.'",
+      "ko": "\"네가 여행길에서 마주칠 그런 큰 위험 속으로 너를 보내느니 차라리 내가 죽겠다.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p1",
+      "en": "But he begged so hard that the king let him go; and the prince thought to himself, 'If I bring my father this water, he will make me sole heir to his kingdom.'",
+      "ko": "하지만 그가 너무도 간절히 조르는 바람에 왕은 그를 보내 주었다. 그리고 왕자는 속으로 생각했다. '내가 아버지께 이 물을 가져다 드리면, 아버지는 나를 왕국의 단독 후계자로 삼으실 거야.'",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "reign",
+      "pos": "verb",
+      "meaningKo": "다스리다, 군림하다",
+      "ipa": "/reɪn/",
+      "synonyms": [
+        "rule",
+        "govern"
+      ],
+      "matchText": "reigned",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Queen Victoria reigned for more than sixty years.",
+        "ko": "빅토리아 여왕은 60년 넘게 다스렸다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "grieved",
+      "pos": "adjective",
+      "meaningKo": "몹시 슬퍼하는, 비통한",
+      "ipa": "/ɡriːvd/",
+      "synonyms": [
+        "sad",
+        "sorrowful",
+        "distressed"
+      ],
+      "matchText": "grieved",
+      "sentenceId": "s3",
+      "example": {
+        "en": "She was deeply grieved at the news.",
+        "ko": "그녀는 그 소식에 깊이 슬퍼했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "draught",
+      "pos": "noun",
+      "meaningKo": "(물·약의) 한 모금, 한 번 마시는 양",
+      "ipa": "/dræft/",
+      "synonyms": [
+        "drink",
+        "sip",
+        "gulp"
+      ],
+      "matchText": "draught",
+      "sentenceId": "s6",
+      "example": {
+        "en": "He took a long draught of cold water.",
+        "ko": "그는 찬물을 길게 한 모금 들이켰다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "in search of",
+      "pos": "phrase",
+      "meaningKo": "~을 찾아서",
+      "ipa": "/ɪn sɝːtʃ ʌv/",
+      "synonyms": [
+        "looking for",
+        "seeking"
+      ],
+      "matchText": "in search of",
+      "sentenceId": "s7",
+      "example": {
+        "en": "They went into the forest in search of food.",
+        "ko": "그들은 먹을 것을 찾아 숲으로 들어갔다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "heir",
+      "pos": "noun",
+      "meaningKo": "후계자, 상속인",
+      "ipa": "/ɛr/",
+      "synonyms": [
+        "successor",
+        "inheritor"
+      ],
+      "matchText": "heir",
+      "sentenceId": "s10",
+      "example": {
+        "en": "The young prince is the heir to the throne.",
+        "ko": "그 어린 왕자가 왕위 계승자다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "Long before you or I were born,",
+          "role": "M",
+          "sub": false,
+          "ko": "너나 내가 태어나기 훨씬 전에,"
+        },
+        {
+          "text": "there",
+          "role": "M",
+          "sub": false,
+          "ko": "(유도부사)"
+        },
+        {
+          "text": "reigned,",
+          "role": "V",
+          "sub": false,
+          "ko": "다스리고 있었다,"
+        },
+        {
+          "text": "in a country a great way off,",
+          "role": "M",
+          "sub": false,
+          "ko": "멀리 떨어진 한 나라에서,"
+        },
+        {
+          "text": "a king",
+          "role": "S",
+          "sub": false,
+          "ko": "한 왕이"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그런데 그 왕은"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": true,
+          "ko": "두었다"
+        },
+        {
+          "text": "three sons.",
+          "role": "O",
+          "sub": true,
+          "ko": "세 아들을."
+        }
+      ],
+      "skeleton": "a king reigned (there + V + S 도치)",
+      "explanation": "There + 동사 + 주어 구문이에요. 'there'는 뜻 없는 유도부사이고, 진짜 주어는 뒤의 'a king'이에요. 동사 reigned와 주어 사이에 장소 부사구(in a country a great way off)가 끼어 있어서 주어를 찾기 어렵지만, '누가 다스렸나?' 하고 물으면 a king이 나와요. who had three sons는 a king을 꾸미는 관계절이에요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "They",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "told",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "him",
+          "role": "IO",
+          "sub": false,
+          "ko": "그에게"
+        },
+        {
+          "text": "that their father was very ill,",
+          "role": "O",
+          "sub": false,
+          "ko": "아버지가 매우 아프시다는 것을,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~라는 것을"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": true,
+          "ko": "~했다"
+        },
+        {
+          "text": "afraid",
+          "role": "C",
+          "sub": true,
+          "ko": "두려워"
+        },
+        {
+          "text": "nothing could save him.",
+          "role": "M",
+          "sub": true,
+          "ko": "아무것도 그를 구할 수 없을까 봐."
+        }
+      ],
+      "skeleton": "They told him that ~ and that ~",
+      "explanation": "tell + 사람(간접목적어) + that절(직접목적어) 4형식 문장이에요. that절 두 개가 and로 나란히 이어져 모두 told의 목적어예요. 두 번째 that절 안에서 afraid 뒤에는 (that) nothing could save him이 생략된 that으로 이어져 '~할까 봐 두려운'이라는 뜻을 만들어요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그가"
+        },
+        {
+          "text": "begged",
+          "role": "V",
+          "sub": false,
+          "ko": "간청했다"
+        },
+        {
+          "text": "so hard",
+          "role": "M",
+          "sub": false,
+          "ko": "너무 간절히"
+        },
+        {
+          "text": "that the king let him go;",
+          "role": "M",
+          "sub": true,
+          "ko": "그래서 왕이 그를 가게 해 주었다;"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the prince",
+          "role": "S",
+          "sub": false,
+          "ko": "왕자는"
+        },
+        {
+          "text": "thought",
+          "role": "V",
+          "sub": false,
+          "ko": "생각했다"
+        },
+        {
+          "text": "to himself,",
+          "role": "M",
+          "sub": false,
+          "ko": "속으로,"
+        },
+        {
+          "text": "'If I bring my father this water, he will make me sole heir to his kingdom.'",
+          "role": "O",
+          "sub": false,
+          "ko": "'내가 아버지께 이 물을 가져다 드리면, 아버지는 나를 왕국의 단독 후계자로 삼으실 거야.'"
+        }
+      ],
+      "skeleton": "he begged so hard that ~ / the prince thought ~",
+      "explanation": "so + 부사 + that ~ 은 '너무 ~해서 …하다'라는 결과 표현이에요. that절 안의 let him go는 '사역동사 let + 목적어 + 동사원형' 형태예요. 따옴표 속 생각에서 make me sole heir는 'make + 목적어 + 목적격보어(명사)'로 '나를 후계자로 만들다'라는 5형식이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "had rather + 동사원형 ~ than … : …하느니 차라리 ~하겠다",
+      "tags": [
+        "조동사",
+        "비교"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "had rather die than place"
+      ],
+      "explanation": "'had rather'는 오늘날의 'would rather'와 같은 옛 표현이에요. 뒤에 동사원형이 오고, than 뒤에도 동사원형이 와서 두 행동을 비교해요. 왕은 '아들을 위험에 보내느니 차라리 내가 죽겠다'고 말하고 있어요.",
+      "example": {
+        "en": "I would rather walk than take a crowded bus.",
+        "ko": "붐비는 버스를 타느니 차라리 걷겠다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "so + 형용사/부사 + that … : 너무 ~해서 …하다",
+      "tags": [
+        "접속사",
+        "부사절"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "so ill that nobody thought he could live"
+      ],
+      "explanation": "so 뒤의 형용사 ill(아픈)의 정도가 얼마나 심했는지를 that절이 결과로 보여 줘요. '너무 아파서 아무도 그가 살 수 있다고 생각하지 않았다'. s10의 begged so hard that도 같은 구조예요.",
+      "example": {
+        "en": "The box was so heavy that I couldn't lift it.",
+        "ko": "그 상자는 너무 무거워서 나는 들 수 없었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "간접의문문: asked what was the matter",
+      "tags": [
+        "명사절",
+        "어순"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "asked what was the matter"
+      ],
+      "explanation": "의문사 what이 주어 역할을 하는 간접의문문이에요. what 자체가 주어라서 '의문사 + 동사' 순서 그대로 써요. 의문사가 주어가 아닐 때는 'asked where he was going'처럼 '의문사 + 주어 + 동사' 순서가 돼요.",
+      "example": {
+        "en": "The teacher asked what had happened.",
+        "ko": "선생님은 무슨 일이 있었는지 물었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "오래, 훨씬 (before 앞에서)",
+      "form": null,
+      "synonyms": [
+        "far"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "과거형 (복수·you)",
+      "ipa": "/wɜːr/"
+    },
+    "born": {
+      "lemma": "bear",
+      "pos": "verb",
+      "ko": "태어난 (be born)",
+      "form": "과거분사",
+      "ipa": "/bɔːrn/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(There+동사 구문의 유도부사)",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "reigned": {
+      "lemma": "reign",
+      "pos": "verb",
+      "ko": "다스렸다, 군림했다",
+      "form": "과거형",
+      "synonyms": [
+        "ruled",
+        "governed"
+      ],
+      "ipa": "/reɪnd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "ko": "나라",
+      "form": null,
+      "ipa": "/ˈkʌntri/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 많은 (a great way: 아주 먼)",
+      "form": null,
+      "synonyms": [
+        "large",
+        "long"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "거리, 길",
+      "form": null,
+      "ipa": "/weɪ/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "떨어져, 멀리",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "king": {
+      "lemma": "king",
+      "pos": "noun",
+      "ko": "왕",
+      "form": null,
+      "ipa": "/kɪŋ/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 사람",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다; (had rather) 차라리",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "셋, 3",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "sons": {
+      "lemma": "son",
+      "pos": "noun",
+      "ko": "아들",
+      "form": "복수형",
+      "ipa": "/sʌnz/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한번은, 언젠가",
+      "form": null,
+      "ipa": "/wʌns/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "(병에) 걸리다, ~한 상태가 되다 (fall ill)",
+      "form": "과거형",
+      "synonyms": [
+        "became",
+        "grew"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "ill": {
+      "lemma": "ill",
+      "pos": "adjective",
+      "ko": "아픈, 병든",
+      "form": null,
+      "ipa": "/ɪl/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게, 너무 (so ~ that)",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것; (so ~ that) 그래서",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "nobody": {
+      "lemma": "nobody",
+      "pos": "pronoun",
+      "ko": "아무도 ~않다",
+      "form": null,
+      "ipa": "/ˈnoʊˌbɑːˌdiː/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각했다",
+      "form": "과거형",
+      "synonyms": [
+        "believed",
+        "supposed"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다, 살아남다",
+      "form": null,
+      "ipa": "/laɪv/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "많이, 매우",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "grieved": {
+      "lemma": "grieve",
+      "pos": "adjective",
+      "ko": "몹시 슬퍼하는",
+      "form": "과거분사(형용사로)",
+      "synonyms": [
+        "sad",
+        "sorrowful"
+      ],
+      "ipa": "/ɡriːvd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (대해), ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "father's": {
+      "lemma": "father",
+      "pos": "noun",
+      "ko": "아버지의",
+      "form": "소유격",
+      "ipa": "/ˈfɑːðərz/"
+    },
+    "sickness": {
+      "lemma": "sickness",
+      "pos": "noun",
+      "ko": "병, 아픔",
+      "form": null,
+      "ipa": "/ˈsɪknəs/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때; ~이므로",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "walking": {
+      "lemma": "walk",
+      "pos": "verb",
+      "ko": "걷다, 거닐다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "strolling"
+      ],
+      "ipa": "/ˈwɔːkɪŋ/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "ipa": "/təˈɡɛðər/"
+    },
+    "mournfully": {
+      "lemma": "mournfully",
+      "pos": "adverb",
+      "ko": "슬프게, 애통하게",
+      "form": null,
+      "ipa": "/ˈmɔrnfəli/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "garden": {
+      "lemma": "garden",
+      "pos": "noun",
+      "ko": "정원",
+      "form": null,
+      "ipa": "/ˈɡɑːrdən/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "palace": {
+      "lemma": "palace",
+      "pos": "noun",
+      "ko": "궁전",
+      "form": null,
+      "ipa": "/ˈpæləs/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "ipa": "/ˈlɪtəl/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은, 나이 든",
+      "form": null,
+      "ipa": "/oʊld/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "ipa": "/mæn/"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만났다, 마주쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "encountered"
+      ],
+      "ipa": "/mɛt/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "물었다",
+      "form": "과거형",
+      "synonyms": [
+        "inquired"
+      ],
+      "ipa": "/æskt/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "noun",
+      "ko": "문제, 일 (what is the matter: 무슨 일이냐)",
+      "form": null,
+      "ipa": "/ˈmætər/"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "said",
+        "informed"
+      ],
+      "ipa": "/toʊld/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "father": {
+      "lemma": "father",
+      "pos": "noun",
+      "ko": "아버지",
+      "form": null,
+      "ipa": "/ˈfɑːðər/"
+    },
+    "afraid": {
+      "lemma": "afraid",
+      "pos": "adjective",
+      "ko": "두려워하는, 걱정하는",
+      "form": null,
+      "ipa": "/əˈfreɪd/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~않다",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "save": {
+      "lemma": "save",
+      "pos": "verb",
+      "ko": "구하다, 살리다",
+      "form": null,
+      "ipa": "/seɪv/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (여기서는 '살릴 수 있을 것')",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "ipa": "/sɛd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물",
+      "form": null,
+      "ipa": "/ˈwɔːtər/"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "생명, 삶",
+      "form": null,
+      "ipa": "/laɪf/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "마시다, 먹다; 가지다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "draught": {
+      "lemma": "draught",
+      "pos": "noun",
+      "ko": "한 모금",
+      "form": null,
+      "ipa": "/dræft/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adjective",
+      "ko": "건강한",
+      "form": null,
+      "ipa": "/wɛl/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "ipa": "/əˈɡɛn/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "ko": "어려운; (adv) 열심히, 간절히",
+      "form": null,
+      "synonyms": [
+        "difficult"
+      ],
+      "ipa": "/hɑːrd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~하기; ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "구하다, 얻다",
+      "form": null,
+      "ipa": "/ɡɛt/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러자, 그때",
+      "form": null,
+      "ipa": "/ðɛn/"
+    },
+    "eldest": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "맏이의, 가장 나이 많은",
+      "form": "최상급",
+      "synonyms": [
+        "oldest",
+        "first-born"
+      ],
+      "ipa": "/ˈɛldəst/"
+    },
+    "son": {
+      "lemma": "son",
+      "pos": "noun",
+      "ko": "아들",
+      "form": null,
+      "ipa": "/sʌn/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "ipa": "/suːn/"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "찾다",
+      "form": null,
+      "ipa": "/faɪnd/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "갔다",
+      "form": "과거형",
+      "ipa": "/wɛnt/"
+    },
+    "sick": {
+      "lemma": "sick",
+      "pos": "adjective",
+      "ko": "아픈, 병든",
+      "form": null,
+      "ipa": "/sɪk/"
+    },
+    "begged": {
+      "lemma": "beg",
+      "pos": "verb",
+      "ko": "간청했다, 졸랐다",
+      "form": "과거형",
+      "synonyms": [
+        "pleaded",
+        "implored"
+      ],
+      "ipa": "/bɛɡd/"
+    },
+    "might": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~해도 되다 (허락)",
+      "form": "과거형",
+      "ipa": "/maɪt/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "ipa": "/ɡoʊ/"
+    },
+    "search": {
+      "lemma": "search",
+      "pos": "noun",
+      "ko": "찾기, 탐색 (in search of: ~을 찾아)",
+      "form": null,
+      "ipa": "/sɜːrtʃ/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adjective",
+      "ko": "유일한",
+      "form": null,
+      "ipa": "/ˈoʊnli/"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "것",
+      "form": null,
+      "ipa": "/θɪŋ/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "interjection",
+      "ko": "아니, 안 돼",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "rather": {
+      "lemma": "rather",
+      "pos": "adverb",
+      "ko": "차라리 (had rather ~ than)",
+      "form": null,
+      "synonyms": [
+        "sooner"
+      ],
+      "ipa": "/ˈræðər/"
+    },
+    "die": {
+      "lemma": "die",
+      "pos": "verb",
+      "ko": "죽다",
+      "form": null,
+      "ipa": "/daɪ/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다 (차라리)",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "verb",
+      "ko": "두다, (위험에) 처하게 하다",
+      "form": null,
+      "ipa": "/pleɪs/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "그런, 그렇게 큰",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "danger": {
+      "lemma": "danger",
+      "pos": "noun",
+      "ko": "위험",
+      "form": null,
+      "ipa": "/ˈdeɪndʒər/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "~해야 하다; 틀림없이 ~할 것이다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "meet": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "(meet with) 마주치다, 겪다",
+      "form": null,
+      "ipa": "/miːt/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께; (meet with) ~을 겪다",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "journey": {
+      "lemma": "journey",
+      "pos": "noun",
+      "ko": "여행, 여정",
+      "form": null,
+      "ipa": "/ˈdʒɜːrni/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 하다, 허락하다",
+      "form": "과거형",
+      "synonyms": [
+        "allowed",
+        "permitted"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "prince": {
+      "lemma": "prince",
+      "pos": "noun",
+      "ko": "왕자",
+      "form": null,
+      "ipa": "/prɪns/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신 (to himself: 속으로)",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "bring": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "가져오다, 가져다주다",
+      "form": null,
+      "ipa": "/brɪŋ/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~을 …로 만들다, 삼다",
+      "form": null,
+      "ipa": "/meɪk/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "sole": {
+      "lemma": "sole",
+      "pos": "adjective",
+      "ko": "단 하나의, 단독의",
+      "form": null,
+      "ipa": "/soʊl/"
+    },
+    "heir": {
+      "lemma": "heir",
+      "pos": "noun",
+      "ko": "후계자, 상속인",
+      "form": null,
+      "ipa": "/ɛr/"
+    },
+    "kingdom": {
+      "lemma": "kingdom",
+      "pos": "noun",
+      "ko": "왕국",
+      "form": null,
+      "ipa": "/ˈkɪŋdəm/"
+    }
+  }
+}
