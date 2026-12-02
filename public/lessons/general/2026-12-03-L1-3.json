@@ -1,0 +1,1261 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-03-L1-3",
+  "date": "2026-12-03",
+  "level": 1,
+  "title": "The Hunter and the Horseman",
+  "titleKo": "사냥꾼과 말 탄 사람",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "trickery",
+    "saving face"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://gutenberg.org/files/11339/11339-h/11339-h.htm",
+    "license": "public-domain",
+    "excerptNote": "본문 전체(이 우화에는 따로 교훈 줄이 없음). gutenberg.org가 점검 중이라 archive.org에 보관된 같은 전자책(PG #11339, 항목 aesopsfablesanew11339gut의 11339.txt)에서 가져왔고, 줄바꿈만 공백으로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_twelve_librivox/fables_12_06_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_twelve_librivox/fables_12_06_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-12-fables-276-284",
+    "reader": "Brennan Holtzclaw",
+    "durationSec": 62,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 12, 06번 트랙(전체 281번 우화). 앞부분에 LibriVox 안내 멘트가 있음. 길이는 archive.org 파일 기준"
+  },
+  "wordCount": 130,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "한 사냥꾼이 사냥감을 찾아 나가서 산토끼 한 마리를 잡는 데 성공했다. 그가 그것을 들고 집으로 가는 길에 말을 탄 한 남자를 만났는데, 그 남자는 \"사냥 재미 좀 보셨군요, 나리.\" 하고 말하더니 그것을 사겠다고 했다. 사냥꾼은 기꺼이 동의했다. 그런데 말 탄 사람은 산토끼를 손에 넣자마자 말에 박차를 가해 전속력으로 달아나 버렸다. 사냥꾼은 얼마간 그를 쫓아 달렸지만, 곧 자기가 속았다는 것을 깨달았다. 그래서 말 탄 사람을 따라잡으려는 것을 포기하고, 체면을 지키려고 있는 힘껏 큰 소리로 그의 뒤에 대고 외쳤다. \"좋소, 나리, 좋아요. 그 산토끼 가져가시오. 처음부터 선물로 드리려던 거였으니까.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Hunter went out after game, and succeeded in catching a hare, which he was carrying home with him when he met a man on horseback, who said to him, \"You have had some sport I see, sir,\" and offered to buy it.",
+      "ko": "한 사냥꾼이 사냥감을 찾아 나가서 산토끼 한 마리를 잡는 데 성공했다. 그가 그것을 들고 집으로 가는 길에 말을 탄 한 남자를 만났는데, 그 남자는 \"사냥 재미 좀 보셨군요, 나리.\" 하고 말하더니 그것을 사겠다고 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The Hunter readily agreed; but the Horseman had no sooner got the hare in his hands than he set spurs to his horse and went off at full gallop.",
+      "ko": "사냥꾼은 기꺼이 동의했다. 그런데 말 탄 사람은 산토끼를 손에 넣자마자 말에 박차를 가해 전속력으로 달아나 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The Hunter ran after him for some little distance; but it soon dawned upon him that he had been tricked, and he gave up trying to overtake the Horseman, and, to save his face, called after him as loud as he could, \"All right, sir, all right, take your hare: it was meant all along as a present.\"",
+      "ko": "사냥꾼은 얼마간 그를 쫓아 달렸지만, 곧 자기가 속았다는 것을 깨달았다. 그래서 말 탄 사람을 따라잡으려는 것을 포기하고, 체면을 지키려고 있는 힘껏 큰 소리로 그의 뒤에 대고 외쳤다. \"좋소, 나리, 좋아요. 그 산토끼 가져가시오. 처음부터 선물로 드리려던 거였으니까.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "succeed in",
+      "pos": "phrasal-verb",
+      "meaningKo": "~하는 데 성공하다",
+      "ipa": "/səkˈsiːd ɪn/",
+      "synonyms": [
+        "manage to",
+        "achieve"
+      ],
+      "matchText": "succeeded in",
+      "sentenceId": "s1",
+      "example": {
+        "en": "She succeeded in passing the test.",
+        "ko": "그녀는 시험에 합격하는 데 성공했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "no sooner ~ than",
+      "pos": "phrase",
+      "meaningKo": "~하자마자 …하다",
+      "ipa": "/noʊ ˈsuːnər ðæn/",
+      "synonyms": [
+        "as soon as",
+        "the moment"
+      ],
+      "matchText": "no sooner",
+      "sentenceId": "s2",
+      "example": {
+        "en": "I had no sooner sat down than the phone rang.",
+        "ko": "내가 앉자마자 전화가 울렸다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "dawn on",
+      "pos": "phrasal-verb",
+      "meaningKo": "(생각이) 문득 떠오르다, 깨닫게 되다",
+      "ipa": "/dɔːn ɑːn/",
+      "synonyms": [
+        "occur to",
+        "strike"
+      ],
+      "matchText": "dawned upon",
+      "sentenceId": "s3",
+      "example": {
+        "en": "It dawned on me that I had left my key at home.",
+        "ko": "열쇠를 집에 두고 왔다는 생각이 문득 들었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "give up",
+      "pos": "phrasal-verb",
+      "meaningKo": "포기하다, 그만두다",
+      "ipa": "/ɡɪv ʌp/",
+      "synonyms": [
+        "quit",
+        "stop",
+        "abandon"
+      ],
+      "matchText": "gave up",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Don't give up so easily.",
+        "ko": "그렇게 쉽게 포기하지 마."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "save face",
+      "pos": "idiom",
+      "meaningKo": "체면을 지키다",
+      "ipa": "/seɪv feɪs/",
+      "synonyms": [
+        "keep one's pride",
+        "avoid embarrassment"
+      ],
+      "matchText": "save his face",
+      "sentenceId": "s3",
+      "example": {
+        "en": "He made an excuse to save face.",
+        "ko": "그는 체면을 지키려고 핑계를 댔다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "The Hunter",
+          "role": "S",
+          "sub": false,
+          "ko": "사냥꾼은"
+        },
+        {
+          "text": "readily agreed;",
+          "role": "V",
+          "sub": false,
+          "ko": "기꺼이 동의했다;"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "the Horseman",
+          "role": "S",
+          "sub": false,
+          "ko": "말 탄 사람은"
+        },
+        {
+          "text": "had no sooner got",
+          "role": "V",
+          "sub": false,
+          "ko": "손에 넣자마자"
+        },
+        {
+          "text": "the hare",
+          "role": "O",
+          "sub": false,
+          "ko": "산토끼를"
+        },
+        {
+          "text": "in his hands",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 손에"
+        },
+        {
+          "text": "than",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하자 곧"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "set",
+          "role": "V",
+          "sub": true,
+          "ko": "가했다"
+        },
+        {
+          "text": "spurs",
+          "role": "O",
+          "sub": true,
+          "ko": "박차를"
+        },
+        {
+          "text": "to his horse",
+          "role": "M",
+          "sub": true,
+          "ko": "그의 말에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "went off",
+          "role": "V",
+          "sub": true,
+          "ko": "떠나 버렸다"
+        },
+        {
+          "text": "at full gallop.",
+          "role": "M",
+          "sub": true,
+          "ko": "전속력으로."
+        }
+      ],
+      "skeleton": "The Hunter(S) + agreed(V); but the Horseman(S) + had no sooner got(V) + the hare(O) + than ~",
+      "explanation": "세미콜론(;) 앞은 '사냥꾼이 동의했다'는 짧은 문장이다. but 이하는 no sooner A than B(A하자마자 B하다) 구문이다. 산토끼를 받자마자(A) 말에 박차를 가해 달아났다(B)는 뜻으로, 두 일이 거의 동시에 일어났음을 강조한다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "The Hunter",
+          "role": "S",
+          "sub": false,
+          "ko": "사냥꾼은"
+        },
+        {
+          "text": "ran",
+          "role": "V",
+          "sub": false,
+          "ko": "달렸다"
+        },
+        {
+          "text": "after him",
+          "role": "M",
+          "sub": false,
+          "ko": "그를 쫓아"
+        },
+        {
+          "text": "for some little distance;",
+          "role": "M",
+          "sub": false,
+          "ko": "얼마간의 거리를;"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "(그것이)"
+        },
+        {
+          "text": "soon dawned upon",
+          "role": "V",
+          "sub": false,
+          "ko": "곧 떠올랐다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그에게"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~라는 것이"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "had been tricked,",
+          "role": "V",
+          "sub": true,
+          "ko": "속았다,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "gave up",
+          "role": "V",
+          "sub": false,
+          "ko": "포기했다"
+        },
+        {
+          "text": "trying to overtake the Horseman,",
+          "role": "O",
+          "sub": false,
+          "ko": "말 탄 사람을 따라잡으려는 것을,"
+        },
+        {
+          "text": "and,",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고,"
+        },
+        {
+          "text": "to save his face,",
+          "role": "M",
+          "sub": false,
+          "ko": "체면을 지키려고,"
+        },
+        {
+          "text": "called",
+          "role": "V",
+          "sub": false,
+          "ko": "외쳤다"
+        },
+        {
+          "text": "after him",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 뒤에 대고"
+        },
+        {
+          "text": "as loud as he could,",
+          "role": "M",
+          "sub": false,
+          "ko": "할 수 있는 한 크게,"
+        },
+        {
+          "text": "\"All right, sir, all right,",
+          "role": "M",
+          "sub": false,
+          "ko": "\"좋소, 나리, 좋아요,"
+        },
+        {
+          "text": "take",
+          "role": "V",
+          "sub": false,
+          "ko": "가져가시오"
+        },
+        {
+          "text": "your hare:",
+          "role": "O",
+          "sub": false,
+          "ko": "당신의 산토끼를:"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "그것은"
+        },
+        {
+          "text": "was meant",
+          "role": "V",
+          "sub": false,
+          "ko": "의도되었다"
+        },
+        {
+          "text": "all along",
+          "role": "M",
+          "sub": false,
+          "ko": "처음부터"
+        },
+        {
+          "text": "as a present.\"",
+          "role": "C",
+          "sub": false,
+          "ko": "선물로.\""
+        }
+      ],
+      "skeleton": "The Hunter(S) + ran(V) ... it(S) + dawned upon(V) + him(O) + that ~ ... he(S) + gave up(V) + trying ~(O) ... called(V)",
+      "explanation": "긴 문장이지만 '달렸다 → 깨달았다 → 포기했다 → 외쳤다'의 순서로 읽으면 된다. it dawned upon him that ~에서 it은 가짜 주어이고, 진짜 내용은 that절(속았다는 것)이다. gave up 뒤에는 동명사 trying이 목적어로 온다. to save his face는 '체면을 지키기 위해'라는 목적을 나타낸다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "no sooner A than B: A하자마자 B하다",
+      "tags": [
+        "접속사",
+        "시제"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "had no sooner got",
+        "than"
+      ],
+      "explanation": "had no sooner + 과거분사 + than + 과거형은 '~하자마자 …했다'는 뜻이다. 먼저 일어난 일(산토끼를 받음)을 과거완료로, 바로 뒤이은 일(달아남)을 과거형으로 쓴다. as soon as로 바꾸면 As soon as the Horseman got the hare, he set spurs to his horse.",
+      "example": {
+        "en": "I had no sooner arrived than it began to rain.",
+        "ko": "내가 도착하자마자 비가 내리기 시작했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "과거완료 수동태 had been + p.p.",
+      "tags": [
+        "시제",
+        "수동태"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "had been tricked"
+      ],
+      "explanation": "had been + 과거분사는 '(그 전에 이미) ~당했다'는 뜻이다. 사냥꾼이 깨달은 시점보다 속은 일이 먼저 일어났기 때문에 과거완료를 썼고, 속임을 '당한' 것이라 수동태가 되었다.",
+      "example": {
+        "en": "I found that my bike had been stolen.",
+        "ko": "나는 내 자전거가 도둑맞았다는 것을 알게 되었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "give up + 동명사: ~하는 것을 포기하다",
+      "tags": [
+        "동명사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "gave up trying"
+      ],
+      "explanation": "give up 뒤에 동사가 올 때는 -ing(동명사) 형태로 쓴다. gave up trying to overtake는 '따라잡으려고 애쓰는 것을 그만두었다'는 뜻이다. finish, enjoy, stop 등도 뒤에 동명사가 온다.",
+      "example": {
+        "en": "He gave up eating junk food.",
+        "ko": "그는 정크 푸드를 먹는 것을 그만두었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "hunter": {
+      "lemma": "hunter",
+      "pos": "noun",
+      "ko": "사냥꾼",
+      "form": null,
+      "synonyms": [
+        "huntsman"
+      ],
+      "ipa": "/ˈhʌntər/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "갔다 (went out: 나갔다, went off: 떠나 버렸다)",
+      "form": "과거형",
+      "synonyms": [
+        "headed",
+        "set off"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "synonyms": [
+        "outside",
+        "away"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~을 찾아; ~을 쫓아",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "game": {
+      "lemma": "game",
+      "pos": "noun",
+      "ko": "사냥감",
+      "form": null,
+      "synonyms": [
+        "prey",
+        "quarry"
+      ],
+      "ipa": "/ɡeɪm/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "succeeded": {
+      "lemma": "succeed",
+      "pos": "verb",
+      "ko": "성공했다 (succeed in: ~하는 데 성공하다)",
+      "form": "과거형",
+      "synonyms": [
+        "managed",
+        "achieved"
+      ],
+      "ipa": "/səkˈsiːdɪd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "catching": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "잡는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "capturing",
+        "trapping"
+      ],
+      "ipa": "/ˈkætʃɪŋ/"
+    },
+    "hare": {
+      "lemma": "hare",
+      "pos": "noun",
+      "ko": "산토끼",
+      "form": null,
+      "synonyms": [
+        "rabbit"
+      ],
+      "ipa": "/hɛr/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "그리고 그것을 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (남자)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다, ~하고 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "carrying": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "들고 가는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "taking",
+        "bearing"
+      ],
+      "ipa": "/ˈkæriɪŋ/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "ko": "집으로",
+      "form": null,
+      "synonyms": [
+        "homeward"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때, 그때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만났다",
+      "form": "과거형",
+      "synonyms": [
+        "came across",
+        "ran into"
+      ],
+      "ipa": "/mɛt/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "synonyms": [
+        "person",
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~을 타고, ~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "horseback": {
+      "lemma": "horseback",
+      "pos": "noun",
+      "ko": "말 등 (on horseback: 말을 타고)",
+      "form": null,
+      "synonyms": [
+        "horse"
+      ],
+      "ipa": "/ˈhɔːrsˌbæk/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "그런데 그 사람은 (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로 (to부정사의 to)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~했다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가졌다, 누렸다",
+      "form": "과거분사",
+      "synonyms": [
+        "enjoyed",
+        "gotten"
+      ],
+      "ipa": "/hæd/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "약간의, 얼마간의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "sport": {
+      "lemma": "sport",
+      "pos": "noun",
+      "ko": "사냥 재미, 오락",
+      "form": null,
+      "synonyms": [
+        "fun",
+        "hunting"
+      ],
+      "ipa": "/spɔːrt/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "알다, 보다",
+      "form": "동사원형",
+      "synonyms": [
+        "notice",
+        "understand"
+      ],
+      "ipa": "/siː/"
+    },
+    "sir": {
+      "lemma": "sir",
+      "pos": "noun",
+      "ko": "나리, 선생님 (남자를 부르는 높임말)",
+      "form": null,
+      "synonyms": [
+        "mister",
+        "master"
+      ],
+      "ipa": "/sɜːr/"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "ko": "제안했다",
+      "form": "과거형",
+      "synonyms": [
+        "proposed",
+        "suggested"
+      ],
+      "ipa": "/ˈɔːfərd/"
+    },
+    "buy": {
+      "lemma": "buy",
+      "pos": "verb",
+      "ko": "사다",
+      "form": "동사원형",
+      "synonyms": [
+        "purchase",
+        "pay for"
+      ],
+      "ipa": "/baɪ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것; (가짜 주어)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "readily": {
+      "lemma": "readily",
+      "pos": "adverb",
+      "ko": "기꺼이, 선뜻",
+      "form": null,
+      "synonyms": [
+        "willingly",
+        "gladly"
+      ],
+      "ipa": "/ˈrɛdəli/"
+    },
+    "agreed": {
+      "lemma": "agree",
+      "pos": "verb",
+      "ko": "동의했다",
+      "form": "과거형",
+      "synonyms": [
+        "accepted",
+        "said yes"
+      ],
+      "ipa": "/əˈɡriːd/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "horseman": {
+      "lemma": "horseman",
+      "pos": "noun",
+      "ko": "말 탄 사람",
+      "form": null,
+      "synonyms": [
+        "rider",
+        "horse rider"
+      ],
+      "ipa": "/ˈhɔːrsmən/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "(no sooner ~ than: ~하자마자)",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "sooner": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "더 빨리 (no sooner ~ than: ~하자마자)",
+      "form": "비교급",
+      "synonyms": [
+        "earlier"
+      ],
+      "ipa": "/ˈsuːnər/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "손에 넣은",
+      "form": "과거분사",
+      "synonyms": [
+        "obtained",
+        "received"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": "복수형",
+      "synonyms": [
+        "grasp"
+      ],
+      "ipa": "/hændz/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다 (no sooner ~ than)",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "(박차를) 가했다",
+      "form": "과거형",
+      "synonyms": [
+        "put",
+        "applied"
+      ],
+      "ipa": "/sɛt/"
+    },
+    "spurs": {
+      "lemma": "spur",
+      "pos": "noun",
+      "ko": "박차 (말을 빨리 달리게 하려고 발꿈치에 다는 쇠)",
+      "form": "복수형",
+      "synonyms": [
+        "goad"
+      ],
+      "ipa": "/spɜːrz/"
+    },
+    "horse": {
+      "lemma": "horse",
+      "pos": "noun",
+      "ko": "말",
+      "form": null,
+      "synonyms": [
+        "steed",
+        "mount"
+      ],
+      "ipa": "/hɔːrs/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "떠나서, 멀리 (went off: 가 버렸다)",
+      "form": null,
+      "synonyms": [
+        "away"
+      ],
+      "ipa": "/ɔːf/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~으로, ~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "ko": "최대의, 가득 찬",
+      "form": null,
+      "synonyms": [
+        "top",
+        "maximum"
+      ],
+      "ipa": "/fʊl/"
+    },
+    "gallop": {
+      "lemma": "gallop",
+      "pos": "noun",
+      "ko": "(말의) 질주 (at full gallop: 전속력으로)",
+      "form": null,
+      "synonyms": [
+        "run",
+        "dash"
+      ],
+      "ipa": "/ˈɡæləp/"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달렸다",
+      "form": "과거형",
+      "synonyms": [
+        "raced",
+        "dashed"
+      ],
+      "ipa": "/ræn/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 동안, ~만큼",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "약간의, 작은",
+      "form": null,
+      "synonyms": [
+        "short",
+        "small"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "distance": {
+      "lemma": "distance",
+      "pos": "noun",
+      "ko": "거리",
+      "form": null,
+      "synonyms": [
+        "way",
+        "stretch"
+      ],
+      "ipa": "/ˈdɪstəns/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "synonyms": [
+        "shortly",
+        "quickly"
+      ],
+      "ipa": "/suːn/"
+    },
+    "dawned": {
+      "lemma": "dawn",
+      "pos": "verb",
+      "ko": "(생각이) 떠올랐다 (dawn upon: ~에게 깨달아지다)",
+      "form": "과거형",
+      "synonyms": [
+        "occurred",
+        "struck"
+      ],
+      "ipa": "/dɔːnd/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~에게, ~ 위에",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(수동태) ~된",
+      "form": "과거분사",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/bɪn/"
+    },
+    "tricked": {
+      "lemma": "trick",
+      "pos": "verb",
+      "ko": "속은",
+      "form": "과거분사",
+      "synonyms": [
+        "fooled",
+        "cheated"
+      ],
+      "ipa": "/trɪkt/"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주었다 (gave up: 포기했다)",
+      "form": "과거형",
+      "synonyms": [
+        "quit"
+      ],
+      "ipa": "/ɡeɪv/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "완전히 (give up: 포기하다)",
+      "form": null,
+      "synonyms": [
+        "entirely"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "trying": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "애쓰는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "attempting",
+        "striving"
+      ],
+      "ipa": "/ˈtraɪɪŋ/"
+    },
+    "overtake": {
+      "lemma": "overtake",
+      "pos": "verb",
+      "ko": "따라잡다",
+      "form": "동사원형",
+      "synonyms": [
+        "catch up with",
+        "pass"
+      ],
+      "ipa": "/ˈoʊvərˌteɪk/"
+    },
+    "save": {
+      "lemma": "save",
+      "pos": "verb",
+      "ko": "지키다, 구하다 (save face: 체면을 지키다)",
+      "form": "동사원형",
+      "synonyms": [
+        "keep",
+        "protect"
+      ],
+      "ipa": "/seɪv/"
+    },
+    "face": {
+      "lemma": "face",
+      "pos": "noun",
+      "ko": "체면; 얼굴",
+      "form": null,
+      "synonyms": [
+        "pride",
+        "dignity"
+      ],
+      "ipa": "/feɪs/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "외쳤다, 소리쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "shouted",
+        "cried"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "~만큼 (as ~ as)",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "loud": {
+      "lemma": "loud",
+      "pos": "adverb",
+      "ko": "큰 소리로",
+      "form": null,
+      "synonyms": [
+        "loudly",
+        "noisily"
+      ],
+      "ipa": "/laʊd/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "완전히 (all right: 좋아요; all along: 처음부터 줄곧)",
+      "form": null,
+      "synonyms": [
+        "completely"
+      ],
+      "ipa": "/ɔːl/"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adjective",
+      "ko": "괜찮은 (all right)",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "okay"
+      ],
+      "ipa": "/raɪt/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "가져가다",
+      "form": "동사원형",
+      "synonyms": [
+        "have",
+        "keep"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "meant": {
+      "lemma": "mean",
+      "pos": "verb",
+      "ko": "의도된 (be meant as: ~로 의도되다)",
+      "form": "과거분사",
+      "synonyms": [
+        "intended",
+        "planned"
+      ],
+      "ipa": "/mɛnt/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "adverb",
+      "ko": "줄곧 (all along: 처음부터 내내)",
+      "form": null,
+      "synonyms": [
+        "throughout"
+      ],
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "present": {
+      "lemma": "present",
+      "pos": "noun",
+      "ko": "선물",
+      "form": null,
+      "synonyms": [
+        "gift"
+      ],
+      "ipa": "/ˈprɛzənt/"
+    }
+  }
+}
