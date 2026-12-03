@@ -1,0 +1,1117 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-04-L1",
+  "date": "2026-12-04",
+  "level": 1,
+  "title": "The Blacksmith and His Dog",
+  "titleKo": "대장장이와 그의 개",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "laziness",
+    "work"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://gutenberg.org/files/11339/11339-h/11339-h.htm",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. gutenberg.org가 점검 중이라 archive.org에 보관된 같은 전자책(PG #11339, 항목 aesopsfablesanew11339gut의 11339.txt)에서 가져왔고, 줄바꿈만 공백으로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_four_librivox/fables_04_17_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_four_librivox/fables_04_17_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-4-fables-76-100",
+    "reader": "Leah Baskett",
+    "durationSec": 56,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 04, 17번 트랙(전체 92번 우화). 앞부분에 LibriVox 안내 멘트가 있음. 길이는 archive.org 파일 기준"
+  },
+  "wordCount": 108,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "한 대장장이에게 작은 개가 한 마리 있었는데, 그 개는 주인이 일할 때는 잠을 자곤 했지만, 밥 먹을 때가 되면 정말로 눈이 말똥말똥했다. 어느 날 주인은 이 일에 진절머리가 난 척하며, 평소처럼 개에게 뼈다귀를 던져 준 뒤 이렇게 말했다. \"도대체 너같이 게으른 똥개가 무슨 쓸모가 있단 말이냐? 내가 모루에 대고 쉬지 않고 망치질을 할 때는 너는 그저 몸을 웅크리고 잠이나 자지. 그런데 내가 음식을 한 입 먹으려고 멈추기가 무섭게 너는 깨어나서 먹을 것을 달라고 꼬리를 흔드는구나.\""
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "일하지 않으려는 자는 굶어도 마땅하다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Blacksmith had a little Dog, which used to sleep when his master was at work, but was very wide awake indeed when it was time for meals.",
+      "ko": "한 대장장이에게 작은 개가 한 마리 있었는데, 그 개는 주인이 일할 때는 잠을 자곤 했지만, 밥 먹을 때가 되면 정말로 눈이 말똥말똥했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "One day his master pretended to be disgusted at this, and when he had thrown him a bone as usual, he said, \"What on earth is the good of a lazy cur like you?",
+      "ko": "어느 날 주인은 이 일에 진절머리가 난 척하며, 평소처럼 개에게 뼈다귀를 던져 준 뒤 이렇게 말했다. \"도대체 너같이 게으른 똥개가 무슨 쓸모가 있단 말이냐?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "When I am hammering away at my anvil, you just curl up and go to sleep: but no sooner do I stop for a mouthful of food than you wake up and wag your tail to be fed.\"",
+      "ko": "내가 모루에 대고 쉬지 않고 망치질을 할 때는 너는 그저 몸을 웅크리고 잠이나 자지. 그런데 내가 음식을 한 입 먹으려고 멈추기가 무섭게 너는 깨어나서 먹을 것을 달라고 꼬리를 흔드는구나.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Those who will not work deserve to starve.",
+      "ko": "일하지 않으려는 자는 굶어도 마땅하다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "pretend",
+      "pos": "verb",
+      "meaningKo": "~인 척하다",
+      "ipa": "/prɪˈtɛnd/",
+      "synonyms": [
+        "act",
+        "fake",
+        "make believe"
+      ],
+      "matchText": "pretended",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She pretended to be asleep.",
+        "ko": "그녀는 자는 척했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "disgusted",
+      "pos": "adjective",
+      "meaningKo": "넌더리가 난, 역겨워하는",
+      "ipa": "/dɪsˈɡʌstɪd/",
+      "synonyms": [
+        "fed up",
+        "annoyed",
+        "sickened"
+      ],
+      "matchText": "disgusted",
+      "sentenceId": "s2",
+      "example": {
+        "en": "I was disgusted at the dirty room.",
+        "ko": "나는 더러운 방에 넌더리가 났다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "curl up",
+      "pos": "phrasal-verb",
+      "meaningKo": "몸을 웅크리다",
+      "ipa": "/kɜːrl ʌp/",
+      "synonyms": [
+        "huddle",
+        "snuggle"
+      ],
+      "matchText": "curl up",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The cat likes to curl up by the fire.",
+        "ko": "그 고양이는 난롯가에서 몸을 웅크리는 것을 좋아한다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "no sooner ... than",
+      "pos": "phrase",
+      "meaningKo": "~하자마자 …하다",
+      "ipa": "/noʊ ˈsuːnər ... ðæn/",
+      "synonyms": [
+        "as soon as",
+        "the moment"
+      ],
+      "matchText": "no sooner do I stop",
+      "sentenceId": "s3",
+      "example": {
+        "en": "No sooner had I sat down than the phone rang.",
+        "ko": "내가 앉자마자 전화가 울렸다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "deserve",
+      "pos": "verb",
+      "meaningKo": "~을 받을 만하다, ~해도 마땅하다",
+      "ipa": "/dɪˈzɜːrv/",
+      "synonyms": [
+        "earn",
+        "merit"
+      ],
+      "matchText": "deserve",
+      "sentenceId": "s4",
+      "example": {
+        "en": "You worked hard, so you deserve a rest.",
+        "ko": "너는 열심히 일했으니 쉴 자격이 있다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Blacksmith",
+          "role": "S",
+          "sub": false,
+          "ko": "한 대장장이는"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "가지고 있었다"
+        },
+        {
+          "text": "a little Dog,",
+          "role": "O",
+          "sub": false,
+          "ko": "작은 개 한 마리를,"
+        },
+        {
+          "text": "which",
+          "role": "S",
+          "sub": true,
+          "ko": "(그 개는)"
+        },
+        {
+          "text": "used to sleep",
+          "role": "V",
+          "sub": true,
+          "ko": "자곤 했다"
+        },
+        {
+          "text": "when his master was at work,",
+          "role": "M",
+          "sub": true,
+          "ko": "주인이 일할 때,"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "하지만"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "very wide awake indeed",
+          "role": "C",
+          "sub": true,
+          "ko": "정말 눈이 말똥말똥한"
+        },
+        {
+          "text": "when it was time for meals.",
+          "role": "M",
+          "sub": true,
+          "ko": "밥 먹을 때가 되면."
+        }
+      ],
+      "skeleton": "A Blacksmith(S) + had(V) + a little Dog(O)",
+      "explanation": "뼈대는 \"대장장이가 개를 가지고 있었다\"이다. 쉼표 뒤 which는 a little Dog을 받는 관계대명사로, 그 개가 어떤 개인지 덧붙여 설명한다. 관계절 안에서 동사 used to sleep과 was가 but으로 이어지고, 두 개의 when절이 각각 \"언제\"를 알려 준다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "When I am hammering away at my anvil,",
+          "role": "M",
+          "sub": true,
+          "ko": "내가 모루에 대고 계속 망치질할 때,"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": false,
+          "ko": "너는"
+        },
+        {
+          "text": "just curl up",
+          "role": "V",
+          "sub": false,
+          "ko": "그냥 몸을 웅크리고"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "go to sleep:",
+          "role": "V",
+          "sub": false,
+          "ko": "잠이 든다:"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "no sooner",
+          "role": "M",
+          "sub": false,
+          "ko": "~하자마자"
+        },
+        {
+          "text": "do",
+          "role": "V",
+          "sub": false,
+          "ko": "(조동사)"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "내가"
+        },
+        {
+          "text": "stop",
+          "role": "V",
+          "sub": false,
+          "ko": "멈추다"
+        },
+        {
+          "text": "for a mouthful of food",
+          "role": "M",
+          "sub": false,
+          "ko": "음식 한 입 먹으려고"
+        },
+        {
+          "text": "than",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하자"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "너는"
+        },
+        {
+          "text": "wake up",
+          "role": "V",
+          "sub": true,
+          "ko": "깨어나서"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "wag",
+          "role": "V",
+          "sub": true,
+          "ko": "흔든다"
+        },
+        {
+          "text": "your tail",
+          "role": "O",
+          "sub": true,
+          "ko": "너의 꼬리를"
+        },
+        {
+          "text": "to be fed.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "먹을 것을 받으려고.\""
+        }
+      ],
+      "skeleton": "you(S) + curl up and go(V) / but + no sooner do I stop(V) ... than you wake up and wag(V)",
+      "explanation": "콜론(:) 앞뒤로 두 부분이 대비된다. 앞부분은 \"일할 때는 잔다\", 뒷부분은 \"먹으려고 멈추자마자 깬다\"이다. no sooner가 문장 앞에 나와서 do I stop처럼 조동사와 주어의 순서가 바뀌었다(도치). to be fed는 \"먹이를 받기 위해\"라는 목적을 나타낸다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "used to + 동사원형: ~하곤 했다",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "used to sleep"
+      ],
+      "explanation": "used to 뒤에 동사원형을 쓰면 \"예전에 자주 ~하곤 했다\"는 과거의 습관을 나타낸다. 여기서는 개가 주인이 일할 때마다 늘 자곤 했다는 뜻이다.",
+      "example": {
+        "en": "I used to walk to school every day.",
+        "ko": "나는 매일 걸어서 학교에 가곤 했다."
+      },
+      "note": "be used to + -ing(~에 익숙하다)와 헷갈리지 않게 주의한다."
+    },
+    {
+      "id": "g2",
+      "title": "No sooner + 도치 ... than: ~하자마자",
+      "tags": [
+        "도치",
+        "접속사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "no sooner do I stop",
+        "than"
+      ],
+      "explanation": "no sooner A than B는 \"A하자마자 B하다\"라는 뜻이다. no sooner가 문장(절) 맨 앞에 오면 뒤의 주어와 동사 순서가 바뀌어 do I stop처럼 의문문 어순이 된다.",
+      "example": {
+        "en": "No sooner did the bell ring than the students ran out.",
+        "ko": "종이 울리자마자 학생들이 뛰어나갔다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "주격 관계대명사 who: ~하는 사람들",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "Those who will not work"
+      ],
+      "explanation": "those who ~는 \"~하는 사람들\"이라는 뜻이다. who가 앞의 those(사람들)를 꾸며 주며, who 뒤에 바로 동사(will not work)가 온다.",
+      "example": {
+        "en": "Those who read a lot know many words.",
+        "ko": "책을 많이 읽는 사람들은 많은 단어를 안다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "blacksmith": {
+      "lemma": "blacksmith",
+      "pos": "noun",
+      "ko": "대장장이",
+      "form": null,
+      "synonyms": [
+        "smith",
+        "metalworker"
+      ],
+      "ipa": "/ˈblækˌsmɪθ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "owned",
+        "kept"
+      ],
+      "ipa": "/hæd/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "dog": {
+      "lemma": "dog",
+      "pos": "noun",
+      "ko": "개",
+      "form": null,
+      "synonyms": [
+        "hound",
+        "pup"
+      ],
+      "ipa": "/dɔːɡ/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "그런데 그것은 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "(used to) ~하곤 했다",
+      "form": "과거형",
+      "synonyms": [
+        "was accustomed"
+      ],
+      "ipa": "/juːzd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하는 것, ~에 (to부정사 표시)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "sleep": {
+      "lemma": "sleep",
+      "pos": "verb",
+      "ko": "자다",
+      "form": null,
+      "synonyms": [
+        "doze",
+        "nap"
+      ],
+      "ipa": "/sliːp/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "noun",
+      "ko": "주인",
+      "form": null,
+      "synonyms": [
+        "owner",
+        "boss"
+      ],
+      "ipa": "/ˈmæstər/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~하는 중인",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "ko": "일",
+      "form": null,
+      "synonyms": [
+        "labor",
+        "job"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "wide": {
+      "lemma": "wide",
+      "pos": "adverb",
+      "ko": "(wide awake) 완전히",
+      "form": null,
+      "synonyms": [
+        "fully",
+        "completely"
+      ],
+      "ipa": "/waɪd/"
+    },
+    "awake": {
+      "lemma": "awake",
+      "pos": "adjective",
+      "ko": "깨어 있는",
+      "form": null,
+      "synonyms": [
+        "alert",
+        "up"
+      ],
+      "ipa": "/əˈweɪk/"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "ko": "정말로",
+      "form": null,
+      "synonyms": [
+        "truly",
+        "really"
+      ],
+      "ipa": "/ˌɪnˈdiːd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (때·상황을 나타내는 주어)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시간",
+      "form": null,
+      "synonyms": [
+        "moment",
+        "hour"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위한, ~하려고",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "meals": {
+      "lemma": "meal",
+      "pos": "noun",
+      "ko": "식사",
+      "form": "복수형",
+      "synonyms": [
+        "dinner",
+        "food"
+      ],
+      "ipa": "/miːlz/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느, 하나의",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "synonyms": [
+        "date"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "pretended": {
+      "lemma": "pretend",
+      "pos": "verb",
+      "ko": "~인 척했다",
+      "form": "과거형",
+      "synonyms": [
+        "faked",
+        "acted"
+      ],
+      "ipa": "/priˈtɛndɪd/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다",
+      "form": null,
+      "synonyms": [
+        "become"
+      ],
+      "ipa": "/biː/"
+    },
+    "disgusted": {
+      "lemma": "disgusted",
+      "pos": "adjective",
+      "ko": "넌더리가 난",
+      "form": null,
+      "synonyms": [
+        "fed up",
+        "annoyed"
+      ],
+      "ipa": "/dɪsˈɡʌstəd/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것, 이 일",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "thrown": {
+      "lemma": "throw",
+      "pos": "verb",
+      "ko": "던졌다",
+      "form": "과거분사",
+      "synonyms": [
+        "tossed",
+        "flung"
+      ],
+      "ipa": "/θroʊn/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그에게 (여기서는 개)",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "bone": {
+      "lemma": "bone",
+      "pos": "noun",
+      "ko": "뼈다귀",
+      "form": null,
+      "ipa": "/boʊn/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~처럼, ~대로",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "usual": {
+      "lemma": "usual",
+      "pos": "adjective",
+      "ko": "평소의",
+      "form": null,
+      "synonyms": [
+        "normal",
+        "regular"
+      ],
+      "ipa": "/ˈjuːʒəwəl/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "(on earth) 도대체",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "earth": {
+      "lemma": "earth",
+      "pos": "noun",
+      "ko": "(on earth) 도대체",
+      "form": null,
+      "synonyms": [
+        "world"
+      ],
+      "ipa": "/ɜːrθ/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "exists"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "noun",
+      "ko": "쓸모, 이익",
+      "form": null,
+      "synonyms": [
+        "use",
+        "benefit"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "lazy": {
+      "lemma": "lazy",
+      "pos": "adjective",
+      "ko": "게으른",
+      "form": null,
+      "synonyms": [
+        "idle",
+        "slothful"
+      ],
+      "ipa": "/ˈleɪzi/"
+    },
+    "cur": {
+      "lemma": "cur",
+      "pos": "noun",
+      "ko": "똥개, 들개(얕잡아 부르는 말)",
+      "form": null,
+      "synonyms": [
+        "mutt",
+        "mongrel"
+      ],
+      "ipa": "/kɜːr/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~같은",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너는",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다 (am + -ing: ~하고 있다)",
+      "form": "1인칭 단수 현재",
+      "ipa": "/æm/"
+    },
+    "hammering": {
+      "lemma": "hammer",
+      "pos": "verb",
+      "ko": "망치질하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "pounding",
+        "beating"
+      ],
+      "ipa": "/ˈhæmərɪŋ/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "(동사 + away) 계속, 쉬지 않고",
+      "form": null,
+      "synonyms": [
+        "continuously",
+        "on"
+      ],
+      "ipa": "/əˈweɪ/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "pronoun",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "anvil": {
+      "lemma": "anvil",
+      "pos": "noun",
+      "ko": "모루(쇠를 올려놓고 두드리는 받침)",
+      "form": null,
+      "ipa": "/ˈænvəl/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "그저, 그냥",
+      "form": null,
+      "synonyms": [
+        "simply",
+        "only"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "curl": {
+      "lemma": "curl",
+      "pos": "verb",
+      "ko": "(curl up) 몸을 웅크리다",
+      "form": null,
+      "synonyms": [
+        "coil",
+        "huddle"
+      ],
+      "ipa": "/kɜːrl/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(curl up / wake up) 동사와 함께 쓰여 뜻을 더함",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(go to sleep) 잠들다",
+      "form": null,
+      "synonyms": [
+        "fall",
+        "drift"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "adverb",
+      "ko": "(no sooner) 결코 ~않게",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "sooner": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "(no sooner ... than) ~하자마자",
+      "form": "비교급",
+      "synonyms": [
+        "earlier"
+      ],
+      "ipa": "/ˈsuːnər/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(도치 문장에서 쓰는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "stop": {
+      "lemma": "stop",
+      "pos": "verb",
+      "ko": "멈추다",
+      "form": null,
+      "synonyms": [
+        "pause",
+        "halt"
+      ],
+      "ipa": "/stɑːp/"
+    },
+    "mouthful": {
+      "lemma": "mouthful",
+      "pos": "noun",
+      "ko": "한 입",
+      "form": null,
+      "synonyms": [
+        "bite",
+        "taste"
+      ],
+      "ipa": "/ˈmaʊθˌfʊl/"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "ko": "음식",
+      "form": null,
+      "synonyms": [
+        "meal",
+        "grub"
+      ],
+      "ipa": "/fuːd/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "(no sooner ... than) ~하자",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "wake": {
+      "lemma": "wake",
+      "pos": "verb",
+      "ko": "(wake up) 깨어나다",
+      "form": null,
+      "synonyms": [
+        "awaken",
+        "rise"
+      ],
+      "ipa": "/weɪk/"
+    },
+    "wag": {
+      "lemma": "wag",
+      "pos": "verb",
+      "ko": "(꼬리를) 흔들다",
+      "form": null,
+      "synonyms": [
+        "wave",
+        "shake"
+      ],
+      "ipa": "/wæɡ/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "pronoun",
+      "ko": "너의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "tail": {
+      "lemma": "tail",
+      "pos": "noun",
+      "ko": "꼬리",
+      "form": null,
+      "ipa": "/teɪl/"
+    },
+    "fed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "ko": "먹이를 받다 (be fed)",
+      "form": "과거분사",
+      "synonyms": [
+        "nourished",
+        "given food"
+      ],
+      "ipa": "/fɛd/"
+    },
+    "those": {
+      "lemma": "those",
+      "pos": "pronoun",
+      "ko": "(those who) ~하는 사람들",
+      "form": null,
+      "ipa": "/ðoʊz/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~하려 하다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "deserve": {
+      "lemma": "deserve",
+      "pos": "verb",
+      "ko": "~해도 마땅하다",
+      "form": null,
+      "synonyms": [
+        "merit",
+        "earn"
+      ],
+      "ipa": "/dɪˈzɜːrv/"
+    },
+    "starve": {
+      "lemma": "starve",
+      "pos": "verb",
+      "ko": "굶주리다, 굶다",
+      "form": null,
+      "synonyms": [
+        "go hungry",
+        "famish"
+      ],
+      "ipa": "/stɑːrv/"
+    }
+  }
+}
