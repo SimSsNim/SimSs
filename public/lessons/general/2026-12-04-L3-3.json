@@ -1,0 +1,1680 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-04-L3-3",
+  "date": "2026-12-04",
+  "level": 3,
+  "title": "The Canterville Ghost",
+  "titleKo": "캔터빌의 유령",
+  "genre": "short-story",
+  "tags": [
+    "Oscar Wilde",
+    "short story",
+    "ghost story",
+    "humor"
+  ],
+  "source": {
+    "work": "The Canterville Ghost",
+    "author": "Oscar Wilde",
+    "translator": null,
+    "year": 1887,
+    "edition": "Project Gutenberg #14522",
+    "url": "https://www.gutenberg.org/ebooks/14522",
+    "license": "public-domain",
+    "excerptNote": "'The Canterville Ghost'('캔터빌의 유령', 1887년 발표, 1891년 단편집 Lord Arthur Savile's Crime and Other Stories 수록) 제1장 첫 두 단락 전체 (‘When Mr. Hiram B. Otis, the American Minister, bought Canterville Chase…’부터 ‘…that came from the corridor and the library.\"’까지, 195단어). 미국 공사 오티스 씨가 유령 나오는 영국 저택 캔터빌 체이스를 사려 하자, 캔터빌 경이 유령에 얽힌 집안 사정을 솔직히 털어놓는 도입부 (오티스 씨가 '가구와 유령까지 값을 매겨 사겠다'고 대답하는 셋째 단락부터는 뺌. 셋째 단락까지 넣으면 283단어로 레벨 범위를 넘음). 지문은 LibriVox 낭독 대본과 같은 1906년 Wallace Goldsmith 삽화판(PG #14522)에서 가져왔고, gutenberg.org가 점검 중(503)이라 같은 전자책의 GitHub 사본(GITenberg 저장소의 14522.txt)을 썼으며 줄바꿈만 공백 하나로 이음. honour 같은 영국식 철자, every one 같은 띄어 쓴 옛 표기, Rev.(목사) 같은 약어는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/thecantervilleghostversion_2_1501_librivox/thecantervilleghostversion2_01_wilde.mp3",
+    "mp3Low": "https://www.archive.org/download/thecantervilleghostversion_2_1501_librivox/thecantervilleghostversion2_01_wilde_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-canterville-ghost-version-2-by-oscar-wilde/",
+    "reader": "Phil Chenevert",
+    "durationSec": 665,
+    "startSec": 15,
+    "endSec": 95,
+    "note": "LibriVox The Canterville Ghost (version 2, 낭독 대본 PG #14522), 트랙 01 'Chapter 1'(전체 11:05, 낭독 Phil Chenevert). 지문은 제1장 첫 두 단락으로, LibriVox 안내 멘트·제목 뒤 약 0:15~1:35 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 195,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "미국 공사인 하이럼 B. 오티스 씨가 캔터빌 체이스를 샀을 때, 모두들 그에게 아주 어리석은 짓을 하는 거라고 말했다. 그곳에 유령이 나온다는 것은 조금도 의심할 여지가 없었기 때문이다. 실제로 명예를 더없이 꼼꼼하게 지키는 사람이었던 캔터빌 경 자신도, 거래 조건을 의논하게 되었을 때 오티스 씨에게 그 사실을 알리는 것이 자기 의무라고 느꼈다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4"
+      ],
+      "ko": "\"제 종조모님인 볼턴 공작 미망인께서 저녁 식사를 위해 옷을 차려입고 계실 때 해골 손 두 개가 어깨 위에 놓이는 바람에 너무 놀라 발작을 일으키시고 끝내 제대로 회복하지 못하신 뒤로, 저희는 그곳에서 살고 싶은 마음이 없었습니다.\" 캔터빌 경이 말했다. \"그리고 오티스 씨, 꼭 말씀드려야겠는데, 그 유령은 살아 있는 저희 가족 여러 명뿐 아니라 이 교구의 교구 목사님이자 케임브리지 킹스 칼리지의 펠로이신 오거스터스 댐피어 목사님께도 목격되었습니다. 공작 부인께 그 불행한 사고가 있은 뒤로 젊은 하인들은 아무도 저희 집에 머물려 하지 않았고, 캔터빌 부인은 복도와 서재에서 나는 이상한 소리 때문에 밤에 거의 잠을 이루지 못하는 일이 잦았지요.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "When Mr. Hiram B. Otis, the American Minister, bought Canterville Chase, every one told him he was doing a very foolish thing, as there was no doubt at all that the place was haunted.",
+      "ko": "미국 공사인 하이럼 B. 오티스 씨가 캔터빌 체이스를 샀을 때, 모두들 그에게 아주 어리석은 짓을 하는 거라고 말했다. 그곳에 유령이 나온다는 것은 조금도 의심할 여지가 없었기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Indeed, Lord Canterville himself, who was a man of the most punctilious honour, had felt it his duty to mention the fact to Mr. Otis when they came to discuss terms.",
+      "ko": "실제로 명예를 더없이 꼼꼼하게 지키는 사람이었던 캔터빌 경 자신도, 거래 조건을 의논하게 되었을 때 오티스 씨에게 그 사실을 알리는 것이 자기 의무라고 느꼈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"We have not cared to live in the place ourselves,\" said Lord Canterville, \"since my grandaunt, the Dowager Duchess of Bolton, was frightened into a fit, from which she never really recovered, by two skeleton hands being placed on her shoulders as she was dressing for dinner, and I feel bound to tell you, Mr. Otis, that the ghost has been seen by several living members of my family, as well as by the rector of the parish, the Rev. Augustus Dampier, who is a Fellow of King's College, Cambridge.",
+      "ko": "\"제 종조모님인 볼턴 공작 미망인께서 저녁 식사를 위해 옷을 차려입고 계실 때 해골 손 두 개가 어깨 위에 놓이는 바람에 너무 놀라 발작을 일으키시고 끝내 제대로 회복하지 못하신 뒤로, 저희는 그곳에서 살고 싶은 마음이 없었습니다.\" 캔터빌 경이 말했다. \"그리고 오티스 씨, 꼭 말씀드려야겠는데, 그 유령은 살아 있는 저희 가족 여러 명뿐 아니라 이 교구의 교구 목사님이자 케임브리지 킹스 칼리지의 펠로이신 오거스터스 댐피어 목사님께도 목격되었습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "After the unfortunate accident to the Duchess, none of our younger servants would stay with us, and Lady Canterville often got very little sleep at night, in consequence of the mysterious noises that came from the corridor and the library.\"",
+      "ko": "공작 부인께 그 불행한 사고가 있은 뒤로 젊은 하인들은 아무도 저희 집에 머물려 하지 않았고, 캔터빌 부인은 복도와 서재에서 나는 이상한 소리 때문에 밤에 거의 잠을 이루지 못하는 일이 잦았지요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "haunted",
+      "pos": "adjective",
+      "meaningKo": "유령이 나오는, 귀신이 출몰하는",
+      "ipa": "/ˈhɔntɪd/",
+      "synonyms": [
+        "ghost-ridden",
+        "spooky"
+      ],
+      "matchText": "haunted",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Nobody wanted to buy the old haunted house on the hill.",
+        "ko": "아무도 언덕 위의 유령 나오는 낡은 집을 사려 하지 않았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "punctilious",
+      "pos": "adjective",
+      "meaningKo": "(예의·규칙을) 꼼꼼히 지키는, 격식을 철저히 따지는",
+      "ipa": "/pʌŋkˈtɪliəs/",
+      "synonyms": [
+        "careful",
+        "meticulous",
+        "scrupulous"
+      ],
+      "matchText": "punctilious",
+      "sentenceId": "s2",
+      "example": {
+        "en": "My grandfather was punctilious about writing thank-you letters.",
+        "ko": "우리 할아버지는 감사 편지 쓰는 일을 꼼꼼하게 챙기셨다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "feel bound to",
+      "pos": "phrase",
+      "meaningKo": "~해야 한다고 느끼다, ~할 의무감을 느끼다",
+      "ipa": "/fil baʊnd tu/",
+      "synonyms": [
+        "feel obliged to",
+        "feel it one's duty to"
+      ],
+      "matchText": "feel bound to",
+      "sentenceId": "s3",
+      "example": {
+        "en": "I feel bound to tell you the truth.",
+        "ko": "너에게 사실을 말해야 할 것 같아."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "recover",
+      "pos": "verb",
+      "meaningKo": "(병·충격에서) 회복하다",
+      "ipa": "/rɪˈkʌvər/",
+      "synonyms": [
+        "get better",
+        "heal",
+        "get over"
+      ],
+      "matchText": "recovered",
+      "sentenceId": "s3",
+      "example": {
+        "en": "It took him a month to recover from the flu.",
+        "ko": "그가 독감에서 회복하는 데 한 달이 걸렸다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "in consequence of",
+      "pos": "phrase",
+      "meaningKo": "~의 결과로, ~ 때문에",
+      "ipa": "/ɪn ˈkɑnsəkwɛns ʌv/",
+      "synonyms": [
+        "because of",
+        "as a result of",
+        "owing to"
+      ],
+      "matchText": "in consequence of",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The game was canceled in consequence of the heavy rain.",
+        "ko": "폭우 때문에 경기가 취소되었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "Mr. Hiram B. Otis, the American Minister,",
+          "role": "S",
+          "sub": true,
+          "ko": "미국 공사인 하이럼 B. 오티스 씨가"
+        },
+        {
+          "text": "bought",
+          "role": "V",
+          "sub": true,
+          "ko": "샀다"
+        },
+        {
+          "text": "Canterville Chase,",
+          "role": "O",
+          "sub": true,
+          "ko": "캔터빌 체이스를"
+        },
+        {
+          "text": "every one",
+          "role": "S",
+          "sub": false,
+          "ko": "모두가"
+        },
+        {
+          "text": "told",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "him",
+          "role": "IO",
+          "sub": false,
+          "ko": "그에게"
+        },
+        {
+          "text": "he was doing a very foolish thing,",
+          "role": "O",
+          "sub": false,
+          "ko": "그가 아주 어리석은 짓을 하고 있다고"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "왜냐하면 ~이므로"
+        },
+        {
+          "text": "there",
+          "role": "M",
+          "sub": true,
+          "ko": "(유도부사)"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "있었다"
+        },
+        {
+          "text": "no doubt at all",
+          "role": "S",
+          "sub": true,
+          "ko": "조금의 의심도 (없음)"
+        },
+        {
+          "text": "that the place was haunted.",
+          "role": "M",
+          "sub": true,
+          "ko": "그곳에 유령이 나온다는 것에 대한"
+        }
+      ],
+      "skeleton": "every one told him (that) he was doing a very foolish thing",
+      "explanation": "뼈대는 every one told him + (that) 절, 즉 '모두가 그에게 ~라고 말했다'인 4형식 문장이다. told 뒤에 간접목적어 him, 직접목적어로 that이 생략된 명사절 he was doing a very foolish thing이 온다. 앞의 When ~ Chase는 때를 나타내는 부사절이고, the American Minister는 Mr. Hiram B. Otis와 같은 사람을 다시 설명하는 동격이다. 뒤의 as ~는 이유를 나타내는 부사절로, 그 안의 that the place was haunted는 doubt의 내용을 설명하는 동격절이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "Indeed,",
+          "role": "M",
+          "sub": false,
+          "ko": "실제로"
+        },
+        {
+          "text": "Lord Canterville himself,",
+          "role": "S",
+          "sub": false,
+          "ko": "캔터빌 경 자신도"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그는) ~인데"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "a man of the most punctilious honour,",
+          "role": "C",
+          "sub": true,
+          "ko": "명예를 더없이 꼼꼼하게 지키는 사람"
+        },
+        {
+          "text": "had felt",
+          "role": "V",
+          "sub": false,
+          "ko": "느꼈었다"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": false,
+          "ko": "(가목적어) 그것을"
+        },
+        {
+          "text": "his duty",
+          "role": "OC",
+          "sub": false,
+          "ko": "자기 의무라고"
+        },
+        {
+          "text": "to mention the fact to Mr. Otis",
+          "role": "M",
+          "sub": false,
+          "ko": "오티스 씨에게 그 사실을 알리는 것을"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "came to discuss",
+          "role": "V",
+          "sub": true,
+          "ko": "의논하게 되었다"
+        },
+        {
+          "text": "terms.",
+          "role": "O",
+          "sub": true,
+          "ko": "(거래) 조건을"
+        }
+      ],
+      "skeleton": "Lord Canterville had felt it his duty to mention the fact",
+      "explanation": "뼈대는 Lord Canterville had felt it his duty(캔터빌 경은 그것을 자기 의무로 느꼈다)인 5형식 문장이다. it은 가목적어이고, 진짜 목적어는 뒤의 to mention the fact to Mr. Otis(오티스 씨에게 그 사실을 알리는 것)이다. his duty는 목적격 보어. 콤마 사이의 who ~ honour는 캔터빌 경을 덧붙여 설명하는 계속적 용법의 관계대명사절이고, 끝의 when ~ terms는 때를 나타내는 부사절이다. himself는 '바로 그 사람 자신도'라는 강조 용법."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "After the unfortunate accident to the Duchess,",
+          "role": "M",
+          "sub": false,
+          "ko": "공작 부인께 그 불행한 사고가 있은 뒤로"
+        },
+        {
+          "text": "none of our younger servants",
+          "role": "S",
+          "sub": false,
+          "ko": "우리 젊은 하인들 중 아무도"
+        },
+        {
+          "text": "would stay",
+          "role": "V",
+          "sub": false,
+          "ko": "머무르려 하지 않았다"
+        },
+        {
+          "text": "with us,",
+          "role": "M",
+          "sub": false,
+          "ko": "우리 집에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "Lady Canterville",
+          "role": "S",
+          "sub": false,
+          "ko": "캔터빌 부인은"
+        },
+        {
+          "text": "often",
+          "role": "M",
+          "sub": false,
+          "ko": "자주"
+        },
+        {
+          "text": "got",
+          "role": "V",
+          "sub": false,
+          "ko": "얻었다(=잤다)"
+        },
+        {
+          "text": "very little sleep",
+          "role": "O",
+          "sub": false,
+          "ko": "아주 적은 잠을"
+        },
+        {
+          "text": "at night,",
+          "role": "M",
+          "sub": false,
+          "ko": "밤에"
+        },
+        {
+          "text": "in consequence of the mysterious noises",
+          "role": "M",
+          "sub": false,
+          "ko": "이상한 소리들 때문에"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그 소리들은)"
+        },
+        {
+          "text": "came",
+          "role": "V",
+          "sub": true,
+          "ko": "났다"
+        },
+        {
+          "text": "from the corridor and the library.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "복도와 서재에서"
+        }
+      ],
+      "skeleton": "none of our younger servants would stay, and Lady Canterville got very little sleep",
+      "explanation": "and로 두 개의 절이 대등하게 이어진 문장이다. 앞 절의 주어 none of our younger servants는 '젊은 하인들 중 아무도 ~않다'라는 부정 주어이므로 not 없이도 부정의 뜻이 된다. would stay의 would는 '(과거에) ~하려고 했다'는 고집·의지를 나타낸다. 뒤 절은 3형식(Lady Canterville got very little sleep)이며, little은 '거의 없는'이라는 부정의 뜻이다. in consequence of 이하는 이유를 나타내는 부사구이고, 그 안의 that came ~은 noises를 꾸미는 관계대명사절이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "가목적어 it: feel it one's duty to ~",
+      "tags": [
+        "to부정사",
+        "대명사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "had felt it his duty to mention"
+      ],
+      "explanation": "목적어가 to부정사처럼 길면, 그 자리에 it을 가목적어로 두고 진짜 목적어(to mention the fact …)는 뒤로 보낸다. '동사 + it + 목적격 보어 + to부정사' 형태로, 여기서는 '그 사실을 알리는 것을 자기 의무라고 느꼈다'로 해석한다. make it a rule to ~, find it hard to ~ 같은 표현도 같은 구조다. had felt는 과거완료로, 집을 사기 전 이미 그렇게 느꼈음을 보여 준다.",
+      "example": {
+        "en": "She makes it a rule to read before bed.",
+        "ko": "그녀는 자기 전에 책을 읽는 것을 규칙으로 삼고 있다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "수동태: be frightened / has been seen",
+      "tags": [
+        "수동태",
+        "시제"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "was frightened into a fit",
+        "has been seen by"
+      ],
+      "explanation": "'be + 과거분사'는 '~되다, ~당하다'라는 수동태다. was frightened는 '겁을 먹었다(놀랐다)'로, frighten A into B는 'A를 놀라게 해서 B 상태가 되게 하다'라는 뜻이라 수동태로 '놀라서 발작을 일으켰다'가 된다. has been seen은 현재완료 수동태(have been + 과거분사)로, '(지금까지) 목격되어 왔다'는 경험을 나타낸다. 행위자는 by 뒤에 온다(by several living members …).",
+      "example": {
+        "en": "The singer has been seen in this café many times.",
+        "ko": "그 가수는 이 카페에서 여러 번 목격되었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "전치사 + 관계대명사: from which",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "from which she never really recovered"
+      ],
+      "explanation": "from which는 '전치사 + 관계대명사'로, 앞의 a fit(발작)을 가리킨다. 원래 문장은 she never really recovered from a fit(그녀는 발작에서 끝내 회복하지 못했다)이고, recover from의 from이 which 앞으로 나온 것이다. 콤마 뒤에 있으므로 '그런데 그 발작에서 ~'처럼 앞에서부터 이어 해석한다.",
+      "example": {
+        "en": "This is the town from which my parents came.",
+        "ko": "이곳이 우리 부모님이 떠나온 마을이다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "mr": {
+      "lemma": "Mr.",
+      "pos": "noun",
+      "ko": "~씨 (남성 존칭)",
+      "form": "줄임말",
+      "ipa": "/ˈmɪstər/"
+    },
+    "hiram": {
+      "lemma": "Hiram",
+      "pos": "proper-noun",
+      "ko": "하이럼 (남자 이름)",
+      "form": null,
+      "ipa": "/ˈhaɪrəm/"
+    },
+    "b": {
+      "lemma": "B.",
+      "pos": "proper-noun",
+      "ko": "B. (중간 이름의 머리글자)",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "otis": {
+      "lemma": "Otis",
+      "pos": "proper-noun",
+      "ko": "오티스 (미국 공사의 성)",
+      "form": null,
+      "ipa": "/ˈoʊtɪs/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "american": {
+      "lemma": "American",
+      "pos": "adjective",
+      "ko": "미국의",
+      "form": null,
+      "ipa": "/əˈmɛrəkən/"
+    },
+    "minister": {
+      "lemma": "minister",
+      "pos": "noun",
+      "ko": "공사 (외교 사절); 장관",
+      "form": null,
+      "synonyms": [
+        "envoy",
+        "diplomat"
+      ],
+      "ipa": "/ˈmɪnəstər/"
+    },
+    "bought": {
+      "lemma": "buy",
+      "pos": "verb",
+      "ko": "사다",
+      "form": "과거형",
+      "synonyms": [
+        "purchase"
+      ],
+      "ipa": "/bɑːt/"
+    },
+    "canterville": {
+      "lemma": "Canterville",
+      "pos": "proper-noun",
+      "ko": "캔터빌 (가문·저택 이름)",
+      "form": null,
+      "ipa": "/ˈkæntərvɪl/"
+    },
+    "chase": {
+      "lemma": "chase",
+      "pos": "noun",
+      "ko": "(옛 사냥터였던) 저택 이름의 일부",
+      "form": null,
+      "synonyms": [
+        "estate"
+      ],
+      "ipa": "/tʃeɪs/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든 (every one: 모든 사람)",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "사람 (every one: 모두)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "say to",
+        "inform"
+      ],
+      "ipa": "/toʊld/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다; ~하고 있었다 (진행형)",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "doing": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "perform"
+      ],
+      "ipa": "/ˈduːɪŋ/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "foolish": {
+      "lemma": "foolish",
+      "pos": "adjective",
+      "ko": "어리석은",
+      "form": null,
+      "synonyms": [
+        "silly",
+        "stupid",
+        "unwise"
+      ],
+      "ipa": "/ˈfuːlɪʃ/"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "일, 짓",
+      "form": null,
+      "synonyms": [
+        "act",
+        "matter"
+      ],
+      "ipa": "/θɪŋ/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~이므로; ~하는 동안 (as she was dressing); as well as: ~뿐 아니라",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there was: ~이 있었다)",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "noun",
+      "ko": "의심",
+      "form": null,
+      "synonyms": [
+        "question",
+        "uncertainty"
+      ],
+      "ipa": "/daʊt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (at all: 조금도, at night: 밤에)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "(at all) 조금도, 전혀",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (접속사); ~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "ko": "장소, 곳",
+      "form": null,
+      "synonyms": [
+        "spot",
+        "house"
+      ],
+      "ipa": "/pleɪs/"
+    },
+    "haunted": {
+      "lemma": "haunted",
+      "pos": "adjective",
+      "ko": "유령이 나오는",
+      "form": null,
+      "synonyms": [
+        "ghost-ridden",
+        "spooky"
+      ],
+      "ipa": "/ˈhɔːntɪd/"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "ko": "실제로, 정말로",
+      "form": null,
+      "synonyms": [
+        "in fact",
+        "really"
+      ],
+      "ipa": "/ˌɪnˈdiːd/"
+    },
+    "lord": {
+      "lemma": "Lord",
+      "pos": "noun",
+      "ko": "경 (귀족 칭호); my Lord: 각하",
+      "form": null,
+      "synonyms": [
+        "nobleman"
+      ],
+      "ipa": "/lɔːrd/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신 (강조)",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~인 사람",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "synonyms": [
+        "gentleman",
+        "person"
+      ],
+      "ipa": "/mæn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "most": {
+      "lemma": "most",
+      "pos": "adverb",
+      "ko": "가장, 더없이",
+      "form": null,
+      "synonyms": [
+        "extremely"
+      ],
+      "ipa": "/moʊst/"
+    },
+    "punctilious": {
+      "lemma": "punctilious",
+      "pos": "adjective",
+      "ko": "꼼꼼히 격식을 지키는",
+      "form": null,
+      "synonyms": [
+        "meticulous",
+        "scrupulous",
+        "careful"
+      ],
+      "ipa": "/pəŋkˈtɪliəs/"
+    },
+    "honour": {
+      "lemma": "honour",
+      "pos": "noun",
+      "ko": "명예, 도의심 (영국식 철자; 미국식 honor)",
+      "form": null,
+      "synonyms": [
+        "integrity",
+        "dignity"
+      ],
+      "ipa": "/ˈɑːnər/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료 had + p.p.)",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "felt": {
+      "lemma": "feel",
+      "pos": "verb",
+      "ko": "느끼다",
+      "form": "과거분사",
+      "synonyms": [
+        "sense",
+        "consider"
+      ],
+      "ipa": "/fɛlt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "(가목적어) 그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "duty": {
+      "lemma": "duty",
+      "pos": "noun",
+      "ko": "의무",
+      "form": null,
+      "synonyms": [
+        "obligation",
+        "responsibility"
+      ],
+      "ipa": "/ˈduːti/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게; (to부정사) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "mention": {
+      "lemma": "mention",
+      "pos": "verb",
+      "ko": "말하다, 언급하다",
+      "form": null,
+      "synonyms": [
+        "bring up",
+        "refer to"
+      ],
+      "ipa": "/ˈmɛnʃən/"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "ko": "사실",
+      "form": null,
+      "synonyms": [
+        "truth",
+        "reality"
+      ],
+      "ipa": "/fækt/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다; (came to + 동사) ~하게 되다",
+      "form": "과거형",
+      "synonyms": [
+        "got"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "discuss": {
+      "lemma": "discuss",
+      "pos": "verb",
+      "ko": "의논하다",
+      "form": null,
+      "synonyms": [
+        "talk over",
+        "negotiate"
+      ],
+      "ipa": "/dɪˈskʌs/"
+    },
+    "terms": {
+      "lemma": "term",
+      "pos": "noun",
+      "ko": "(계약·거래의) 조건",
+      "form": "복수형",
+      "synonyms": [
+        "conditions",
+        "price"
+      ],
+      "ipa": "/tɜːrmz/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료 have + p.p.)",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "cared": {
+      "lemma": "care",
+      "pos": "verb",
+      "ko": "(care to) ~하고 싶어 하다",
+      "form": "과거분사",
+      "synonyms": [
+        "wished",
+        "liked"
+      ],
+      "ipa": "/kɛrd/"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": null,
+      "synonyms": [
+        "dwell",
+        "reside"
+      ],
+      "ipa": "/laɪv/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "ourselves": {
+      "lemma": "ourselves",
+      "pos": "pronoun",
+      "ko": "우리 자신 (강조)",
+      "form": null,
+      "ipa": "/aʊərˈsɛlvz/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "since": {
+      "lemma": "since",
+      "pos": "conjunction",
+      "ko": "~한 이래로, ~한 뒤로",
+      "form": null,
+      "ipa": "/sɪns/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "grandaunt": {
+      "lemma": "grandaunt",
+      "pos": "noun",
+      "ko": "종조모 (할아버지·할머니의 자매)",
+      "form": null,
+      "synonyms": [
+        "great-aunt"
+      ],
+      "ipa": "/ˈɡrændˌænt/"
+    },
+    "dowager": {
+      "lemma": "dowager",
+      "pos": "noun",
+      "ko": "(남편을 여읜) 귀족 미망인",
+      "form": null,
+      "synonyms": [
+        "widow"
+      ],
+      "ipa": "/ˈdaʊədʒər/"
+    },
+    "duchess": {
+      "lemma": "duchess",
+      "pos": "noun",
+      "ko": "공작 부인",
+      "form": null,
+      "synonyms": [
+        "noblewoman"
+      ],
+      "ipa": "/ˈdʌtʃəs/"
+    },
+    "bolton": {
+      "lemma": "Bolton",
+      "pos": "proper-noun",
+      "ko": "볼턴 (영국 지명·작위 이름)",
+      "form": null,
+      "ipa": "/ˈboʊltən/"
+    },
+    "frightened": {
+      "lemma": "frighten",
+      "pos": "verb",
+      "ko": "겁먹게 하다, 놀라게 하다",
+      "form": "과거분사",
+      "synonyms": [
+        "scare",
+        "terrify"
+      ],
+      "ipa": "/ˈfraɪtənd/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "(~한 상태)로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "fit": {
+      "lemma": "fit",
+      "pos": "noun",
+      "ko": "발작, 경련",
+      "form": null,
+      "synonyms": [
+        "seizure",
+        "attack"
+      ],
+      "ipa": "/fɪt/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "really": {
+      "lemma": "really",
+      "pos": "adverb",
+      "ko": "정말로, 제대로",
+      "form": null,
+      "synonyms": [
+        "truly",
+        "fully"
+      ],
+      "ipa": "/ˈrɪli/"
+    },
+    "recovered": {
+      "lemma": "recover",
+      "pos": "verb",
+      "ko": "회복하다",
+      "form": "과거형",
+      "synonyms": [
+        "get better",
+        "heal"
+      ],
+      "ipa": "/rəˈkʌvərd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해, ~ 때문에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두 개의",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "skeleton": {
+      "lemma": "skeleton",
+      "pos": "noun",
+      "ko": "해골, 뼈대",
+      "form": null,
+      "synonyms": [
+        "bones"
+      ],
+      "ipa": "/ˈskɛlətən/"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": "복수형",
+      "ipa": "/hændz/"
+    },
+    "being": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(being + p.p.: ~되는 것, 동명사 수동형)",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    "placed": {
+      "lemma": "place",
+      "pos": "verb",
+      "ko": "놓다",
+      "form": "과거분사",
+      "synonyms": [
+        "put",
+        "laid"
+      ],
+      "ipa": "/pleɪst/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "shoulders": {
+      "lemma": "shoulder",
+      "pos": "noun",
+      "ko": "어깨",
+      "form": "복수형",
+      "ipa": "/ˈʃoʊldərz/"
+    },
+    "dressing": {
+      "lemma": "dress",
+      "pos": "verb",
+      "ko": "옷을 차려입다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "getting dressed"
+      ],
+      "ipa": "/ˈdrɛsɪŋ/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "dinner": {
+      "lemma": "dinner",
+      "pos": "noun",
+      "ko": "저녁 식사",
+      "form": null,
+      "synonyms": [
+        "supper",
+        "evening meal"
+      ],
+      "ipa": "/ˈdɪnər/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "feel": {
+      "lemma": "feel",
+      "pos": "verb",
+      "ko": "느끼다 (feel bound to: ~해야 한다고 느끼다)",
+      "form": null,
+      "synonyms": [
+        "sense"
+      ],
+      "ipa": "/fiːl/"
+    },
+    "bound": {
+      "lemma": "bound",
+      "pos": "adjective",
+      "ko": "(~할) 의무가 있는",
+      "form": null,
+      "synonyms": [
+        "obliged",
+        "compelled"
+      ],
+      "ipa": "/baʊnd/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다, 알리다",
+      "form": null,
+      "synonyms": [
+        "inform",
+        "let know"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신에게",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "ghost": {
+      "lemma": "ghost",
+      "pos": "noun",
+      "ko": "유령",
+      "form": null,
+      "synonyms": [
+        "spirit",
+        "phantom"
+      ],
+      "ipa": "/ɡoʊst/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료 has + p.p.)",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(has been seen: 목격되어 왔다)",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다, 목격하다",
+      "form": "과거분사",
+      "synonyms": [
+        "witnessed",
+        "spotted"
+      ],
+      "ipa": "/siːn/"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "ko": "몇몇의, 여러",
+      "form": null,
+      "ipa": "/ˈsɛvrəl/"
+    },
+    "living": {
+      "lemma": "living",
+      "pos": "adjective",
+      "ko": "살아 있는",
+      "form": null,
+      "synonyms": [
+        "alive"
+      ],
+      "ipa": "/ˈlɪvɪŋ/"
+    },
+    "members": {
+      "lemma": "member",
+      "pos": "noun",
+      "ko": "구성원, 일원",
+      "form": "복수형",
+      "ipa": "/ˈmɛmbərz/"
+    },
+    "family": {
+      "lemma": "family",
+      "pos": "noun",
+      "ko": "가족, 가문",
+      "form": null,
+      "synonyms": [
+        "household",
+        "relatives"
+      ],
+      "ipa": "/ˈfæməli/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "(as well as) ~뿐 아니라",
+      "form": null,
+      "ipa": "/wɛl/"
+    },
+    "rector": {
+      "lemma": "rector",
+      "pos": "noun",
+      "ko": "교구 목사",
+      "form": null,
+      "synonyms": [
+        "clergyman",
+        "parson"
+      ],
+      "ipa": "/ˈrɛktər/"
+    },
+    "parish": {
+      "lemma": "parish",
+      "pos": "noun",
+      "ko": "교구 (교회가 맡은 지역)",
+      "form": null,
+      "synonyms": [
+        "district",
+        "community"
+      ],
+      "ipa": "/ˈpærɪʃ/"
+    },
+    "rev": {
+      "lemma": "Rev.",
+      "pos": "noun",
+      "ko": "~ 목사 (Reverend의 줄임말)",
+      "form": "줄임말",
+      "ipa": "/rɛv/"
+    },
+    "augustus": {
+      "lemma": "Augustus",
+      "pos": "proper-noun",
+      "ko": "오거스터스 (남자 이름)",
+      "form": null,
+      "ipa": "/ɑˈɡʌstəs/"
+    },
+    "dampier": {
+      "lemma": "Dampier",
+      "pos": "proper-noun",
+      "ko": "댐피어 (목사의 성)",
+      "form": null,
+      "ipa": "/ˈdæmpiər/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "fellow": {
+      "lemma": "Fellow",
+      "pos": "noun",
+      "ko": "(대학의) 특별 연구원, 펠로",
+      "form": null,
+      "synonyms": [
+        "scholar",
+        "don"
+      ],
+      "ipa": "/ˈfɛloʊ/"
+    },
+    "king's": {
+      "lemma": "King's",
+      "pos": "proper-noun",
+      "ko": "킹스 (King's College: 케임브리지 대학의 칼리지)",
+      "form": "소유격",
+      "ipa": "/kɪŋz/"
+    },
+    "college": {
+      "lemma": "college",
+      "pos": "noun",
+      "ko": "(대학 안의) 칼리지",
+      "form": null,
+      "synonyms": [
+        "school"
+      ],
+      "ipa": "/ˈkɑːlɪdʒ/"
+    },
+    "cambridge": {
+      "lemma": "Cambridge",
+      "pos": "proper-noun",
+      "ko": "케임브리지 (영국의 대학 도시)",
+      "form": null,
+      "ipa": "/ˈkeɪmbrɪdʒ/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~ 후에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "unfortunate": {
+      "lemma": "unfortunate",
+      "pos": "adjective",
+      "ko": "불행한, 운 나쁜",
+      "form": null,
+      "synonyms": [
+        "unlucky",
+        "sad"
+      ],
+      "ipa": "/ənˈfɔːrtʃənət/"
+    },
+    "accident": {
+      "lemma": "accident",
+      "pos": "noun",
+      "ko": "사고",
+      "form": null,
+      "synonyms": [
+        "mishap",
+        "incident"
+      ],
+      "ipa": "/ˈæksədənt/"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "ko": "아무도 ~않다",
+      "form": null,
+      "ipa": "/nʌn/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "younger": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "젊은",
+      "form": "비교급",
+      "synonyms": [
+        "junior"
+      ],
+      "ipa": "/ˈjʌŋɡər/"
+    },
+    "servants": {
+      "lemma": "servant",
+      "pos": "noun",
+      "ko": "하인",
+      "form": "복수형",
+      "synonyms": [
+        "maids",
+        "staff"
+      ],
+      "ipa": "/ˈsɜːrvənts/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~하려고 했다 (과거의 의지)",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "ko": "머무르다",
+      "form": null,
+      "synonyms": [
+        "remain"
+      ],
+      "ipa": "/steɪ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "us": {
+      "lemma": "us",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    },
+    "lady": {
+      "lemma": "Lady",
+      "pos": "noun",
+      "ko": "~ 부인 (귀족 부인 칭호)",
+      "form": null,
+      "synonyms": [
+        "noblewoman"
+      ],
+      "ipa": "/ˈleɪdi/"
+    },
+    "often": {
+      "lemma": "often",
+      "pos": "adverb",
+      "ko": "자주",
+      "form": null,
+      "synonyms": [
+        "frequently"
+      ],
+      "ipa": "/ˈɔːfən/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻다, 취하다",
+      "form": "과거형",
+      "synonyms": [
+        "had",
+        "obtained"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "거의 없는, 적은",
+      "form": null,
+      "synonyms": [
+        "scant"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "sleep": {
+      "lemma": "sleep",
+      "pos": "noun",
+      "ko": "잠",
+      "form": null,
+      "synonyms": [
+        "rest",
+        "slumber"
+      ],
+      "ipa": "/sliːp/"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "ko": "밤",
+      "form": null,
+      "synonyms": [
+        "nighttime"
+      ],
+      "ipa": "/naɪt/"
+    },
+    "consequence": {
+      "lemma": "consequence",
+      "pos": "noun",
+      "ko": "결과 (in consequence of: ~ 때문에)",
+      "form": null,
+      "synonyms": [
+        "result",
+        "effect"
+      ],
+      "ipa": "/ˈkɑːnsəkwəns/"
+    },
+    "mysterious": {
+      "lemma": "mysterious",
+      "pos": "adjective",
+      "ko": "이상한, 알 수 없는",
+      "form": null,
+      "synonyms": [
+        "strange",
+        "eerie"
+      ],
+      "ipa": "/mɪˈstɪriəs/"
+    },
+    "noises": {
+      "lemma": "noise",
+      "pos": "noun",
+      "ko": "소리, 소음",
+      "form": "복수형",
+      "synonyms": [
+        "sounds"
+      ],
+      "ipa": "/ˈnɔɪzɪz/"
+    },
+    "corridor": {
+      "lemma": "corridor",
+      "pos": "noun",
+      "ko": "복도",
+      "form": null,
+      "synonyms": [
+        "hallway",
+        "passage"
+      ],
+      "ipa": "/ˈkɔːrədər/"
+    },
+    "library": {
+      "lemma": "library",
+      "pos": "noun",
+      "ko": "서재",
+      "form": null,
+      "synonyms": [
+        "study"
+      ],
+      "ipa": "/ˈlaɪbrɛˌriː/"
+    }
+  }
+}
