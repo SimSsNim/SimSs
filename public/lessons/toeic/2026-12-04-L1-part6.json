@@ -1,0 +1,1286 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part6",
+  "id": "2026-12-04-L1-part6",
+  "date": "2026-12-04",
+  "level": 1,
+  "title": "Training on the New Order System",
+  "titleKo": "새 주문 시스템 교육 안내",
+  "genre": "announcement",
+  "tags": [
+    "TOEIC Part 6",
+    "안내문",
+    "사내 교육"
+  ],
+  "source": {
+    "work": "TOEIC-style practice passage",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 121,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "영업팀 직원 여러분, 알려 드립니다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "다음 달부터 Pelham 사무용품은 고객 주문을 관리하기 위해 새로운 컴퓨터 프로그램을 사용합니다. 모두가 이 시스템을 익힐 수 있도록 교육 세션을 두 번 열 예정입니다. 첫 번째는 1월 12일 화요일, 두 번째는 1월 14일 목요일입니다. 두 세션 모두 오전 10시에 B 회의실에서 시작합니다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "이번 주 금요일까지 세션 하나에 등록해 주세요. 안내 데스크에 있는 신청서에 이름을 적으면 됩니다. 세션마다 자리는 15명으로 제한됩니다. 한 세션이 다 차면 다른 날짜를 선택해 주세요."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s10",
+        "s11"
+      ],
+      "ko": "새 프로그램이 모두의 시간을 많이 아껴 줄 것이라고 믿습니다. 협조해 주셔서 감사합니다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Attention, all sales staff.",
+      "ko": "영업팀 직원 여러분, 알려 드립니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "Starting next month, Pelham Office Supplies will use a new computer program to manage customer orders.",
+      "ko": "다음 달부터 Pelham 사무용품은 고객 주문을 관리하기 위해 새로운 컴퓨터 프로그램을 사용합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "To help everyone learn the system, we will hold two training sessions.",
+      "ko": "모두가 이 시스템을 익힐 수 있도록 교육 세션을 두 번 열 예정입니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "The first one is on Tuesday, January 12, and the second one is on Thursday, January 14.",
+      "ko": "첫 번째는 1월 12일 화요일, 두 번째는 1월 14일 목요일입니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "Both sessions start at ten in the morning in Conference Room B.",
+      "ko": "두 세션 모두 오전 10시에 B 회의실에서 시작합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "Please register for a session by this Friday.",
+      "ko": "이번 주 금요일까지 세션 하나에 등록해 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "You can do this by writing your name on the sign-up sheet at the front desk.",
+      "ko": "안내 데스크에 있는 신청서에 이름을 적으면 됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "Space in each session is limited to fifteen people.",
+      "ko": "세션마다 자리는 15명으로 제한됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "If one session is full, please choose the other date.",
+      "ko": "한 세션이 다 차면 다른 날짜를 선택해 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "We believe the new program will save everyone a lot of time.",
+      "ko": "새 프로그램이 모두의 시간을 많이 아껴 줄 것이라고 믿습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p4",
+      "en": "Thank you for your cooperation.",
+      "ko": "협조해 주셔서 감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "manage",
+      "pos": "verb",
+      "meaningKo": "관리하다, 처리하다",
+      "ipa": "/ˈmænɪdʒ/",
+      "synonyms": [
+        "handle",
+        "control"
+      ],
+      "matchText": "manage",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She manages the online orders for the store.",
+        "ko": "그녀는 그 가게의 온라인 주문을 관리한다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "register for",
+      "pos": "verb",
+      "meaningKo": "~에 등록하다, 신청하다",
+      "ipa": "/ˈrɛdʒɪstər fɔr/",
+      "synonyms": [
+        "sign up for",
+        "enroll in"
+      ],
+      "matchText": "register for",
+      "sentenceId": "s6",
+      "example": {
+        "en": "You can register for the class online.",
+        "ko": "그 수업은 온라인으로 등록할 수 있다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "sign-up sheet",
+      "pos": "noun",
+      "meaningKo": "신청서, 참가자 명단",
+      "ipa": "/ˈsaɪnʌp ʃit/",
+      "synonyms": [
+        "registration form",
+        "list"
+      ],
+      "matchText": "sign-up sheet",
+      "sentenceId": "s7",
+      "example": {
+        "en": "Please put your name on the sign-up sheet.",
+        "ko": "신청서에 이름을 적어 주세요."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "be limited to",
+      "pos": "verb",
+      "meaningKo": "~으로 제한되다",
+      "ipa": "/bi ˈlɪmɪtɪd tu/",
+      "synonyms": [
+        "be restricted to",
+        "be capped at"
+      ],
+      "matchText": "is limited to",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Each order is limited to five items.",
+        "ko": "주문 한 건은 물품 5개로 제한된다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "cooperation",
+      "pos": "noun",
+      "meaningKo": "협조, 협력",
+      "ipa": "/koʊˌɑpəˈreɪʃən/",
+      "synonyms": [
+        "help",
+        "support"
+      ],
+      "matchText": "cooperation",
+      "sentenceId": "s11",
+      "example": {
+        "en": "We appreciate your cooperation during the repairs.",
+        "ko": "수리 기간 동안 협조해 주셔서 감사합니다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "To help everyone learn the system,",
+          "role": "M",
+          "ko": "모두가 시스템을 익히도록 돕기 위해"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "ko": "우리는"
+        },
+        {
+          "text": "will hold",
+          "role": "V",
+          "ko": "열 것이다"
+        },
+        {
+          "text": "two training sessions.",
+          "role": "O",
+          "ko": "교육 세션 두 번을"
+        }
+      ],
+      "skeleton": "We will hold two sessions.",
+      "explanation": "문장 앞의 To help ~는 '~하기 위해'라는 목적의 to부정사. help + 사람 + 동사원형(learn) 형태도 함께 기억하자."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "You",
+          "role": "S",
+          "ko": "당신은"
+        },
+        {
+          "text": "can do",
+          "role": "V",
+          "ko": "할 수 있다"
+        },
+        {
+          "text": "this",
+          "role": "O",
+          "ko": "이것을"
+        },
+        {
+          "text": "by writing your name",
+          "role": "M",
+          "ko": "이름을 적음으로써"
+        },
+        {
+          "text": "on the sign-up sheet",
+          "role": "M",
+          "ko": "신청서에"
+        },
+        {
+          "text": "at the front desk.",
+          "role": "M",
+          "ko": "안내 데스크에 있는"
+        }
+      ],
+      "skeleton": "You can do this.",
+      "explanation": "this는 앞 문장의 '세션에 등록하는 것'을 가리킨다. by + -ing는 '~함으로써'라는 방법을 나타낸다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "미래 시제 will + 동사원형",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "will hold"
+      ],
+      "explanation": "앞 문장의 Starting next month(다음 달부터)처럼 앞으로 일어날 일은 will + 동사원형으로 쓴다.",
+      "example": {
+        "en": "We will open a new store next spring.",
+        "ko": "우리는 내년 봄에 새 가게를 열 것이다."
+      },
+      "note": "Part 6는 앞 문장의 시간 표현(next month)을 보고 시제를 고르는 문제가 많다."
+    },
+    {
+      "id": "g2",
+      "title": "by + -ing: ~함으로써",
+      "tags": [
+        "전치사",
+        "동명사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "by writing"
+      ],
+      "explanation": "전치사 by 뒤에 동명사가 오면 '~함으로써(방법)'라는 뜻이 된다.",
+      "example": {
+        "en": "You can save money by shopping online.",
+        "ko": "온라인으로 쇼핑하면 돈을 아낄 수 있다."
+      },
+      "note": "방법을 묻는 빈칸 + 뒤에 -ing가 있으면 by를 먼저 떠올린다."
+    },
+    {
+      "id": "g3",
+      "title": "be limited to: ~으로 제한되다",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "is limited to"
+      ],
+      "explanation": "limit(제한하다)의 수동태 be limited에 전치사 to가 붙어 '~으로 제한되다'라는 뜻이 된다.",
+      "example": {
+        "en": "The sale is limited to the first 100 customers.",
+        "ko": "할인은 선착순 100명의 고객으로 제한된다."
+      },
+      "note": "be limited to + 숫자/대상은 공지문에 자주 나오는 표현."
+    }
+  ],
+  "glossary": {
+    "attention": {
+      "lemma": "attention",
+      "pos": "noun",
+      "ko": "(안내 방송에서) 알려 드립니다, 주목",
+      "form": null,
+      "synonyms": [
+        "notice",
+        "heed"
+      ],
+      "ipa": "/əˈtɛnʃən/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "sales": {
+      "lemma": "sales",
+      "pos": "noun",
+      "ko": "영업, 판매",
+      "form": null,
+      "synonyms": [
+        "selling",
+        "retail"
+      ],
+      "ipa": "/seɪlz/"
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "noun",
+      "ko": "직원들",
+      "form": null,
+      "synonyms": [
+        "employees",
+        "workers"
+      ],
+      "ipa": "/stæf/"
+    },
+    "starting": {
+      "lemma": "start",
+      "pos": "verb",
+      "ko": "(starting ~) ~부터",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "beginning",
+        "from"
+      ],
+      "ipa": "/ˈstɑːrtɪŋ/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following",
+        "coming"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "month": {
+      "lemma": "month",
+      "pos": "noun",
+      "ko": "달, 월",
+      "form": null,
+      "ipa": "/mʌnθ/"
+    },
+    "pelham": {
+      "lemma": "Pelham",
+      "pos": "proper-noun",
+      "ko": "펠럼 (회사 이름)",
+      "form": null,
+      "ipa": "/ˈpɛləm/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실 (office supplies 사무용품)",
+      "form": null,
+      "synonyms": [
+        "workplace"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "supplies": {
+      "lemma": "supply",
+      "pos": "noun",
+      "ko": "용품, 물품",
+      "form": "복수형",
+      "synonyms": [
+        "goods",
+        "materials"
+      ],
+      "ipa": "/səˈplaɪz/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "사용하다",
+      "form": null,
+      "synonyms": [
+        "employ",
+        "operate"
+      ],
+      "ipa": "/juːs/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "brand-new",
+        "latest"
+      ],
+      "ipa": "/nuː/"
+    },
+    "computer": {
+      "lemma": "computer",
+      "pos": "noun",
+      "ko": "컴퓨터",
+      "form": null,
+      "synonyms": [
+        "PC"
+      ],
+      "ipa": "/kəmˈpjuːtər/"
+    },
+    "program": {
+      "lemma": "program",
+      "pos": "noun",
+      "ko": "프로그램",
+      "form": null,
+      "synonyms": [
+        "software",
+        "application"
+      ],
+      "ipa": "/ˈproʊˌɡræm/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기 위해 (to부정사); ~으로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "manage": {
+      "lemma": "manage",
+      "pos": "verb",
+      "ko": "관리하다, 처리하다",
+      "form": null,
+      "synonyms": [
+        "handle",
+        "control"
+      ],
+      "ipa": "/ˈmænədʒ/"
+    },
+    "customer": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "고객",
+      "form": null,
+      "synonyms": [
+        "client",
+        "buyer"
+      ],
+      "ipa": "/ˈkʌstəmər/"
+    },
+    "orders": {
+      "lemma": "order",
+      "pos": "noun",
+      "ko": "주문",
+      "form": "복수형",
+      "synonyms": [
+        "purchase",
+        "request"
+      ],
+      "ipa": "/ˈɔːrdərz/"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "ko": "돕다",
+      "form": null,
+      "synonyms": [
+        "assist",
+        "support"
+      ],
+      "ipa": "/hɛlp/"
+    },
+    "everyone": {
+      "lemma": "everyone",
+      "pos": "pronoun",
+      "ko": "모든 사람",
+      "form": null,
+      "ipa": "/ˈɛvriˌwʌn/"
+    },
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "ko": "배우다, 익히다",
+      "form": null,
+      "synonyms": [
+        "master",
+        "pick up"
+      ],
+      "ipa": "/lɜːrn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "ko": "시스템, 체계",
+      "form": null,
+      "synonyms": [
+        "program",
+        "setup"
+      ],
+      "ipa": "/ˈsɪstəm/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리, 저희",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "ko": "(행사를) 열다, 개최하다",
+      "form": null,
+      "synonyms": [
+        "host",
+        "run"
+      ],
+      "ipa": "/hoʊld/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 2",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "training": {
+      "lemma": "training",
+      "pos": "noun",
+      "ko": "교육, 훈련",
+      "form": null,
+      "synonyms": [
+        "instruction",
+        "coaching"
+      ],
+      "ipa": "/ˈtreɪnɪŋ/"
+    },
+    "sessions": {
+      "lemma": "session",
+      "pos": "noun",
+      "ko": "(교육) 시간, 세션",
+      "form": "복수형",
+      "synonyms": [
+        "class",
+        "meeting"
+      ],
+      "ipa": "/ˈsɛʃənz/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adjective",
+      "ko": "첫 번째의",
+      "form": null,
+      "synonyms": [
+        "initial"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(앞에 나온) 것, 하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "(요일·날짜) ~에; (종이) ~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "tuesday": {
+      "lemma": "Tuesday",
+      "pos": "proper-noun",
+      "ko": "화요일",
+      "form": null,
+      "ipa": "/ˈtuːzdi/"
+    },
+    "january": {
+      "lemma": "January",
+      "pos": "proper-noun",
+      "ko": "1월",
+      "form": null,
+      "ipa": "/ˈdʒænjuˌɛri/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "second": {
+      "lemma": "second",
+      "pos": "adjective",
+      "ko": "두 번째의",
+      "form": null,
+      "synonyms": [
+        "next"
+      ],
+      "ipa": "/ˈsɛkənd/"
+    },
+    "thursday": {
+      "lemma": "Thursday",
+      "pos": "proper-noun",
+      "ko": "목요일",
+      "form": null,
+      "ipa": "/ˈθɜːrzˌdeɪ/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "determiner",
+      "ko": "둘 다의",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "start": {
+      "lemma": "start",
+      "pos": "verb",
+      "ko": "시작하다",
+      "form": null,
+      "synonyms": [
+        "begin",
+        "open"
+      ],
+      "ipa": "/stɑːrt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(시각) ~에; (장소) ~에 있는",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "ten": {
+      "lemma": "ten",
+      "pos": "number",
+      "ko": "10, 열 시",
+      "form": null,
+      "ipa": "/tɛn/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침, 오전",
+      "form": null,
+      "synonyms": [
+        "forenoon"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "conference": {
+      "lemma": "conference",
+      "pos": "noun",
+      "ko": "회의 (conference room 회의실)",
+      "form": null,
+      "synonyms": [
+        "meeting"
+      ],
+      "ipa": "/ˈkɑːnfərəns/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방, 실",
+      "form": null,
+      "synonyms": [
+        "hall",
+        "space"
+      ],
+      "ipa": "/ruːm/"
+    },
+    "b": {
+      "lemma": "B",
+      "pos": "proper-noun",
+      "ko": "B (회의실 이름)",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "~해 주세요 (공손한 요청)",
+      "form": null,
+      "ipa": "/pliːz/"
+    },
+    "register": {
+      "lemma": "register",
+      "pos": "verb",
+      "ko": "등록하다, 신청하다",
+      "form": null,
+      "synonyms": [
+        "sign up",
+        "enroll"
+      ],
+      "ipa": "/ˈrɛdʒɪstər/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~에 (대해), ~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "session": {
+      "lemma": "session",
+      "pos": "noun",
+      "ko": "(교육) 시간, 세션",
+      "form": null,
+      "synonyms": [
+        "class",
+        "meeting"
+      ],
+      "ipa": "/ˈsɛʃən/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~까지 (마감); ~함으로써 (방법)",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이, 이번; (대명사) 이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "friday": {
+      "lemma": "Friday",
+      "pos": "proper-noun",
+      "ko": "금요일",
+      "form": null,
+      "ipa": "/ˈfraɪdi/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "synonyms": [
+        "carry out",
+        "perform"
+      ],
+      "ipa": "/duː/"
+    },
+    "writing": {
+      "lemma": "write",
+      "pos": "verb",
+      "ko": "적다, 쓰다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "put down",
+        "enter"
+      ],
+      "ipa": "/ˈraɪtɪŋ/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "ko": "이름",
+      "form": null,
+      "ipa": "/neɪm/"
+    },
+    "sign-up": {
+      "lemma": "sign-up",
+      "pos": "adjective",
+      "ko": "신청용의, 등록하는 (sign-up sheet 신청서)",
+      "form": null,
+      "synonyms": [
+        "registration"
+      ],
+      "ipa": "/saɪn-ʌp/"
+    },
+    "sheet": {
+      "lemma": "sheet",
+      "pos": "noun",
+      "ko": "(종이) 한 장, 용지",
+      "form": null,
+      "synonyms": [
+        "form",
+        "page"
+      ],
+      "ipa": "/ʃiːt/"
+    },
+    "front": {
+      "lemma": "front",
+      "pos": "adjective",
+      "ko": "앞쪽의 (front desk 안내 데스크)",
+      "form": null,
+      "synonyms": [
+        "main"
+      ],
+      "ipa": "/frʌnt/"
+    },
+    "desk": {
+      "lemma": "desk",
+      "pos": "noun",
+      "ko": "책상, 데스크",
+      "form": null,
+      "synonyms": [
+        "counter"
+      ],
+      "ipa": "/dɛsk/"
+    },
+    "space": {
+      "lemma": "space",
+      "pos": "noun",
+      "ko": "자리, 공간",
+      "form": null,
+      "synonyms": [
+        "room",
+        "seats"
+      ],
+      "ipa": "/speɪs/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각의",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "limited": {
+      "lemma": "limit",
+      "pos": "verb",
+      "ko": "제한하다 (be limited to ~으로 제한되다)",
+      "form": "과거분사",
+      "synonyms": [
+        "restrict",
+        "cap"
+      ],
+      "ipa": "/ˈlɪmətəd/"
+    },
+    "fifteen": {
+      "lemma": "fifteen",
+      "pos": "number",
+      "ko": "15",
+      "form": null,
+      "ipa": "/fɪfˈtiːn/"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": null,
+      "synonyms": [
+        "persons"
+      ],
+      "ipa": "/ˈpiːpəl/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "ko": "(자리가) 다 찬",
+      "form": null,
+      "synonyms": [
+        "booked",
+        "filled"
+      ],
+      "ipa": "/fʊl/"
+    },
+    "choose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "ko": "선택하다",
+      "form": null,
+      "synonyms": [
+        "pick",
+        "select"
+      ],
+      "ipa": "/tʃuːz/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른 (하나의)",
+      "form": null,
+      "synonyms": [
+        "remaining"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "date": {
+      "lemma": "date",
+      "pos": "noun",
+      "ko": "날짜",
+      "form": null,
+      "synonyms": [
+        "day"
+      ],
+      "ipa": "/deɪt/"
+    },
+    "believe": {
+      "lemma": "believe",
+      "pos": "verb",
+      "ko": "믿다, 생각하다",
+      "form": null,
+      "synonyms": [
+        "think",
+        "trust"
+      ],
+      "ipa": "/bɪˈliːv/"
+    },
+    "save": {
+      "lemma": "save",
+      "pos": "verb",
+      "ko": "(시간·돈을) 아껴 주다",
+      "form": null,
+      "synonyms": [
+        "spare",
+        "cut"
+      ],
+      "ipa": "/seɪv/"
+    },
+    "lot": {
+      "lemma": "lot",
+      "pos": "noun",
+      "ko": "(a lot of) 많음",
+      "form": null,
+      "synonyms": [
+        "plenty",
+        "a great deal"
+      ],
+      "ipa": "/lɑːt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간",
+      "form": null,
+      "ipa": "/taɪm/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "감사하다",
+      "form": null,
+      "synonyms": [
+        "appreciate"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "cooperation": {
+      "lemma": "cooperation",
+      "pos": "noun",
+      "ko": "협조, 협력",
+      "form": null,
+      "synonyms": [
+        "help",
+        "support"
+      ],
+      "ipa": "/koʊˌɑːpəˈreɪʃən/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s3",
+        "answerText": "will hold"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "held"
+        },
+        {
+          "key": "B",
+          "text": "will hold"
+        },
+        {
+          "key": "C",
+          "text": "have held"
+        },
+        {
+          "key": "D",
+          "text": "to hold"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "앞 문장에서 다음 달부터 새 프로그램을 쓴다고 했고, 교육은 1월에 있을 일이므로 미래 시제 will hold가 정답.",
+      "choiceNotesKo": {
+        "A": "held는 과거라 앞으로 있을 교육과 맞지 않는다.",
+        "D": "to hold만으로는 문장의 동사가 될 수 없다."
+      },
+      "skill": "미래 시제(문맥 단서)"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s6",
+        "answerText": "register"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "attend"
+        },
+        {
+          "key": "B",
+          "text": "join"
+        },
+        {
+          "key": "C",
+          "text": "register"
+        },
+        {
+          "key": "D",
+          "text": "participate"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "빈칸 뒤 for와 함께 쓰여 '~에 등록하다'가 되는 동사는 register. register for a session(세션에 등록하다).",
+      "choiceNotesKo": {
+        "D": "participate는 in과 함께 쓴다(participate in).",
+        "A": "attend는 전치사 없이 attend a session으로 쓴다."
+      },
+      "skill": "동사 + 전치사 짝(register for)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s7",
+        "answerText": "by"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "by"
+        },
+        {
+          "key": "B",
+          "text": "with"
+        },
+        {
+          "key": "C",
+          "text": "at"
+        },
+        {
+          "key": "D",
+          "text": "from"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "'이름을 적음으로써' 등록할 수 있다는 방법을 말하므로 by + -ing가 정답.",
+      "choiceNotesKo": {
+        "B": "with는 도구(with a pen)를 나타내며 동명사와 쓰지 않는다."
+      },
+      "skill": "방법의 전치사 by + -ing"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part6-sentence",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s8",
+        "answerText": "Space in each session is limited to fifteen people."
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "The new program was designed by a company in Chicago."
+        },
+        {
+          "key": "B",
+          "text": "Last year's sales conference was a great success."
+        },
+        {
+          "key": "C",
+          "text": "Many customers have ordered our new office chairs."
+        },
+        {
+          "key": "D",
+          "text": "Space in each session is limited to fifteen people."
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "바로 뒤 문장이 '한 세션이 다 차면(full) 다른 날짜를 고르라'고 하므로, 그 앞에는 자리가 제한되어 있다는 내용이 와야 자연스럽다.",
+      "choiceNotesKo": {
+        "A": "프로그램 개발사 이야기는 등록 방법을 설명하는 흐름과 맞지 않는다.",
+        "C": "고객 주문 이야기는 교육 안내와 관계없다."
+      },
+      "skill": "문장 넣기(뒤 문장 full 단서)"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s11",
+        "answerText": "cooperation"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "cooperate"
+        },
+        {
+          "key": "B",
+          "text": "cooperation"
+        },
+        {
+          "key": "C",
+          "text": "cooperative"
+        },
+        {
+          "key": "D",
+          "text": "cooperatively"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "소유격 your 뒤는 명사 자리. Thank you for your cooperation(협조해 주셔서 감사합니다).",
+      "choiceNotesKo": {
+        "C": "cooperative는 형용사라 뒤에 명사가 따로 필요하다."
+      },
+      "skill": "명사 자리(소유격 뒤)"
+    }
+  ]
+}
