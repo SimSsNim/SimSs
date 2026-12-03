@@ -1,0 +1,1649 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-04-L3-2",
+  "date": "2026-12-04",
+  "level": 3,
+  "title": "The Dream of Little Tuk",
+  "titleKo": "꼬마 투크의 꿈",
+  "genre": "fairy-tale",
+  "tags": [
+    "Andersen",
+    "fairy tale",
+    "family"
+  ],
+  "source": {
+    "work": "The Dream of Little Tuk (in Andersen's Fairy Tales)",
+    "author": "Hans Christian Andersen",
+    "translator": null,
+    "year": 1847,
+    "edition": "Project Gutenberg #1597",
+    "url": "https://www.gutenberg.org/ebooks/1597",
+    "license": "public-domain",
+    "excerptNote": "'The Dream of Little Tuk'('꼬마 투크의 꿈') 첫 두 단락 전체와 셋째 단락의 첫 문장 (‘Ah! yes, that was little Tuk…’부터 ‘…as she looked out of the window.’까지, 217단어). 어린 여동생을 돌보며 내일까지 셸란 섬의 도시들을 외워야 하는 가난한 소년 투크와, 어두워지는데 양초 살 돈도 없는 집안 형편을 그린 도입부 (어머니가 빨래꾼 할머니를 도와주라고 하는 셋째 단락의 나머지 대사부터는 뺌. 셋째 단락 전체를 넣으면 251단어로 레벨 범위(200~250)를 넘음). PG #1597 영어 번역 (Gutenberg에 번역자 표기 없음). gutenberg.org가 점검 중(503)일 수 있어 같은 전자책의 GitHub 사본(GITenberg 저장소의 1597.txt)에서 가져왔고, 줄바꿈만 공백 하나로 이음. learnt 같은 영국식 철자, speak plain·does but know·the while 같은 옛 표현, 곧은 큰따옴표는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/andersens_fairytales_librivox/fairytales_16_andersen.mp3",
+    "mp3Low": "https://www.archive.org/download/andersens_fairytales_librivox/fairytales_16_andersen_64kb.mp3",
+    "pageUrl": "https://librivox.org/andersens-fairy-tales-by-hc-andersen/",
+    "reader": "Denny Sayers",
+    "durationSec": 765,
+    "startSec": 15,
+    "endSec": 100,
+    "note": "LibriVox 'Andersen's Fairy Tales'(PG #1597 낭독) 16번 트랙 'The Dream of Little Tuk'(전체 12:45, 낭독 Denny Sayers). 지문은 이야기 첫머리로, 안내 멘트·제목 뒤 약 0:15~1:40 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 217,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "아! 그래, 그게 꼬마 투크였다. 사실 그의 이름은 투크가 아니었지만, 아직 말을 또렷하게 하지 못하던 시절에 자기 자신을 그렇게 불렀다. 그는 '찰스'라고 말하려던 것이었는데, 그 사실만 알고 있으면 아무 문제가 없다. 이제 그는 자기보다 훨씬 어린 여동생 아우구스타를 돌봐야 했고, 게다가 동시에 공부도 해야 했다. 하지만 이 두 가지는 도무지 함께 할 수가 없었다. 가엾은 꼬마는 여동생을 무릎에 앉힌 채 거기 앉아, 자기가 아는 노래를 전부 불러 주었다. 그러면서 틈틈이 앞에 펼쳐 놓은 지리책을 힐끗힐끗 들여다보았다. 다음 날 아침까지 그는 셸란 섬의 모든 도시를 외우고, 그 도시들에 대해 알 수 있는 것은 모두 알아 두어야 했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s6",
+        "s7"
+      ],
+      "ko": "그때 외출했던 어머니가 집에 돌아와 어린 아우구스타를 품에 안았다. 투크는 재빨리 창가로 달려가 눈이 빠질 만큼 열심히 책을 읽었다. 날은 점점 어두워지는데, 어머니에게는 양초를 살 돈이 없었기 때문이다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "\"길 건너편 늙은 빨래꾼 할머니가 지나가는구나.\" 어머니가 창밖을 내다보며 말했다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Ah!",
+      "ko": "아!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "yes, that was little Tuk: in reality his name was not Tuk, but that was what he called himself before he could speak plain: he meant it for Charles, and it is all well enough if one does but know it.",
+      "ko": "그래, 그게 꼬마 투크였다. 사실 그의 이름은 투크가 아니었지만, 아직 말을 또렷하게 하지 못하던 시절에 자기 자신을 그렇게 불렀다. 그는 '찰스'라고 말하려던 것이었는데, 그 사실만 알고 있으면 아무 문제가 없다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "He had now to take care of his little sister Augusta, who was much younger than himself, and he was, besides, to learn his lesson at the same time; but these two things would not do together at all.",
+      "ko": "이제 그는 자기보다 훨씬 어린 여동생 아우구스타를 돌봐야 했고, 게다가 동시에 공부도 해야 했다. 하지만 이 두 가지는 도무지 함께 할 수가 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "There sat the poor little fellow, with his sister on his lap, and he sang to her all the songs he knew; and he glanced the while from time to time into the geography-book that lay open before him.",
+      "ko": "가엾은 꼬마는 여동생을 무릎에 앉힌 채 거기 앉아, 자기가 아는 노래를 전부 불러 주었다. 그러면서 틈틈이 앞에 펼쳐 놓은 지리책을 힐끗힐끗 들여다보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "By the next morning he was to have learnt all the towns in Zealand by heart, and to know about them all that is possible to be known.",
+      "ko": "다음 날 아침까지 그는 셸란 섬의 모든 도시를 외우고, 그 도시들에 대해 알 수 있는 것은 모두 알아 두어야 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "His mother now came home, for she had been out, and took little Augusta on her arm.",
+      "ko": "그때 외출했던 어머니가 집에 돌아와 어린 아우구스타를 품에 안았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "Tuk ran quickly to the window, and read so eagerly that he pretty nearly read his eyes out; for it got darker and darker, but his mother had no money to buy a candle.",
+      "ko": "투크는 재빨리 창가로 달려가 눈이 빠질 만큼 열심히 책을 읽었다. 날은 점점 어두워지는데, 어머니에게는 양초를 살 돈이 없었기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "\"There goes the old washerwoman over the way,\" said his mother, as she looked out of the window.",
+      "ko": "\"길 건너편 늙은 빨래꾼 할머니가 지나가는구나.\" 어머니가 창밖을 내다보며 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "take care of",
+      "pos": "phrase",
+      "meaningKo": "~을 돌보다",
+      "ipa": "/teɪk ˈkɛr əv/",
+      "synonyms": [
+        "look after",
+        "care for",
+        "mind"
+      ],
+      "matchText": "take care of",
+      "sentenceId": "s3",
+      "example": {
+        "en": "She takes care of her grandmother every weekend.",
+        "ko": "그녀는 주말마다 할머니를 돌본다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "glance",
+      "pos": "verb",
+      "meaningKo": "힐끗 보다",
+      "ipa": "/ɡlæns/",
+      "synonyms": [
+        "peek",
+        "glimpse",
+        "look quickly"
+      ],
+      "matchText": "glanced",
+      "sentenceId": "s4",
+      "example": {
+        "en": "He glanced at his watch and stood up.",
+        "ko": "그는 시계를 힐끗 보고 일어섰다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "by heart",
+      "pos": "idiom",
+      "meaningKo": "외워서, 암기하여",
+      "ipa": "/baɪ ˈhɑrt/",
+      "synonyms": [
+        "from memory",
+        "by rote"
+      ],
+      "matchText": "by heart",
+      "sentenceId": "s5",
+      "example": {
+        "en": "I learned the poem by heart.",
+        "ko": "나는 그 시를 외웠다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "eagerly",
+      "pos": "adverb",
+      "meaningKo": "열심히, 간절히",
+      "ipa": "/ˈiɡərli/",
+      "synonyms": [
+        "keenly",
+        "earnestly",
+        "enthusiastically"
+      ],
+      "matchText": "eagerly",
+      "sentenceId": "s7",
+      "example": {
+        "en": "The children waited eagerly for the show to begin.",
+        "ko": "아이들은 공연이 시작되기를 간절히 기다렸다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "washerwoman",
+      "pos": "noun",
+      "meaningKo": "빨래꾼, 세탁부 (남의 빨래를 해 주고 돈을 받는 여자)",
+      "ipa": "/ˈwɑʃərˌwʊmən/",
+      "synonyms": [
+        "laundress",
+        "washwoman"
+      ],
+      "matchText": "washerwoman",
+      "sentenceId": "s8",
+      "example": {
+        "en": "The washerwoman hung the sheets out to dry.",
+        "ko": "빨래꾼은 침대 시트를 널어 말렸다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "There",
+          "role": "M",
+          "sub": false,
+          "ko": "거기에"
+        },
+        {
+          "text": "sat",
+          "role": "V",
+          "sub": false,
+          "ko": "앉아 있었다"
+        },
+        {
+          "text": "the poor little fellow,",
+          "role": "S",
+          "sub": false,
+          "ko": "가엾은 꼬마가"
+        },
+        {
+          "text": "with his sister on his lap,",
+          "role": "M",
+          "sub": false,
+          "ko": "여동생을 무릎에 앉힌 채"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "sang",
+          "role": "V",
+          "sub": false,
+          "ko": "불러 주었다"
+        },
+        {
+          "text": "to her",
+          "role": "M",
+          "sub": false,
+          "ko": "그녀에게"
+        },
+        {
+          "text": "all the songs",
+          "role": "O",
+          "sub": false,
+          "ko": "모든 노래를"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "knew;",
+          "role": "V",
+          "sub": true,
+          "ko": "알고 있는"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "glanced",
+          "role": "V",
+          "sub": false,
+          "ko": "힐끗 보았다"
+        },
+        {
+          "text": "the while",
+          "role": "M",
+          "sub": false,
+          "ko": "그동안"
+        },
+        {
+          "text": "from time to time",
+          "role": "M",
+          "sub": false,
+          "ko": "이따금"
+        },
+        {
+          "text": "into the geography-book",
+          "role": "M",
+          "sub": false,
+          "ko": "지리책 속을"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그 책은)"
+        },
+        {
+          "text": "lay",
+          "role": "V",
+          "sub": true,
+          "ko": "놓여 있었다"
+        },
+        {
+          "text": "open",
+          "role": "C",
+          "sub": true,
+          "ko": "펼쳐진 채"
+        },
+        {
+          "text": "before him.",
+          "role": "M",
+          "sub": true,
+          "ko": "그의 앞에"
+        }
+      ],
+      "skeleton": "the poor little fellow sat / he sang all the songs / he glanced into the geography-book",
+      "explanation": "첫 절은 There + 동사(sat) + 주어(the poor little fellow) 순서로 주어와 동사가 뒤바뀐 도치 문장이다. with his sister on his lap은 'with + 명사 + 전치사구'로 '~한 채로'라는 상황을 덧붙인다. he knew는 앞에 목적격 관계대명사 that이 생략되어 all the songs를 꾸미고, that lay open before him은 the geography-book을 꾸미는 관계절이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "Tuk",
+          "role": "S",
+          "sub": false,
+          "ko": "투크는"
+        },
+        {
+          "text": "ran",
+          "role": "V",
+          "sub": false,
+          "ko": "달려갔다"
+        },
+        {
+          "text": "quickly",
+          "role": "M",
+          "sub": false,
+          "ko": "재빨리"
+        },
+        {
+          "text": "to the window,",
+          "role": "M",
+          "sub": false,
+          "ko": "창가로"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "read",
+          "role": "V",
+          "sub": false,
+          "ko": "읽었다"
+        },
+        {
+          "text": "so eagerly",
+          "role": "M",
+          "sub": false,
+          "ko": "너무 열심히"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그래서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "pretty nearly",
+          "role": "M",
+          "sub": true,
+          "ko": "거의"
+        },
+        {
+          "text": "read",
+          "role": "V",
+          "sub": true,
+          "ko": "읽어 빼냈다"
+        },
+        {
+          "text": "his eyes",
+          "role": "O",
+          "sub": true,
+          "ko": "자기 눈을"
+        },
+        {
+          "text": "out;",
+          "role": "M",
+          "sub": true,
+          "ko": "밖으로"
+        },
+        {
+          "text": "for",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "날이"
+        },
+        {
+          "text": "got",
+          "role": "V",
+          "sub": false,
+          "ko": "되었다"
+        },
+        {
+          "text": "darker and darker,",
+          "role": "C",
+          "sub": false,
+          "ko": "점점 더 어둡게"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데"
+        },
+        {
+          "text": "his mother",
+          "role": "S",
+          "sub": false,
+          "ko": "그의 어머니는"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "가지고 있지 않았다"
+        },
+        {
+          "text": "no money",
+          "role": "O",
+          "sub": false,
+          "ko": "돈을"
+        },
+        {
+          "text": "to buy a candle.",
+          "role": "M",
+          "sub": false,
+          "ko": "양초를 살"
+        }
+      ],
+      "skeleton": "Tuk ran and read so eagerly that ~",
+      "explanation": "주어 Tuk에 동사 ran과 read가 and로 이어진다. so eagerly that ~ 은 '너무 열심히 읽어서 ~할 정도였다'는 결과를 나타낸다. read his eyes out은 '눈이 빠지도록 읽다'라는 과장 표현이다. 세미콜론 뒤 for는 '왜냐하면'이라는 이유의 접속사이고, to buy a candle은 no money를 꾸미는 to부정사이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "\"There",
+          "role": "M",
+          "sub": false,
+          "ko": "저기"
+        },
+        {
+          "text": "goes",
+          "role": "V",
+          "sub": false,
+          "ko": "지나간다"
+        },
+        {
+          "text": "the old washerwoman",
+          "role": "S",
+          "sub": false,
+          "ko": "늙은 빨래꾼 할머니가"
+        },
+        {
+          "text": "over the way,\"",
+          "role": "M",
+          "sub": false,
+          "ko": "길 건너편에"
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "his mother,",
+          "role": "S",
+          "sub": false,
+          "ko": "그의 어머니가"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하면서"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀가"
+        },
+        {
+          "text": "looked out",
+          "role": "V",
+          "sub": true,
+          "ko": "내다보다"
+        },
+        {
+          "text": "of the window.",
+          "role": "M",
+          "sub": true,
+          "ko": "창문 밖으로"
+        }
+      ],
+      "skeleton": "There goes the old washerwoman (도치) / said his mother (도치)",
+      "explanation": "인용문 안은 There + goes + 주어로 도치되어 '저기 ~가 가는구나'라는 뜻이다. 인용문 뒤 said his mother도 동사가 주어 앞에 온 도치이다(주어가 명사일 때 흔함). as she looked out of the window는 '~하면서'라는 때를 나타내는 부사절이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "be to 용법 (예정·의무)",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "was to have learnt",
+        "to know"
+      ],
+      "explanation": "be + to부정사는 '~하기로 되어 있다, ~해야 한다'는 예정·의무를 나타낸다. was to have learnt는 완료형으로 '(다음 날 아침까지) 다 외워 두었어야 했다'는 뜻이다. and to know도 앞의 was에 이어진다. learnt는 learn의 과거분사 영국식 형태이다.",
+      "example": {
+        "en": "The meeting is to start at nine.",
+        "ko": "회의는 9시에 시작하기로 되어 있다."
+      },
+      "note": "s3의 he was, besides, to learn his lesson도 같은 be to 용법이다."
+    },
+    {
+      "id": "g2",
+      "title": "So + 형용사/부사 + that (너무 ~해서 …하다)",
+      "tags": [
+        "접속사",
+        "부사절"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "so eagerly that"
+      ],
+      "explanation": "so 뒤에 형용사나 부사를 쓰고 that절을 이어서 '너무 ~해서 …하다'라는 원인과 결과를 나타낸다. 여기서는 너무 열심히 읽어서 눈이 빠질 지경이었다는 뜻이다.",
+      "example": {
+        "en": "She was so tired that she fell asleep at once.",
+        "ko": "그녀는 너무 피곤해서 곧바로 잠들었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "There/Here로 시작하는 도치",
+      "tags": [
+        "도치"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "There sat the poor little fellow"
+      ],
+      "explanation": "장소를 나타내는 there, here가 문장 앞에 오면 '동사 + 주어' 순서로 도치되는 일이 많다. There sat the poor little fellow는 The poor little fellow sat there를 생생하게 그린 표현이다. 단, 주어가 대명사이면 도치하지 않는다(There he sat).",
+      "example": {
+        "en": "Here comes the bus!",
+        "ko": "버스가 온다!"
+      },
+      "note": "s8의 There goes the old washerwoman도 같은 구조이다."
+    }
+  ],
+  "glossary": {
+    "ah": {
+      "lemma": "ah",
+      "pos": "interjection",
+      "ko": "아! (감탄사)",
+      "form": null,
+      "ipa": "/ɑː/"
+    },
+    "yes": {
+      "lemma": "yes",
+      "pos": "adverb",
+      "ko": "그래, 그렇지",
+      "form": null,
+      "ipa": "/jɛs/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것; (관계대명사) ~인",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~였다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "어린, 작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "young"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "tuk": {
+      "lemma": "Tuk",
+      "pos": "proper-noun",
+      "ko": "투크 (주인공 소년의 별명)",
+      "form": null,
+      "ipa": "/tuːk/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "reality": {
+      "lemma": "reality",
+      "pos": "noun",
+      "ko": "(in reality) 사실은, 실제로는",
+      "form": null,
+      "synonyms": [
+        "fact",
+        "truth"
+      ],
+      "ipa": "/ˌriːˈæləˌtiː/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "ko": "이름",
+      "form": null,
+      "ipa": "/neɪm/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만; (does but) 단지, 그저",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "~하는 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "부르다",
+      "form": "과거형",
+      "synonyms": [
+        "name"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "speak": {
+      "lemma": "speak",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "talk",
+        "say"
+      ],
+      "ipa": "/spiːk/"
+    },
+    "plain": {
+      "lemma": "plain",
+      "pos": "adverb",
+      "ko": "또렷하게, 분명하게 (옛 표현, = plainly)",
+      "form": null,
+      "synonyms": [
+        "clearly",
+        "distinctly"
+      ],
+      "ipa": "/pleɪn/"
+    },
+    "meant": {
+      "lemma": "mean",
+      "pos": "verb",
+      "ko": "~을 뜻하다, ~을 의도하다",
+      "form": "과거형",
+      "synonyms": [
+        "intend"
+      ],
+      "ipa": "/mɛnt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~로서, ~을 위해; (접속사) 왜냐하면",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "charles": {
+      "lemma": "Charles",
+      "pos": "proper-noun",
+      "ko": "찰스 (사람 이름, 투크의 본명)",
+      "form": null,
+      "ipa": "/tʃɑːrlz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든; (all well) 아주",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "(all well enough) 괜찮은, 문제없는",
+      "form": null,
+      "synonyms": [
+        "fine"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "ko": "충분히",
+      "form": null,
+      "synonyms": [
+        "sufficiently"
+      ],
+      "ipa": "/ɪˈnʌf/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(일반적인) 사람",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "does": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(강조) 정말 ~하다",
+      "form": "3인칭 단수",
+      "ipa": "/dʌz/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(had to) ~해야 했다; 가지고 있었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 그때",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로; (to부정사) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take care of) 돌보다; (take on one's arm) 안다",
+      "form": null,
+      "ipa": "/teɪk/"
+    },
+    "care": {
+      "lemma": "care",
+      "pos": "noun",
+      "ko": "(take care of) 돌봄, 보살핌",
+      "form": null,
+      "synonyms": [
+        "attention"
+      ],
+      "ipa": "/kɛr/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~을",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "sister": {
+      "lemma": "sister",
+      "pos": "noun",
+      "ko": "여동생, 누나",
+      "form": null,
+      "ipa": "/ˈsɪstər/"
+    },
+    "augusta": {
+      "lemma": "Augusta",
+      "pos": "proper-noun",
+      "ko": "아우구스타 (투크의 여동생 이름)",
+      "form": null,
+      "ipa": "/əˈɡʌstə/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~인 사람",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "훨씬 (비교급 강조)",
+      "form": null,
+      "synonyms": [
+        "far"
+      ],
+      "ipa": "/mʌtʃ/"
+    },
+    "younger": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "더 어린",
+      "form": "비교급",
+      "ipa": "/ˈjʌŋɡər/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "besides": {
+      "lemma": "besides",
+      "pos": "adverb",
+      "ko": "게다가, 그 밖에",
+      "form": null,
+      "synonyms": [
+        "also",
+        "moreover"
+      ],
+      "ipa": "/bɪˈsaɪdz/"
+    },
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "ko": "배우다, 익히다",
+      "form": null,
+      "synonyms": [
+        "study",
+        "master"
+      ],
+      "ipa": "/lɜːrn/"
+    },
+    "lesson": {
+      "lemma": "lesson",
+      "pos": "noun",
+      "ko": "공부할 것, 학과",
+      "form": null,
+      "synonyms": [
+        "homework",
+        "task"
+      ],
+      "ipa": "/ˈlɛsən/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "same": {
+      "lemma": "same",
+      "pos": "adjective",
+      "ko": "같은",
+      "form": null,
+      "synonyms": [
+        "identical"
+      ],
+      "ipa": "/seɪm/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시간",
+      "form": null,
+      "synonyms": [
+        "moment"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "these": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이 (복수)",
+      "form": "복수형",
+      "ipa": "/ðiːz/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 2",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "일, 것",
+      "form": "복수형",
+      "synonyms": [
+        "matter",
+        "task"
+      ],
+      "ipa": "/θɪŋz/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "(would not) 도무지 ~하려 하지 않았다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "(would not do) 잘 되다, 적합하다",
+      "form": null,
+      "synonyms": [
+        "work",
+        "suit"
+      ],
+      "ipa": "/duː/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께, 동시에",
+      "form": null,
+      "synonyms": [
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에; (There + 동사 + 주어) 저기 ~",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "sat": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉아 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "perch"
+      ],
+      "ipa": "/sæt/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "가엾은, 불쌍한",
+      "form": null,
+      "synonyms": [
+        "unfortunate",
+        "pitiful"
+      ],
+      "ipa": "/puːr/"
+    },
+    "fellow": {
+      "lemma": "fellow",
+      "pos": "noun",
+      "ko": "녀석, 사람",
+      "form": null,
+      "synonyms": [
+        "chap",
+        "lad"
+      ],
+      "ipa": "/ˈfɛloʊ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~한 채로, ~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "lap": {
+      "lemma": "lap",
+      "pos": "noun",
+      "ko": "무릎 (앉았을 때 허벅지 윗면)",
+      "form": null,
+      "synonyms": [
+        "knees"
+      ],
+      "ipa": "/læp/"
+    },
+    "sang": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래하다",
+      "form": "과거형",
+      "ipa": "/sæŋ/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀에게, 그녀의",
+      "form": "목적격·소유격",
+      "ipa": "/hɜːr/"
+    },
+    "songs": {
+      "lemma": "song",
+      "pos": "noun",
+      "ko": "노래",
+      "form": "복수형",
+      "synonyms": [
+        "tune"
+      ],
+      "ipa": "/sɔːŋz/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": "과거형",
+      "ipa": "/nuː/"
+    },
+    "glanced": {
+      "lemma": "glance",
+      "pos": "verb",
+      "ko": "힐끗 보다",
+      "form": "과거형",
+      "synonyms": [
+        "peek",
+        "glimpse"
+      ],
+      "ipa": "/ɡlænst/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "noun",
+      "ko": "(the while) 그동안, 그 사이에",
+      "form": null,
+      "synonyms": [
+        "meantime"
+      ],
+      "ipa": "/waɪl/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "(from time to time) 이따금",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 속으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "geography-book": {
+      "lemma": "geography-book",
+      "pos": "noun",
+      "ko": "지리책",
+      "form": null,
+      "ipa": "/dʒiˈɑːɡrəfi-bʊk/"
+    },
+    "lay": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "놓여 있다",
+      "form": "과거형",
+      "synonyms": [
+        "rest"
+      ],
+      "ipa": "/leɪ/"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "ko": "펼쳐진, 열린",
+      "form": null,
+      "synonyms": [
+        "unfolded"
+      ],
+      "ipa": "/ˈoʊpən/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~까지; (by heart) 외워서",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(완료형) ~했다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "learnt": {
+      "lemma": "learn",
+      "pos": "verb",
+      "ko": "외우다, 익히다",
+      "form": "과거분사 (영국식)",
+      "synonyms": [
+        "memorize"
+      ],
+      "ipa": "/lɜːrnt/"
+    },
+    "towns": {
+      "lemma": "town",
+      "pos": "noun",
+      "ko": "도시, 읍",
+      "form": "복수형",
+      "synonyms": [
+        "city"
+      ],
+      "ipa": "/taʊnz/"
+    },
+    "zealand": {
+      "lemma": "Zealand",
+      "pos": "proper-noun",
+      "ko": "셸란 섬 (덴마크에서 가장 큰 섬, 코펜하겐이 있음)",
+      "form": null,
+      "ipa": "/ˈziːlənd/"
+    },
+    "heart": {
+      "lemma": "heart",
+      "pos": "noun",
+      "ko": "(by heart) 외워서; 마음",
+      "form": null,
+      "ipa": "/hɑːrt/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "possible": {
+      "lemma": "possible",
+      "pos": "adjective",
+      "ko": "가능한",
+      "form": null,
+      "synonyms": [
+        "feasible"
+      ],
+      "ipa": "/ˈpɑːsəbəl/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알려진",
+      "form": "과거분사",
+      "ipa": "/noʊn/"
+    },
+    "mother": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "어머니",
+      "form": null,
+      "synonyms": [
+        "mom"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": "과거형",
+      "synonyms": [
+        "arrive"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "ko": "집으로",
+      "form": null,
+      "ipa": "/hoʊm/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(had been out) 나가 있었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖에, 밖으로",
+      "form": null,
+      "synonyms": [
+        "outside"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "안다, 잡다",
+      "form": "과거형",
+      "synonyms": [
+        "hold"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "arm": {
+      "lemma": "arm",
+      "pos": "noun",
+      "ko": "팔, 품",
+      "form": null,
+      "ipa": "/ɑːrm/"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달려가다",
+      "form": "과거형",
+      "synonyms": [
+        "hurry",
+        "rush"
+      ],
+      "ipa": "/ræn/"
+    },
+    "quickly": {
+      "lemma": "quickly",
+      "pos": "adverb",
+      "ko": "재빨리",
+      "form": null,
+      "synonyms": [
+        "fast",
+        "swiftly"
+      ],
+      "ipa": "/ˈkwɪkli/"
+    },
+    "window": {
+      "lemma": "window",
+      "pos": "noun",
+      "ko": "창문, 창가",
+      "form": null,
+      "ipa": "/ˈwɪndoʊ/"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "ko": "읽다",
+      "form": "과거형",
+      "ipa": "/rɛd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "너무, 매우 (so ~ that)",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "eagerly": {
+      "lemma": "eagerly",
+      "pos": "adverb",
+      "ko": "열심히, 간절히",
+      "form": null,
+      "synonyms": [
+        "keenly",
+        "earnestly"
+      ],
+      "ipa": "/ˈiːɡərli/"
+    },
+    "pretty": {
+      "lemma": "pretty",
+      "pos": "adverb",
+      "ko": "꽤, 거의",
+      "form": null,
+      "synonyms": [
+        "fairly",
+        "quite"
+      ],
+      "ipa": "/ˈprɪti/"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "almost"
+      ],
+      "ipa": "/ˈnɪrli/"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈",
+      "form": "복수형",
+      "ipa": "/aɪz/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "~해지다, ~이 되다",
+      "form": "과거형",
+      "synonyms": [
+        "become",
+        "grow"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "darker": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "ko": "더 어두운",
+      "form": "비교급",
+      "synonyms": [
+        "dim",
+        "gloomy"
+      ],
+      "ipa": "/ˈdɑːrkər/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "money": {
+      "lemma": "money",
+      "pos": "noun",
+      "ko": "돈",
+      "form": null,
+      "synonyms": [
+        "cash"
+      ],
+      "ipa": "/ˈmʌni/"
+    },
+    "buy": {
+      "lemma": "buy",
+      "pos": "verb",
+      "ko": "사다",
+      "form": null,
+      "synonyms": [
+        "purchase"
+      ],
+      "ipa": "/baɪ/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "candle": {
+      "lemma": "candle",
+      "pos": "noun",
+      "ko": "양초",
+      "form": null,
+      "synonyms": [
+        "taper"
+      ],
+      "ipa": "/ˈkændəl/"
+    },
+    "goes": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다, 지나가다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "pass"
+      ],
+      "ipa": "/ɡoʊz/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은, 나이 든",
+      "form": null,
+      "synonyms": [
+        "elderly",
+        "aged"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "washerwoman": {
+      "lemma": "washerwoman",
+      "pos": "noun",
+      "ko": "빨래꾼, 세탁부",
+      "form": null,
+      "synonyms": [
+        "laundress"
+      ],
+      "ipa": "/ˈwɑʃərˌwʊmən/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "(over the way) 길 건너편에",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길",
+      "form": null,
+      "synonyms": [
+        "road",
+        "street"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "ipa": "/sɛd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~하면서, ~할 때",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(look out of) ~ 밖을 내다보다",
+      "form": "과거형",
+      "synonyms": [
+        "gaze",
+        "peer"
+      ],
+      "ipa": "/lʊkt/"
+    }
+  }
+}
