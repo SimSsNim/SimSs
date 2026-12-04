@@ -1,0 +1,1736 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-05-L3-2",
+  "date": "2026-12-05",
+  "level": 3,
+  "title": "Sredni Vashtar",
+  "titleKo": "스레드니 바슈타르",
+  "genre": "short-story",
+  "tags": [
+    "Saki",
+    "short story",
+    "British"
+  ],
+  "source": {
+    "work": "The Chronicles of Clovis (Sredni Vashtar)",
+    "author": "Saki (H. H. Munro)",
+    "translator": null,
+    "year": 1911,
+    "edition": "Project Gutenberg #3688",
+    "url": "https://www.gutenberg.org/ebooks/3688",
+    "license": "public-domain",
+    "excerptNote": "'Sredni Vashtar'(「스레드니 바슈타르」) 첫 2개 단락 전체 (‘Conradin was ten years old…’부터 ‘…which should find no entrance.’까지, 227단어). 병약한 열 살 소년 콘라딘과, 그를 늘 막아서는 사촌이자 보호자 드 롭 부인, 그리고 콘라딘이 기대는 상상의 세계를 소개하는 도입부 (정원 헛간과 족제비 이야기가 시작되는 셋째 단락부터는 뺌). Gutenberg 원문의 줄바꿈과 문장 뒤 두 칸 띄어쓰기만 공백 하나로 바꿈. 대시 --, 곧은 따옴표, de Ropp/De Ropp 대소문자 차이는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/chronicles_of_clovis_gr_librivox/chroniclesofclovis_10_saki.mp3",
+    "mp3Low": "https://www.archive.org/download/chronicles_of_clovis_gr_librivox/chroniclesofclovis_10_saki_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-chronicles-of-clovis-by-saki/",
+    "reader": "Graham Redman",
+    "durationSec": 885,
+    "startSec": 20,
+    "endSec": 120,
+    "note": "LibriVox The Chronicles of Clovis, 트랙 10 'Sredni Vashtar'(전체 14:45, 낭독 Graham Redman). 지문은 이야기 첫 두 단락으로, 안내 멘트·제목 뒤 약 0:20~2:00 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 227,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "콘라딘은 열 살이었고, 의사는 그 아이가 앞으로 5년을 더 살지 못할 것이라는 전문가 소견을 밝혔다. 그 의사는 말만 번지르르하고 무기력해서 별 힘이 없었지만, 그의 소견을 드 롭 부인이 지지했고, 그녀는 거의 모든 것을 좌우하는 사람이었다. 드 롭 부인은 콘라딘의 사촌이자 보호자였고, 그의 눈에 그녀는 세상의 5분의 3, 곧 필요하고 불쾌하며 현실적인 부분을 대표했다. 나머지 5분의 2는 앞의 것과 끝없이 맞서는 것으로, 콘라딘 자신과 그의 상상력으로 요약되었다. 언젠가는 자기도 지긋지긋하고 필요한 것들—병, 지나치게 감싸고 도는 금지들, 길게 늘어지는 따분함 같은 것—의 압도적인 압박에 굴복하고 말 것이라고 콘라딘은 생각했다. 외로움에 자극받아 마구 뻗어 나간 상상력이 없었다면, 그는 벌써 오래전에 굴복했을 것이다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "드 롭 부인은 가장 솔직한 순간에도 자신이 콘라딘을 싫어한다고 스스로 인정하지는 않았을 것이다. 비록 '그 아이를 위해서' 그를 가로막는 일이 자신에게 그다지 귀찮지 않은 의무라는 것을 어렴풋이 알고 있었을지는 몰라도. 콘라딘은 그녀를 필사적일 만큼 진심으로 미워했고, 그 마음을 완벽하게 감출 수 있었다. 그가 스스로 마련할 수 있는 몇 안 되는 즐거움은 보호자가 싫어할 것 같다는 점 때문에 한층 더 짜릿해졌고, 그의 상상의 왕국에서 그녀는 쫓겨나 있었다—결코 들어와서는 안 될 불결한 존재로서."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Conradin was ten years old, and the doctor had pronounced his professional opinion that the boy would not live another five years.",
+      "ko": "콘라딘은 열 살이었고, 의사는 그 아이가 앞으로 5년을 더 살지 못할 것이라는 전문가 소견을 밝혔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The doctor was silky and effete, and counted for little, but his opinion was endorsed by Mrs. de Ropp, who counted for nearly everything.",
+      "ko": "그 의사는 말만 번지르르하고 무기력해서 별 힘이 없었지만, 그의 소견을 드 롭 부인이 지지했고, 그녀는 거의 모든 것을 좌우하는 사람이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Mrs. De Ropp was Conradin's cousin and guardian, and in his eyes she represented those three-fifths of the world that are necessary and disagreeable and real; the other two-fifths, in perpetual antagonism to the foregoing, were summed up in himself and his imagination.",
+      "ko": "드 롭 부인은 콘라딘의 사촌이자 보호자였고, 그의 눈에 그녀는 세상의 5분의 3, 곧 필요하고 불쾌하며 현실적인 부분을 대표했다. 나머지 5분의 2는 앞의 것과 끝없이 맞서는 것으로, 콘라딘 자신과 그의 상상력으로 요약되었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "One of these days Conradin supposed he would succumb to the mastering pressure of wearisome necessary things--such as illnesses and coddling restrictions and drawn-out dullness.",
+      "ko": "언젠가는 자기도 지긋지긋하고 필요한 것들—병, 지나치게 감싸고 도는 금지들, 길게 늘어지는 따분함 같은 것—의 압도적인 압박에 굴복하고 말 것이라고 콘라딘은 생각했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "Without his imagination, which was rampant under the spur of loneliness, he would have succumbed long ago.",
+      "ko": "외로움에 자극받아 마구 뻗어 나간 상상력이 없었다면, 그는 벌써 오래전에 굴복했을 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Mrs. de Ropp would never, in her honestest moments, have confessed to herself that she disliked Conradin, though she might have been dimly aware that thwarting him \"for his good\" was a duty which she did not find particularly irksome.",
+      "ko": "드 롭 부인은 가장 솔직한 순간에도 자신이 콘라딘을 싫어한다고 스스로 인정하지는 않았을 것이다. 비록 '그 아이를 위해서' 그를 가로막는 일이 자신에게 그다지 귀찮지 않은 의무라는 것을 어렴풋이 알고 있었을지는 몰라도.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "Conradin hated her with a desperate sincerity which he was perfectly able to mask.",
+      "ko": "콘라딘은 그녀를 필사적일 만큼 진심으로 미워했고, 그 마음을 완벽하게 감출 수 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "Such few pleasures as he could contrive for himself gained an added relish from the likelihood that they would be displeasing to his guardian, and from the realm of his imagination she was locked out--an unclean thing, which should find no entrance.",
+      "ko": "그가 스스로 마련할 수 있는 몇 안 되는 즐거움은 보호자가 싫어할 것 같다는 점 때문에 한층 더 짜릿해졌고, 그의 상상의 왕국에서 그녀는 쫓겨나 있었다—결코 들어와서는 안 될 불결한 존재로서.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "endorse",
+      "pos": "verb",
+      "meaningKo": "지지하다, 승인하다",
+      "ipa": "/ɪnˈdɔrs/",
+      "synonyms": [
+        "support",
+        "approve",
+        "back"
+      ],
+      "matchText": "endorsed",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The plan was endorsed by the whole committee.",
+        "ko": "그 계획은 위원회 전원의 지지를 받았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "succumb",
+      "pos": "verb",
+      "meaningKo": "(to) ~에 굴복하다, 무너지다",
+      "ipa": "/səˈkʌm/",
+      "synonyms": [
+        "yield",
+        "give in",
+        "surrender"
+      ],
+      "matchText": "succumb",
+      "sentenceId": "s4",
+      "example": {
+        "en": "He finally succumbed to temptation and ate the cake.",
+        "ko": "그는 결국 유혹에 굴복해 케이크를 먹었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "rampant",
+      "pos": "adjective",
+      "meaningKo": "마구 퍼지는, 걷잡을 수 없는",
+      "ipa": "/ˈræmpənt/",
+      "synonyms": [
+        "unchecked",
+        "widespread",
+        "wild"
+      ],
+      "matchText": "rampant",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Rumors were rampant in the small town.",
+        "ko": "그 작은 마을에는 소문이 걷잡을 수 없이 퍼졌다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "irksome",
+      "pos": "adjective",
+      "meaningKo": "귀찮은, 짜증나는",
+      "ipa": "/ˈɝksəm/",
+      "synonyms": [
+        "annoying",
+        "tiresome",
+        "irritating"
+      ],
+      "matchText": "irksome",
+      "sentenceId": "s6",
+      "example": {
+        "en": "Filling out the same form every day is irksome.",
+        "ko": "매일 같은 서류를 작성하는 것은 귀찮다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "contrive",
+      "pos": "verb",
+      "meaningKo": "(어떻게든) 마련하다, 꾸며 내다",
+      "ipa": "/kənˈtraɪv/",
+      "synonyms": [
+        "devise",
+        "arrange",
+        "manage"
+      ],
+      "matchText": "contrive",
+      "sentenceId": "s8",
+      "example": {
+        "en": "She contrived a way to meet him again.",
+        "ko": "그녀는 그를 다시 만날 방법을 궁리해 냈다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "Without his imagination,",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 상상력이 없었다면"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그것은)"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~했다"
+        },
+        {
+          "text": "rampant",
+          "role": "C",
+          "sub": true,
+          "ko": "마구 뻗어 나간"
+        },
+        {
+          "text": "under the spur of loneliness,",
+          "role": "M",
+          "sub": true,
+          "ko": "외로움의 자극 아래"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "would have succumbed",
+          "role": "V",
+          "sub": false,
+          "ko": "굴복했을 것이다"
+        },
+        {
+          "text": "long ago.",
+          "role": "M",
+          "sub": false,
+          "ko": "오래전에"
+        }
+      ],
+      "skeleton": "He would have succumbed.",
+      "explanation": "Without ~가 if절을 대신하는 가정법 과거완료 문장이다. Without his imagination = If it had not been for his imagination(상상력이 없었다면). 쉼표 사이의 which절은 imagination을 덧붙여 설명하는 계속적 용법 관계절이다. 주절 would have succumbed가 '(실제로는 아니었지만) 굴복했을 것이다'를 나타낸다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "Such few pleasures",
+          "role": "S",
+          "sub": false,
+          "ko": "그런 몇 안 되는 즐거움은"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "could contrive",
+          "role": "V",
+          "sub": true,
+          "ko": "마련할 수 있는"
+        },
+        {
+          "text": "for himself",
+          "role": "M",
+          "sub": true,
+          "ko": "스스로"
+        },
+        {
+          "text": "gained",
+          "role": "V",
+          "sub": false,
+          "ko": "얻었다"
+        },
+        {
+          "text": "an added relish",
+          "role": "O",
+          "sub": false,
+          "ko": "더해진 짜릿함을"
+        },
+        {
+          "text": "from the likelihood",
+          "role": "M",
+          "sub": false,
+          "ko": "~할 것 같다는 점에서"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~라는"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그것들이"
+        },
+        {
+          "text": "would be",
+          "role": "V",
+          "sub": true,
+          "ko": "~할 것이다"
+        },
+        {
+          "text": "displeasing",
+          "role": "C",
+          "sub": true,
+          "ko": "불쾌한"
+        },
+        {
+          "text": "to his guardian,",
+          "role": "M",
+          "sub": true,
+          "ko": "그의 보호자에게"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "from the realm of his imagination",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 상상의 왕국에서"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "was locked out--an unclean thing,",
+          "role": "V",
+          "sub": false,
+          "ko": "쫓겨나 있었다—불결한 존재로서"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그것은)"
+        },
+        {
+          "text": "should find",
+          "role": "V",
+          "sub": true,
+          "ko": "찾아서는 안 될"
+        },
+        {
+          "text": "no entrance.",
+          "role": "O",
+          "sub": true,
+          "ko": "들어갈 곳을"
+        }
+      ],
+      "skeleton": "Such few pleasures gained an added relish, and she was locked out.",
+      "explanation": "두 개의 절이 and로 이어진다. 앞 절은 'such + 명사 + as + 주어 + 동사'(~하는 그런 …) 꼴의 긴 주어 뒤에 동사 gained가 온다. the likelihood 뒤의 that절은 likelihood의 내용을 설명하는 동격절이다. 뒤 절은 부사구 from the realm ~가 앞에 나오고 수동태 was locked out이 뒤따르며, 대시 뒤 an unclean thing은 she를 다시 설명하는 동격어구다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Without ~, 가정법 과거완료",
+      "tags": [
+        "가정법"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "Without his imagination",
+        "would have succumbed"
+      ],
+      "explanation": "without(~이 없었다면)이 if절 역할을 하고, 주절에 would have + 과거분사를 써서 과거 사실과 반대되는 상황을 상상한다. '상상력이 없었다면 벌써 굴복했을 것이다' = 실제로는 상상력 덕분에 버텼다는 뜻이다.",
+      "example": {
+        "en": "Without your help, I would have failed the test.",
+        "ko": "네 도움이 없었다면 나는 시험에 떨어졌을 거야."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "조동사 + have + 과거분사 (과거 추측)",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "would never",
+        "have confessed",
+        "might have been"
+      ],
+      "explanation": "would have confessed는 '(그런 상황이었다면) 인정했을 것이다', might have been은 '~이었을지도 모른다'로 과거에 대한 추측을 나타낸다. 여기서는 never가 끼어 '결코 인정하지 않았을 것이다'가 된다.",
+      "example": {
+        "en": "She might have been tired after the trip.",
+        "ko": "그녀는 여행 뒤에 피곤했을지도 모른다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "동명사 주어",
+      "tags": [
+        "동명사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "thwarting him"
+      ],
+      "explanation": "thwarting him \"for his good\"이 that절의 주어로, 동사 was 앞에 놓였다. 동사에 -ing를 붙인 동명사는 명사처럼 주어 자리에 올 수 있다. '그를 위해서 그를 가로막는 것'이 하나의 덩어리 주어다.",
+      "example": {
+        "en": "Reading before bed helps me sleep.",
+        "ko": "자기 전에 책을 읽는 것은 잠드는 데 도움이 된다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "conradin": {
+      "lemma": "Conradin",
+      "pos": "proper-noun",
+      "ko": "콘라딘 (주인공 소년의 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "과거형",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "ten": {
+      "lemma": "ten",
+      "pos": "number",
+      "ko": "10, 열",
+      "form": null,
+      "ipa": "/tɛn/"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "해, 년 (~ years old = ~살)",
+      "form": "복수형",
+      "synonyms": [
+        "twelvemonth"
+      ],
+      "ipa": "/jɪrz/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "나이가 ~인",
+      "form": null,
+      "synonyms": [
+        "aged"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "doctor": {
+      "lemma": "doctor",
+      "pos": "noun",
+      "ko": "의사",
+      "form": null,
+      "synonyms": [
+        "physician"
+      ],
+      "ipa": "/ˈdɑːktər/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사) 과거완료",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "pronounced": {
+      "lemma": "pronounce",
+      "pos": "verb",
+      "ko": "(공식적으로) 밝히다, 선언하다",
+      "form": "과거분사",
+      "synonyms": [
+        "declare",
+        "announce"
+      ],
+      "ipa": "/prəˈnaʊnst/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "professional": {
+      "lemma": "professional",
+      "pos": "adjective",
+      "ko": "전문적인, 직업상의",
+      "form": null,
+      "synonyms": [
+        "expert",
+        "specialist"
+      ],
+      "ipa": "/prəˈfɛʃənəl/"
+    },
+    "opinion": {
+      "lemma": "opinion",
+      "pos": "noun",
+      "ko": "의견, 소견",
+      "form": null,
+      "synonyms": [
+        "view",
+        "judgment"
+      ],
+      "ipa": "/əˈpɪnjən/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 (것)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "boy": {
+      "lemma": "boy",
+      "pos": "noun",
+      "ko": "소년",
+      "form": null,
+      "synonyms": [
+        "lad",
+        "youngster"
+      ],
+      "ipa": "/bɔɪ/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (과거 시점의 미래·가정)",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": null,
+      "synonyms": [
+        "survive",
+        "exist"
+      ],
+      "ipa": "/laɪv/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "determiner",
+      "ko": "또 하나의, ~ 더",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "five": {
+      "lemma": "five",
+      "pos": "number",
+      "ko": "5, 다섯",
+      "form": null,
+      "ipa": "/faɪv/"
+    },
+    "silky": {
+      "lemma": "silky",
+      "pos": "adjective",
+      "ko": "(말투가) 매끄러운, 번지르르한",
+      "form": null,
+      "synonyms": [
+        "smooth",
+        "suave"
+      ],
+      "ipa": "/ˈsɪlki/"
+    },
+    "effete": {
+      "lemma": "effete",
+      "pos": "adjective",
+      "ko": "무기력한, 나약한",
+      "form": null,
+      "synonyms": [
+        "weak",
+        "feeble",
+        "ineffectual"
+      ],
+      "ipa": "/ɛˈfiːt/"
+    },
+    "counted": {
+      "lemma": "count",
+      "pos": "verb",
+      "ko": "중요하다 (count for little = 별 힘이 없다)",
+      "form": "과거형",
+      "synonyms": [
+        "matter",
+        "weigh"
+      ],
+      "ipa": "/ˈkaʊntɪd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~로, ~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "ko": "거의 없음, 조금",
+      "form": null,
+      "ipa": "/ˈlɪtəl/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "endorsed": {
+      "lemma": "endorse",
+      "pos": "verb",
+      "ko": "지지하다, 승인하다",
+      "form": "과거분사",
+      "synonyms": [
+        "support",
+        "approve"
+      ],
+      "ipa": "/ɛnˈdɔːrst/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "mrs": {
+      "lemma": "Mrs.",
+      "pos": "proper-noun",
+      "ko": "~ 부인 (기혼 여성 경칭)",
+      "form": null,
+      "ipa": "/ˈmɪsɪz/"
+    },
+    "de": {
+      "lemma": "de",
+      "pos": "proper-noun",
+      "ko": "드 (성의 일부)",
+      "form": null,
+      "ipa": "/diː/"
+    },
+    "ropp": {
+      "lemma": "Ropp",
+      "pos": "proper-noun",
+      "ko": "롭 (드 롭: 콘라딘의 사촌이자 보호자의 성)",
+      "form": null,
+      "ipa": "/rɑːp/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 사람",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "almost",
+        "practically"
+      ],
+      "ipa": "/ˈnɪrli/"
+    },
+    "everything": {
+      "lemma": "everything",
+      "pos": "pronoun",
+      "ko": "모든 것",
+      "form": null,
+      "ipa": "/ˈɛvriˌθɪŋ/"
+    },
+    "conradin's": {
+      "lemma": "Conradin",
+      "pos": "proper-noun",
+      "ko": "콘라딘의",
+      "form": "소유격",
+      "ipa": null
+    },
+    "cousin": {
+      "lemma": "cousin",
+      "pos": "noun",
+      "ko": "사촌",
+      "form": null,
+      "synonyms": [
+        "relative",
+        "kin"
+      ],
+      "ipa": "/ˈkʌzən/"
+    },
+    "guardian": {
+      "lemma": "guardian",
+      "pos": "noun",
+      "ko": "보호자, 후견인",
+      "form": null,
+      "synonyms": [
+        "protector",
+        "custodian"
+      ],
+      "ipa": "/ˈɡɑːrdiən/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에서, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈 (in his eyes = 그가 보기에)",
+      "form": "복수형",
+      "synonyms": [
+        "view",
+        "sight"
+      ],
+      "ipa": "/aɪz/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "represented": {
+      "lemma": "represent",
+      "pos": "verb",
+      "ko": "나타내다, 대표하다",
+      "form": "과거형",
+      "synonyms": [
+        "stand for",
+        "embody"
+      ],
+      "ipa": "/ˌrɛprɪˈzɛntɪd/"
+    },
+    "those": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "그 (~하는)",
+      "form": "복수형",
+      "ipa": "/ðoʊz/"
+    },
+    "three-fifths": {
+      "lemma": "three-fifths",
+      "pos": "noun",
+      "ko": "5분의 3",
+      "form": null,
+      "synonyms": [
+        "sixty percent"
+      ],
+      "ipa": "/θriː-fɪfθs/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세상, 세계",
+      "form": null,
+      "synonyms": [
+        "universe",
+        "earth"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형 (복수)",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/ɑːr/"
+    },
+    "necessary": {
+      "lemma": "necessary",
+      "pos": "adjective",
+      "ko": "필요한, 없어서는 안 될",
+      "form": null,
+      "synonyms": [
+        "essential",
+        "required"
+      ],
+      "ipa": "/ˈnɛsəˌsɛri/"
+    },
+    "disagreeable": {
+      "lemma": "disagreeable",
+      "pos": "adjective",
+      "ko": "불쾌한, 싫은",
+      "form": null,
+      "synonyms": [
+        "unpleasant",
+        "nasty"
+      ],
+      "ipa": "/ˌdɪsəˈɡriːəbəl/"
+    },
+    "real": {
+      "lemma": "real",
+      "pos": "adjective",
+      "ko": "현실의, 실제의",
+      "form": null,
+      "synonyms": [
+        "actual",
+        "factual"
+      ],
+      "ipa": "/riːl/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "나머지의, 다른",
+      "form": null,
+      "synonyms": [
+        "remaining"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "two-fifths": {
+      "lemma": "two-fifths",
+      "pos": "noun",
+      "ko": "5분의 2",
+      "form": null,
+      "synonyms": [
+        "forty percent"
+      ],
+      "ipa": "/tuː-fɪfθs/"
+    },
+    "perpetual": {
+      "lemma": "perpetual",
+      "pos": "adjective",
+      "ko": "끊임없는, 영원한",
+      "form": null,
+      "synonyms": [
+        "constant",
+        "endless",
+        "eternal"
+      ],
+      "ipa": "/pərˈpɛtʃuəl/"
+    },
+    "antagonism": {
+      "lemma": "antagonism",
+      "pos": "noun",
+      "ko": "적대, 대립",
+      "form": null,
+      "synonyms": [
+        "hostility",
+        "opposition"
+      ],
+      "ipa": "/ænˈtæɡəˌnɪzəm/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에 대한, ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "foregoing": {
+      "lemma": "foregoing",
+      "pos": "noun",
+      "ko": "앞에서 말한 것",
+      "form": null,
+      "synonyms": [
+        "preceding",
+        "aforementioned"
+      ],
+      "ipa": "/fɔrˈɡoʊɪŋ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다",
+      "form": "과거형 (복수)",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/wɜːr/"
+    },
+    "summed": {
+      "lemma": "sum",
+      "pos": "verb",
+      "ko": "(sum up) 요약하다",
+      "form": "과거분사",
+      "synonyms": [
+        "summarize",
+        "condense"
+      ],
+      "ipa": "/sʌmd/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(sum up) 요약하다",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "imagination": {
+      "lemma": "imagination",
+      "pos": "noun",
+      "ko": "상상력",
+      "form": null,
+      "synonyms": [
+        "fancy",
+        "fantasy",
+        "creativity"
+      ],
+      "ipa": "/ˌɪˌmædʒəˈneɪʃən/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "(one of these days) 언젠가",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "these": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이(것들)의",
+      "form": "복수형",
+      "ipa": "/ðiːz/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날 (one of these days = 언젠가)",
+      "form": "복수형",
+      "synonyms": [
+        "time"
+      ],
+      "ipa": "/deɪz/"
+    },
+    "supposed": {
+      "lemma": "suppose",
+      "pos": "verb",
+      "ko": "생각하다, 추측하다",
+      "form": "과거형",
+      "synonyms": [
+        "assume",
+        "presume"
+      ],
+      "ipa": "/səˈpoʊzd/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "succumb": {
+      "lemma": "succumb",
+      "pos": "verb",
+      "ko": "굴복하다, 무너지다",
+      "form": null,
+      "synonyms": [
+        "yield",
+        "give in"
+      ],
+      "ipa": "/səˈkʌm/"
+    },
+    "mastering": {
+      "lemma": "mastering",
+      "pos": "adjective",
+      "ko": "압도하는, 지배하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "overpowering",
+        "dominating"
+      ],
+      "ipa": "/ˈmæstərɪŋ/"
+    },
+    "pressure": {
+      "lemma": "pressure",
+      "pos": "noun",
+      "ko": "압박, 압력",
+      "form": null,
+      "synonyms": [
+        "strain",
+        "stress"
+      ],
+      "ipa": "/ˈprɛʃər/"
+    },
+    "wearisome": {
+      "lemma": "wearisome",
+      "pos": "adjective",
+      "ko": "지긋지긋한, 지루한",
+      "form": null,
+      "synonyms": [
+        "tiresome",
+        "tedious"
+      ],
+      "ipa": "/ˈwɪrisəm/"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "것, 일",
+      "form": "복수형",
+      "synonyms": [
+        "matter",
+        "item"
+      ],
+      "ipa": "/θɪŋz/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "(such as) ~와 같은; 그런",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "preposition",
+      "ko": "(such as) ~ 같은; (such ~ as) ~하는",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "illnesses": {
+      "lemma": "illness",
+      "pos": "noun",
+      "ko": "병, 질병",
+      "form": "복수형",
+      "synonyms": [
+        "disease",
+        "sickness"
+      ],
+      "ipa": "/ˈɪlnəsɪz/"
+    },
+    "coddling": {
+      "lemma": "coddle",
+      "pos": "verb",
+      "ko": "지나치게 감싸고 돌다, 애지중지하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "pamper",
+        "overprotect"
+      ],
+      "ipa": "/ˈkɑːdəlɪŋ/"
+    },
+    "restrictions": {
+      "lemma": "restriction",
+      "pos": "noun",
+      "ko": "제한, 금지",
+      "form": "복수형",
+      "synonyms": [
+        "limit",
+        "rule",
+        "constraint"
+      ],
+      "ipa": "/riˈstrɪkʃənz/"
+    },
+    "drawn-out": {
+      "lemma": "drawn-out",
+      "pos": "adjective",
+      "ko": "길게 늘어진, 오래 끄는",
+      "form": null,
+      "synonyms": [
+        "prolonged",
+        "lengthy"
+      ],
+      "ipa": "/drɔːn-aʊt/"
+    },
+    "dullness": {
+      "lemma": "dullness",
+      "pos": "noun",
+      "ko": "따분함, 지루함",
+      "form": null,
+      "synonyms": [
+        "boredom",
+        "tedium"
+      ],
+      "ipa": "/ˈdʌlnəs/"
+    },
+    "without": {
+      "lemma": "without",
+      "pos": "preposition",
+      "ko": "~이 없(었)다면, ~ 없이",
+      "form": null,
+      "ipa": "/wɪˈθaʊt/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것은, ~하는",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "rampant": {
+      "lemma": "rampant",
+      "pos": "adjective",
+      "ko": "마구 퍼지는, 걷잡을 수 없는",
+      "form": null,
+      "synonyms": [
+        "unchecked",
+        "wild"
+      ],
+      "ipa": "/ˈræmpənt/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래, ~을 받아",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "spur": {
+      "lemma": "spur",
+      "pos": "noun",
+      "ko": "박차, 자극",
+      "form": null,
+      "synonyms": [
+        "stimulus",
+        "incentive",
+        "prod"
+      ],
+      "ipa": "/spɜːr/"
+    },
+    "loneliness": {
+      "lemma": "loneliness",
+      "pos": "noun",
+      "ko": "외로움",
+      "form": null,
+      "synonyms": [
+        "solitude",
+        "isolation"
+      ],
+      "ipa": "/ˈloʊnlinəs/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(have + 과거분사) 완료",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "succumbed": {
+      "lemma": "succumb",
+      "pos": "verb",
+      "ko": "굴복하다",
+      "form": "과거분사",
+      "synonyms": [
+        "yield",
+        "give in"
+      ],
+      "ipa": "/səˈkʌmd/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "오래 (long ago = 오래전에)",
+      "form": null,
+      "synonyms": [
+        "far"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "ago": {
+      "lemma": "ago",
+      "pos": "adverb",
+      "ko": "~ 전에",
+      "form": null,
+      "ipa": "/əˈɡoʊ/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의; 그녀를",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "honestest": {
+      "lemma": "honest",
+      "pos": "adjective",
+      "ko": "가장 솔직한",
+      "form": "최상급",
+      "synonyms": [
+        "most truthful",
+        "frankest"
+      ],
+      "ipa": null
+    },
+    "moments": {
+      "lemma": "moment",
+      "pos": "noun",
+      "ko": "순간",
+      "form": "복수형",
+      "synonyms": [
+        "instant",
+        "time"
+      ],
+      "ipa": "/ˈmoʊmənts/"
+    },
+    "confessed": {
+      "lemma": "confess",
+      "pos": "verb",
+      "ko": "인정하다, 고백하다",
+      "form": "과거분사",
+      "synonyms": [
+        "admit",
+        "acknowledge"
+      ],
+      "ipa": "/kənˈfɛst/"
+    },
+    "herself": {
+      "lemma": "herself",
+      "pos": "pronoun",
+      "ko": "그녀 자신",
+      "form": null,
+      "ipa": "/hərˈsɛlf/"
+    },
+    "disliked": {
+      "lemma": "dislike",
+      "pos": "verb",
+      "ko": "싫어하다",
+      "form": "과거형",
+      "synonyms": [
+        "hate",
+        "detest"
+      ],
+      "ipa": "/dɪˈslaɪkt/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "conjunction",
+      "ko": "비록 ~이지만",
+      "form": null,
+      "ipa": "/ðoʊ/"
+    },
+    "might": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~이었을지도 모른다",
+      "form": "과거형",
+      "ipa": "/maɪt/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "과거분사",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/bɪn/"
+    },
+    "dimly": {
+      "lemma": "dimly",
+      "pos": "adverb",
+      "ko": "어렴풋이, 희미하게",
+      "form": null,
+      "synonyms": [
+        "vaguely",
+        "faintly"
+      ],
+      "ipa": "/ˈdɪmli/"
+    },
+    "aware": {
+      "lemma": "aware",
+      "pos": "adjective",
+      "ko": "알고 있는, 의식하는",
+      "form": null,
+      "synonyms": [
+        "conscious",
+        "mindful"
+      ],
+      "ipa": "/əˈwɛr/"
+    },
+    "thwarting": {
+      "lemma": "thwart",
+      "pos": "verb",
+      "ko": "가로막다, 좌절시키다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "frustrate",
+        "block",
+        "hinder"
+      ],
+      "ipa": "/θˈwɔːrtɪŋ/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "noun",
+      "ko": "이익, 이로움 (for his good = 그를 위해)",
+      "form": null,
+      "synonyms": [
+        "benefit",
+        "welfare"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "duty": {
+      "lemma": "duty",
+      "pos": "noun",
+      "ko": "의무",
+      "form": null,
+      "synonyms": [
+        "obligation",
+        "responsibility"
+      ],
+      "ipa": "/ˈduːti/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "여기다, 알다; 찾다",
+      "form": null,
+      "synonyms": [
+        "consider",
+        "discover"
+      ],
+      "ipa": "/faɪnd/"
+    },
+    "particularly": {
+      "lemma": "particularly",
+      "pos": "adverb",
+      "ko": "특별히, 그다지",
+      "form": null,
+      "synonyms": [
+        "especially",
+        "very"
+      ],
+      "ipa": "/ˌpɑːrˈtɪkjələrli/"
+    },
+    "irksome": {
+      "lemma": "irksome",
+      "pos": "adjective",
+      "ko": "귀찮은, 짜증나는",
+      "form": null,
+      "synonyms": [
+        "annoying",
+        "tiresome"
+      ],
+      "ipa": "/ˈɜːrksəm/"
+    },
+    "hated": {
+      "lemma": "hate",
+      "pos": "verb",
+      "ko": "미워하다",
+      "form": "과거형",
+      "synonyms": [
+        "detest",
+        "loathe"
+      ],
+      "ipa": "/ˈheɪtəd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가지고, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "desperate": {
+      "lemma": "desperate",
+      "pos": "adjective",
+      "ko": "필사적인, 절박한",
+      "form": null,
+      "synonyms": [
+        "frantic",
+        "intense"
+      ],
+      "ipa": "/ˈdɛsprɪt/"
+    },
+    "sincerity": {
+      "lemma": "sincerity",
+      "pos": "noun",
+      "ko": "진심, 성실",
+      "form": null,
+      "synonyms": [
+        "genuineness",
+        "earnestness"
+      ],
+      "ipa": "/sɪnˈsɛrəti/"
+    },
+    "perfectly": {
+      "lemma": "perfectly",
+      "pos": "adverb",
+      "ko": "완벽하게",
+      "form": null,
+      "synonyms": [
+        "completely",
+        "entirely"
+      ],
+      "ipa": "/ˈpɜːrfəktli/"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "ko": "~할 수 있는",
+      "form": null,
+      "synonyms": [
+        "capable"
+      ],
+      "ipa": "/ˈeɪbəl/"
+    },
+    "mask": {
+      "lemma": "mask",
+      "pos": "verb",
+      "ko": "감추다, 가리다",
+      "form": null,
+      "synonyms": [
+        "hide",
+        "conceal",
+        "disguise"
+      ],
+      "ipa": "/mæsk/"
+    },
+    "few": {
+      "lemma": "few",
+      "pos": "adjective",
+      "ko": "몇 안 되는, 적은",
+      "form": null,
+      "synonyms": [
+        "scant",
+        "scarce"
+      ],
+      "ipa": "/fjuː/"
+    },
+    "pleasures": {
+      "lemma": "pleasure",
+      "pos": "noun",
+      "ko": "즐거움, 기쁨",
+      "form": "복수형",
+      "synonyms": [
+        "joy",
+        "delight"
+      ],
+      "ipa": "/ˈplɛʒərz/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "contrive": {
+      "lemma": "contrive",
+      "pos": "verb",
+      "ko": "(어떻게든) 마련하다, 꾸며 내다",
+      "form": null,
+      "synonyms": [
+        "devise",
+        "arrange"
+      ],
+      "ipa": "/kənˈtraɪv/"
+    },
+    "gained": {
+      "lemma": "gain",
+      "pos": "verb",
+      "ko": "얻다",
+      "form": "과거형",
+      "synonyms": [
+        "obtain",
+        "acquire"
+      ],
+      "ipa": "/ɡeɪnd/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "added": {
+      "lemma": "added",
+      "pos": "adjective",
+      "ko": "더해진, 추가의",
+      "form": null,
+      "synonyms": [
+        "extra",
+        "additional"
+      ],
+      "ipa": "/ˈædəd/"
+    },
+    "relish": {
+      "lemma": "relish",
+      "pos": "noun",
+      "ko": "즐거움, 맛",
+      "form": null,
+      "synonyms": [
+        "enjoyment",
+        "zest",
+        "delight"
+      ],
+      "ipa": "/ˈrɛlɪʃ/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "likelihood": {
+      "lemma": "likelihood",
+      "pos": "noun",
+      "ko": "가능성, ~할 것 같음",
+      "form": null,
+      "synonyms": [
+        "probability",
+        "chance"
+      ],
+      "ipa": "/ˈlaɪkliˌhʊd/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/biː/"
+    },
+    "displeasing": {
+      "lemma": "displeasing",
+      "pos": "adjective",
+      "ko": "불쾌한, 마음에 안 드는",
+      "form": null,
+      "synonyms": [
+        "unpleasant",
+        "annoying"
+      ],
+      "ipa": null
+    },
+    "realm": {
+      "lemma": "realm",
+      "pos": "noun",
+      "ko": "왕국, 영역",
+      "form": null,
+      "synonyms": [
+        "kingdom",
+        "domain",
+        "world"
+      ],
+      "ipa": "/rɛlm/"
+    },
+    "locked": {
+      "lemma": "lock",
+      "pos": "verb",
+      "ko": "(lock out) 내쫓다, 들이지 않다",
+      "form": "과거분사",
+      "synonyms": [
+        "shut",
+        "bar"
+      ],
+      "ipa": "/lɑːkt/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "unclean": {
+      "lemma": "unclean",
+      "pos": "adjective",
+      "ko": "불결한, 더러운",
+      "form": null,
+      "synonyms": [
+        "impure",
+        "dirty"
+      ],
+      "ipa": "/ənˈkliːn/"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "것, 존재",
+      "form": null,
+      "synonyms": [
+        "creature",
+        "object"
+      ],
+      "ipa": "/θɪŋ/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "~해야 한다 (should find no = 찾아서는 안 될)",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "entrance": {
+      "lemma": "entrance",
+      "pos": "noun",
+      "ko": "들어감, 입장",
+      "form": null,
+      "synonyms": [
+        "entry",
+        "admission",
+        "access"
+      ],
+      "ipa": "/ˈɛntrəns/"
+    }
+  }
+}
