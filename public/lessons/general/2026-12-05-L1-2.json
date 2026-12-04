@@ -1,0 +1,1199 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-05-L1-2",
+  "date": "2026-12-05",
+  "level": 1,
+  "title": "The Two Goats",
+  "titleKo": "두 마리 염소",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "pride",
+    "stubbornness"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮김. gayly 같은 옛 철자는 원문 그대로. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_09_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_09_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "rookieblue",
+    "durationSec": 275,
+    "startSec": 136,
+    "endSec": 192,
+    "note": "LibriVox The Aesop for Children, 9번 트랙(우화 33~36번 묶음, 4:35, 세 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 132,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "염소 두 마리가 산골짜기의 바위투성이 비탈에서 신나게 뛰놀다가 우연히 마주쳤는데, 하나는 이쪽, 하나는 저쪽으로 깊은 골짜기를 사이에 두고 있었고, 그 골짜기 사이로는 거센 산 급류가 쏟아져 흐르고 있었다. 쓰러진 나무 둥치가 골짜기를 건너는 유일한 방법이었는데, 그 위에서는 다람쥐 두 마리조차 안전하게 서로 비켜 지나갈 수 없었을 것이다. 그 좁은 길은 가장 용감한 자라도 떨게 만들었을 것이다. 하지만 우리의 염소들은 그렇지 않았다. 자존심 때문에 둘 다 상대에게 길을 비켜 주려 하지 않았다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "한 마리가 통나무에 발을 올렸다. 다른 한 마리도 똑같이 했다. 한가운데에서 둘은 뿔과 뿔을 맞대고 만났다. 어느 쪽도 물러서지 않았고, 그래서 둘 다 떨어져 아래의 으르렁대는 급류에 휩쓸려 가고 말았다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "고집을 부리다 불행을 당하는 것보다 양보하는 것이 낫다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Two Goats, frisking gayly on the rocky steeps of a mountain valley, chanced to meet, one on each side of a deep chasm through which poured a mighty mountain torrent.",
+      "ko": "염소 두 마리가 산골짜기의 바위투성이 비탈에서 신나게 뛰놀다가 우연히 마주쳤는데, 하나는 이쪽, 하나는 저쪽으로 깊은 골짜기를 사이에 두고 있었고, 그 골짜기 사이로는 거센 산 급류가 쏟아져 흐르고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The trunk of a fallen tree formed the only means of crossing the chasm, and on this not even two squirrels could have passed each other in safety.",
+      "ko": "쓰러진 나무 둥치가 골짜기를 건너는 유일한 방법이었는데, 그 위에서는 다람쥐 두 마리조차 안전하게 서로 비켜 지나갈 수 없었을 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The narrow path would have made the bravest tremble.",
+      "ko": "그 좁은 길은 가장 용감한 자라도 떨게 만들었을 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Not so our Goats.",
+      "ko": "하지만 우리의 염소들은 그렇지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "Their pride would not permit either to stand aside for the other.",
+      "ko": "자존심 때문에 둘 다 상대에게 길을 비켜 주려 하지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "One set her foot on the log.",
+      "ko": "한 마리가 통나무에 발을 올렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "The other did likewise.",
+      "ko": "다른 한 마리도 똑같이 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "In the middle they met horn to horn.",
+      "ko": "한가운데에서 둘은 뿔과 뿔을 맞대고 만났다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "Neither would give way, and so they both fell, to be swept away by the roaring torrent below.",
+      "ko": "어느 쪽도 물러서지 않았고, 그래서 둘 다 떨어져 아래의 으르렁대는 급류에 휩쓸려 가고 말았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p3",
+      "en": "It is better to yield than to come to misfortune through stubbornness.",
+      "ko": "고집을 부리다 불행을 당하는 것보다 양보하는 것이 낫다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "chance to",
+      "pos": "phrase",
+      "meaningKo": "우연히 ~하다",
+      "ipa": "/tʃæns tu/",
+      "synonyms": [
+        "happen to"
+      ],
+      "matchText": "chanced to",
+      "sentenceId": "s1",
+      "example": {
+        "en": "I chanced to see my teacher at the market.",
+        "ko": "나는 시장에서 우연히 선생님을 보았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "pride",
+      "pos": "noun",
+      "meaningKo": "자존심, 자만심",
+      "ipa": "/praɪd/",
+      "synonyms": [
+        "vanity",
+        "ego"
+      ],
+      "matchText": "pride",
+      "sentenceId": "s5",
+      "example": {
+        "en": "His pride stopped him from saying sorry.",
+        "ko": "그는 자존심 때문에 미안하다는 말을 못 했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "stand aside",
+      "pos": "phrasal-verb",
+      "meaningKo": "옆으로 비켜서다",
+      "ipa": "/stænd əˈsaɪd/",
+      "synonyms": [
+        "step aside",
+        "move over"
+      ],
+      "matchText": "stand aside",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Please stand aside and let the old man pass.",
+        "ko": "옆으로 비켜서서 할아버지가 지나가시게 해 주세요."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "give way",
+      "pos": "phrase",
+      "meaningKo": "물러서다, 양보하다",
+      "ipa": "/ɡɪv weɪ/",
+      "synonyms": [
+        "yield",
+        "back down"
+      ],
+      "matchText": "give way",
+      "sentenceId": "s9",
+      "example": {
+        "en": "Neither team wanted to give way.",
+        "ko": "어느 팀도 물러서려 하지 않았다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "yield",
+      "pos": "verb",
+      "meaningKo": "양보하다, 굴복하다",
+      "ipa": "/jild/",
+      "synonyms": [
+        "give in",
+        "give way"
+      ],
+      "matchText": "yield",
+      "sentenceId": "s10",
+      "example": {
+        "en": "Cars must yield to people on the crosswalk.",
+        "ko": "자동차는 횡단보도의 사람들에게 양보해야 한다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "The trunk of a fallen tree",
+          "role": "S",
+          "sub": false,
+          "ko": "쓰러진 나무의 둥치가"
+        },
+        {
+          "text": "formed",
+          "role": "V",
+          "sub": false,
+          "ko": "이루었다"
+        },
+        {
+          "text": "the only means of crossing the chasm,",
+          "role": "O",
+          "sub": false,
+          "ko": "골짜기를 건너는 유일한 방법을,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "on this",
+          "role": "M",
+          "sub": false,
+          "ko": "이 위에서는"
+        },
+        {
+          "text": "not even two squirrels",
+          "role": "S",
+          "sub": false,
+          "ko": "다람쥐 두 마리조차"
+        },
+        {
+          "text": "could have passed",
+          "role": "V",
+          "sub": false,
+          "ko": "지나갈 수 없었을 것이다"
+        },
+        {
+          "text": "each other",
+          "role": "O",
+          "sub": false,
+          "ko": "서로를"
+        },
+        {
+          "text": "in safety.",
+          "role": "M",
+          "sub": false,
+          "ko": "안전하게."
+        }
+      ],
+      "skeleton": "The trunk(S) + formed(V) + the only means(O) / two squirrels(S) + could have passed(V) + each other(O)",
+      "explanation": "and로 이어진 두 문장이다. 앞은 \"나무 둥치가 유일한 건너는 길이었다\", 뒤는 \"그 위에서는 다람쥐 두 마리도 서로 비켜 갈 수 없었을 것이다\"이다. not even은 \"~조차 아니다\"라는 뜻으로, 길이 아주 좁다는 것을 강조한다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "Neither",
+          "role": "S",
+          "sub": false,
+          "ko": "어느 쪽도"
+        },
+        {
+          "text": "would give way,",
+          "role": "V",
+          "sub": false,
+          "ko": "물러서려 하지 않았다,"
+        },
+        {
+          "text": "and so",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "they both",
+          "role": "S",
+          "sub": false,
+          "ko": "그들 둘 다"
+        },
+        {
+          "text": "fell,",
+          "role": "V",
+          "sub": false,
+          "ko": "떨어졌다,"
+        },
+        {
+          "text": "to be swept away",
+          "role": "M",
+          "sub": false,
+          "ko": "그리고 휩쓸려 갔다"
+        },
+        {
+          "text": "by the roaring torrent below.",
+          "role": "M",
+          "sub": false,
+          "ko": "아래의 으르렁대는 급류에."
+        }
+      ],
+      "skeleton": "Neither(S) + would give way(V) / they both(S) + fell(V)",
+      "explanation": "앞 문장은 \"어느 쪽도 물러서지 않았다\", 뒤 문장은 \"그래서 둘 다 떨어졌다\"이다. 끝의 to be swept away는 떨어진 뒤에 일어난 결과(그리고 휩쓸려 갔다)를 덧붙인다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "would have + 과거분사: ~했을 것이다",
+      "tags": [
+        "조동사",
+        "가정법"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "would have made"
+      ],
+      "explanation": "would have made는 \"(그 길에 섰다면) ~하게 만들었을 것이다\"라고 상상해서 말하는 표현이다. make + 사람 + 동사원형은 \"~를 …하게 만들다\"라는 뜻이다.",
+      "example": {
+        "en": "That story would have made you laugh.",
+        "ko": "그 이야기는 너를 웃게 만들었을 것이다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "비교급 than: ~보다 더 …하다",
+      "tags": [
+        "비교",
+        "to부정사"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "better to yield than to come"
+      ],
+      "explanation": "It is better to A than to B는 \"B하는 것보다 A하는 것이 더 낫다\"라는 뜻이다. It은 뒤의 to yield를 대신하는 가짜 주어이다.",
+      "example": {
+        "en": "It is better to walk than to wait for the bus.",
+        "ko": "버스를 기다리는 것보다 걷는 것이 더 낫다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "neither: 둘 중 어느 쪽도 ~않다",
+      "tags": [
+        "대명사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "Neither"
+      ],
+      "explanation": "neither는 \"둘 중 어느 쪽도 ~하지 않다\"라는 뜻이다. 이미 부정의 뜻이 들어 있어서 not을 따로 쓰지 않는다.",
+      "example": {
+        "en": "Neither of my brothers likes milk.",
+        "ko": "내 형제 둘 중 누구도 우유를 좋아하지 않는다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "goats": {
+      "lemma": "goat",
+      "pos": "noun",
+      "ko": "염소",
+      "form": "복수형",
+      "synonyms": [
+        "kid",
+        "billy goat"
+      ],
+      "ipa": "/ɡoʊts/"
+    },
+    "frisking": {
+      "lemma": "frisk",
+      "pos": "verb",
+      "ko": "뛰놀다, 깡충거리다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "frolicking",
+        "romping"
+      ],
+      "ipa": "/ˈfrɪskɪŋ/"
+    },
+    "gayly": {
+      "lemma": "gaily",
+      "pos": "adverb",
+      "ko": "신나게, 즐겁게",
+      "form": "옛 철자",
+      "synonyms": [
+        "happily",
+        "merrily"
+      ],
+      "ipa": "/ˈɡeɪli/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "rocky": {
+      "lemma": "rocky",
+      "pos": "adjective",
+      "ko": "바위가 많은",
+      "form": null,
+      "synonyms": [
+        "stony",
+        "rugged"
+      ],
+      "ipa": "/ˈrɑːki/"
+    },
+    "steeps": {
+      "lemma": "steep",
+      "pos": "noun",
+      "ko": "가파른 비탈",
+      "form": "복수형",
+      "synonyms": [
+        "slope",
+        "cliff"
+      ],
+      "ipa": "/stips/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "mountain": {
+      "lemma": "mountain",
+      "pos": "noun",
+      "ko": "산",
+      "form": null,
+      "ipa": "/ˈmaʊntən/"
+    },
+    "valley": {
+      "lemma": "valley",
+      "pos": "noun",
+      "ko": "골짜기, 계곡",
+      "form": null,
+      "synonyms": [
+        "vale",
+        "dale"
+      ],
+      "ipa": "/ˈvæli/"
+    },
+    "chanced": {
+      "lemma": "chance",
+      "pos": "verb",
+      "ko": "우연히 ~하다 (chance to)",
+      "form": "과거형",
+      "synonyms": [
+        "happened"
+      ],
+      "ipa": "/tʃænst/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기 (to부정사); ~에게, ~으로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "meet": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만나다, 마주치다",
+      "form": null,
+      "synonyms": [
+        "encounter",
+        "come across"
+      ],
+      "ipa": "/miːt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나, 한 마리",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각의",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "side": {
+      "lemma": "side",
+      "pos": "noun",
+      "ko": "쪽, 편",
+      "form": null,
+      "synonyms": [
+        "edge",
+        "bank"
+      ],
+      "ipa": "/saɪd/"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "ko": "깊은",
+      "form": null,
+      "synonyms": [
+        "bottomless",
+        "profound"
+      ],
+      "ipa": "/diːp/"
+    },
+    "chasm": {
+      "lemma": "chasm",
+      "pos": "noun",
+      "ko": "깊은 골짜기, 협곡",
+      "form": null,
+      "synonyms": [
+        "gorge",
+        "canyon"
+      ],
+      "ipa": "/ˈkæzəm/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 지나서, ~ 사이로",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "그것 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "poured": {
+      "lemma": "pour",
+      "pos": "verb",
+      "ko": "쏟아져 흘렀다",
+      "form": "과거형",
+      "synonyms": [
+        "flowed",
+        "rushed"
+      ],
+      "ipa": "/pɔːrd/"
+    },
+    "mighty": {
+      "lemma": "mighty",
+      "pos": "adjective",
+      "ko": "거센, 강력한",
+      "form": null,
+      "synonyms": [
+        "powerful",
+        "strong"
+      ],
+      "ipa": "/ˈmaɪti/"
+    },
+    "torrent": {
+      "lemma": "torrent",
+      "pos": "noun",
+      "ko": "급류",
+      "form": null,
+      "synonyms": [
+        "flood",
+        "rapids"
+      ],
+      "ipa": "/ˈtɔːrənt/"
+    },
+    "trunk": {
+      "lemma": "trunk",
+      "pos": "noun",
+      "ko": "나무 둥치, 줄기",
+      "form": null,
+      "synonyms": [
+        "stem",
+        "log"
+      ],
+      "ipa": "/trʌŋk/"
+    },
+    "fallen": {
+      "lemma": "fall",
+      "pos": "adjective",
+      "ko": "쓰러진",
+      "form": "과거분사",
+      "synonyms": [
+        "toppled",
+        "downed"
+      ],
+      "ipa": "/ˈfɑːlən/"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "ko": "나무",
+      "form": null,
+      "ipa": "/triː/"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "ko": "이루다, ~이 되다",
+      "form": "과거형",
+      "synonyms": [
+        "made",
+        "served as"
+      ],
+      "ipa": "/fɔːrmd/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adjective",
+      "ko": "유일한",
+      "form": null,
+      "synonyms": [
+        "sole",
+        "single"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "means": {
+      "lemma": "means",
+      "pos": "noun",
+      "ko": "방법, 수단",
+      "form": null,
+      "synonyms": [
+        "way",
+        "method"
+      ],
+      "ipa": "/miːnz/"
+    },
+    "crossing": {
+      "lemma": "cross",
+      "pos": "verb",
+      "ko": "건너다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "passing over",
+        "traversing"
+      ],
+      "ipa": "/ˈkrɔːsɪŋ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "even": {
+      "lemma": "even",
+      "pos": "adverb",
+      "ko": "~조차, ~마저",
+      "form": null,
+      "ipa": "/ˈiːvɪn/"
+    },
+    "squirrels": {
+      "lemma": "squirrel",
+      "pos": "noun",
+      "ko": "다람쥐",
+      "form": "복수형",
+      "synonyms": [
+        "chipmunks"
+      ],
+      "ipa": "/ˈskwɜːrəlz/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(could have + 과거분사) ~했을 것이다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "verb",
+      "ko": "지나가다, 비켜 가다",
+      "form": "과거분사",
+      "synonyms": [
+        "gone by",
+        "crossed"
+      ],
+      "ipa": "/pæst/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 하나, 상대",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "safety": {
+      "lemma": "safety",
+      "pos": "noun",
+      "ko": "안전",
+      "form": null,
+      "synonyms": [
+        "security"
+      ],
+      "ipa": "/ˈseɪfti/"
+    },
+    "narrow": {
+      "lemma": "narrow",
+      "pos": "adjective",
+      "ko": "좁은",
+      "form": null,
+      "synonyms": [
+        "thin",
+        "slim"
+      ],
+      "ipa": "/ˈnɛroʊ/"
+    },
+    "path": {
+      "lemma": "path",
+      "pos": "noun",
+      "ko": "길, 통로",
+      "form": null,
+      "synonyms": [
+        "way",
+        "track"
+      ],
+      "ipa": "/pæθ/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~했을 것이다; ~하려 했다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들다",
+      "form": "과거분사",
+      "synonyms": [
+        "caused",
+        "forced"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "bravest": {
+      "lemma": "brave",
+      "pos": "adjective",
+      "ko": "가장 용감한 (자)",
+      "form": "최상급",
+      "synonyms": [
+        "boldest",
+        "most fearless"
+      ],
+      "ipa": "/ˈbreɪvəst/"
+    },
+    "tremble": {
+      "lemma": "tremble",
+      "pos": "verb",
+      "ko": "떨다",
+      "form": null,
+      "synonyms": [
+        "shake",
+        "shiver"
+      ],
+      "ipa": "/ˈtrɛmbəl/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게; 그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "pride": {
+      "lemma": "pride",
+      "pos": "noun",
+      "ko": "자존심, 자만심",
+      "form": null,
+      "synonyms": [
+        "vanity",
+        "ego"
+      ],
+      "ipa": "/praɪd/"
+    },
+    "permit": {
+      "lemma": "permit",
+      "pos": "verb",
+      "ko": "허락하다",
+      "form": null,
+      "synonyms": [
+        "allow",
+        "let"
+      ],
+      "ipa": "/pərˈmɪt/"
+    },
+    "either": {
+      "lemma": "either",
+      "pos": "pronoun",
+      "ko": "둘 중 어느 하나",
+      "form": null,
+      "ipa": "/ˈiːðər/"
+    },
+    "stand": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "서다 (stand aside: 비켜서다)",
+      "form": null,
+      "synonyms": [
+        "step",
+        "move"
+      ],
+      "ipa": "/stænd/"
+    },
+    "aside": {
+      "lemma": "aside",
+      "pos": "adverb",
+      "ko": "옆으로, 비켜서",
+      "form": null,
+      "ipa": "/əˈsaɪd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "놓다, 올려놓다",
+      "form": "과거형",
+      "synonyms": [
+        "put",
+        "placed"
+      ],
+      "ipa": "/sɛt/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의 (여기서는 염소의)",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "foot": {
+      "lemma": "foot",
+      "pos": "noun",
+      "ko": "발",
+      "form": null,
+      "ipa": "/fʊt/"
+    },
+    "log": {
+      "lemma": "log",
+      "pos": "noun",
+      "ko": "통나무",
+      "form": null,
+      "synonyms": [
+        "trunk",
+        "timber"
+      ],
+      "ipa": "/lɔːɡ/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "했다",
+      "form": "과거형",
+      "synonyms": [
+        "acted"
+      ],
+      "ipa": "/dɪd/"
+    },
+    "likewise": {
+      "lemma": "likewise",
+      "pos": "adverb",
+      "ko": "똑같이",
+      "form": null,
+      "synonyms": [
+        "similarly",
+        "the same"
+      ],
+      "ipa": "/ˈlaɪˌkwaɪz/"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "noun",
+      "ko": "한가운데",
+      "form": null,
+      "synonyms": [
+        "center",
+        "midpoint"
+      ],
+      "ipa": "/ˈmɪdəl/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만났다",
+      "form": "과거형",
+      "synonyms": [
+        "encountered",
+        "faced"
+      ],
+      "ipa": "/mɛt/"
+    },
+    "horn": {
+      "lemma": "horn",
+      "pos": "noun",
+      "ko": "뿔 (horn to horn: 뿔을 맞대고)",
+      "form": null,
+      "ipa": "/hɔːrn/"
+    },
+    "neither": {
+      "lemma": "neither",
+      "pos": "pronoun",
+      "ko": "둘 중 어느 쪽도 ~않다",
+      "form": null,
+      "ipa": "/ˈniːðər/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다 (give way: 물러서다)",
+      "form": null,
+      "synonyms": [
+        "yield",
+        "surrender"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길 (give way: 물러서다)",
+      "form": null,
+      "ipa": "/weɪ/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "pronoun",
+      "ko": "둘 다",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "떨어졌다",
+      "form": "과거형",
+      "synonyms": [
+        "dropped",
+        "tumbled"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(be + 과거분사) ~되다 (수동)",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "swept": {
+      "lemma": "sweep",
+      "pos": "verb",
+      "ko": "휩쓸다",
+      "form": "과거분사",
+      "synonyms": [
+        "carried",
+        "washed"
+      ],
+      "ipa": "/swɛpt/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "멀리, 떠나서",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "roaring": {
+      "lemma": "roar",
+      "pos": "adjective",
+      "ko": "으르렁대는, 굉음을 내는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "thundering",
+        "booming"
+      ],
+      "ipa": "/ˈrɔːrɪŋ/"
+    },
+    "below": {
+      "lemma": "below",
+      "pos": "adverb",
+      "ko": "아래에",
+      "form": null,
+      "synonyms": [
+        "beneath",
+        "underneath"
+      ],
+      "ipa": "/bɪˈloʊ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (가주어)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "better": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "더 나은",
+      "form": "비교급",
+      "synonyms": [
+        "wiser",
+        "preferable"
+      ],
+      "ipa": "/ˈbɛtər/"
+    },
+    "yield": {
+      "lemma": "yield",
+      "pos": "verb",
+      "ko": "양보하다, 굴복하다",
+      "form": null,
+      "synonyms": [
+        "give in",
+        "give way"
+      ],
+      "ipa": "/jiːld/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(어떤 상태에) 이르다",
+      "form": null,
+      "synonyms": [
+        "arrive",
+        "fall"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "misfortune": {
+      "lemma": "misfortune",
+      "pos": "noun",
+      "ko": "불행, 불운",
+      "form": null,
+      "synonyms": [
+        "disaster",
+        "bad luck"
+      ],
+      "ipa": "/mɪsˈfɔːrtʃən/"
+    },
+    "stubbornness": {
+      "lemma": "stubbornness",
+      "pos": "noun",
+      "ko": "고집",
+      "form": null,
+      "synonyms": [
+        "obstinacy",
+        "pigheadedness"
+      ],
+      "ipa": "/ˈstʌbərnnəs/"
+    }
+  }
+}
