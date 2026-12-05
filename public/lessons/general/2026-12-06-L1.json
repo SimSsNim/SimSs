@@ -1,0 +1,1024 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-06-L1",
+  "date": "2026-12-06",
+  "level": 1,
+  "title": "The Lion, the Bear, and the Fox",
+  "titleKo": "사자와 곰과 여우",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "quarrel",
+    "opportunity"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://gutenberg.org/files/11339/11339-h/11339-h.htm",
+    "license": "public-domain",
+    "excerptNote": "본문 전체(이 판본에는 따로 교훈 한 줄이 없음). Project Gutenberg 원문(pg11339.txt)에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_five_librivox/fables_05_04_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_five_librivox/fables_05_04_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-5-fables-101-125",
+    "reader": "Lee Dunkelberg",
+    "durationSec": 104,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 05, 04번 트랙(전체 104번 우화). 앞부분에 LibriVox 안내 멘트가 있음. 길이는 archive.org 파일 기준"
+  },
+  "wordCount": 112,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "사자와 곰이 새끼 염소 한 마리를 차지하려고 싸우고 있었는데, 그 염소는 둘이 똑같은 순간에 붙잡은 것이었다. 싸움은 길고 사나웠고, 마침내 둘 다 지쳐서 심하게 다친 채 숨을 헐떡이며 땅바닥에 누워 버렸다. 여우는 그동안 내내 주변을 어슬렁거리며 싸움을 지켜보고 있었다. 그러다 싸운 둘이 너무 약해져 움직이지도 못하고 누워 있는 것을 보자, 슬쩍 끼어들어 염소를 낚아채 가지고 달아나 버렸다. 둘은 어쩔 도리 없이 그 모습을 바라만 보았고, 하나가 다른 하나에게 말했다. \"우리가 이제껏 서로 물어뜯으며 싸웠는데, 덕을 본 건 여우밖에 없구나!\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Lion and a Bear were fighting for possession of a kid, which they had both seized at the same moment.",
+      "ko": "사자와 곰이 새끼 염소 한 마리를 차지하려고 싸우고 있었는데, 그 염소는 둘이 똑같은 순간에 붙잡은 것이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The battle was long and fierce, and at length both of them were exhausted, and lay upon the ground severely wounded and gasping for breath.",
+      "ko": "싸움은 길고 사나웠고, 마침내 둘 다 지쳐서 심하게 다친 채 숨을 헐떡이며 땅바닥에 누워 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "A Fox had all the time been prowling round and watching the fight: and when he saw the combatants lying there too weak to move, he slipped in and seized the kid, and ran off with it.",
+      "ko": "여우는 그동안 내내 주변을 어슬렁거리며 싸움을 지켜보고 있었다. 그러다 싸운 둘이 너무 약해져 움직이지도 못하고 누워 있는 것을 보자, 슬쩍 끼어들어 염소를 낚아채 가지고 달아나 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "They looked on helplessly, and one said to the other, \"Here we've been mauling each other all this while, and no one the better for it except the Fox!\"",
+      "ko": "둘은 어쩔 도리 없이 그 모습을 바라만 보았고, 하나가 다른 하나에게 말했다. \"우리가 이제껏 서로 물어뜯으며 싸웠는데, 덕을 본 건 여우밖에 없구나!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "possession",
+      "pos": "noun",
+      "meaningKo": "소유, 차지함",
+      "ipa": "/pəˈzɛʃən/",
+      "synonyms": [
+        "ownership",
+        "control"
+      ],
+      "matchText": "possession",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The two teams fought for possession of the ball.",
+        "ko": "두 팀은 공을 차지하려고 다투었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "exhausted",
+      "pos": "adjective",
+      "meaningKo": "기진맥진한, 완전히 지친",
+      "ipa": "/ɪɡˈzɔstɪd/",
+      "synonyms": [
+        "worn out",
+        "tired out"
+      ],
+      "matchText": "exhausted",
+      "sentenceId": "s2",
+      "example": {
+        "en": "After the long race, I was exhausted.",
+        "ko": "긴 경주가 끝난 뒤 나는 완전히 지쳤다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "gasp for breath",
+      "pos": "phrase",
+      "meaningKo": "숨을 헐떡이다",
+      "ipa": "/ɡæsp fɔr brɛθ/",
+      "synonyms": [
+        "pant",
+        "catch one's breath"
+      ],
+      "matchText": "gasping for breath",
+      "sentenceId": "s2",
+      "example": {
+        "en": "He came out of the water gasping for breath.",
+        "ko": "그는 숨을 헐떡이며 물 밖으로 나왔다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "prowl",
+      "pos": "verb",
+      "meaningKo": "(먹이를 노리며) 어슬렁거리다",
+      "ipa": "/praʊl/",
+      "synonyms": [
+        "sneak around",
+        "lurk"
+      ],
+      "matchText": "prowling",
+      "sentenceId": "s3",
+      "example": {
+        "en": "A cat was prowling around the garden at night.",
+        "ko": "고양이 한 마리가 밤에 정원을 어슬렁거리고 있었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "run off with",
+      "pos": "phrasal-verb",
+      "meaningKo": "~을 가지고 달아나다",
+      "ipa": "/rʌn ɔf wɪð/",
+      "synonyms": [
+        "make off with",
+        "steal"
+      ],
+      "matchText": "ran off with",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The dog ran off with my sandwich.",
+        "ko": "개가 내 샌드위치를 물고 달아났다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Lion and a Bear",
+          "role": "S",
+          "sub": false,
+          "ko": "사자와 곰이"
+        },
+        {
+          "text": "were fighting",
+          "role": "V",
+          "sub": false,
+          "ko": "싸우고 있었다"
+        },
+        {
+          "text": "for possession of a kid,",
+          "role": "M",
+          "sub": false,
+          "ko": "새끼 염소 한 마리를 차지하려고,"
+        },
+        {
+          "text": "which",
+          "role": "O",
+          "sub": true,
+          "ko": "(그 염소를)"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "had both seized",
+          "role": "V",
+          "sub": true,
+          "ko": "둘 다 붙잡았던"
+        },
+        {
+          "text": "at the same moment.",
+          "role": "M",
+          "sub": true,
+          "ko": "똑같은 순간에."
+        }
+      ],
+      "skeleton": "A Lion and a Bear(S) + were fighting(V)",
+      "explanation": "뼈대는 \"사자와 곰이 싸우고 있었다\"이다. for possession of a kid는 무엇 때문에 싸웠는지 알려 주는 수식어다. 쉼표 뒤 which는 a kid를 받는 관계대명사로, which절 안에서는 seized의 목적어 역할을 한다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "A Fox",
+          "role": "S",
+          "sub": false,
+          "ko": "여우는"
+        },
+        {
+          "text": "had all the time been prowling round and watching",
+          "role": "V",
+          "sub": false,
+          "ko": "내내 어슬렁거리며 지켜보고 있었다"
+        },
+        {
+          "text": "the fight:",
+          "role": "O",
+          "sub": false,
+          "ko": "그 싸움을:"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "saw",
+          "role": "V",
+          "sub": true,
+          "ko": "보았다"
+        },
+        {
+          "text": "the combatants",
+          "role": "O",
+          "sub": true,
+          "ko": "싸운 둘이"
+        },
+        {
+          "text": "lying there too weak to move,",
+          "role": "OC",
+          "sub": true,
+          "ko": "너무 약해 움직이지 못하고 누워 있는 것을,"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "slipped in and seized",
+          "role": "V",
+          "sub": false,
+          "ko": "슬쩍 들어가 붙잡았다"
+        },
+        {
+          "text": "the kid,",
+          "role": "O",
+          "sub": false,
+          "ko": "그 염소를,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "ran off with it.",
+          "role": "V",
+          "sub": false,
+          "ko": "그것을 가지고 달아났다."
+        }
+      ],
+      "skeleton": "A Fox(S) + had been prowling and watching(V) + the fight(O) / he(S) + slipped in and seized(V) + the kid(O)",
+      "explanation": "콜론(:) 앞뒤로 두 덩어리다. 앞은 \"여우가 내내 싸움을 지켜보고 있었다\", 뒤는 \"그가 염소를 붙잡아 달아났다\"이다. when절에서 saw + 목적어 + -ing는 \"~가 …하고 있는 것을 보다\"라는 뜻이고, too weak to move는 \"너무 약해서 움직일 수 없는\"이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거진행형: were fighting",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "were fighting"
+      ],
+      "explanation": "was/were + 동사-ing는 \"(과거 그때) ~하고 있었다\"라는 뜻이다. 이야기가 시작될 때 사자와 곰이 한창 싸우는 중이었다는 장면을 보여 준다.",
+      "example": {
+        "en": "We were eating dinner when the phone rang.",
+        "ko": "전화가 울렸을 때 우리는 저녁을 먹고 있었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "too + 형용사 + to부정사: 너무 ~해서 …할 수 없다",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "too weak to move"
+      ],
+      "explanation": "too weak to move는 \"움직이기에는 너무 약한\", 즉 \"너무 약해서 움직일 수 없는\"이라는 뜻이다. too 뒤에 형용사, 그 뒤에 to + 동사원형을 쓴다.",
+      "example": {
+        "en": "This box is too heavy to lift.",
+        "ko": "이 상자는 너무 무거워서 들 수 없다."
+      },
+      "note": "so weak that they couldn't move 로 바꿔 쓸 수 있다."
+    },
+    {
+      "id": "g3",
+      "title": "현재완료진행형: have been + -ing",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "we've been mauling"
+      ],
+      "explanation": "have been + 동사-ing는 \"(지금까지) 계속 ~해 왔다\"라는 뜻이다. we've는 we have의 줄임말로, 사자와 곰이 지금까지 줄곧 서로 물어뜯어 왔다는 말이다.",
+      "example": {
+        "en": "I've been waiting for you for an hour.",
+        "ko": "나는 한 시간 동안 너를 기다리고 있었어."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "lion": {
+      "lemma": "lion",
+      "pos": "noun",
+      "ko": "사자",
+      "form": null,
+      "synonyms": [
+        "big cat"
+      ],
+      "ipa": "/ˈlaɪən/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "bear": {
+      "lemma": "bear",
+      "pos": "noun",
+      "ko": "곰",
+      "form": null,
+      "synonyms": [
+        "grizzly"
+      ],
+      "ipa": "/bɛr/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~하고 있었다; ~였다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "fighting": {
+      "lemma": "fight",
+      "pos": "verb",
+      "ko": "싸우다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "battling",
+        "struggling"
+      ],
+      "ipa": "/ˈfaɪtɪŋ/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~을 얻으려고",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "possession": {
+      "lemma": "possession",
+      "pos": "noun",
+      "ko": "소유, 차지함",
+      "form": null,
+      "synonyms": [
+        "ownership",
+        "control"
+      ],
+      "ipa": "/pəˈzɛʃən/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~을",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "kid": {
+      "lemma": "kid",
+      "pos": "noun",
+      "ko": "새끼 염소",
+      "form": null,
+      "synonyms": [
+        "young goat"
+      ],
+      "ipa": "/kɪd/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(앞의 것을 받는) 그것",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "determiner",
+      "ko": "둘 다",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "seized": {
+      "lemma": "seize",
+      "pos": "verb",
+      "ko": "붙잡다, 낚아채다",
+      "form": "과거분사/과거형",
+      "synonyms": [
+        "grabbed",
+        "snatched"
+      ],
+      "ipa": "/siːzd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "same": {
+      "lemma": "same",
+      "pos": "adjective",
+      "ko": "같은",
+      "form": null,
+      "synonyms": [
+        "identical"
+      ],
+      "ipa": "/seɪm/"
+    },
+    "moment": {
+      "lemma": "moment",
+      "pos": "noun",
+      "ko": "순간",
+      "form": null,
+      "synonyms": [
+        "instant",
+        "second"
+      ],
+      "ipa": "/ˈmoʊmənt/"
+    },
+    "battle": {
+      "lemma": "battle",
+      "pos": "noun",
+      "ko": "싸움, 전투",
+      "form": null,
+      "synonyms": [
+        "fight",
+        "combat"
+      ],
+      "ipa": "/ˈbætəl/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴, 오래 걸리는",
+      "form": null,
+      "synonyms": [
+        "lengthy",
+        "drawn-out"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "fierce": {
+      "lemma": "fierce",
+      "pos": "adjective",
+      "ko": "사나운, 격렬한",
+      "form": null,
+      "synonyms": [
+        "violent",
+        "savage"
+      ],
+      "ipa": "/fɪrs/"
+    },
+    "length": {
+      "lemma": "length",
+      "pos": "noun",
+      "ko": "(at length) 마침내",
+      "form": null,
+      "synonyms": [
+        "end"
+      ],
+      "ipa": "/lɛŋkθ/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들 (목적격)",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "exhausted": {
+      "lemma": "exhausted",
+      "pos": "adjective",
+      "ko": "기진맥진한",
+      "form": null,
+      "synonyms": [
+        "worn out",
+        "tired"
+      ],
+      "ipa": "/ɪɡˈzɔːstɪd/"
+    },
+    "lay": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "눕다, 누워 있다",
+      "form": "과거형",
+      "synonyms": [
+        "rested",
+        "sprawled"
+      ],
+      "ipa": "/leɪ/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~위에",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅, 땅바닥",
+      "form": null,
+      "synonyms": [
+        "earth",
+        "floor"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "severely": {
+      "lemma": "severely",
+      "pos": "adverb",
+      "ko": "심하게",
+      "form": null,
+      "synonyms": [
+        "badly",
+        "seriously"
+      ],
+      "ipa": "/səˈvɪrli/"
+    },
+    "wounded": {
+      "lemma": "wound",
+      "pos": "verb",
+      "ko": "부상을 입히다 (wounded: 다친)",
+      "form": "과거분사",
+      "synonyms": [
+        "injured",
+        "hurt"
+      ],
+      "ipa": "/ˈwuːndɪd/"
+    },
+    "gasping": {
+      "lemma": "gasp",
+      "pos": "verb",
+      "ko": "헐떡이다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "panting",
+        "puffing"
+      ],
+      "ipa": "/ˈɡæspɪŋ/"
+    },
+    "breath": {
+      "lemma": "breath",
+      "pos": "noun",
+      "ko": "숨, 호흡",
+      "form": null,
+      "synonyms": [
+        "air"
+      ],
+      "ipa": "/brɛθ/"
+    },
+    "fox": {
+      "lemma": "fox",
+      "pos": "noun",
+      "ko": "여우",
+      "form": null,
+      "synonyms": [
+        "vixen"
+      ],
+      "ipa": "/fɑːks/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든, 내내",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간 (all the time: 내내)",
+      "form": null,
+      "synonyms": [
+        "while",
+        "period"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(have been + -ing) 계속 ~하고 있었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "prowling": {
+      "lemma": "prowl",
+      "pos": "verb",
+      "ko": "어슬렁거리다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "lurking",
+        "sneaking"
+      ],
+      "ipa": "/ˈpraʊlɪŋ/"
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "adverb",
+      "ko": "주변을, 이리저리",
+      "form": null,
+      "synonyms": [
+        "around",
+        "about"
+      ],
+      "ipa": "/raʊnd/"
+    },
+    "watching": {
+      "lemma": "watch",
+      "pos": "verb",
+      "ko": "지켜보다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "observing",
+        "viewing"
+      ],
+      "ipa": "/ˈwɑːtʃɪŋ/"
+    },
+    "fight": {
+      "lemma": "fight",
+      "pos": "noun",
+      "ko": "싸움",
+      "form": null,
+      "synonyms": [
+        "battle",
+        "struggle"
+      ],
+      "ipa": "/faɪt/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거형",
+      "synonyms": [
+        "noticed",
+        "spotted"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "combatants": {
+      "lemma": "combatant",
+      "pos": "noun",
+      "ko": "싸우는 자, 전투원",
+      "form": "복수형",
+      "synonyms": [
+        "fighters",
+        "opponents"
+      ],
+      "ipa": "/kəmˈbætənts/"
+    },
+    "lying": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "누워 있다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "resting",
+        "sprawling"
+      ],
+      "ipa": "/ˈlaɪɪŋ/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "너무",
+      "form": null,
+      "synonyms": [
+        "overly",
+        "excessively"
+      ],
+      "ipa": "/tuː/"
+    },
+    "weak": {
+      "lemma": "weak",
+      "pos": "adjective",
+      "ko": "약한",
+      "form": null,
+      "synonyms": [
+        "feeble",
+        "frail"
+      ],
+      "ipa": "/wiːk/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~하기에",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "ko": "움직이다",
+      "form": null,
+      "synonyms": [
+        "stir",
+        "budge"
+      ],
+      "ipa": "/muːv/"
+    },
+    "slipped": {
+      "lemma": "slip",
+      "pos": "verb",
+      "ko": "살짝 들어가다 (slip in)",
+      "form": "과거형",
+      "synonyms": [
+        "sneaked",
+        "crept"
+      ],
+      "ipa": "/slɪpt/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "adverb",
+      "ko": "안으로",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달리다 (run off: 달아나다)",
+      "form": "과거형",
+      "synonyms": [
+        "dashed",
+        "fled"
+      ],
+      "ipa": "/ræn/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "떠나서, 저쪽으로",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "바라보다 (look on: 구경만 하다)",
+      "form": "과거형",
+      "synonyms": [
+        "watched",
+        "gazed"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "adverb",
+      "ko": "(look on) 곁에서 지켜보며",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "helplessly": {
+      "lemma": "helplessly",
+      "pos": "adverb",
+      "ko": "어쩔 도리 없이",
+      "form": null,
+      "synonyms": [
+        "powerlessly",
+        "weakly"
+      ],
+      "ipa": "/ˈhɛlpləsli/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나, 한쪽",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 하나, 상대",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "here": {
+      "lemma": "here",
+      "pos": "adverb",
+      "ko": "여기서, 자 (말을 꺼낼 때)",
+      "form": null,
+      "synonyms": [
+        "now"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "we've": {
+      "lemma": "we have",
+      "pos": "phrase",
+      "ko": "우리는 ~해 왔다 (we have)",
+      "form": "줄임말",
+      "ipa": "/wiːv/"
+    },
+    "mauling": {
+      "lemma": "maul",
+      "pos": "verb",
+      "ko": "물어뜯다, 할퀴다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "tearing",
+        "savaging"
+      ],
+      "ipa": "/ˈmɔlɪŋ/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각 (each other: 서로)",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "noun",
+      "ko": "동안, 시간 (all this while: 이제껏)",
+      "form": null,
+      "synonyms": [
+        "time",
+        "period"
+      ],
+      "ipa": "/waɪl/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "아무도 ~않다",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "better": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "더 나은 (the better for it: 그 덕을 본)",
+      "form": "비교급",
+      "synonyms": [
+        "improved"
+      ],
+      "ipa": "/ˈbɛtər/"
+    },
+    "except": {
+      "lemma": "except",
+      "pos": "preposition",
+      "ko": "~을 제외하고",
+      "form": null,
+      "ipa": "/ɪkˈsɛpt/"
+    }
+  }
+}
