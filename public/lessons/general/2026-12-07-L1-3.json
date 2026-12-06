@@ -1,0 +1,1283 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-07-L1-3",
+  "date": "2026-12-07",
+  "level": 1,
+  "title": "The Wild Boar and the Fox",
+  "titleKo": "멧돼지와 여우",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_11_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_11_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Jill Engle",
+    "durationSec": 284,
+    "startSec": 15,
+    "endSec": 67,
+    "note": "LibriVox The Aesop for Children, 11번 트랙(우화 41~44번 묶음, 4:44, 첫 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 127,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "멧돼지 한 마리가 나무 그루터기에 대고 부지런히 엄니를 갈고 있을 때, 여우 한 마리가 우연히 지나갔다. 그런데 그 여우는 늘 이웃들을 놀려 먹을 기회를 노리고 있었다. 그래서 여우는 마치 숨어 있는 적이라도 있는 듯 겁먹은 척하며 불안하게 주위를 둘러보는 시늉을 요란하게 했다. 하지만 멧돼지는 아랑곳하지 않고 하던 일을 계속했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "ko": "\"왜 그러고 있는 거야?\" 마침내 여우가 히죽 웃으며 물었다. \"내가 보기엔 아무 위험도 없는데.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s8",
+        "s9"
+      ],
+      "ko": "\"맞는 말이야.\" 멧돼지가 대답했다. \"하지만 정말 위험이 닥치면 이런 일을 할 시간이 없을 거야. 그때는 내 무기가 쓸 수 있게 준비되어 있어야 해. 그렇지 않으면 그 대가를 치르게 되겠지.\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "전쟁에 대한 대비가 평화를 지키는 가장 좋은 보증이다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Wild Boar was sharpening his tusks busily against the stump of a tree, when a Fox happened by.",
+      "ko": "멧돼지 한 마리가 나무 그루터기에 대고 부지런히 엄니를 갈고 있을 때, 여우 한 마리가 우연히 지나갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Now the Fox was always looking for a chance to make fun of his neighbors.",
+      "ko": "그런데 그 여우는 늘 이웃들을 놀려 먹을 기회를 노리고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "So he made a great show of looking anxiously about, as if in fear of some hidden enemy.",
+      "ko": "그래서 여우는 마치 숨어 있는 적이라도 있는 듯 겁먹은 척하며 불안하게 주위를 둘러보는 시늉을 요란하게 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "But the Boar kept right on with his work.",
+      "ko": "하지만 멧돼지는 아랑곳하지 않고 하던 일을 계속했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "\"Why are you doing that?\"",
+      "ko": "\"왜 그러고 있는 거야?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "asked the Fox at last with a grin.",
+      "ko": "마침내 여우가 히죽 웃으며 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "\"There isn't any danger that I can see.\"",
+      "ko": "\"내가 보기엔 아무 위험도 없는데.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "\"True enough,\" replied the Boar, \"but when danger does come there will not be time for such work as this.",
+      "ko": "\"맞는 말이야.\" 멧돼지가 대답했다. \"하지만 정말 위험이 닥치면 이런 일을 할 시간이 없을 거야.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "My weapons will have to be ready for use then, or I shall suffer for it.\"",
+      "ko": "그때는 내 무기가 쓸 수 있게 준비되어 있어야 해. 그렇지 않으면 그 대가를 치르게 되겠지.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "Preparedness for war is the best guarantee of peace.",
+      "ko": "전쟁에 대한 대비가 평화를 지키는 가장 좋은 보증이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "sharpen",
+      "pos": "verb",
+      "meaningKo": "날카롭게 하다, 갈다",
+      "ipa": "/ˈʃɑːrpən/",
+      "synonyms": [
+        "hone",
+        "whet"
+      ],
+      "matchText": "sharpening",
+      "sentenceId": "s1",
+      "example": {
+        "en": "He is sharpening his pencil.",
+        "ko": "그는 연필을 깎고 있다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "happen by",
+      "pos": "phrasal-verb",
+      "meaningKo": "우연히 지나가다",
+      "ipa": "/ˈhæpən baɪ/",
+      "synonyms": [
+        "pass by",
+        "come along"
+      ],
+      "matchText": "happened by",
+      "sentenceId": "s1",
+      "example": {
+        "en": "A friend happened by while I was waiting.",
+        "ko": "내가 기다리는 동안 친구가 우연히 지나갔다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "make fun of",
+      "pos": "idiom",
+      "meaningKo": "~을 놀리다",
+      "ipa": "/meɪk fʌn ʌv/",
+      "synonyms": [
+        "tease",
+        "laugh at"
+      ],
+      "matchText": "make fun of",
+      "sentenceId": "s2",
+      "example": {
+        "en": "It's not nice to make fun of others.",
+        "ko": "남을 놀리는 건 좋지 않다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "anxiously",
+      "pos": "adverb",
+      "meaningKo": "불안하게, 걱정스럽게",
+      "ipa": "/ˈæŋkʃəsli/",
+      "synonyms": [
+        "nervously",
+        "worriedly"
+      ],
+      "matchText": "anxiously",
+      "sentenceId": "s3",
+      "example": {
+        "en": "She waited anxiously for the results.",
+        "ko": "그녀는 결과를 불안하게 기다렸다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "weapon",
+      "pos": "noun",
+      "meaningKo": "무기",
+      "ipa": "/ˈwɛpən/",
+      "synonyms": [
+        "arms",
+        "tool for fighting"
+      ],
+      "matchText": "weapons",
+      "sentenceId": "s9",
+      "example": {
+        "en": "A knight's weapon was his sword.",
+        "ko": "기사의 무기는 칼이었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Wild Boar",
+          "role": "S",
+          "sub": false,
+          "ko": "멧돼지 한 마리가"
+        },
+        {
+          "text": "was sharpening",
+          "role": "V",
+          "sub": false,
+          "ko": "갈고 있었다"
+        },
+        {
+          "text": "his tusks",
+          "role": "O",
+          "sub": false,
+          "ko": "자기 엄니를"
+        },
+        {
+          "text": "busily",
+          "role": "M",
+          "sub": false,
+          "ko": "부지런히"
+        },
+        {
+          "text": "against the stump of a tree,",
+          "role": "M",
+          "sub": false,
+          "ko": "나무 그루터기에 대고,"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그때"
+        },
+        {
+          "text": "a Fox",
+          "role": "S",
+          "sub": false,
+          "ko": "여우 한 마리가"
+        },
+        {
+          "text": "happened by.",
+          "role": "V",
+          "sub": false,
+          "ko": "우연히 지나갔다."
+        }
+      ],
+      "skeleton": "A Wild Boar was sharpening his tusks, when a Fox happened by",
+      "explanation": "앞 절은 '멧돼지가 엄니를 갈고 있었다'(과거진행). 뒤의 ', when ~'은 '그때 ~했다'라는 뜻으로, 진행 중이던 일에 새 사건이 끼어드는 장면을 보여 줘요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "So",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "made",
+          "role": "V",
+          "sub": false,
+          "ko": "했다"
+        },
+        {
+          "text": "a great show",
+          "role": "O",
+          "sub": false,
+          "ko": "요란한 시늉을"
+        },
+        {
+          "text": "of looking anxiously about,",
+          "role": "M",
+          "sub": false,
+          "ko": "불안하게 주위를 둘러보는,"
+        },
+        {
+          "text": "as if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "마치 ~인 것처럼"
+        },
+        {
+          "text": "in fear of some hidden enemy.",
+          "role": "M",
+          "sub": true,
+          "ko": "숨어 있는 어떤 적을 두려워하는."
+        }
+      ],
+      "skeleton": "he made a great show",
+      "explanation": "'make a show of -ing'는 '~하는 척을 하다, ~하는 시늉을 하다'예요. 'as if in fear of ~'는 'as if (he were) in fear of ~'에서 주어와 동사가 생략된 형태로, '마치 ~을 두려워하는 것처럼'이라는 뜻이에요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "\"True enough,\"",
+          "role": "O",
+          "sub": false,
+          "ko": "\"맞는 말이야,\""
+        },
+        {
+          "text": "replied",
+          "role": "V",
+          "sub": false,
+          "ko": "대답했다"
+        },
+        {
+          "text": "the Boar,",
+          "role": "S",
+          "sub": false,
+          "ko": "멧돼지가,"
+        },
+        {
+          "text": "\"but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "\"하지만"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "danger",
+          "role": "S",
+          "sub": true,
+          "ko": "위험이"
+        },
+        {
+          "text": "does come",
+          "role": "V",
+          "sub": true,
+          "ko": "정말로 오다"
+        },
+        {
+          "text": "there",
+          "role": "M",
+          "sub": false,
+          "ko": "(there+be) ~이 있다"
+        },
+        {
+          "text": "will not be",
+          "role": "V",
+          "sub": false,
+          "ko": "없을 것이다"
+        },
+        {
+          "text": "time",
+          "role": "S",
+          "sub": false,
+          "ko": "시간이"
+        },
+        {
+          "text": "for such work as this.",
+          "role": "M",
+          "sub": false,
+          "ko": "이와 같은 일을 할."
+        }
+      ],
+      "skeleton": "there will not be time",
+      "explanation": "'replied the Boar'처럼 대화문 뒤에서는 주어와 동사 순서가 자주 바뀌어요. 'does come'의 does는 '정말로 오다'라고 강조하는 말이에요. 'there will not be time'은 '시간이 없을 것이다'."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "look for + 명사 + to부정사",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "looking for a chance to make fun of"
+      ],
+      "explanation": "'a chance to make fun of ~'에서 to부정사가 앞의 명사 chance를 꾸며 '~을 놀릴 기회'라는 뜻이 돼요. 'look for'는 '~을 찾다'.",
+      "example": {
+        "en": "I am looking for a chance to talk to her.",
+        "ko": "나는 그녀와 이야기할 기회를 찾고 있다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "강조의 do/does",
+      "tags": [
+        "강조"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "does come"
+      ],
+      "explanation": "일반 동사 앞에 do/does/did를 붙이면 '정말로, 확실히'라는 강조가 돼요. 'when danger comes'보다 'when danger does come'이 '위험이 정말 닥치면'이라는 느낌이 강해요.",
+      "example": {
+        "en": "I do like your new bag.",
+        "ko": "나 네 새 가방 정말 마음에 들어."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "have to + 동사원형",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "will have to be ready"
+      ],
+      "explanation": "'have to'는 '~해야 한다'라는 뜻이에요. 미래에는 will과 함께 'will have to'로 써요(must는 will 뒤에 올 수 없어요).",
+      "example": {
+        "en": "You will have to wait a little.",
+        "ko": "너는 조금 기다려야 할 거야."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "ko": "야생의",
+      "form": null,
+      "synonyms": [
+        "untamed",
+        "savage"
+      ],
+      "ipa": "/waɪld/"
+    },
+    "boar": {
+      "lemma": "boar",
+      "pos": "noun",
+      "ko": "멧돼지 (wild boar)",
+      "form": null,
+      "synonyms": [
+        "wild pig",
+        "hog"
+      ],
+      "ipa": "/bɔːr/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "sharpening": {
+      "lemma": "sharpen",
+      "pos": "verb",
+      "ko": "날카롭게 갈다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "honing",
+        "whetting"
+      ],
+      "ipa": "/ˈʃɑːrpənɪŋ/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "tusks": {
+      "lemma": "tusk",
+      "pos": "noun",
+      "ko": "엄니 (길게 튀어나온 이빨)",
+      "form": "복수형",
+      "synonyms": [
+        "fangs"
+      ],
+      "ipa": "/tʌsks/"
+    },
+    "busily": {
+      "lemma": "busily",
+      "pos": "adverb",
+      "ko": "부지런히, 바쁘게",
+      "form": null,
+      "synonyms": [
+        "eagerly",
+        "hard"
+      ],
+      "ipa": "/ˈbɪzəli/"
+    },
+    "against": {
+      "lemma": "against",
+      "pos": "preposition",
+      "ko": "~에 대고",
+      "form": null,
+      "ipa": "/əˈɡɛnst/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "stump": {
+      "lemma": "stump",
+      "pos": "noun",
+      "ko": "그루터기",
+      "form": null,
+      "synonyms": [
+        "stub",
+        "trunk end"
+      ],
+      "ipa": "/stʌmp/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "ko": "나무",
+      "form": null,
+      "synonyms": [
+        "trunk"
+      ],
+      "ipa": "/triː/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "fox": {
+      "lemma": "fox",
+      "pos": "noun",
+      "ko": "여우",
+      "form": null,
+      "synonyms": [
+        "vixen"
+      ],
+      "ipa": "/fɑːks/"
+    },
+    "happened": {
+      "lemma": "happen",
+      "pos": "verb",
+      "ko": "(happen by) 우연히 지나가다",
+      "form": "과거형",
+      "synonyms": [
+        "chanced",
+        "passed"
+      ],
+      "ipa": "/ˈhæpənd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "adverb",
+      "ko": "곁을 지나서",
+      "form": null,
+      "synonyms": [
+        "past"
+      ],
+      "ipa": "/baɪ/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "그런데, 자; 이제",
+      "form": null,
+      "synonyms": [
+        "at this point"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "늘, 항상",
+      "form": null,
+      "synonyms": [
+        "ever",
+        "constantly"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "looking": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(look for) 찾다; (look about) 둘러보다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "searching",
+        "seeking"
+      ],
+      "ipa": "/ˈlʊkɪŋ/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~에게",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "chance": {
+      "lemma": "chance",
+      "pos": "noun",
+      "ko": "기회",
+      "form": null,
+      "synonyms": [
+        "opportunity",
+        "occasion"
+      ],
+      "ipa": "/tʃæns/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; (to부정사) ~하려고",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make fun of) ~을 놀리다",
+      "form": null,
+      "ipa": "/meɪk/"
+    },
+    "fun": {
+      "lemma": "fun",
+      "pos": "noun",
+      "ko": "(make fun of) 놀림",
+      "form": null,
+      "synonyms": [
+        "mockery",
+        "jest"
+      ],
+      "ipa": "/fʌn/"
+    },
+    "neighbors": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "ko": "이웃",
+      "form": "복수형",
+      "synonyms": [
+        "those nearby"
+      ],
+      "ipa": "/ˈneɪbərz/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (남자, 수컷)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make a show of) ~하는 척하다",
+      "form": "과거형",
+      "synonyms": [
+        "put on"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 요란한",
+      "form": null,
+      "synonyms": [
+        "big",
+        "showy"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "noun",
+      "ko": "시늉, ~하는 척",
+      "form": null,
+      "synonyms": [
+        "display",
+        "pretense"
+      ],
+      "ipa": "/ʃoʊ/"
+    },
+    "anxiously": {
+      "lemma": "anxiously",
+      "pos": "adverb",
+      "ko": "불안하게",
+      "form": null,
+      "synonyms": [
+        "nervously",
+        "worriedly"
+      ],
+      "ipa": "/ˈæŋkʃəsli/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "여기저기, 주위를",
+      "form": null,
+      "synonyms": [
+        "around"
+      ],
+      "ipa": "/əˈbaʊt/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "(as if) 마치 ~처럼; (such ~ as) ~와 같은",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "fear": {
+      "lemma": "fear",
+      "pos": "noun",
+      "ko": "두려움 (in fear of: ~을 두려워하여)",
+      "form": null,
+      "synonyms": [
+        "dread",
+        "fright"
+      ],
+      "ipa": "/fɪr/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "어떤",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "hidden": {
+      "lemma": "hide",
+      "pos": "verb",
+      "ko": "숨어 있는, 숨겨진",
+      "form": "과거분사",
+      "synonyms": [
+        "concealed",
+        "unseen"
+      ],
+      "ipa": "/ˈhɪdən/"
+    },
+    "enemy": {
+      "lemma": "enemy",
+      "pos": "noun",
+      "ko": "적",
+      "form": null,
+      "synonyms": [
+        "foe",
+        "attacker"
+      ],
+      "ipa": "/ˈɛnəmi/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "(keep on with) 계속하다",
+      "form": "과거형",
+      "synonyms": [
+        "continued",
+        "went on"
+      ],
+      "ipa": "/kɛpt/"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adverb",
+      "ko": "곧장, 그대로",
+      "form": null,
+      "synonyms": [
+        "straight",
+        "directly"
+      ],
+      "ipa": "/raɪt/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에 대고",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "ko": "일, 작업",
+      "form": null,
+      "synonyms": [
+        "task",
+        "job"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "why": {
+      "lemma": "why",
+      "pos": "adverb",
+      "ko": "왜",
+      "form": null,
+      "synonyms": [
+        "for what reason"
+      ],
+      "ipa": "/waɪ/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형",
+      "ipa": "/ɑːr/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너희",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "doing": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "performing"
+      ],
+      "ipa": "/ˈduːɪŋ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것 (그 일)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "묻다",
+      "form": "과거형",
+      "synonyms": [
+        "questioned",
+        "inquired"
+      ],
+      "ipa": "/æskt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~을 (향해)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "adjective",
+      "ko": "마지막; (at last) 마침내",
+      "form": null,
+      "synonyms": [
+        "final"
+      ],
+      "ipa": "/læst/"
+    },
+    "grin": {
+      "lemma": "grin",
+      "pos": "noun",
+      "ko": "히죽 웃음, 활짝 웃음",
+      "form": null,
+      "synonyms": [
+        "smirk",
+        "smile"
+      ],
+      "ipa": "/ɡrɪn/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "pronoun",
+      "ko": "(there + be) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "isn't": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이 아니다 (is not의 줄임말)",
+      "form": "줄임말",
+      "ipa": "/ˈɪzənt/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤, 아무런",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "danger": {
+      "lemma": "danger",
+      "pos": "noun",
+      "ko": "위험",
+      "form": null,
+      "synonyms": [
+        "threat",
+        "peril"
+      ],
+      "ipa": "/ˈdeɪndʒər/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다, 알다",
+      "form": null,
+      "synonyms": [
+        "notice",
+        "spot"
+      ],
+      "ipa": "/siː/"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "ko": "사실인, 맞는",
+      "form": null,
+      "synonyms": [
+        "correct",
+        "right"
+      ],
+      "ipa": "/truː/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "ko": "충분히; (True enough) 그건 맞아",
+      "form": null,
+      "synonyms": [
+        "quite",
+        "indeed"
+      ],
+      "ipa": "/ɪˈnʌf/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "does": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정·강조) 하다",
+      "form": "3인칭 단수",
+      "ipa": "/dʌz/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다, 닥치다",
+      "form": null,
+      "synonyms": [
+        "arrive",
+        "appear"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있다, ~이다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간",
+      "form": null,
+      "synonyms": [
+        "moment",
+        "opportunity"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "(such ~ as) ~와 같은",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "my": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나의",
+      "form": "소유격",
+      "ipa": "/maɪ/"
+    },
+    "weapons": {
+      "lemma": "weapon",
+      "pos": "noun",
+      "ko": "무기",
+      "form": "복수형",
+      "synonyms": [
+        "arms"
+      ],
+      "ipa": "/ˈwɛpənz/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(have to) ~해야 하다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "ready": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "ko": "준비된",
+      "form": null,
+      "synonyms": [
+        "prepared",
+        "set"
+      ],
+      "ipa": "/ˈrɛdi/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "ko": "사용",
+      "form": null,
+      "synonyms": [
+        "action",
+        "service"
+      ],
+      "ipa": "/juːs/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그때",
+      "form": null,
+      "synonyms": [
+        "at that time"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는, 그렇지 않으면",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다, ~하게 하겠다",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "suffer": {
+      "lemma": "suffer",
+      "pos": "verb",
+      "ko": "고통을 겪다, 대가를 치르다",
+      "form": null,
+      "synonyms": [
+        "pay",
+        "be hurt"
+      ],
+      "ipa": "/ˈsʌfər/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (준비하지 않은 것)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "preparedness": {
+      "lemma": "preparedness",
+      "pos": "noun",
+      "ko": "준비(된 상태), 대비",
+      "form": null,
+      "synonyms": [
+        "readiness"
+      ],
+      "ipa": "/priˈpɛrədnəs/"
+    },
+    "war": {
+      "lemma": "war",
+      "pos": "noun",
+      "ko": "전쟁",
+      "form": null,
+      "synonyms": [
+        "battle",
+        "conflict"
+      ],
+      "ipa": "/wɔːr/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~에 있다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "best": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "가장 좋은",
+      "form": "최상급",
+      "synonyms": [
+        "finest",
+        "top"
+      ],
+      "ipa": "/bɛst/"
+    },
+    "guarantee": {
+      "lemma": "guarantee",
+      "pos": "noun",
+      "ko": "보증, 보장",
+      "form": null,
+      "synonyms": [
+        "assurance",
+        "promise"
+      ],
+      "ipa": "/ˌɡɛrənˈtiː/"
+    },
+    "peace": {
+      "lemma": "peace",
+      "pos": "noun",
+      "ko": "평화",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "harmony"
+      ],
+      "ipa": "/piːs/"
+    }
+  }
+}
