@@ -1,0 +1,1139 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part6",
+  "id": "2026-12-07-L1-part6",
+  "date": "2026-12-07",
+  "level": 1,
+  "title": "New Office Supply Ordering System",
+  "titleKo": "새 사무용품 주문 시스템 안내 사내 메모",
+  "genre": "memo",
+  "tags": [
+    "TOEIC Part 6",
+    "메모",
+    "주문·배송"
+  ],
+  "source": {
+    "work": "TOEIC-style practice passage",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 89,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "3월 1일부터 모든 사무용품은 새 온라인 시스템을 통해 주문해야 합니다. 이 시스템은 사용하기 쉽고 모두의 시간을 아껴 줄 것입니다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "주문하려면 사번으로 로그인한 뒤 필요한 물품을 고르세요. 그러면 매니저가 요청을 받아 검토합니다. 요청이 승인되면 물품은 3일 안에 자리로 배송됩니다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6",
+        "s7"
+      ],
+      "ko": "간단한 사용 설명서는 회사 웹사이트에서 볼 수 있습니다. 궁금한 점이 있으면 내선 214번 Ben Ortiz에게 전화하세요."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Starting on March 1, all office supplies must be ordered through our new online system.",
+      "ko": "3월 1일부터 모든 사무용품은 새 온라인 시스템을 통해 주문해야 합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The system is simple to use and will save everyone time.",
+      "ko": "이 시스템은 사용하기 쉽고 모두의 시간을 아껴 줄 것입니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "To place an order, log in with your employee number and choose the items you need.",
+      "ko": "주문하려면 사번으로 로그인한 뒤 필요한 물품을 고르세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Your manager will then receive the request and review it.",
+      "ko": "그러면 매니저가 요청을 받아 검토합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "Once it is approved, the items will be delivered to your desk within three days.",
+      "ko": "요청이 승인되면 물품은 3일 안에 여러분의 자리로 배송됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "A short user guide is available on the company website.",
+      "ko": "간단한 사용 설명서는 회사 웹사이트에서 볼 수 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "If you have any questions, please call Ben Ortiz at extension 214.",
+      "ko": "궁금한 점이 있으면 내선 214번 Ben Ortiz에게 전화하세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "office supplies",
+      "pos": "noun",
+      "meaningKo": "사무용품",
+      "ipa": "/ˈɔːfɪs səˈplaɪz/",
+      "synonyms": [
+        "stationery",
+        "office materials"
+      ],
+      "matchText": "office supplies",
+      "sentenceId": "s1",
+      "example": {
+        "en": "We are running low on office supplies.",
+        "ko": "사무용품이 떨어져 가고 있다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "place an order",
+      "pos": "phrase",
+      "meaningKo": "주문하다",
+      "ipa": "/pleɪs ən ˈɔːrdər/",
+      "synonyms": [
+        "order",
+        "make a purchase"
+      ],
+      "matchText": "place an order",
+      "sentenceId": "s3",
+      "example": {
+        "en": "You can place an order by phone.",
+        "ko": "전화로 주문할 수 있다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "log in",
+      "pos": "phrase",
+      "meaningKo": "로그인하다, 접속하다",
+      "ipa": "/lɔːɡ ɪn/",
+      "synonyms": [
+        "sign in",
+        "access"
+      ],
+      "matchText": "log in",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Log in to check your order history.",
+        "ko": "주문 내역을 확인하려면 로그인하세요."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "review",
+      "pos": "verb",
+      "meaningKo": "검토하다",
+      "ipa": "/rɪˈvjuː/",
+      "synonyms": [
+        "examine",
+        "check"
+      ],
+      "matchText": "review",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The team will review your application this week.",
+        "ko": "팀이 이번 주에 지원서를 검토할 것이다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "deliver",
+      "pos": "verb",
+      "meaningKo": "배달하다, 배송하다",
+      "ipa": "/dɪˈlɪvər/",
+      "synonyms": [
+        "ship",
+        "bring"
+      ],
+      "matchText": "delivered",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The furniture will be delivered on Monday.",
+        "ko": "가구는 월요일에 배송될 것이다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "To place an order,",
+          "role": "M",
+          "ko": "주문하기 위해"
+        },
+        {
+          "text": "log in",
+          "role": "V",
+          "ko": "로그인하라"
+        },
+        {
+          "text": "with your employee number",
+          "role": "M",
+          "ko": "사번으로"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "ko": "그리고"
+        },
+        {
+          "text": "choose",
+          "role": "V",
+          "ko": "고르라"
+        },
+        {
+          "text": "the items",
+          "role": "O",
+          "ko": "물품들을"
+        },
+        {
+          "text": "you need.",
+          "role": "M",
+          "ko": "(여러분이) 필요한"
+        }
+      ],
+      "skeleton": "Log in and choose the items.",
+      "explanation": "명령문이라 주어 없이 동사(log in, choose)로 시작한다. 맨 앞의 To place an order는 '~하기 위해'라는 목적을 나타낸다. you need가 the items를 뒤에서 꾸민다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "Once",
+          "role": "CONJ",
+          "ko": "일단 ~하면",
+          "sub": true
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "ko": "그것(요청)이",
+          "sub": true
+        },
+        {
+          "text": "is approved,",
+          "role": "V",
+          "ko": "승인되면",
+          "sub": true
+        },
+        {
+          "text": "the items",
+          "role": "S",
+          "ko": "물품들은"
+        },
+        {
+          "text": "will be delivered",
+          "role": "V",
+          "ko": "배송될 것이다"
+        },
+        {
+          "text": "to your desk",
+          "role": "M",
+          "ko": "여러분의 자리로"
+        },
+        {
+          "text": "within three days.",
+          "role": "M",
+          "ko": "3일 이내에"
+        }
+      ],
+      "skeleton": "The items will be delivered.",
+      "explanation": "Once(일단 ~하면)가 이끄는 종속절 + 주절. 시간·조건 부사절에서는 미래 일이라도 현재 시제(is approved)를 쓴다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "조동사 + 수동태: must be + p.p.",
+      "tags": [
+        "수동태",
+        "조동사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "must be ordered"
+      ],
+      "explanation": "조동사 뒤 수동태는 조동사 + be + 과거분사. 주어(사무용품)가 '주문되는' 대상이다.",
+      "example": {
+        "en": "All forms must be signed by a manager.",
+        "ko": "모든 양식은 매니저의 서명을 받아야 한다."
+      },
+      "note": "조동사 + be 뒤 빈칸은 과거분사 자리!"
+    },
+    {
+      "id": "g2",
+      "title": "목적의 to부정사",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "To place an order"
+      ],
+      "explanation": "문장 맨 앞의 To + 동사원형은 '~하기 위해'라는 목적을 나타낸다.",
+      "example": {
+        "en": "To get a refund, please keep your receipt.",
+        "ko": "환불을 받으려면 영수증을 보관하세요."
+      },
+      "note": "To + 동사원형, 명령문 형태는 안내문에 자주 나온다."
+    },
+    {
+      "id": "g3",
+      "title": "시간 접속사 Once + 현재 시제",
+      "tags": [
+        "접속사",
+        "시제"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "Once it is approved"
+      ],
+      "explanation": "Once는 '일단 ~하면'. 시간·조건 부사절에서는 미래 내용이라도 현재 시제를 쓴다.",
+      "example": {
+        "en": "Once you arrive, please call me.",
+        "ko": "도착하면 저에게 전화 주세요."
+      },
+      "note": "Once, when, after 뒤에 will을 쓰지 않는다."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s1",
+        "answerText": "ordered"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "order"
+        },
+        {
+          "key": "B",
+          "text": "ordering"
+        },
+        {
+          "key": "C",
+          "text": "ordered"
+        },
+        {
+          "key": "D",
+          "text": "orders"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "must be 뒤에는 과거분사가 와서 수동태(be + p.p.)가 된다. 사무용품은 '주문되는' 대상이다.",
+      "choiceNotesKo": {
+        "B": "must be ordering은 사무용품이 무언가를 주문한다는 뜻이 되어 어색하다."
+      },
+      "skill": "조동사 수동태(must be + p.p.)"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s2",
+        "answerText": "simple"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "simple"
+        },
+        {
+          "key": "B",
+          "text": "simply"
+        },
+        {
+          "key": "C",
+          "text": "simplify"
+        },
+        {
+          "key": "D",
+          "text": "simplicity"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "be동사(is) 뒤 보어 자리이므로 형용사 simple. simple to use(사용하기 쉬운).",
+      "choiceNotesKo": {
+        "B": "부사는 be동사의 보어가 될 수 없다."
+      },
+      "skill": "형용사 자리(be동사 보어)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s3",
+        "answerText": "choose"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "chose"
+        },
+        {
+          "key": "B",
+          "text": "choose"
+        },
+        {
+          "key": "C",
+          "text": "chosen"
+        },
+        {
+          "key": "D",
+          "text": "choosing"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "and 앞의 log in이 명령문의 동사원형이므로, and 뒤도 같은 형태인 동사원형 choose가 와야 한다(병렬).",
+      "choiceNotesKo": {
+        "D": "and로 연결된 두 동작은 같은 형태여야 한다."
+      },
+      "skill": "병렬 구조(명령문 동사원형)"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part6-sentence",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s4",
+        "answerText": "Your manager will then receive the request and review it."
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "The supply room is located on the second floor."
+        },
+        {
+          "key": "B",
+          "text": "Thank you for attending the safety training last week."
+        },
+        {
+          "key": "C",
+          "text": "Our new laptops will arrive next month."
+        },
+        {
+          "key": "D",
+          "text": "Your manager will then receive the request and review it."
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "빈칸 뒤 문장의 it is approved에서 it이 가리킬 단수 명사가 필요하다. D의 the request(요청)가 바로 그 대상이고, then(그다음)으로 주문 순서도 자연스럽게 이어진다.",
+      "choiceNotesKo": {
+        "A": "비품실 위치는 주문 절차 설명 흐름과 맞지 않는다.",
+        "C": "노트북 도착 소식은 앞뒤 주문 순서와 관계없다."
+      },
+      "skill": "문장 넣기(대명사 it 단서)"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s6",
+        "answerText": "available"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "possible"
+        },
+        {
+          "key": "B",
+          "text": "available"
+        },
+        {
+          "key": "C",
+          "text": "capable"
+        },
+        {
+          "key": "D",
+          "text": "valuable"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "설명서가 웹사이트에서 '이용 가능한, 볼 수 있는'이라는 뜻이 필요하므로 available.",
+      "choiceNotesKo": {
+        "A": "possible은 '일이 가능한'이라는 뜻으로 물건 주어에 쓰지 않는다.",
+        "C": "capable은 사람의 '능력이 있는'이라는 뜻이다."
+      },
+      "skill": "형용사 어휘(available)"
+    }
+  ],
+  "glossary": {
+    "starting": {
+      "lemma": "start",
+      "pos": "verb",
+      "ko": "(Starting on ~) ~부터 시작하여",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "beginning"
+      ],
+      "ipa": "/ˈstɑːrtɪŋ/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에 (날짜); ~에 관한",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "march": {
+      "lemma": "March",
+      "pos": "proper-noun",
+      "ko": "3월",
+      "form": null,
+      "ipa": "/mɑːrtʃ/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실",
+      "form": null,
+      "synonyms": [
+        "workplace",
+        "bureau"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "supplies": {
+      "lemma": "supply",
+      "pos": "noun",
+      "ko": "(사무)용품, 비품",
+      "form": "복수형",
+      "synonyms": [
+        "materials",
+        "stock"
+      ],
+      "ipa": "/səˈplaɪz/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "~해야 한다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다",
+      "form": null,
+      "synonyms": [],
+      "ipa": "/biː/"
+    },
+    "ordered": {
+      "lemma": "order",
+      "pos": "verb",
+      "ko": "주문하다",
+      "form": "과거분사",
+      "synonyms": [
+        "request",
+        "purchase"
+      ],
+      "ipa": "/ˈɔːrdərd/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 통해",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의, 저희의",
+      "form": "소유격",
+      "ipa": "/ˈaʊər/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "latest",
+        "recent"
+      ],
+      "ipa": "/nuː/"
+    },
+    "online": {
+      "lemma": "online",
+      "pos": "adjective",
+      "ko": "온라인의",
+      "form": null,
+      "synonyms": [
+        "internet",
+        "web-based"
+      ],
+      "ipa": "/ˈɔːnˌlaɪn/"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "ko": "시스템, 체계",
+      "form": null,
+      "synonyms": [
+        "platform",
+        "program"
+      ],
+      "ipa": "/ˈsɪstəm/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~하다",
+      "form": "3인칭 단수 현재",
+      "synonyms": [],
+      "ipa": "/ɪz/"
+    },
+    "simple": {
+      "lemma": "simple",
+      "pos": "adjective",
+      "ko": "간단한, 쉬운",
+      "form": null,
+      "synonyms": [
+        "easy",
+        "straightforward"
+      ],
+      "ipa": "/ˈsɪmpəl/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "사용하다",
+      "form": null,
+      "synonyms": [
+        "operate",
+        "utilize"
+      ],
+      "ipa": "/juːs/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "save": {
+      "lemma": "save",
+      "pos": "verb",
+      "ko": "(시간·돈을) 아끼다, 절약하다",
+      "form": null,
+      "synonyms": [
+        "spare",
+        "conserve"
+      ],
+      "ipa": "/seɪv/"
+    },
+    "everyone": {
+      "lemma": "everyone",
+      "pos": "pronoun",
+      "ko": "모든 사람",
+      "form": null,
+      "ipa": "/ˈɛvriˌwʌn/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간",
+      "form": null,
+      "synonyms": [
+        "hours"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "verb",
+      "ko": "(주문을) 하다, 놓다",
+      "form": null,
+      "synonyms": [
+        "put",
+        "make"
+      ],
+      "ipa": "/pleɪs/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사, 모음 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "ko": "주문",
+      "form": null,
+      "synonyms": [
+        "purchase",
+        "request"
+      ],
+      "ipa": "/ˈɔːrdər/"
+    },
+    "log": {
+      "lemma": "log",
+      "pos": "verb",
+      "ko": "(log in) 로그인하다",
+      "form": null,
+      "synonyms": [
+        "sign"
+      ],
+      "ipa": "/lɔːɡ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에(서), ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~으로, ~에 대해",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의, 여러분의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "employee": {
+      "lemma": "employee",
+      "pos": "noun",
+      "ko": "직원",
+      "form": null,
+      "synonyms": [
+        "worker",
+        "staff member"
+      ],
+      "ipa": "/ɛmˈplɔɪi/"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "ko": "번호",
+      "form": null,
+      "synonyms": [
+        "code",
+        "ID"
+      ],
+      "ipa": "/ˈnʌmbər/"
+    },
+    "choose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "ko": "고르다, 선택하다",
+      "form": null,
+      "synonyms": [
+        "select",
+        "pick"
+      ],
+      "ipa": "/tʃuːz/"
+    },
+    "items": {
+      "lemma": "item",
+      "pos": "noun",
+      "ko": "물품, 품목",
+      "form": "복수형",
+      "synonyms": [
+        "goods",
+        "products"
+      ],
+      "ipa": "/ˈaɪtəmz/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "need": {
+      "lemma": "need",
+      "pos": "verb",
+      "ko": "필요하다",
+      "form": null,
+      "synonyms": [
+        "require"
+      ],
+      "ipa": "/niːd/"
+    },
+    "manager": {
+      "lemma": "manager",
+      "pos": "noun",
+      "ko": "매니저, 관리자",
+      "form": null,
+      "synonyms": [
+        "supervisor",
+        "boss"
+      ],
+      "ipa": "/ˈmænədʒər/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에, 그러면",
+      "form": null,
+      "synonyms": [
+        "next",
+        "after that"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "ko": "받다",
+      "form": null,
+      "synonyms": [
+        "get",
+        "obtain"
+      ],
+      "ipa": "/rəˈsiːv/"
+    },
+    "request": {
+      "lemma": "request",
+      "pos": "noun",
+      "ko": "요청",
+      "form": null,
+      "synonyms": [
+        "order",
+        "application"
+      ],
+      "ipa": "/rɪˈkwɛst/"
+    },
+    "review": {
+      "lemma": "review",
+      "pos": "verb",
+      "ko": "검토하다",
+      "form": null,
+      "synonyms": [
+        "examine",
+        "check"
+      ],
+      "ipa": "/ˌriːˈvjuː/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것; (날씨) 비인칭 주어",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "conjunction",
+      "ko": "일단 ~하면, ~하자마자",
+      "form": null,
+      "ipa": "/wʌns/"
+    },
+    "approved": {
+      "lemma": "approve",
+      "pos": "verb",
+      "ko": "승인하다",
+      "form": "과거분사",
+      "synonyms": [
+        "authorize",
+        "accept"
+      ],
+      "ipa": "/əˈpruːvd/"
+    },
+    "delivered": {
+      "lemma": "deliver",
+      "pos": "verb",
+      "ko": "배송하다, 배달하다",
+      "form": "과거분사",
+      "synonyms": [
+        "ship",
+        "bring"
+      ],
+      "ipa": "/dɪˈlɪvərd/"
+    },
+    "desk": {
+      "lemma": "desk",
+      "pos": "noun",
+      "ko": "책상, 자리",
+      "form": null,
+      "synonyms": [
+        "workstation",
+        "table"
+      ],
+      "ipa": "/dɛsk/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~ 이내에",
+      "form": null,
+      "ipa": "/wɪˈðɪn/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "3, 셋",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 일",
+      "form": "복수형",
+      "synonyms": [],
+      "ipa": "/deɪz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "ko": "짧은",
+      "form": null,
+      "synonyms": [
+        "brief",
+        "quick"
+      ],
+      "ipa": "/ʃɔːrt/"
+    },
+    "user": {
+      "lemma": "user",
+      "pos": "noun",
+      "ko": "사용자",
+      "form": null,
+      "synonyms": [
+        "operator"
+      ],
+      "ipa": "/ˈjuːzər/"
+    },
+    "guide": {
+      "lemma": "guide",
+      "pos": "noun",
+      "ko": "안내서, 설명서",
+      "form": null,
+      "synonyms": [
+        "manual",
+        "handbook"
+      ],
+      "ipa": "/ɡaɪd/"
+    },
+    "available": {
+      "lemma": "available",
+      "pos": "adjective",
+      "ko": "이용할 수 있는",
+      "form": null,
+      "synonyms": [
+        "accessible",
+        "obtainable"
+      ],
+      "ipa": "/əˈveɪləbəl/"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "ko": "회사",
+      "form": null,
+      "synonyms": [
+        "firm",
+        "business"
+      ],
+      "ipa": "/ˈkʌmpəˌniː/"
+    },
+    "website": {
+      "lemma": "website",
+      "pos": "noun",
+      "ko": "웹사이트",
+      "form": null,
+      "synonyms": [
+        "web page",
+        "site"
+      ],
+      "ipa": "/ˈwɛbˌsaɪt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다, 있다; (have to) ~해야 한다",
+      "form": null,
+      "synonyms": [
+        "own",
+        "hold"
+      ],
+      "ipa": "/hæv/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤, 무슨",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "questions": {
+      "lemma": "question",
+      "pos": "noun",
+      "ko": "질문",
+      "form": "복수형",
+      "synonyms": [
+        "inquiry",
+        "query"
+      ],
+      "ipa": "/ˈkwɛstʃənz/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "~해 주세요 (공손한 부탁)",
+      "form": null,
+      "synonyms": [
+        "kindly"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "전화하다",
+      "form": null,
+      "synonyms": [
+        "phone",
+        "contact"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "ben": {
+      "lemma": "Ben",
+      "pos": "proper-noun",
+      "ko": "벤 (남자 이름)",
+      "form": null,
+      "ipa": "/bɛn/"
+    },
+    "ortiz": {
+      "lemma": "Ortiz",
+      "pos": "proper-noun",
+      "ko": "오르티스 (성씨)",
+      "form": null,
+      "ipa": "/ˌɔːrˈtiːz/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에(서) (시각·장소)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "extension": {
+      "lemma": "extension",
+      "pos": "noun",
+      "ko": "내선 (번호)",
+      "form": null,
+      "synonyms": [
+        "line"
+      ],
+      "ipa": "/ɪkˈstɛnʃən/"
+    }
+  }
+}
