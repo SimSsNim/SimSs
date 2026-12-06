@@ -1,0 +1,1753 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-07-L3",
+  "date": "2026-12-07",
+  "level": 3,
+  "title": "The Mouse, the Bird, and the Sausage",
+  "titleKo": "생쥐와 새와 소시지",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy tale",
+    "teamwork",
+    "envy"
+  ],
+  "source": {
+    "work": "Grimms' Fairy Tales (The Mouse, the Bird, and the Sausage)",
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Edgar Taylor and Marian Edwardes",
+    "year": 1823,
+    "edition": "Project Gutenberg #2591",
+    "url": "https://www.gutenberg.org/ebooks/2591",
+    "license": "public-domain",
+    "excerptNote": "'The Mouse, the Bird, and the Sausage'('생쥐와 새와 소시지') 첫 단락 전체와 둘째 단락의 앞 다섯 문장 (‘Once upon a time, a mouse, a bird, and a sausage…’부터 ‘…and ready to be served.’까지, 229단어). 셋이 일을 나눠 사이좋게 살다가, 새가 다른 새에게 '너만 고생한다'는 비웃음을 듣는 장면까지 (둘째 단락 마지막 문장과 일을 바꾸기로 하는 셋째 단락부터는 뺌). 원문 첫 두 단락이 270단어라 레벨 범위(200~250)에 맞춰 문장 경계에서 끊음. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg2591.txt)에서 가져왔고 줄바꿈만 공백 하나로 이음. 곡선 작은따옴표, expatiated·saw to 같은 옛 표현은 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/grimms_english_librivox/grimm_20_mousebirdsausage.mp3",
+    "mp3Low": "https://www.archive.org/download/grimms_english_librivox/grimm_20_mousebirdsausage_64kb.mp3",
+    "pageUrl": "https://librivox.org/fairy-tales-by-the-brothers-grimm/",
+    "reader": "Kara Shallenberg",
+    "durationSec": 271,
+    "startSec": 15,
+    "endSec": 105,
+    "note": "LibriVox Grimms' Fairy Tales (Version 1, 낭독 대본 PG #2591), 트랙 20 'The Mouse, the Bird, and the Sausage'(전체 4:31, 낭독 Kara Shallenberg). 지문은 이야기 첫머리로, LibriVox 안내 멘트·제목 뒤 약 0:15~1:45 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 229,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "옛날 옛적에 생쥐와 새와 소시지가 동업을 하기로 하고 함께 살림을 차렸다. 오랫동안 모든 일이 잘 풀렸다. 그들은 아주 편안하게 살았고, 저장해 둔 식량을 꽤 많이 늘릴 수 있을 만큼 살림이 넉넉해졌다. 새가 맡은 일은 날마다 숲으로 날아가 땔감을 가져오는 것이었다. 생쥐는 물을 길어 왔고, 소시지는 요리를 맡았다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "사람은 너무 살기가 편해지면 늘 무언가 새로운 것을 바라기 시작한다. 그래서 어느 날 새가 밖에 나갔다가 다른 새를 만났는데, 새는 그에게 자기 집안 살림이 얼마나 훌륭한지 자랑스럽게 늘어놓았다. 그러나 그 새는 그가 힘든 일은 다 하고 나머지 둘은 집에서 편하게 지낸다며 불쌍한 바보라고 비웃었다. 왜냐하면 생쥐는 불을 피우고 물을 길어 오고 나면, 자기 작은 방으로 들어가 상을 차릴 때까지 쉴 수 있었기 때문이다. 소시지는 냄비를 지켜보며 음식이 제대로 익는지 보기만 하면 되었고, 저녁 시간이 가까워지면 그저 수프 속에 몸을 던지거나 채소 사이를 서너 번 굴러다니기만 하면, 음식은 버터와 소금으로 간이 되어 상에 낼 준비가 다 되었다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Once upon a time, a mouse, a bird, and a sausage, entered into partnership and set up house together.",
+      "ko": "옛날 옛적에 생쥐와 새와 소시지가 동업을 하기로 하고 함께 살림을 차렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "For a long time all went well; they lived in great comfort, and prospered so far as to be able to add considerably to their stores.",
+      "ko": "오랫동안 모든 일이 잘 풀렸다. 그들은 아주 편안하게 살았고, 저장해 둔 식량을 꽤 많이 늘릴 수 있을 만큼 살림이 넉넉해졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The bird’s duty was to fly daily into the wood and bring in fuel; the mouse fetched the water, and the sausage saw to the cooking.",
+      "ko": "새가 맡은 일은 날마다 숲으로 날아가 땔감을 가져오는 것이었다. 생쥐는 물을 길어 왔고, 소시지는 요리를 맡았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "When people are too well off they always begin to long for something new.",
+      "ko": "사람은 너무 살기가 편해지면 늘 무언가 새로운 것을 바라기 시작한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "And so it came to pass, that the bird, while out one day, met a fellow bird, to whom he boastfully expatiated on the excellence of his household arrangements.",
+      "ko": "그래서 어느 날 새가 밖에 나갔다가 다른 새를 만났는데, 새는 그에게 자기 집안 살림이 얼마나 훌륭한지 자랑스럽게 늘어놓았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "But the other bird sneered at him for being a poor simpleton, who did all the hard work, while the other two stayed at home and had a good time of it.",
+      "ko": "그러나 그 새는 그가 힘든 일은 다 하고 나머지 둘은 집에서 편하게 지낸다며 불쌍한 바보라고 비웃었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "For, when the mouse had made the fire and fetched in the water, she could retire into her little room and rest until it was time to set the table.",
+      "ko": "왜냐하면 생쥐는 불을 피우고 물을 길어 오고 나면, 자기 작은 방으로 들어가 상을 차릴 때까지 쉴 수 있었기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "The sausage had only to watch the pot to see that the food was properly cooked, and when it was near dinner-time, he just threw himself into the broth, or rolled in and out among the vegetables three or four times, and there they were, buttered, and salted, and ready to be served.",
+      "ko": "소시지는 냄비를 지켜보며 음식이 제대로 익는지 보기만 하면 되었고, 저녁 시간이 가까워지면 그저 수프 속에 몸을 던지거나 채소 사이를 서너 번 굴러다니기만 하면, 음식은 버터와 소금으로 간이 되어 상에 낼 준비가 다 되었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "partnership",
+      "pos": "noun",
+      "meaningKo": "동업, 협력 관계 (enter into partnership = 동업을 시작하다)",
+      "ipa": "/ˈpɑrtnərˌʃɪp/",
+      "synonyms": [
+        "alliance",
+        "cooperation",
+        "association"
+      ],
+      "matchText": "partnership",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The two friends entered into a partnership to open a bakery.",
+        "ko": "두 친구는 빵집을 열기 위해 동업을 시작했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "prosper",
+      "pos": "verb",
+      "meaningKo": "번영하다, 잘되다",
+      "ipa": "/ˈprɑspər/",
+      "synonyms": [
+        "thrive",
+        "flourish",
+        "succeed"
+      ],
+      "matchText": "prospered",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The small town prospered after the new road was built.",
+        "ko": "새 도로가 생긴 뒤 그 작은 마을은 번창했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "see to",
+      "pos": "phrasal-verb",
+      "meaningKo": "~을 맡아 처리하다, 책임지다",
+      "ipa": "/ˈsi tu/",
+      "synonyms": [
+        "handle",
+        "take care of",
+        "attend to"
+      ],
+      "matchText": "saw to",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Don't worry about the tickets; I'll see to them.",
+        "ko": "표는 걱정하지 마. 내가 처리할게."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "well off",
+      "pos": "idiom",
+      "meaningKo": "형편이 좋은, 부유한",
+      "ipa": "/ˌwɛl ˈɔf/",
+      "synonyms": [
+        "comfortable",
+        "wealthy",
+        "prosperous"
+      ],
+      "matchText": "well off",
+      "sentenceId": "s4",
+      "example": {
+        "en": "They are well off, but they live simply.",
+        "ko": "그들은 형편이 넉넉하지만 검소하게 산다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "sneer",
+      "pos": "verb",
+      "meaningKo": "비웃다, 코웃음 치다 (sneer at)",
+      "ipa": "/snɪr/",
+      "synonyms": [
+        "mock",
+        "scoff",
+        "jeer"
+      ],
+      "matchText": "sneered",
+      "sentenceId": "s6",
+      "example": {
+        "en": "He sneered at my old bicycle.",
+        "ko": "그는 내 낡은 자전거를 비웃었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "For a long time",
+          "role": "M",
+          "sub": false,
+          "ko": "오랫동안"
+        },
+        {
+          "text": "all",
+          "role": "S",
+          "sub": false,
+          "ko": "모든 일이"
+        },
+        {
+          "text": "went",
+          "role": "V",
+          "sub": false,
+          "ko": "되어 갔다"
+        },
+        {
+          "text": "well;",
+          "role": "C",
+          "sub": false,
+          "ko": "잘"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "lived",
+          "role": "V",
+          "sub": false,
+          "ko": "살았다"
+        },
+        {
+          "text": "in great comfort,",
+          "role": "M",
+          "sub": false,
+          "ko": "아주 편안하게"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "prospered",
+          "role": "V",
+          "sub": false,
+          "ko": "번창했다"
+        },
+        {
+          "text": "so far as to be able to add considerably to their stores.",
+          "role": "M",
+          "sub": false,
+          "ko": "저장 식량을 꽤 늘릴 수 있을 정도로"
+        }
+      ],
+      "skeleton": "All went well; they lived and prospered.",
+      "explanation": "세미콜론(;) 앞뒤로 두 문장이 이어진 구조다. go well은 '잘되다'라는 뜻으로 well이 보어 역할을 한다. 뒤 문장은 주어 they에 동사 lived와 prospered가 and로 연결되어 있다. so far as to ~는 '~할 정도까지'라는 뜻으로 prospered의 정도를 나타낸다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "And so",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "(가주어)"
+        },
+        {
+          "text": "came to pass,",
+          "role": "V",
+          "sub": false,
+          "ko": "일이 일어났다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "즉"
+        },
+        {
+          "text": "the bird,",
+          "role": "S",
+          "sub": true,
+          "ko": "새가"
+        },
+        {
+          "text": "while out one day,",
+          "role": "M",
+          "sub": true,
+          "ko": "어느 날 밖에 나갔을 때"
+        },
+        {
+          "text": "met",
+          "role": "V",
+          "sub": true,
+          "ko": "만났다"
+        },
+        {
+          "text": "a fellow bird,",
+          "role": "O",
+          "sub": true,
+          "ko": "다른 새를"
+        },
+        {
+          "text": "to whom",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 새에게"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "boastfully",
+          "role": "M",
+          "sub": true,
+          "ko": "자랑스럽게"
+        },
+        {
+          "text": "expatiated",
+          "role": "V",
+          "sub": true,
+          "ko": "길게 늘어놓았다"
+        },
+        {
+          "text": "on the excellence of his household arrangements.",
+          "role": "M",
+          "sub": true,
+          "ko": "자기 집안 살림이 얼마나 훌륭한지에 대해"
+        }
+      ],
+      "skeleton": "It came to pass that the bird met a fellow bird.",
+      "explanation": "it came to pass that ~는 '~한 일이 일어났다'라는 옛이야기 표현으로, it은 가주어이고 that절이 진짜 주어다. while out은 while (he was) out에서 '주어+be동사'가 생략된 형태다. to whom 이하는 a fellow bird를 꾸미는 관계대명사절이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "The sausage",
+          "role": "S",
+          "sub": false,
+          "ko": "소시지는"
+        },
+        {
+          "text": "had only to watch",
+          "role": "V",
+          "sub": false,
+          "ko": "지켜보기만 하면 되었다"
+        },
+        {
+          "text": "the pot",
+          "role": "O",
+          "sub": false,
+          "ko": "냄비를"
+        },
+        {
+          "text": "to see",
+          "role": "M",
+          "sub": false,
+          "ko": "확인하려고"
+        },
+        {
+          "text": "that the food was properly cooked,",
+          "role": "O",
+          "sub": true,
+          "ko": "음식이 제대로 익었는지를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "when it was near dinner-time,",
+          "role": "M",
+          "sub": true,
+          "ko": "저녁 시간이 가까워지면"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "just threw",
+          "role": "V",
+          "sub": false,
+          "ko": "그저 던졌다"
+        },
+        {
+          "text": "himself",
+          "role": "O",
+          "sub": false,
+          "ko": "자기 몸을"
+        },
+        {
+          "text": "into the broth,",
+          "role": "M",
+          "sub": false,
+          "ko": "수프 속으로"
+        },
+        {
+          "text": "or",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "또는"
+        },
+        {
+          "text": "rolled",
+          "role": "V",
+          "sub": false,
+          "ko": "굴렀다"
+        },
+        {
+          "text": "in and out among the vegetables three or four times,",
+          "role": "M",
+          "sub": false,
+          "ko": "채소 사이를 서너 번 들락날락"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러면"
+        },
+        {
+          "text": "there they were,",
+          "role": "M",
+          "sub": false,
+          "ko": "짜잔, 음식들이"
+        },
+        {
+          "text": "buttered, and salted, and ready to be served.",
+          "role": "C",
+          "sub": false,
+          "ko": "버터와 소금으로 간이 되어 상에 낼 준비가 되었다"
+        }
+      ],
+      "skeleton": "The sausage had only to watch the pot, and he just threw himself into the broth.",
+      "explanation": "have only to + 동사원형은 '~하기만 하면 된다'는 뜻이다. threw himself처럼 주어와 목적어가 같은 사람이면 재귀대명사(himself)를 쓴다. there they were는 '그러면 다 된 거였다'라는 감탄 섞인 표현이고, 뒤의 buttered, salted, ready는 그 상태를 설명한다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "to부정사의 명사적 용법 (보어)",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "was to fly",
+        "bring in fuel"
+      ],
+      "explanation": "The bird's duty was to fly ~ and bring in ~에서 to부정사가 be동사 뒤의 보어로 쓰여 '~하는 것이었다'라는 뜻이 된다. 두 번째 동사 bring 앞에는 to가 생략되었다(to fly and (to) bring).",
+      "example": {
+        "en": "My job is to feed the dog and walk it.",
+        "ko": "내 일은 개에게 밥을 주고 산책시키는 것이다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "전치사 + 동명사",
+      "tags": [
+        "동명사",
+        "전치사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "for being a poor simpleton"
+      ],
+      "explanation": "전치사(for) 뒤에는 동사를 그대로 쓸 수 없어서 동명사(being)를 쓴다. sneer at A for B는 'B라는 이유로 A를 비웃다'라는 뜻이다.",
+      "example": {
+        "en": "She thanked me for helping her.",
+        "ko": "그녀는 도와준 것에 대해 나에게 고마워했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "때를 나타내는 접속사 when / until",
+      "tags": [
+        "접속사",
+        "부사절"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "when the mouse had made the fire",
+        "until it was time to set the table"
+      ],
+      "explanation": "when절은 '~하고 나면', until절은 '~할 때까지'를 뜻한다. had made는 쉬기(retire) 전에 이미 끝난 일을 나타내는 과거완료다. it was time to ~는 '~할 시간이었다'라는 표현이다.",
+      "example": {
+        "en": "Wait here until it is time to go.",
+        "ko": "갈 시간이 될 때까지 여기서 기다려."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(once upon a time) 옛날 옛적에",
+      "form": null,
+      "synonyms": [
+        "formerly"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~에 (= on)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시간; (three times) ~번",
+      "form": null,
+      "synonyms": [
+        "period",
+        "occasion"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "mouse": {
+      "lemma": "mouse",
+      "pos": "noun",
+      "ko": "생쥐",
+      "form": null,
+      "synonyms": [
+        "rodent"
+      ],
+      "ipa": "/maʊs/"
+    },
+    "bird": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새",
+      "form": null,
+      "synonyms": [
+        "fowl"
+      ],
+      "ipa": "/bɜːrd/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "sausage": {
+      "lemma": "sausage",
+      "pos": "noun",
+      "ko": "소시지",
+      "form": null,
+      "synonyms": [
+        "frankfurter"
+      ],
+      "ipa": "/ˈsɔːsədʒ/"
+    },
+    "entered": {
+      "lemma": "enter",
+      "pos": "verb",
+      "ko": "(관계·계약 등을) 시작하다, 맺다",
+      "form": "과거형",
+      "synonyms": [
+        "began",
+        "formed"
+      ],
+      "ipa": "/ˈɛntərd/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "partnership": {
+      "lemma": "partnership",
+      "pos": "noun",
+      "ko": "동업, 협력 관계",
+      "form": null,
+      "synonyms": [
+        "alliance",
+        "cooperation"
+      ],
+      "ipa": "/ˈpɑːrtnərˌʃɪp/"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "(set up house) 살림을 차리다; (set the table) 상을 차리다",
+      "form": null,
+      "synonyms": [
+        "establish",
+        "arrange"
+      ],
+      "ipa": "/sɛt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "집, 살림 (set up house = 살림을 차리다)",
+      "form": null,
+      "synonyms": [
+        "home",
+        "household"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~동안; (접속사) 왜냐하면",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴, 오랜; (long for) 간절히 바라다 (동사)",
+      "form": null,
+      "synonyms": [
+        "lengthy",
+        "yearn"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든; 모두",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(go well) 잘되다, 진행되다",
+      "form": "과거형",
+      "synonyms": [
+        "proceeded",
+        "turned out"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "잘; (well off) 형편이 좋은",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "nicely"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살았다",
+      "form": "과거형",
+      "synonyms": [
+        "dwelt",
+        "resided"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 대단한",
+      "form": null,
+      "synonyms": [
+        "much",
+        "considerable"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "comfort": {
+      "lemma": "comfort",
+      "pos": "noun",
+      "ko": "편안함, 안락",
+      "form": null,
+      "synonyms": [
+        "ease",
+        "coziness"
+      ],
+      "ipa": "/ˈkʌmfərt/"
+    },
+    "prospered": {
+      "lemma": "prosper",
+      "pos": "verb",
+      "ko": "번영하다, 잘되다",
+      "form": "과거형",
+      "synonyms": [
+        "thrived",
+        "flourished"
+      ],
+      "ipa": "/ˈprɑːspərd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게, 그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "ko": "(so far as to) ~할 정도까지",
+      "form": null,
+      "synonyms": [
+        "much"
+      ],
+      "ipa": "/fɑːr/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~처럼, ~로서, ~할 때",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게; ~하기 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~이다, 되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "ko": "(be able to) ~할 수 있는",
+      "form": null,
+      "synonyms": [
+        "capable"
+      ],
+      "ipa": "/ˈeɪbəl/"
+    },
+    "add": {
+      "lemma": "add",
+      "pos": "verb",
+      "ko": "(add to) ~을 늘리다, 더하다",
+      "form": null,
+      "synonyms": [
+        "increase",
+        "enlarge"
+      ],
+      "ipa": "/æd/"
+    },
+    "considerably": {
+      "lemma": "considerably",
+      "pos": "adverb",
+      "ko": "상당히, 꽤",
+      "form": null,
+      "synonyms": [
+        "greatly",
+        "substantially"
+      ],
+      "ipa": "/kənˈsɪdərəbli/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "stores": {
+      "lemma": "store",
+      "pos": "noun",
+      "ko": "비축, 저장품",
+      "form": "복수형",
+      "synonyms": [
+        "supplies",
+        "provisions"
+      ],
+      "ipa": "/stɔːrz/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "bird's": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새의",
+      "form": "소유격",
+      "synonyms": [
+        "fowl's"
+      ],
+      "ipa": "/bɜːrdz/"
+    },
+    "duty": {
+      "lemma": "duty",
+      "pos": "noun",
+      "ko": "의무, 맡은 일",
+      "form": null,
+      "synonyms": [
+        "task",
+        "job",
+        "responsibility"
+      ],
+      "ipa": "/ˈduːti/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "fly": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "날다",
+      "form": null,
+      "synonyms": [
+        "soar",
+        "wing"
+      ],
+      "ipa": "/flaɪ/"
+    },
+    "daily": {
+      "lemma": "daily",
+      "pos": "adverb",
+      "ko": "날마다",
+      "form": null,
+      "synonyms": [
+        "every day"
+      ],
+      "ipa": "/ˈdeɪli/"
+    },
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "ko": "숲 (= woods)",
+      "form": null,
+      "synonyms": [
+        "forest",
+        "woodland"
+      ],
+      "ipa": "/wʊd/"
+    },
+    "bring": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "(bring in) 가져오다, 들여오다",
+      "form": null,
+      "synonyms": [
+        "fetch",
+        "carry"
+      ],
+      "ipa": "/brɪŋ/"
+    },
+    "fuel": {
+      "lemma": "fuel",
+      "pos": "noun",
+      "ko": "연료, 땔감",
+      "form": null,
+      "synonyms": [
+        "firewood"
+      ],
+      "ipa": "/ˈfjuːəl/"
+    },
+    "fetched": {
+      "lemma": "fetch",
+      "pos": "verb",
+      "ko": "가서 가져오다",
+      "form": "과거형",
+      "synonyms": [
+        "brought",
+        "got"
+      ],
+      "ipa": "/fɛtʃt/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물",
+      "form": null,
+      "ipa": "/ˈwɔːtər/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "(see to) ~을 맡아 처리하다",
+      "form": "과거형",
+      "synonyms": [
+        "handled",
+        "managed"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "cooking": {
+      "lemma": "cooking",
+      "pos": "noun",
+      "ko": "요리",
+      "form": null,
+      "synonyms": [
+        "cookery"
+      ],
+      "ipa": "/ˈkʊkɪŋ/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": null,
+      "synonyms": [
+        "folks",
+        "persons"
+      ],
+      "ipa": "/ˈpiːpəl/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~이다, 있다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "너무",
+      "form": null,
+      "synonyms": [
+        "overly"
+      ],
+      "ipa": "/tuː/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "(well off) 형편이 넉넉한",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "항상, 늘",
+      "form": null,
+      "synonyms": [
+        "invariably"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "begin": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작하다",
+      "form": null,
+      "synonyms": [
+        "start"
+      ],
+      "ipa": "/bɪˈɡɪn/"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "ko": "어떤 것, 무언가",
+      "form": null,
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "fresh",
+        "novel"
+      ],
+      "ipa": "/nuː/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(come to pass) 일이 일어나다",
+      "form": "과거형",
+      "synonyms": [
+        "happened"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "pass": {
+      "lemma": "pass",
+      "pos": "noun",
+      "ko": "(come to pass) 일어나다, 생기다",
+      "form": null,
+      "synonyms": [
+        "occurrence"
+      ],
+      "ipa": "/pæs/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것; 그 (지시)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "conjunction",
+      "ko": "~하는 동안, ~하는 반면",
+      "form": null,
+      "ipa": "/waɪl/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(일반적인) 사람; 하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 하루",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만났다",
+      "form": "과거형",
+      "synonyms": [
+        "encountered"
+      ],
+      "ipa": "/mɛt/"
+    },
+    "fellow": {
+      "lemma": "fellow",
+      "pos": "adjective",
+      "ko": "같은 처지의, 동료의",
+      "form": null,
+      "synonyms": [
+        "other",
+        "companion"
+      ],
+      "ipa": "/ˈfɛloʊ/"
+    },
+    "whom": {
+      "lemma": "whom",
+      "pos": "pronoun",
+      "ko": "(관계대명사, 목적격) 그 사람",
+      "form": null,
+      "ipa": "/huːm/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "boastfully": {
+      "lemma": "boastfully",
+      "pos": "adverb",
+      "ko": "자랑스럽게, 뽐내며",
+      "form": null,
+      "synonyms": [
+        "proudly",
+        "vainly"
+      ],
+      "ipa": null
+    },
+    "expatiated": {
+      "lemma": "expatiate",
+      "pos": "verb",
+      "ko": "(expatiate on) ~에 대해 길게 늘어놓다",
+      "form": "과거형",
+      "synonyms": [
+        "elaborated",
+        "went on"
+      ],
+      "ipa": null
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에 대해",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "excellence": {
+      "lemma": "excellence",
+      "pos": "noun",
+      "ko": "훌륭함, 우수함",
+      "form": null,
+      "synonyms": [
+        "quality",
+        "superiority"
+      ],
+      "ipa": "/ˈɛksələns/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "household": {
+      "lemma": "household",
+      "pos": "adjective",
+      "ko": "집안의, 가정의",
+      "form": null,
+      "synonyms": [
+        "domestic",
+        "home"
+      ],
+      "ipa": "/ˈhaʊsˌhoʊld/"
+    },
+    "arrangements": {
+      "lemma": "arrangement",
+      "pos": "noun",
+      "ko": "배치, 운영 방식, 꾸려 나가는 방법",
+      "form": "복수형",
+      "synonyms": [
+        "setup",
+        "organization"
+      ],
+      "ipa": "/əˈreɪndʒmənts/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "determiner",
+      "ko": "다른",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "sneered": {
+      "lemma": "sneer",
+      "pos": "verb",
+      "ko": "(sneer at) 비웃다",
+      "form": "과거형",
+      "synonyms": [
+        "mocked",
+        "scoffed"
+      ],
+      "ipa": "/snɪrd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "being": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~인 것 (동명사)",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "불쌍한, 가련한",
+      "form": null,
+      "synonyms": [
+        "pitiful",
+        "wretched"
+      ],
+      "ipa": "/puːr/"
+    },
+    "simpleton": {
+      "lemma": "simpleton",
+      "pos": "noun",
+      "ko": "바보, 얼간이",
+      "form": null,
+      "synonyms": [
+        "fool",
+        "dupe"
+      ],
+      "ipa": null
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 사람",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(강조·부정·도치 조동사); 했다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "ko": "힘든, 고된",
+      "form": null,
+      "synonyms": [
+        "tough",
+        "difficult"
+      ],
+      "ipa": "/hɑːrd/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "ko": "일",
+      "form": null,
+      "synonyms": [
+        "labor",
+        "toil"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "stayed": {
+      "lemma": "stay",
+      "pos": "verb",
+      "ko": "머물렀다",
+      "form": "과거형",
+      "synonyms": [
+        "remained"
+      ],
+      "ipa": "/steɪd/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집 (at home = 집에서)",
+      "form": null,
+      "synonyms": [
+        "house"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사) 과거완료; 가졌다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은 (have a good time = 즐겁게 지내다)",
+      "form": null,
+      "synonyms": [
+        "pleasant",
+        "nice"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(불을) 피웠다",
+      "form": "과거분사",
+      "synonyms": [
+        "built",
+        "lit"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "fire": {
+      "lemma": "fire",
+      "pos": "noun",
+      "ko": "불",
+      "form": null,
+      "synonyms": [
+        "blaze",
+        "flame"
+      ],
+      "ipa": "/ˈfaɪər/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "retire": {
+      "lemma": "retire",
+      "pos": "verb",
+      "ko": "(방으로) 물러가다, 들어가 쉬다",
+      "form": null,
+      "synonyms": [
+        "withdraw",
+        "go"
+      ],
+      "ipa": "/rɪˈtaɪr/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의; 그녀를",
+      "form": "소유격·목적격",
+      "ipa": "/hɜːr/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방",
+      "form": null,
+      "synonyms": [
+        "chamber"
+      ],
+      "ipa": "/ruːm/"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "verb",
+      "ko": "쉬다",
+      "form": null,
+      "synonyms": [
+        "relax",
+        "repose"
+      ],
+      "ipa": "/rɛst/"
+    },
+    "until": {
+      "lemma": "until",
+      "pos": "conjunction",
+      "ko": "~할 때까지",
+      "form": null,
+      "ipa": "/ənˈtɪl/"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "ko": "식탁 (set the table = 상을 차리다)",
+      "form": null,
+      "synonyms": [
+        "board"
+      ],
+      "ipa": "/ˈteɪbəl/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, ~만",
+      "form": null,
+      "ipa": "/ˈoʊnli/"
+    },
+    "watch": {
+      "lemma": "watch",
+      "pos": "verb",
+      "ko": "지켜보다",
+      "form": null,
+      "synonyms": [
+        "observe",
+        "mind"
+      ],
+      "ipa": "/wɑːtʃ/"
+    },
+    "pot": {
+      "lemma": "pot",
+      "pos": "noun",
+      "ko": "냄비, 솥",
+      "form": null,
+      "synonyms": [
+        "pan",
+        "kettle"
+      ],
+      "ipa": "/pɑːt/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "확인하다, 살피다",
+      "form": null,
+      "synonyms": [
+        "check",
+        "make sure"
+      ],
+      "ipa": "/siː/"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "ko": "음식",
+      "form": null,
+      "synonyms": [
+        "meal",
+        "fare"
+      ],
+      "ipa": "/fuːd/"
+    },
+    "properly": {
+      "lemma": "properly",
+      "pos": "adverb",
+      "ko": "제대로, 알맞게",
+      "form": null,
+      "synonyms": [
+        "correctly",
+        "well"
+      ],
+      "ipa": "/ˈprɑːpərli/"
+    },
+    "cooked": {
+      "lemma": "cook",
+      "pos": "verb",
+      "ko": "요리하다, 익히다",
+      "form": "과거분사",
+      "synonyms": [
+        "done",
+        "prepared"
+      ],
+      "ipa": "/kʊkt/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "preposition",
+      "ko": "~ 가까이",
+      "form": null,
+      "ipa": "/nɪr/"
+    },
+    "dinner-time": {
+      "lemma": "dinner-time",
+      "pos": "noun",
+      "ko": "저녁 식사 시간",
+      "form": null,
+      "synonyms": [
+        "suppertime"
+      ],
+      "ipa": "/ˈdɪnər-taɪm/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "그저, 단지",
+      "form": null,
+      "synonyms": [
+        "simply",
+        "merely"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "threw": {
+      "lemma": "throw",
+      "pos": "verb",
+      "ko": "던졌다 (throw oneself into = ~에 몸을 던지다)",
+      "form": "과거형",
+      "synonyms": [
+        "flung",
+        "tossed"
+      ],
+      "ipa": "/θruː/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "broth": {
+      "lemma": "broth",
+      "pos": "noun",
+      "ko": "묽은 수프, 국물",
+      "form": null,
+      "synonyms": [
+        "soup",
+        "stock"
+      ],
+      "ipa": "/brɔːθ/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는, 혹은",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "rolled": {
+      "lemma": "roll",
+      "pos": "verb",
+      "ko": "굴렀다",
+      "form": "과거형",
+      "synonyms": [
+        "tumbled",
+        "turned"
+      ],
+      "ipa": "/roʊld/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "~ 사이에",
+      "form": null,
+      "ipa": "/əˈmʌŋ/"
+    },
+    "vegetables": {
+      "lemma": "vegetable",
+      "pos": "noun",
+      "ko": "채소",
+      "form": "복수형",
+      "synonyms": [
+        "greens"
+      ],
+      "ipa": "/ˈvɛdʒtəbəlz/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "셋",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "four": {
+      "lemma": "four",
+      "pos": "number",
+      "ko": "넷",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "~번, ~회",
+      "form": "복수형",
+      "synonyms": [
+        "occasions"
+      ],
+      "ipa": "/taɪmz/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에; (there is) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "buttered": {
+      "lemma": "butter",
+      "pos": "verb",
+      "ko": "버터를 바르다, 버터로 간하다",
+      "form": "과거분사",
+      "synonyms": [
+        "greased"
+      ],
+      "ipa": "/ˈbʌtərd/"
+    },
+    "salted": {
+      "lemma": "salt",
+      "pos": "verb",
+      "ko": "소금으로 간하다",
+      "form": "과거분사",
+      "synonyms": [
+        "seasoned"
+      ],
+      "ipa": "/ˈsɔːltɪd/"
+    },
+    "ready": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "ko": "준비된",
+      "form": null,
+      "synonyms": [
+        "prepared",
+        "set"
+      ],
+      "ipa": "/ˈrɛdi/"
+    },
+    "served": {
+      "lemma": "serve",
+      "pos": "verb",
+      "ko": "(음식을) 차려 내다",
+      "form": "과거분사",
+      "synonyms": [
+        "dished up",
+        "offered"
+      ],
+      "ipa": "/sɜːrvd/"
+    }
+  }
+}
