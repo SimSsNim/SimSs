@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-07-L1-2",
+  "date": "2026-12-07",
+  "level": 1,
+  "title": "The Dog in the Manger",
+  "titleKo": "여물통 속의 개",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_18_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_18_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "missfinn",
+    "durationSec": 314,
+    "startSec": 15,
+    "endSec": 96,
+    "note": "LibriVox The Aesop for Children, 18번 트랙(우화 69~72번 묶음, 5:14, 첫 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 130,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "건초가 가득 찬 여물통에서 잠들어 있던 개 한 마리가 들판에서 일하고 지치고 배고픈 채 들어온 소들 때문에 잠이 깼다. 그런데 개는 소들이 여물통 가까이 오지 못하게 했고, 마치 여물통이 최고급 고기와 뼈로 가득 차 있고 그게 다 자기 것인 양 으르렁거리며 물려고 덤볐다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "소들은 역겨운 눈으로 개를 쳐다보았다. \"정말 이기적이구나!\" 한 마리가 말했다. \"자기는 건초를 먹지도 못하면서, 이렇게 배고픈 우리가 먹는 것도 못 하게 하다니!\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7",
+        "s8"
+      ],
+      "ko": "그때 농부가 들어왔다. 개가 어떻게 굴고 있는지 보자, 농부는 막대기를 쥐고 그 이기적인 행동의 대가로 개를 여러 번 때리며 외양간 밖으로 쫓아냈다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "너 자신이 누릴 수 없는 것을 남이 누리는 것을 아까워하지 마라."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Dog asleep in a manger filled with hay, was awakened by the Cattle, which came in tired and hungry from working in the field.",
+      "ko": "건초가 가득 찬 여물통에서 잠들어 있던 개 한 마리가 들판에서 일하고 지치고 배고픈 채 들어온 소들 때문에 잠이 깼다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "But the Dog would not let them get near the manger, and snarled and snapped as if it were filled with the best of meat and bones, all for himself.",
+      "ko": "그런데 개는 소들이 여물통 가까이 오지 못하게 했고, 마치 여물통이 최고급 고기와 뼈로 가득 차 있고 그게 다 자기 것인 양 으르렁거리며 물려고 덤볐다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "The Cattle looked at the Dog in disgust.",
+      "ko": "소들은 역겨운 눈으로 개를 쳐다보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"How selfish he is!\"",
+      "ko": "\"정말 이기적이구나!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "said one.",
+      "ko": "한 마리가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "\"He cannot eat the hay and yet he will not let us eat it who are so hungry for it!\"",
+      "ko": "\"자기는 건초를 먹지도 못하면서, 이렇게 배고픈 우리가 먹는 것도 못 하게 하다니!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "Now the farmer came in.",
+      "ko": "그때 농부가 들어왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "When he saw how the Dog was acting, he seized a stick and drove him out of the stable with many a blow for his selfish behavior.",
+      "ko": "개가 어떻게 굴고 있는지 보자, 농부는 막대기를 쥐고 그 이기적인 행동의 대가로 개를 여러 번 때리며 외양간 밖으로 쫓아냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "Do not grudge others what you cannot enjoy yourself.",
+      "ko": "너 자신이 누릴 수 없는 것을 남이 누리는 것을 아까워하지 마라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "manger",
+      "pos": "noun",
+      "meaningKo": "(가축의) 여물통, 구유",
+      "ipa": "/ˈmeɪndʒər/",
+      "synonyms": [
+        "trough",
+        "feeding box"
+      ],
+      "matchText": "manger",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The horse ate hay from the manger.",
+        "ko": "말이 여물통에서 건초를 먹었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "snarl",
+      "pos": "verb",
+      "meaningKo": "(이를 드러내며) 으르렁거리다",
+      "ipa": "/snɑːrl/",
+      "synonyms": [
+        "growl",
+        "bare its teeth"
+      ],
+      "matchText": "snarled",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The angry dog snarled at the stranger.",
+        "ko": "화난 개가 낯선 사람에게 으르렁거렸다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "in disgust",
+      "pos": "phrase",
+      "meaningKo": "역겨워하며, 넌더리 나서",
+      "ipa": "/ɪn dɪsˈɡʌst/",
+      "synonyms": [
+        "with dislike",
+        "in distaste"
+      ],
+      "matchText": "in disgust",
+      "sentenceId": "s3",
+      "example": {
+        "en": "She shook her head in disgust.",
+        "ko": "그녀는 넌더리가 나서 고개를 저었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "selfish",
+      "pos": "adjective",
+      "meaningKo": "이기적인",
+      "ipa": "/ˈsɛlfɪʃ/",
+      "synonyms": [
+        "greedy",
+        "self-centered"
+      ],
+      "matchText": "selfish",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Don't be selfish. Share your snacks.",
+        "ko": "이기적으로 굴지 마. 간식을 나눠 먹어."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "grudge",
+      "pos": "verb",
+      "meaningKo": "(남이 가지는 것을) 아까워하다, 시샘하다",
+      "ipa": "/ɡrʌdʒ/",
+      "synonyms": [
+        "begrudge",
+        "envy"
+      ],
+      "matchText": "grudge",
+      "sentenceId": "s9",
+      "example": {
+        "en": "I don't grudge him his success.",
+        "ko": "나는 그의 성공을 시샘하지 않는다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Dog",
+          "role": "S",
+          "sub": false,
+          "ko": "개 한 마리가"
+        },
+        {
+          "text": "asleep in a manger",
+          "role": "M",
+          "sub": false,
+          "ko": "여물통에서 잠든"
+        },
+        {
+          "text": "filled with hay,",
+          "role": "M",
+          "sub": false,
+          "ko": "건초로 가득 찬,"
+        },
+        {
+          "text": "was awakened",
+          "role": "V",
+          "sub": false,
+          "ko": "잠이 깨워졌다"
+        },
+        {
+          "text": "by the Cattle,",
+          "role": "M",
+          "sub": false,
+          "ko": "소들에 의해,"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 소들은"
+        },
+        {
+          "text": "came in",
+          "role": "V",
+          "sub": true,
+          "ko": "들어왔다"
+        },
+        {
+          "text": "tired and hungry",
+          "role": "C",
+          "sub": true,
+          "ko": "지치고 배고픈 채로"
+        },
+        {
+          "text": "from working in the field.",
+          "role": "M",
+          "sub": true,
+          "ko": "들판에서 일하다가"
+        }
+      ],
+      "skeleton": "A Dog was awakened (by the Cattle)",
+      "explanation": "뼈대는 'A Dog was awakened(개가 깨워졌다)'라는 수동태예요. 'asleep in a manger'와 'filled with hay'는 앞의 명사를 뒤에서 꾸며요. ', which ~'는 the Cattle을 덧붙여 설명하는 관계사절이에요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "the Dog",
+          "role": "S",
+          "sub": false,
+          "ko": "개는"
+        },
+        {
+          "text": "would not let",
+          "role": "V",
+          "sub": false,
+          "ko": "도무지 ~하게 두지 않았다"
+        },
+        {
+          "text": "them",
+          "role": "O",
+          "sub": false,
+          "ko": "그들(소)이"
+        },
+        {
+          "text": "get near the manger,",
+          "role": "OC",
+          "sub": false,
+          "ko": "여물통 가까이 오는 것을,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "snarled and snapped",
+          "role": "V",
+          "sub": false,
+          "ko": "으르렁거리며 물려고 했다"
+        },
+        {
+          "text": "as if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "마치 ~인 것처럼"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "그것(여물통)이"
+        },
+        {
+          "text": "were filled",
+          "role": "V",
+          "sub": true,
+          "ko": "가득 차 있는"
+        },
+        {
+          "text": "with the best of meat and bones,",
+          "role": "M",
+          "sub": true,
+          "ko": "최고의 고기와 뼈로,"
+        },
+        {
+          "text": "all for himself.",
+          "role": "M",
+          "sub": true,
+          "ko": "모두 자기 것인 양."
+        }
+      ],
+      "skeleton": "the Dog would not let them get near ... and snarled and snapped",
+      "explanation": "'let + 목적어 + 동사원형'은 '~가 …하게 두다'예요. 여기서는 would not이 붙어 '도무지 못 하게 했다'. 'as if + 주어 + were'는 사실이 아닌 것을 '마치 ~인 것처럼' 말할 때 써요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그(농부)가"
+        },
+        {
+          "text": "saw",
+          "role": "V",
+          "sub": true,
+          "ko": "보았다"
+        },
+        {
+          "text": "how the Dog was acting,",
+          "role": "O",
+          "sub": true,
+          "ko": "개가 어떻게 굴고 있는지,"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "seized",
+          "role": "V",
+          "sub": false,
+          "ko": "움켜쥐었다"
+        },
+        {
+          "text": "a stick",
+          "role": "O",
+          "sub": false,
+          "ko": "막대기를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "drove",
+          "role": "V",
+          "sub": false,
+          "ko": "쫓아냈다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그(개)를"
+        },
+        {
+          "text": "out of the stable",
+          "role": "M",
+          "sub": false,
+          "ko": "외양간 밖으로"
+        },
+        {
+          "text": "with many a blow",
+          "role": "M",
+          "sub": false,
+          "ko": "여러 번 때리면서"
+        },
+        {
+          "text": "for his selfish behavior.",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 이기적인 행동 때문에."
+        }
+      ],
+      "skeleton": "he seized a stick and drove him out",
+      "explanation": "앞의 'When ~ acting'은 때를 나타내는 부사절이에요. 'how the Dog was acting'은 saw의 목적어가 되는 명사절(개가 어떻게 행동하는지). 주절에서는 동사 seized와 drove가 and로 이어져 있어요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "수동태 be + 과거분사",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "was awakened by the Cattle"
+      ],
+      "explanation": "'was + awakened(과거분사)'는 '깨워졌다'라는 수동태예요. 누가 했는지는 'by + 행위자'로 나타내요. 개가 스스로 깬 게 아니라 소들 때문에 깬 거예요.",
+      "example": {
+        "en": "The window was broken by the ball.",
+        "ko": "창문이 공에 의해 깨졌다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "let + 목적어 + 동사원형",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "would not let them get near"
+      ],
+      "explanation": "'let A + 동사원형'은 'A가 ~하게 (허락)하다'라는 뜻이에요. let 뒤에는 to 없이 동사원형이 와요. would not은 과거에 '도무지 ~하려 하지 않았다'는 고집을 나타내요.",
+      "example": {
+        "en": "My mom let me go to the party.",
+        "ko": "엄마는 내가 파티에 가게 해 주셨다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "감탄문 How + 형용사 + 주어 + 동사!",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "How selfish he is!"
+      ],
+      "explanation": "'How + 형용사 + 주어 + 동사!'는 '정말 ~하구나!'라는 감탄문이에요. 평서문 'He is very selfish.'를 감탄문으로 바꾼 것이에요.",
+      "example": {
+        "en": "How kind you are!",
+        "ko": "너 정말 친절하구나!"
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "dog": {
+      "lemma": "dog",
+      "pos": "noun",
+      "ko": "개",
+      "form": null,
+      "synonyms": [
+        "hound",
+        "pup"
+      ],
+      "ipa": "/dɔːɡ/"
+    },
+    "asleep": {
+      "lemma": "asleep",
+      "pos": "adjective",
+      "ko": "잠든",
+      "form": null,
+      "synonyms": [
+        "sleeping",
+        "dozing"
+      ],
+      "ipa": "/əˈsliːp/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "manger": {
+      "lemma": "manger",
+      "pos": "noun",
+      "ko": "여물통, 구유",
+      "form": null,
+      "synonyms": [
+        "trough"
+      ],
+      "ipa": "/ˈmeɪndʒər/"
+    },
+    "filled": {
+      "lemma": "fill",
+      "pos": "verb",
+      "ko": "가득 채우다 (filled with: ~로 가득 찬)",
+      "form": "과거분사",
+      "synonyms": [
+        "packed",
+        "stuffed"
+      ],
+      "ipa": "/fɪld/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "hay": {
+      "lemma": "hay",
+      "pos": "noun",
+      "ko": "건초 (말린 풀)",
+      "form": null,
+      "synonyms": [
+        "dried grass",
+        "fodder"
+      ],
+      "ipa": "/heɪ/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "awakened": {
+      "lemma": "awaken",
+      "pos": "verb",
+      "ko": "(잠을) 깨우다",
+      "form": "과거분사",
+      "synonyms": [
+        "woken",
+        "roused"
+      ],
+      "ipa": "/əˈweɪkənd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해, ~함으로써",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "cattle": {
+      "lemma": "cattle",
+      "pos": "noun",
+      "ko": "소 (떼)",
+      "form": null,
+      "synonyms": [
+        "cows",
+        "oxen"
+      ],
+      "ipa": "/ˈkætəl/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(앞의 소들을 받아) 그들은",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다 (came in: 들어왔다)",
+      "form": "과거형",
+      "synonyms": [
+        "walked",
+        "entered"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "tired": {
+      "lemma": "tired",
+      "pos": "adjective",
+      "ko": "지친, 피곤한",
+      "form": null,
+      "synonyms": [
+        "weary",
+        "worn out"
+      ],
+      "ipa": "/ˈtaɪərd/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "hungry": {
+      "lemma": "hungry",
+      "pos": "adjective",
+      "ko": "배고픈",
+      "form": null,
+      "synonyms": [
+        "starving",
+        "famished"
+      ],
+      "ipa": "/ˈhʌŋɡri/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "working": {
+      "lemma": "work",
+      "pos": "verb",
+      "ko": "일하다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "laboring",
+        "toiling"
+      ],
+      "ipa": "/ˈwɜːrkɪŋ/"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "들판, 밭",
+      "form": null,
+      "synonyms": [
+        "meadow",
+        "farmland"
+      ],
+      "ipa": "/fiːld/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "would": {
+      "lemma": "would",
+      "pos": "auxiliary",
+      "ko": "(과거의 고집) 도무지 ~하려 했다",
+      "form": null,
+      "ipa": "/wʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 두다, 허락하다",
+      "form": null,
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을 (소들)",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(어떤 곳에) 가다, 이르다",
+      "form": null,
+      "synonyms": [
+        "come",
+        "go"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "adverb",
+      "ko": "가까이",
+      "form": null,
+      "synonyms": [
+        "close",
+        "nearby"
+      ],
+      "ipa": "/nɪr/"
+    },
+    "snarled": {
+      "lemma": "snarl",
+      "pos": "verb",
+      "ko": "으르렁거리다",
+      "form": "과거형",
+      "synonyms": [
+        "growled"
+      ],
+      "ipa": "/ˈsnɑːrəld/"
+    },
+    "snapped": {
+      "lemma": "snap",
+      "pos": "verb",
+      "ko": "덥석 물려고 하다",
+      "form": "과거형",
+      "synonyms": [
+        "bit at",
+        "nipped"
+      ],
+      "ipa": "/snæpt/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "(as if) 마치 ~처럼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "(as if) 마치 ~인 것처럼",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (여물통; 건초)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "best": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "가장 좋은, 최고의",
+      "form": "최상급",
+      "synonyms": [
+        "finest",
+        "choicest"
+      ],
+      "ipa": "/bɛst/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "meat": {
+      "lemma": "meat",
+      "pos": "noun",
+      "ko": "고기",
+      "form": null,
+      "synonyms": [
+        "flesh"
+      ],
+      "ipa": "/miːt/"
+    },
+    "bones": {
+      "lemma": "bone",
+      "pos": "noun",
+      "ko": "뼈",
+      "form": "복수형",
+      "synonyms": [
+        "skeletons"
+      ],
+      "ipa": "/boʊnz/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "(all for himself) 온통, 전부",
+      "form": null,
+      "synonyms": [
+        "entirely",
+        "wholly"
+      ],
+      "ipa": "/ɔːl/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위한; ~ 때문에",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "보다 (look at: ~을 쳐다보다)",
+      "form": "과거형",
+      "synonyms": [
+        "gazed",
+        "stared"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~을 (향해)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "disgust": {
+      "lemma": "disgust",
+      "pos": "noun",
+      "ko": "역겨움, 혐오감",
+      "form": null,
+      "synonyms": [
+        "distaste",
+        "dislike"
+      ],
+      "ipa": "/dɪsˈɡʌst/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "얼마나; 어떻게",
+      "form": null,
+      "synonyms": [
+        "in what way"
+      ],
+      "ipa": "/haʊ/"
+    },
+    "selfish": {
+      "lemma": "selfish",
+      "pos": "adjective",
+      "ko": "이기적인",
+      "form": null,
+      "synonyms": [
+        "greedy",
+        "self-centered"
+      ],
+      "ipa": "/ˈsɛlfɪʃ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (남자, 수컷)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~에 있다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(소들 중) 하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "cannot": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 없다",
+      "form": "부정형",
+      "ipa": "/ˈkænɑt/"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": null,
+      "synonyms": [
+        "consume",
+        "feed on"
+      ],
+      "ipa": "/iːt/"
+    },
+    "yet": {
+      "lemma": "yet",
+      "pos": "conjunction",
+      "ko": "그런데도, 그러면서도",
+      "form": null,
+      "ipa": "/jɛt/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리를, 우리에게",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(~하는) 우리, 사람들",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형",
+      "ipa": "/ɑːr/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게, 몹시",
+      "form": null,
+      "synonyms": [
+        "very",
+        "really"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "그런데, 자; 이제",
+      "form": null,
+      "synonyms": [
+        "at this point"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "farmer": {
+      "lemma": "farmer",
+      "pos": "noun",
+      "ko": "농부",
+      "form": null,
+      "synonyms": [
+        "peasant",
+        "grower"
+      ],
+      "ipa": "/ˈfɑːrmər/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보았다",
+      "form": "과거형",
+      "synonyms": [
+        "noticed",
+        "watched"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "acting": {
+      "lemma": "act",
+      "pos": "verb",
+      "ko": "행동하다, 굴다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "behaving"
+      ],
+      "ipa": "/ˈæktɪŋ/"
+    },
+    "seized": {
+      "lemma": "seize",
+      "pos": "verb",
+      "ko": "움켜쥐다, 붙잡다",
+      "form": "과거형",
+      "synonyms": [
+        "grabbed",
+        "snatched"
+      ],
+      "ipa": "/siːzd/"
+    },
+    "stick": {
+      "lemma": "stick",
+      "pos": "noun",
+      "ko": "막대기",
+      "form": null,
+      "synonyms": [
+        "rod",
+        "club"
+      ],
+      "ipa": "/stɪk/"
+    },
+    "drove": {
+      "lemma": "drive",
+      "pos": "verb",
+      "ko": "(동물을) 쫓아내다, 몰다",
+      "form": "과거형",
+      "synonyms": [
+        "chased",
+        "forced"
+      ],
+      "ipa": "/droʊv/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "stable": {
+      "lemma": "stable",
+      "pos": "noun",
+      "ko": "외양간, 마구간",
+      "form": null,
+      "synonyms": [
+        "barn",
+        "shed"
+      ],
+      "ipa": "/ˈsteɪbəl/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "(many a + 단수명사) 여러 번의, 수많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "blow": {
+      "lemma": "blow",
+      "pos": "noun",
+      "ko": "타격, 때림",
+      "form": null,
+      "synonyms": [
+        "hit",
+        "strike"
+      ],
+      "ipa": "/bloʊ/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "behavior": {
+      "lemma": "behavior",
+      "pos": "noun",
+      "ko": "행동, 태도",
+      "form": null,
+      "synonyms": [
+        "conduct",
+        "actions"
+      ],
+      "ipa": "/bɪˈheɪvjər/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정 명령문) ~하지 마라",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "grudge": {
+      "lemma": "grudge",
+      "pos": "verb",
+      "ko": "(남이 갖는 것을) 아까워하다",
+      "form": null,
+      "synonyms": [
+        "begrudge",
+        "envy"
+      ],
+      "ipa": "/ɡrʌdʒ/"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 사람들, 남들",
+      "form": "복수형",
+      "ipa": "/ˈʌðərz/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇; ~하는 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너희",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "enjoy": {
+      "lemma": "enjoy",
+      "pos": "verb",
+      "ko": "누리다, 즐기다",
+      "form": null,
+      "synonyms": [
+        "have",
+        "like"
+      ],
+      "ipa": "/ˌɛnˈdʒɔɪ/"
+    },
+    "yourself": {
+      "lemma": "yourself",
+      "pos": "pronoun",
+      "ko": "너 자신",
+      "form": null,
+      "ipa": "/jərˈsɛlf/"
+    }
+  }
+}
