@@ -1,0 +1,1629 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-07-L2",
+  "date": "2026-12-07",
+  "level": 2,
+  "title": "The Rat and the Elephant",
+  "titleKo": "쥐와 코끼리",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭 표시(_not_, 끝의 교훈 한 줄)는 기호(_) 없이 글자만 옮김. 대시(--)와 곧은 따옴표는 Project Gutenberg 원문(pg19994.txt) 그대로, 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_08_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_08_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Jill Engle",
+    "durationSec": 252,
+    "startSec": 15,
+    "endSec": 93,
+    "note": "LibriVox The Aesop for Children, 08번 트랙(우화 29~32번 묶음, 4:12, 첫 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 200,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "쥐 한 마리가 왕의 큰길을 따라 여행하고 있었다. 그 쥐는 작은 몸집이나 모든 쥐가 가진 나쁜 평판을 생각하면 매우 거만한 쥐였다. 쥐 씨가 길을 따라 걸어가고 있을 때—그는 주로 도랑 쪽으로 붙어 다녔다—길 저쪽에서 큰 소동이 이는 것을 알아챘고, 곧 웅장한 행렬이 눈앞에 나타났다. 그것은 왕과 그 수행원들이었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "왕은 더없이 화려한 장식을 두른 거대한 코끼리를 타고 있었다. 호화로운 코끼리 가마 안에는 왕과 함께 왕실의 개와 고양이가 타고 있었다. 많은 사람들이 행렬을 따라갔다. 사람들은 코끼리에 감탄하느라 정신이 팔려서 쥐는 눈에 띄지 않았다. 쥐는 자존심이 상했다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16"
+      ],
+      "ko": "\"바보들 같으니!\" 쥐가 외쳤다. \"나를 봐, 그러면 저 둔한 코끼리는 금방 잊어버릴걸! 너희 눈이 휘둥그레지는 게 저 녀석의 큰 몸집 때문이야? 아니면 저 쭈글쭈글한 가죽 때문이야? 아니, 나도 저 녀석만큼 눈도 귀도 다리도 있다고! 나도 저 녀석만큼이나 중요한 존재야, 그리고\"—"
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s17"
+      ],
+      "ko": "그런데 바로 그때 왕실의 고양이가 쥐를 발견했고, 다음 순간 쥐는 자기가 코끼리만큼 중요하지는 않다는 것을 알게 되었다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s18"
+      ],
+      "ko": "어떤 점에서 위대한 이를 닮았다고 해서 우리가 위대해지는 것은 아니다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Rat was traveling along the King's highway.",
+      "ko": "쥐 한 마리가 왕의 큰길을 따라 여행하고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "He was a very proud Rat, considering his small size and the bad reputation all Rats have.",
+      "ko": "그 쥐는 작은 몸집이나 모든 쥐가 가진 나쁜 평판을 생각하면 매우 거만한 쥐였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "As Mr. Rat walked along--he kept mostly to the ditch--he noticed a great commotion up the road, and soon a grand procession came in view.",
+      "ko": "쥐 씨가 길을 따라 걸어가고 있을 때—그는 주로 도랑 쪽으로 붙어 다녔다—길 저쪽에서 큰 소동이 이는 것을 알아챘고, 곧 웅장한 행렬이 눈앞에 나타났다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "It was the King and his retinue.",
+      "ko": "그것은 왕과 그 수행원들이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "The King rode on a huge Elephant adorned with the most gorgeous trappings.",
+      "ko": "왕은 더없이 화려한 장식을 두른 거대한 코끼리를 타고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "With the King in his luxurious howdah were the royal Dog and Cat.",
+      "ko": "호화로운 코끼리 가마 안에는 왕과 함께 왕실의 개와 고양이가 타고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "A great crowd of people followed the procession.",
+      "ko": "많은 사람들이 행렬을 따라갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "They were so taken up with admiration of the Elephant, that the Rat was not noticed.",
+      "ko": "사람들은 코끼리에 감탄하느라 정신이 팔려서 쥐는 눈에 띄지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "His pride was hurt.",
+      "ko": "쥐는 자존심이 상했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p3",
+      "en": "\"What fools!\"",
+      "ko": "\"바보들 같으니!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p3",
+      "en": "he cried.",
+      "ko": "쥐가 외쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p3",
+      "en": "\"Look at me, and you will soon forget that clumsy Elephant!",
+      "ko": "\"나를 봐, 그러면 저 둔한 코끼리는 금방 잊어버릴걸!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p3",
+      "en": "Is it his great size that makes your eyes pop out?",
+      "ko": "너희 눈이 휘둥그레지는 게 저 녀석의 큰 몸집 때문이야?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p3",
+      "en": "Or is it his wrinkled hide?",
+      "ko": "아니면 저 쭈글쭈글한 가죽 때문이야?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p3",
+      "en": "Why, I have eyes and ears and as many legs as he!",
+      "ko": "아니, 나도 저 녀석만큼 눈도 귀도 다리도 있다고!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s16",
+      "paragraphId": "p3",
+      "en": "I am of just as much importance, and\"--",
+      "ko": "나도 저 녀석만큼이나 중요한 존재야, 그리고\"—",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s17",
+      "paragraphId": "p4",
+      "en": "But just then the royal Cat spied him, and the next instant, the Rat knew he was not quite so important as an Elephant.",
+      "ko": "그런데 바로 그때 왕실의 고양이가 쥐를 발견했고, 다음 순간 쥐는 자기가 코끼리만큼 중요하지는 않다는 것을 알게 되었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s18",
+      "paragraphId": "p5",
+      "en": "A resemblance to the great in some things does not make us great.",
+      "ko": "어떤 점에서 위대한 이를 닮았다고 해서 우리가 위대해지는 것은 아니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "reputation",
+      "pos": "noun",
+      "meaningKo": "평판, 명성",
+      "ipa": "/ˌrɛpjəˈteɪʃən/",
+      "synonyms": [
+        "name",
+        "image"
+      ],
+      "matchText": "reputation",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The restaurant has a good reputation.",
+        "ko": "그 식당은 평판이 좋다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "commotion",
+      "pos": "noun",
+      "meaningKo": "소동, 떠들썩함",
+      "ipa": "/kəˈmoʊʃən/",
+      "synonyms": [
+        "fuss",
+        "uproar"
+      ],
+      "matchText": "commotion",
+      "sentenceId": "s3",
+      "example": {
+        "en": "What is all this commotion about?",
+        "ko": "이게 다 무슨 소동이야?"
+      }
+    },
+    {
+      "id": "v3",
+      "term": "procession",
+      "pos": "noun",
+      "meaningKo": "행렬",
+      "ipa": "/prəˈsɛʃən/",
+      "synonyms": [
+        "parade",
+        "march"
+      ],
+      "matchText": "procession",
+      "sentenceId": "s3",
+      "example": {
+        "en": "A long procession moved through the town.",
+        "ko": "긴 행렬이 마을을 지나갔다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "be taken up with",
+      "pos": "phrase",
+      "meaningKo": "~에 정신이 팔리다, ~에 몰두하다",
+      "ipa": "/bi ˈteɪkən ʌp wɪð/",
+      "synonyms": [
+        "be absorbed in",
+        "be busy with"
+      ],
+      "matchText": "taken up with",
+      "sentenceId": "s8",
+      "example": {
+        "en": "He was taken up with his new game.",
+        "ko": "그는 새 게임에 정신이 팔려 있었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "spy",
+      "pos": "verb",
+      "meaningKo": "(갑자기) 발견하다, 알아채다",
+      "ipa": "/spaɪ/",
+      "synonyms": [
+        "spot",
+        "catch sight of"
+      ],
+      "matchText": "spied",
+      "sentenceId": "s17",
+      "example": {
+        "en": "I spied a bird in the tree.",
+        "ko": "나는 나무에서 새 한 마리를 발견했다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "He",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "a very proud Rat,",
+          "role": "C",
+          "sub": false,
+          "ko": "매우 거만한 쥐,"
+        },
+        {
+          "text": "considering",
+          "role": "M",
+          "sub": false,
+          "ko": "~을 생각하면"
+        },
+        {
+          "text": "his small size",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 작은 몸집"
+        },
+        {
+          "text": "and the bad reputation",
+          "role": "M",
+          "sub": false,
+          "ko": "그리고 나쁜 평판을"
+        },
+        {
+          "text": "all Rats",
+          "role": "S",
+          "sub": true,
+          "ko": "모든 쥐들이"
+        },
+        {
+          "text": "have.",
+          "role": "V",
+          "sub": true,
+          "ko": "가진."
+        }
+      ],
+      "skeleton": "He was a very proud Rat",
+      "explanation": "뼈대는 'He was a proud Rat(그는 거만한 쥐였다)'. 'considering ~'은 '~을 고려하면'이라는 전치사처럼 쓰여요. 'the bad reputation (that) all Rats have'에서 목적격 관계대명사 that이 생략되어 '모든 쥐가 가진 나쁜 평판'이 돼요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "They",
+          "role": "S",
+          "sub": false,
+          "ko": "그들(사람들)은"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "so taken up",
+          "role": "C",
+          "sub": false,
+          "ko": "너무 정신이 팔려"
+        },
+        {
+          "text": "with admiration of the Elephant,",
+          "role": "M",
+          "sub": false,
+          "ko": "코끼리에 감탄하느라,"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그래서"
+        },
+        {
+          "text": "the Rat",
+          "role": "S",
+          "sub": true,
+          "ko": "쥐는"
+        },
+        {
+          "text": "was not noticed.",
+          "role": "V",
+          "sub": true,
+          "ko": "눈에 띄지 않았다."
+        }
+      ],
+      "skeleton": "They were so taken up ... that the Rat was not noticed",
+      "explanation": "'so + 형용사 + that 주어 + 동사'는 '너무 ~해서 …하다'라는 결과를 나타내요. 뒤 절 'the Rat was not noticed'는 수동태로 '쥐는 (사람들에게) 주목받지 못했다'예요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s17",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데"
+        },
+        {
+          "text": "just then",
+          "role": "M",
+          "sub": false,
+          "ko": "바로 그때"
+        },
+        {
+          "text": "the royal Cat",
+          "role": "S",
+          "sub": false,
+          "ko": "왕실 고양이가"
+        },
+        {
+          "text": "spied",
+          "role": "V",
+          "sub": false,
+          "ko": "발견했다"
+        },
+        {
+          "text": "him,",
+          "role": "O",
+          "sub": false,
+          "ko": "그(쥐)를,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the next instant,",
+          "role": "M",
+          "sub": false,
+          "ko": "다음 순간,"
+        },
+        {
+          "text": "the Rat",
+          "role": "S",
+          "sub": false,
+          "ko": "쥐는"
+        },
+        {
+          "text": "knew",
+          "role": "V",
+          "sub": false,
+          "ko": "알았다"
+        },
+        {
+          "text": "he was not quite so important",
+          "role": "O",
+          "sub": false,
+          "ko": "자신이 그렇게 중요하지는 않다는 것을"
+        },
+        {
+          "text": "as an Elephant.",
+          "role": "M",
+          "sub": false,
+          "ko": "코끼리만큼."
+        }
+      ],
+      "skeleton": "the royal Cat spied him, and the Rat knew ...",
+      "explanation": "두 문장이 and로 이어져 있어요. knew 뒤에는 접속사 that이 생략된 명사절 'he was not quite so important as an Elephant'가 목적어로 와요. 'not so ~ as …'는 '…만큼 ~하지 않은'."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "so ~ that … (너무 ~해서 …하다)",
+      "tags": [
+        "부사절"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "so taken up with",
+        "that the Rat was not noticed"
+      ],
+      "explanation": "'so + 형용사/분사 + that + 절'은 원인과 결과를 함께 말해요. 사람들이 코끼리에 너무 빠져 있었기 때문에 그 결과 쥐는 눈에 띄지 않았던 거예요.",
+      "example": {
+        "en": "I was so tired that I fell asleep at once.",
+        "ko": "나는 너무 피곤해서 곧바로 잠들었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "원급 비교 as many/much ~ as …",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s15",
+      "highlight": [
+        "as many legs as he"
+      ],
+      "explanation": "'as + 형용사(+명사) + as …'는 '…만큼 ~한'이라는 동등 비교예요. 'as many legs as he'는 '그(코끼리)만큼 많은 다리'. 다음 문장의 'as much importance'도 같은 구조예요.",
+      "example": {
+        "en": "I have as many books as my brother.",
+        "ko": "나는 형만큼 책이 많다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "부정 비교 not so ~ as …",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s17",
+      "highlight": [
+        "not quite so important as an Elephant"
+      ],
+      "explanation": "'not so(as) ~ as …'는 '…만큼 ~하지 않다'라는 뜻이에요. quite가 들어가 '꼭 그만큼은 아니다'라는 느낌이 돼요. 쥐가 자기 착각을 깨닫는 순간이에요.",
+      "example": {
+        "en": "This test was not so hard as the last one.",
+        "ko": "이번 시험은 지난번만큼 어렵지 않았다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "rat": {
+      "lemma": "rat",
+      "pos": "noun",
+      "ko": "쥐",
+      "form": null,
+      "synonyms": [
+        "rodent",
+        "mouse"
+      ],
+      "ipa": "/ræt/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "traveling": {
+      "lemma": "travel",
+      "pos": "verb",
+      "ko": "여행하다, 가다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "journeying",
+        "going"
+      ],
+      "ipa": "/ˈtrævəlɪŋ/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "preposition",
+      "ko": "~을 따라",
+      "form": null,
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "king's": {
+      "lemma": "king",
+      "pos": "noun",
+      "ko": "왕의",
+      "form": "소유격",
+      "synonyms": [
+        "monarch's",
+        "ruler's"
+      ],
+      "ipa": "/kɪŋz/"
+    },
+    "highway": {
+      "lemma": "highway",
+      "pos": "noun",
+      "ko": "큰길, 대로",
+      "form": null,
+      "synonyms": [
+        "main road",
+        "road"
+      ],
+      "ipa": "/ˈhaɪˌweɪ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (쥐 / 코끼리)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우, 아주",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "proud": {
+      "lemma": "proud",
+      "pos": "adjective",
+      "ko": "거만한, 자부심이 강한",
+      "form": null,
+      "synonyms": [
+        "vain",
+        "arrogant"
+      ],
+      "ipa": "/praʊd/"
+    },
+    "considering": {
+      "lemma": "considering",
+      "pos": "preposition",
+      "ko": "~을 생각하면, ~에 비해",
+      "form": null,
+      "ipa": "/kənˈsɪdərɪŋ/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그의 (쥐의 / 코끼리의)",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "little",
+        "tiny"
+      ],
+      "ipa": "/smɔːl/"
+    },
+    "size": {
+      "lemma": "size",
+      "pos": "noun",
+      "ko": "크기, 몸집",
+      "form": null,
+      "synonyms": [
+        "bulk",
+        "build"
+      ],
+      "ipa": "/saɪz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "bad": {
+      "lemma": "bad",
+      "pos": "adjective",
+      "ko": "나쁜",
+      "form": null,
+      "synonyms": [
+        "poor",
+        "evil"
+      ],
+      "ipa": "/bæd/"
+    },
+    "reputation": {
+      "lemma": "reputation",
+      "pos": "noun",
+      "ko": "평판",
+      "form": null,
+      "synonyms": [
+        "name",
+        "image"
+      ],
+      "ipa": "/ˌrɛpjəˈteɪʃən/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든; 모두",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "rats": {
+      "lemma": "rat",
+      "pos": "noun",
+      "ko": "쥐들",
+      "form": "복수형",
+      "synonyms": [
+        "rodents"
+      ],
+      "ipa": "/ræts/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다",
+      "form": null,
+      "synonyms": [
+        "own",
+        "hold"
+      ],
+      "ipa": "/hæv/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때; (as ~ as) ~만큼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "mr": {
+      "lemma": "Mr.",
+      "pos": "noun",
+      "ko": "~씨 (남자 존칭)",
+      "form": "줄임말",
+      "ipa": "/ˈmɪstər/"
+    },
+    "walked": {
+      "lemma": "walk",
+      "pos": "verb",
+      "ko": "걷다",
+      "form": "과거형",
+      "synonyms": [
+        "strolled",
+        "went"
+      ],
+      "ipa": "/wɔːkt/"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "(keep to) ~ 쪽으로만 다니다",
+      "form": "과거형",
+      "synonyms": [
+        "stayed",
+        "stuck"
+      ],
+      "ipa": "/kɛpt/"
+    },
+    "mostly": {
+      "lemma": "mostly",
+      "pos": "adverb",
+      "ko": "주로, 대개",
+      "form": null,
+      "synonyms": [
+        "mainly",
+        "largely"
+      ],
+      "ipa": "/ˈmoʊstli/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~ 쪽으로; ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "ditch": {
+      "lemma": "ditch",
+      "pos": "noun",
+      "ko": "도랑, 배수로",
+      "form": null,
+      "synonyms": [
+        "trench",
+        "gutter"
+      ],
+      "ipa": "/dɪtʃ/"
+    },
+    "noticed": {
+      "lemma": "notice",
+      "pos": "verb",
+      "ko": "알아채다; (수동) 눈에 띄다",
+      "form": "과거형",
+      "synonyms": [
+        "spotted",
+        "saw"
+      ],
+      "ipa": "/ˈnoʊtəst/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 위대한 (the great: 위대한 이들)",
+      "form": null,
+      "synonyms": [
+        "big",
+        "mighty"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "commotion": {
+      "lemma": "commotion",
+      "pos": "noun",
+      "ko": "소동",
+      "form": null,
+      "synonyms": [
+        "fuss",
+        "uproar"
+      ],
+      "ipa": "/kəˈmoʊʃən/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(길) 저쪽에; (taken up with) 정신이 팔려",
+      "form": null,
+      "synonyms": [
+        "ahead"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "road": {
+      "lemma": "road",
+      "pos": "noun",
+      "ko": "길",
+      "form": null,
+      "synonyms": [
+        "street",
+        "way"
+      ],
+      "ipa": "/roʊd/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "synonyms": [
+        "shortly",
+        "quickly"
+      ],
+      "ipa": "/suːn/"
+    },
+    "grand": {
+      "lemma": "grand",
+      "pos": "adjective",
+      "ko": "웅장한, 성대한",
+      "form": null,
+      "synonyms": [
+        "splendid",
+        "magnificent"
+      ],
+      "ipa": "/ɡrænd/"
+    },
+    "procession": {
+      "lemma": "procession",
+      "pos": "noun",
+      "ko": "행렬",
+      "form": null,
+      "synonyms": [
+        "parade",
+        "march"
+      ],
+      "ipa": "/prəˈsɛʃən/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived",
+        "went"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에; (in view) 보이는 곳에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "ko": "시야 (come in view: 눈앞에 나타나다)",
+      "form": null,
+      "synonyms": [
+        "sight"
+      ],
+      "ipa": "/vjuː/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "king": {
+      "lemma": "king",
+      "pos": "noun",
+      "ko": "왕",
+      "form": null,
+      "synonyms": [
+        "monarch",
+        "ruler"
+      ],
+      "ipa": "/kɪŋ/"
+    },
+    "retinue": {
+      "lemma": "retinue",
+      "pos": "noun",
+      "ko": "수행원들 (높은 사람을 따르는 무리)",
+      "form": null,
+      "synonyms": [
+        "entourage",
+        "attendants"
+      ],
+      "ipa": "/ˈrɛtəˌnuː/"
+    },
+    "rode": {
+      "lemma": "ride",
+      "pos": "verb",
+      "ko": "(탈것을) 타다",
+      "form": "과거형",
+      "synonyms": [
+        "traveled",
+        "sat"
+      ],
+      "ipa": "/roʊd/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에 대고",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "huge": {
+      "lemma": "huge",
+      "pos": "adjective",
+      "ko": "거대한",
+      "form": null,
+      "synonyms": [
+        "enormous",
+        "giant"
+      ],
+      "ipa": "/hjuːdʒ/"
+    },
+    "elephant": {
+      "lemma": "elephant",
+      "pos": "noun",
+      "ko": "코끼리",
+      "form": null,
+      "synonyms": [
+        "pachyderm"
+      ],
+      "ipa": "/ˈɛləfənt/"
+    },
+    "adorned": {
+      "lemma": "adorn",
+      "pos": "verb",
+      "ko": "꾸미다, 장식하다",
+      "form": "과거분사",
+      "synonyms": [
+        "decorated",
+        "decked"
+      ],
+      "ipa": "/əˈdɔːrnd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께; ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "most": {
+      "lemma": "most",
+      "pos": "adverb",
+      "ko": "가장, 더없이",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "very"
+      ],
+      "ipa": "/moʊst/"
+    },
+    "gorgeous": {
+      "lemma": "gorgeous",
+      "pos": "adjective",
+      "ko": "화려한, 아주 아름다운",
+      "form": null,
+      "synonyms": [
+        "splendid",
+        "dazzling"
+      ],
+      "ipa": "/ˈɡɔːrdʒəs/"
+    },
+    "trappings": {
+      "lemma": "trappings",
+      "pos": "noun",
+      "ko": "(말·코끼리의) 장식 마구",
+      "form": "복수형",
+      "synonyms": [
+        "decorations",
+        "ornaments"
+      ],
+      "ipa": "/ˈtræpɪŋz/"
+    },
+    "luxurious": {
+      "lemma": "luxurious",
+      "pos": "adjective",
+      "ko": "호화로운",
+      "form": null,
+      "synonyms": [
+        "lavish",
+        "rich"
+      ],
+      "ipa": "/ləɡˈʒɜːriəs/"
+    },
+    "howdah": {
+      "lemma": "howdah",
+      "pos": "noun",
+      "ko": "하우다 (코끼리 등에 얹는 가마 의자)",
+      "form": null,
+      "synonyms": [
+        "elephant seat",
+        "canopy seat"
+      ],
+      "ipa": "/ˈhaʊdə/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "royal": {
+      "lemma": "royal",
+      "pos": "adjective",
+      "ko": "왕실의",
+      "form": null,
+      "synonyms": [
+        "regal",
+        "kingly"
+      ],
+      "ipa": "/ˈrɔɪəl/"
+    },
+    "dog": {
+      "lemma": "dog",
+      "pos": "noun",
+      "ko": "개",
+      "form": null,
+      "synonyms": [
+        "hound"
+      ],
+      "ipa": "/dɔːɡ/"
+    },
+    "cat": {
+      "lemma": "cat",
+      "pos": "noun",
+      "ko": "고양이",
+      "form": null,
+      "synonyms": [
+        "kitty",
+        "feline"
+      ],
+      "ipa": "/kæt/"
+    },
+    "crowd": {
+      "lemma": "crowd",
+      "pos": "noun",
+      "ko": "군중, 무리",
+      "form": null,
+      "synonyms": [
+        "throng",
+        "mass"
+      ],
+      "ipa": "/kraʊd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의; (of importance) 중요한",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": null,
+      "synonyms": [
+        "folk",
+        "persons"
+      ],
+      "ipa": "/ˈpiːpəl/"
+    },
+    "followed": {
+      "lemma": "follow",
+      "pos": "verb",
+      "ko": "뒤따라가다",
+      "form": "과거형",
+      "synonyms": [
+        "trailed",
+        "came after"
+      ],
+      "ipa": "/ˈfɑːloʊd/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들 (사람들)",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "너무, 그렇게 (so ~ that, so ~ as)",
+      "form": null,
+      "synonyms": [
+        "such",
+        "too"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(be taken up with) ~에 정신이 팔리다",
+      "form": "과거분사",
+      "synonyms": [
+        "absorbed",
+        "occupied"
+      ],
+      "ipa": "/ˈteɪkən/"
+    },
+    "admiration": {
+      "lemma": "admiration",
+      "pos": "noun",
+      "ko": "감탄, 존경",
+      "form": null,
+      "synonyms": [
+        "wonder",
+        "praise"
+      ],
+      "ipa": "/ˌædməˈreɪʃən/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "(so ~ that) 그래서 ~하다; 저 (that clumsy Elephant)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "pride": {
+      "lemma": "pride",
+      "pos": "noun",
+      "ko": "자존심, 자만심",
+      "form": null,
+      "synonyms": [
+        "self-respect",
+        "ego"
+      ],
+      "ipa": "/praɪd/"
+    },
+    "hurt": {
+      "lemma": "hurt",
+      "pos": "verb",
+      "ko": "다치게 하다, (감정을) 상하게 하다",
+      "form": "과거분사",
+      "synonyms": [
+        "wounded",
+        "injured"
+      ],
+      "ipa": "/hɜːrt/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇; ~하는 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "fools": {
+      "lemma": "fool",
+      "pos": "noun",
+      "ko": "바보",
+      "form": "복수형",
+      "synonyms": [
+        "idiots",
+        "dummies"
+      ],
+      "ipa": "/fuːlz/"
+    },
+    "cried": {
+      "lemma": "cry",
+      "pos": "verb",
+      "ko": "외치다",
+      "form": "과거형",
+      "synonyms": [
+        "shouted",
+        "yelled"
+      ],
+      "ipa": "/kraɪd/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "보다 (look at: ~을 보다)",
+      "form": null,
+      "synonyms": [
+        "see",
+        "watch"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~을 (향해)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너희",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "forget": {
+      "lemma": "forget",
+      "pos": "verb",
+      "ko": "잊다",
+      "form": null,
+      "synonyms": [
+        "overlook",
+        "ignore"
+      ],
+      "ipa": "/fərˈɡɛt/"
+    },
+    "clumsy": {
+      "lemma": "clumsy",
+      "pos": "adjective",
+      "ko": "둔한, 어설픈",
+      "form": null,
+      "synonyms": [
+        "awkward",
+        "bumbling"
+      ],
+      "ipa": "/ˈklʌmzi/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "causes"
+      ],
+      "ipa": "/meɪks/"
+    },
+    "your": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너의, 너희의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈",
+      "form": "복수형",
+      "synonyms": [
+        "sight"
+      ],
+      "ipa": "/aɪz/"
+    },
+    "pop": {
+      "lemma": "pop",
+      "pos": "verb",
+      "ko": "(pop out) 튀어나오다, 휘둥그레지다",
+      "form": null,
+      "synonyms": [
+        "bulge",
+        "burst"
+      ],
+      "ipa": "/pɑːp/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로 (pop out)",
+      "form": null,
+      "synonyms": [
+        "outward"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "아니면",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "wrinkled": {
+      "lemma": "wrinkled",
+      "pos": "adjective",
+      "ko": "주름진, 쭈글쭈글한",
+      "form": null,
+      "synonyms": [
+        "creased",
+        "crinkled"
+      ],
+      "ipa": "/ˈrɪŋkəld/"
+    },
+    "hide": {
+      "lemma": "hide",
+      "pos": "noun",
+      "ko": "(동물의) 가죽",
+      "form": null,
+      "synonyms": [
+        "skin",
+        "leather"
+      ],
+      "ipa": "/haɪd/"
+    },
+    "why": {
+      "lemma": "why",
+      "pos": "interjection",
+      "ko": "아니, 이런 (놀람·반박)",
+      "form": null,
+      "ipa": "/waɪ/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "ears": {
+      "lemma": "ear",
+      "pos": "noun",
+      "ko": "귀",
+      "form": "복수형",
+      "synonyms": [
+        "hearing"
+      ],
+      "ipa": "/ɪrz/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "많은 (as many ~ as: ~만큼 많은)",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "legs": {
+      "lemma": "leg",
+      "pos": "noun",
+      "ko": "다리",
+      "form": "복수형",
+      "synonyms": [
+        "limbs"
+      ],
+      "ipa": "/lɛɡz/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 현재형",
+      "ipa": "/æm/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "꼭, 바로",
+      "form": null,
+      "synonyms": [
+        "exactly",
+        "quite"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "determiner",
+      "ko": "많은 (as much ~ as: ~만큼 많은)",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "importance": {
+      "lemma": "importance",
+      "pos": "noun",
+      "ko": "중요성 (of importance: 중요한)",
+      "form": null,
+      "synonyms": [
+        "value",
+        "significance"
+      ],
+      "ipa": "/ˌɪmˈpɔːrtəns/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그때; 그러고 나서",
+      "form": null,
+      "synonyms": [
+        "next",
+        "at that time"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "spied": {
+      "lemma": "spy",
+      "pos": "verb",
+      "ko": "발견하다",
+      "form": "과거형",
+      "synonyms": [
+        "spotted",
+        "noticed"
+      ],
+      "ipa": "/spaɪd/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "instant": {
+      "lemma": "instant",
+      "pos": "noun",
+      "ko": "순간",
+      "form": null,
+      "synonyms": [
+        "moment",
+        "second"
+      ],
+      "ipa": "/ˈɪnstənt/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": "과거형",
+      "synonyms": [
+        "realized",
+        "understood"
+      ],
+      "ipa": "/nuː/"
+    },
+    "quite": {
+      "lemma": "quite",
+      "pos": "adverb",
+      "ko": "(부정문) 완전히 ~은 아닌",
+      "form": null,
+      "synonyms": [
+        "entirely",
+        "fully"
+      ],
+      "ipa": "/kwaɪt/"
+    },
+    "important": {
+      "lemma": "important",
+      "pos": "adjective",
+      "ko": "중요한",
+      "form": null,
+      "synonyms": [
+        "significant",
+        "great"
+      ],
+      "ipa": "/ˌɪmˈpɔːrtənt/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (모음 앞 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "resemblance": {
+      "lemma": "resemblance",
+      "pos": "noun",
+      "ko": "닮음, 유사함",
+      "form": null,
+      "synonyms": [
+        "likeness",
+        "similarity"
+      ],
+      "ipa": "/rɪˈzɛmbləns/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "어떤, 몇몇",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "것, 점",
+      "form": "복수형",
+      "synonyms": [
+        "matters",
+        "ways"
+      ],
+      "ipa": "/θɪŋz/"
+    },
+    "does": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문) ~하다",
+      "form": "3인칭 단수",
+      "ipa": "/dʌz/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들다",
+      "form": null,
+      "synonyms": [
+        "render",
+        "turn"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리를, 우리에게",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    }
+  }
+}
