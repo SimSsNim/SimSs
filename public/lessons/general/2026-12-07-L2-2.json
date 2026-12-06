@@ -1,0 +1,1546 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-07-L2-2",
+  "date": "2026-12-07",
+  "level": 2,
+  "title": "The Mother and the Wolf",
+  "titleKo": "엄마와 늑대",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_30_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_30_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Claire Schreuder",
+    "durationSec": 252,
+    "startSec": 80,
+    "endSec": 142,
+    "note": "LibriVox The Aesop for Children, 30번 트랙(우화 117~120번 묶음, 4:12, 두 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 174,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "어느 이른 아침, 배고픈 늑대 한 마리가 마을 끝자락에 있는 오두막 주위를 어슬렁거리고 있었는데, 그때 집 안에서 아이가 우는 소리가 들렸다. 이어서 엄마의 목소리가 이렇게 말하는 것이 들렸다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4"
+      ],
+      "ko": "\"쉿, 아가, 쉿! 그만 울어, 안 그러면 늑대한테 줘 버릴 거야!\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "ko": "놀랍기도 했지만 그토록 맛있는 식사를 할 수 있겠다는 기대에 신이 난 늑대는 열린 창문 아래에 자리를 잡고 앉아, 이제나저제나 아이가 밖으로 건네지기를 기다렸다. 그러나 아이는 계속 칭얼거렸는데도 늑대는 하루 종일 헛되이 기다리기만 했다. 그러다 해 질 녘, 엄마가 아기를 재우려고 노래를 부르며 흔들어 주려고 창가에 앉았을 때 늑대는 다시 엄마의 목소리를 들었다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8",
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "ko": "\"자, 아가, 자! 늑대는 너를 데려가지 못할 거야. 안 되지, 안 돼! 아빠가 지켜보고 계시니까, 늑대가 가까이 오기라도 하면 아빠가 죽여 버리실 거야!\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s12"
+      ],
+      "ko": "바로 그때 아빠가 집이 보이는 곳까지 왔고, 늑대는 재빨리 달아나 간신히 개들에게서 목숨을 건졌다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s13"
+      ],
+      "ko": "듣는 말을 모두 믿지는 마라."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Early one morning a hungry Wolf was prowling around a cottage at the edge of a village, when he heard a child crying in the house.",
+      "ko": "어느 이른 아침, 배고픈 늑대 한 마리가 마을 끝자락에 있는 오두막 주위를 어슬렁거리고 있었는데, 그때 집 안에서 아이가 우는 소리가 들렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Then he heard the Mother's voice say:",
+      "ko": "이어서 엄마의 목소리가 이렇게 말하는 것이 들렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"Hush, child, hush!",
+      "ko": "\"쉿, 아가, 쉿!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Stop your crying, or I will give you to the Wolf!\"",
+      "ko": "그만 울어, 안 그러면 늑대한테 줘 버릴 거야!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "Surprised but delighted at the prospect of so delicious a meal, the Wolf settled down under an open window, expecting every moment to have the child handed out to him.",
+      "ko": "놀랍기도 했지만 그토록 맛있는 식사를 할 수 있겠다는 기대에 신이 난 늑대는 열린 창문 아래에 자리를 잡고 앉아, 이제나저제나 아이가 밖으로 건네지기를 기다렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "But though the little one continued to fret, the Wolf waited all day in vain.",
+      "ko": "그러나 아이는 계속 칭얼거렸는데도 늑대는 하루 종일 헛되이 기다리기만 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "Then, toward nightfall, he heard the Mother's voice again as she sat down near the window to sing and rock her baby to sleep.",
+      "ko": "그러다 해 질 녘, 엄마가 아기를 재우려고 노래를 부르며 흔들어 주려고 창가에 앉았을 때 늑대는 다시 엄마의 목소리를 들었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "\"There, child, there!",
+      "ko": "\"자, 아가, 자!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "The Wolf shall not get you.",
+      "ko": "늑대는 너를 데려가지 못할 거야.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "No, no!",
+      "ko": "안 되지, 안 돼!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p4",
+      "en": "Daddy is watching and Daddy will kill him if he should come near!\"",
+      "ko": "아빠가 지켜보고 계시니까, 늑대가 가까이 오기라도 하면 아빠가 죽여 버리실 거야!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p5",
+      "en": "Just then the Father came within sight of the home, and the Wolf was barely able to save himself from the Dogs by a clever bit of running.",
+      "ko": "바로 그때 아빠가 집이 보이는 곳까지 왔고, 늑대는 재빨리 달아나 간신히 개들에게서 목숨을 건졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p6",
+      "en": "Do not believe everything you hear.",
+      "ko": "듣는 말을 모두 믿지는 마라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "prowl",
+      "pos": "verb",
+      "meaningKo": "(먹이를 찾아) 어슬렁거리다",
+      "ipa": "/praʊl/",
+      "synonyms": [
+        "roam",
+        "sneak around"
+      ],
+      "matchText": "prowling",
+      "sentenceId": "s1",
+      "example": {
+        "en": "A cat was prowling in the garden.",
+        "ko": "고양이 한 마리가 정원을 어슬렁거리고 있었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "prospect",
+      "pos": "noun",
+      "meaningKo": "(앞으로 일어날 일에 대한) 기대, 가망",
+      "ipa": "/ˈprɑːspɛkt/",
+      "synonyms": [
+        "expectation",
+        "hope"
+      ],
+      "matchText": "prospect",
+      "sentenceId": "s5",
+      "example": {
+        "en": "She was excited at the prospect of a trip.",
+        "ko": "그녀는 여행 갈 생각에 들떠 있었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "fret",
+      "pos": "verb",
+      "meaningKo": "칭얼거리다, 안달하다",
+      "ipa": "/frɛt/",
+      "synonyms": [
+        "fuss",
+        "whine"
+      ],
+      "matchText": "fret",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The baby began to fret when he was hungry.",
+        "ko": "아기는 배가 고프자 칭얼대기 시작했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "in vain",
+      "pos": "idiom",
+      "meaningKo": "헛되이, 보람 없이",
+      "ipa": "/ɪn veɪn/",
+      "synonyms": [
+        "for nothing",
+        "uselessly"
+      ],
+      "matchText": "in vain",
+      "sentenceId": "s6",
+      "example": {
+        "en": "We searched for the key in vain.",
+        "ko": "우리는 열쇠를 찾았지만 허사였다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "barely",
+      "pos": "adverb",
+      "meaningKo": "간신히, 겨우",
+      "ipa": "/ˈbɛrli/",
+      "synonyms": [
+        "just",
+        "hardly"
+      ],
+      "matchText": "barely",
+      "sentenceId": "s12",
+      "example": {
+        "en": "I barely caught the last bus.",
+        "ko": "나는 간신히 막차를 탔다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "Early one morning",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 이른 아침"
+        },
+        {
+          "text": "a hungry Wolf",
+          "role": "S",
+          "sub": false,
+          "ko": "배고픈 늑대 한 마리가"
+        },
+        {
+          "text": "was prowling",
+          "role": "V",
+          "sub": false,
+          "ko": "어슬렁거리고 있었다"
+        },
+        {
+          "text": "around a cottage",
+          "role": "M",
+          "sub": false,
+          "ko": "오두막 주위를"
+        },
+        {
+          "text": "at the edge of a village,",
+          "role": "M",
+          "sub": false,
+          "ko": "마을 끝자락에 있는,"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "heard",
+          "role": "V",
+          "sub": false,
+          "ko": "들었다"
+        },
+        {
+          "text": "a child",
+          "role": "O",
+          "sub": false,
+          "ko": "아이가"
+        },
+        {
+          "text": "crying in the house.",
+          "role": "OC",
+          "sub": false,
+          "ko": "집 안에서 우는 것을."
+        }
+      ],
+      "skeleton": "a hungry Wolf was prowling ..., when he heard a child crying",
+      "explanation": "', when ~'은 '~하고 있었는데 그때 …했다'로 앞에서부터 읽어 내려가요. 'heard + 목적어 + -ing'는 지각동사 구문으로 '~가 …하고 있는 것을 듣다'예요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "Surprised but delighted",
+          "role": "M",
+          "sub": false,
+          "ko": "놀랐지만 기뻐하며"
+        },
+        {
+          "text": "at the prospect",
+          "role": "M",
+          "sub": false,
+          "ko": "~할 거라는 기대에"
+        },
+        {
+          "text": "of so delicious a meal,",
+          "role": "M",
+          "sub": false,
+          "ko": "그토록 맛있는 식사의,"
+        },
+        {
+          "text": "the Wolf",
+          "role": "S",
+          "sub": false,
+          "ko": "늑대는"
+        },
+        {
+          "text": "settled down",
+          "role": "V",
+          "sub": false,
+          "ko": "자리 잡고 앉았다"
+        },
+        {
+          "text": "under an open window,",
+          "role": "M",
+          "sub": false,
+          "ko": "열린 창문 아래에,"
+        },
+        {
+          "text": "expecting",
+          "role": "M",
+          "sub": false,
+          "ko": "기대하면서"
+        },
+        {
+          "text": "every moment",
+          "role": "M",
+          "sub": false,
+          "ko": "매 순간"
+        },
+        {
+          "text": "to have the child handed out to him.",
+          "role": "M",
+          "sub": false,
+          "ko": "아이가 자기에게 건네지기를."
+        }
+      ],
+      "skeleton": "the Wolf settled down",
+      "explanation": "뼈대는 'the Wolf settled down(늑대가 자리를 잡았다)'. 맨 앞 'Surprised but delighted ~'는 늑대의 기분을 나타내는 분사구문이고, 뒤의 'expecting ~'도 '~을 기대하면서'라는 분사구문이에요. 'have + 목적어 + 과거분사'는 '~가 …되게 하다(되다)'."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "Then,",
+          "role": "M",
+          "sub": false,
+          "ko": "그러다,"
+        },
+        {
+          "text": "toward nightfall,",
+          "role": "M",
+          "sub": false,
+          "ko": "해 질 무렵,"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "heard",
+          "role": "V",
+          "sub": false,
+          "ko": "들었다"
+        },
+        {
+          "text": "the Mother's voice",
+          "role": "O",
+          "sub": false,
+          "ko": "엄마의 목소리를"
+        },
+        {
+          "text": "again",
+          "role": "M",
+          "sub": false,
+          "ko": "다시"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀가"
+        },
+        {
+          "text": "sat down",
+          "role": "V",
+          "sub": true,
+          "ko": "앉았다"
+        },
+        {
+          "text": "near the window",
+          "role": "M",
+          "sub": true,
+          "ko": "창가에"
+        },
+        {
+          "text": "to sing and rock her baby to sleep.",
+          "role": "M",
+          "sub": true,
+          "ko": "노래하고 아기를 흔들어 재우려고."
+        }
+      ],
+      "skeleton": "he heard the Mother's voice again",
+      "explanation": "주절은 'he heard the Mother's voice again'. 'as ~'는 '~할 때'라는 부사절이고, 그 안의 'to sing and rock ~'은 '~하려고'라는 목적의 to부정사예요. 'rock A to sleep'은 'A를 흔들어 재우다'."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "지각동사 + 목적어 + -ing / 동사원형",
+      "tags": [
+        "분사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "heard a child crying"
+      ],
+      "explanation": "hear, see 같은 지각동사 뒤에 '목적어 + -ing'를 쓰면 '~가 …하고 있는 것을 듣다/보다'라는 뜻이에요. 다음 문장 'heard the Mother's voice say'처럼 동사원형을 쓰면 동작 전체를 들은 느낌이에요.",
+      "example": {
+        "en": "I saw my friend running to school.",
+        "ko": "나는 친구가 학교로 뛰어가는 것을 보았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "명령문 + or (그렇지 않으면)",
+      "tags": [
+        "접속사"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "Stop your crying, or"
+      ],
+      "explanation": "'명령문 + or …'는 '~해라, 그렇지 않으면 …할 것이다'라는 뜻이에요. 반대로 '명령문 + and …'는 '~해라, 그러면 …할 것이다'.",
+      "example": {
+        "en": "Hurry up, or you will be late.",
+        "ko": "서둘러, 안 그러면 늦을 거야."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "분사구문 (동시 동작)",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "expecting every moment"
+      ],
+      "explanation": "문장 뒤에 붙은 '-ing ~'는 주절과 동시에 일어나는 동작을 나타내는 분사구문이에요. 'the Wolf settled down, expecting ~'은 '늑대는 ~을 기대하면서 자리를 잡았다'.",
+      "example": {
+        "en": "He sat on the bench, reading a book.",
+        "ko": "그는 책을 읽으면서 벤치에 앉아 있었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "ko": "이른",
+      "form": null,
+      "synonyms": [
+        "dawn",
+        "first"
+      ],
+      "ipa": "/ˈɜːrli/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(the little one) 아이; (one morning) 어느",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "synonyms": [
+        "dawn",
+        "daybreak"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "hungry": {
+      "lemma": "hungry",
+      "pos": "adjective",
+      "ko": "배고픈",
+      "form": null,
+      "synonyms": [
+        "starving",
+        "famished"
+      ],
+      "ipa": "/ˈhʌŋɡri/"
+    },
+    "wolf": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대",
+      "form": null,
+      "synonyms": [
+        "beast"
+      ],
+      "ipa": "/wʊlf/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "prowling": {
+      "lemma": "prowl",
+      "pos": "verb",
+      "ko": "어슬렁거리다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "roaming",
+        "sneaking"
+      ],
+      "ipa": "/ˈpraʊlɪŋ/"
+    },
+    "around": {
+      "lemma": "around",
+      "pos": "preposition",
+      "ko": "~ 주변을",
+      "form": null,
+      "ipa": "/əˈraʊnd/"
+    },
+    "cottage": {
+      "lemma": "cottage",
+      "pos": "noun",
+      "ko": "작은 시골집, 오두막",
+      "form": null,
+      "synonyms": [
+        "hut",
+        "cabin"
+      ],
+      "ipa": "/ˈkɑːtədʒ/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에; (at the prospect) ~에 대해",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "edge": {
+      "lemma": "edge",
+      "pos": "noun",
+      "ko": "가장자리, 끝자락",
+      "form": null,
+      "synonyms": [
+        "border",
+        "outskirts"
+      ],
+      "ipa": "/ɛdʒ/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "ko": "마을",
+      "form": null,
+      "synonyms": [
+        "hamlet",
+        "town"
+      ],
+      "ipa": "/ˈvɪlədʒ/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (남자, 수컷)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다",
+      "form": "과거형",
+      "synonyms": [
+        "listened to",
+        "caught"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "child": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이",
+      "form": null,
+      "synonyms": [
+        "kid",
+        "little one"
+      ],
+      "ipa": "/tʃaɪld/"
+    },
+    "crying": {
+      "lemma": "cry",
+      "pos": "verb",
+      "ko": "울다; 우는 것",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "weeping",
+        "sobbing"
+      ],
+      "ipa": "/ˈkraɪɪŋ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "home",
+        "dwelling"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러고 나서; (just then) 바로 그때",
+      "form": null,
+      "synonyms": [
+        "next",
+        "at that moment"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "mother's": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "엄마의",
+      "form": "소유격",
+      "synonyms": [
+        "mom's"
+      ],
+      "ipa": "/ˈmʌðərz/"
+    },
+    "voice": {
+      "lemma": "voice",
+      "pos": "noun",
+      "ko": "목소리",
+      "form": null,
+      "synonyms": [
+        "speech",
+        "tone"
+      ],
+      "ipa": "/vɔɪs/"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "speak",
+        "tell"
+      ],
+      "ipa": "/seɪ/"
+    },
+    "hush": {
+      "lemma": "hush",
+      "pos": "interjection",
+      "ko": "쉿! (조용히 해)",
+      "form": null,
+      "ipa": "/hʌʃ/"
+    },
+    "stop": {
+      "lemma": "stop",
+      "pos": "verb",
+      "ko": "그만두다, 멈추다",
+      "form": null,
+      "synonyms": [
+        "quit",
+        "cease"
+      ],
+      "ipa": "/stɑːp/"
+    },
+    "your": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너의, 너희의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "그렇지 않으면",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다",
+      "form": null,
+      "synonyms": [
+        "hand",
+        "pass"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너희",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게; (to부정사) ~하려고",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "surprised": {
+      "lemma": "surprise",
+      "pos": "verb",
+      "ko": "놀란",
+      "form": "과거분사",
+      "synonyms": [
+        "astonished",
+        "amazed"
+      ],
+      "ipa": "/sərˈpraɪzd/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "delighted": {
+      "lemma": "delight",
+      "pos": "verb",
+      "ko": "기쁜, 신이 난",
+      "form": "과거분사",
+      "synonyms": [
+        "pleased",
+        "thrilled"
+      ],
+      "ipa": "/dɪˈlaɪtəd/"
+    },
+    "prospect": {
+      "lemma": "prospect",
+      "pos": "noun",
+      "ko": "기대, 가망",
+      "form": null,
+      "synonyms": [
+        "expectation",
+        "hope"
+      ],
+      "ipa": "/ˈprɑːspɛkt/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그토록, 그렇게",
+      "form": null,
+      "synonyms": [
+        "such",
+        "very"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "delicious": {
+      "lemma": "delicious",
+      "pos": "adjective",
+      "ko": "맛있는",
+      "form": null,
+      "synonyms": [
+        "tasty",
+        "yummy"
+      ],
+      "ipa": "/dɪˈlɪʃəs/"
+    },
+    "meal": {
+      "lemma": "meal",
+      "pos": "noun",
+      "ko": "식사, 한 끼",
+      "form": null,
+      "synonyms": [
+        "dinner",
+        "food"
+      ],
+      "ipa": "/miːl/"
+    },
+    "settled": {
+      "lemma": "settle",
+      "pos": "verb",
+      "ko": "(settle down) 자리 잡고 앉다",
+      "form": "과거형",
+      "synonyms": [
+        "sat down",
+        "rested"
+      ],
+      "ipa": "/ˈsɛtəld/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로 (settle/sit down)",
+      "form": null,
+      "synonyms": [
+        "below"
+      ],
+      "ipa": "/daʊn/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래에",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (모음 앞 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "ko": "열린",
+      "form": null,
+      "synonyms": [
+        "unclosed",
+        "ajar"
+      ],
+      "ipa": "/ˈoʊpən/"
+    },
+    "window": {
+      "lemma": "window",
+      "pos": "noun",
+      "ko": "창문",
+      "form": null,
+      "synonyms": [
+        "pane"
+      ],
+      "ipa": "/ˈwɪndoʊ/"
+    },
+    "expecting": {
+      "lemma": "expect",
+      "pos": "verb",
+      "ko": "기대하다, 예상하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "awaiting",
+        "hoping"
+      ],
+      "ipa": "/ɪkˈspɛktɪŋ/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든, 매 ~마다",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "moment": {
+      "lemma": "moment",
+      "pos": "noun",
+      "ko": "순간",
+      "form": null,
+      "synonyms": [
+        "instant",
+        "minute"
+      ],
+      "ipa": "/ˈmoʊmənt/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(have + 목적어 + 과거분사) ~이 …되게 하다",
+      "form": null,
+      "synonyms": [
+        "get"
+      ],
+      "ipa": "/hæv/"
+    },
+    "handed": {
+      "lemma": "hand",
+      "pos": "verb",
+      "ko": "건네주다",
+      "form": "과거분사",
+      "synonyms": [
+        "passed",
+        "given"
+      ],
+      "ipa": "/ˈhændəd/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "conjunction",
+      "ko": "비록 ~이지만",
+      "form": null,
+      "ipa": "/ðoʊ/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "어린, 작은 (the little one: 꼬마)",
+      "form": null,
+      "synonyms": [
+        "small",
+        "young"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "continued": {
+      "lemma": "continue",
+      "pos": "verb",
+      "ko": "계속하다",
+      "form": "과거형",
+      "synonyms": [
+        "kept on",
+        "went on"
+      ],
+      "ipa": "/kənˈtɪnjud/"
+    },
+    "fret": {
+      "lemma": "fret",
+      "pos": "verb",
+      "ko": "칭얼거리다",
+      "form": null,
+      "synonyms": [
+        "fuss",
+        "whine"
+      ],
+      "ipa": "/frɛt/"
+    },
+    "waited": {
+      "lemma": "wait",
+      "pos": "verb",
+      "ko": "기다리다",
+      "form": "과거형",
+      "synonyms": [
+        "stayed",
+        "lingered"
+      ],
+      "ipa": "/ˈweɪtɪd/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "(all day) 하루 종일",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 하루",
+      "form": null,
+      "synonyms": [
+        "daytime"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "vain": {
+      "lemma": "vain",
+      "pos": "adjective",
+      "ko": "(in vain) 헛된",
+      "form": null,
+      "synonyms": [
+        "useless",
+        "futile"
+      ],
+      "ipa": "/veɪn/"
+    },
+    "toward": {
+      "lemma": "toward",
+      "pos": "preposition",
+      "ko": "~ 무렵에, ~ 쪽으로",
+      "form": null,
+      "ipa": "/təˈwɔːrd/"
+    },
+    "nightfall": {
+      "lemma": "nightfall",
+      "pos": "noun",
+      "ko": "해 질 녘, 땅거미",
+      "form": null,
+      "synonyms": [
+        "dusk",
+        "sunset"
+      ],
+      "ipa": "/ˈnaɪtˌfɔːl/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "synonyms": [
+        "once more"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "sat": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉다",
+      "form": "과거형",
+      "synonyms": [
+        "settled",
+        "perched"
+      ],
+      "ipa": "/sæt/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "adverb",
+      "ko": "가까이",
+      "form": null,
+      "synonyms": [
+        "close",
+        "nearby"
+      ],
+      "ipa": "/nɪr/"
+    },
+    "sing": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래하다",
+      "form": null,
+      "synonyms": [
+        "hum",
+        "croon"
+      ],
+      "ipa": "/sɪŋ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "rock": {
+      "lemma": "rock",
+      "pos": "verb",
+      "ko": "(살살) 흔들다",
+      "form": null,
+      "synonyms": [
+        "sway",
+        "swing"
+      ],
+      "ipa": "/rɑːk/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀의",
+      "form": "소유격",
+      "ipa": "/hɜːr/"
+    },
+    "baby": {
+      "lemma": "baby",
+      "pos": "noun",
+      "ko": "아기",
+      "form": null,
+      "synonyms": [
+        "infant",
+        "little one"
+      ],
+      "ipa": "/ˈbeɪbi/"
+    },
+    "sleep": {
+      "lemma": "sleep",
+      "pos": "noun",
+      "ko": "잠 (rock ~ to sleep: 흔들어 재우다)",
+      "form": null,
+      "synonyms": [
+        "slumber",
+        "rest"
+      ],
+      "ipa": "/sliːp/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "interjection",
+      "ko": "자, 그래 (달래는 말)",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다, ~하게 하겠다",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "잡다, 데려가다",
+      "form": null,
+      "synonyms": [
+        "catch",
+        "take"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "interjection",
+      "ko": "아니, 안 돼",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "daddy": {
+      "lemma": "daddy",
+      "pos": "noun",
+      "ko": "아빠",
+      "form": null,
+      "synonyms": [
+        "dad",
+        "papa"
+      ],
+      "ipa": "/ˈdædi/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~에 있다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "watching": {
+      "lemma": "watch",
+      "pos": "verb",
+      "ko": "지켜보다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "guarding",
+        "keeping watch"
+      ],
+      "ipa": "/ˈwɑːtʃɪŋ/"
+    },
+    "kill": {
+      "lemma": "kill",
+      "pos": "verb",
+      "ko": "죽이다",
+      "form": null,
+      "synonyms": [
+        "slay",
+        "destroy"
+      ],
+      "ipa": "/kɪl/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "should": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "(if ~ should) 혹시라도 ~한다면",
+      "form": "과거형",
+      "ipa": "/ʃʊd/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": null,
+      "synonyms": [
+        "approach",
+        "draw"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "(just then) 바로",
+      "form": null,
+      "synonyms": [
+        "right",
+        "exactly"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "father": {
+      "lemma": "father",
+      "pos": "noun",
+      "ko": "아버지",
+      "form": null,
+      "synonyms": [
+        "dad"
+      ],
+      "ipa": "/ˈfɑːðər/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived",
+        "went"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~ 안에",
+      "form": null,
+      "ipa": "/wɪˈðɪn/"
+    },
+    "sight": {
+      "lemma": "sight",
+      "pos": "noun",
+      "ko": "시야 (within sight of: ~이 보이는 곳에)",
+      "form": null,
+      "synonyms": [
+        "view",
+        "eyeshot"
+      ],
+      "ipa": "/saɪt/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "house"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "barely": {
+      "lemma": "barely",
+      "pos": "adverb",
+      "ko": "간신히",
+      "form": null,
+      "synonyms": [
+        "just",
+        "hardly"
+      ],
+      "ipa": "/ˈbɛrli/"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "ko": "(be able to) ~할 수 있는",
+      "form": null,
+      "synonyms": [
+        "capable"
+      ],
+      "ipa": "/ˈeɪbəl/"
+    },
+    "save": {
+      "lemma": "save",
+      "pos": "verb",
+      "ko": "구하다",
+      "form": null,
+      "synonyms": [
+        "rescue",
+        "protect"
+      ],
+      "ipa": "/seɪv/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "dogs": {
+      "lemma": "dog",
+      "pos": "noun",
+      "ko": "개",
+      "form": "복수형",
+      "synonyms": [
+        "hounds"
+      ],
+      "ipa": "/dɑːɡz/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~으로, ~ 덕분에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "clever": {
+      "lemma": "clever",
+      "pos": "adjective",
+      "ko": "영리한, 재빠른",
+      "form": null,
+      "synonyms": [
+        "smart",
+        "skillful"
+      ],
+      "ipa": "/ˈklɛvər/"
+    },
+    "bit": {
+      "lemma": "bit",
+      "pos": "noun",
+      "ko": "(a bit of) 약간의 (~한 행동)",
+      "form": null,
+      "synonyms": [
+        "piece",
+        "spell"
+      ],
+      "ipa": "/bɪt/"
+    },
+    "running": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달리기, 도망",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "dash",
+        "sprint"
+      ],
+      "ipa": "/ˈrʌnɪŋ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정 명령문) ~하지 마라",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "believe": {
+      "lemma": "believe",
+      "pos": "verb",
+      "ko": "믿다",
+      "form": null,
+      "synonyms": [
+        "trust",
+        "accept"
+      ],
+      "ipa": "/bɪˈliːv/"
+    },
+    "everything": {
+      "lemma": "everything",
+      "pos": "pronoun",
+      "ko": "모든 것",
+      "form": null,
+      "ipa": "/ˈɛvriˌθɪŋ/"
+    },
+    "hear": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다",
+      "form": null,
+      "synonyms": [
+        "listen to",
+        "catch"
+      ],
+      "ipa": "/hiːr/"
+    }
+  }
+}
