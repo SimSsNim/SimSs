@@ -1,4 +1,4 @@
-// 레벨업 데이즈 — 캐릭터 꾸미기 아이템(해금 레벨 lv)과 꾸미기 규칙. 그리기는 chara3d.js(3D)에서 한다.
+// 레벨업 데이즈 — 캐릭터 꾸미기 아이템(해금 레벨 lv)과 꾸미기 규칙. 그리기는 chara2d.js(2D 만화 그림)에서 한다.
 
 export const SLOTS = [
   { id: 'gender', name: '성별', icon: '🚻' },
@@ -69,6 +69,10 @@ export const ITEMS = {
   ],
   outfit: [
     { id: 'adventurer', name: '모험가 조끼', lv: 1 },
+    { id: 'knitvest', name: '니트 조끼', lv: 1 },
+    { id: 'windbreaker', name: '바람막이', lv: 1 },
+    { id: 'pinkhood', name: '분홍 후드', lv: 2 },
+    { id: 'duffle', name: '더플 코트', lv: 4 },
     { id: 'tee', name: '티셔츠', lv: 1 },
     { id: 'hoodie', name: '후드티', lv: 2 },
     { id: 'training', name: '트레이닝복', lv: 5 },
@@ -84,6 +88,7 @@ export const ITEMS = {
   ],
   hat: [
     { id: 'none', name: '없음', lv: 1 },
+    { id: 'beanie', name: '니트 비니', lv: 1 },
     { id: 'headband', name: '머리띠', lv: 2 },
     { id: 'ribbon', name: '리본', lv: 4 },
     { id: 'cap', name: '야구모자', lv: 6 },
@@ -107,7 +112,9 @@ export const ITEMS = {
   ],
   item: [
     { id: 'none', name: '없음', lv: 1 },
+    { id: 'balloon', name: '풍선', lv: 1 },
     { id: 'bottle', name: '물병', lv: 2 },
+    { id: 'bear', name: '곰 인형', lv: 3 },
     { id: 'book', name: '책', lv: 5 },
     { id: 'dumbbell', name: '아령', lv: 9 },
     { id: 'coffee', name: '커피', lv: 11 },
@@ -163,6 +170,10 @@ export const CHARACTERS = [
   { id: 'ren', name: '렌', role: '사장님', look: { gender: 'male', hair: 'slick', hairColor: 'black', outfit: 'suit', face: 'sunglasses', item: 'coffee', bg: 'night' } },
   { id: 'ash', name: '애쉬', role: '히어로', look: { gender: 'male', hair: 'spiky', hairColor: 'red', outfit: 'hero', item: 'sword', aura: 'flame', bg: 'flame' } },
   { id: 'luna', name: '루나', role: '아이돌', look: { gender: 'female', hair: 'twin', hairColor: 'sky', outfit: 'idol', hat: 'halo', eyes: 'star', aura: 'rainbow', bg: 'sakura' } },
+  { id: 'nana', name: '나나', role: '동네 대장', look: { gender: 'female', hair: 'bob', hairColor: 'mint', outfit: 'knitvest', eyes: 'happy', item: 'balloon' } },
+  { id: 'hana', name: '하나', role: '산책러', look: { gender: 'female', hair: 'short', hairColor: 'black', outfit: 'windbreaker', hat: 'cap' } },
+  { id: 'mina', name: '미나', role: '소풍러', look: { gender: 'female', hair: 'twin', hairColor: 'black', outfit: 'pinkhood', hat: 'beanie' } },
+  { id: 'toto', name: '토토', role: '꼬마', look: { gender: 'male', hair: 'short', hairColor: 'brown', outfit: 'duffle', eyes: 'sparkle', item: 'bear' } },
   { id: 'king', name: '레온 왕', role: '국왕', look: { gender: 'male', hair: 'perm', hairColor: 'silver', outfit: 'king', hat: 'crown', item: 'trophy', aura: 'golden', bg: 'gold' } },
 ];
 

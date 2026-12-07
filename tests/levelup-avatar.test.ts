@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import * as Av from '../public/levelup/avatar.js';
 import * as Core from '../public/levelup/core.js';
-import * as Chara from '../public/levelup/chara3d.js';
+import * as Chara from '../public/levelup/chara2d.js';
 
 // 브라우저용 순수 JS 모듈이라 테스트에서는 느슨한 타입으로 쓴다
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -19,19 +19,23 @@ describe('levelup 꾸미기', () => {
     }
   });
 
-  it('모든 아이템이 3D 로 만들어지고 id 가 겹치지 않는다', () => {
+  it('모든 아이템이 2D 만화 그림(SVG)으로 그려지고 id 가 겹치지 않는다', () => {
     for (const s of A.SLOTS) {
       const ids = A.ITEMS[s.id].map((it: { id: string }) => it.id);
       expect(new Set(ids).size).toBe(ids.length);
       for (const id of ids) {
-        const { group, update } = V.buildCharacter({ ...A.DEFAULT_LOOK, [s.id]: id });
-        expect(group.children.length).toBeGreaterThan(0);
-        update(1.5);
-        group.traverse((o: { position: { x: number; y: number; z: number } }) => {
-          expect(Number.isFinite(o.position.x + o.position.y + o.position.z)).toBe(true);
-        });
+        const svg: string = V.renderSVG({ ...A.DEFAULT_LOOK, [s.id]: id });
+        expect(svg.startsWith('<svg')).toBe(true);
+        expect(svg).not.toMatch(/undefined|NaN/);
       }
     }
+  });
+
+  it('작은 캐릭터 그림은 같은 모습이면 같은 그림을 쓴다', () => {
+    const a = V.avatarImg(A.DEFAULT_LOOK, { size: 48 });
+    expect(a).toContain('data:image/svg+xml');
+    expect(V.avatarImg(A.DEFAULT_LOOK, { size: 48 })).toBe(a);
+    expect(V.soft('#ff0000')).toMatch(/^#[0-9a-f]{6}$/);
   });
 
   it('모르는 값·빠진 값은 기본값으로', () => {

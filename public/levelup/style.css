@@ -336,7 +336,7 @@ textarea { resize: vertical; margin-bottom: 10px; }
 .stat-filter { margin: 2px 0 8px; }
 .tab-chip.all-done:not(.on) { border-color: rgba(81, 227, 164, 0.5); color: #b8f5da; }
 
-/* 3D 캐릭터: 손가락으로 돌려 보기 */
+/* 2D 만화 캐릭터 무대: 종이 느낌 바탕 */
 .avatar.chara { border-radius: 16px; background: radial-gradient(circle at 50% 60%, rgba(124, 92, 255, 0.18), transparent 70%); object-fit: contain; }
 .chara-stage { position: relative; width: 100%; height: min(62vh, 430px); border-radius: 18px; overflow: hidden; margin-bottom: 12px; touch-action: pan-y; user-select: none; -webkit-user-select: none;
   background: radial-gradient(circle at 50% 75%, rgba(124, 92, 255, 0.25), rgba(255, 255, 255, 0.02) 65%); border: 1px solid rgba(255, 255, 255, 0.08); }
@@ -410,3 +410,17 @@ textarea { resize: vertical; margin-bottom: 10px; }
 /* 꾸미기: 캐릭터를 화면 위에 붙여 두고 아래에서 아이템 고르기 */
 .chara-stage.sticky { flex: none; position: sticky; top: calc(68px + env(safe-area-inset-top)); z-index: 4; height: min(36vh, 300px); margin-bottom: 0;
   background: radial-gradient(circle at 50% 75%, rgba(124, 92, 255, 0.3), rgba(18, 25, 51, 0.98) 70%), var(--panel); box-shadow: 0 10px 22px rgba(0, 0, 0, 0.45); }
+
+/* 2D 만화 캐릭터 */
+.chara-stage { background: radial-gradient(circle at 50% 60%, #fbf6ec, #efe5d3 75%); border-color: rgba(120, 90, 60, 0.25); cursor: pointer; }
+.chara-stage.sticky { background: radial-gradient(circle at 50% 60%, #fbf6ec, #efe5d3 75%); }
+.chara2d { position: absolute; inset: 8px 0 0; display: flex; justify-content: center; align-items: flex-end; pointer-events: none; }
+.chara2d svg { height: 100%; width: auto; max-width: 100%; overflow: visible; transition: transform 0.25s; }
+.chara2d.flip svg { transform: scaleX(-1); }
+.chara2d .c2-body { animation: c2-breathe 2.6s ease-in-out infinite; transform-origin: 100px 280px; }
+.chara2d .c2-eyes { animation: c2-blink 4.2s infinite; transform-origin: 100px 86px; transform-box: view-box; }
+.chara2d.hop .c2-body { animation: c2-hop 0.55s ease-out; }
+@keyframes c2-breathe { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.6px); } }
+@keyframes c2-blink { 0%, 95%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.12); } }
+@keyframes c2-hop { 0% { transform: translateY(0); } 40% { transform: translateY(-22px); } 70% { transform: translateY(0) scaleY(0.95); } 100% { transform: translateY(0); } }
+img.avatar.chara { background: #f3ebdd; border-radius: 14px; }

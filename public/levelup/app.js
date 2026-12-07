@@ -1,10 +1,10 @@
 import * as C from './core.js';
 import * as A from './avatar.js';
-import * as V from './chara3d.js';
+import * as V from './chara2d.js';
 import * as W from './workout.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-13'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-14'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -117,27 +117,20 @@ function checkDateChange() {
 setInterval(checkDateChange, 30000);
 document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && checkDateChange());
 
-// ---------- 캐릭터(꾸미기 규칙은 avatar.js, 3D 그리기는 chara3d.js) ----------
+// ---------- 캐릭터(꾸미기 규칙은 avatar.js, 2D 만화 그림은 chara2d.js) ----------
 function avatar(level, size = 96, look = state?.look) {
   return V.avatarImg(look || A.DEFAULT_LOOK, { size, rankColor: C.rankFor(level).color });
 }
-/** 손가락으로 돌려 보는 큰 캐릭터 자리(render 뒤에 mountViewer 가 채운다) */
+/** 큰 캐릭터 자리(render 뒤에 mountViewer 가 채운다). 누르면 웃으며 폴짝, 좌우로 밀면 그쪽을 본다 */
 function stage(cls = '') {
-  let rotated = false;
+  let seen = false;
   try {
-    rotated = localStorage.getItem('levelup-days-rotated') === '1';
+    seen = localStorage.getItem('levelup-days-rotated') === '1';
   } catch {
     /* 무시 */
   }
   return `<div class="chara-stage ${cls}">
-    ${rotated ? '' : '<div class="chara-hint">👆 좌우로 끌어서 돌려 보세요</div>'}
-    <div class="spin-btns">${[
-      ['앞', 0],
-      ['옆', -Math.PI / 2],
-      ['뒤', Math.PI],
-    ]
-      .map(([l, y]) => `<button class="spin-btn" data-action="spin" data-yaw="${y}">${l}</button>`)
-      .join('')}</div></div>`;
+    ${seen ? '' : '<div class="chara-hint">👆 캐릭터를 눌러 보세요</div>'}</div>`;
 }
 
 function rankBadge(level) {
