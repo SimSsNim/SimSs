@@ -328,3 +328,7 @@ textarea { resize: vertical; margin-bottom: 10px; }
 .gender-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .gender-pick .pick { padding: 8px; }
 .version { text-align: center; margin: 0; }
+.ach-bar { margin: 2px 0 12px; height: 8px; }
+.ach-tabs { margin-bottom: 8px; }
+.b-date { font-size: 10px; color: #ffd43b; margin-top: 2px; }
+.badge.got .b-desc { color: #cfd5f6; }

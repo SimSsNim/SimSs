@@ -63,7 +63,7 @@ describe('levelup core', () => {
     expect(s.streak).toEqual({ current: 0, best: 1 });
     expect(s.log['2026-12-02'].penaltyXp).toBeUndefined();
     // 두 번 정산해도 같은 날을 다시 세지 않음
-    expect(C.evaluateUntil(s, '2026-12-03')).toEqual([]);
+    expect(C.evaluateUntil(s, '2026-12-03')).toHaveLength(0);
   });
 
   it('하드 모드: 실패하면 못 한 퀘스트 XP 절반 차감 + 다음 날 패널티 퀘스트', () => {
@@ -120,5 +120,63 @@ describe('levelup core', () => {
     expect(g).toHaveLength(66);
     expect(g[2].status).toBe('today');
     expect(g[3].status).toBe('future');
+  });
+});
+
+describe('업적 (확장)', () => {
+  it('업적 id 가 겹치지 않고 분류가 모두 있다', () => {
+    const ids = C.ACHIEVEMENTS.map((a: { id: string }) => a.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(ids.length).toBeGreaterThanOrEqual(60);
+    for (const a of C.ACHIEVEMENTS) expect(C.ACH_CATS.some((c: { id: string }) => c.id === a.cat)).toBe(true);
+  });
+
+  it('아침·밤 완료, 어려움 퀘스트, 패널티 완수', () => {
+    const s = fresh();
+    const hard = s.quests.find((q: { difficulty: string }) => q.difficulty === 'hard');
+    const early = C.toggleQuest(s, hard.id, '2026-12-01', 6);
+    expect(early.unlocked.map((a: { id: string }) => a.id)).toContain('early_bird');
+    const late = C.toggleQuest(s, s.quests[0].id, '2026-12-01', 23);
+    expect(late.unlocked.map((a: { id: string }) => a.id)).toContain('night_owl');
+    expect(s.achievements.hard_10).toBeUndefined();
+    for (let i = 1; i < 10; i++) C.toggleQuest(s, hard.id, C.addDays('2026-12-01', i), 12);
+    expect(s.achievements.hard_10).toBeTruthy();
+    const pq = C.makeQuest({ title: '[패널티] 푸시업', repeat: 'once', date: '2026-12-20', createdDate: '2026-12-20', penalty: true, difficulty: 'hard' });
+    s.quests.push(pq);
+    expect(C.toggleQuest(s, pq.id, '2026-12-20', 12).unlocked.map((a: { id: string }) => a.id)).toContain('penalty_clear');
+  });
+
+  it('주말에 완벽한 하루, 하루 200 XP', () => {
+    const s = fresh();
+    let last;
+    // 2026-12-05 는 토요일. 퀘스트 합 135 + 보너스 30 = 165
+    for (const q of s.quests) last = C.toggleQuest(s, q.id, '2026-12-05', 12);
+    const ids = last.unlocked.map((a: { id: string }) => a.id);
+    expect(ids).toEqual(expect.arrayContaining(['perfect_day', 'weekend_warrior']));
+    expect(s.achievements.xp_day_200).toBeUndefined();
+    s.quests.push(C.makeQuest({ title: 'X', difficulty: 'hard', repeat: 'once', date: '2026-12-05', createdDate: '2026-12-05' }));
+    C.toggleQuest(s, s.quests.at(-1).id, '2026-12-05', 12);
+    expect(s.achievements.xp_day_200).toBeTruthy();
+  });
+
+  it('실패 다음 날 클리어하면 재기, 하드 7일 연속', () => {
+    const s = fresh('hard');
+    // 12-01 실패, 12-02 ~ 12-08 모두 완료(패널티 퀘스트 포함). 앱처럼 날마다 정산한다
+    const ids: string[] = [];
+    for (let i = 1; i <= 7; i++) {
+      const d = C.addDays('2026-12-01', i);
+      ids.push(...C.evaluateUntil(s, d).unlocked.map((a: { id: string }) => a.id));
+      for (const q of C.questsFor(s, d)) C.toggleQuest(s, q.id, d, 12);
+    }
+    ids.push(...C.evaluateUntil(s, '2026-12-09').unlocked.map((a: { id: string }) => a.id));
+    expect(ids).toEqual(expect.arrayContaining(['comeback', 'hard_mode', 'hard_7', 'streak_7']));
+  });
+
+  it('꾸미기 업적', () => {
+    const s = fresh();
+    const look = { hat: 'cap', face: 'glasses', item: 'book', aura: 'soft', bg: 'sky' };
+    const got = C.lookChanged(s, '2026-12-01', look, 6).map((a: { id: string }) => a.id);
+    expect(got).toEqual(expect.arrayContaining(['dress_up', 'full_set']));
+    expect(C.lookChanged(s, '2026-12-01', { ...look, hat: 'none' }, 30).map((a: { id: string }) => a.id)).toEqual(['rare_item']);
   });
 });

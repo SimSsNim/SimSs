@@ -2,7 +2,7 @@ import * as C from './core.js';
 import * as A from './avatar.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-7'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-8'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -13,6 +13,7 @@ const ui = {
   onboard: { step: 0, name: '', gender: 'male', areas: [], mode: 'normal', picks: null, customMeta: {}, cStat: 'dis', cDiff: 'normal' },
   tplArea: 'all',
   closetSlot: 'gender',
+  achCat: 'all',
   showQuickAdd: false,
 };
 
@@ -91,7 +92,8 @@ function runEvaluation() {
     }
     state.messages.unshift({ id: C.newId(), type, text });
   }
-  state.messages = state.messages.slice(0, 6);
+  for (const a of results.unlocked || []) state.messages.unshift({ id: C.newId(), type: 'good', text: `업적 달성: ${a.icon} ${a.name} — ${a.desc}` });
+  state.messages = state.messages.slice(0, 8);
   save();
 }
 
@@ -408,7 +410,7 @@ function renderStatus() {
   const rank = C.rankFor(li.level);
   const nextRank = C.RANKS[C.RANKS.indexOf(rank) + 1];
   const max = Math.max(10, ...C.STATS.map((s) => state.stats[s.id]));
-  const unlocked = Object.keys(state.achievements).length;
+  const gotCount = C.ACHIEVEMENTS.filter((a) => state.achievements[a.id]).length;
   return `
   <section class="sys-window status">
     <div class="sys-title">[ 상태창 ]</div>
@@ -425,11 +427,22 @@ function renderStatus() {
     ${radar()}
     <ul class="stat-list">${C.STATS.map((s) => `<li><span>${s.icon} ${s.name}</span><div class="sbar"><i style="width:${(state.stats[s.id] / max) * 100}%;background:${s.color}"></i></div><b>${state.stats[s.id]}</b></li>`).join('')}</ul>
     <p class="muted small">퀘스트 난이도에 따라 능력치가 +1 / +2 / +3 올라요.</p></section>
-  <section class="card"><div class="sys-title plain">업적 ${unlocked}/${C.ACHIEVEMENTS.length}</div>
-    <div class="badges">${C.ACHIEVEMENTS.map((a) => {
-      const got = state.achievements[a.id];
-      return `<div class="badge ${got ? 'got' : ''}" title="${esc(a.desc)}"><div class="b-icon">${got ? a.icon : '🔒'}</div><div class="b-name">${a.name}</div><div class="b-desc">${got ? fmtDate(got, false) : a.desc}</div></div>`;
-    }).join('')}</div></section>`;
+  <section class="card"><div class="sys-title plain">업적 ${gotCount}/${C.ACHIEVEMENTS.length}</div>
+    <div class="xpbar ach-bar"><div class="xpfill" style="width:${(gotCount / C.ACHIEVEMENTS.length) * 100}%"></div></div>
+    <div class="tabs-scroll ach-tabs">${[{ id: 'all', name: '전체' }, ...C.ACH_CATS]
+      .map((c) => {
+        const list = c.id === 'all' ? C.ACHIEVEMENTS : C.ACHIEVEMENTS.filter((a) => a.cat === c.id);
+        const n = list.filter((a) => state.achievements[a.id]).length;
+        return `<button class="tab-chip ${ui.achCat === c.id ? 'on' : ''}" data-action="ach-cat" data-id="${c.id}">${c.name} <small>${n}/${list.length}</small></button>`;
+      })
+      .join('')}</div>
+    <div class="badges">${C.ACHIEVEMENTS.filter((a) => ui.achCat === 'all' || a.cat === ui.achCat)
+      .sort((a, b) => (state.achievements[b.id] ? 1 : 0) - (state.achievements[a.id] ? 1 : 0))
+      .map((a) => {
+        const got = state.achievements[a.id];
+        return `<div class="badge ${got ? 'got' : ''}"><div class="b-icon">${got ? a.icon : '🔒'}</div><div class="b-name">${esc(a.name)}</div><div class="b-desc">${esc(a.desc)}</div>${got ? `<div class="b-date">${fmtDate(got, false)} 달성</div>` : ''}</div>`;
+      })
+      .join('')}</div></section>`;
 }
 
 // ---------- 화면: 기록 ----------
@@ -651,7 +664,7 @@ document.addEventListener('click', (e) => {
     case 'toggle': {
       const rect = t.getBoundingClientRect();
       const lvBefore = C.levelInfo(state.xp).level;
-      const res = C.toggleQuest(state, t.dataset.id, today);
+      const res = C.toggleQuest(state, t.dataset.id, today, new Date().getHours());
       save();
       render();
       const cx = rect.left + rect.width / 2;
@@ -701,6 +714,9 @@ document.addEventListener('click', (e) => {
       save();
       return render();
     }
+    case 'ach-cat':
+      ui.achCat = t.dataset.id;
+      return render();
     case 'closet-slot':
       ui.closetSlot = t.dataset.id;
       return render();
@@ -713,7 +729,9 @@ document.addEventListener('click', (e) => {
       }
       if (t.dataset.slot === 'gender') state.look = A.withGender(state.look, t.dataset.id);
       else state.look[t.dataset.slot] = t.dataset.id;
+      const got = C.lookChanged(state, today, state.look, it.lv);
       save();
+      announce(got);
       beep('done');
       const y = window.scrollY;
       render();
@@ -727,6 +745,8 @@ document.addEventListener('click', (e) => {
         const pool = A.ITEMS[sl.id].filter((it) => it.lv <= lv);
         state.look[sl.id] = pool[Math.floor(Math.random() * pool.length)].id;
       }
+      const topLv = Math.max(...A.SLOTS.map((sl) => A.itemOf(sl.id, state.look[sl.id]).lv));
+      announce(C.lookChanged(state, today, state.look, topLv));
       save();
       beep('badge');
       return render();
@@ -771,6 +791,7 @@ document.addEventListener('click', (e) => {
     case 'new-season':
       if (!confirm('오늘부터 새 66일 시즌을 시작할까요?\n레벨·능력치·업적·퀘스트는 그대로예요.')) return;
       C.newSeason(state, today);
+      announce(C.checkAchievements(state, today, {}));
       state.messages.unshift({ id: C.newId(), type: 'good', text: `시즌 ${state.profile.season} 시작! 다시 66일 동안 달려 봅시다.` });
       save();
       location.hash = '#/today';

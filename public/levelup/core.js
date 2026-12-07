@@ -141,24 +141,91 @@ export const TEMPLATES = [
   { area: 'hobby', title: '새로운 장소 가 보기', stat: 'cha', difficulty: 'normal' },
 ];
 
+export const ACH_CATS = [
+  { id: 'quest', name: '퀘스트' },
+  { id: 'day', name: '하루' },
+  { id: 'streak', name: '연속' },
+  { id: 'level', name: '레벨' },
+  { id: 'stat', name: '능력치' },
+  { id: 'style', name: '꾸미기' },
+  { id: 'special', name: '특별' },
+];
+
+const STAT_TITLES = {
+  str: ['💪', '튼튼한 몸', '강철 체력'],
+  wis: ['📘', '책벌레', '현자'],
+  foc: ['🎯', '몰입러', '집중의 달인'],
+  dis: ['🛡️', '자제력', '철벽 의지'],
+  cha: ['✨', '당당함', '카리스마'],
+};
+
 export const ACHIEVEMENTS = [
-  { id: 'first_quest', icon: '🗡️', name: '첫 번째 퀘스트', desc: '퀘스트를 처음 완료' },
-  { id: 'perfect_day', icon: '🌟', name: '완벽한 하루', desc: '하루 퀘스트를 모두 완료' },
-  { id: 'journal', icon: '📝', name: '기록하는 자', desc: '오늘의 회고를 처음 작성' },
-  { id: 'streak_3', icon: '🔥', name: '불씨', desc: '3일 연속 클리어' },
-  { id: 'streak_7', icon: '🔥', name: '일주일의 불꽃', desc: '7일 연속 클리어' },
-  { id: 'streak_21', icon: '☄️', name: '습관의 시작', desc: '21일 연속 클리어' },
-  { id: 'streak_66', icon: '👑', name: '리셋 완료', desc: '66일 연속 클리어' },
-  { id: 'quests_50', icon: '⚔️', name: '퀘스트 50', desc: '퀘스트 누적 50회 완료' },
-  { id: 'quests_200', icon: '🏹', name: '퀘스트 200', desc: '퀘스트 누적 200회 완료' },
-  { id: 'quests_500', icon: '🐉', name: '퀘스트 500', desc: '퀘스트 누적 500회 완료' },
-  { id: 'level_5', icon: '🥉', name: 'D랭크 승급', desc: '레벨 5 달성' },
-  { id: 'level_10', icon: '🥈', name: 'C랭크 승급', desc: '레벨 10 달성' },
-  { id: 'level_20', icon: '🥇', name: 'B랭크 승급', desc: '레벨 20 달성' },
-  { id: 'level_35', icon: '💎', name: 'A랭크 승급', desc: '레벨 35 달성' },
-  { id: 'level_50', icon: '🏆', name: 'S랭크 승급', desc: '레벨 50 달성' },
-  { id: 'hard_mode', icon: '💀', name: '하드코어', desc: '하드 모드로 하루 클리어' },
-  { id: 'plan_done', icon: '🎖️', name: '66일 완주', desc: '66일 여정을 끝까지 진행' },
+  // 퀘스트
+  { cat: 'quest', id: 'first_quest', icon: '🗡️', name: '첫 번째 퀘스트', desc: '퀘스트를 처음 완료' },
+  { cat: 'quest', id: 'quests_10', icon: '🔟', name: '퀘스트 10', desc: '퀘스트 누적 10회 완료' },
+  { cat: 'quest', id: 'quests_50', icon: '⚔️', name: '퀘스트 50', desc: '퀘스트 누적 50회 완료' },
+  { cat: 'quest', id: 'quests_100', icon: '💯', name: '퀘스트 100', desc: '퀘스트 누적 100회 완료' },
+  { cat: 'quest', id: 'quests_200', icon: '🏹', name: '퀘스트 200', desc: '퀘스트 누적 200회 완료' },
+  { cat: 'quest', id: 'quests_500', icon: '🐉', name: '퀘스트 500', desc: '퀘스트 누적 500회 완료' },
+  { cat: 'quest', id: 'quests_1000', icon: '🌌', name: '퀘스트 1000', desc: '퀘스트 누적 1000회 완료' },
+  { cat: 'quest', id: 'hard_10', icon: '🧗', name: '도전자', desc: '어려움 퀘스트 10회 완료' },
+  { cat: 'quest', id: 'hard_50', icon: '🏔️', name: '한계 돌파', desc: '어려움 퀘스트 50회 완료' },
+  { cat: 'quest', id: 'penalty_clear', icon: '⛓️', name: '속죄', desc: '패널티 퀘스트를 완수' },
+  { cat: 'quest', id: 'planner', icon: '🗂️', name: '계획가', desc: '퀘스트를 10개 이상 만들기' },
+  { cat: 'quest', id: 'early_bird', icon: '🌅', name: '아침형 인간', desc: '오전 7시 전에 퀘스트 완료' },
+  { cat: 'quest', id: 'night_owl', icon: '🦉', name: '올빼미', desc: '밤 11시 이후에 퀘스트 완료' },
+  // 하루
+  { cat: 'day', id: 'perfect_day', icon: '🌟', name: '완벽한 하루', desc: '하루 퀘스트를 모두 완료' },
+  { cat: 'day', id: 'perfect_7', icon: '🌠', name: '완벽주의자', desc: '완벽한 하루 7번' },
+  { cat: 'day', id: 'perfect_30', icon: '💫', name: '완벽의 화신', desc: '완벽한 하루 30번' },
+  { cat: 'day', id: 'weekend_warrior', icon: '🏖️', name: '주말 전사', desc: '주말에 완벽한 하루' },
+  { cat: 'day', id: 'xp_day_200', icon: '⚡', name: '폭주 모드', desc: '하루에 200 XP 이상 획득' },
+  { cat: 'day', id: 'journal', icon: '📝', name: '기록하는 자', desc: '오늘의 회고를 처음 작성' },
+  { cat: 'day', id: 'journal_7', icon: '📓', name: '회고 습관', desc: '회고 7일 작성' },
+  { cat: 'day', id: 'journal_30', icon: '📚', name: '나의 연대기', desc: '회고 30일 작성' },
+  { cat: 'day', id: 'comeback', icon: '🔄', name: '재기', desc: '실패한 다음 날 다시 클리어' },
+  // 연속
+  { cat: 'streak', id: 'streak_3', icon: '🔥', name: '불씨', desc: '3일 연속 클리어' },
+  { cat: 'streak', id: 'streak_7', icon: '🔥', name: '일주일의 불꽃', desc: '7일 연속 클리어' },
+  { cat: 'streak', id: 'streak_14', icon: '🕯️', name: '2주의 의지', desc: '14일 연속 클리어' },
+  { cat: 'streak', id: 'streak_21', icon: '☄️', name: '습관의 시작', desc: '21일 연속 클리어' },
+  { cat: 'streak', id: 'streak_30', icon: '🌙', name: '한 달의 기적', desc: '30일 연속 클리어' },
+  { cat: 'streak', id: 'streak_66', icon: '👑', name: '리셋 완료', desc: '66일 연속 클리어' },
+  { cat: 'streak', id: 'streak_100', icon: '💎', name: '백일의 전설', desc: '100일 연속 클리어' },
+  { cat: 'streak', id: 'hard_mode', icon: '💀', name: '하드코어', desc: '하드 모드로 하루 클리어' },
+  { cat: 'streak', id: 'hard_7', icon: '☠️', name: '지옥의 일주일', desc: '하드 모드로 7일 연속 클리어' },
+  // 레벨
+  { cat: 'level', id: 'level_3', icon: '🌱', name: '새싹 플레이어', desc: '레벨 3 달성' },
+  { cat: 'level', id: 'level_5', icon: '🥉', name: 'D랭크 승급', desc: '레벨 5 달성' },
+  { cat: 'level', id: 'level_10', icon: '🥈', name: 'C랭크 승급', desc: '레벨 10 달성' },
+  { cat: 'level', id: 'level_15', icon: '🎗️', name: '레벨 15', desc: '레벨 15 달성' },
+  { cat: 'level', id: 'level_20', icon: '🥇', name: 'B랭크 승급', desc: '레벨 20 달성' },
+  { cat: 'level', id: 'level_25', icon: '🏅', name: '레벨 25', desc: '레벨 25 달성' },
+  { cat: 'level', id: 'level_30', icon: '🎖️', name: '레벨 30', desc: '레벨 30 달성' },
+  { cat: 'level', id: 'level_35', icon: '💠', name: 'A랭크 승급', desc: '레벨 35 달성' },
+  { cat: 'level', id: 'level_40', icon: '🔱', name: '레벨 40', desc: '레벨 40 달성' },
+  { cat: 'level', id: 'level_50', icon: '🏆', name: 'S랭크 승급', desc: '레벨 50 달성' },
+  { cat: 'level', id: 'level_75', icon: '🌋', name: '레벨 75', desc: '레벨 75 달성' },
+  { cat: 'level', id: 'level_100', icon: '🪐', name: '레벨 100', desc: '레벨 100 달성' },
+  { cat: 'level', id: 'xp_10000', icon: '💰', name: '만 XP', desc: '누적 10,000 XP' },
+  // 능력치
+  ...Object.entries(STAT_TITLES).flatMap(([id, [icon, a, b]]) => {
+    const name = STATS.find((x) => x.id === id).name;
+    return [
+      { cat: 'stat', id: `stat_${id}_30`, icon, name: a, desc: `${name} 30 달성` },
+      { cat: 'stat', id: `stat_${id}_100`, icon, name: b, desc: `${name} 100 달성` },
+    ];
+  }),
+  { cat: 'stat', id: 'all_20', icon: '🌈', name: '만능 플레이어', desc: '모든 능력치 20 이상' },
+  { cat: 'stat', id: 'all_50', icon: '🦄', name: '완전체', desc: '모든 능력치 50 이상' },
+  // 꾸미기
+  { cat: 'style', id: 'dress_up', icon: '👗', name: '첫 단장', desc: '캐릭터를 처음 꾸미기' },
+  { cat: 'style', id: 'fashion_20', icon: '🛍️', name: '패셔니스타', desc: '꾸미기 20번 바꾸기' },
+  { cat: 'style', id: 'rare_item', icon: '💍', name: '레어템', desc: '레벨 30 이상 아이템 착용' },
+  { cat: 'style', id: 'full_set', icon: '🎭', name: '풀세트', desc: '머리·얼굴 장식, 손 아이템, 후광, 배경 모두 착용' },
+  // 특별
+  { cat: 'special', id: 'plan_done', icon: '🎖️', name: '66일 완주', desc: '66일 여정을 끝까지 진행' },
+  { cat: 'special', id: 'season_2', icon: '🔁', name: '두 번째 시즌', desc: '새 66일 시즌 시작' },
 ];
 
 // ---------- 날짜 ----------
@@ -267,7 +334,7 @@ function addXp(state, amount) {
 }
 
 /** 오늘 퀘스트 완료/취소. 돌려주는 값: { gained, levelUp, perfect, unlocked } */
-export function toggleQuest(state, questId, date) {
+export function toggleQuest(state, questId, date, hour = null) {
   const q = state.quests.find((x) => x.id === questId);
   if (!q) return null;
   const log = dayLog(state, date);
@@ -298,7 +365,8 @@ export function toggleQuest(state, questId, date) {
   }
   addXp(state, gained);
   const after = levelInfo(state.xp).level;
-  const unlocked = checkAchievements(state, date, { perfect });
+  const done = log.done[questId] != null;
+  const unlocked = checkAchievements(state, date, { perfect, completedHour: done ? hour : null, penaltyDone: done && q.penalty });
   return { gained, levelUp: after > before ? after : 0, perfect, unlocked };
 }
 
@@ -337,6 +405,8 @@ export function evaluateUntil(state, today) {
   let d = addDays(state.lastEvaluated, 1);
   // 오래 안 열었으면 너무 많이 돌지 않게(최대 400일)
   if (daysBetween(d, today) > 400) d = addDays(today, -400);
+  const before = new Set(Object.keys(state.achievements));
+  let lastResult = state.log[addDays(d, -1)]?.result || null;
   while (d < today) {
     const { total, done, ratio } = dayProgress(state, d);
     const log = dayLog(state, d);
@@ -350,10 +420,18 @@ export function evaluateUntil(state, today) {
         log.streakBonus = STREAK_BONUS;
         addXp(state, STREAK_BONUS);
       }
-      if (state.profile.mode === 'hard') unlock(state, 'hard_mode', d);
+      if (state.profile.mode === 'hard') {
+        state.hardStreak = (state.hardStreak || 0) + 1;
+        unlock(state, 'hard_mode', d);
+        if (state.hardStreak >= 7) unlock(state, 'hard_7', d);
+      } else state.hardStreak = 0;
+      if (lastResult === 'fail') unlock(state, 'comeback', d);
+      lastResult = 'clear';
       results.push({ date: d, result: 'clear', done, total, streak: state.streak.current, streakBonus: log.streakBonus || 0 });
     } else {
       log.result = 'fail';
+      lastResult = 'fail';
+      state.hardStreak = 0;
       const lost = state.streak.current;
       state.streak.current = 0;
       let penaltyXp = 0;
@@ -377,6 +455,7 @@ export function evaluateUntil(state, today) {
   }
   if (state.lastEvaluated < addDays(today, -1)) state.lastEvaluated = addDays(today, -1);
   checkAchievements(state, today, {});
+  results.unlocked = ACHIEVEMENTS.filter((a) => state.achievements[a.id] && !before.has(a.id));
   return results;
 }
 
@@ -409,30 +488,75 @@ export function unlock(state, id, date) {
   return true;
 }
 
-export function checkAchievements(state, date, { perfect, journal } = {}) {
+/** 기록에서 세는 값들(업적용) */
+export function achievementCounts(state) {
+  let perfectDays = 0;
+  let journalDays = 0;
+  let hardDone = 0;
+  const byId = new Map(state.quests.map((q) => [q.id, q]));
+  for (const l of Object.values(state.log)) {
+    if (l.bonus) perfectDays++;
+    if (l.journal && l.journal.trim()) journalDays++;
+    for (const id of Object.keys(l.done || {})) if (byId.get(id)?.difficulty === 'hard') hardDone++;
+  }
+  return { perfectDays, journalDays, hardDone };
+}
+
+export function dayXp(state, date) {
+  const l = state.log[date];
+  if (!l) return 0;
+  return Object.values(l.done).reduce((a, b) => a + b, 0) + (l.bonus || 0) + (l.journalXp || 0) + (l.streakBonus || 0);
+}
+
+export function checkAchievements(state, date, { perfect, journal, completedHour = null, penaltyDone = false } = {}) {
   const got = [];
   const t = (id, cond) => {
     if (cond && unlock(state, id, date)) got.push(ACHIEVEMENTS.find((a) => a.id === id));
   };
-  t('first_quest', state.totalCompleted >= 1);
-  t('quests_50', state.totalCompleted >= 50);
-  t('quests_200', state.totalCompleted >= 200);
-  t('quests_500', state.totalCompleted >= 500);
-  t('perfect_day', perfect);
-  t('journal', journal);
+  const n = state.totalCompleted;
+  for (const k of [1, 10, 50, 100, 200, 500, 1000]) t(k === 1 ? 'first_quest' : `quests_${k}`, n >= k);
+  const c = achievementCounts(state);
+  t('hard_10', c.hardDone >= 10);
+  t('hard_50', c.hardDone >= 50);
+  t('penalty_clear', penaltyDone);
+  t('planner', state.quests.filter((q) => !q.penalty).length >= 10);
+  t('early_bird', completedHour != null && completedHour < 7);
+  t('night_owl', completedHour != null && completedHour >= 23);
+  t('perfect_day', perfect || c.perfectDays >= 1);
+  t('perfect_7', c.perfectDays >= 7);
+  t('perfect_30', c.perfectDays >= 30);
+  t('weekend_warrior', perfect && [0, 6].includes(weekday(date)));
+  t('xp_day_200', dayXp(state, date) >= 200);
+  t('journal', journal || c.journalDays >= 1);
+  t('journal_7', c.journalDays >= 7);
+  t('journal_30', c.journalDays >= 30);
   const s = state.streak.best;
-  t('streak_3', s >= 3);
-  t('streak_7', s >= 7);
-  t('streak_21', s >= 21);
-  t('streak_66', s >= 66);
+  for (const k of [3, 7, 14, 21, 30, 66, 100]) t(`streak_${k}`, s >= k);
   const lv = levelInfo(state.xp).level;
-  t('level_5', lv >= 5);
-  t('level_10', lv >= 10);
-  t('level_20', lv >= 20);
-  t('level_35', lv >= 35);
-  t('level_50', lv >= 50);
-  t('hard_mode', !!state.achievements.hard_mode);
+  for (const k of [3, 5, 10, 15, 20, 25, 30, 35, 40, 50, 75, 100]) t(`level_${k}`, lv >= k);
+  t('xp_10000', state.xp >= 10000);
+  for (const st of STATS) {
+    t(`stat_${st.id}_30`, state.stats[st.id] >= 30);
+    t(`stat_${st.id}_100`, state.stats[st.id] >= 100);
+  }
+  t('all_20', STATS.every((st) => state.stats[st.id] >= 20));
+  t('all_50', STATS.every((st) => state.stats[st.id] >= 50));
   t('plan_done', daysBetween(state.profile.startDate, date) >= PLAN_DAYS);
+  t('season_2', (state.profile.season || 1) >= 2);
+  return got;
+}
+
+/** 꾸미기를 바꿨을 때 (look: 새 모습, itemLevel: 입은 아이템의 해금 레벨) */
+export function lookChanged(state, date, look, itemLevel) {
+  state.lookChanges = (state.lookChanges || 0) + 1;
+  const got = [];
+  const t = (id, cond) => {
+    if (cond && unlock(state, id, date)) got.push(ACHIEVEMENTS.find((a) => a.id === id));
+  };
+  t('dress_up', true);
+  t('fashion_20', state.lookChanges >= 20);
+  t('rare_item', itemLevel >= 30);
+  t('full_set', ['hat', 'face', 'item', 'aura', 'bg'].every((k) => look[k] && look[k] !== 'none'));
   return got;
 }
 
