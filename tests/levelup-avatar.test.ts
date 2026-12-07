@@ -79,7 +79,7 @@ describe('캐릭터 선택', () => {
     const ids = A.CHARACTERS.map((c: { id: string }) => c.id);
     expect(new Set(ids).size).toBe(ids.length);
     expect(ids[0]).toBe('human');
-    for (const id of ['cat', 'puppy', 'angel', 'devil', 'dragon']) expect(ids).toContain(id);
+    for (const id of ['cat', 'puppy', 'angel', 'devil', 'dragon', 'chef', 'pirate', 'ninja', 'elder', 'vampire']) expect(ids).toContain(id);
     expect(ids.length).toBeGreaterThanOrEqual(10);
     for (const c of A.CHARACTERS) {
       expect(A.matchCharacter(A.characterLook(c)).id).toBe(c.id);
@@ -90,6 +90,15 @@ describe('캐릭터 선택', () => {
     expect(A.CHARACTERS.filter((c: unknown) => A.characterLevel(c) === 1).length).toBeGreaterThanOrEqual(2);
   });
 
+  it('레벨업 창에 보여 줄 새 캐릭터·다음 캐릭터를 찾는다', () => {
+    const ids = (a: number, b: number) => A.charactersBetween(a, b).map((c: { id: string }) => c.id);
+    expect(ids(4, 5)).toEqual(['bear']);
+    expect(ids(1, 1)).toEqual([]);
+    expect(ids(9, 10)).toContain('ninja');
+    expect(A.nextCharacter(1).lv).toBe(2);
+    expect(A.nextCharacter(99)).toBe(null);
+  });
+
   it('사람이 아닌 캐릭터는 머리·옷 칸이 없고, 천사·악마는 성별을 고를 수 있다', () => {
     const ids = (look: object) => A.slotsFor(look).map((s: { id: string }) => s.id);
     expect(ids({ species: 'human' })).toContain('outfit');
@@ -97,6 +106,8 @@ describe('캐릭터 선택', () => {
     expect(ids({ species: 'cat' })).not.toContain('outfit');
     expect(ids({ species: 'cat' })).toContain('hat');
     expect(ids({ species: 'angel' })).toContain('gender');
+    expect(ids({ species: 'pirate' })).toContain('skin');
+    expect(ids({ species: 'pirate' })).not.toContain('hat'); // 해적 모자가 정해져 있다
     expect(A.normalizeLook({ species: 'nope' }).species).toBe('human');
     expect(Chara.lookKey({ species: 'cat' })).not.toBe(V.lookKey({ species: 'puppy' }));
   });

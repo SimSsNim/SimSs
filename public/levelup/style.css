@@ -428,3 +428,31 @@ img.avatar.chara { background: #f3ebdd; border-radius: 14px; }
 /* 유령은 둥실둥실 떠 있는다 */
 .chara2d .c2-body.c2-float { animation: c2-float 3s ease-in-out infinite; transform-origin: 100px 280px; }
 @keyframes c2-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+
+/* 레벨업 창 */
+.levelup { position: relative; overflow-x: hidden; }
+.levelup > *:not(.lu-rays) { position: relative; }
+.lu-rays { position: absolute; left: 50%; top: 70px; width: 420px; height: 420px; margin-left: -210px; pointer-events: none; opacity: 0.35;
+  background: repeating-conic-gradient(rgba(255, 212, 59, 0.35) 0 8deg, transparent 8deg 22deg); border-radius: 50%;
+  -webkit-mask: radial-gradient(circle, #000 20%, transparent 68%); mask: radial-gradient(circle, #000 20%, transparent 68%); animation: lu-spin 14s linear infinite; }
+@keyframes lu-spin { to { transform: rotate(360deg); } }
+.levelup .lv-big { font-size: 40px; margin-top: 4px; }
+.lu-levels { display: flex; justify-content: center; align-items: center; gap: 10px; font-size: 15px; color: var(--muted, #9aa4c4); margin: 2px 0 6px; }
+.lu-levels b { font-size: 22px; color: #ffd43b; }
+.lu-arrow { font-size: 11px; color: #22d3ee; }
+.lu-title { margin: 10px 0 6px; font-weight: 800; font-size: 15px; letter-spacing: 1px; color: #ffd43b; }
+.lu-rank { margin: 6px 0; padding: 8px 10px; border-radius: 12px; background: rgba(34, 211, 238, 0.08); border: 1px solid rgba(34, 211, 238, 0.35); font-weight: 700; }
+.lu-rank small { display: block; font-weight: 400; opacity: 0.7; margin-top: 2px; }
+.lu-sec { margin: 8px 0; padding: 10px; border-radius: 12px; background: rgba(255, 212, 59, 0.07); border: 1px solid rgba(255, 212, 59, 0.32); text-align: left; animation: rise 0.4s both; }
+.lu-sec + .lu-sec { animation-delay: 0.12s; }
+.lu-h { font-weight: 800; font-size: 14px; margin-bottom: 8px; }
+.lu-charas { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.lu-chara { display: flex; flex-direction: column; align-items: center; width: 76px; font-size: 13px; }
+.lu-chara small { opacity: 0.7; font-size: 11px; }
+.lu-row { display: flex; gap: 8px; align-items: baseline; padding: 4px 0; }
+.lu-row + .lu-row { border-top: 1px dashed rgba(255, 255, 255, 0.08); }
+.lu-slot { flex: none; width: 92px; font-size: 13px; font-weight: 700; opacity: 0.85; }
+.lu-items { display: flex; flex-wrap: wrap; gap: 4px; }
+.lu-items .chip { font-size: 12px; }
+.lu-next { margin: 10px 0 12px; font-size: 12px; opacity: 0.75; }
+.modal-box.levelup { background: linear-gradient(180deg, #171d42 0%, #10142f 100%); }

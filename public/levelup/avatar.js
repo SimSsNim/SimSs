@@ -179,8 +179,18 @@ export const DEFAULT_LOOK = { species: 'human', gender: 'male', skin: 'peach', h
  * lv: 고를 수 있는 레벨, slots: 이 캐릭터에서 바꿀 수 있는 꾸미기 칸
  */
 const ACCESSORY = ['eyes', 'hat', 'face', 'item', 'aura', 'bg'];
+const PERSON = ['gender', 'skin', ...ACCESSORY];
+const PERSON_NO_HAT = PERSON.filter((s) => s !== 'hat');
 export const CHARACTERS = [
   { id: 'human', name: '사람', role: '직접 꾸미기', lv: 1, slots: null },
+  // 개성 있는 사람들: 정해진 머리·옷·특징이 있고 피부·눈·장식은 바꿀 수 있다
+  { id: 'chef', name: '쿠키', role: '요리사', lv: 2, slots: PERSON_NO_HAT },
+  { id: 'detective', name: '탐탐', role: '탐정', lv: 6, slots: PERSON_NO_HAT },
+  { id: 'ninja', name: '그림자', role: '닌자', lv: 10, slots: PERSON_NO_HAT },
+  { id: 'pirate', name: '파도', role: '해적 선장', lv: 14, slots: PERSON_NO_HAT },
+  { id: 'elder', name: '느티', role: '할아버지·할머니', lv: 18, slots: PERSON },
+  { id: 'astronaut', name: '별이', role: '우주비행사', lv: 22, slots: PERSON_NO_HAT },
+  { id: 'vampire', name: '달밤', role: '뱀파이어', lv: 34, slots: PERSON },
   { id: 'cat', name: '냥냥이', role: '고양이', lv: 1, slots: ACCESSORY },
   { id: 'puppy', name: '멍멍이', role: '강아지', lv: 1, slots: ACCESSORY },
   { id: 'bunny', name: '깡총이', role: '토끼', lv: 3, slots: ACCESSORY },
@@ -249,6 +259,16 @@ export function unlockedBetween(oldLevel, newLevel) {
   const out = [];
   for (const s of SLOTS) for (const it of ITEMS[s.id]) if (it.lv > oldLevel && it.lv <= newLevel) out.push({ slot: s, item: it });
   return out;
+}
+
+/** 두 레벨 사이에 새로 열리는 캐릭터 */
+export function charactersBetween(oldLevel, newLevel) {
+  return CHARACTERS.filter((c) => c.lv > oldLevel && c.lv <= newLevel);
+}
+
+/** 다음에 열릴 캐릭터 */
+export function nextCharacter(level) {
+  return CHARACTERS.filter((c) => c.lv > level).sort((a, b) => a.lv - b.lv)[0] || null;
 }
 
 export function nextUnlock(level) {

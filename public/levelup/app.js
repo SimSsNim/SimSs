@@ -40,7 +40,21 @@ function load() {
   }
 }
 function save() {
-  if (state) localStorage.setItem(KEY, JSON.stringify(state));
+  if (!state) return;
+  syncLevelUp();
+  localStorage.setItem(KEY, JSON.stringify(state));
+}
+
+/** 레벨이 오르면(어떤 방법으로 XP를 얻었든) 레벨업 창을 한 번 띄운다 */
+function syncLevelUp() {
+  if (!state) return;
+  const lv = C.levelInfo(state.xp).level;
+  if (state.seenLevel == null) state.seenLevel = 1;
+  if (lv > state.seenLevel) {
+    const from = state.seenLevel;
+    state.seenLevel = lv;
+    setTimeout(() => levelUpModal(lv, from), 350);
+  } else if (lv < state.seenLevel) state.seenLevel = lv; // XP 를 잃었으면 다시 오를 때 또 알려 준다
 }
 
 // ---------- 유틸 ----------
@@ -735,9 +749,9 @@ function drawCharacters() {
   if (state && $app.querySelector('.chara-stage')) V.mountViewer($app, state.look, { rankColor: C.rankFor(C.levelInfo(state.xp).level).color });
 }
 /** XP 가 오른 뒤 레벨이 올랐으면 레벨업 창 */
-function checkLevelUp(lvBefore) {
-  const lv = C.levelInfo(state.xp).level;
-  if (lv > lvBefore) setTimeout(() => levelUpModal(lv, lvBefore), 350);
+function checkLevelUp() {
+  syncLevelUp();
+  localStorage.setItem(KEY, JSON.stringify(state));
 }
 
 // ---------- 효과 ----------
@@ -794,19 +808,36 @@ function levelUpModal(level, from = level - 1) {
   const rank = C.rankFor(level);
   const prevRank = C.rankFor(from);
   const items = A.unlockedBetween(from, level);
+  const charas = A.charactersBetween(from, level);
+  const nextItem = A.nextUnlock(level);
+  const nextChara = A.nextCharacter(level);
+  // 꾸미기 칸별로 묶어서 보여 준다
+  const bySlot = A.SLOTS.map((sl) => ({ sl, list: items.filter((x) => x.slot.id === sl.id) })).filter((g) => g.list.length);
+  const news = [];
+  if (rank !== prevRank) news.push(`<div class="lu-rank">🏅 랭크 승급 ${rankBadge(level)} 「${esc(rank.title)}」<small>캐릭터 둘레의 빛 색이 바뀌어요</small></div>`);
+  if (charas.length)
+    news.push(`<div class="lu-sec"><div class="lu-h">🐾 새 캐릭터</div><div class="lu-charas">${charas
+      .map((c) => `<div class="lu-chara">${avatar(level, 64, { ...A.characterLook(c), gender: state.look.gender })}<b>${esc(c.name)}</b><small>${esc(c.role)}</small></div>`)
+      .join('')}</div></div>`);
+  if (bySlot.length)
+    news.push(`<div class="lu-sec"><div class="lu-h">🎁 새 꾸미기 아이템 ${items.length}개</div>${bySlot
+      .map(({ sl, list }) => `<div class="lu-row"><span class="lu-slot">${sl.icon} ${esc(sl.name)}</span><span class="lu-items">${list.map(({ item }) => `<span class="chip">${esc(item.name)}</span>`).join('')}</span></div>`)
+      .join('')}</div>`);
+  const nextBits = [];
+  if (nextChara) nextBits.push(`Lv.${nextChara.lv} 🐾 ${esc(nextChara.name)}(${esc(nextChara.role)})`);
+  if (nextItem && (!nextChara || nextItem.item.lv <= nextChara.lv)) nextBits.unshift(`Lv.${nextItem.item.lv} ${nextItem.slot.icon} ${esc(nextItem.item.name)}`);
+  const canDress = charas.length || items.length;
   beep('level');
-  openModal(`<div class="sys-window modal-box levelup">
-    <div class="sys-title">[ 알림 ]</div>
-    <div class="lv-glow">${avatar(level, 120)}</div>
+  openModal(`<div class="sys-window modal-box levelup" role="dialog" aria-label="레벨 업">
+    <div class="lu-rays" aria-hidden="true"></div>
     <div class="lv-big">LEVEL UP!</div>
-    <p>레벨이 <b>${level}</b>(으)로 올랐습니다.</p>
-    ${rank !== prevRank ? `<p class="rank-up">랭크 승급: ${rankBadge(level)} 「${rank.title}」</p>` : ''}
+    <div class="lu-levels"><span>Lv.${from}</span><span class="lu-arrow">▶</span><b>Lv.${level}</b></div>
+    <div class="lv-glow">${avatar(level, 120)}</div>
+    ${news.length ? `<div class="lu-title">이제 쓸 수 있어요</div>${news.join('')}` : '<p class="muted small">이번 레벨에는 새로 열린 게 없어요. 조금만 더!</p>'}
+    ${nextBits.length ? `<div class="lu-next">다음 해금 · ${nextBits.join(' · ')}</div>` : '<div class="lu-next">모든 캐릭터와 아이템을 열었어요! 👑</div>'}
     ${
-      items.length
-        ? `<div class="unlock-box"><div class="sys-title plain">🎁 새 꾸미기 해금</div><div class="unlock-list">${items
-            .map(({ slot, item }) => `<span class="chip">${slot.icon} ${esc(item.name)}</span>`)
-            .join('')}</div></div>
-    <div class="row"><button class="btn" data-action="close-modal">확인</button><a class="btn primary" href="#/closet" style="flex:1">꾸미러 가기 ▶</a></div>`
+      canDress
+        ? '<div class="row"><button class="btn" data-action="close-modal">확인</button><a class="btn primary" href="#/closet" style="flex:1">꾸미러 가기 ▶</a></div>'
         : '<button class="btn primary wide" data-action="close-modal">확인</button>'
     }</div>`);
 }
@@ -820,7 +851,6 @@ function announce(unlocked) {
 /** 퀘스트 완료/취소 + 효과(XP 글자, 소리, 업적, 레벨업) */
 function toggleAndShow(id, t) {
   const rect = t.getBoundingClientRect();
-  const lvBefore = C.levelInfo(state.xp).level;
   const res = C.toggleQuest(state, id, today, new Date().getHours());
   save();
   render();
@@ -837,7 +867,7 @@ function toggleAndShow(id, t) {
   }
   if (res.perfect) toast(`<span class="t-icon">🌟</span><div><small>일일 퀘스트 완료</small><b>완벽한 하루! +${C.PERFECT_BONUS} XP</b></div>`);
   announce(res.unlocked);
-  if (res.levelUp) setTimeout(() => levelUpModal(res.levelUp, lvBefore), 350);
+  checkLevelUp();
 }
 
 // ---------- 이벤트 ----------
@@ -967,10 +997,7 @@ document.addEventListener('click', (e) => {
       document.querySelector('.quick-add input')?.focus();
       return;
     case 'save-journal': {
-      const lvBefore = C.levelInfo(state.xp).level;
       const res = C.saveJournal(state, today, document.getElementById('journal').value);
-      const lvAfter = C.levelInfo(state.xp).level;
-      if (lvAfter > lvBefore) setTimeout(() => levelUpModal(lvAfter, lvBefore), 350);
       save();
       render();
       toast(res.gained ? `<span class="t-icon">📝</span><div><small>회고 저장</small><b>+${res.gained} XP · 지혜 +1</b></div>` : `<span class="t-icon">📝</span><div><b>회고를 저장했어요</b></div>`);
@@ -1012,13 +1039,12 @@ document.addEventListener('click', (e) => {
         toast(`<span class="t-icon">🔒</span><div><small>아직 잠겨 있어요</small><b>Lv.${it.lv}에 「${esc(it.name)}」 해금</b></div>`);
         return;
       }
-      const lvBefore = C.levelInfo(state.xp).level;
       if (t.dataset.slot === 'gender') state.look = A.withGender(state.look, t.dataset.id);
       else state.look[t.dataset.slot] = t.dataset.id;
       const got = C.lookChanged(state, today, state.look, it.lv);
       save();
       announce(got);
-      checkLevelUp(lvBefore);
+      checkLevelUp();
       beep('done');
       const y = window.scrollY;
       render();
@@ -1033,10 +1059,9 @@ document.addEventListener('click', (e) => {
         toast(`<span class="t-icon">🔒</span><div><small>아직 잠겨 있어요</small><b>Lv.${need}에 「${esc(c.name)}」 해금</b></div>`);
         return;
       }
-      const lvBefore = C.levelInfo(state.xp).level;
       state.look = { ...state.look, species: c.id }; // 사람 꾸미기와 장식은 그대로 둔다
       announce(C.lookChanged(state, today, state.look, need));
-      checkLevelUp(lvBefore);
+      checkLevelUp();
       save();
       beep('badge');
       toast(`<span class="t-icon">✨</span><div><small>캐릭터 변경</small><b>${esc(c.role)} ${esc(c.name)}</b></div>`);
@@ -1047,7 +1072,6 @@ document.addEventListener('click', (e) => {
     }
     case 'look-random': {
       const lv = C.levelInfo(state.xp).level;
-      const lvBefore = lv;
       const slots = A.slotsFor(state.look);
       for (const sl of slots) {
         if (sl.id === 'gender') continue; // 성별은 그대로
@@ -1056,7 +1080,7 @@ document.addEventListener('click', (e) => {
       }
       const topLv = Math.max(...slots.map((sl) => A.itemOf(sl.id, state.look[sl.id]).lv));
       announce(C.lookChanged(state, today, state.look, topLv));
-      checkLevelUp(lvBefore);
+      checkLevelUp();
       save();
       beep('badge');
       return render();
@@ -1169,14 +1193,13 @@ document.addEventListener('submit', (e) => {
   const title = String(fd.get('title') || '').trim();
   if (!title) return;
   if (kind === 'plan') {
-    const lvBefore = C.levelInfo(state.xp).level;
     const res = C.addPlan(state, today, f.dataset.date, { title, stat: fd.get('stat'), difficulty: fd.get('difficulty') });
     if (!res) return;
     save();
     render();
     document.querySelector(`form[data-form="plan"][data-date="${f.dataset.date}"] input`)?.focus();
     announce(res.unlocked);
-    checkLevelUp(lvBefore);
+    checkLevelUp();
     return;
   }
   if (kind === 'quick-add') {
@@ -1232,9 +1255,12 @@ window.addEventListener('hashchange', () => {
   const lvBefore = state ? C.levelInfo(state.xp).level : 0;
   const saved = state && JSON.parse(localStorage.getItem(KEY) || 'null');
   const lvSaved = saved ? C.levelInfo(saved.xp).level : lvBefore; // 업적 보상(처음 한 번)으로 오른 레벨까지
+  if (state && state.seenLevel == null) state.seenLevel = Math.min(lvBefore, lvSaved); // 이 기능 전에 쓰던 사람
   runEvaluation();
   render();
-  if (state) checkLevelUp(Math.min(lvBefore, lvSaved));
+  if (state) {
+    checkLevelUp();
+  }
 }
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   // 새 버전이 배포되면: 새 서비스 워커가 자리를 잡는 순간 한 번 새로고침해서 바로 새 화면을 보여 준다

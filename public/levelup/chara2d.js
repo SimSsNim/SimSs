@@ -250,6 +250,41 @@ const OUTFITS = {
     top: '#e7eef8', flowers: '#f2a9b5', bottom: 'long', bottomColor: '#e7eef8', shoes: '#caa676', sleeve: 'long',
     deco: (c) => S('M86 136L108 176M114 136L104 156', INK, 1.6) + P('M66 178L134 178L135 196L65 196Z', c('#d0474a'), 1.8) + P('M112 180L128 172L126 190Z', c('#e9a8a8'), 1.4),
   },
+  // 개성 있는 사람 캐릭터 전용(꾸미기 목록에는 없음)
+  pirate: {
+    top: '#f3ede1', hstripe: '#3e4f8f', bottom: 'pants', bottomColor: '#4a3b33', shoes: '#3a2e2a', boots: true, sleeve: 'long',
+    deco: (c) =>
+      P('M69 137L84 136L88 196L67 196Z', c('#3a3440')) + P('M131 137L116 136L112 196L133 196Z', c('#3a3440')) +
+      P('M65 192L135 192L135 203L65 203Z', c('#c0505a')) + P('M118 200L132 232L121 234L112 202Z', c('#c0505a'), 1.6) + both(E(77, 160, 2, 2, c('#e2b04a'), 1)),
+  },
+  ninja: {
+    top: '#2f3340', bottom: 'pants', bottomColor: '#2f3340', legs: '#2f3340', shoes: '#262a35', sleeve: 'long', cuff: '#4a5064',
+    back: (c) => P('M50 118L58 112L150 236L142 242Z', c('#3a3440'), 1.6) + P('M46 112L58 100L64 106L52 118Z', c('#c0505a'), 1.4),
+    deco: (c) => S('M76 138L120 190M124 138L80 190', tone('#2f3340', 0.18), 2) + P('M65 192L135 192L135 202L65 202Z', c('#c0505a'), 1.6) + P('M122 196L134 214L126 216L118 200Z', c('#c0505a'), 1.4),
+  },
+  chef: {
+    top: '#fbf8f2', bottom: 'pants', bottomColor: '#3f4256', shoes: '#2f2a2a', sleeve: 'long',
+    deco: (c) =>
+      P('M84 134L116 134L108 150L100 145L92 150Z', c('#e0524f'), 1.6) + S('M100 150L100 206', tone('#fbf8f2', -0.1), 1.3) +
+      [158, 174, 190].map((y) => E(91, y, 2.4, 2.4, '#fbf8f2', 1.1) + E(109, y, 2.4, 2.4, '#fbf8f2', 1.1)).join(''),
+  },
+  astro: {
+    top: '#f3f2ee', bottom: 'pants', bottomColor: '#f3f2ee', legs: '#f3f2ee', shoes: '#9aa3b2', boots: true, sleeve: 'long', cuff: '#e0874a',
+    back: (c) => P('M56 138L144 138L148 216L52 216Z', c('#c9d0da')) + S('M60 160L140 160', tone('#c9d0da', -0.15), 1.4),
+    deco: (c) =>
+      P('M82 152L118 152L118 178L82 178Z', c('#c9d0da'), 1.6) + E(90, 160, 3, 3, c('#e0524f'), 1) + E(100, 160, 3, 3, c('#f2c14e'), 1) + E(110, 160, 3, 3, c('#5fbf8a'), 1) +
+      S('M88 170L112 170', INK, 1.4) + P(starPath(120, 144, 4.5), c('#4f72c9'), 1) + S('M72 230L128 230', c('#e0874a'), 3),
+  },
+  detective: {
+    top: '#b8956a', bottom: 'coat', bottomColor: '#b8956a', legs: '#4a3b33', shoes: '#5e3a22', sleeve: 'long',
+    deco: (c) =>
+      P('M64 136Q100 126 136 136L142 178Q100 188 58 178Z', c('#a5835a')) + S('M70 150L130 150M66 166L134 166', tone('#a5835a', -0.12), 1.2) +
+      P('M88 134L100 150L112 134Z', '#fbf7ef', 1.4) + [190, 206].map((y) => E(93, y, 2.2, 2.2, c('#5e3a22'), 1) + E(107, y, 2.2, 2.2, c('#5e3a22'), 1)).join(''),
+  },
+  vampire: {
+    top: '#2d2638', bottom: 'pants', femaleBottom: 'skirt', bottomColor: '#2d2638', skirtColor: '#7a2f45', legs: '#2d2638', shoes: '#1f1a28', sleeve: 'long', cuff: '#7a2f45',
+    deco: (c) => P('M86 134L100 166L114 134Z', '#fbf7ef', 1.6) + P('M96 140L104 140L100 152Z', c('#b33b55'), 1.2) + E(100, 158, 3, 3, c('#b33b55'), 1),
+  },
   // 천사·악마 전용(꾸미기 목록에는 없음)
   angelrobe: {
     top: '#fbf8f1', bottom: 'long', bottomColor: '#fbf8f1', shoes: '#efe1c8', sleeve: 'long', cuff: '#f2d27a',
@@ -459,6 +494,25 @@ const HATS = {
   helmet: (c) =>
     P('M50 92C38 -2 162 -2 150 92L140 94L138 72Q100 60 62 72L60 94Z', c('#e3e7ee')) + S('M56 72Q100 58 144 72', c('#e2b04a'), 3) +
     P('M100 22L96 8Q100 -2 104 8Z', c('#3b5bab'), 1.6) + E(100, 40, 6, 5, c('#3b5bab'), 1.4),
+  // 개성 있는 사람 캐릭터 전용(꾸미기 목록에는 없음)
+  tricorn: (c) =>
+    P('M60 60C56 16 144 16 140 60Z', c('#3a3440')) +
+    P('M36 58Q62 72 100 64Q138 72 164 58Q156 34 134 42Q120 14 100 26Q80 14 66 42Q44 34 36 58Z', c('#3a3440')) +
+    S('M38 57Q62 70 100 62Q138 70 162 57', c('#e2b04a'), 2.4) + E(100, 44, 7, 6, '#fbf8f2', 1.3) + En(97, 44, 1.6, 1.8, INK) + En(103, 44, 1.6, 1.8, INK) + S('M95 54L105 54M98 52L98 56M102 52L102 56', '#fbf8f2', 1.6),
+  ninjahood: (c) =>
+    P('M51 90C38 0 162 0 149 90L142 74Q100 60 58 74Z', c('#2f3340')) +
+    P('M53 62Q100 46 147 62L147 73Q100 57 53 73Z', c('#c0505a'), 1.8) + P('M145 64L170 56L163 70L172 80L146 73Z', c('#c0505a'), 1.6) + E(100, 58, 6, 4, c('#c9d0da'), 1.2),
+  toque: (c) =>
+    '<g transform="translate(100 64) scale(1 0.84) translate(-100 -64)">' +
+    P('M62 62L64 40Q44 32 52 16Q60 2 78 10Q86 -4 100 -2Q114 -4 122 10Q140 2 148 16Q156 32 136 40L138 62Z', '#ffffff') +
+    S('M80 14Q84 26 82 40M120 14Q116 26 118 40M100 2L100 40', tone('#efe8dc', -0.04), 1.2) + P('M60 52L140 52L140 68Q100 62 60 68Z', '#f4f0e8', 1.8) + '</g>',
+  deerstalker: (c) =>
+    P('M52 70C44 4 156 4 148 70Q100 60 52 70Z', c('#a5835a')) + S('M70 24L68 66M100 16L100 62M130 24L132 66M56 46Q100 32 144 46', tone('#a5835a', -0.16), 1.3) +
+    P('M58 68Q100 58 142 68Q134 82 100 78Q66 82 58 68Z', c('#94744e')) + P('M92 12Q86 2 94 0L100 10L106 0Q114 2 108 12Z', c('#94744e'), 1.4),
+  spacehelmet: (c) =>
+    `<circle cx="100" cy="80" r="60" fill="#cfe8f6" fill-opacity="0.22" stroke="${INK}" stroke-width="2.2"/>` +
+    S('M58 58Q66 34 92 26', '#ffffff', 5) + S('M136 40Q142 46 146 54', '#ffffff', 3) +
+    P('M58 124Q100 140 142 124L144 138Q100 152 56 138Z', c('#c9d0da')),
   halo: (c) => `<ellipse cx="100" cy="14" rx="30" ry="8" fill="none" stroke="${c('#f5d36b')}" stroke-width="5" opacity="0.9"/>` + `<ellipse cx="100" cy="14" rx="30" ry="8" fill="none" stroke="${INK}" stroke-width="1"/>`,
   horns: (c) => both(P('M66 44Q58 26 64 14Q70 30 78 38Z', c('#a33a3a'), 1.6)),
   crown: (c) => P('M68 38L68 14L80 28L92 8L100 24L108 8L120 28L132 14L132 38Z', c('#f2c14e'), 1.8) + E(100, 30, 3.5, 3.5, c('#d0474a'), 1.2) + E(82, 32, 2.6, 2.6, c('#3b8dd0'), 1.2) + E(118, 32, 2.6, 2.6, c('#3b8dd0'), 1.2),
@@ -545,7 +599,8 @@ function aura(id, c, rankColor, uid, front) {
 // ---------- 사람이 아닌 캐릭터(동물·슬라임·유령·로봇·용) ----------
 // 머리(얼굴) 위치·크기는 사람과 같아서 모자·얼굴 장식·손 아이템이 그대로 맞는다.
 const PINK_IN = '#f3b3c3';
-const ROUND_BODY = 'M66 140Q100 126 134 140Q150 190 138 240Q100 256 62 240Q50 190 66 140Z';
+// 몸 윗부분이 머리 밑으로 들어가서 머리와 몸이 떨어져 보이지 않는다
+const ROUND_BODY = 'M63 134Q100 104 137 134Q152 190 138 240Q100 256 62 240Q48 190 63 134Z';
 const ROUND_ARM = 'M70 146Q52 158 50 196L62 200Q64 178 76 160Z';
 const STUB_LEG = 'M78 236Q74 266 80 280Q90 287 99 280L99 238Z';
 function animalBody(fur, belly, { legs = true, belt = '' } = {}) {
@@ -619,7 +674,7 @@ const CREATURES = {
     const beak = soft('#f2a24a');
     return {
       back: '',
-      body: both(P('M76 274L98 274L100 286L72 286Z', beak, 1.6)) + P(ROUND_BODY, fur) + En(100, 198, 27, 40, wh) + both(P('M68 148Q46 166 48 206Q56 210 62 202Q62 178 76 160Z', fur)),
+      body: both(P('M76 268L98 268L100 282L72 282Z', beak, 1.6)) + P('M63 134Q100 104 137 134Q156 200 142 262Q100 280 58 262Q44 200 63 134Z', fur) + En(100, 206, 29, 50, wh) + both(P('M68 148Q46 166 48 206Q56 210 62 202Q62 178 76 160Z', fur)),
       head: P(FACE, fur, SKIN_LINE) + Pn('M100 56Q84 40 68 58Q58 82 66 104Q80 124 100 124Q120 124 134 104Q142 82 132 58Q116 40 100 56Z', wh) + blush() + creatureEyes(L, '#2d2b3d') + P('M91 100L109 100L100 110Z', beak, 1.4),
     };
   },
@@ -663,6 +718,7 @@ const CREATURES = {
       back: '',
       body:
         both(P('M80 228L97 228L97 272L80 272Z', soft('#9aa3b2')) + P('M76 268L99 268L100 284L72 284Z', soft('#6f7787'))) +
+        P('M88 116L112 116L112 140L88 140Z', soft('#9aa3b2')) + S('M88 124L112 124M88 131L112 131', INK, 1.2) +
         P('M64 136L136 136L140 230L60 230Z', metal) + P('M82 154L118 154L118 190L82 190Z', soft('#e9eef5'), 1.6) + E(92, 170, 4, 4, soft('#e0524f'), 1.2) + E(108, 170, 4, 4, soft('#5fbf8a'), 1.2) +
         both(P('M64 142Q52 150 52 196L62 198Q62 168 70 152Z', soft('#9aa3b2')) + E(56, 202, 7, 7, soft('#6f7787'))),
       head:
@@ -688,6 +744,60 @@ const CREATURES = {
 
 /** 천사·악마: 사람 몸에 정해진 머리·옷과 날개·뿔 같은 특징을 더한다 */
 const SPECIAL_HUMAN = {
+  pirate: {
+    look: (L) => ({ hair: L.gender === 'female' ? 'long' : 'short', hairColor: 'black', outfit: 'pirate', hat: 'tricorn' }),
+    back: () => '',
+    front: (L) =>
+      S('M58 70L68 80M90 80L144 66', INK, 2) + P('M68 79Q79 73 90 79Q91 95 79 98Q67 95 68 79Z', INK, 1.4) +
+      (L.gender === 'female' ? '' : P('M86 104Q93 99 100 103Q107 99 114 104Q107 109 100 106Q93 109 86 104Z', soft('#3a2e2a'), 1.2)) +
+      // 어깨 위 앵무새
+      P('M150 140Q156 152 152 160L144 146Z', soft('#4f8f5a'), 1.4) + E(148, 128, 9, 12, soft('#e0524f'), 1.6) + E(148, 112, 7, 7, soft('#e0524f'), 1.6) +
+      P('M154 110L162 114L154 117Z', soft('#f2c14e'), 1.2) + En(150, 110, 1.4, 1.6, INK) + P('M140 124Q146 140 156 132Q150 124 140 124Z', soft('#4f8f5a'), 1.2),
+  },
+  ninja: {
+    look: (L) => ({ hair: L.gender === 'female' ? 'ponytail' : 'short', hairColor: 'black', outfit: 'ninja', hat: 'ninjahood' }),
+    back: () => '',
+    front: () => P('M56 94Q100 102 144 94C143 110 125 126 100 126C75 126 57 110 56 94Z', soft('#2f3340')) + S('M70 108Q100 114 130 108', tone(soft('#2f3340'), 0.15), 1.4),
+  },
+  chef: {
+    look: (L) => ({ hair: L.gender === 'female' ? 'bob' : 'short', outfit: 'chef', hat: 'toque' }),
+    back: () => '',
+    front: (L) =>
+      (L.gender === 'female' ? '' : P('M100 103Q92 98 84 102Q78 106 72 101Q74 111 86 109Q95 107 100 105Q105 107 114 109Q126 111 128 101Q122 106 116 102Q108 98 100 103Z', soft(itemOf('hairColor', L.hairColor).color === 'rainbow' ? '#7a4a2a' : itemOf('hairColor', L.hairColor).color), 1.3)) +
+      both(En(70, 100, 7, 4, '#f2a19a', 'opacity="0.35"')),
+  },
+  detective: {
+    look: (L) => ({ hair: L.gender === 'female' ? 'long' : 'dandy', outfit: 'detective', hat: 'deerstalker' }),
+    back: () => '',
+    // 왼손에 돋보기
+    front: () => S('M50 210L40 236', soft('#6b4428'), 4.5) + `<circle cx="58" cy="198" r="11" fill="#dff1fb" fill-opacity="0.6" stroke="${INK}" stroke-width="2"/>` + `<circle cx="58" cy="198" r="11" fill="none" stroke="${soft('#c9a25a')}" stroke-width="3.2"/>` + S('M53 193Q56 190 60 191', '#ffffff', 1.6),
+  },
+  elder: {
+    look: (L) => ({ hair: L.gender === 'female' ? 'bun' : 'bald', hairColor: 'silver', outfit: 'cardigan' }),
+    back: () => '',
+    front: (L) => {
+      const white = '#f4f1ea';
+      let s = both(P('M69 72Q78 61 89 69Q80 68 69 72Z', white, 1.2)) + both(S('M63 82L58 80M63 88L58 89', '#c98f78', 1.2)) + both(S('M68 96Q71 98 74 96', '#d9a08a', 1.1));
+      s += both(`<circle cx="79" cy="86" r="11" fill="#ffffff" fill-opacity="0.15" stroke="${soft('#8a6a4a')}" stroke-width="2"/>`) + S('M90 85Q100 81 110 85', soft('#8a6a4a'), 2);
+      if (L.gender !== 'female')
+        s += both(P('M56 70Q46 86 55 102Q62 94 62 78Z', white, 1.4)) + P('M68 104Q74 134 100 142Q126 134 132 104Q120 116 100 113Q80 116 68 104Z', white, 1.6) + P('M100 104Q90 99 82 104Q86 110 100 107Q114 110 118 104Q110 99 100 104Z', white, 1.3);
+      // 오른손(보는 쪽 왼쪽)에 지팡이
+      s += S('M56 196L50 284', soft('#8a5a3a'), 4.5) + S('M56 196Q58 184 66 186', soft('#8a5a3a'), 4.5);
+      return s;
+    },
+  },
+  astronaut: {
+    look: (L) => ({ hair: L.gender === 'female' ? 'bob' : 'short', outfit: 'astro', hat: 'spacehelmet' }),
+    back: () => '',
+    front: () => '',
+  },
+  vampire: {
+    look: (L) => ({ hair: L.gender === 'female' ? 'long' : 'slick', hairColor: 'black', outfit: 'vampire' }),
+    back: () =>
+      P('M64 128Q28 200 38 274L162 274Q172 200 136 128Z', soft('#2d2638')) + both(P('M70 136Q46 200 50 266L64 266Q60 200 80 140Z', soft('#a33a4a'), 1.2)) +
+      both(P('M72 134L40 92L58 100L54 84L80 128Z', soft('#2d2638'), 1.8) + Pn('M71 128L48 98L60 104L58 92L77 124Z', soft('#a33a4a'))),
+    front: () => both(P('M94 108L96.5 114.5L99 108Z', '#ffffff', 1.1)),
+  },
   angel: {
     look: (L) => ({ hair: L.gender === 'female' ? 'long' : 'short', hairColor: 'blonde', skin: 'peach', outfit: 'angelrobe' }),
     back: () => both(P('M72 148C40 112 6 104 0 126C12 132 2 148 14 154C6 166 18 178 30 174C28 188 46 194 58 184C66 178 72 166 74 158Z', '#fbf8f2', 1.8) + S('M14 134Q44 142 68 152M18 158Q46 160 68 160M36 178Q54 172 68 166', tone('#e9e2d4', -0.06), 1.2)),
