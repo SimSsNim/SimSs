@@ -205,6 +205,51 @@ const OUTFITS = {
       P('M72 186L92 186L92 200L72 200Z', c('#e9a8a8'), 1.4) + S('M72 190L92 190', '#c94a4a', 1.6) +
       P('M78 134Q100 148 122 134L120 142Q100 156 80 142Z', c('#f2a9b5'), 1.6),
   },
+  // 줄무늬 티 + 멜빵바지
+  overalls: {
+    top: '#f6f1e6', hstripe: '#e48a7a', bottom: 'pants', bottomColor: '#7d9cc6', shoes: '#e9dcc6', sleeve: 'short',
+    deco: (c) =>
+      P('M80 162L120 162L123 206L77 206Z', c('#7d9cc6'), 1.8) + S('M76 138L82 164M124 138L118 164', c('#7d9cc6'), 5) + S('M76 138L82 164M124 138L118 164', INK, 0.8) +
+      both(E(83, 166, 2.6, 2.6, c('#e9c25a'), 1.2)) + P('M92 176L108 176L108 190L92 190Z', c(tone('#7d9cc6', -0.06)), 1.4),
+  },
+  // 동그란 깃 원피스
+  dress: {
+    top: '#f3d98a', bottom: 'skirt', bottomColor: '#f3d98a', skirtColor: '#f3d98a', shoes: '#c4523f', socks: '#fbf7ef', sleeve: 'short',
+    deco: (c) => both(P('M100 140Q88 134 80 139Q84 152 100 147Z', '#fbf7ef', 1.6)) + [158, 172, 186].map((y) => E(100, y, 2.2, 2.2, c('#e48a7a'), 1)).join('') + S('M66 198L134 198', c('#e48a7a'), 3),
+  },
+  // 노란 우비 + 장화
+  raincoat: {
+    top: '#f4d35e', bottom: 'coat', bottomColor: '#f4d35e', legs: '#6f8fb0', shoes: '#e05a52', boots: true, sleeve: 'long',
+    back: (c) => P('M70 128Q100 112 130 128L128 148Q100 136 72 148Z', c(tone('#f4d35e', -0.08))),
+    deco: (c) => [154, 172, 190].map((y) => S(`M94 ${y}L106 ${y}`, c('#c9663a'), 3)).join('') + both(P('M72 182L88 180L88 194L72 196Z', c(tone('#f4d35e', -0.06)), 1.4)),
+  },
+  // 줄무늬 니트 + 청바지
+  stripesweater: {
+    top: '#f1e6cf', hstripe: '#8fa8d6', bottom: 'pants', bottomColor: '#6f8fb8', shoes: '#f3f0ea', sleeve: 'long',
+    deco: (c) => P('M88 136Q100 144 112 136L112 141Q100 149 88 141Z', c('#8fa8d6'), 1.4),
+  },
+  // 세일러복
+  sailor: {
+    top: '#fbf8f1', bottom: 'pants', femaleBottom: 'skirt', bottomColor: '#3e4f8f', skirtColor: '#3e4f8f', pleats: true, shoes: '#3a2e2a', socks: '#fbf8f1', sleeve: 'long', cuff: '#3e4f8f',
+    deco: (c) =>
+      P('M70 137L86 136L100 168L114 136L130 137L126 156L106 176L94 176L74 156Z', c('#3e4f8f'), 1.8) + S('M76 152L94 172M124 152L106 172', '#fbf8f1', 1.6) +
+      P('M92 166L108 166L104 174L100 192L96 174Z', c('#d0474a'), 1.6),
+  },
+  // 가디건 + 주름 치마
+  cardigan: {
+    top: '#b9cfae', bottom: 'pants', femaleBottom: 'skirt', bottomColor: '#8a7a6a', skirtColor: '#8f97b8', pleats: true, shoes: '#6b4a3a', socks: '#3f3f50', sleeve: 'long', cuff: '#a6bf9a',
+    deco: (c) => P('M88 136L112 136L106 206L94 206Z', '#fbf7ef', 1.6) + [156, 172, 188].map((y) => E(91, y, 2, 2, c('#e9dcc6'), 1) + E(109, y, 2, 2, c('#e9dcc6'), 1)).join(''),
+  },
+  // 누빔 패딩
+  puffer: {
+    top: '#8fb3dd', quilt: true, bottom: 'pants', bottomColor: '#4c5470', shoes: '#e9dcc6', boots: true, sleeve: 'long',
+    deco: (c) => P('M80 132Q100 126 120 132L122 144Q100 138 78 144Z', c(tone('#8fb3dd', -0.06)), 1.6) + S('M100 140L100 206', INK, 1.4),
+  },
+  // 유카타(꽃무늬) + 띠
+  yukata: {
+    top: '#e7eef8', flowers: '#f2a9b5', bottom: 'long', bottomColor: '#e7eef8', shoes: '#caa676', sleeve: 'long',
+    deco: (c) => S('M86 136L108 176M114 136L104 156', INK, 1.6) + P('M66 178L134 178L135 196L65 196Z', c('#d0474a'), 1.8) + P('M112 180L128 172L126 190Z', c('#e9a8a8'), 1.4),
+  },
 };
 
 function bottoms(o, female, c, sk) {
@@ -220,8 +265,10 @@ function bottoms(o, female, c, sk) {
     s += P('M66 198L134 198L146 240Q100 250 54 240Z', skc);
     if (o.plaid) s += S('M76 202L68 240M92 200L88 246M108 200L112 246M124 202L132 240M60 222Q100 230 140 222', c(o.plaid), 1.4);
     if (o.skirtBands) o.skirtBands.forEach((b, i) => (s += S(`M${57 + i} ${226 + i * 5}Q100 ${236 + i * 5} ${143 - i} ${226 + i * 5}`, c(b), 3.2)));
+    if (o.pleats) s += S('M78 202L72 242M90 200L88 246M100 200L100 247M110 200L112 246M122 202L128 242', tone(skc, -0.14), 1.3);
     if (o.frill) s += S('M56 240Q62 246 68 241Q74 247 80 242Q86 248 92 243Q98 249 104 243Q110 249 116 243Q122 248 128 242Q134 247 140 241Q146 246 146 240', '#ffffff', 2);
   } else if (kind === 'long') s += P('M66 200L134 200L146 264Q100 274 54 264Z', col);
+  else if (kind === 'coat') s += P('M66 200L134 200L141 244Q100 252 59 244Z', col) + S('M100 204L100 248', tone(col, -0.16), 1.4);
   return sk ? '' : s;
 }
 
@@ -255,11 +302,16 @@ function torsoAndArms(o, c, skin, female) {
   if (o.sleeve === 'short') arm += P(ARM_SKIN, skin, SKIN_LINE) + P(SLEEVE_SHORT, sl);
   else arm += P(SLEEVE_LONG, sl);
   if (o.stripe) arm += S('M66 142L58 196', o.stripe, 2.2);
+  if (o.hstripe) arm += o.sleeve === 'short' ? S('M60 152L68 156', c(o.hstripe), 2.6) : S('M58 156L68 160M56 170L67 173M54 184L66 186', c(o.hstripe), 2.6);
+  if (o.quilt) arm += S('M58 158L68 162M56 176L66 178', tone(sl, -0.14), 1.3);
   if (o.cuff) arm += P('M50 192L62 194L61 202L49 200Z', c(o.cuff), 1.6);
   if (o.frill) arm += S('M57 160Q62 166 68 162', '#ffffff', 2.4);
   s += arm + mirror(arm);
   // 몸통
   s += P(female ? 'M71 137Q100 129 129 137L132 172Q131 190 135 206L65 206Q69 190 68 172Z' : TORSO, top);
+  if (o.hstripe) s += S([148, 158, 168, 178, 188, 198].map((y) => `M70 ${y}L130 ${y}`).join(''), c(o.hstripe), 3.2);
+  if (o.quilt) s += S('M68 156Q100 162 132 156M67 176Q100 182 133 176M66 196Q100 202 134 196', tone(top, -0.14), 1.4);
+  if (o.flowers) for (const [x, y] of [[80, 152], [118, 166], [88, 190], [124, 196], [76, 226], [116, 240], [96, 256]]) s += E(x, y, 3.4, 3.4, c(o.flowers), 1) + En(x, y, 1.2, 1.2, '#f6e7a8');
   if (o.dots) for (const [x, y] of [[78, 150], [120, 158], [90, 182], [114, 192], [76, 196]]) s += En(x, y, 2.6, 2.6, o.dots, 'opacity="0.9"');
   // 손
   const glove = o.gloves ? c(o.gloves) : skin;
@@ -375,6 +427,22 @@ const HATS = {
   beanie: (c) =>
     P('M52 70C44 0 156 0 148 70Z', c('#e08a4a')) + S('M58 46Q100 32 142 46M56 56Q100 44 144 56', c('#c9663a'), 3) +
     P('M50 64Q100 50 150 64L150 78Q100 64 50 78Z', c('#c9663a'), 1.8) + S('M62 64L62 74M76 60L76 70M90 58L90 68M104 58L104 68M118 59L118 69M132 61L132 71', tone(c('#c9663a'), -0.15), 1.2),
+  // 똑딱 머리핀 두 개
+  hairpin: (c) => `<g transform="rotate(-28 128 58)">${P('M116 55L140 55L140 60L116 60Z', c('#f5d36b'), 1.4)}${P('M118 65L140 65L140 70L118 70Z', c('#ef8fb2'), 1.4)}</g>`,
+  // 머리 위 새싹
+  sprout: (c) => S('M100 28L100 12', c('#6fae6a'), 2.4) + P('M100 14Q88 2 80 10Q88 20 100 14Z', c('#8fd08a'), 1.4) + P('M100 12Q112 0 120 8Q112 18 100 12Z', c('#8fd08a'), 1.4),
+  // 큰 리본 머리띠
+  bowband: (c) => P('M53 70Q100 44 147 70L147 76Q100 52 53 76Z', c('#e07a8a'), 1.6) + P('M122 40L102 26L104 52Z', c('#e07a8a'), 1.6) + P('M122 40L142 26L140 52Z', c('#e07a8a'), 1.6) + E(122, 40, 5, 5, c('#c9566a'), 1.6),
+  // 벙거지 모자
+  bucket: (c) => P('M58 60C56 10 144 10 142 60Z', c('#d9c7a0')) + P('M42 62Q100 44 158 62Q154 76 100 68Q46 76 42 62Z', c(tone('#d9c7a0', -0.06))) + S('M60 52Q100 44 140 52', c('#a98a5a'), 2.6),
+  // 밀짚모자
+  strawhat: (c) => E(100, 62, 66, 14, c('#ecd28c')) + P('M64 62C62 12 138 12 136 62Q100 54 64 62Z', c('#ecd28c')) + P('M64 54Q100 46 136 54L136 62Q100 54 64 62Z', c('#d0474a'), 1.6) + S('M44 60Q100 72 156 60', tone(c('#ecd28c'), -0.12), 1.2),
+  // 베레모
+  beret: (c) => P('M50 60Q42 22 96 18Q160 18 152 52Q144 64 100 62Q60 68 50 60Z', c('#b8424c')) + E(98, 18, 3, 3, c('#b8424c'), 1.4),
+  // 털 귀마개
+  earmuffs: (c) => `<path d="M58 80C52 10 148 10 142 80" fill="none" stroke="${c('#8a6fb0')}" stroke-width="6" stroke-linecap="round"/>` + both(E(56, 90, 12, 13, c('#f2e6ee'), 1.8) + S('M50 84Q56 80 62 84M50 92Q56 88 62 92', tone('#f2e6ee', -0.12), 1.2)),
+  // 작은 티아라
+  tiara: (c) => P('M76 46Q100 36 124 46L120 32L112 40L106 26L100 36L94 26L88 40L80 32Z', c('#f2c14e'), 1.6) + E(100, 34, 3, 3.6, c('#8fc3ea'), 1.2) + E(88, 40, 2, 2, c('#f2a9b5'), 1) + E(112, 40, 2, 2, c('#f2a9b5'), 1),
   flower: (c) => [0, 72, 144, 216, 288].map((a) => E(128 + Math.cos((a * Math.PI) / 180) * 6, 44 + Math.sin((a * Math.PI) / 180) * 6, 5, 5, c('#f6a6c1'), 1.4)).join('') + E(128, 44, 3.6, 3.6, c('#f5d36b'), 1.4),
   cat: (c, base) => both(P('M58 52L62 18L84 38Z', base) + Pn('M63 44L65 26L77 38Z', c('#f3b3c3'))),
   bunny: (c) => both(P('M74 40C64 4 70 -14 80 -12C90 -10 90 14 86 40Z', '#fbf8f2') + Pn('M77 34C72 8 76 -6 80 -5C85 -4 85 14 83 34Z', c('#f3b3c3'))),
@@ -386,7 +454,7 @@ const HATS = {
   horns: (c) => both(P('M66 44Q58 26 64 14Q70 30 78 38Z', c('#a33a3a'), 1.6)),
   crown: (c) => P('M68 38L68 14L80 28L92 8L100 24L108 8L120 28L132 14L132 38Z', c('#f2c14e'), 1.8) + E(100, 30, 3.5, 3.5, c('#d0474a'), 1.2) + E(82, 32, 2.6, 2.6, c('#3b8dd0'), 1.2) + E(118, 32, 2.6, 2.6, c('#3b8dd0'), 1.2),
 };
-const HAT_HIDES_TOP = new Set(['cap', 'beanie', 'wizard', 'helmet']);
+const HAT_HIDES_TOP = new Set(['cap', 'beanie', 'wizard', 'helmet', 'bucket', 'strawhat', 'beret']);
 
 // ---------- 얼굴 장식 ----------
 const FACE_ITEMS = {
@@ -396,6 +464,8 @@ const FACE_ITEMS = {
   bandaid: () => `<g transform="rotate(-25 126 102)">${P('M112 97L140 97Q144 102 140 107L112 107Q108 102 112 97Z', '#f3cf9f', 1.4)}${Pn('M122 97L130 97L130 107L122 107Z', '#e6b382')}</g>`,
   starsticker: () => P(starPath(127, 101, 7), '#f5d36b', 1.4),
   heartsticker: () => P(heartPath(73, 101, 6), '#ef7fa5', 1.4),
+  freckles: () => both([[66, 95], [71, 93], [76, 96], [69, 99], [74, 100]].map(([x, y]) => En(x, y, 1, 1, '#b07a5a')).join('')),
+  whiskers: () => both(S('M58 96L72 99M57 102L72 102M58 108L72 105', INK, 1.4)),
   mustache: () => P('M100 104Q92 98 84 104Q90 110 100 106Q110 110 116 104Q108 98 100 104Z', '#5a3a2c', 1.4),
 };
 
@@ -415,6 +485,13 @@ const HELD = {
   swordshield: (c) => HELD.sword(c),
   wand: (c) => S('M144 206L156 160', '#fbf7ef', 3.4) + S('M144 206L156 160', INK, 1) + P(starPath(157, 154, 10), c('#f5d36b'), 1.6),
   trophy: (c) => P('M132 172L158 172Q158 194 145 196Q132 194 132 172Z', c('#f2c14e'), 1.6) + P('M141 196L149 196L150 206L140 206Z', c('#e2b04a'), 1.4) + P('M134 206L156 206L156 212L134 212Z', c('#8a5a33'), 1.4) + S('M132 176Q122 178 128 188M158 176Q168 178 162 188', INK, 1.6),
+  icecream: (c) => P('M137 192L153 192L145 216Z', c('#e2b87a'), 1.6) + S('M140 196L150 206M150 196L142 206', tone(c('#e2b87a'), -0.18), 1) + E(145, 186, 9, 8, c('#f2a9b5'), 1.6) + E(145, 176, 7, 6.5, c('#b9e4cf'), 1.6) + En(142, 173, 2, 1.5, '#fff', 'opacity="0.8"'),
+  bouquet: (c) =>
+    [[136, 178, '#f2a9b5'], [150, 176, '#f6d06b'], [143, 168, '#e48a7a'], [154, 186, '#b49be0'], [134, 190, '#f6d06b']].map(([x, y, col]) => E(x, y, 6, 6, c(col), 1.4) + En(x, y, 2, 2, '#fff6d0')).join('') +
+    P('M132 192L158 192L148 222L142 222Z', c('#efe1c8'), 1.6) + P('M140 198L150 198L148 206L142 206Z', c('#d0474a'), 1.2),
+  umbrella: (c) =>
+    S('M140 44L145 206', INK, 2.2) + S('M145 206Q146 214 140 214', INK, 2.2) +
+    P('M76 46Q138 -14 200 46Q186 36 170 46Q154 36 138 46Q122 36 106 46Q90 36 76 46Z', c('#8fc3ea'), 1.8) + S('M138 2L138 46M106 46Q116 12 138 2M170 46Q160 12 138 2', tone(c('#8fc3ea'), -0.15), 1.2),
   // 사진 참고: 손에 쥔 풍선 다발
   balloon: (c) =>
     S('M145 200L124 70M145 200L148 60M145 200L168 80', tone(INK, 0.25), 1) +
