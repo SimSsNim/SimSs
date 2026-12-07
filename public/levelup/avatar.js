@@ -1,6 +1,7 @@
 // 레벨업 데이즈 — 귀여운 캐릭터(SVG)와 꾸미기 아이템. 아이템마다 해금 레벨(lv)이 있다.
 
 export const SLOTS = [
+  { id: 'gender', name: '성별', icon: '🚻' },
   { id: 'skin', name: '피부', icon: '🧑' },
   { id: 'hair', name: '헤어', icon: '💇' },
   { id: 'hairColor', name: '머리색', icon: '🎨' },
@@ -9,10 +10,15 @@ export const SLOTS = [
   { id: 'hat', name: '머리 장식', icon: '🎀' },
   { id: 'face', name: '얼굴 장식', icon: '👓' },
   { id: 'item', name: '손 아이템', icon: '🗡️' },
+  { id: 'aura', name: '후광', icon: '💫' },
   { id: 'bg', name: '배경', icon: '🌅' },
 ];
 
 export const ITEMS = {
+  gender: [
+    { id: 'male', name: '남자', lv: 1 },
+    { id: 'female', name: '여자', lv: 1 },
+  ],
   skin: [
     { id: 'peach', name: '복숭아', lv: 1, color: '#ffe3d1' },
     { id: 'light', name: '밝은', lv: 1, color: '#f8d0b0' },
@@ -99,7 +105,7 @@ export const ITEMS = {
     { id: 'trophy', name: '트로피', lv: 42 },
   ],
   bg: [
-    { id: 'aura', name: '랭크 오라', lv: 1 },
+    { id: 'none', name: '없음', lv: 1 },
     { id: 'sky', name: '맑은 하늘', lv: 3 },
     { id: 'sunset', name: '노을', lv: 6 },
     { id: 'forest', name: '숲', lv: 10 },
@@ -109,9 +115,27 @@ export const ITEMS = {
     { id: 'galaxy', name: '은하수', lv: 37 },
     { id: 'gold', name: '황금빛', lv: 48 },
   ],
+  aura: [
+    { id: 'none', name: '없음', lv: 1 },
+    { id: 'sparkle', name: '반짝반짝', lv: 3 },
+    { id: 'soft', name: '은은한 빛', lv: 5 },
+    { id: 'hearts', name: '하트 뿅뿅', lv: 8 },
+    { id: 'blue', name: '푸른 오라', lv: 12 },
+    { id: 'rank', name: '랭크 오라', lv: 15 },
+    { id: 'flame', name: '불꽃 오라', lv: 22 },
+    { id: 'lightning', name: '번개', lv: 28 },
+    { id: 'rainbow', name: '무지개 후광', lv: 34 },
+    { id: 'wings', name: '천사 날개', lv: 40 },
+    { id: 'golden', name: '황금 후광', lv: 50 },
+  ],
 };
 
-export const DEFAULT_LOOK = { skin: 'peach', hair: 'short', hairColor: 'brown', eyes: 'round', outfit: 'tee', hat: 'none', face: 'none', item: 'none', bg: 'aura' };
+export const DEFAULT_LOOK = { gender: 'male', skin: 'peach', hair: 'short', hairColor: 'brown', eyes: 'round', outfit: 'tee', hat: 'none', face: 'none', item: 'none', aura: 'none', bg: 'none' };
+
+/** 성별에 맞춘 처음 모습 */
+export function defaultLook(gender) {
+  return gender === 'female' ? { ...DEFAULT_LOOK, gender: 'female', hair: 'long' } : { ...DEFAULT_LOOK };
+}
 
 export function itemOf(slot, id) {
   return ITEMS[slot].find((x) => x.id === id) || ITEMS[slot].find((x) => x.id === DEFAULT_LOOK[slot]);
@@ -121,9 +145,17 @@ export function isUnlocked(slot, id, level) {
   return itemOf(slot, id).lv <= level;
 }
 
+/** 성별을 바꿀 때: 머리가 다른 성별의 기본 머리면 새 성별의 기본 머리로 */
+export function withGender(look, gender) {
+  const other = gender === 'female' ? 'male' : 'female';
+  const hair = look.hair === defaultLook(other).hair ? defaultLook(gender).hair : look.hair;
+  return { ...look, gender, hair };
+}
+
 /** 저장된 꾸미기 값을 정리(모르는 값은 기본값) */
 export function normalizeLook(look) {
   const out = { ...DEFAULT_LOOK };
+  if (look && look.bg === 'aura') look = { ...look, bg: 'none' }; // 예전 기본 배경(빛나는 원)은 없앰
   for (const s of SLOTS) if (look && ITEMS[s.id].some((x) => x.id === look[s.id])) out[s.id] = look[s.id];
   return out;
 }
@@ -211,7 +243,56 @@ function bgLayer(id, rankColor, p) {
         .map(([x, y]) => star(x, y, 5, '#fff'))
         .join('')}`;
     default:
-      return `<defs><radialGradient id="${p}bg"><stop offset="0" stop-color="${rankColor}" stop-opacity=".85"/><stop offset="1" stop-color="${rankColor}" stop-opacity="0"/></radialGradient></defs>${circle(`url(#${p}bg)`)}`;
+      return '';
+  }
+}
+
+// 후광: 캐릭터 뒤에서 빛나는 효과
+function auraLayer(id, rankColor, p) {
+  const glow = (c, op = 0.9, r = 56) =>
+    `<defs><radialGradient id="${p}au"><stop offset=".35" stop-color="${c}" stop-opacity="${op}"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="62" r="${r}" fill="url(#${p}au)"/>`;
+  const ring = [
+    [16, 40],
+    [104, 36],
+    [10, 74],
+    [110, 78],
+    [28, 14],
+    [92, 12],
+    [22, 100],
+    [100, 104],
+  ];
+  switch (id) {
+    case 'sparkle':
+      return ring.map(([x, y], i) => star(x, y, i % 2 ? 3 : 4.5, i % 3 ? '#fff3bf' : '#a5d8ff')).join('');
+    case 'soft':
+      return glow('#fff9db', 0.75);
+    case 'hearts':
+      return glow('#ffdeeb', 0.5) + ring.map(([x, y], i) => heart(x, y, i % 2 ? 3 : 4.2, i % 2 ? '#ff8fab' : '#f06595')).join('');
+    case 'blue':
+      return glow('#4dabf7', 0.85);
+    case 'rank':
+      return glow(rankColor, 0.9);
+    case 'flame':
+      return `${glow('#ff922b', 0.6)}<path d="M18 112 Q8 84 22 66 Q22 80 30 82 Q24 58 38 40 Q38 60 46 64 L46 112Z M102 112 Q112 84 98 66 Q98 80 90 82 Q96 58 82 40 Q82 60 74 64 L74 112Z" fill="#ff6b6b" opacity=".8"/><path d="M24 112 Q18 92 28 80 Q30 92 36 94 Q34 78 42 66 L44 112Z M96 112 Q102 92 92 80 Q90 92 84 94 Q86 78 78 66 L76 112Z" fill="#ffd43b" opacity=".9"/>`;
+    case 'lightning':
+      return `${glow('#74c0fc', 0.55)}<path d="M20 20 L30 44 L22 46 L34 74 L18 50 L26 48Z M100 22 L90 46 L98 48 L86 76 L102 52 L94 50Z" fill="#ffe066" stroke="#fab005" stroke-width="1"/>`;
+    case 'rainbow':
+      return ['#ff6b6b', '#ffa94d', '#ffd43b', '#69db7c', '#4dabf7', '#9775fa']
+        .map((c, i) => `<path d="M${8 + i * 5} 70 A${52 - i * 5} ${52 - i * 5} 0 0 1 ${112 - i * 5} 70" stroke="${c}" stroke-width="4.5" fill="none" opacity=".85"/>`)
+        .join('');
+    case 'wings':
+      return `<g fill="#fff" stroke="#d0ebff" stroke-width="1.2"><path d="M40 92 Q10 96 4 70 Q14 74 18 70 Q6 60 8 44 Q20 56 26 54 Q22 40 30 30 Q36 54 46 82Z"/><path d="M80 92 Q110 96 116 70 Q106 74 102 70 Q114 60 112 44 Q100 56 94 54 Q98 40 90 30 Q84 54 74 82Z"/></g>`;
+    case 'golden':
+      return `${glow('#ffd43b', 0.8, 58)}${Array.from({ length: 16 }, (_, i) => {
+        const a = (i * Math.PI) / 8;
+        const x1 = (60 + Math.cos(a) * 36).toFixed(1);
+        const y1 = (56 + Math.sin(a) * 36).toFixed(1);
+        const x2 = (60 + Math.cos(a) * (i % 2 ? 50 : 58)).toFixed(1);
+        const y2 = (56 + Math.sin(a) * (i % 2 ? 50 : 58)).toFixed(1);
+        return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#fcc419" stroke-width="2.5" stroke-linecap="round"/>`;
+      }).join('')}<circle cx="60" cy="56" r="38" fill="none" stroke="#ffe066" stroke-width="2.5"/>`;
+    default:
+      return '';
   }
 }
 
@@ -268,11 +349,22 @@ function hairFront(style, c) {
 
 const EYE_L = [48, 60];
 const EYE_R = [72, 60];
-function eyes(style) {
+function eyes(style, gender) {
   const ink = '#2d2b3d';
   const round = ([x, y], rx = 4.2, ry = 5.2, iris = ink) =>
     `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${iris}"/><circle cx="${x - 1.3}" cy="${y - 2}" r="1.7" fill="#fff"/><circle cx="${x + 1.4}" cy="${y + 1.6}" r=".8" fill="#fff"/>`;
   const arc = ([x, y], up = true) => `<path d="M${x - 4.5} ${y + (up ? 1 : -1)} Q${x} ${y + (up ? -5 : 4)} ${x + 4.5} ${y + (up ? 1 : -1)}" stroke="${ink}" stroke-width="2.4" fill="none" stroke-linecap="round"/>`;
+  // 여자: 속눈썹 + 가는 눈썹, 남자: 굵은 눈썹
+  const lash = ([x, y]) => (x < 60 ? `<path d="M${x - 4} ${y - 4} L${x - 7} ${y - 6.5} M${x - 2} ${y - 5.2} L${x - 3.6} ${y - 8.5}" stroke="${ink}" stroke-width="1.5" stroke-linecap="round"/>` : `<path d="M${x + 4} ${y - 4} L${x + 7} ${y - 6.5} M${x + 2} ${y - 5.2} L${x + 3.6} ${y - 8.5}" stroke="${ink}" stroke-width="1.5" stroke-linecap="round"/>`);
+  const female = gender === 'female';
+  const brows = female
+    ? `<path d="M43 49.5 Q48 47.5 52.5 49.5 M67.5 49.5 Q72 47.5 77 49.5" stroke="#7a4a2a" stroke-width="1.3" fill="none" stroke-linecap="round" opacity=".7"/>`
+    : `<path d="M42.5 50 Q48 46.5 53.5 49.5 M66.5 49.5 Q72 46.5 77.5 50" stroke="#4a3328" stroke-width="2.6" fill="none" stroke-linecap="round"/>`;
+  const lashes = female && ['round', 'sparkle', 'wink', 'sleepy'].includes(style) ? (style === 'wink' ? lash(EYE_L) : lash(EYE_L) + lash(EYE_R)) : '';
+  return brows + lashes + eyeShapes(style, round, arc, ink);
+}
+
+function eyeShapes(style, round, arc, ink) {
   switch (style) {
     case 'happy':
       return arc(EYE_L) + arc(EYE_R);
@@ -432,6 +524,7 @@ export function renderAvatar(look, { size = 96, rankColor = '#adb5bd', title = '
   const solidHair = hc === 'rainbow' ? '#9775fa' : hc;
   return `<svg class="avatar" width="${size}" height="${size}" viewBox="0 0 120 120" role="img" aria-label="${title || '캐릭터'}">${defs}
     ${bgLayer(L.bg, rankColor, p)}
+    ${auraLayer(L.aura, rankColor, p)}
     ${outfitBack(L.outfit)}
     ${hairBack(L.hair, hairC)}
     ${outfit(L.outfit)}
@@ -439,8 +532,8 @@ export function renderAvatar(look, { size = 96, rankColor = '#adb5bd', title = '
     <circle cx="40" cy="108" r="5.5" fill="${skin}"/><circle cx="86" cy="104" r="5.5" fill="${skin}"/>
     <circle cx="60" cy="56" r="30" fill="${skin}"/>
     <ellipse cx="39" cy="68" rx="5.5" ry="3.4" fill="#ff8fab" opacity=".55"/><ellipse cx="81" cy="68" rx="5.5" ry="3.4" fill="#ff8fab" opacity=".55"/>
-    ${eyes(L.eyes)}
-    <path d="M55.5 69 Q57.8 72 60 69.4 Q62.2 72 64.5 69" stroke="#8a4b3a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    ${eyes(L.eyes, L.gender)}
+    <path d="M55.5 69 Q57.8 72 60 69.4 Q62.2 72 64.5 69" stroke="${L.gender === 'female' ? '#d6336c' : '#8a4b3a'}" stroke-width="1.6" fill="none" stroke-linecap="round"/>
     ${face(L.face)}
     ${hairFront(L.hair, hairC)}
     ${hat(L.hat, solidHair === '#e3e8f2' ? '#ced4da' : solidHair)}

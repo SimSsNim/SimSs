@@ -9,9 +9,9 @@ const $modal = document.getElementById('modal-root');
 let today = C.toDateStr(new Date());
 let state = load();
 const ui = {
-  onboard: { step: 0, name: '', areas: [], mode: 'normal', picks: null, customMeta: {}, cStat: 'dis', cDiff: 'normal' },
+  onboard: { step: 0, name: '', gender: 'male', areas: [], mode: 'normal', picks: null, customMeta: {}, cStat: 'dis', cDiff: 'normal' },
   tplArea: 'all',
-  closetSlot: 'hair',
+  closetSlot: 'gender',
   showQuickAdd: false,
 };
 
@@ -156,7 +156,13 @@ function renderOnboarding() {
   } else if (o.step === 1) {
     body = `<div class="sys-window"><div class="sys-title">[ 플레이어 등록 ]</div>
       <label class="field"><span>이름(닉네임)</span>
-      <input id="ob-name" maxlength="16" placeholder="예: 심쓰" value="${esc(o.name)}" autocomplete="off"/></label></div>
+      <input id="ob-name" maxlength="16" placeholder="예: 심쓰" value="${esc(o.name)}" autocomplete="off"/></label>
+      <div class="field"><span>성별</span><div class="gender-pick">${[
+        ['male', '남자'],
+        ['female', '여자'],
+      ]
+        .map(([g, l]) => `<button class="pick ${o.gender === g ? 'on' : ''}" data-action="ob-gender" data-id="${g}">${avatar(1, 76, A.defaultLook(g))}${l}</button>`)
+        .join('')}</div><span class="small">꾸미기 탭에서 언제든 바꿀 수 있어요.</span></div></div>
       <button class="btn primary wide" data-action="ob-next">다음</button>`;
   } else if (o.step === 2) {
     body = `<div class="sys-window"><div class="sys-title">[ 리셋할 영역 ]</div>
@@ -194,7 +200,7 @@ function renderOnboarding() {
       <button class="btn primary wide" data-action="ob-finish" ${o.picks.length ? '' : 'disabled'}>여정 시작하기 ▶</button>`;
   }
   $app.innerHTML = `<main class="onboard">${o.step > 0 ? `<button class="back" data-action="ob-back">← 이전</button>` : ''}
-    <div class="brand">${avatar(1, 72)}<div><div class="brand-name">LEVEL UP DAYS</div><div class="muted small">66일 습관 RPG</div></div></div>
+    <div class="brand">${avatar(1, 72, A.defaultLook(o.gender))}<div><div class="brand-name">LEVEL UP DAYS</div><div class="muted small">66일 습관 RPG</div></div></div>
     ${body}${dots}</main>`;
 }
 
@@ -353,7 +359,7 @@ function renderCloset() {
         const bg = it.color === 'rainbow' ? 'conic-gradient(#ff6b6b,#fcc419,#51cf66,#4dabf7,#9775fa,#ff6b6b)' : it.color;
         preview = `<span class="swatch" style="background:${bg}"></span>`;
       } else {
-        preview = avatar(li.level, 72, { ...state.look, [slot.id]: it.id });
+        preview = avatar(li.level, 72, slot.id === 'gender' ? A.withGender(state.look, it.id) : { ...state.look, [slot.id]: it.id });
       }
       return `<button class="closet-item ${on ? 'on' : ''} ${locked ? 'locked' : ''}" data-action="wear" data-slot="${slot.id}" data-id="${it.id}" aria-pressed="${on}">
         ${preview}<span class="ci-name">${esc(it.name)}</span>${locked ? `<span class="ci-lock">🔒 Lv.${it.lv}</span>` : on ? '<span class="ci-on">착용 중</span>' : ''}</button>`;
@@ -603,6 +609,10 @@ document.addEventListener('click', (e) => {
       if (o.step === 1) o.name = document.getElementById('ob-name').value.trim();
       o.step--;
       return render();
+    case 'ob-gender':
+      o.name = document.getElementById('ob-name').value.trim();
+      o.gender = t.dataset.id;
+      return render();
     case 'ob-area':
       o.areas = o.areas.includes(t.dataset.id) ? o.areas.filter((x) => x !== t.dataset.id) : [...o.areas, t.dataset.id];
       return render();
@@ -630,7 +640,7 @@ document.addEventListener('click', (e) => {
         return tp ? { title, stat: tp.stat, difficulty: tp.difficulty } : { title, ...(o.customMeta[title] || { stat: 'dis', difficulty: 'normal' }) };
       });
       state = C.createState({ name: o.name, mode: o.mode, areas: o.areas, quests, today });
-      state.look = A.normalizeLook(null);
+      state.look = A.defaultLook(o.gender);
       state.messages.unshift({ id: C.newId(), type: 'good', text: `66일 여정이 시작되었습니다. 오늘의 일일 퀘스트 ${quests.length}개를 완료하세요.` });
       save();
       location.hash = '#/today';
@@ -699,7 +709,8 @@ document.addEventListener('click', (e) => {
         toast(`<span class="t-icon">🔒</span><div><small>아직 잠겨 있어요</small><b>Lv.${it.lv}에 「${esc(it.name)}」 해금</b></div>`);
         return;
       }
-      state.look[t.dataset.slot] = t.dataset.id;
+      if (t.dataset.slot === 'gender') state.look = A.withGender(state.look, t.dataset.id);
+      else state.look[t.dataset.slot] = t.dataset.id;
       save();
       beep('done');
       const y = window.scrollY;
@@ -710,6 +721,7 @@ document.addEventListener('click', (e) => {
     case 'look-random': {
       const lv = C.levelInfo(state.xp).level;
       for (const sl of A.SLOTS) {
+        if (sl.id === 'gender') continue; // 성별은 그대로
         const pool = A.ITEMS[sl.id].filter((it) => it.lv <= lv);
         state.look[sl.id] = pool[Math.floor(Math.random() * pool.length)].id;
       }
@@ -718,7 +730,7 @@ document.addEventListener('click', (e) => {
       return render();
     }
     case 'look-reset':
-      state.look = A.normalizeLook(null);
+      state.look = A.defaultLook(state.look.gender);
       save();
       return render();
     case 'tpl-area':
@@ -765,7 +777,7 @@ document.addEventListener('click', (e) => {
       if (!confirm('정말 모든 기록을 지울까요? 되돌릴 수 없어요.')) return;
       localStorage.removeItem(KEY);
       state = null;
-      ui.onboard = { step: 0, name: '', areas: [], mode: 'normal', picks: null, customMeta: {}, cStat: 'dis', cDiff: 'normal' };
+      ui.onboard = { step: 0, name: '', gender: 'male', areas: [], mode: 'normal', picks: null, customMeta: {}, cStat: 'dis', cDiff: 'normal' };
       location.hash = '';
       return render();
   }

@@ -32,11 +32,21 @@ describe('levelup 꾸미기', () => {
   it('모르는 값·빠진 값은 기본값으로', () => {
     expect(A.normalizeLook(undefined)).toEqual(A.DEFAULT_LOOK);
     expect(A.normalizeLook({ hair: 'nope', hat: 'crown' })).toEqual({ ...A.DEFAULT_LOOK, hat: 'crown' });
+    // 예전 기본 배경(빛나는 원 'aura')은 없음으로
+    expect(A.normalizeLook({ bg: 'aura' }).bg).toBe('none');
+  });
+
+  it('성별: 기본 모습과 바꿀 때 머리', () => {
+    expect(A.defaultLook('female')).toMatchObject({ gender: 'female', hair: 'long', aura: 'none', bg: 'none' });
+    expect(A.withGender(A.defaultLook('male'), 'female').hair).toBe('long');
+    expect(A.withGender({ ...A.defaultLook('male'), hair: 'spiky' }, 'female').hair).toBe('spiky');
+    expect(A.renderAvatar(A.defaultLook('female'))).toContain('#d6336c');
   });
 
   it('레벨업 구간에서 새로 열린 아이템과 다음 해금', () => {
     const got = A.unlockedBetween(8, 9).map((x: { item: { id: string } }) => x.item.id);
     expect(got).toEqual(expect.arrayContaining(['ponytail', 'dumbbell']));
+    expect(A.unlockedBetween(49, 50).map((x: { item: { id: string } }) => x.item.id)).toEqual(expect.arrayContaining(['golden', 'crown']));
     expect(A.unlockedBetween(9, 9)).toEqual([]);
     expect(A.nextUnlock(9).item.lv).toBe(10);
     expect(A.nextUnlock(50)).toBeNull();
