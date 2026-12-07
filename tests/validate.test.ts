@@ -46,7 +46,7 @@ describe('깨진 레슨: TS 와 파이썬이 같이 실패', () => {
   it.skipIf(!hasPy)('정상 샘플은 파이썬도 통과', () => {
     const r = runPy('public/lessons/');
     expect(r.status, r.stdout).toBe(0);
-  });
+  }, 60_000); // 레슨 폴더 전체를 검사하므로 레슨이 늘수록 오래 걸린다(기본 5초로는 부족)
 });
 
 describe('이야기 여러 개·뉴스 id (TS·파이썬 같은 결과)', () => {
