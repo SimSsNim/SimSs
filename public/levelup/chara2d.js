@@ -1,6 +1,6 @@
 // 레벨업 데이즈 — 2D 만화 캐릭터(SVG). 꾸미기 규칙·아이템 목록은 avatar.js.
 // 그림체: 가는 갈색 선 + 채도를 낮춘 수채화 톤, 동그란 얼굴, 크고 동그란 눈, 볼 터치.
-import { itemOf, normalizeLook } from './avatar.js';
+import { effectiveLook, itemOf, normalizeLook } from './avatar.js';
 
 const INK = '#4d3c35';
 const LW = 2.1;
@@ -863,7 +863,7 @@ let uidSeq = 0;
  * opts.bg: 배경 포함 여부, opts.box: viewBox [x,y,w,h], opts.uid: 그림 안 id 앞머리(같은 화면에 여러 장일 때 겹치지 않게)
  */
 export function renderSVG(look, { rankColor = '#adb5bd', bg = true, box = [-50, -4, 300, 300], uid, cls = '' } = {}) {
-  const L = normalizeLook(look);
+  const L = effectiveLook(look); // '없음'은 캐릭터의 기본 꾸미기로
   const special = SPECIAL_HUMAN[L.species];
   if (CREATURES[L.species]) return renderCreature(L, { rankColor, bg, box, uid, cls });
   const id = uid || `c${++uidSeq}`;

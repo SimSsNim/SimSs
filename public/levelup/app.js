@@ -4,7 +4,7 @@ import * as V from './chara2d.js';
 import * as W from './workout.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-17'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-18'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -537,6 +537,7 @@ function renderCloset() {
   const open = A.SLOTS.reduce((n, x) => n + A.ITEMS[x.id].filter((it) => it.lv <= li.level).length, 0);
   const next = A.nextUnlock(li.level);
   const colorSlot = slot.id === 'skin' || slot.id === 'hairColor';
+  const preset = A.presetFor(state.look)[slot.id]; // 이 캐릭터의 기본 꾸미기('없음'을 고르면 이게 나온다)
   const cards = A.ITEMS[slot.id]
     .map((it) => {
       const locked = it.lv > li.level;
@@ -549,7 +550,7 @@ function renderCloset() {
         preview = avatar(li.level, 72, slot.id === 'gender' ? A.withGender(state.look, it.id) : { ...state.look, [slot.id]: it.id });
       }
       return `<button class="closet-item ${on ? 'on' : ''} ${locked ? 'locked' : ''}" data-action="wear" data-slot="${slot.id}" data-id="${it.id}" aria-pressed="${on}">
-        ${preview}<span class="ci-name">${esc(it.name)}</span>${locked ? `<span class="ci-lock">🔒 Lv.${it.lv}</span>` : on ? '<span class="ci-on">착용 중</span>' : ''}</button>`;
+        ${preview}<span class="ci-name">${it.id === 'none' && preset && preset !== 'none' ? `기본 · ${esc(A.itemOf(slot.id, preset).name)}` : esc(it.name)}</span>${locked ? `<span class="ci-lock">🔒 Lv.${it.lv}</span>` : on ? '<span class="ci-on">착용 중</span>' : ''}</button>`;
     })
     .join('');
   // 캐릭터는 화면 위에 붙어 있어서, 아래로 내려 아이템을 고를 때도 바로 보인다

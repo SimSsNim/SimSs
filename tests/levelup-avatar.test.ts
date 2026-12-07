@@ -111,7 +111,14 @@ describe('캐릭터 선택', () => {
     expect(ids({ species: 'cat' })).not.toContain('skin');
     expect(ids({ species: 'pirate' })).toContain('skin');
     expect(A.characterLook(A.CHARACTERS.find((c: { id: string }) => c.id === 'cat')).outfit).toBe('none'); // 처음엔 털 그대로
-    expect(A.characterLook(A.CHARACTERS.find((c: { id: string }) => c.id === 'pirate')).hat).toBe('tricorn');
+    // 캐릭터에서 '없음'을 고르면 그 캐릭터의 기본 꾸미기가 나온다(요리사 → 요리사 모자)
+    const chef = A.characterLook(A.CHARACTERS.find((c: { id: string }) => c.id === 'chef'));
+    expect(chef.hat).toBe('none');
+    expect(A.effectiveLook(chef).hat).toBe('toque');
+    expect(A.effectiveLook(chef).outfit).toBe('chef');
+    expect(A.effectiveLook({ ...chef, hat: 'crown' }).hat).toBe('crown');
+    expect(Chara.renderSVG(chef)).toBe(Chara.renderSVG({ ...chef, hat: 'toque', outfit: 'chef', hair: 'short' }));
+    expect(A.effectiveLook({ species: 'cat', outfit: 'none' }).outfit).toBe('none'); // 동물은 털 그대로
     expect(A.normalizeLook({ species: 'nope' }).species).toBe('human');
     expect(Chara.lookKey({ species: 'cat' })).not.toBe(Chara.lookKey({ species: 'puppy' }));
   });

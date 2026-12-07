@@ -225,7 +225,23 @@ export const CHARACTERS = [
 
 /** 캐릭터를 처음 골랐을 때의 모습 */
 export function characterLook(c, gender = 'male') {
-  return normalizeLook({ ...defaultLook(gender), ...c.preset(gender), species: c.id });
+  // 헤어·옷·모자처럼 '없음'이 있는 칸은 '없음'(= 그 캐릭터의 기본)으로 두고, 머리색처럼 없는 칸은 기본값을 넣는다
+  const look = { ...defaultLook(gender), species: c.id };
+  for (const [k, v] of Object.entries(c.preset(gender))) look[k] = ITEMS[k].some((x) => x.id === 'none') ? 'none' : v;
+  return normalizeLook(look);
+}
+
+/** 지금 캐릭터의 기본 꾸미기(요리사라면 요리사 모자·요리사 옷…) */
+export function presetFor(look) {
+  const L = normalizeLook(look);
+  return matchCharacter(L).preset(L.gender);
+}
+
+/** 실제로 그릴 모습: '없음'을 고른 칸은 그 캐릭터의 기본 꾸미기로 채운다 */
+export function effectiveLook(look) {
+  const L = normalizeLook(look);
+  for (const [k, v] of Object.entries(presetFor(L))) if (L[k] === 'none') L[k] = v;
+  return L;
 }
 /** 캐릭터를 고를 수 있는 레벨 */
 export function characterLevel(c) {
