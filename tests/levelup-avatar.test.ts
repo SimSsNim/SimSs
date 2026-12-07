@@ -99,17 +99,40 @@ describe('캐릭터 선택', () => {
     expect(A.nextCharacter(99)).toBe(null);
   });
 
-  it('사람이 아닌 캐릭터는 머리·옷 칸이 없고, 천사·악마는 성별을 고를 수 있다', () => {
+  it('모든 캐릭터가 머리·옷을 바꿀 수 있고(동물은 피부 칸 없음), 옷 입은 동물도 그려진다', () => {
     const ids = (look: object) => A.slotsFor(look).map((s: { id: string }) => s.id);
-    expect(ids({ species: 'human' })).toContain('outfit');
-    expect(ids({ species: 'cat' })).not.toContain('hair');
-    expect(ids({ species: 'cat' })).not.toContain('outfit');
-    expect(ids({ species: 'cat' })).toContain('hat');
-    expect(ids({ species: 'angel' })).toContain('gender');
+    for (const c of A.CHARACTERS) {
+      expect(ids({ species: c.id })).toContain('hair');
+      expect(ids({ species: c.id })).toContain('outfit');
+      expect(ids({ species: c.id })).toContain('hat');
+      const svg = Chara.renderSVG({ ...A.characterLook(c, 'female'), outfit: 'pirate', hair: 'twin', hairColor: 'rainbow', hat: 'tricorn' });
+      expect(svg).not.toMatch(/undefined|NaN/);
+    }
+    expect(ids({ species: 'cat' })).not.toContain('skin');
     expect(ids({ species: 'pirate' })).toContain('skin');
-    expect(ids({ species: 'pirate' })).not.toContain('hat'); // 해적 모자가 정해져 있다
+    expect(A.characterLook(A.CHARACTERS.find((c: { id: string }) => c.id === 'cat')).outfit).toBe('none'); // 처음엔 털 그대로
+    expect(A.characterLook(A.CHARACTERS.find((c: { id: string }) => c.id === 'pirate')).hat).toBe('tricorn');
     expect(A.normalizeLook({ species: 'nope' }).species).toBe('human');
-    expect(Chara.lookKey({ species: 'cat' })).not.toBe(V.lookKey({ species: 'puppy' }));
+    expect(Chara.lookKey({ species: 'cat' })).not.toBe(Chara.lookKey({ species: 'puppy' }));
+  });
+
+  it('캐릭터마다 꾸민 모습을 따로 기억하고, 예전 기록은 사람 모습을 따로 옮긴다', () => {
+    const find = (id: string) => A.CHARACTERS.find((c: { id: string }) => c.id === id);
+    let st = { look: A.normalizeLook({ species: 'human', hair: 'curly', outfit: 'hoodie' }), looks: undefined as any };
+    st = A.switchCharacter(st.look, st.looks, find('cat'));
+    expect(st.look.species).toBe('cat');
+    expect(st.look.outfit).toBe('none');
+    st.look = { ...st.look, outfit: 'sailor' };
+    st = A.switchCharacter(st.look, st.looks, find('human'));
+    expect(st.look.hair).toBe('curly');
+    expect(st.look.outfit).toBe('hoodie');
+    st = A.switchCharacter(st.look, st.looks, find('cat'));
+    expect(st.look.outfit).toBe('sailor');
+
+    const m = A.migrateLooks({ species: 'cat', hair: 'long', outfit: 'adventurer', hat: 'ribbon' }, undefined);
+    expect(m.looks.human.hair).toBe('long');
+    expect(m.look.outfit).toBe('none');
+    expect(m.look.hat).toBe('ribbon');
   });
 
   it('참고 그림 스타일 아이템: 모험가 조끼, 성기사 갑옷, 기사 투구, 검과 방패', () => {

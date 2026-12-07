@@ -4,7 +4,7 @@ import * as V from './chara2d.js';
 import * as W from './workout.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-16'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-17'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -32,6 +32,7 @@ function load() {
     const s = JSON.parse(raw);
     if (!C.validateState(s)) return null;
     s.look = A.normalizeLook(s.look); // 꾸미기가 생기기 전 기록도 그대로 쓴다
+    Object.assign(s, A.migrateLooks(s.look, s.looks)); // 캐릭터마다 꾸민 모습을 따로 기억
     const m = C.migrateState(s);
     if (m.achXp) s.messages.unshift({ id: C.newId(), type: 'good', text: `업적 보상이 생겼어요! 지금까지 달성한 업적 보상 +${m.achXp} XP` });
     return s;
@@ -566,9 +567,9 @@ function renderCloset() {
       const locked = need > li.level;
       const on = A.matchCharacter(state.look)?.id === c.id;
       return `<button class="chara-card ${on ? 'on' : ''} ${locked ? 'locked' : ''}" data-action="pick-chara" data-id="${c.id}" aria-pressed="${on}">
-        ${avatar(li.level, 84, c.id === 'human' ? { ...state.look, species: 'human' } : { ...A.characterLook(c), gender: state.look.gender })}<b>${esc(c.name)}</b><small>${esc(c.role)}</small>${locked ? `<span class="ci-lock">🔒 Lv.${need}</span>` : on ? '<span class="ci-on">선택됨</span>' : ''}</button>`;
+        ${avatar(li.level, 84, on ? state.look : state.looks?.[c.id] || A.characterLook(c, state.look.gender))}<b>${esc(c.name)}</b><small>${esc(c.role)}</small>${locked ? `<span class="ci-lock">🔒 Lv.${need}</span>` : on ? '<span class="ci-on">선택됨</span>' : ''}</button>`;
     }).join('')}</div>
-    <p class="muted small">사람은 머리·옷까지 직접 꾸미고, 다른 캐릭터는 눈·모자·얼굴 장식·손 아이템·오라·배경을 바꿀 수 있어요.</p></section>
+    <p class="muted small">어떤 캐릭터든 머리·옷·장식을 다 바꿀 수 있고, 캐릭터마다 꾸민 모습을 따로 기억해요.</p></section>
   <section class="card">
     <div class="tabs-scroll">${slots.map((x) => {
       const n = A.ITEMS[x.id].filter((it) => it.lv <= li.level).length;
@@ -817,7 +818,7 @@ function levelUpModal(level, from = level - 1) {
   if (rank !== prevRank) news.push(`<div class="lu-rank">🏅 랭크 승급 ${rankBadge(level)} 「${esc(rank.title)}」<small>캐릭터 둘레의 빛 색이 바뀌어요</small></div>`);
   if (charas.length)
     news.push(`<div class="lu-sec"><div class="lu-h">🐾 새 캐릭터</div><div class="lu-charas">${charas
-      .map((c) => `<div class="lu-chara">${avatar(level, 64, { ...A.characterLook(c), gender: state.look.gender })}<b>${esc(c.name)}</b><small>${esc(c.role)}</small></div>`)
+      .map((c) => `<div class="lu-chara">${avatar(level, 64, A.characterLook(c, state.look.gender))}<b>${esc(c.name)}</b><small>${esc(c.role)}</small></div>`)
       .join('')}</div></div>`);
   if (bySlot.length)
     news.push(`<div class="lu-sec"><div class="lu-h">🎁 새 꾸미기 아이템 ${items.length}개</div>${bySlot
@@ -1059,7 +1060,7 @@ document.addEventListener('click', (e) => {
         toast(`<span class="t-icon">🔒</span><div><small>아직 잠겨 있어요</small><b>Lv.${need}에 「${esc(c.name)}」 해금</b></div>`);
         return;
       }
-      state.look = { ...state.look, species: c.id }; // 사람 꾸미기와 장식은 그대로 둔다
+      Object.assign(state, A.switchCharacter(state.look, state.looks, c)); // 지금 모습은 기억해 두고 고른 캐릭터의 모습을 꺼낸다
       announce(C.lookChanged(state, today, state.look, need));
       checkLevelUp();
       save();
@@ -1086,7 +1087,7 @@ document.addEventListener('click', (e) => {
       return render();
     }
     case 'look-reset':
-      state.look = { ...A.defaultLook(state.look.gender), species: state.look.species };
+      state.look = A.characterLook(A.matchCharacter(state.look), state.look.gender);
       save();
       return render();
     case 'tpl-area':

@@ -106,6 +106,8 @@ const HAND = [56, 203];
 // top: 윗옷, sleeve: long|short|none, bottom: shorts|pants|skirt|long|none, legs: 다리(살색 null, 색, 또는 [줄무늬색1, 색2]),
 // socks: 발목 양말/레그워머 색, shoes: 신발 색, boots: 긴 부츠, deco(c): 앞쪽 장식, back(c): 몸 뒤(망토 등)
 const OUTFITS = {
+  // 안 입음: 사람은 흰 민소매 느낌의 속옷 차림(동물은 털 그대로)
+  none: { top: '#f6f2ea', bottom: 'shorts', bottomColor: '#d8e2ee', shoes: '#f3f0ea', sleeve: 'short' },
   adventurer: {
     top: '#f1e6cf', bottom: 'shorts', bottomColor: '#8e5a33', legs: '#3a3440', shoes: '#7a4a2a', boots: true, sleeve: 'long', gloves: '#6b4428',
     deco: (c) =>
@@ -372,6 +374,7 @@ function hairShapes(id, base) {
   const dome = (bang, side = 96) => `M53 ${side}C40 2 160 2 147 ${side}L141 72${bang}L59 72Z`;
   const std = (n, tip = 70, top = 56) => dome(zig(141, 59, top, tip, n, [0, -3, 2, -2, 3, -1]));
   const R = {
+    none: () => ({ front: '' }),
     short: () => ({ front: P(std(5)) + strand('M84 40Q90 50 88 58M112 40Q110 50 114 58') }),
     dandy: () => ({ front: P(dome('L130 70Q112 54 92 58Q74 62 59 74')) + strand('M120 36Q112 48 100 56') }),
     twoblock: () => ({
@@ -626,7 +629,9 @@ const CREATURES = {
     return {
       back: P('M134 226Q174 222 170 182Q168 164 178 158Q186 170 182 188Q178 232 136 240Z', fur) + S('M164 172L176 170M168 186L180 188M160 204L172 210', tone(fur, -0.2), 2.4),
       body: animalBody(fur, belly),
-      head: both(P('M60 58L56 16L90 38Z', fur) + Pn('M63 48L61 28L80 40Z', soft(PINK_IN))) + P(FACE, fur, SKIN_LINE) + S('M92 36L94 46M100 33L100 46M108 36L106 46', tone(fur, -0.2), 2.6) +
+      fur,
+      ears: both(P('M60 58L56 16L90 38Z', fur) + Pn('M63 48L61 28L80 40Z', soft(PINK_IN))),
+      head: P(FACE, fur, SKIN_LINE) + S('M92 36L94 46M100 33L100 46M108 36L106 46', tone(fur, -0.2), 2.6) +
         blush() + creatureEyes(L, '#5a3a28') + noseTri() + mouthW() + both(S('M60 98L74 101M60 106L74 105', INK, 1.3)),
     };
   },
@@ -636,7 +641,10 @@ const CREATURES = {
     return {
       back: P('M134 214Q156 202 158 182Q168 186 162 204Q152 224 136 228Z', fur),
       body: animalBody(fur, soft('#fbf3e6')),
-      head: P(FACE, fur, SKIN_LINE) + En(122, 84, 14, 15, soft('#d9b48a')) + both(P('M62 44Q38 48 40 98Q48 108 62 96Q58 70 68 52Z', ear)) +
+      fur,
+      ears: both(P('M62 44Q38 48 40 98Q48 108 62 96Q58 70 68 52Z', ear)),
+      earsOver: true, // 늘어진 귀는 얼굴 위에
+      head: P(FACE, fur, SKIN_LINE) + En(122, 84, 14, 15, soft('#d9b48a')) +
         E(100, 104, 15, 10.5, soft('#fbf3e6'), 1.4) + blush() + creatureEyes(L, '#4a3228') + E(100, 100, 5, 3.6, '#4d3c35', 1) + mouthW() + Pn('M97 110Q100 118 103 110Z', soft('#f28b8b')),
     };
   },
@@ -645,7 +653,9 @@ const CREATURES = {
     return {
       back: E(140, 232, 12, 11, '#ffffff', 1.6),
       body: animalBody(fur, '#ffffff'),
-      head: both(P('M73 42C64 12 68 -2 80 -2C92 -2 93 18 88 42Z', fur) + Pn('M76 36C70 14 74 5 80 5C86 5 87 18 84 36Z', soft(PINK_IN))) + P(FACE, fur, SKIN_LINE) +
+      fur,
+      ears: both(P('M73 42C64 12 68 -2 80 -2C92 -2 93 18 88 42Z', fur) + Pn('M76 36C70 14 74 5 80 5C86 5 87 18 84 36Z', soft(PINK_IN))),
+      head: P(FACE, fur, SKIN_LINE) +
         blush() + creatureEyes(L, '#b0485a') + noseTri('#e48aa0') + mouthW(),
     };
   },
@@ -655,7 +665,9 @@ const CREATURES = {
     return {
       back: '',
       body: animalBody(fur, lt),
-      head: both(E(62, 42, 15, 15, fur) + En(62, 42, 8, 8, lt)) + P(FACE, fur, SKIN_LINE) + E(100, 104, 17, 12, lt, 1.4) + blush(98) + creatureEyes(L, '#3b2c28') + E(100, 99, 5.5, 3.8, '#4d3c35', 1) + mouthW(),
+      fur,
+      ears: both(E(62, 42, 15, 15, fur) + En(62, 42, 8, 8, lt)),
+      head: P(FACE, fur, SKIN_LINE) + E(100, 104, 17, 12, lt, 1.4) + blush(98) + creatureEyes(L, '#3b2c28') + E(100, 99, 5.5, 3.8, '#4d3c35', 1) + mouthW(),
     };
   },
   fox: (L) => {
@@ -664,7 +676,9 @@ const CREATURES = {
     return {
       back: P('M130 238Q186 238 184 184Q180 156 158 146Q172 192 136 216Z', fur) + P('M184 184Q180 156 158 146Q166 170 176 178Z', wh, 1.6),
       body: animalBody(fur, wh),
-      head: both(P('M60 60L54 12L90 38Z', fur) + Pn('M55 24L54 12L65 19Z', INK) + Pn('M63 50L60 28L80 40Z', soft(PINK_IN))) + P(FACE, fur, SKIN_LINE) +
+      fur,
+      ears: both(P('M60 60L54 12L90 38Z', fur) + Pn('M55 24L54 12L65 19Z', INK) + Pn('M63 50L60 28L80 40Z', soft(PINK_IN))),
+      head: P(FACE, fur, SKIN_LINE) +
         Pn('M58 90Q80 112 100 104Q120 112 142 90Q138 120 100 125Q62 120 58 90Z', wh) + blush() + creatureEyes(L, '#6a3a1e') + noseTri('#4d3c35') + mouthW(),
     };
   },
@@ -675,6 +689,7 @@ const CREATURES = {
     return {
       back: '',
       body: both(P('M76 268L98 268L100 282L72 282Z', beak, 1.6)) + P('M63 134Q100 104 137 134Q156 200 142 262Q100 280 58 262Q44 200 63 134Z', fur) + En(100, 206, 29, 50, wh) + both(P('M68 148Q46 166 48 206Q56 210 62 202Q62 178 76 160Z', fur)),
+      fur,
       head: P(FACE, fur, SKIN_LINE) + Pn('M100 56Q84 40 68 58Q58 82 66 104Q80 124 100 124Q120 124 134 104Q142 82 132 58Q116 40 100 56Z', wh) + blush() + creatureEyes(L, '#2d2b3d') + P('M91 100L109 100L100 110Z', beak, 1.4),
     };
   },
@@ -684,8 +699,11 @@ const CREATURES = {
     return {
       back: '',
       body: animalBody(fur, belly),
-      head: both(E(77, 52, 17, 16, fur)) + P('M57 86C57 56 77 46 100 46C123 46 143 56 143 86C143 108 125 124 100 124C75 124 57 108 57 86Z', fur, SKIN_LINE) +
-        creatureEyes(L, '#3b3a28', [[77, 50], [123, 50]]).replace('c2-eyes', 'c2-eyes c2-frog') + blush(100) + S('M72 100Q100 120 128 100', INK, 2) + both(En(92, 92, 1.4, 1, INK)),
+      fur,
+      // 머리 위로 툭 튀어나온 눈
+      ears: both(E(77, 52, 17, 16, fur)) + creatureEyes(L, '#3b3a28', [[77, 50], [123, 50]]),
+      earsOver: true,
+      head: P('M57 86C57 56 77 46 100 46C123 46 143 56 143 86C143 108 125 124 100 124C75 124 57 108 57 86Z', fur, SKIN_LINE) + blush(100) + S('M72 100Q100 120 128 100', INK, 2) + both(En(92, 92, 1.4, 1, INK)),
     };
   },
   slime: (L) => {
@@ -695,6 +713,8 @@ const CREATURES = {
       body:
         P('M100 22C122 58 170 116 168 200C166 262 138 284 100 284C62 284 34 262 32 200C30 116 78 58 100 22Z', col, 2.2) +
         Pn('M70 70Q60 110 58 150', 'none', `stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.6"`) + En(66, 172, 5, 8, '#ffffff', 'opacity="0.55"') + both(E(48, 206, 8, 8, col, 1.8)),
+      fur: col,
+      dressedHead: P('M100 18C118 42 147 56 147 86C147 110 126 126 100 126C74 126 53 110 53 86C53 56 82 42 100 18Z', col, 2.2) + Pn('M72 58Q64 72 64 88', 'none', `stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.6"`),
       head: blush(104) + creatureEyes(L, '#2f5a78') + mouthW(),
     };
   },
@@ -705,6 +725,8 @@ const CREATURES = {
       body:
         P('M52 90C52 40 76 26 100 26C124 26 148 40 148 90L152 250Q140 266 128 254Q116 270 104 256Q92 270 80 256Q68 268 56 254Z', col, 2.2) +
         both(P('M56 160Q40 172 46 196Q54 200 60 192Q58 178 64 168Z', col, 2)) + S('M70 140Q66 190 72 230', tone('#e9e2d4', -0.05), 1.4),
+      fur: col,
+      dressedHead: P(FACE, col, 2.2),
       head: blush() + creatureEyes(L, '#4b4a6a') + E(100, 108, 4, 5, soft('#8a5a6a'), 1.6),
     };
   },
@@ -721,8 +743,9 @@ const CREATURES = {
         P('M88 116L112 116L112 140L88 140Z', soft('#9aa3b2')) + S('M88 124L112 124M88 131L112 131', INK, 1.2) +
         P('M64 136L136 136L140 230L60 230Z', metal) + P('M82 154L118 154L118 190L82 190Z', soft('#e9eef5'), 1.6) + E(92, 170, 4, 4, soft('#e0524f'), 1.2) + E(108, 170, 4, 4, soft('#5fbf8a'), 1.2) +
         both(P('M64 142Q52 150 52 196L62 198Q62 168 70 152Z', soft('#9aa3b2')) + E(56, 202, 7, 7, soft('#6f7787'))),
+      fur: metal,
+      ears: S('M100 40L100 18', INK, 2.2) + E(100, 14, 5.5, 5.5, soft('#e0524f'), 1.6) + both(E(48, 82, 6, 12, soft('#9aa3b2'), 1.8)),
       head:
-        S('M100 40L100 18', INK, 2.2) + E(100, 14, 5.5, 5.5, soft('#e0524f'), 1.6) + both(E(48, 82, 6, 12, soft('#9aa3b2'), 1.8)) +
         P('M56 40L144 40Q152 40 152 48L152 116Q152 124 144 124L56 124Q48 124 48 116L48 48Q48 40 56 40Z', metal) +
         P('M62 56L138 56Q142 56 142 60L142 108Q142 112 138 112L62 112Q58 112 58 108L58 60Q58 56 62 56Z', dark, 1.6) +
         `<g class="c2-eyes">${e(80) + e(120)}</g>` + S('M92 102Q100 108 108 102', glow, 2.4) + both(En(66, 102, 6, 3, '#f2a19a', 'opacity="0.5"')),
@@ -736,7 +759,9 @@ const CREATURES = {
         both(P('M68 156Q30 126 22 160Q38 160 34 176Q48 170 52 184Q62 172 72 170Z', soft('#5fae88'))) +
         P('M132 234Q180 240 190 206Q176 214 140 216Z', fur) + P('M150 236L156 248L162 236Z', belly, 1.2) + P('M172 232L180 242L184 228Z', belly, 1.2),
       body: animalBody(fur, belly, { belt: S('M80 186Q100 192 120 186M78 202Q100 208 122 202M80 218Q100 224 120 218', tone(belly, -0.15), 1.4) }),
-      head: both(P('M72 40Q64 18 70 6Q78 22 84 34Z', belly, 1.6)) + P(FACE, fur, SKIN_LINE) + E(100, 106, 18, 12, soft('#a5dcbe'), 1.4) +
+      fur,
+      ears: both(P('M72 40Q64 18 70 6Q78 22 84 34Z', belly, 1.6)),
+      head: P(FACE, fur, SKIN_LINE) + E(100, 106, 18, 12, soft('#a5dcbe'), 1.4) +
         blush(98) + creatureEyes(L, '#6a4a12') + both(En(94, 104, 1.6, 1.2, INK)) + S('M92 112Q100 116 108 112', INK, 1.8),
     };
   },
@@ -745,7 +770,6 @@ const CREATURES = {
 /** 천사·악마: 사람 몸에 정해진 머리·옷과 날개·뿔 같은 특징을 더한다 */
 const SPECIAL_HUMAN = {
   pirate: {
-    look: (L) => ({ hair: L.gender === 'female' ? 'long' : 'short', hairColor: 'black', outfit: 'pirate', hat: 'tricorn' }),
     back: () => '',
     front: (L) =>
       S('M58 70L68 80M90 80L144 66', INK, 2) + P('M68 79Q79 73 90 79Q91 95 79 98Q67 95 68 79Z', INK, 1.4) +
@@ -755,56 +779,49 @@ const SPECIAL_HUMAN = {
       P('M154 110L162 114L154 117Z', soft('#f2c14e'), 1.2) + En(150, 110, 1.4, 1.6, INK) + P('M140 124Q146 140 156 132Q150 124 140 124Z', soft('#4f8f5a'), 1.2),
   },
   ninja: {
-    look: (L) => ({ hair: L.gender === 'female' ? 'ponytail' : 'short', hairColor: 'black', outfit: 'ninja', hat: 'ninjahood' }),
     back: () => '',
     front: () => P('M56 94Q100 102 144 94C143 110 125 126 100 126C75 126 57 110 56 94Z', soft('#2f3340')) + S('M70 108Q100 114 130 108', tone(soft('#2f3340'), 0.15), 1.4),
   },
   chef: {
-    look: (L) => ({ hair: L.gender === 'female' ? 'bob' : 'short', outfit: 'chef', hat: 'toque' }),
     back: () => '',
     front: (L) =>
       (L.gender === 'female' ? '' : P('M100 103Q92 98 84 102Q78 106 72 101Q74 111 86 109Q95 107 100 105Q105 107 114 109Q126 111 128 101Q122 106 116 102Q108 98 100 103Z', soft(itemOf('hairColor', L.hairColor).color === 'rainbow' ? '#7a4a2a' : itemOf('hairColor', L.hairColor).color), 1.3)) +
       both(En(70, 100, 7, 4, '#f2a19a', 'opacity="0.35"')),
   },
   detective: {
-    look: (L) => ({ hair: L.gender === 'female' ? 'long' : 'dandy', outfit: 'detective', hat: 'deerstalker' }),
     back: () => '',
     // 왼손에 돋보기
     front: () => S('M50 210L40 236', soft('#6b4428'), 4.5) + `<circle cx="58" cy="198" r="11" fill="#dff1fb" fill-opacity="0.6" stroke="${INK}" stroke-width="2"/>` + `<circle cx="58" cy="198" r="11" fill="none" stroke="${soft('#c9a25a')}" stroke-width="3.2"/>` + S('M53 193Q56 190 60 191', '#ffffff', 1.6),
   },
   elder: {
-    look: (L) => ({ hair: L.gender === 'female' ? 'bun' : 'bald', hairColor: 'silver', outfit: 'cardigan' }),
     back: () => '',
     front: (L) => {
       const white = '#f4f1ea';
       let s = both(P('M69 72Q78 61 89 69Q80 68 69 72Z', white, 1.2)) + both(S('M63 82L58 80M63 88L58 89', '#c98f78', 1.2)) + both(S('M68 96Q71 98 74 96', '#d9a08a', 1.1));
       s += both(`<circle cx="79" cy="86" r="11" fill="#ffffff" fill-opacity="0.15" stroke="${soft('#8a6a4a')}" stroke-width="2"/>`) + S('M90 85Q100 81 110 85', soft('#8a6a4a'), 2);
+      if (L.hair === 'bald') s += both(P('M56 70Q46 86 55 102Q62 94 62 78Z', white, 1.4));
       if (L.gender !== 'female')
-        s += both(P('M56 70Q46 86 55 102Q62 94 62 78Z', white, 1.4)) + P('M68 104Q74 134 100 142Q126 134 132 104Q120 116 100 113Q80 116 68 104Z', white, 1.6) + P('M100 104Q90 99 82 104Q86 110 100 107Q114 110 118 104Q110 99 100 104Z', white, 1.3);
+        s += P('M68 104Q74 134 100 142Q126 134 132 104Q120 116 100 113Q80 116 68 104Z', white, 1.6) + P('M100 104Q90 99 82 104Q86 110 100 107Q114 110 118 104Q110 99 100 104Z', white, 1.3);
       // 오른손(보는 쪽 왼쪽)에 지팡이
       s += S('M56 196L50 284', soft('#8a5a3a'), 4.5) + S('M56 196Q58 184 66 186', soft('#8a5a3a'), 4.5);
       return s;
     },
   },
   astronaut: {
-    look: (L) => ({ hair: L.gender === 'female' ? 'bob' : 'short', outfit: 'astro', hat: 'spacehelmet' }),
     back: () => '',
     front: () => '',
   },
   vampire: {
-    look: (L) => ({ hair: L.gender === 'female' ? 'long' : 'slick', hairColor: 'black', outfit: 'vampire' }),
     back: () =>
       P('M64 128Q28 200 38 274L162 274Q172 200 136 128Z', soft('#2d2638')) + both(P('M70 136Q46 200 50 266L64 266Q60 200 80 140Z', soft('#a33a4a'), 1.2)) +
       both(P('M72 134L40 92L58 100L54 84L80 128Z', soft('#2d2638'), 1.8) + Pn('M71 128L48 98L60 104L58 92L77 124Z', soft('#a33a4a'))),
     front: () => both(P('M94 108L96.5 114.5L99 108Z', '#ffffff', 1.1)),
   },
   angel: {
-    look: (L) => ({ hair: L.gender === 'female' ? 'long' : 'short', hairColor: 'blonde', skin: 'peach', outfit: 'angelrobe' }),
     back: () => both(P('M72 148C40 112 6 104 0 126C12 132 2 148 14 154C6 166 18 178 30 174C28 188 46 194 58 184C66 178 72 166 74 158Z', '#fbf8f2', 1.8) + S('M14 134Q44 142 68 152M18 158Q46 160 68 160M36 178Q54 172 68 166', tone('#e9e2d4', -0.06), 1.2)),
     front: (L) => (L.hat === 'halo' ? '' : `<ellipse cx="100" cy="14" rx="30" ry="8" fill="none" stroke="${soft('#f5d36b')}" stroke-width="5"/><ellipse cx="100" cy="14" rx="30" ry="8" fill="none" stroke="${INK}" stroke-width="1"/>`),
   },
   devil: {
-    look: (L) => ({ hair: L.gender === 'female' ? 'twin' : 'spiky', hairColor: 'purple', skin: 'peach', outfit: 'devilsuit' }),
     back: () => both(P('M72 150L28 116L34 138L16 142L32 156L18 170L44 168L54 182Z', soft('#5a3a5e'), 1.8)) + S('M120 230Q160 250 166 212Q170 196 160 188', INK, 3.2) + S('M120 230Q160 250 166 212Q170 196 160 188', soft('#5a3a5e'), 1.6) + P('M152 186L166 178L168 194Z', soft('#b33b55'), 1.4),
     front: (L) => (L.hat === 'horns' ? '' : both(P('M68 46Q58 28 64 14Q72 30 80 38Z', soft('#b33b55'), 1.6))),
   },
@@ -846,9 +863,8 @@ let uidSeq = 0;
  * opts.bg: 배경 포함 여부, opts.box: viewBox [x,y,w,h], opts.uid: 그림 안 id 앞머리(같은 화면에 여러 장일 때 겹치지 않게)
  */
 export function renderSVG(look, { rankColor = '#adb5bd', bg = true, box = [-50, -4, 300, 300], uid, cls = '' } = {}) {
-  let L = normalizeLook(look);
+  const L = normalizeLook(look);
   const special = SPECIAL_HUMAN[L.species];
-  if (special) L = { ...L, ...special.look(L) };
   if (CREATURES[L.species]) return renderCreature(L, { rankColor, bg, box, uid, cls });
   const id = uid || `c${++uidSeq}`;
   const female = L.gender === 'female';
@@ -904,22 +920,48 @@ export function renderSVG(look, { rankColor = '#adb5bd', bg = true, box = [-50, 
 function renderCreature(L, { rankColor, bg, box, uid, cls }) {
   const id = uid || `c${++uidSeq}`;
   const c = (col) => soft(col);
+  const female = L.gender === 'female';
   const cr = CREATURES[L.species](L);
+  const fur = cr.fur;
   const floating = L.species === 'ghost';
+  const dressed = L.outfit !== 'none';
+  const o = OUTFITS[L.outfit] || OUTFITS.tee;
+  const hcRaw = itemOf('hairColor', L.hairColor).color;
+  const rainbow = hcRaw === 'rainbow';
+  const hairCol = rainbow ? `url(#${id}h)` : soft(hcRaw);
+  const hasHair = L.hair !== 'none';
+  const hair = hairShapes(L.hair, rainbow ? '#b49be0' : hairCol);
+  if (rainbow) {
+    hair.back = (hair.back || '').replace(/fill="#b49be0"/g, `fill="url(#${id}h)"`);
+    hair.front = hair.front.replace(/fill="#b49be0"/g, `fill="url(#${id}h)"`);
+  }
   const parts = [];
   if (bg) parts.push(bgSvg(L.bg, id, box));
   parts.push(aura(L.aura, c, rankColor, id, false));
   parts.push(`<ellipse cx="100" cy="284" rx="${floating ? 34 : 46}" ry="6" fill="#3a2a22" opacity="${floating ? 0.08 : 0.13}"/>`);
-  const body = [cr.back, cr.body];
+  if (dressed && o.back) parts.push(o.back(c));
+  const body = [cr.back];
+  if (hasHair) body.push(hair.back || '');
+  if (dressed) {
+    // 옷을 입으면 사람과 같은 몸에 털색을 입힌다(손·다리도 털색)
+    body.push(legs(o, c, fur), shoes(o, c), bottoms(o, female, c), torsoAndArms(o, c, fur, female));
+    if (o.deco) body.push(o.deco(c));
+    body.push(P('M92 112L108 112L108 136Q100 141 92 136Z', fur, SKIN_LINE));
+  } else body.push(cr.body);
   if (L.item === 'shield' || L.item === 'swordshield') body.push(shieldSvg(c));
-  body.push(`<g class="c2-face">${cr.head}</g>`);
-  body.push((HATS[L.hat] || HATS.none)(c, soft('#a87a52')));
+  const ears = cr.ears || '';
+  if (!hasHair && !cr.earsOver) body.push(ears);
+  body.push(`<g class="c2-face">${(dressed && cr.dressedHead) || ''}${cr.head}</g>`);
+  if (hasHair) body.push(hair.front);
+  if (hasHair || cr.earsOver) body.push(ears); // 머리카락이 있으면 귀가 머리카락 위로 쫑긋
+  body.push((HATS[L.hat] || HATS.none)(c, hasHair ? hairCol : soft('#a87a52')));
   body.push((FACE_ITEMS[L.face] || FACE_ITEMS.none)(c));
   body.push((HELD[L.item] || HELD.none)(c));
   parts.push(`<g class="c2-body${floating ? ' c2-float' : ''}">${body.join('')}</g>`);
   parts.push(aura(L.aura, c, rankColor, id, true));
+  const defs = rainbow ? `<defs><linearGradient id="${id}h" x1="0" x2="1"><stop offset="0" stop-color="#f28b82"/><stop offset="0.3" stop-color="#f6d06b"/><stop offset="0.6" stop-color="#8fd0a8"/><stop offset="1" stop-color="#9e8fe0"/></linearGradient></defs>` : '';
   const [x, y, w, h] = box;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${w} ${h}" class="${cls}" role="img" aria-label="캐릭터">${parts.join('')}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${w} ${h}" class="${cls}" role="img" aria-label="캐릭터">${defs}${parts.join('')}</svg>`;
 }
 
 export function lookKey(look, rankColor = '') {
