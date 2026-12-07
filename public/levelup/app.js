@@ -8,7 +8,7 @@ const $modal = document.getElementById('modal-root');
 let today = C.toDateStr(new Date());
 let state = load();
 const ui = {
-  onboard: { step: 0, name: '', areas: [], mode: 'normal', picks: null, custom: '' },
+  onboard: { step: 0, name: '', areas: [], mode: 'normal', picks: null, customMeta: {}, cStat: 'dis', cDiff: 'normal' },
   tplArea: 'all',
   showQuickAdd: false,
 };
@@ -194,14 +194,16 @@ function renderOnboarding() {
     const customs = o.picks.filter((p) => !C.TEMPLATES.some((t) => t.title === p));
     body = `<div class="sys-window"><div class="sys-title">[ 일일 퀘스트 설정 ]</div>
       <p class="muted">매일 반복할 퀘스트를 고르세요. 처음엔 4~6개를 추천해요.</p>
-      <div class="tpl-list">${[...tpls.map((t) => ({ ...t })), ...customs.map((title) => ({ title, stat: 'dis', difficulty: 'normal' }))]
+      <div class="tpl-list">${[...tpls.map((t) => ({ ...t })), ...customs.map((title) => ({ title, ...(o.customMeta[title] || { stat: 'dis', difficulty: 'normal' }) }))]
         .map(
           (t) => `<button class="tpl ${o.picks.includes(t.title) ? 'on' : ''}" data-action="ob-pick" data-title="${esc(t.title)}">
           <span class="check-mini">${o.picks.includes(t.title) ? '✓' : ''}</span><span class="tpl-t">${esc(t.title)}</span>
           <span class="chip">${statOf(t.stat).icon} ${statOf(t.stat).name}</span><span class="tpl-xp">+${C.DIFFICULTY[t.difficulty].xp}</span></button>`,
         )
         .join('')}</div>
-      <div class="row"><input id="ob-custom" maxlength="60" placeholder="직접 추가 (예: 영어 일기 쓰기)"/><button class="btn" data-action="ob-custom">추가</button></div>
+      <div class="custom-add"><div class="row"><input id="ob-custom" maxlength="60" placeholder="직접 추가 (예: 영어 일기 쓰기)"/><button class="btn" data-action="ob-custom">추가</button></div>
+        <div class="row"><select id="ob-cstat" aria-label="능력치">${C.STATS.map((st) => `<option value="${st.id}" ${st.id === o.cStat ? 'selected' : ''}>${st.icon} ${st.name}</option>`).join('')}</select>
+        <select id="ob-cdiff" aria-label="난이도">${Object.entries(C.DIFFICULTY).map(([k, d]) => `<option value="${k}" ${k === o.cDiff ? 'selected' : ''}>${d.name} +${d.xp}</option>`).join('')}</select></div></div>
       <p class="muted small">선택 ${o.picks.length}개</p></div>
       <button class="btn primary wide" data-action="ob-finish" ${o.picks.length ? '' : 'disabled'}>여정 시작하기 ▶</button>`;
   }
@@ -281,7 +283,7 @@ function statSelect(v) {
 }
 function diffSelect(v) {
   return `<select name="difficulty" aria-label="난이도">${Object.entries(C.DIFFICULTY)
-    .map(([k, d]) => `<option value="${k}" ${k === v ? 'selected' : ''}>${d.name} (+${d.xp})</option>`)
+    .map(([k, d]) => `<option value="${k}" ${k === v ? 'selected' : ''}>${d.name} +${d.xp}</option>`)
     .join('')}</select>`;
 }
 
@@ -578,13 +580,18 @@ document.addEventListener('click', (e) => {
     }
     case 'ob-custom': {
       const v = document.getElementById('ob-custom').value.trim();
-      if (v && !o.picks.includes(v)) o.picks.push(v);
+      o.cStat = document.getElementById('ob-cstat').value;
+      o.cDiff = document.getElementById('ob-cdiff').value;
+      if (v) {
+        if (!C.TEMPLATES.some((tp) => tp.title === v)) o.customMeta[v] = { stat: o.cStat, difficulty: o.cDiff };
+        if (!o.picks.includes(v)) o.picks.push(v);
+      }
       return render();
     }
     case 'ob-finish': {
       const quests = o.picks.map((title) => {
         const tp = C.TEMPLATES.find((x) => x.title === title);
-        return tp ? { title, stat: tp.stat, difficulty: tp.difficulty } : { title, stat: 'dis', difficulty: 'normal' };
+        return tp ? { title, stat: tp.stat, difficulty: tp.difficulty } : { title, ...(o.customMeta[title] || { stat: 'dis', difficulty: 'normal' }) };
       });
       state = C.createState({ name: o.name, mode: o.mode, areas: o.areas, quests, today });
       state.messages.unshift({ id: C.newId(), type: 'good', text: `66일 여정이 시작되었습니다. 오늘의 일일 퀘스트 ${quests.length}개를 완료하세요.` });
@@ -685,7 +692,7 @@ document.addEventListener('click', (e) => {
       if (!confirm('정말 모든 기록을 지울까요? 되돌릴 수 없어요.')) return;
       localStorage.removeItem(KEY);
       state = null;
-      ui.onboard = { step: 0, name: '', areas: [], mode: 'normal', picks: null, custom: '' };
+      ui.onboard = { step: 0, name: '', areas: [], mode: 'normal', picks: null, customMeta: {}, cStat: 'dis', cDiff: 'normal' };
       location.hash = '';
       return render();
   }
