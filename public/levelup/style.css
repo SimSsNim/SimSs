@@ -424,3 +424,7 @@ textarea { resize: vertical; margin-bottom: 10px; }
 @keyframes c2-blink { 0%, 95%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.12); } }
 @keyframes c2-hop { 0% { transform: translateY(0); } 40% { transform: translateY(-22px); } 70% { transform: translateY(0) scaleY(0.95); } 100% { transform: translateY(0); } }
 img.avatar.chara { background: #f3ebdd; border-radius: 14px; }
+
+/* 유령은 둥실둥실 떠 있는다 */
+.chara2d .c2-body.c2-float { animation: c2-float 3s ease-in-out infinite; transform-origin: 100px 280px; }
+@keyframes c2-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }

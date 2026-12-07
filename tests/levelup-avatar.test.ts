@@ -24,7 +24,7 @@ describe('levelup 꾸미기', () => {
       const ids = A.ITEMS[s.id].map((it: { id: string }) => it.id);
       expect(new Set(ids).size).toBe(ids.length);
       for (const id of ids) {
-        const svg: string = V.renderSVG({ ...A.DEFAULT_LOOK, [s.id]: id });
+        const svg: string = Chara.renderSVG({ ...A.DEFAULT_LOOK, [s.id]: id });
         expect(svg.startsWith('<svg')).toBe(true);
         expect(svg).not.toMatch(/undefined|NaN/);
       }
@@ -75,16 +75,30 @@ describe('levelup 꾸미기', () => {
 });
 
 describe('캐릭터 선택', () => {
-  it('캐릭터 id 가 겹치지 않고, 모든 값이 있는 아이템이며, 처음부터 고를 수 있는 캐릭터가 있다', () => {
+  it('사람 1명과 동물·천사·악마 같은 사람이 아닌 캐릭터들이 있고, 처음부터 고를 수 있는 캐릭터가 있다', () => {
     const ids = A.CHARACTERS.map((c: { id: string }) => c.id);
     expect(new Set(ids).size).toBe(ids.length);
+    expect(ids[0]).toBe('human');
+    for (const id of ['cat', 'puppy', 'angel', 'devil', 'dragon']) expect(ids).toContain(id);
     expect(ids.length).toBeGreaterThanOrEqual(10);
     for (const c of A.CHARACTERS) {
-      for (const [k, v] of Object.entries(c.look)) expect(A.ITEMS[k].some((it: { id: string }) => it.id === v)).toBe(true);
       expect(A.matchCharacter(A.characterLook(c)).id).toBe(c.id);
+      const svg = Chara.renderSVG({ ...A.DEFAULT_LOOK, species: c.id, hat: 'crown', face: 'glasses', item: 'swordshield', aura: 'sparkle' });
+      expect(svg.startsWith('<svg')).toBe(true);
+      expect(svg).not.toMatch(/undefined|NaN/);
     }
     expect(A.CHARACTERS.filter((c: unknown) => A.characterLevel(c) === 1).length).toBeGreaterThanOrEqual(2);
-    expect(A.characterLevel(A.CHARACTERS.find((c: { id: string }) => c.id === 'king'))).toBe(50);
+  });
+
+  it('사람이 아닌 캐릭터는 머리·옷 칸이 없고, 천사·악마는 성별을 고를 수 있다', () => {
+    const ids = (look: object) => A.slotsFor(look).map((s: { id: string }) => s.id);
+    expect(ids({ species: 'human' })).toContain('outfit');
+    expect(ids({ species: 'cat' })).not.toContain('hair');
+    expect(ids({ species: 'cat' })).not.toContain('outfit');
+    expect(ids({ species: 'cat' })).toContain('hat');
+    expect(ids({ species: 'angel' })).toContain('gender');
+    expect(A.normalizeLook({ species: 'nope' }).species).toBe('human');
+    expect(Chara.lookKey({ species: 'cat' })).not.toBe(V.lookKey({ species: 'puppy' }));
   });
 
   it('참고 그림 스타일 아이템: 모험가 조끼, 성기사 갑옷, 기사 투구, 검과 방패', () => {

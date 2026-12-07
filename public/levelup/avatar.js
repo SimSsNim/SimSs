@@ -171,52 +171,48 @@ export const ITEMS = {
   ],
 };
 
-export const DEFAULT_LOOK = { gender: 'male', skin: 'peach', hair: 'short', hairColor: 'brown', eyes: 'round', outfit: 'adventurer', hat: 'none', face: 'none', item: 'none', aura: 'none', bg: 'none' };
+export const DEFAULT_LOOK = { species: 'human', gender: 'male', skin: 'peach', hair: 'short', hairColor: 'brown', eyes: 'round', outfit: 'adventurer', hat: 'none', face: 'none', item: 'none', aura: 'none', bg: 'none' };
 
 /**
- * 고를 수 있는 캐릭터(완성된 모습 묶음). 입은 아이템 중 가장 높은 해금 레벨이 그 캐릭터의 해금 레벨.
- * 고른 뒤에도 꾸미기에서 하나씩 바꿀 수 있다.
+ * 고를 수 있는 캐릭터(종족). '사람'은 머리·옷·피부를 직접 꾸미고,
+ * 동물·천사·악마 같은 캐릭터는 생김새가 정해져 있어서 눈·머리 장식·얼굴 장식·손 아이템·후광·배경만 바꾼다.
+ * lv: 고를 수 있는 레벨, slots: 이 캐릭터에서 바꿀 수 있는 꾸미기 칸
  */
+const ACCESSORY = ['eyes', 'hat', 'face', 'item', 'aura', 'bg'];
 export const CHARACTERS = [
-  { id: 'rina', name: '리나', role: '모험가', look: { gender: 'female', hair: 'ponytail', hairColor: 'orange', outfit: 'adventurer' } },
-  { id: 'kai', name: '카이', role: '모험가', look: { gender: 'male', hair: 'short', hairColor: 'brown', outfit: 'adventurer' } },
-  { id: 'haru', name: '하루', role: '새내기', look: { gender: 'male', hair: 'twoblock', hairColor: 'black', eyes: 'happy', outfit: 'hoodie', item: 'bottle' } },
-  { id: 'sora', name: '소라', role: '산책러', look: { gender: 'female', hair: 'bob', hairColor: 'black', skin: 'light', outfit: 'tee', eyes: 'happy' } },
-  { id: 'leo', name: '레오', role: '운동광', look: { gender: 'male', hair: 'spiky', hairColor: 'blonde', skin: 'tan', outfit: 'training', hat: 'headband', item: 'dumbbell' } },
-  { id: 'yuki', name: '유키', role: '모범생', look: { gender: 'female', hair: 'long', hairColor: 'black', outfit: 'school', hat: 'ribbon', item: 'book', eyes: 'sparkle' } },
-  { id: 'mio', name: '미오', role: '꿈나라', look: { gender: 'female', hair: 'twin', hairColor: 'pink', outfit: 'pajama', hat: 'cat', eyes: 'sleepy', aura: 'hearts' } },
-  { id: 'sera', name: '세라', role: '마법사', look: { gender: 'female', hair: 'long', hairColor: 'purple', outfit: 'wizard', hat: 'wizard', item: 'wand', aura: 'sparkle', bg: 'night' } },
-  { id: 'arthur', name: '아서', role: '성기사', look: { gender: 'male', hair: 'short', hairColor: 'blonde', outfit: 'paladin', hat: 'helmet', item: 'swordshield', aura: 'blue' } },
-  { id: 'jeanne', name: '잔느', role: '성기사', look: { gender: 'female', hair: 'long', hairColor: 'blonde', outfit: 'paladin', hat: 'helmet', item: 'swordshield', bg: 'sky' } },
-  { id: 'ren', name: '렌', role: '사장님', look: { gender: 'male', hair: 'slick', hairColor: 'black', outfit: 'suit', face: 'sunglasses', item: 'coffee', bg: 'night' } },
-  { id: 'ash', name: '애쉬', role: '히어로', look: { gender: 'male', hair: 'spiky', hairColor: 'red', outfit: 'hero', item: 'sword', aura: 'flame', bg: 'flame' } },
-  { id: 'luna', name: '루나', role: '아이돌', look: { gender: 'female', hair: 'twin', hairColor: 'sky', outfit: 'idol', hat: 'halo', eyes: 'star', aura: 'rainbow', bg: 'sakura' } },
-  { id: 'nana', name: '나나', role: '동네 대장', look: { gender: 'female', hair: 'bob', hairColor: 'mint', outfit: 'knitvest', eyes: 'happy', item: 'balloon' } },
-  { id: 'hana', name: '하나', role: '산책러', look: { gender: 'female', hair: 'short', hairColor: 'black', outfit: 'windbreaker', hat: 'cap' } },
-  { id: 'mina', name: '미나', role: '소풍러', look: { gender: 'female', hair: 'twin', hairColor: 'black', outfit: 'pinkhood', hat: 'beanie' } },
-  { id: 'toto', name: '토토', role: '꼬마', look: { gender: 'male', hair: 'short', hairColor: 'brown', outfit: 'duffle', eyes: 'sparkle', item: 'bear' } },
-  { id: 'momo', name: '모모', role: '비 오는 날', look: { gender: 'female', hair: 'bob', hairColor: 'brown', outfit: 'raincoat', hat: 'hairpin', item: 'umbrella', eyes: 'happy' } },
-  { id: 'jun', name: '준', role: '여름방학', look: { gender: 'male', hair: 'short', hairColor: 'black', skin: 'tan', outfit: 'overalls', hat: 'strawhat', face: 'freckles', item: 'icecream' } },
-  { id: 'rin', name: '린', role: '화가', look: { gender: 'female', hair: 'long', hairColor: 'brown', outfit: 'cardigan', hat: 'beret', item: 'bouquet', eyes: 'sparkle' } },
-  { id: 'king', name: '레온 왕', role: '국왕', look: { gender: 'male', hair: 'perm', hairColor: 'silver', outfit: 'king', hat: 'crown', item: 'trophy', aura: 'golden', bg: 'gold' } },
+  { id: 'human', name: '사람', role: '직접 꾸미기', lv: 1, slots: null },
+  { id: 'cat', name: '냥냥이', role: '고양이', lv: 1, slots: ACCESSORY },
+  { id: 'puppy', name: '멍멍이', role: '강아지', lv: 1, slots: ACCESSORY },
+  { id: 'bunny', name: '깡총이', role: '토끼', lv: 3, slots: ACCESSORY },
+  { id: 'bear', name: '곰돌이', role: '곰', lv: 5, slots: ACCESSORY },
+  { id: 'slime', name: '말랑이', role: '슬라임', lv: 7, slots: ACCESSORY },
+  { id: 'fox', name: '여울이', role: '여우', lv: 9, slots: ACCESSORY },
+  { id: 'penguin', name: '뒤뚱이', role: '펭귄', lv: 11, slots: ACCESSORY },
+  { id: 'frog', name: '개굴이', role: '개구리', lv: 13, slots: ACCESSORY },
+  { id: 'ghost', name: '부우', role: '꼬마 유령', lv: 16, slots: ACCESSORY },
+  { id: 'robot', name: '삐삐', role: '로봇', lv: 20, slots: ACCESSORY },
+  { id: 'angel', name: '루미', role: '천사', lv: 25, slots: ['gender', ...ACCESSORY] },
+  { id: 'devil', name: '데비', role: '악마', lv: 30, slots: ['gender', ...ACCESSORY] },
+  { id: 'dragon', name: '용용이', role: '아기 용', lv: 38, slots: ACCESSORY },
 ];
 
-/** 캐릭터의 완성된 모습(빈 칸은 기본값) */
+/** 캐릭터 미리보기 모습(장식 없이 그 캐릭터만) */
 export function characterLook(c) {
-  return normalizeLook({ ...DEFAULT_LOOK, ...c.look });
+  return normalizeLook({ ...DEFAULT_LOOK, species: c.id });
 }
-/** 캐릭터를 쓸 수 있는 레벨 */
+/** 캐릭터를 고를 수 있는 레벨 */
 export function characterLevel(c) {
-  const L = characterLook(c);
-  return Math.max(...SLOTS.map((sl) => itemOf(sl.id, L[sl.id]).lv));
+  return c.lv;
 }
-/** 지금 모습과 똑같은 캐릭터(없으면 null) */
+/** 지금 모습의 캐릭터 */
 export function matchCharacter(look) {
-  const L = normalizeLook(look);
-  return CHARACTERS.find((c) => {
-    const C = characterLook(c);
-    return SLOTS.every((sl) => C[sl.id] === L[sl.id]);
-  }) || null;
+  const sp = normalizeLook(look).species;
+  return CHARACTERS.find((c) => c.id === sp) || CHARACTERS[0];
+}
+/** 지금 캐릭터에서 바꿀 수 있는 꾸미기 칸 */
+export function slotsFor(look) {
+  const c = matchCharacter(look);
+  return c.slots ? SLOTS.filter((s) => c.slots.includes(s.id)) : SLOTS;
 }
 
 /** 성별에 맞춘 처음 모습 */
@@ -244,6 +240,7 @@ export function normalizeLook(look) {
   const out = { ...DEFAULT_LOOK };
   if (look && look.bg === 'aura') look = { ...look, bg: 'none' }; // 예전 기본 배경(빛나는 원)은 없앰
   for (const s of SLOTS) if (look && ITEMS[s.id].some((x) => x.id === look[s.id])) out[s.id] = look[s.id];
+  if (look && CHARACTERS.some((c) => c.id === look.species)) out.species = look.species;
   return out;
 }
 

@@ -4,7 +4,7 @@ import * as V from './chara2d.js';
 import * as W from './workout.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-15'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-16'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -515,7 +515,9 @@ function syncRepeatFields() {
 // ---------- 화면: 꾸미기 ----------
 function renderCloset() {
   const li = C.levelInfo(state.xp);
-  const slot = A.SLOTS.find((x) => x.id === ui.closetSlot) || A.SLOTS[0];
+  // 사람은 모든 칸을, 다른 캐릭터는 눈·장식 칸만 바꿀 수 있다
+  const slots = A.slotsFor(state.look);
+  const slot = slots.find((x) => x.id === ui.closetSlot) || slots[0];
   const total = A.SLOTS.reduce((n, x) => n + A.ITEMS[x.id].length, 0);
   const open = A.SLOTS.reduce((n, x) => n + A.ITEMS[x.id].filter((it) => it.lv <= li.level).length, 0);
   const next = A.nextUnlock(li.level);
@@ -550,11 +552,11 @@ function renderCloset() {
       const locked = need > li.level;
       const on = A.matchCharacter(state.look)?.id === c.id;
       return `<button class="chara-card ${on ? 'on' : ''} ${locked ? 'locked' : ''}" data-action="pick-chara" data-id="${c.id}" aria-pressed="${on}">
-        ${avatar(li.level, 84, A.characterLook(c))}<b>${esc(c.name)}</b><small>${esc(c.role)}</small>${locked ? `<span class="ci-lock">🔒 Lv.${need}</span>` : on ? '<span class="ci-on">선택됨</span>' : ''}</button>`;
+        ${avatar(li.level, 84, c.id === 'human' ? { ...state.look, species: 'human' } : { ...A.characterLook(c), gender: state.look.gender })}<b>${esc(c.name)}</b><small>${esc(c.role)}</small>${locked ? `<span class="ci-lock">🔒 Lv.${need}</span>` : on ? '<span class="ci-on">선택됨</span>' : ''}</button>`;
     }).join('')}</div>
-    <p class="muted small">캐릭터를 고른 뒤 아래에서 머리·옷·장식을 하나씩 바꿀 수도 있어요.</p></section>
+    <p class="muted small">사람은 머리·옷까지 직접 꾸미고, 다른 캐릭터는 눈·모자·얼굴 장식·손 아이템·오라·배경을 바꿀 수 있어요.</p></section>
   <section class="card">
-    <div class="tabs-scroll">${A.SLOTS.map((x) => {
+    <div class="tabs-scroll">${slots.map((x) => {
       const n = A.ITEMS[x.id].filter((it) => it.lv <= li.level).length;
       return `<button class="tab-chip ${x.id === slot.id ? 'on' : ''}" data-action="closet-slot" data-id="${x.id}">${x.icon} ${x.name} <small>${n}/${A.ITEMS[x.id].length}</small></button>`;
     }).join('')}</div>
@@ -1032,7 +1034,7 @@ document.addEventListener('click', (e) => {
         return;
       }
       const lvBefore = C.levelInfo(state.xp).level;
-      state.look = A.characterLook(c);
+      state.look = { ...state.look, species: c.id }; // 사람 꾸미기와 장식은 그대로 둔다
       announce(C.lookChanged(state, today, state.look, need));
       checkLevelUp(lvBefore);
       save();
@@ -1046,12 +1048,13 @@ document.addEventListener('click', (e) => {
     case 'look-random': {
       const lv = C.levelInfo(state.xp).level;
       const lvBefore = lv;
-      for (const sl of A.SLOTS) {
+      const slots = A.slotsFor(state.look);
+      for (const sl of slots) {
         if (sl.id === 'gender') continue; // 성별은 그대로
         const pool = A.ITEMS[sl.id].filter((it) => it.lv <= lv);
         state.look[sl.id] = pool[Math.floor(Math.random() * pool.length)].id;
       }
-      const topLv = Math.max(...A.SLOTS.map((sl) => A.itemOf(sl.id, state.look[sl.id]).lv));
+      const topLv = Math.max(...slots.map((sl) => A.itemOf(sl.id, state.look[sl.id]).lv));
       announce(C.lookChanged(state, today, state.look, topLv));
       checkLevelUp(lvBefore);
       save();
@@ -1059,7 +1062,7 @@ document.addEventListener('click', (e) => {
       return render();
     }
     case 'look-reset':
-      state.look = A.defaultLook(state.look.gender);
+      state.look = { ...A.defaultLook(state.look.gender), species: state.look.species };
       save();
       return render();
     case 'tpl-area':
