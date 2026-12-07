@@ -1,0 +1,1459 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-08-L2-2",
+  "date": "2026-12-08",
+  "level": 2,
+  "title": "The Eagle and the Beetle",
+  "titleKo": "독수리와 딱정벌레",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 (끝의 교훈 한 줄 'Even the weakest may find means to avenge a wrong.'은 레벨 단어 수(150~200)에 맞추려고 뺌). [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_24_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_24_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Susan Morin",
+    "durationSec": 371,
+    "startSec": 251,
+    "endSec": 363,
+    "note": "LibriVox The Aesop for Children, 24번 트랙(4개 우화 묶음, 6:11, 네 번째(마지막) 우화) 중 해당 우화. 끝의 교훈 한 줄은 지문에서 뺐음. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 193,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "옛날에 딱정벌레 한 마리가 독수리에게, 자기에게 보호를 구하러 달려온 산토끼를 살려 달라고 간청했다. 그러나 독수리는 먹이에게 와락 덤벼들었고, 그 커다란 날개가 휩쓸고 지나가는 바람에 딱정벌레는 열두 피트(약 3.6미터)나 떨어진 곳으로 나동그라졌다. 자기를 무시한 데 몹시 화가 난 딱정벌레는 독수리의 둥지로 날아가 알들을 굴려 떨어뜨렸다. 딱정벌레는 단 하나도 남겨 두지 않았다. 독수리의 슬픔과 분노는 끝이 없었지만, 누가 그 잔인한 짓을 했는지는 알지 못했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "이듬해 독수리는 높은 산의 험한 바위 위에 둥지를 지었지만, 딱정벌레는 그것을 찾아내 또다시 알들을 깨뜨렸다. 절망에 빠진 독수리는 이번에는 위대한 유피테르에게 그의 무릎 위에 알을 놓게 해 달라고 애원했다. 거기라면 아무도 감히 알을 해치지 못할 것이었다. 그러나 딱정벌레가 유피테르의 머리 주위를 윙윙 날아다니며 그를 일어나 자기를 쫓아내게 만들었고, 그러자 알들이 그의 무릎에서 굴러떨어졌다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "ko": "그제야 딱정벌레는 자기가 그렇게 한 이유를 말했고, 유피테르는 딱정벌레의 주장이 옳다는 것을 인정할 수밖에 없었다. 그래서 그 뒤로 줄곧, 봄에 독수리의 알이 둥지에 놓여 있는 동안에는 딱정벌레가 아직 땅속에서 잠을 잔다고 한다. 유피테르가 그렇게 명령했기 때문이다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Beetle once begged the Eagle to spare a Hare which had run to her for protection.",
+      "ko": "옛날에 딱정벌레 한 마리가 독수리에게, 자기에게 보호를 구하러 달려온 산토끼를 살려 달라고 간청했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "But the Eagle pounced upon her prey, the sweep of her great wings tumbling the Beetle a dozen feet away.",
+      "ko": "그러나 독수리는 먹이에게 와락 덤벼들었고, 그 커다란 날개가 휩쓸고 지나가는 바람에 딱정벌레는 열두 피트(약 3.6미터)나 떨어진 곳으로 나동그라졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Furious at the disrespect shown her, the Beetle flew to the Eagle's nest and rolled out the eggs.",
+      "ko": "자기를 무시한 데 몹시 화가 난 딱정벌레는 독수리의 둥지로 날아가 알들을 굴려 떨어뜨렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Not one did she spare.",
+      "ko": "딱정벌레는 단 하나도 남겨 두지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "The Eagle's grief and anger knew no bounds, but who had done the cruel deed she did not know.",
+      "ko": "독수리의 슬픔과 분노는 끝이 없었지만, 누가 그 잔인한 짓을 했는지는 알지 못했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Next year the Eagle built her nest far up on a mountain crag; but the Beetle found it and again destroyed the eggs.",
+      "ko": "이듬해 독수리는 높은 산의 험한 바위 위에 둥지를 지었지만, 딱정벌레는 그것을 찾아내 또다시 알들을 깨뜨렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "In despair the Eagle now implored great Jupiter to let her place her eggs in his lap.",
+      "ko": "절망에 빠진 독수리는 이번에는 위대한 유피테르에게 그의 무릎 위에 알을 놓게 해 달라고 애원했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "There none would dare harm them.",
+      "ko": "거기라면 아무도 감히 알을 해치지 못할 것이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "But the Beetle buzzed about Jupiter's head, and made him rise to drive her away; and the eggs rolled from his lap.",
+      "ko": "그러나 딱정벌레가 유피테르의 머리 주위를 윙윙 날아다니며 그를 일어나 자기를 쫓아내게 만들었고, 그러자 알들이 그의 무릎에서 굴러떨어졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p3",
+      "en": "Now the Beetle told the reason for her action, and Jupiter had to acknowledge the justice of her cause.",
+      "ko": "그제야 딱정벌레는 자기가 그렇게 한 이유를 말했고, 유피테르는 딱정벌레의 주장이 옳다는 것을 인정할 수밖에 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p3",
+      "en": "And they say that ever after, while the Eagle's eggs lie in the nest in spring, the Beetle still sleeps in the ground.",
+      "ko": "그래서 그 뒤로 줄곧, 봄에 독수리의 알이 둥지에 놓여 있는 동안에는 딱정벌레가 아직 땅속에서 잠을 잔다고 한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p3",
+      "en": "For so Jupiter commanded.",
+      "ko": "유피테르가 그렇게 명령했기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "spare",
+      "pos": "verb",
+      "meaningKo": "(목숨을) 살려 주다, 해치지 않고 두다",
+      "ipa": "/spɛr/",
+      "synonyms": [
+        "save",
+        "let live"
+      ],
+      "matchText": "spare",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Please spare the little bird.",
+        "ko": "제발 그 작은 새를 살려 주세요."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "pounce upon",
+      "pos": "phrasal-verb",
+      "meaningKo": "~에게 와락 덤벼들다, 덮치다",
+      "ipa": "/paʊns əˈpɑːn/",
+      "synonyms": [
+        "leap on",
+        "jump on"
+      ],
+      "matchText": "pounced upon",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The cat pounced upon the mouse.",
+        "ko": "고양이가 쥐를 와락 덮쳤다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "know no bounds",
+      "pos": "idiom",
+      "meaningKo": "끝이 없다, 한이 없다",
+      "ipa": "/noʊ noʊ baʊndz/",
+      "synonyms": [
+        "be limitless",
+        "be endless"
+      ],
+      "matchText": "knew no bounds",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Her joy knew no bounds when she won the prize.",
+        "ko": "상을 받았을 때 그녀의 기쁨은 끝이 없었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "implore",
+      "pos": "verb",
+      "meaningKo": "애원하다, 간청하다",
+      "ipa": "/ɪmˈplɔːr/",
+      "synonyms": [
+        "beg",
+        "plead with"
+      ],
+      "matchText": "implored",
+      "sentenceId": "s7",
+      "example": {
+        "en": "He implored his father to forgive him.",
+        "ko": "그는 아버지에게 용서해 달라고 애원했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "acknowledge",
+      "pos": "verb",
+      "meaningKo": "(옳다고·사실이라고) 인정하다",
+      "ipa": "/əkˈnɑːlɪdʒ/",
+      "synonyms": [
+        "admit",
+        "accept"
+      ],
+      "matchText": "acknowledge",
+      "sentenceId": "s10",
+      "example": {
+        "en": "She acknowledged her mistake.",
+        "ko": "그녀는 자기 실수를 인정했다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Beetle",
+          "role": "S",
+          "sub": false,
+          "ko": "딱정벌레 한 마리가"
+        },
+        {
+          "text": "once",
+          "role": "M",
+          "sub": false,
+          "ko": "옛날에"
+        },
+        {
+          "text": "begged",
+          "role": "V",
+          "sub": false,
+          "ko": "간청했다"
+        },
+        {
+          "text": "the Eagle",
+          "role": "O",
+          "sub": false,
+          "ko": "독수리에게"
+        },
+        {
+          "text": "to spare a Hare",
+          "role": "OC",
+          "sub": false,
+          "ko": "산토끼를 살려 달라고"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 산토끼는"
+        },
+        {
+          "text": "had run",
+          "role": "V",
+          "sub": true,
+          "ko": "달려왔었다"
+        },
+        {
+          "text": "to her",
+          "role": "M",
+          "sub": true,
+          "ko": "그녀(딱정벌레)에게"
+        },
+        {
+          "text": "for protection.",
+          "role": "M",
+          "sub": true,
+          "ko": "보호를 구하러"
+        }
+      ],
+      "skeleton": "A Beetle begged the Eagle to spare a Hare",
+      "explanation": "'beg + 사람 + to부정사'는 '(사람)에게 ~해 달라고 간청하다'예요. 'which had run to her for protection'은 a Hare를 꾸미는 관계사절이고, 간청보다 먼저 달려왔기 때문에 과거완료 had run을 썼어요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "The Eagle's grief and anger",
+          "role": "S",
+          "sub": false,
+          "ko": "독수리의 슬픔과 분노는"
+        },
+        {
+          "text": "knew",
+          "role": "V",
+          "sub": false,
+          "ko": "알았다(가졌다)"
+        },
+        {
+          "text": "no bounds,",
+          "role": "O",
+          "sub": false,
+          "ko": "아무 한계도 (→ 끝이 없었다)"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "who had done the cruel deed",
+          "role": "O",
+          "sub": false,
+          "ko": "누가 그 잔인한 짓을 했는지"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀(독수리)는"
+        },
+        {
+          "text": "did not know.",
+          "role": "V",
+          "sub": false,
+          "ko": "알지 못했다"
+        }
+      ],
+      "skeleton": "grief and anger knew no bounds, but she did not know who …",
+      "explanation": "but 뒤의 문장은 원래 'she did not know who had done the cruel deed'인데, 목적어인 의문사절(누가 ~했는지)을 강조하려고 앞으로 옮겼어요. 'knew no bounds'는 '한계를 몰랐다 → 끝이 없었다'라는 관용 표현이에요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "the Beetle",
+          "role": "S",
+          "sub": false,
+          "ko": "딱정벌레는"
+        },
+        {
+          "text": "buzzed",
+          "role": "V",
+          "sub": false,
+          "ko": "윙윙 날아다녔다"
+        },
+        {
+          "text": "about Jupiter's head,",
+          "role": "M",
+          "sub": false,
+          "ko": "유피테르의 머리 주위를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "made",
+          "role": "V",
+          "sub": false,
+          "ko": "~하게 만들었다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그가"
+        },
+        {
+          "text": "rise",
+          "role": "OC",
+          "sub": false,
+          "ko": "일어서게"
+        },
+        {
+          "text": "to drive her away;",
+          "role": "M",
+          "sub": false,
+          "ko": "그녀(딱정벌레)를 쫓아내려고"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러자"
+        },
+        {
+          "text": "the eggs",
+          "role": "S",
+          "sub": false,
+          "ko": "알들이"
+        },
+        {
+          "text": "rolled",
+          "role": "V",
+          "sub": false,
+          "ko": "굴러떨어졌다"
+        },
+        {
+          "text": "from his lap.",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 무릎에서"
+        }
+      ],
+      "skeleton": "the Beetle buzzed and made him rise; and the eggs rolled",
+      "explanation": "주어 the Beetle에 동사 buzzed와 made가 이어지고, 세미콜론(;) 뒤에서 결과(알들이 굴러떨어짐)가 나와요. 'made him rise'는 '그를 일어서게 만들었다'(사역동사 + 목적어 + 동사원형)이고, 'to drive her away'는 일어선 목적이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "부정어 강조 도치 (Not one did she spare)",
+      "tags": [
+        "도치",
+        "강조"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "Not one did she spare"
+      ],
+      "explanation": "원래 순서는 'She did not spare one.'이에요. 'Not one(단 하나도 ~않다)'을 강조하려고 문장 맨 앞에 두면, 그 뒤는 의문문처럼 '조동사(did) + 주어(she) + 동사원형(spare)' 순서로 바뀌어요.",
+      "example": {
+        "en": "Not a word did he say.",
+        "ko": "그는 단 한 마디도 하지 않았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "독립분사구문 (명사 + -ing)",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "the sweep of her great wings tumbling the Beetle a dozen feet away"
+      ],
+      "explanation": "분사구문의 주어가 문장 주어(the Eagle)와 다르면 분사 앞에 그 주어를 써 줘요. 여기서는 'the sweep of her great wings(그녀의 큰 날개가 휩쓰는 것)'가 tumbling의 주어로, '날개가 휩쓸며 딱정벌레를 나동그라지게 했다'라는 뜻이에요.",
+      "example": {
+        "en": "The game over, we went home.",
+        "ko": "경기가 끝나자 우리는 집에 갔다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "간접의문문 (의문사 + 주어 + 동사)",
+      "tags": [
+        "명사절",
+        "어순"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "who had done the cruel deed"
+      ],
+      "explanation": "'who had done the cruel deed'는 '누가 그 잔인한 짓을 했는지'라는 명사절로 know의 목적어예요. 여기서는 who가 주어 역할도 하므로 'who + 동사' 순서가 돼요. 이 문장에서는 강조하려고 목적어를 앞으로 옮겼어요.",
+      "example": {
+        "en": "I don't know who broke the window.",
+        "ko": "나는 누가 창문을 깼는지 모른다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "beetle": {
+      "lemma": "beetle",
+      "pos": "noun",
+      "ko": "딱정벌레",
+      "form": null,
+      "synonyms": [
+        "bug"
+      ],
+      "ipa": "/ˈbiːtəl/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "옛날에, 한때",
+      "form": null,
+      "ipa": "/wʌns/"
+    },
+    "begged": {
+      "lemma": "beg",
+      "pos": "verb",
+      "ko": "간청하다, 사정하다",
+      "form": "과거형",
+      "synonyms": [
+        "pleaded",
+        "asked"
+      ],
+      "ipa": "/bɛɡd/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "eagle": {
+      "lemma": "eagle",
+      "pos": "noun",
+      "ko": "독수리",
+      "form": null,
+      "ipa": "/ˈiːɡəl/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "spare": {
+      "lemma": "spare",
+      "pos": "verb",
+      "ko": "(목숨을) 살려 주다; 남겨 두다",
+      "form": null,
+      "synonyms": [
+        "save",
+        "let live"
+      ],
+      "ipa": "/spɛr/"
+    },
+    "hare": {
+      "lemma": "hare",
+      "pos": "noun",
+      "ko": "산토끼",
+      "form": null,
+      "synonyms": [
+        "rabbit"
+      ],
+      "ipa": "/hɛr/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~한, 그것은",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달리다, 달려가다",
+      "form": "과거분사",
+      "synonyms": [
+        "fled",
+        "raced"
+      ],
+      "ipa": "/rʌn/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "pronoun",
+      "ko": "그녀(를, 에게); 그녀의",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 구하여; (문장 앞) 왜냐하면",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "protection": {
+      "lemma": "protection",
+      "pos": "noun",
+      "ko": "보호",
+      "form": null,
+      "synonyms": [
+        "shelter",
+        "safety"
+      ],
+      "ipa": "/prəˈtɛkʃən/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "pounced": {
+      "lemma": "pounce",
+      "pos": "verb",
+      "ko": "(pounce upon) 와락 덤벼들다, 덮치다",
+      "form": "과거형",
+      "synonyms": [
+        "leaped",
+        "sprang"
+      ],
+      "ipa": "/paʊnst/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에게 (= on)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "prey": {
+      "lemma": "prey",
+      "pos": "noun",
+      "ko": "먹이, 사냥감",
+      "form": null,
+      "synonyms": [
+        "victim",
+        "quarry"
+      ],
+      "ipa": "/preɪ/"
+    },
+    "sweep": {
+      "lemma": "sweep",
+      "pos": "noun",
+      "ko": "휩쓸기, 휘두름",
+      "form": null,
+      "synonyms": [
+        "swing",
+        "stroke"
+      ],
+      "ipa": "/swiːp/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "커다란; 위대한",
+      "form": null,
+      "synonyms": [
+        "big",
+        "mighty"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "wings": {
+      "lemma": "wing",
+      "pos": "noun",
+      "ko": "날개",
+      "form": "복수형",
+      "synonyms": [
+        "pinions"
+      ],
+      "ipa": "/wɪŋz/"
+    },
+    "tumbling": {
+      "lemma": "tumble",
+      "pos": "verb",
+      "ko": "나동그라지게 하다, 굴러 넘어지게 하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "knocking",
+        "throwing"
+      ],
+      "ipa": "/ˈtʌmbəlɪŋ/"
+    },
+    "dozen": {
+      "lemma": "dozen",
+      "pos": "noun",
+      "ko": "열둘, 12개",
+      "form": null,
+      "synonyms": [
+        "twelve"
+      ],
+      "ipa": "/ˈdʌzən/"
+    },
+    "feet": {
+      "lemma": "foot",
+      "pos": "noun",
+      "ko": "피트 (길이 단위, 약 30cm)",
+      "form": "복수형",
+      "ipa": "/fiːt/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "멀리, 떨어져",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "furious": {
+      "lemma": "furious",
+      "pos": "adjective",
+      "ko": "몹시 화가 난",
+      "form": null,
+      "synonyms": [
+        "angry",
+        "enraged"
+      ],
+      "ipa": "/ˈfjʊriəs/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (furious at: ~에 몹시 화난)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "disrespect": {
+      "lemma": "disrespect",
+      "pos": "noun",
+      "ko": "무례, 무시",
+      "form": null,
+      "synonyms": [
+        "rudeness",
+        "contempt"
+      ],
+      "ipa": "/ˌdɪsrɪˈspɛkt/"
+    },
+    "shown": {
+      "lemma": "show",
+      "pos": "verb",
+      "ko": "(태도를) 보이다",
+      "form": "과거분사",
+      "synonyms": [
+        "displayed"
+      ],
+      "ipa": "/ʃoʊn/"
+    },
+    "flew": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "날다, 날아가다",
+      "form": "과거형",
+      "synonyms": [
+        "soared",
+        "winged"
+      ],
+      "ipa": "/fluː/"
+    },
+    "eagle's": {
+      "lemma": "eagle",
+      "pos": "noun",
+      "ko": "독수리의",
+      "form": "소유격",
+      "ipa": "/ˈiːɡəlz/"
+    },
+    "nest": {
+      "lemma": "nest",
+      "pos": "noun",
+      "ko": "둥지",
+      "form": null,
+      "ipa": "/nɛst/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "rolled": {
+      "lemma": "roll",
+      "pos": "verb",
+      "ko": "굴리다; 굴러가다",
+      "form": "과거형",
+      "synonyms": [
+        "tumbled",
+        "pushed"
+      ],
+      "ipa": "/roʊld/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "eggs": {
+      "lemma": "egg",
+      "pos": "noun",
+      "ko": "알",
+      "form": "복수형",
+      "ipa": "/ɛɡz/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(강조·도치·부정에 쓰는 조동사)",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "grief": {
+      "lemma": "grief",
+      "pos": "noun",
+      "ko": "깊은 슬픔",
+      "form": null,
+      "synonyms": [
+        "sorrow",
+        "sadness"
+      ],
+      "ipa": "/ɡriːf/"
+    },
+    "anger": {
+      "lemma": "anger",
+      "pos": "noun",
+      "ko": "분노",
+      "form": null,
+      "synonyms": [
+        "rage",
+        "fury"
+      ],
+      "ipa": "/ˈæŋɡər/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다 (know no bounds: 끝이 없다)",
+      "form": "과거형",
+      "synonyms": [
+        "recognized"
+      ],
+      "ipa": "/nuː/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "bounds": {
+      "lemma": "bound",
+      "pos": "noun",
+      "ko": "한계, 경계",
+      "form": "복수형",
+      "synonyms": [
+        "limits",
+        "boundaries"
+      ],
+      "ipa": "/baʊndz/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "누가 (의문사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "done": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다, 저지르다",
+      "form": "과거분사",
+      "synonyms": [
+        "committed"
+      ],
+      "ipa": "/dʌn/"
+    },
+    "cruel": {
+      "lemma": "cruel",
+      "pos": "adjective",
+      "ko": "잔인한",
+      "form": null,
+      "synonyms": [
+        "harsh",
+        "heartless"
+      ],
+      "ipa": "/ˈkruːəl/"
+    },
+    "deed": {
+      "lemma": "deed",
+      "pos": "noun",
+      "ko": "행위, 짓",
+      "form": null,
+      "synonyms": [
+        "act",
+        "action"
+      ],
+      "ipa": "/diːd/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "realize"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "year": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "해, 1년",
+      "form": null,
+      "ipa": "/jɪr/"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "ko": "짓다, 만들다",
+      "form": "과거형",
+      "synonyms": [
+        "made",
+        "constructed"
+      ],
+      "ipa": "/bɪlt/"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "ko": "멀리, 높이 (far up: 저 높이)",
+      "form": null,
+      "ipa": "/fɑːr/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로, 높이",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "mountain": {
+      "lemma": "mountain",
+      "pos": "noun",
+      "ko": "산",
+      "form": null,
+      "synonyms": [
+        "peak"
+      ],
+      "ipa": "/ˈmaʊntən/"
+    },
+    "crag": {
+      "lemma": "crag",
+      "pos": "noun",
+      "ko": "험한 바위, 바위 절벽",
+      "form": null,
+      "synonyms": [
+        "cliff",
+        "rock"
+      ],
+      "ipa": "/kræɡ/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "찾아내다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered",
+        "located"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시, 또",
+      "form": null,
+      "ipa": "/əˈɡɛn/"
+    },
+    "destroyed": {
+      "lemma": "destroy",
+      "pos": "verb",
+      "ko": "부수다, 깨뜨리다",
+      "form": "과거형",
+      "synonyms": [
+        "smashed",
+        "ruined"
+      ],
+      "ipa": "/dɪˈstrɔɪd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "despair": {
+      "lemma": "despair",
+      "pos": "noun",
+      "ko": "절망",
+      "form": null,
+      "synonyms": [
+        "hopelessness"
+      ],
+      "ipa": "/dɪˈspɛr/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이번에는, 이제",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "implored": {
+      "lemma": "implore",
+      "pos": "verb",
+      "ko": "애원하다, 간청하다",
+      "form": "과거형",
+      "synonyms": [
+        "begged",
+        "pleaded with"
+      ],
+      "ipa": "/ˌɪmˈplɔːrd/"
+    },
+    "jupiter": {
+      "lemma": "Jupiter",
+      "pos": "proper-noun",
+      "ko": "유피테르 (로마 신화의 최고신, 그리스의 제우스)",
+      "form": null,
+      "ipa": "/ˈdʒuːpətər/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 해 주다, 허락하다",
+      "form": null,
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "verb",
+      "ko": "놓다, 두다",
+      "form": null,
+      "synonyms": [
+        "put",
+        "set"
+      ],
+      "ipa": "/pleɪs/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "lap": {
+      "lemma": "lap",
+      "pos": "noun",
+      "ko": "무릎 (앉았을 때 허벅지 윗부분)",
+      "form": null,
+      "ipa": "/læp/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기서는",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "ko": "아무도 ~않다",
+      "form": null,
+      "ipa": "/nʌn/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "dare": {
+      "lemma": "dare",
+      "pos": "verb",
+      "ko": "감히 ~하다",
+      "form": null,
+      "synonyms": [
+        "venture"
+      ],
+      "ipa": "/dɛr/"
+    },
+    "harm": {
+      "lemma": "harm",
+      "pos": "verb",
+      "ko": "해치다",
+      "form": null,
+      "synonyms": [
+        "hurt",
+        "damage"
+      ],
+      "ipa": "/hɑːrm/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "buzzed": {
+      "lemma": "buzz",
+      "pos": "verb",
+      "ko": "윙윙거리며 날다",
+      "form": "과거형",
+      "synonyms": [
+        "hummed",
+        "whizzed"
+      ],
+      "ipa": "/bʌzd/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~의 주위를, 이리저리",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "jupiter's": {
+      "lemma": "Jupiter",
+      "pos": "proper-noun",
+      "ko": "유피테르의",
+      "form": "소유격",
+      "ipa": "/ˈdʒuːpətərz/"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리",
+      "form": null,
+      "ipa": "/hɛd/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들다",
+      "form": "과거형",
+      "synonyms": [
+        "caused",
+        "forced"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "verb",
+      "ko": "일어서다",
+      "form": null,
+      "synonyms": [
+        "get up",
+        "stand up"
+      ],
+      "ipa": "/raɪz/"
+    },
+    "drive": {
+      "lemma": "drive",
+      "pos": "verb",
+      "ko": "쫓다 (drive away: 쫓아내다)",
+      "form": null,
+      "synonyms": [
+        "chase",
+        "force"
+      ],
+      "ipa": "/draɪv/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "explained"
+      ],
+      "ipa": "/toʊld/"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "ko": "이유",
+      "form": null,
+      "synonyms": [
+        "cause",
+        "grounds"
+      ],
+      "ipa": "/ˈriːzən/"
+    },
+    "action": {
+      "lemma": "action",
+      "pos": "noun",
+      "ko": "행동",
+      "form": null,
+      "synonyms": [
+        "act",
+        "deed"
+      ],
+      "ipa": "/ˈækʃən/"
+    },
+    "acknowledge": {
+      "lemma": "acknowledge",
+      "pos": "verb",
+      "ko": "인정하다",
+      "form": null,
+      "synonyms": [
+        "admit",
+        "accept"
+      ],
+      "ipa": "/ækˈnɑːlɪdʒ/"
+    },
+    "justice": {
+      "lemma": "justice",
+      "pos": "noun",
+      "ko": "정당함, 옳음",
+      "form": null,
+      "synonyms": [
+        "fairness",
+        "rightness"
+      ],
+      "ipa": "/ˈdʒʌstəs/"
+    },
+    "cause": {
+      "lemma": "cause",
+      "pos": "noun",
+      "ko": "(내세우는) 주장, 입장",
+      "form": null,
+      "synonyms": [
+        "case",
+        "claim"
+      ],
+      "ipa": "/kɑːz/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "사람들 (they say: ~라고 한다)",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "tell"
+      ],
+      "ipa": "/seɪ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (명사절을 이끎)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "ever": {
+      "lemma": "ever",
+      "pos": "adverb",
+      "ko": "(ever after) 그 뒤로 줄곧",
+      "form": null,
+      "ipa": "/ˈɛvər/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "adverb",
+      "ko": "그 후에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "conjunction",
+      "ko": "~하는 동안",
+      "form": null,
+      "ipa": "/waɪl/"
+    },
+    "lie": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "놓여 있다",
+      "form": null,
+      "synonyms": [
+        "rest"
+      ],
+      "ipa": "/laɪ/"
+    },
+    "spring": {
+      "lemma": "spring",
+      "pos": "noun",
+      "ko": "봄",
+      "form": null,
+      "synonyms": [
+        "springtime"
+      ],
+      "ipa": "/sprɪŋ/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "여전히, 아직",
+      "form": null,
+      "ipa": "/stɪl/"
+    },
+    "sleeps": {
+      "lemma": "sleep",
+      "pos": "verb",
+      "ko": "자다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "rests",
+        "slumbers"
+      ],
+      "ipa": "/sliːps/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅",
+      "form": null,
+      "synonyms": [
+        "earth",
+        "soil"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "commanded": {
+      "lemma": "command",
+      "pos": "verb",
+      "ko": "명령하다",
+      "form": "과거형",
+      "synonyms": [
+        "ordered"
+      ],
+      "ipa": "/kəˈmændɪd/"
+    }
+  }
+}

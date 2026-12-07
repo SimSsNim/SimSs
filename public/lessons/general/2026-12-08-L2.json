@@ -1,0 +1,1440 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-08-L2",
+  "date": "2026-12-08",
+  "level": 2,
+  "title": "The Cock and the Fox",
+  "titleKo": "수탉과 여우",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_36_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_36_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Susan Morin",
+    "durationSec": 439,
+    "startSec": 221,
+    "endSec": 330,
+    "note": "LibriVox The Aesop for Children, 36번 트랙(4개 우화 묶음, 7:19, 세 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 160,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "어느 화창한 아침, 여우 한 마리가 농부의 닭장에 너무 가까이 갔다가 덫에 걸렸다. 틀림없이 여우는 배가 고팠겠지만, 그렇다고 그것이 도둑질을 해도 되는 핑계가 되지는 않았다. 일찍 일어난 수탉 한 마리가 무슨 일이 일어났는지 알아차렸다. 수탉은 여우가 자기에게 덤벼들 수 없다는 것을 알았기 때문에, 자기 적을 잘 보려고 조금 더 가까이 다가갔다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5"
+      ],
+      "ko": "여우는 빠져나갈 실낱같은 기회를 보았다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "\"친애하는 친구여,\" 여우가 말했다. \"나는 아픈 친척을 찾아가던 길이었는데, 그만 이 끈에 걸려 넘어져서 온통 엉켜 버렸지 뭔가. 하지만 제발 아무한테도 이 일을 말하지 말아 주게. 나는 누구에게든 슬픔을 주는 게 싫다네. 그리고 이 끈쯤은 곧 갉아서 끊어 버릴 수 있을 거야.\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s9",
+        "s10"
+      ],
+      "ko": "그러나 수탉은 그렇게 쉽게 속아 넘어갈 상대가 아니었다. 수탉은 곧 닭장 마당 전체를 깨워 소란을 일으켰고, 농부가 달려 나왔을 때 여우 씨는 그것으로 끝장이었다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s11"
+      ],
+      "ko": "악한 자는 도움을 받을 자격이 없다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Fox was caught in a trap one fine morning, because he had got too near the Farmer's hen house.",
+      "ko": "어느 화창한 아침, 여우 한 마리가 농부의 닭장에 너무 가까이 갔다가 덫에 걸렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "No doubt he was hungry, but that was not an excuse for stealing.",
+      "ko": "틀림없이 여우는 배가 고팠겠지만, 그렇다고 그것이 도둑질을 해도 되는 핑계가 되지는 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "A Cock, rising early, discovered what had happened.",
+      "ko": "일찍 일어난 수탉 한 마리가 무슨 일이 일어났는지 알아차렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "He knew the Fox could not get at him, so he went a little closer to get a good look at his enemy.",
+      "ko": "수탉은 여우가 자기에게 덤벼들 수 없다는 것을 알았기 때문에, 자기 적을 잘 보려고 조금 더 가까이 다가갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "The Fox saw a slender chance of escape.",
+      "ko": "여우는 빠져나갈 실낱같은 기회를 보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "\"Dear friend,\" he said, \"I was just on my way to visit a sick relative, when I stumbled into this string and got all tangled up.",
+      "ko": "\"친애하는 친구여,\" 여우가 말했다. \"나는 아픈 친척을 찾아가던 길이었는데, 그만 이 끈에 걸려 넘어져서 온통 엉켜 버렸지 뭔가.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "But please do not tell anybody about it.",
+      "ko": "하지만 제발 아무한테도 이 일을 말하지 말아 주게.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "I dislike causing sorrow to anybody, and I am sure I can soon gnaw this string to pieces.\"",
+      "ko": "나는 누구에게든 슬픔을 주는 게 싫다네. 그리고 이 끈쯤은 곧 갉아서 끊어 버릴 수 있을 거야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "But the Cock was not to be so easily fooled.",
+      "ko": "그러나 수탉은 그렇게 쉽게 속아 넘어갈 상대가 아니었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "He soon roused the whole hen yard, and when the Farmer came running out, that was the end of Mr. Fox.",
+      "ko": "수탉은 곧 닭장 마당 전체를 깨워 소란을 일으켰고, 농부가 달려 나왔을 때 여우 씨는 그것으로 끝장이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p5",
+      "en": "The wicked deserve no aid.",
+      "ko": "악한 자는 도움을 받을 자격이 없다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "no doubt",
+      "pos": "phrase",
+      "meaningKo": "틀림없이, 아마도 분명히",
+      "ipa": "/noʊ daʊt/",
+      "synonyms": [
+        "surely",
+        "certainly"
+      ],
+      "matchText": "No doubt",
+      "sentenceId": "s2",
+      "example": {
+        "en": "No doubt you are tired after the long trip.",
+        "ko": "긴 여행을 했으니 틀림없이 피곤하겠구나."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "get at",
+      "pos": "phrasal-verb",
+      "meaningKo": "~에게 닿다, ~에게 덤벼들다",
+      "ipa": "/ɡɛt æt/",
+      "synonyms": [
+        "reach"
+      ],
+      "matchText": "get at",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Put the cookies where the dog can't get at them.",
+        "ko": "개가 닿지 못하는 곳에 과자를 두어라."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "slender",
+      "pos": "adjective",
+      "meaningKo": "(가능성이) 희박한, 아주 적은",
+      "ipa": "/ˈslɛndər/",
+      "synonyms": [
+        "slim",
+        "small"
+      ],
+      "matchText": "slender",
+      "sentenceId": "s5",
+      "example": {
+        "en": "We have only a slender chance of winning.",
+        "ko": "우리가 이길 가능성은 아주 희박하다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "gnaw",
+      "pos": "verb",
+      "meaningKo": "갉아먹다, 쏠다",
+      "ipa": "/nɔː/",
+      "synonyms": [
+        "chew",
+        "nibble"
+      ],
+      "matchText": "gnaw",
+      "sentenceId": "s8",
+      "example": {
+        "en": "The mouse gnawed a hole in the box.",
+        "ko": "쥐가 상자를 갉아 구멍을 냈다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "rouse",
+      "pos": "verb",
+      "meaningKo": "(잠을) 깨우다, (사람들을) 들고일어나게 하다",
+      "ipa": "/raʊz/",
+      "synonyms": [
+        "wake",
+        "stir up"
+      ],
+      "matchText": "roused",
+      "sentenceId": "s10",
+      "example": {
+        "en": "The fire alarm roused everyone in the building.",
+        "ko": "화재 경보가 건물 안의 모두를 깨웠다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Fox",
+          "role": "S",
+          "sub": false,
+          "ko": "여우 한 마리가"
+        },
+        {
+          "text": "was caught",
+          "role": "V",
+          "sub": false,
+          "ko": "걸렸다"
+        },
+        {
+          "text": "in a trap",
+          "role": "M",
+          "sub": false,
+          "ko": "덫에"
+        },
+        {
+          "text": "one fine morning,",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 화창한 아침"
+        },
+        {
+          "text": "because",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "had got",
+          "role": "V",
+          "sub": true,
+          "ko": "갔었기 (때문에)"
+        },
+        {
+          "text": "too near the Farmer's hen house.",
+          "role": "M",
+          "sub": true,
+          "ko": "농부의 닭장에 너무 가까이"
+        }
+      ],
+      "skeleton": "A Fox was caught",
+      "explanation": "뼈대는 'A Fox was caught(여우가 잡혔다)'라는 수동태예요. because절은 잡힌 이유인데, 덫에 걸린 것보다 '먼저' 닭장에 다가갔기 때문에 과거완료 had got을 썼어요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "He",
+          "role": "S",
+          "sub": false,
+          "ko": "그(수탉)는"
+        },
+        {
+          "text": "knew",
+          "role": "V",
+          "sub": false,
+          "ko": "알았다"
+        },
+        {
+          "text": "the Fox",
+          "role": "S",
+          "sub": true,
+          "ko": "여우가"
+        },
+        {
+          "text": "could not get at",
+          "role": "V",
+          "sub": true,
+          "ko": "덤벼들 수 없다는 것을"
+        },
+        {
+          "text": "him,",
+          "role": "O",
+          "sub": true,
+          "ko": "자기에게"
+        },
+        {
+          "text": "so",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "went",
+          "role": "V",
+          "sub": false,
+          "ko": "갔다"
+        },
+        {
+          "text": "a little closer",
+          "role": "M",
+          "sub": false,
+          "ko": "조금 더 가까이"
+        },
+        {
+          "text": "to get a good look at his enemy.",
+          "role": "M",
+          "sub": false,
+          "ko": "자기 적을 잘 보려고"
+        }
+      ],
+      "skeleton": "He knew ..., so he went",
+      "explanation": "knew 뒤에 접속사 that이 생략되어 'the Fox could not get at him'이 통째로 목적어(명사절)가 되었어요. so 뒤는 그 결과이고, 'to get a good look at'은 '~을 잘 보려고'라는 목적을 나타내는 to부정사예요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "He",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "soon",
+          "role": "M",
+          "sub": false,
+          "ko": "곧"
+        },
+        {
+          "text": "roused",
+          "role": "V",
+          "sub": false,
+          "ko": "깨웠다"
+        },
+        {
+          "text": "the whole hen yard,",
+          "role": "O",
+          "sub": false,
+          "ko": "닭장 마당 전체를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "the Farmer",
+          "role": "S",
+          "sub": true,
+          "ko": "농부가"
+        },
+        {
+          "text": "came running out,",
+          "role": "V",
+          "sub": true,
+          "ko": "달려 나왔다"
+        },
+        {
+          "text": "that",
+          "role": "S",
+          "sub": false,
+          "ko": "그것이"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "the end of Mr. Fox.",
+          "role": "C",
+          "sub": false,
+          "ko": "여우 씨의 끝"
+        }
+      ],
+      "skeleton": "He roused the hen yard, and that was the end",
+      "explanation": "앞 문장 'He soon roused the whole hen yard'와 뒤 문장 'that was the end of Mr. Fox'가 and로 이어졌어요. 'came running out'은 'come + -ing(~하며 오다)'로 '달려 나왔다'라는 뜻이고, that은 앞에서 말한 상황 전체를 가리켜요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거완료 had + 과거분사",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "had got too near"
+      ],
+      "explanation": "'had + 과거분사'는 과거의 어떤 일보다 '더 먼저' 일어난 일을 나타내요. 여우가 덫에 걸린 것(과거)보다 닭장에 너무 가까이 간 것이 먼저라서 had got을 썼어요. (got은 영국식 과거분사로, 미국에서는 gotten도 써요.)",
+      "example": {
+        "en": "When I arrived, the train had left.",
+        "ko": "내가 도착했을 때 기차는 이미 떠나 버렸다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "be to 용법 (not to be + 과거분사)",
+      "tags": [
+        "to부정사",
+        "수동태"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "was not to be so easily fooled"
+      ],
+      "explanation": "'be + to부정사'는 가능·예정·운명 등을 나타내요. 여기서는 가능의 뜻으로, 'was not to be fooled'는 '속을 수 없었다, 속을 상대가 아니었다'라는 뜻이에요. to 뒤에 'be + 과거분사'가 와서 수동의 의미(속다 = 속임을 당하다)가 돼요.",
+      "example": {
+        "en": "The key was not to be found anywhere.",
+        "ko": "열쇠는 어디에서도 찾을 수 없었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "동명사를 목적어로 쓰는 동사 dislike",
+      "tags": [
+        "동명사"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "dislike causing"
+      ],
+      "explanation": "dislike(싫어하다)는 뒤에 to부정사가 아니라 동명사(-ing)를 목적어로 써요. 'dislike causing sorrow'는 '슬픔을 일으키는 것을 싫어하다'예요. enjoy, finish, avoid도 같은 동사예요.",
+      "example": {
+        "en": "I dislike waiting in long lines.",
+        "ko": "나는 긴 줄에서 기다리는 것을 싫어한다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "fox": {
+      "lemma": "fox",
+      "pos": "noun",
+      "ko": "여우",
+      "form": null,
+      "ipa": "/fɑːks/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(수동태) ~되다; ~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "caught": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "(덫에) 걸리게 하다, 잡다",
+      "form": "과거분사",
+      "synonyms": [
+        "trapped",
+        "captured"
+      ],
+      "ipa": "/kɑːt/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "trap": {
+      "lemma": "trap",
+      "pos": "noun",
+      "ko": "덫",
+      "form": null,
+      "synonyms": [
+        "snare"
+      ],
+      "ipa": "/træp/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느 (one fine morning: 어느 화창한 아침)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "화창한, 맑은",
+      "form": null,
+      "synonyms": [
+        "bright",
+        "sunny"
+      ],
+      "ipa": "/faɪn/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(어떤 곳에) 가다, 이르다",
+      "form": "과거분사",
+      "synonyms": [
+        "come",
+        "gone"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "너무",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "preposition",
+      "ko": "~ 가까이에",
+      "form": null,
+      "ipa": "/nɪr/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "farmer's": {
+      "lemma": "farmer",
+      "pos": "noun",
+      "ko": "농부의",
+      "form": "소유격",
+      "ipa": "/ˈfɑːrmərz/"
+    },
+    "hen": {
+      "lemma": "hen",
+      "pos": "noun",
+      "ko": "암탉 (hen house: 닭장, hen yard: 닭장 마당)",
+      "form": null,
+      "synonyms": [
+        "chicken"
+      ],
+      "ipa": "/hɛn/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "(동물의) 집, 우리",
+      "form": null,
+      "synonyms": [
+        "coop",
+        "shed"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "noun",
+      "ko": "의심 (no doubt: 틀림없이)",
+      "form": null,
+      "synonyms": [
+        "question",
+        "uncertainty"
+      ],
+      "ipa": "/daʊt/"
+    },
+    "hungry": {
+      "lemma": "hungry",
+      "pos": "adjective",
+      "ko": "배고픈",
+      "form": null,
+      "synonyms": [
+        "starving"
+      ],
+      "ipa": "/ˈhʌŋɡri/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것 (앞에서 말한 일을 가리킴)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "excuse": {
+      "lemma": "excuse",
+      "pos": "noun",
+      "ko": "핑계, 변명",
+      "form": null,
+      "synonyms": [
+        "reason",
+        "pretext"
+      ],
+      "ipa": "/ɪksˈkjuːs/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "stealing": {
+      "lemma": "steal",
+      "pos": "verb",
+      "ko": "훔치다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "thieving",
+        "robbing"
+      ],
+      "ipa": "/ˈstiːlɪŋ/"
+    },
+    "cock": {
+      "lemma": "cock",
+      "pos": "noun",
+      "ko": "수탉",
+      "form": null,
+      "synonyms": [
+        "rooster"
+      ],
+      "ipa": "/kɑːk/"
+    },
+    "rising": {
+      "lemma": "rise",
+      "pos": "verb",
+      "ko": "(잠자리에서) 일어나다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "getting up",
+        "waking"
+      ],
+      "ipa": "/ˈraɪzɪŋ/"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adverb",
+      "ko": "일찍",
+      "form": null,
+      "ipa": "/ˈɜːrli/"
+    },
+    "discovered": {
+      "lemma": "discover",
+      "pos": "verb",
+      "ko": "알아차리다, 발견하다",
+      "form": "과거형",
+      "synonyms": [
+        "found out",
+        "noticed"
+      ],
+      "ipa": "/dɪˈskʌvərd/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "~한 것, 무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "happened": {
+      "lemma": "happen",
+      "pos": "verb",
+      "ko": "일어나다",
+      "form": "과거형",
+      "synonyms": [
+        "occurred",
+        "took place"
+      ],
+      "ipa": "/ˈhæpənd/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": "과거형",
+      "synonyms": [
+        "realized",
+        "understood"
+      ],
+      "ipa": "/nuː/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get at) ~에게 닿다; (get a look) 보다",
+      "form": null,
+      "synonyms": [
+        "reach"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에게, ~을 (get at, look at)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": "과거형",
+      "synonyms": [
+        "moved"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adverb",
+      "ko": "(a little) 조금, 약간",
+      "form": null,
+      "synonyms": [
+        "slightly"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "closer": {
+      "lemma": "close",
+      "pos": "adverb",
+      "ko": "가까이",
+      "form": "비교급",
+      "synonyms": [
+        "nearer"
+      ],
+      "ipa": "/ˈkloʊsər/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은, 충분한",
+      "form": null,
+      "synonyms": [
+        "proper",
+        "close"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "noun",
+      "ko": "봄, 살펴봄 (get a good look at: 잘 살펴보다)",
+      "form": null,
+      "synonyms": [
+        "glance",
+        "view"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "enemy": {
+      "lemma": "enemy",
+      "pos": "noun",
+      "ko": "적",
+      "form": null,
+      "synonyms": [
+        "foe"
+      ],
+      "ipa": "/ˈɛnəmi/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거형",
+      "synonyms": [
+        "noticed",
+        "spotted"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "slender": {
+      "lemma": "slender",
+      "pos": "adjective",
+      "ko": "(가능성이) 희박한, 아주 적은",
+      "form": null,
+      "synonyms": [
+        "slim",
+        "small"
+      ],
+      "ipa": "/ˈslɛndər/"
+    },
+    "chance": {
+      "lemma": "chance",
+      "pos": "noun",
+      "ko": "기회, 가능성",
+      "form": null,
+      "synonyms": [
+        "opportunity"
+      ],
+      "ipa": "/tʃæns/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "escape": {
+      "lemma": "escape",
+      "pos": "noun",
+      "ko": "탈출, 도망",
+      "form": null,
+      "synonyms": [
+        "getaway",
+        "flight"
+      ],
+      "ipa": "/ɪˈskeɪp/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "친애하는, 사랑하는",
+      "form": null,
+      "synonyms": [
+        "beloved"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "friend": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": null,
+      "synonyms": [
+        "pal",
+        "companion"
+      ],
+      "ipa": "/frɛnd/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "막, 마침",
+      "form": null,
+      "ipa": "/dʒʌst/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~하는 중에 (on my way: 가는 길에)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길",
+      "form": null,
+      "synonyms": [
+        "path",
+        "route"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "visit": {
+      "lemma": "visit",
+      "pos": "verb",
+      "ko": "찾아가다, 방문하다",
+      "form": null,
+      "synonyms": [
+        "call on",
+        "see"
+      ],
+      "ipa": "/ˈvɪzɪt/"
+    },
+    "sick": {
+      "lemma": "sick",
+      "pos": "adjective",
+      "ko": "아픈",
+      "form": null,
+      "synonyms": [
+        "ill",
+        "unwell"
+      ],
+      "ipa": "/sɪk/"
+    },
+    "relative": {
+      "lemma": "relative",
+      "pos": "noun",
+      "ko": "친척",
+      "form": null,
+      "synonyms": [
+        "relation",
+        "kin"
+      ],
+      "ipa": "/ˈrɛlətɪv/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~하던 참에, 그때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "stumbled": {
+      "lemma": "stumble",
+      "pos": "verb",
+      "ko": "걸려 넘어지다 (stumble into: 잘못 걸려들다)",
+      "form": "과거형",
+      "synonyms": [
+        "tripped",
+        "blundered"
+      ],
+      "ipa": "/ˈstʌmbəld/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "string": {
+      "lemma": "string",
+      "pos": "noun",
+      "ko": "끈, 줄",
+      "form": null,
+      "synonyms": [
+        "cord",
+        "twine"
+      ],
+      "ipa": "/strɪŋ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "완전히, 온통",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "tangled": {
+      "lemma": "tangle",
+      "pos": "verb",
+      "ko": "엉키게 하다 (get tangled up: 온통 엉키다)",
+      "form": "과거분사",
+      "synonyms": [
+        "knotted",
+        "twisted"
+      ],
+      "ipa": "/ˈtæŋɡəld/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "완전히 (tangled up: 꽁꽁 엉킨)",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "부디, 제발",
+      "form": null,
+      "ipa": "/pliːz/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(do not: 부정 명령문을 만듦)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다, 알리다",
+      "form": null,
+      "synonyms": [
+        "inform"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "anybody": {
+      "lemma": "anybody",
+      "pos": "pronoun",
+      "ko": "누구든",
+      "form": null,
+      "ipa": "/ˈɛnibədi/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "dislike": {
+      "lemma": "dislike",
+      "pos": "verb",
+      "ko": "싫어하다",
+      "form": null,
+      "synonyms": [
+        "hate"
+      ],
+      "ipa": "/dɪˈslaɪk/"
+    },
+    "causing": {
+      "lemma": "cause",
+      "pos": "verb",
+      "ko": "일으키다, 끼치다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "bringing",
+        "creating"
+      ],
+      "ipa": "/ˈkɑːzɪŋ/"
+    },
+    "sorrow": {
+      "lemma": "sorrow",
+      "pos": "noun",
+      "ko": "슬픔",
+      "form": null,
+      "synonyms": [
+        "sadness",
+        "grief"
+      ],
+      "ipa": "/ˈsɑːroʊ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재형",
+      "ipa": "/æm/"
+    },
+    "sure": {
+      "lemma": "sure",
+      "pos": "adjective",
+      "ko": "확신하는",
+      "form": null,
+      "synonyms": [
+        "certain",
+        "confident"
+      ],
+      "ipa": "/ʃʊr/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "ipa": "/suːn/"
+    },
+    "gnaw": {
+      "lemma": "gnaw",
+      "pos": "verb",
+      "ko": "갉아먹다, 쏠다",
+      "form": null,
+      "synonyms": [
+        "chew",
+        "nibble"
+      ],
+      "ipa": "/nɔː/"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "ko": "조각 (to pieces: 산산조각으로)",
+      "form": "복수형",
+      "synonyms": [
+        "bits",
+        "fragments"
+      ],
+      "ipa": "/ˈpiːsəz/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(be to be + 과거분사) ~될 수 있다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "adverb",
+      "ko": "쉽게",
+      "form": null,
+      "synonyms": [
+        "readily"
+      ],
+      "ipa": "/ˈiːzəli/"
+    },
+    "fooled": {
+      "lemma": "fool",
+      "pos": "verb",
+      "ko": "속이다",
+      "form": "과거분사",
+      "synonyms": [
+        "tricked",
+        "deceived"
+      ],
+      "ipa": "/fuːld/"
+    },
+    "roused": {
+      "lemma": "rouse",
+      "pos": "verb",
+      "ko": "깨우다, 들고일어나게 하다",
+      "form": "과거형",
+      "synonyms": [
+        "woke",
+        "stirred up"
+      ],
+      "ipa": "/raʊzd/"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "ko": "전체의, 온",
+      "form": null,
+      "synonyms": [
+        "entire"
+      ],
+      "ipa": "/hoʊl/"
+    },
+    "yard": {
+      "lemma": "yard",
+      "pos": "noun",
+      "ko": "마당 (hen yard: 닭장 마당)",
+      "form": null,
+      "synonyms": [
+        "court",
+        "enclosure"
+      ],
+      "ipa": "/jɑːrd/"
+    },
+    "farmer": {
+      "lemma": "farmer",
+      "pos": "noun",
+      "ko": "농부",
+      "form": null,
+      "synonyms": [
+        "peasant"
+      ],
+      "ipa": "/ˈfɑːrmər/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다 (come running out: 달려 나오다)",
+      "form": "과거형",
+      "synonyms": [
+        "arrived"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "running": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달리다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "dashing",
+        "rushing"
+      ],
+      "ipa": "/ˈrʌnɪŋ/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "noun",
+      "ko": "끝, 최후",
+      "form": null,
+      "synonyms": [
+        "finish"
+      ],
+      "ipa": "/ɛnd/"
+    },
+    "mr": {
+      "lemma": "Mr.",
+      "pos": "noun",
+      "ko": "~씨 (남성 존칭)",
+      "form": "줄임말",
+      "ipa": "/ˈmɪstər/"
+    },
+    "wicked": {
+      "lemma": "wicked",
+      "pos": "adjective",
+      "ko": "사악한, 못된 (the wicked: 악한 사람들)",
+      "form": null,
+      "synonyms": [
+        "evil",
+        "cruel"
+      ],
+      "ipa": "/ˈwɪkəd/"
+    },
+    "deserve": {
+      "lemma": "deserve",
+      "pos": "verb",
+      "ko": "~받을 만하다, ~받아 마땅하다",
+      "form": null,
+      "synonyms": [
+        "merit",
+        "earn"
+      ],
+      "ipa": "/dɪˈzɜːrv/"
+    },
+    "aid": {
+      "lemma": "aid",
+      "pos": "noun",
+      "ko": "도움, 원조",
+      "form": null,
+      "synonyms": [
+        "help",
+        "assistance"
+      ],
+      "ipa": "/eɪd/"
+    }
+  }
+}
