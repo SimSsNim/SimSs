@@ -332,3 +332,5 @@ textarea { resize: vertical; margin-bottom: 10px; }
 .ach-tabs { margin-bottom: 8px; }
 .b-date { font-size: 10px; color: #ffd43b; margin-top: 2px; }
 .badge.got .b-desc { color: #cfd5f6; }
+.stat-filter { margin: 2px 0 8px; }
+.tab-chip.all-done:not(.on) { border-color: rgba(81, 227, 164, 0.5); color: #b8f5da; }

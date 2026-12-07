@@ -2,7 +2,7 @@ import * as C from './core.js';
 import * as A from './avatar.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-8'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-9'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -14,6 +14,7 @@ const ui = {
   tplArea: 'all',
   closetSlot: 'gender',
   achCat: 'all',
+  todayStat: 'all',
   showQuickAdd: false,
 };
 
@@ -236,6 +237,22 @@ function renderToday() {
   else statusText = `클리어까지 <b>${remain}개</b> 남음${hard ? ' · <span class="bad">미완료 시 패널티</span>' : ''}`;
   const day = C.planDay(state, today);
   const sorted = [...list].sort((a, b) => (b.penalty ? 1 : 0) - (a.penalty ? 1 : 0));
+  // 능력치별로 골라 보기(보기만 바뀌고 클리어 계산은 전체 기준)
+  const logToday = state.log[today];
+  const isDone = (q) => !!logToday && logToday.done[q.id] != null;
+  const statsHere = C.STATS.filter((st) => list.some((q) => q.stat === st.id));
+  if (ui.todayStat !== 'all' && !statsHere.some((st) => st.id === ui.todayStat)) ui.todayStat = 'all';
+  const shown = ui.todayStat === 'all' ? sorted : sorted.filter((q) => q.stat === ui.todayStat);
+  const filterChips =
+    statsHere.length > 1
+      ? `<div class="tabs-scroll stat-filter">${[{ id: 'all', icon: '📋', name: '전체' }, ...statsHere]
+          .map((st) => {
+            const qs = st.id === 'all' ? list : list.filter((q) => q.stat === st.id);
+            const d = qs.filter(isDone).length;
+            return `<button class="tab-chip ${ui.todayStat === st.id ? 'on' : ''} ${d === qs.length ? 'all-done' : ''}" data-action="today-stat" data-id="${st.id}" aria-pressed="${ui.todayStat === st.id}">${st.icon} ${st.name} <small>${d}/${qs.length}</small></button>`;
+          })
+          .join('')}</div>`
+      : '';
 
   return `
   <section class="player card">
@@ -256,7 +273,8 @@ function renderToday() {
       <div><div class="sys-title plain">DAILY QUEST · DAY ${day}/${C.PLAN_DAYS}</div>
       <div class="today-date">${fmtDate(today)}</div>
       <div class="status-text">${statusText}</div></div></div>
-    <ul class="quests">${sorted.map((q) => questItem(q, today, true)).join('') || '<li class="empty">퀘스트가 없습니다.</li>'}</ul>
+    ${filterChips}
+    <ul class="quests">${shown.map((q) => questItem(q, today, true)).join('') || '<li class="empty">퀘스트가 없습니다.</li>'}</ul>
     ${
       ui.showQuickAdd
         ? `<form class="quick-add" data-form="quick-add">
@@ -714,6 +732,9 @@ document.addEventListener('click', (e) => {
       save();
       return render();
     }
+    case 'today-stat':
+      ui.todayStat = t.dataset.id;
+      return render();
     case 'ach-cat':
       ui.achCat = t.dataset.id;
       return render();
