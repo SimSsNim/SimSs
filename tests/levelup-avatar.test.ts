@@ -65,3 +65,13 @@ describe('levelup 꾸미기', () => {
     }
   });
 });
+
+describe('도트 캐릭터', () => {
+  it('남성 헤어와 대머리가 있고 32x32 격자로 그린다', () => {
+    const hair = A.ITEMS.hair.map((h: { id: string }) => h.id);
+    expect(hair).toEqual(expect.arrayContaining(['bald', 'twoblock', 'buzz', 'dandy', 'spiky', 'slick', 'perm', 'mohawk']));
+    const svg = A.renderAvatar({ ...A.defaultLook('male'), hair: 'bald' });
+    expect(svg).toContain('viewBox="0 0 32 32"');
+    expect(svg).toContain('crispEdges');
+  });
+});
