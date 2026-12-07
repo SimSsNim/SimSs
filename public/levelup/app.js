@@ -2,7 +2,7 @@ import * as C from './core.js';
 import * as A from './avatar.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-6'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-7'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
