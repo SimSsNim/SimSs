@@ -1,0 +1,1063 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-08-L1-3",
+  "date": "2026-12-08",
+  "level": 1,
+  "title": "The Ant and the Dove",
+  "titleKo": "개미와 비둘기",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_33_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_33_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Jill Engle",
+    "durationSec": 380,
+    "startSec": 333,
+    "endSec": 372,
+    "note": "LibriVox The Aesop for Children, 33번 트랙(4개 우화 묶음, 6:20, 네 번째(마지막) 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 104,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "비둘기 한 마리가 개미 한 마리가 시냇물에 빠지는 것을 보았다. 개미는 둑에 닿으려고 애썼지만 헛수고였고, 이를 불쌍히 여긴 비둘기는 개미 바로 옆에 지푸라기 한 가닥을 떨어뜨려 주었다. 배가 난파된 선원이 부러진 돛대 조각에 매달리듯 그 지푸라기에 꼭 매달려, 개미는 무사히 물가까지 떠내려갔다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "얼마 뒤, 개미는 한 남자가 돌로 비둘기를 죽이려고 준비하는 것을 보았다. 그런데 그가 돌을 막 던지려는 순간 개미가 그의 발뒤꿈치를 물었고, 그 아픔 때문에 그는 겨냥을 빗나갔으며, 깜짝 놀란 비둘기는 멀리 떨어진 숲으로 무사히 날아갔다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "친절은 결코 헛되지 않다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Dove saw an Ant fall into a brook.",
+      "ko": "비둘기 한 마리가 개미 한 마리가 시냇물에 빠지는 것을 보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The Ant struggled in vain to reach the bank, and in pity, the Dove dropped a blade of straw close beside it.",
+      "ko": "개미는 둑에 닿으려고 애썼지만 헛수고였고, 이를 불쌍히 여긴 비둘기는 개미 바로 옆에 지푸라기 한 가닥을 떨어뜨려 주었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Clinging to the straw like a shipwrecked sailor to a broken spar, the Ant floated safely to shore.",
+      "ko": "배가 난파된 선원이 부러진 돛대 조각에 매달리듯 그 지푸라기에 꼭 매달려, 개미는 무사히 물가까지 떠내려갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Soon after, the Ant saw a man getting ready to kill the Dove with a stone.",
+      "ko": "얼마 뒤, 개미는 한 남자가 돌로 비둘기를 죽이려고 준비하는 것을 보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "But just as he cast the stone, the Ant stung him in the heel, so that the pain made him miss his aim, and the startled Dove flew to safety in a distant wood.",
+      "ko": "그런데 그가 돌을 막 던지려는 순간 개미가 그의 발뒤꿈치를 물었고, 그 아픔 때문에 그는 겨냥을 빗나갔으며, 깜짝 놀란 비둘기는 멀리 떨어진 숲으로 무사히 날아갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "A kindness is never wasted.",
+      "ko": "친절은 결코 헛되지 않다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "in vain",
+      "pos": "idiom",
+      "meaningKo": "헛되이, 보람 없이",
+      "ipa": "/ɪn veɪn/",
+      "synonyms": [
+        "uselessly",
+        "without success"
+      ],
+      "matchText": "in vain",
+      "sentenceId": "s2",
+      "example": {
+        "en": "He tried in vain to open the door.",
+        "ko": "그는 문을 열려고 했지만 헛수고였다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "in pity",
+      "pos": "phrase",
+      "meaningKo": "불쌍히 여겨서, 가엾게 여겨",
+      "ipa": "/ɪn ˈpɪti/",
+      "synonyms": [
+        "out of sympathy",
+        "with compassion"
+      ],
+      "matchText": "in pity",
+      "sentenceId": "s2",
+      "example": {
+        "en": "In pity, she gave the boy some bread.",
+        "ko": "그녀는 소년을 가엾게 여겨 빵을 좀 주었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "cling to",
+      "pos": "phrasal-verb",
+      "meaningKo": "~에 꼭 매달리다, 달라붙다",
+      "ipa": "/klɪŋ tuː/",
+      "synonyms": [
+        "hold on to",
+        "grip"
+      ],
+      "matchText": "Clinging to",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The baby monkey clung to its mother.",
+        "ko": "새끼 원숭이가 어미에게 꼭 매달렸다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "get ready to",
+      "pos": "phrase",
+      "meaningKo": "~할 준비를 하다",
+      "ipa": "/ɡɛt ˈrɛdi tuː/",
+      "synonyms": [
+        "prepare to"
+      ],
+      "matchText": "getting ready to",
+      "sentenceId": "s4",
+      "example": {
+        "en": "We were getting ready to leave.",
+        "ko": "우리는 떠날 준비를 하고 있었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "miss one's aim",
+      "pos": "idiom",
+      "meaningKo": "겨냥을 빗나가다, 과녁을 맞히지 못하다",
+      "ipa": "/mɪs wʌnz eɪm/",
+      "synonyms": [
+        "miss the mark"
+      ],
+      "matchText": "miss his aim",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The hunter missed his aim, and the deer ran away.",
+        "ko": "사냥꾼이 겨냥을 빗나가서 사슴이 달아났다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Dove",
+          "role": "S",
+          "sub": false,
+          "ko": "비둘기 한 마리가"
+        },
+        {
+          "text": "saw",
+          "role": "V",
+          "sub": false,
+          "ko": "보았다"
+        },
+        {
+          "text": "an Ant",
+          "role": "O",
+          "sub": false,
+          "ko": "개미 한 마리가"
+        },
+        {
+          "text": "fall",
+          "role": "OC",
+          "sub": false,
+          "ko": "빠지는 것을"
+        },
+        {
+          "text": "into a brook.",
+          "role": "M",
+          "sub": false,
+          "ko": "시냇물에"
+        }
+      ],
+      "skeleton": "A Dove saw an Ant fall",
+      "explanation": "'see + 목적어 + 동사원형'은 '~가 …하는 것을 보다'라는 뜻이에요. 목적어 an Ant 뒤의 fall이 개미가 '하는 일'을 보충해 주는 목적격 보어예요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "Clinging to the straw",
+          "role": "M",
+          "sub": false,
+          "ko": "지푸라기에 꼭 매달려"
+        },
+        {
+          "text": "like a shipwrecked sailor to a broken spar,",
+          "role": "M",
+          "sub": false,
+          "ko": "난파된 선원이 부러진 돛대에 매달리듯"
+        },
+        {
+          "text": "the Ant",
+          "role": "S",
+          "sub": false,
+          "ko": "개미는"
+        },
+        {
+          "text": "floated",
+          "role": "V",
+          "sub": false,
+          "ko": "떠갔다"
+        },
+        {
+          "text": "safely",
+          "role": "M",
+          "sub": false,
+          "ko": "무사히"
+        },
+        {
+          "text": "to shore.",
+          "role": "M",
+          "sub": false,
+          "ko": "물가로"
+        }
+      ],
+      "skeleton": "the Ant floated",
+      "explanation": "뼈대는 'the Ant floated(개미는 떠갔다)'로 아주 짧아요. 앞의 'Clinging to the straw'는 '지푸라기에 매달린 채'라는 분사구문이고, 'like a shipwrecked sailor (clinging) to a broken spar'는 그 모습을 선원에 빗댄 말이에요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데"
+        },
+        {
+          "text": "just as",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "막 ~하는 순간"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "cast",
+          "role": "V",
+          "sub": true,
+          "ko": "던졌다"
+        },
+        {
+          "text": "the stone,",
+          "role": "O",
+          "sub": true,
+          "ko": "돌을"
+        },
+        {
+          "text": "the Ant",
+          "role": "S",
+          "sub": false,
+          "ko": "개미가"
+        },
+        {
+          "text": "stung",
+          "role": "V",
+          "sub": false,
+          "ko": "물었다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그를"
+        },
+        {
+          "text": "in the heel,",
+          "role": "M",
+          "sub": false,
+          "ko": "발뒤꿈치를"
+        },
+        {
+          "text": "so that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그래서"
+        },
+        {
+          "text": "the pain",
+          "role": "S",
+          "sub": true,
+          "ko": "그 아픔이"
+        },
+        {
+          "text": "made",
+          "role": "V",
+          "sub": true,
+          "ko": "하게 만들었다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "miss his aim,",
+          "role": "OC",
+          "sub": true,
+          "ko": "겨냥을 빗나가게"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "the startled Dove",
+          "role": "S",
+          "sub": true,
+          "ko": "깜짝 놀란 비둘기는"
+        },
+        {
+          "text": "flew",
+          "role": "V",
+          "sub": true,
+          "ko": "날아갔다"
+        },
+        {
+          "text": "to safety",
+          "role": "M",
+          "sub": true,
+          "ko": "안전한 곳으로"
+        },
+        {
+          "text": "in a distant wood.",
+          "role": "M",
+          "sub": true,
+          "ko": "멀리 있는 숲으로"
+        }
+      ],
+      "skeleton": "the Ant stung him",
+      "explanation": "뼈대는 'the Ant stung him(개미가 그를 물었다)'. 'just as ~'는 '막 ~하는 순간에'라는 때를 나타내고, 'so that ~'은 '그래서 ~했다'라는 결과를 이어 줘요. 'made him miss'는 '그가 빗나가게 만들었다'예요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "지각동사 see + 목적어 + 동사원형/-ing",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "saw a man getting ready"
+      ],
+      "explanation": "see 같은 '보다' 동사 뒤에 '목적어 + -ing'를 쓰면 '~가 …하고 있는 것을 보다'라는 뜻이에요. 첫 문장의 'saw an Ant fall'처럼 동사원형을 쓰면 동작 전체를, -ing를 쓰면 진행 중인 모습을 본 느낌이에요.",
+      "example": {
+        "en": "I saw my brother running to school.",
+        "ko": "나는 남동생이 학교로 뛰어가는 것을 보았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "사역동사 make + 목적어 + 동사원형",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "made him miss"
+      ],
+      "explanation": "'make + 목적어 + 동사원형'은 '~가 …하게 만들다'라는 뜻이에요. 아픔이 남자를 '빗나가게 만들었다'는 말로, miss 앞에 to를 붙이지 않아요.",
+      "example": {
+        "en": "The joke made everyone laugh.",
+        "ko": "그 농담은 모두를 웃게 만들었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "to부정사 (~하려고, ~하기 위해)",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "to reach the bank"
+      ],
+      "explanation": "'to + 동사원형'이 '~하려고'라는 목적을 나타내요. 개미가 '둑에 닿으려고' 애썼다는 뜻이에요.",
+      "example": {
+        "en": "She went to the library to borrow a book.",
+        "ko": "그녀는 책을 빌리려고 도서관에 갔다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "dove": {
+      "lemma": "dove",
+      "pos": "noun",
+      "ko": "비둘기",
+      "form": null,
+      "synonyms": [
+        "pigeon"
+      ],
+      "ipa": "/dʌv/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거형",
+      "synonyms": [
+        "noticed",
+        "spotted"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "ant": {
+      "lemma": "ant",
+      "pos": "noun",
+      "ko": "개미",
+      "form": null,
+      "ipa": "/ænt/"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "떨어지다, 빠지다",
+      "form": null,
+      "synonyms": [
+        "drop",
+        "tumble"
+      ],
+      "ipa": "/fɔːl/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "brook": {
+      "lemma": "brook",
+      "pos": "noun",
+      "ko": "시내, 개울",
+      "form": null,
+      "synonyms": [
+        "stream",
+        "creek"
+      ],
+      "ipa": "/brʊk/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "struggled": {
+      "lemma": "struggle",
+      "pos": "verb",
+      "ko": "애쓰다, 버둥거리다",
+      "form": "과거형",
+      "synonyms": [
+        "strove",
+        "fought"
+      ],
+      "ipa": "/ˈstrʌɡəld/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에; ~의 상태로 (in pity, in vain)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "vain": {
+      "lemma": "vain",
+      "pos": "adjective",
+      "ko": "헛된 (in vain: 헛되이)",
+      "form": null,
+      "synonyms": [
+        "useless",
+        "futile"
+      ],
+      "ipa": "/veɪn/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~으로, ~에; (to부정사) ~하기 위해",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "verb",
+      "ko": "~에 닿다, 이르다",
+      "form": null,
+      "synonyms": [
+        "get to",
+        "arrive at"
+      ],
+      "ipa": "/riːtʃ/"
+    },
+    "bank": {
+      "lemma": "bank",
+      "pos": "noun",
+      "ko": "둑, 물가",
+      "form": null,
+      "synonyms": [
+        "shore",
+        "riverside"
+      ],
+      "ipa": "/bæŋk/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "pity": {
+      "lemma": "pity",
+      "pos": "noun",
+      "ko": "불쌍히 여김, 동정 (in pity: 가엾게 여겨)",
+      "form": null,
+      "synonyms": [
+        "sympathy",
+        "compassion"
+      ],
+      "ipa": "/ˈpɪti/"
+    },
+    "dropped": {
+      "lemma": "drop",
+      "pos": "verb",
+      "ko": "떨어뜨리다",
+      "form": "과거형",
+      "synonyms": [
+        "let fall",
+        "released"
+      ],
+      "ipa": "/drɑːpt/"
+    },
+    "blade": {
+      "lemma": "blade",
+      "pos": "noun",
+      "ko": "(풀잎처럼 가늘고 긴) 잎, 한 가닥",
+      "form": null,
+      "synonyms": [
+        "leaf",
+        "stalk"
+      ],
+      "ipa": "/bleɪd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "straw": {
+      "lemma": "straw",
+      "pos": "noun",
+      "ko": "짚, 지푸라기",
+      "form": null,
+      "synonyms": [
+        "stalk"
+      ],
+      "ipa": "/strɔː/"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adverb",
+      "ko": "가까이, 바짝",
+      "form": null,
+      "synonyms": [
+        "near",
+        "nearby"
+      ],
+      "ipa": "/kloʊs/"
+    },
+    "beside": {
+      "lemma": "beside",
+      "pos": "preposition",
+      "ko": "~ 옆에",
+      "form": null,
+      "ipa": "/bɪˈsaɪd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (여기서는 개미)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "clinging": {
+      "lemma": "cling",
+      "pos": "verb",
+      "ko": "(cling to) ~에 꼭 매달리다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "holding",
+        "gripping"
+      ],
+      "ipa": "/ˈklɪŋɪŋ/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~처럼",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "shipwrecked": {
+      "lemma": "shipwrecked",
+      "pos": "adjective",
+      "ko": "(배가) 난파된, 조난당한",
+      "form": null,
+      "synonyms": [
+        "wrecked",
+        "stranded"
+      ],
+      "ipa": "/ˈʃɪpˌrɛkt/"
+    },
+    "sailor": {
+      "lemma": "sailor",
+      "pos": "noun",
+      "ko": "선원, 뱃사람",
+      "form": null,
+      "synonyms": [
+        "seaman",
+        "mariner"
+      ],
+      "ipa": "/ˈseɪlər/"
+    },
+    "broken": {
+      "lemma": "break",
+      "pos": "verb",
+      "ko": "부러지다, 깨지다",
+      "form": "과거분사",
+      "synonyms": [
+        "smashed",
+        "snapped"
+      ],
+      "ipa": "/ˈbroʊkən/"
+    },
+    "spar": {
+      "lemma": "spar",
+      "pos": "noun",
+      "ko": "(배의) 돛대·활대 같은 기둥",
+      "form": null,
+      "synonyms": [
+        "pole",
+        "mast"
+      ],
+      "ipa": "/spɑːr/"
+    },
+    "floated": {
+      "lemma": "float",
+      "pos": "verb",
+      "ko": "(물에) 떠가다",
+      "form": "과거형",
+      "synonyms": [
+        "drifted",
+        "bobbed"
+      ],
+      "ipa": "/ˈfloʊtəd/"
+    },
+    "safely": {
+      "lemma": "safely",
+      "pos": "adverb",
+      "ko": "무사히, 안전하게",
+      "form": null,
+      "synonyms": [
+        "securely",
+        "unharmed"
+      ],
+      "ipa": "/ˈseɪfli/"
+    },
+    "shore": {
+      "lemma": "shore",
+      "pos": "noun",
+      "ko": "물가, 기슭",
+      "form": null,
+      "synonyms": [
+        "bank",
+        "coast"
+      ],
+      "ipa": "/ʃɔːr/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "ipa": "/suːn/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "adverb",
+      "ko": "뒤에, 후에 (soon after: 얼마 뒤)",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "synonyms": [
+        "person",
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "getting": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get ready to) ~할 준비를 하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "becoming"
+      ],
+      "ipa": "/ˈɡɛtɪŋ/"
+    },
+    "ready": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "ko": "준비된",
+      "form": null,
+      "synonyms": [
+        "prepared",
+        "set"
+      ],
+      "ipa": "/ˈrɛdi/"
+    },
+    "kill": {
+      "lemma": "kill",
+      "pos": "verb",
+      "ko": "죽이다",
+      "form": null,
+      "synonyms": [
+        "slay"
+      ],
+      "ipa": "/kɪl/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "stone": {
+      "lemma": "stone",
+      "pos": "noun",
+      "ko": "돌",
+      "form": null,
+      "synonyms": [
+        "rock",
+        "pebble"
+      ],
+      "ipa": "/stoʊn/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "막, 바로",
+      "form": null,
+      "ipa": "/dʒʌst/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "(just as) ~하는 바로 그때",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "cast": {
+      "lemma": "cast",
+      "pos": "verb",
+      "ko": "던지다",
+      "form": "과거형",
+      "synonyms": [
+        "threw",
+        "hurled"
+      ],
+      "ipa": "/kæst/"
+    },
+    "stung": {
+      "lemma": "sting",
+      "pos": "verb",
+      "ko": "(벌레가) 쏘다, 물다",
+      "form": "과거형",
+      "synonyms": [
+        "bit",
+        "pricked"
+      ],
+      "ipa": "/stʌŋ/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "heel": {
+      "lemma": "heel",
+      "pos": "noun",
+      "ko": "발뒤꿈치",
+      "form": null,
+      "ipa": "/hiːl/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "(so that) 그래서, 그 결과",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "(so that) 그 결과 ~하도록",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "pain": {
+      "lemma": "pain",
+      "pos": "noun",
+      "ko": "아픔, 고통",
+      "form": null,
+      "synonyms": [
+        "hurt",
+        "ache"
+      ],
+      "ipa": "/peɪn/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들다",
+      "form": "과거형",
+      "synonyms": [
+        "caused",
+        "forced"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "miss": {
+      "lemma": "miss",
+      "pos": "verb",
+      "ko": "빗나가다, 놓치다",
+      "form": null,
+      "synonyms": [
+        "fail to hit"
+      ],
+      "ipa": "/mɪs/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "aim": {
+      "lemma": "aim",
+      "pos": "noun",
+      "ko": "겨냥, 조준",
+      "form": null,
+      "synonyms": [
+        "target",
+        "mark"
+      ],
+      "ipa": "/eɪm/"
+    },
+    "startled": {
+      "lemma": "startled",
+      "pos": "adjective",
+      "ko": "깜짝 놀란",
+      "form": null,
+      "synonyms": [
+        "alarmed",
+        "frightened"
+      ],
+      "ipa": "/ˈstɑːrtəld/"
+    },
+    "flew": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "날다, 날아가다",
+      "form": "과거형",
+      "synonyms": [
+        "soared",
+        "winged"
+      ],
+      "ipa": "/fluː/"
+    },
+    "safety": {
+      "lemma": "safety",
+      "pos": "noun",
+      "ko": "안전, 안전한 곳",
+      "form": null,
+      "synonyms": [
+        "security",
+        "shelter"
+      ],
+      "ipa": "/ˈseɪfti/"
+    },
+    "distant": {
+      "lemma": "distant",
+      "pos": "adjective",
+      "ko": "먼, 멀리 떨어진",
+      "form": null,
+      "synonyms": [
+        "far-off",
+        "remote"
+      ],
+      "ipa": "/ˈdɪstənt/"
+    },
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "forest"
+      ],
+      "ipa": "/wʊd/"
+    },
+    "kindness": {
+      "lemma": "kindness",
+      "pos": "noun",
+      "ko": "친절, 다정한 행동",
+      "form": null,
+      "synonyms": [
+        "goodness",
+        "generosity"
+      ],
+      "ipa": "/ˈkaɪndnəs/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "wasted": {
+      "lemma": "waste",
+      "pos": "verb",
+      "ko": "낭비하다, 헛되이 하다",
+      "form": "과거분사",
+      "synonyms": [
+        "thrown away",
+        "squandered"
+      ],
+      "ipa": "/ˈweɪstɪd/"
+    }
+  }
+}

@@ -1,0 +1,1144 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-08-L1-2",
+  "date": "2026-12-08",
+  "level": 1,
+  "title": "A Raven and a Swan",
+  "titleKo": "큰까마귀와 백조",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_09_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_09_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "rookieblue",
+    "durationSec": 275,
+    "startSec": 77,
+    "endSec": 134,
+    "note": "LibriVox The Aesop for Children, 09번 트랙(4개 우화 묶음, 4:35, 두 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 135,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "너희도 알다시피 석탄처럼 새까만 큰까마귀 한 마리가 백조를 부러워했는데, 백조의 깃털이 가장 깨끗한 눈처럼 새하얬기 때문이었다. 어리석은 그 새는, 자기도 백조처럼 하루 종일 헤엄치고 물속에 들어가며 물에서 자라는 수초와 식물을 먹고 살면 깃털이 백조의 깃털처럼 하얘질 거라는 생각을 하게 되었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "그래서 그는 숲과 들판에 있던 자기 집을 떠나, 호수와 늪에서 살려고 날아 내려갔다. 그러나 물에 빠져 죽을 뻔할 만큼 하루 종일 씻고 또 씻었지만, 그의 깃털은 여전히 새까맸다. 게다가 그가 먹은 수초가 몸에 맞지 않아서 그는 점점 더 말라 갔고, 마침내 죽고 말았다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "습관을 바꾼다고 타고난 본성이 바뀌지는 않는다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Raven, which you know is black as coal, was envious of the Swan, because her feathers were as white as the purest snow.",
+      "ko": "너희도 알다시피 석탄처럼 새까만 큰까마귀 한 마리가 백조를 부러워했는데, 백조의 깃털이 가장 깨끗한 눈처럼 새하얬기 때문이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The foolish bird got the idea that if he lived like the Swan, swimming and diving all day long and eating the weeds and plants that grow in the water, his feathers would turn white like the Swan's.",
+      "ko": "어리석은 그 새는, 자기도 백조처럼 하루 종일 헤엄치고 물속에 들어가며 물에서 자라는 수초와 식물을 먹고 살면 깃털이 백조의 깃털처럼 하얘질 거라는 생각을 하게 되었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "So he left his home in the woods and fields and flew down to live on the lakes and in the marshes.",
+      "ko": "그래서 그는 숲과 들판에 있던 자기 집을 떠나, 호수와 늪에서 살려고 날아 내려갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "But though he washed and washed all day long, almost drowning himself at it, his feathers remained as black as ever.",
+      "ko": "그러나 물에 빠져 죽을 뻔할 만큼 하루 종일 씻고 또 씻었지만, 그의 깃털은 여전히 새까맸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "And as the water weeds he ate did not agree with him, he got thinner and thinner, and at last he died.",
+      "ko": "게다가 그가 먹은 수초가 몸에 맞지 않아서 그는 점점 더 말라 갔고, 마침내 죽고 말았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "A change of habits will not alter nature.",
+      "ko": "습관을 바꾼다고 타고난 본성이 바뀌지는 않는다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "envious",
+      "pos": "adjective",
+      "meaningKo": "부러워하는, 샘내는 (be envious of: ~을 부러워하다)",
+      "ipa": "/ˈɛnviəs/",
+      "synonyms": [
+        "jealous"
+      ],
+      "matchText": "envious",
+      "sentenceId": "s1",
+      "example": {
+        "en": "She was envious of her sister's new bike.",
+        "ko": "그녀는 언니의 새 자전거를 부러워했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "get the idea",
+      "pos": "idiom",
+      "meaningKo": "~라는 생각을 하게 되다",
+      "ipa": "/ɡɛt ði aɪˈdiːə/",
+      "synonyms": [
+        "come to believe",
+        "think"
+      ],
+      "matchText": "got the idea",
+      "sentenceId": "s2",
+      "example": {
+        "en": "He got the idea that everyone was laughing at him.",
+        "ko": "그는 모두가 자기를 비웃고 있다는 생각을 하게 되었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "marsh",
+      "pos": "noun",
+      "meaningKo": "늪, 습지",
+      "ipa": "/mɑːrʃ/",
+      "synonyms": [
+        "swamp",
+        "wetland"
+      ],
+      "matchText": "marshes",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Many birds live in the marsh.",
+        "ko": "많은 새가 그 습지에 산다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "agree with",
+      "pos": "phrasal-verb",
+      "meaningKo": "(음식·기후가) ~의 몸에 맞다",
+      "ipa": "/əˈɡriː wɪð/",
+      "synonyms": [
+        "suit"
+      ],
+      "matchText": "agree with",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Spicy food doesn't agree with me.",
+        "ko": "매운 음식은 내 몸에 맞지 않는다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "alter",
+      "pos": "verb",
+      "meaningKo": "바꾸다, 달라지게 하다",
+      "ipa": "/ˈɔːltər/",
+      "synonyms": [
+        "change",
+        "modify"
+      ],
+      "matchText": "alter",
+      "sentenceId": "s6",
+      "example": {
+        "en": "Nothing can alter my plan.",
+        "ko": "그 무엇도 내 계획을 바꿀 수 없다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Raven,",
+          "role": "S",
+          "sub": false,
+          "ko": "큰까마귀는"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그것은"
+        },
+        {
+          "text": "you know",
+          "role": "M",
+          "sub": true,
+          "ko": "너희도 알다시피"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "black as coal,",
+          "role": "C",
+          "sub": true,
+          "ko": "석탄처럼 까만"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "envious of the Swan,",
+          "role": "C",
+          "sub": false,
+          "ko": "백조를 부러워하는"
+        },
+        {
+          "text": "because",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "her feathers",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀(백조)의 깃털이"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "as white as the purest snow.",
+          "role": "C",
+          "sub": true,
+          "ko": "가장 깨끗한 눈만큼 하얀"
+        }
+      ],
+      "skeleton": "A Raven was envious of the Swan",
+      "explanation": "뼈대는 'A Raven was envious of the Swan(큰까마귀는 백조를 부러워했다)'. 쉼표 사이의 'which you know is black as coal'은 Raven을 덧붙여 설명하는 관계사절이고, 그 안의 'you know'는 '너희도 알다시피'라는 끼워 넣은 말이에요. because절은 부러워한 이유를 말해요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "And",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~ 때문에"
+        },
+        {
+          "text": "the water weeds",
+          "role": "S",
+          "sub": true,
+          "ko": "수초가"
+        },
+        {
+          "text": "he ate",
+          "role": "M",
+          "sub": true,
+          "ko": "그가 먹은"
+        },
+        {
+          "text": "did not agree",
+          "role": "V",
+          "sub": true,
+          "ko": "맞지 않았다"
+        },
+        {
+          "text": "with him,",
+          "role": "M",
+          "sub": true,
+          "ko": "그에게"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "got",
+          "role": "V",
+          "sub": false,
+          "ko": "되었다"
+        },
+        {
+          "text": "thinner and thinner,",
+          "role": "C",
+          "sub": false,
+          "ko": "점점 더 마르게"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "at last",
+          "role": "M",
+          "sub": false,
+          "ko": "마침내"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "died.",
+          "role": "V",
+          "sub": false,
+          "ko": "죽었다"
+        }
+      ],
+      "skeleton": "he got thinner and thinner, and he died",
+      "explanation": "여기서 as는 '~ 때문에'라는 뜻의 접속사예요. 'he ate'는 앞의 the water weeds를 꾸미는 말로, 관계대명사 that(which)이 생략되었어요. 'got + 형용사'는 '~하게 되다'라는 뜻이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "as + 형용사 + as (~만큼 …한)",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "as white as the purest snow"
+      ],
+      "explanation": "'as + 형용사 + as + 비교 대상'은 '~만큼 …한'이라는 뜻이에요. 백조의 깃털이 '가장 깨끗한 눈만큼 하얗다'는 말이에요. 같은 지문의 'as black as ever(여전히 새까만)'도 같은 형태예요.",
+      "example": {
+        "en": "My dog is as big as a small horse.",
+        "ko": "우리 개는 작은 말만큼 크다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "비교급 and 비교급 (점점 더 ~한)",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "thinner and thinner"
+      ],
+      "explanation": "같은 비교급을 and로 두 번 이으면 '점점 더 ~한'이라는 뜻이 돼요. 까마귀가 '점점 더 말라 갔다'는 말이에요.",
+      "example": {
+        "en": "The days are getting longer and longer.",
+        "ko": "낮이 점점 더 길어지고 있다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "though (비록 ~이지만)",
+      "tags": [
+        "접속사",
+        "부사절"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "though he washed and washed all day long"
+      ],
+      "explanation": "though는 '비록 ~이지만'이라는 뜻의 접속사예요. 하루 종일 씻었는데도 깃털이 그대로였다는, 예상과 다른 결과를 이어 줘요. 'washed and washed'처럼 같은 동사를 반복하면 '계속 ~했다'는 느낌이 나요.",
+      "example": {
+        "en": "Though it was raining, we played soccer.",
+        "ko": "비가 오고 있었지만 우리는 축구를 했다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "raven": {
+      "lemma": "raven",
+      "pos": "noun",
+      "ko": "큰까마귀 (까마귀보다 큰 검은 새)",
+      "form": null,
+      "synonyms": [
+        "crow"
+      ],
+      "ipa": "/ˈreɪvən/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "realize"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "black": {
+      "lemma": "black",
+      "pos": "adjective",
+      "ko": "검은, 까만",
+      "form": null,
+      "synonyms": [
+        "dark"
+      ],
+      "ipa": "/blæk/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~처럼, ~만큼 (as ~ as); ~ 때문에",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "coal": {
+      "lemma": "coal",
+      "pos": "noun",
+      "ko": "석탄",
+      "form": null,
+      "synonyms": [
+        "charcoal"
+      ],
+      "ipa": "/koʊl/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "envious": {
+      "lemma": "envious",
+      "pos": "adjective",
+      "ko": "부러워하는, 샘이 난",
+      "form": null,
+      "synonyms": [
+        "jealous"
+      ],
+      "ipa": "/ˈɛnviəs/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "swan": {
+      "lemma": "swan",
+      "pos": "noun",
+      "ko": "백조",
+      "form": null,
+      "ipa": "/swɑːn/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의 (여기서는 백조의)",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "feathers": {
+      "lemma": "feather",
+      "pos": "noun",
+      "ko": "깃털",
+      "form": "복수형",
+      "synonyms": [
+        "plumes"
+      ],
+      "ipa": "/ˈfɛðərz/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "ko": "흰, 하얀",
+      "form": null,
+      "synonyms": [
+        "snowy",
+        "pale"
+      ],
+      "ipa": "/waɪt/"
+    },
+    "purest": {
+      "lemma": "pure",
+      "pos": "adjective",
+      "ko": "순수한, 깨끗한",
+      "form": "최상급",
+      "synonyms": [
+        "cleanest",
+        "clearest"
+      ],
+      "ipa": "/ˈpjʊrəst/"
+    },
+    "snow": {
+      "lemma": "snow",
+      "pos": "noun",
+      "ko": "눈",
+      "form": null,
+      "synonyms": [
+        "snowfall"
+      ],
+      "ipa": "/snoʊ/"
+    },
+    "foolish": {
+      "lemma": "foolish",
+      "pos": "adjective",
+      "ko": "어리석은",
+      "form": null,
+      "synonyms": [
+        "silly",
+        "stupid"
+      ],
+      "ipa": "/ˈfuːlɪʃ/"
+    },
+    "bird": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새",
+      "form": null,
+      "synonyms": [
+        "fowl"
+      ],
+      "ipa": "/bɜːrd/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(생각을) 품게 되다; ~하게 되다",
+      "form": "과거형",
+      "synonyms": [
+        "formed",
+        "became"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "ko": "생각",
+      "form": null,
+      "synonyms": [
+        "thought",
+        "notion"
+      ],
+      "ipa": "/aɪˈdiːə/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 (생각의 내용을 이끎)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다, 생활하다",
+      "form": "과거형",
+      "synonyms": [
+        "dwelt"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~처럼",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "swimming": {
+      "lemma": "swim",
+      "pos": "verb",
+      "ko": "헤엄치다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "paddling"
+      ],
+      "ipa": "/ˈswɪmɪŋ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "diving": {
+      "lemma": "dive",
+      "pos": "verb",
+      "ko": "물속으로 들어가다, 잠수하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "plunging",
+        "ducking"
+      ],
+      "ipa": "/ˈdaɪvɪŋ/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "온, 모든 (all day long: 하루 종일)",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 낮",
+      "form": null,
+      "synonyms": [
+        "daytime"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "(all day long) 내내",
+      "form": null,
+      "synonyms": [
+        "throughout"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "eating": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "consuming",
+        "feeding on"
+      ],
+      "ipa": "/ˈiːtɪŋ/"
+    },
+    "weeds": {
+      "lemma": "weed",
+      "pos": "noun",
+      "ko": "(물속의) 수초, 잡초",
+      "form": "복수형",
+      "synonyms": [
+        "plants"
+      ],
+      "ipa": "/wiːdz/"
+    },
+    "plants": {
+      "lemma": "plant",
+      "pos": "noun",
+      "ko": "식물",
+      "form": "복수형",
+      "synonyms": [
+        "vegetation",
+        "greenery"
+      ],
+      "ipa": "/plænts/"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "자라다",
+      "form": null,
+      "synonyms": [
+        "sprout",
+        "thrive"
+      ],
+      "ipa": "/ɡroʊ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물",
+      "form": null,
+      "ipa": "/ˈwɔːtər/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (과거에서 본 미래)",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "turn": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "(어떤 색·상태로) 변하다",
+      "form": null,
+      "synonyms": [
+        "become",
+        "go"
+      ],
+      "ipa": "/tɜːrn/"
+    },
+    "swan's": {
+      "lemma": "swan",
+      "pos": "noun",
+      "ko": "백조의 것 (= 백조의 깃털)",
+      "form": "소유격",
+      "ipa": "/swɑːnz/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "떠나다",
+      "form": "과거형",
+      "synonyms": [
+        "departed",
+        "quit"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집, 보금자리",
+      "form": null,
+      "synonyms": [
+        "house",
+        "nest"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "woods": {
+      "lemma": "wood",
+      "pos": "noun",
+      "ko": "숲",
+      "form": "복수형",
+      "synonyms": [
+        "forest"
+      ],
+      "ipa": "/wʊdz/"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "들판, 밭",
+      "form": "복수형",
+      "synonyms": [
+        "meadows"
+      ],
+      "ipa": "/fiːldz/"
+    },
+    "flew": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "날다, 날아가다",
+      "form": "과거형",
+      "synonyms": [
+        "soared",
+        "winged"
+      ],
+      "ipa": "/fluː/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": null,
+      "synonyms": [
+        "dwell",
+        "stay"
+      ],
+      "ipa": "/laɪv/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "lakes": {
+      "lemma": "lake",
+      "pos": "noun",
+      "ko": "호수",
+      "form": "복수형",
+      "synonyms": [
+        "ponds"
+      ],
+      "ipa": "/leɪks/"
+    },
+    "marshes": {
+      "lemma": "marsh",
+      "pos": "noun",
+      "ko": "늪, 습지",
+      "form": "복수형",
+      "synonyms": [
+        "swamps",
+        "wetlands"
+      ],
+      "ipa": "/ˈmɑːrʃəz/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "conjunction",
+      "ko": "비록 ~이지만",
+      "form": null,
+      "ipa": "/ðoʊ/"
+    },
+    "washed": {
+      "lemma": "wash",
+      "pos": "verb",
+      "ko": "씻다",
+      "form": "과거형",
+      "synonyms": [
+        "cleaned",
+        "scrubbed"
+      ],
+      "ipa": "/wɑːʃt/"
+    },
+    "almost": {
+      "lemma": "almost",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "nearly"
+      ],
+      "ipa": "/ˈɔːlˌmoʊst/"
+    },
+    "drowning": {
+      "lemma": "drown",
+      "pos": "verb",
+      "ko": "물에 빠뜨리다 (drown oneself: 물에 빠져 죽다)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "sinking"
+      ],
+      "ipa": "/ˈdraʊnɪŋ/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신(을)",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~을 하다가 (at it: 그 일을 하다가)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "ko": "여전히 ~이다, 그대로이다",
+      "form": "과거형",
+      "synonyms": [
+        "stayed"
+      ],
+      "ipa": "/rɪˈmeɪnd/"
+    },
+    "ever": {
+      "lemma": "ever",
+      "pos": "adverb",
+      "ko": "여태까지, 언제나 (as black as ever: 여전히 새까만)",
+      "form": null,
+      "ipa": "/ˈɛvər/"
+    },
+    "ate": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": "과거형",
+      "synonyms": [
+        "consumed"
+      ],
+      "ipa": "/eɪt/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "agree": {
+      "lemma": "agree",
+      "pos": "verb",
+      "ko": "(agree with) (음식이) 몸에 맞다",
+      "form": null,
+      "synonyms": [
+        "suit"
+      ],
+      "ipa": "/əˈɡriː/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와, ~에게 (agree with: ~에게 맞다)",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "thinner": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "ko": "마른, 야윈",
+      "form": "비교급",
+      "synonyms": [
+        "skinnier",
+        "leaner"
+      ],
+      "ipa": "/ˈθɪnər/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "(at last) 마침내, 결국",
+      "form": null,
+      "synonyms": [
+        "end"
+      ],
+      "ipa": "/læst/"
+    },
+    "died": {
+      "lemma": "die",
+      "pos": "verb",
+      "ko": "죽다",
+      "form": "과거형",
+      "synonyms": [
+        "passed away",
+        "perished"
+      ],
+      "ipa": "/daɪd/"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "ko": "변화, 바꿈",
+      "form": null,
+      "synonyms": [
+        "alteration",
+        "shift"
+      ],
+      "ipa": "/tʃeɪndʒ/"
+    },
+    "habits": {
+      "lemma": "habit",
+      "pos": "noun",
+      "ko": "습관, 생활 방식",
+      "form": "복수형",
+      "synonyms": [
+        "customs",
+        "ways"
+      ],
+      "ipa": "/ˈhæbəts/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "alter": {
+      "lemma": "alter",
+      "pos": "verb",
+      "ko": "바꾸다, 달라지게 하다",
+      "form": null,
+      "synonyms": [
+        "change",
+        "modify"
+      ],
+      "ipa": "/ˈɔːltər/"
+    },
+    "nature": {
+      "lemma": "nature",
+      "pos": "noun",
+      "ko": "본성, 타고난 성질",
+      "form": null,
+      "synonyms": [
+        "character",
+        "temperament"
+      ],
+      "ipa": "/ˈneɪtʃər/"
+    }
+  }
+}
