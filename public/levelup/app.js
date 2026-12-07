@@ -1,0 +1,784 @@
+import * as C from './core.js';
+
+const KEY = 'levelup-days-state-v1';
+const $app = document.getElementById('app');
+const $fx = document.getElementById('fx');
+const $modal = document.getElementById('modal-root');
+
+let today = C.toDateStr(new Date());
+let state = load();
+const ui = {
+  onboard: { step: 0, name: '', areas: [], mode: 'normal', picks: null, custom: '' },
+  tplArea: 'all',
+  showQuickAdd: false,
+};
+
+// ---------- 저장 ----------
+function load() {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return null;
+    const s = JSON.parse(raw);
+    return C.validateState(s) ? s : null;
+  } catch {
+    return null;
+  }
+}
+function save() {
+  if (state) localStorage.setItem(KEY, JSON.stringify(state));
+}
+
+// ---------- 유틸 ----------
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const statOf = (id) => C.STATS.find((s) => s.id === id) || C.STATS[0];
+const WD = ['일', '월', '화', '수', '목', '금', '토'];
+function fmtDate(s, withWeekday = true) {
+  const d = C.parseDate(s);
+  return `${d.getMonth() + 1}월 ${d.getDate()}일${withWeekday ? ` (${WD[d.getDay()]})` : ''}`;
+}
+function route() {
+  const r = location.hash.replace(/^#\/?/, '');
+  return ['today', 'quests', 'status', 'records', 'settings'].includes(r) ? r : 'today';
+}
+
+// ---------- 소리 ----------
+let actx = null;
+function beep(kind) {
+  if (!state?.settings?.sound) return;
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    const notes = { done: [660, 990], undo: [440, 330], level: [523, 659, 784, 1047], perfect: [784, 988, 1175], badge: [880, 1320] }[kind] || [660];
+    notes.forEach((f, i) => {
+      const o = actx.createOscillator();
+      const g = actx.createGain();
+      o.type = 'triangle';
+      o.frequency.value = f;
+      const t = actx.currentTime + i * 0.09;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.12, t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 0.22);
+      o.connect(g).connect(actx.destination);
+      o.start(t);
+      o.stop(t + 0.25);
+    });
+  } catch {
+    /* 소리 없이 진행 */
+  }
+}
+
+// ---------- 정산(날짜가 바뀌면) ----------
+function runEvaluation() {
+  if (!state) return;
+  const results = C.evaluateUntil(state, today);
+  for (const r of results) {
+    let text;
+    let type;
+    if (r.result === 'clear') {
+      type = 'good';
+      text = `${fmtDate(r.date)} 퀘스트 클리어 (${r.done}/${r.total}) · 연속 ${r.streak}일 🔥`;
+      if (r.streakBonus) text += ` · 연속 보너스 +${r.streakBonus} XP`;
+    } else {
+      type = 'bad';
+      text = `${fmtDate(r.date)} 퀘스트 실패 (${r.done}/${r.total})`;
+      if (r.lostStreak) text += ` · 연속 ${r.lostStreak}일 기록이 끊겼습니다`;
+      if (r.penaltyXp) text += ` · 패널티 −${r.penaltyXp} XP`;
+      if (r.penaltyQuest) text += ` · 오늘 패널티 퀘스트: ${r.penaltyQuest.replace('[패널티] ', '')}`;
+    }
+    state.messages.unshift({ id: C.newId(), type, text });
+  }
+  state.messages = state.messages.slice(0, 6);
+  save();
+}
+
+function checkDateChange() {
+  const now = C.toDateStr(new Date());
+  if (now !== today) {
+    today = now;
+    runEvaluation();
+    render();
+  }
+}
+setInterval(checkDateChange, 30000);
+document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && checkDateChange());
+
+// ---------- 아바타(랭크마다 모습이 달라짐) ----------
+function avatar(level, size = 96) {
+  const rank = C.rankFor(level);
+  const ri = C.RANKS.indexOf(rank);
+  const c = rank.color;
+  const parts = [];
+  parts.push(`<circle cx="60" cy="62" r="54" fill="url(#aura${ri})" opacity="${0.35 + ri * 0.1}"/>`);
+  if (ri >= 5) parts.push(`<path d="M20 70 Q5 40 30 30 Q28 55 42 66Z M100 70 Q115 40 90 30 Q92 55 78 66Z" fill="${c}" opacity=".7"/>`); // 날개
+  if (ri >= 3) parts.push(`<path d="M38 70 L28 112 H92 L82 70Z" fill="${c}" opacity=".55"/>`); // 망토
+  parts.push(`<path d="M40 112 Q40 76 60 74 Q80 76 80 112Z" fill="#1d2547" stroke="${c}" stroke-width="2"/>`); // 몸
+  if (ri >= 2) parts.push(`<path d="M40 86 Q44 76 54 78 L50 90Z M80 86 Q76 76 66 78 L70 90Z" fill="${c}"/>`); // 어깨 갑옷
+  parts.push(`<circle cx="60" cy="54" r="19" fill="#f1d3b6"/>`); // 얼굴
+  parts.push(`<path d="M40 54 Q38 30 60 32 Q84 30 80 54 L76 44 L70 48 L64 40 L58 47 L50 41 L46 48Z" fill="#232a4d"/>`); // 머리카락
+  if (ri >= 1) parts.push(`<rect x="41" y="43" width="38" height="5" rx="2" fill="${c}"/>`); // 머리띠
+  parts.push(`<circle cx="53" cy="56" r="2.4" fill="${ri >= 4 ? c : '#232a4d'}"/><circle cx="67" cy="56" r="2.4" fill="${ri >= 4 ? c : '#232a4d'}"/>`);
+  parts.push(`<path d="M55 64 Q60 67 65 64" stroke="#8a5a44" stroke-width="1.6" fill="none" stroke-linecap="round"/>`);
+  if (ri >= 4) parts.push(`<path d="M92 112 L100 70 L104 72 L96 112Z" fill="#dfe6ff"/><rect x="95" y="68" width="12" height="3" rx="1" fill="${c}"/>`); // 검
+  if (ri >= 5) parts.push(`<path d="M47 32 L51 22 L56 30 L60 18 L64 30 L69 22 L73 32Z" fill="${c}"/>`); // 왕관
+  return `<svg class="avatar" width="${size}" height="${size}" viewBox="0 0 120 120" aria-hidden="true">
+    <defs><radialGradient id="aura${ri}"><stop offset="0" stop-color="${c}" stop-opacity=".9"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient></defs>
+    ${parts.join('')}</svg>`;
+}
+
+function rankBadge(level) {
+  const r = C.rankFor(level);
+  return `<span class="rank" style="--rc:${r.color}">${r.id}</span>`;
+}
+
+function xpBar() {
+  const li = C.levelInfo(state.xp);
+  const pct = Math.min(100, (li.current / li.next) * 100);
+  return `<div class="xpbar" role="progressbar" aria-valuemin="0" aria-valuemax="${li.next}" aria-valuenow="${li.current}">
+    <div class="xpfill" style="width:${pct}%"></div></div>
+    <div class="xptext"><span>XP ${li.current} / ${li.next}</span><span>누적 ${state.xp.toLocaleString()} XP</span></div>`;
+}
+
+function ring(done, total) {
+  const r = 34;
+  const circ = 2 * Math.PI * r;
+  const p = total ? done / total : 0;
+  return `<svg width="84" height="84" viewBox="0 0 84 84" class="ring">
+    <circle cx="42" cy="42" r="${r}" class="ring-bg"/>
+    <circle cx="42" cy="42" r="${r}" class="ring-fg" stroke-dasharray="${circ}" stroke-dashoffset="${circ * (1 - p)}" transform="rotate(-90 42 42)"/>
+    <text x="42" y="40" text-anchor="middle" class="ring-num">${done}/${total}</text>
+    <text x="42" y="56" text-anchor="middle" class="ring-sub">${Math.round(p * 100)}%</text></svg>`;
+}
+
+// ---------- 화면: 시작(온보딩) ----------
+function renderOnboarding() {
+  const o = ui.onboard;
+  const dots = `<div class="dots">${[0, 1, 2, 3, 4].map((i) => `<i class="${i === o.step ? 'on' : ''}"></i>`).join('')}</div>`;
+  let body = '';
+  if (o.step === 0) {
+    body = `<div class="sys-window intro">
+      <div class="sys-title">[ 알림 ]</div>
+      <p class="big">당신은 <b>플레이어</b>로 선택되었습니다.</p>
+      <p>앞으로 <b>66일</b> 동안 매일 주어지는 <b>일일 퀘스트</b>를 완료하세요.<br/>퀘스트를 완료할 때마다 <b>경험치(XP)</b>와 <b>능력치</b>가 오르고, 레벨이 오르면 랭크가 E → S로 올라갑니다.</p>
+      <ul class="intro-list">
+        <li>✅ 하루 계획 = 퀘스트, 완료하면 XP 획득</li>
+        <li>🔥 매일 클리어하면 연속 기록과 보너스</li>
+        <li>📈 체력·지혜·집중·절제·자신감 5가지 능력치</li>
+        <li>💀 하드 모드: 실패하면 XP 차감과 패널티 퀘스트</li>
+      </ul>
+      <p class="muted small">66일은 새 습관이 자리잡는 데 걸리는 평균 기간으로 알려진 숫자예요.</p>
+    </div>
+    <button class="btn primary wide" data-action="ob-next">수락한다</button>`;
+  } else if (o.step === 1) {
+    body = `<div class="sys-window"><div class="sys-title">[ 플레이어 등록 ]</div>
+      <label class="field"><span>이름(닉네임)</span>
+      <input id="ob-name" maxlength="16" placeholder="예: 심쓰" value="${esc(o.name)}" autocomplete="off"/></label></div>
+      <button class="btn primary wide" data-action="ob-next">다음</button>`;
+  } else if (o.step === 2) {
+    body = `<div class="sys-window"><div class="sys-title">[ 리셋할 영역 ]</div>
+      <p class="muted">66일 동안 바꾸고 싶은 영역을 고르세요(여러 개).</p>
+      <div class="grid2">${C.AREAS.map((a) => `<button class="pick ${o.areas.includes(a.id) ? 'on' : ''}" data-action="ob-area" data-id="${a.id}"><span class="pick-icon">${a.icon}</span>${a.name}</button>`).join('')}</div></div>
+      <button class="btn primary wide" data-action="ob-next" ${o.areas.length ? '' : 'disabled'}>다음</button>`;
+  } else if (o.step === 3) {
+    body = `<div class="sys-window"><div class="sys-title">[ 난이도 선택 ]</div>
+      <button class="mode-card ${o.mode === 'normal' ? 'on' : ''}" data-action="ob-mode" data-id="normal">
+        <b>🙂 일반 모드</b><span>하루 퀘스트의 80% 이상 완료하면 클리어. 실패해도 연속 기록만 끊겨요.</span></button>
+      <button class="mode-card hard ${o.mode === 'hard' ? 'on' : ''}" data-action="ob-mode" data-id="hard">
+        <b>💀 하드 모드</b><span>100% 완료해야 클리어. 실패하면 못 한 퀘스트 XP의 절반이 깎이고, 다음 날 패널티 퀘스트(푸시업 등)가 추가돼요.</span></button>
+      <p class="muted small">설정에서 언제든 바꿀 수 있어요.</p></div>
+      <button class="btn primary wide" data-action="ob-next">다음</button>`;
+  } else {
+    if (!o.picks) {
+      o.picks = [];
+      for (const a of o.areas) C.TEMPLATES.filter((t) => t.area === a).slice(0, 2).forEach((t) => o.picks.push(t.title));
+    }
+    const tpls = C.TEMPLATES.filter((t) => o.areas.includes(t.area));
+    const customs = o.picks.filter((p) => !C.TEMPLATES.some((t) => t.title === p));
+    body = `<div class="sys-window"><div class="sys-title">[ 일일 퀘스트 설정 ]</div>
+      <p class="muted">매일 반복할 퀘스트를 고르세요. 처음엔 4~6개를 추천해요.</p>
+      <div class="tpl-list">${[...tpls.map((t) => ({ ...t })), ...customs.map((title) => ({ title, stat: 'dis', difficulty: 'normal' }))]
+        .map(
+          (t) => `<button class="tpl ${o.picks.includes(t.title) ? 'on' : ''}" data-action="ob-pick" data-title="${esc(t.title)}">
+          <span class="check-mini">${o.picks.includes(t.title) ? '✓' : ''}</span><span class="tpl-t">${esc(t.title)}</span>
+          <span class="chip">${statOf(t.stat).icon} ${statOf(t.stat).name}</span><span class="tpl-xp">+${C.DIFFICULTY[t.difficulty].xp}</span></button>`,
+        )
+        .join('')}</div>
+      <div class="row"><input id="ob-custom" maxlength="60" placeholder="직접 추가 (예: 영어 일기 쓰기)"/><button class="btn" data-action="ob-custom">추가</button></div>
+      <p class="muted small">선택 ${o.picks.length}개</p></div>
+      <button class="btn primary wide" data-action="ob-finish" ${o.picks.length ? '' : 'disabled'}>여정 시작하기 ▶</button>`;
+  }
+  $app.innerHTML = `<main class="onboard">${o.step > 0 ? `<button class="back" data-action="ob-back">← 이전</button>` : ''}
+    <div class="brand">${avatar(1, 72)}<div><div class="brand-name">LEVEL UP DAYS</div><div class="muted small">66일 습관 RPG</div></div></div>
+    ${body}${dots}</main>`;
+}
+
+// ---------- 화면: 오늘 ----------
+function questItem(q, date, editable) {
+  const log = state.log[date];
+  const done = log && log.done[q.id] != null;
+  const st = statOf(q.stat);
+  const df = C.DIFFICULTY[q.difficulty];
+  return `<li class="quest ${done ? 'done' : ''} ${q.penalty ? 'penalty' : ''}">
+    <button class="check" data-action="toggle" data-id="${q.id}" ${editable ? '' : 'disabled'} aria-label="${esc(q.title)} ${done ? '완료 취소' : '완료'}">${done ? '✓' : ''}</button>
+    <div class="qbody"><div class="qtitle">${esc(q.title)}</div>
+      <div class="qmeta"><span class="chip" style="--sc:${st.color}">${st.icon} ${st.name} +${df.stat}</span><span class="diff d-${q.difficulty}">${df.name}</span>${q.repeat === 'once' ? '<span class="muted">오늘만</span>' : ''}</div></div>
+    <div class="qxp">+${df.xp}<small>XP</small></div></li>`;
+}
+
+function renderToday() {
+  const li = C.levelInfo(state.xp);
+  const rank = C.rankFor(li.level);
+  const list = C.questsFor(state, today);
+  const prog = C.dayProgress(state, today);
+  const log = state.log[today] || { journal: '' };
+  const hard = state.profile.mode === 'hard';
+  const need = hard ? prog.total : Math.ceil(prog.total * C.NORMAL_CLEAR_RATIO - 1e-9);
+  const remain = Math.max(0, need - prog.done);
+  let statusText;
+  if (!prog.total) statusText = '오늘 퀘스트가 없어요. 아래에서 추가해 보세요.';
+  else if (prog.done === prog.total) statusText = `<b class="good">모든 퀘스트 완료!</b> 완벽한 하루 보너스 +${C.PERFECT_BONUS} XP`;
+  else if (remain === 0) statusText = `<b class="good">오늘 클리어 조건 달성!</b> 남은 퀘스트까지 끝내면 보너스 +${C.PERFECT_BONUS} XP`;
+  else statusText = `클리어까지 <b>${remain}개</b> 남음${hard ? ' · <span class="bad">미완료 시 패널티</span>' : ''}`;
+  const day = C.planDay(state, today);
+  const sorted = [...list].sort((a, b) => (b.penalty ? 1 : 0) - (a.penalty ? 1 : 0));
+
+  return `
+  <section class="player card">
+    <div class="player-top">${avatar(li.level, 76)}
+      <div class="player-info"><div class="pname">${esc(state.profile.name)} ${rankBadge(li.level)}</div>
+        <div class="ptitle" style="color:${rank.color}">${rank.title}</div>
+        <div class="plevel">Lv.<b>${li.level}</b></div></div>
+      <div class="streak" title="연속 클리어"><div class="flame ${state.streak.current ? 'lit' : ''}">🔥</div><b>${state.streak.current}</b><small>일 연속</small></div>
+    </div>
+    ${xpBar()}
+  </section>
+
+  ${state.messages.length ? `<section class="sys-window msgs"><div class="sys-title">[ 시스템 알림 ] <button class="link" data-action="clear-msgs">모두 지우기</button></div>
+    ${state.messages.map((m) => `<div class="msg ${m.type}">${m.type === 'good' ? '◆' : '⚠'} ${esc(m.text)}</div>`).join('')}</section>` : ''}
+
+  <section class="card daily">
+    <div class="daily-head">${ring(prog.done, prog.total)}
+      <div><div class="sys-title plain">DAILY QUEST · DAY ${day}/${C.PLAN_DAYS}</div>
+      <div class="today-date">${fmtDate(today)}</div>
+      <div class="status-text">${statusText}</div></div></div>
+    <ul class="quests">${sorted.map((q) => questItem(q, today, true)).join('') || '<li class="empty">퀘스트가 없습니다.</li>'}</ul>
+    ${
+      ui.showQuickAdd
+        ? `<form class="quick-add" data-form="quick-add">
+        <input name="title" maxlength="60" placeholder="오늘 할 일 (오늘만 나타나요)" required autofocus/>
+        <div class="row">${statSelect('str')}${diffSelect('normal')}<button class="btn primary" type="submit">추가</button></div></form>`
+        : `<button class="btn ghost wide" data-action="quick-add">＋ 오늘 할 일 추가</button>`
+    }
+  </section>
+
+  <section class="card">
+    <div class="sys-title plain">오늘의 회고 ${log.journalXp ? '<span class="chip ok">+10 XP 획득</span>' : `<span class="chip">첫 작성 +${C.JOURNAL_XP} XP</span>`}</div>
+    <textarea id="journal" rows="3" maxlength="2000" placeholder="오늘 잘한 점, 아쉬운 점, 내일의 다짐">${esc(log.journal)}</textarea>
+    <button class="btn" data-action="save-journal">저장</button>
+  </section>`;
+}
+
+function statSelect(v) {
+  return `<select name="stat" aria-label="능력치">${C.STATS.map((s) => `<option value="${s.id}" ${s.id === v ? 'selected' : ''}>${s.icon} ${s.name}</option>`).join('')}</select>`;
+}
+function diffSelect(v) {
+  return `<select name="difficulty" aria-label="난이도">${Object.entries(C.DIFFICULTY)
+    .map(([k, d]) => `<option value="${k}" ${k === v ? 'selected' : ''}>${d.name} (+${d.xp})</option>`)
+    .join('')}</select>`;
+}
+
+// ---------- 화면: 퀘스트 관리 ----------
+function repeatLabel(q) {
+  if (q.repeat === 'once') return `${fmtDate(q.date, false)} 하루`;
+  if (q.repeat === 'weekly') return q.days.length === 7 ? '매일' : `매주 ${[...q.days].sort().map((d) => WD[d]).join('·')}`;
+  return '매일';
+}
+
+function renderQuests() {
+  const active = state.quests.filter((q) => !q.archived && (q.repeat !== 'once' || q.date >= today));
+  const repeating = active.filter((q) => q.repeat !== 'once');
+  const onces = active.filter((q) => q.repeat === 'once').sort((a, b) => (a.date < b.date ? -1 : 1));
+  const row = (q) => {
+    const st = statOf(q.stat);
+    const df = C.DIFFICULTY[q.difficulty];
+    return `<li class="qrow ${q.penalty ? 'penalty' : ''}"><div class="qbody"><div class="qtitle">${esc(q.title)}</div>
+      <div class="qmeta"><span class="chip" style="--sc:${st.color}">${st.icon} ${st.name}</span><span class="diff d-${q.difficulty}">${df.name} +${df.xp}</span><span class="muted">${repeatLabel(q)}</span></div></div>
+      <button class="icon-btn" data-action="edit" data-id="${q.id}" aria-label="수정">✎</button>
+      <button class="icon-btn" data-action="delete" data-id="${q.id}" aria-label="삭제">🗑</button></li>`;
+  };
+  const areaTabs = [{ id: 'all', name: '전체', icon: '' }, ...C.AREAS];
+  const tpls = C.TEMPLATES.filter((t) => ui.tplArea === 'all' || t.area === ui.tplArea);
+  return `
+  <section class="card"><div class="sys-title plain">반복 퀘스트 (${repeating.length})</div>
+    <ul class="qlist">${repeating.map(row).join('') || '<li class="empty">반복 퀘스트가 없어요.</li>'}</ul>
+    <button class="btn primary wide" data-action="new-quest">＋ 새 퀘스트 만들기</button></section>
+  ${onces.length ? `<section class="card"><div class="sys-title plain">하루짜리 퀘스트</div><ul class="qlist">${onces.map(row).join('')}</ul></section>` : ''}
+  <section class="card"><div class="sys-title plain">추천 퀘스트 (눌러서 매일 퀘스트로 추가)</div>
+    <div class="tabs-scroll">${areaTabs.map((a) => `<button class="tab-chip ${ui.tplArea === a.id ? 'on' : ''}" data-action="tpl-area" data-id="${a.id}">${a.icon} ${a.name}</button>`).join('')}</div>
+    <div class="tpl-list">${tpls
+      .map((t) => {
+        const exists = active.some((q) => q.title === t.title && q.repeat !== 'once');
+        return `<button class="tpl ${exists ? 'on' : ''}" data-action="add-tpl" data-title="${esc(t.title)}" ${exists ? 'disabled' : ''}>
+        <span class="check-mini">${exists ? '✓' : '＋'}</span><span class="tpl-t">${esc(t.title)}</span>
+        <span class="chip">${statOf(t.stat).icon} ${statOf(t.stat).name}</span><span class="tpl-xp">+${C.DIFFICULTY[t.difficulty].xp}</span></button>`;
+      })
+      .join('')}</div></section>`;
+}
+
+function openQuestForm(q) {
+  const isNew = !q;
+  q = q || { title: '', stat: 'str', difficulty: 'normal', repeat: 'daily', days: [1, 2, 3, 4, 5], date: today };
+  const days = q.repeat === 'weekly' ? q.days : [1, 2, 3, 4, 5];
+  openModal(`<form class="sys-window modal-box" data-form="quest" data-id="${isNew ? '' : q.id}">
+    <div class="sys-title">[ ${isNew ? '새 퀘스트' : '퀘스트 수정'} ]</div>
+    <label class="field"><span>퀘스트 이름</span><input name="title" maxlength="60" required value="${esc(q.title)}" placeholder="예: 아침 7시 기상"/></label>
+    <div class="row2"><label class="field"><span>능력치</span>${statSelect(q.stat)}</label><label class="field"><span>난이도</span>${diffSelect(q.difficulty)}</label></div>
+    <div class="field"><span>반복</span><div class="seg">
+      ${[['daily', '매일'], ['weekly', '요일 선택'], ['once', '하루만']].map(([v, l]) => `<label><input type="radio" name="repeat" value="${v}" ${q.repeat === v ? 'checked' : ''}/><span>${l}</span></label>`).join('')}</div></div>
+    <div class="field when-weekly"><span>요일</span><div class="days">${WD.map((w, i) => `<label><input type="checkbox" name="days" value="${i}" ${days.includes(i) ? 'checked' : ''}/><span>${w}</span></label>`).join('')}</div></div>
+    <label class="field when-once"><span>날짜</span><input type="date" name="date" min="${today}" value="${esc(q.repeat === 'once' ? q.date : today)}"/></label>
+    ${isNew ? '' : '<p class="muted small">수정 내용은 오늘부터 적용돼요. 이미 받은 XP는 그대로예요.</p>'}
+    <div class="row end"><button type="button" class="btn" data-action="close-modal">취소</button><button class="btn primary" type="submit">${isNew ? '만들기' : '저장'}</button></div>
+  </form>`);
+  syncRepeatFields();
+}
+function syncRepeatFields() {
+  const f = $modal.querySelector('form[data-form="quest"]');
+  if (!f) return;
+  const r = f.repeat.value;
+  f.querySelector('.when-weekly').hidden = r !== 'weekly';
+  f.querySelector('.when-once').hidden = r !== 'once';
+}
+
+// ---------- 화면: 상태창 ----------
+function radar() {
+  const n = C.STATS.length;
+  const max = Math.max(10, ...C.STATS.map((s) => state.stats[s.id]));
+  const R = 80;
+  const pt = (i, v) => {
+    const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+    return [100 + Math.cos(a) * R * v, 100 + Math.sin(a) * R * v];
+  };
+  const grid = [0.25, 0.5, 0.75, 1].map((k) => `<polygon points="${C.STATS.map((_, i) => pt(i, k).join(',')).join(' ')}" class="radar-grid"/>`).join('');
+  const axes = C.STATS.map((_, i) => `<line x1="100" y1="100" x2="${pt(i, 1)[0]}" y2="${pt(i, 1)[1]}" class="radar-grid"/>`).join('');
+  const poly = C.STATS.map((s, i) => pt(i, state.stats[s.id] / max).join(',')).join(' ');
+  const labels = C.STATS.map((s, i) => {
+    const [x, y] = pt(i, 1.22);
+    return `<text x="${x}" y="${y + 4}" text-anchor="middle" class="radar-label">${s.icon} ${s.name}</text>`;
+  }).join('');
+  return `<svg viewBox="-20 -10 240 220" class="radar" role="img" aria-label="능력치 그래프">${grid}${axes}<polygon points="${poly}" class="radar-poly"/>${labels}</svg>`;
+}
+
+function renderStatus() {
+  const li = C.levelInfo(state.xp);
+  const rank = C.rankFor(li.level);
+  const nextRank = C.RANKS[C.RANKS.indexOf(rank) + 1];
+  const max = Math.max(10, ...C.STATS.map((s) => state.stats[s.id]));
+  const unlocked = Object.keys(state.achievements).length;
+  return `
+  <section class="sys-window status">
+    <div class="sys-title">[ 상태창 ]</div>
+    <div class="status-hero">${avatar(li.level, 140)}
+      <div><div class="pname big">${esc(state.profile.name)}</div>
+      <div class="ptitle" style="color:${rank.color}">칭호: ${rank.title}</div>
+      <div class="kv"><span>레벨</span><b>${li.level}</b></div>
+      <div class="kv"><span>랭크</span>${rankBadge(li.level)}</div>
+      <div class="kv"><span>모드</span><b>${state.profile.mode === 'hard' ? '💀 하드' : '🙂 일반'}</b></div></div></div>
+    ${xpBar()}
+    ${nextRank ? `<p class="muted small">레벨 ${nextRank.min}에 ${nextRank.id}랭크 「${nextRank.title}」로 승급합니다.</p>` : '<p class="muted small">최고 랭크에 도달했습니다.</p>'}
+  </section>
+  <section class="card"><div class="sys-title plain">능력치</div>
+    ${radar()}
+    <ul class="stat-list">${C.STATS.map((s) => `<li><span>${s.icon} ${s.name}</span><div class="sbar"><i style="width:${(state.stats[s.id] / max) * 100}%;background:${s.color}"></i></div><b>${state.stats[s.id]}</b></li>`).join('')}</ul>
+    <p class="muted small">퀘스트 난이도에 따라 능력치가 +1 / +2 / +3 올라요.</p></section>
+  <section class="card"><div class="sys-title plain">업적 ${unlocked}/${C.ACHIEVEMENTS.length}</div>
+    <div class="badges">${C.ACHIEVEMENTS.map((a) => {
+      const got = state.achievements[a.id];
+      return `<div class="badge ${got ? 'got' : ''}" title="${esc(a.desc)}"><div class="b-icon">${got ? a.icon : '🔒'}</div><div class="b-name">${a.name}</div><div class="b-desc">${got ? fmtDate(got, false) : a.desc}</div></div>`;
+    }).join('')}</div></section>`;
+}
+
+// ---------- 화면: 기록 ----------
+function renderRecords() {
+  const grid = C.planGrid(state, today);
+  const cleared = grid.filter((c) => c.status === 'clear').length;
+  const past = grid.filter((c) => c.status === 'clear' || c.status === 'fail').length;
+  const hist = C.xpHistory(state, today, 7);
+  const maxXp = Math.max(50, ...hist.map((h) => h.xp));
+  const bars = hist
+    .map((h, i) => {
+      const bh = (h.xp / maxXp) * 110;
+      const x = 12 + i * 44;
+      return `<g><rect x="${x}" y="${130 - bh}" width="26" height="${bh}" rx="5" class="bar ${h.date === today ? 'today' : ''}"/>
+      <text x="${x + 13}" y="${124 - bh}" text-anchor="middle" class="bar-val">${h.xp || ''}</text>
+      <text x="${x + 13}" y="148" text-anchor="middle" class="bar-label">${WD[C.weekday(h.date)]}</text>
+      ${h.penalty ? `<text x="${x + 13}" y="162" text-anchor="middle" class="bar-pen">−${h.penalty}</text>` : ''}</g>`;
+    })
+    .join('');
+  const journals = Object.entries(state.log)
+    .filter(([, l]) => l.journal && l.journal.trim())
+    .sort((a, b) => (a[0] < b[0] ? 1 : -1))
+    .slice(0, 10);
+  return `
+  <section class="tiles">
+    <div class="tile"><small>현재 연속</small><b>🔥 ${state.streak.current}일</b></div>
+    <div class="tile"><small>최고 연속</small><b>🏅 ${state.streak.best}일</b></div>
+    <div class="tile"><small>완료한 퀘스트</small><b>⚔️ ${state.totalCompleted}</b></div>
+    <div class="tile"><small>클리어율</small><b>📊 ${past ? Math.round((cleared / past) * 100) : 0}%</b></div>
+  </section>
+  <section class="card"><div class="sys-title plain">66일 여정 · 시즌 ${state.profile.season} <span class="muted">(${fmtDate(state.profile.startDate, false)} 시작)</span></div>
+    <div class="plan">${grid.map((c) => `<div class="cell ${c.status}" title="DAY ${c.day} · ${fmtDate(c.date)}">${c.day}</div>`).join('')}</div>
+    <div class="legend"><span><i class="cell clear"></i>클리어</span><span><i class="cell fail"></i>실패</span><span><i class="cell rest"></i>휴식·기록 없음</span><span><i class="cell today"></i>오늘</span></div>
+    ${C.daysBetween(state.profile.startDate, today) >= C.PLAN_DAYS ? '<button class="btn primary wide" data-action="new-season">🎖️ 66일 완주! 새 시즌 시작하기</button>' : ''}
+  </section>
+  <section class="card"><div class="sys-title plain">최근 7일 획득 XP</div>
+    <svg viewBox="0 0 320 168" class="bars" role="img" aria-label="최근 7일 XP">${bars}</svg></section>
+  <section class="card"><div class="sys-title plain">회고 기록</div>
+    ${journals.length ? journals.map(([d, l]) => `<div class="journal-item"><div class="muted small">${fmtDate(d)} ${l.result === 'clear' ? '◆ 클리어' : l.result === 'fail' ? '⚠ 실패' : ''}</div><p>${esc(l.journal)}</p></div>`).join('') : '<p class="muted">아직 회고가 없어요. 오늘 탭에서 남겨 보세요.</p>'}
+  </section>`;
+}
+
+// ---------- 화면: 설정 ----------
+function renderSettings() {
+  return `
+  <section class="card"><div class="sys-title plain">플레이어</div>
+    <label class="field"><span>이름</span><input id="set-name" maxlength="16" value="${esc(state.profile.name)}"/></label>
+    <button class="btn" data-action="save-name">이름 저장</button></section>
+  <section class="card"><div class="sys-title plain">난이도</div>
+    <div class="seg">${['normal', 'hard'].map((m) => `<label><input type="radio" name="mode" value="${m}" ${state.profile.mode === m ? 'checked' : ''} data-action="set-mode"/><span>${m === 'hard' ? '💀 하드' : '🙂 일반'}</span></label>`).join('')}</div>
+    <p class="muted small">일반: 80% 이상 완료 시 클리어 · 하드: 100% 필요, 실패 시 XP 차감 + 패널티 퀘스트</p></section>
+  <section class="card"><div class="sys-title plain">효과음</div>
+    <label class="switch"><input type="checkbox" data-action="toggle-sound" ${state.settings.sound ? 'checked' : ''}/><span>퀘스트 완료·레벨업 효과음</span></label></section>
+  <section class="card"><div class="sys-title plain">데이터</div>
+    <p class="muted small">기록은 이 기기의 브라우저에만 저장돼요. 기기를 바꿀 땐 백업 파일을 내보내서 가져오세요.</p>
+    <div class="row wrap"><button class="btn" data-action="export">백업 내보내기</button>
+    <label class="btn">백업 가져오기<input type="file" accept="application/json" id="import-file" hidden/></label></div></section>
+  <section class="card"><div class="sys-title plain">여정</div>
+    <div class="row wrap"><button class="btn" data-action="new-season">새 66일 시즌 시작</button>
+    <button class="btn danger" data-action="reset-all">모든 기록 초기화</button></div>
+    <p class="muted small">새 시즌: 레벨·능력치·업적은 유지하고 66일 카운트만 오늘부터 다시 시작해요.</p></section>`;
+}
+
+// ---------- 레이아웃 ----------
+function render() {
+  if (!state) return renderOnboarding();
+  const r = route();
+  const day = C.planDay(state, today);
+  const page = { today: renderToday, quests: renderQuests, status: renderStatus, records: renderRecords, settings: renderSettings }[r]();
+  const titles = { today: '오늘', quests: '퀘스트', status: '상태창', records: '기록', settings: '설정' };
+  const nav = [
+    ['today', '⚔️', '오늘'],
+    ['quests', '📜', '퀘스트'],
+    ['status', '🧍', '상태창'],
+    ['records', '📊', '기록'],
+  ];
+  $app.innerHTML = `
+  <header class="topbar"><div><div class="tb-small">DAY ${day} / ${C.PLAN_DAYS}${state.profile.mode === 'hard' ? ' · 💀 HARD' : ''}</div><h1>${titles[r]}</h1></div>
+    <a class="icon-btn" href="#/settings" aria-label="설정">⚙️</a></header>
+  <main class="page">${page}</main>
+  <nav class="bottom-nav">${nav.map(([id, ic, l]) => `<a href="#/${id}" class="${r === id ? 'on' : ''}"><span>${ic}</span>${l}</a>`).join('')}</nav>`;
+}
+
+// ---------- 효과 ----------
+function floatText(x, y, text, cls = '') {
+  const el = document.createElement('div');
+  el.className = `float ${cls}`;
+  el.textContent = text;
+  el.style.left = `${x}px`;
+  el.style.top = `${y}px`;
+  $fx.appendChild(el);
+  setTimeout(() => el.remove(), 1300);
+}
+function burst(x, y, color) {
+  for (let i = 0; i < 14; i++) {
+    const p = document.createElement('i');
+    p.className = 'particle';
+    const a = (i / 14) * Math.PI * 2;
+    p.style.left = `${x}px`;
+    p.style.top = `${y}px`;
+    p.style.background = color;
+    p.style.setProperty('--dx', `${Math.cos(a) * (40 + Math.random() * 30)}px`);
+    p.style.setProperty('--dy', `${Math.sin(a) * (40 + Math.random() * 30)}px`);
+    $fx.appendChild(p);
+    setTimeout(() => p.remove(), 800);
+  }
+}
+let toastQueue = Promise.resolve();
+function toast(html) {
+  toastQueue = toastQueue.then(
+    () =>
+      new Promise((res) => {
+        const el = document.createElement('div');
+        el.className = 'toast';
+        el.innerHTML = html;
+        $fx.appendChild(el);
+        setTimeout(() => {
+          el.classList.add('out');
+          setTimeout(() => {
+            el.remove();
+            res();
+          }, 300);
+        }, 2200);
+      }),
+  );
+}
+function openModal(html) {
+  $modal.innerHTML = `<div class="modal-bg" data-action="close-modal-bg">${html}</div>`;
+}
+function closeModal() {
+  $modal.innerHTML = '';
+}
+function levelUpModal(level) {
+  const rank = C.rankFor(level);
+  const prevRank = C.rankFor(level - 1);
+  beep('level');
+  openModal(`<div class="sys-window modal-box levelup">
+    <div class="sys-title">[ 알림 ]</div>
+    <div class="lv-glow">${avatar(level, 120)}</div>
+    <div class="lv-big">LEVEL UP!</div>
+    <p>레벨이 <b>${level}</b>(으)로 올랐습니다.</p>
+    ${rank !== prevRank ? `<p class="rank-up">랭크 승급: ${rankBadge(level)} 「${rank.title}」</p>` : ''}
+    <button class="btn primary wide" data-action="close-modal">확인</button></div>`);
+}
+function announce(unlocked) {
+  for (const a of unlocked || []) {
+    beep('badge');
+    toast(`<span class="t-icon">${a.icon}</span><div><small>업적 달성</small><b>${a.name}</b></div>`);
+  }
+}
+
+// ---------- 이벤트 ----------
+document.addEventListener('click', (e) => {
+  const t = e.target.closest('[data-action]');
+  if (!t) return;
+  const a = t.dataset.action;
+  const o = ui.onboard;
+  switch (a) {
+    case 'ob-next': {
+      if (o.step === 1) {
+        o.name = document.getElementById('ob-name').value.trim();
+        if (!o.name) return document.getElementById('ob-name').focus();
+      }
+      o.step++;
+      if (o.step === 4) o.picks = null;
+      return render();
+    }
+    case 'ob-back':
+      if (o.step === 1) o.name = document.getElementById('ob-name').value.trim();
+      o.step--;
+      return render();
+    case 'ob-area':
+      o.areas = o.areas.includes(t.dataset.id) ? o.areas.filter((x) => x !== t.dataset.id) : [...o.areas, t.dataset.id];
+      return render();
+    case 'ob-mode':
+      o.mode = t.dataset.id;
+      return render();
+    case 'ob-pick': {
+      const title = t.dataset.title;
+      o.picks = o.picks.includes(title) ? o.picks.filter((x) => x !== title) : [...o.picks, title];
+      return render();
+    }
+    case 'ob-custom': {
+      const v = document.getElementById('ob-custom').value.trim();
+      if (v && !o.picks.includes(v)) o.picks.push(v);
+      return render();
+    }
+    case 'ob-finish': {
+      const quests = o.picks.map((title) => {
+        const tp = C.TEMPLATES.find((x) => x.title === title);
+        return tp ? { title, stat: tp.stat, difficulty: tp.difficulty } : { title, stat: 'dis', difficulty: 'normal' };
+      });
+      state = C.createState({ name: o.name, mode: o.mode, areas: o.areas, quests, today });
+      state.messages.unshift({ id: C.newId(), type: 'good', text: `66일 여정이 시작되었습니다. 오늘의 일일 퀘스트 ${quests.length}개를 완료하세요.` });
+      save();
+      location.hash = '#/today';
+      return render();
+    }
+    case 'toggle': {
+      const rect = t.getBoundingClientRect();
+      const res = C.toggleQuest(state, t.dataset.id, today);
+      save();
+      render();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      if (res.gained > 0) {
+        beep(res.perfect ? 'perfect' : 'done');
+        floatText(cx + 20, cy - 10, `+${res.gained} XP`);
+        burst(cx, cy, '#22d3ee');
+        if (navigator.vibrate) navigator.vibrate(20);
+      } else {
+        beep('undo');
+        floatText(cx + 20, cy - 10, `${res.gained} XP`, 'neg');
+      }
+      if (res.perfect) toast(`<span class="t-icon">🌟</span><div><small>일일 퀘스트 완료</small><b>완벽한 하루! +${C.PERFECT_BONUS} XP</b></div>`);
+      announce(res.unlocked);
+      if (res.levelUp) setTimeout(() => levelUpModal(res.levelUp), 350);
+      return;
+    }
+    case 'quick-add':
+      ui.showQuickAdd = true;
+      render();
+      document.querySelector('.quick-add input')?.focus();
+      return;
+    case 'save-journal': {
+      const res = C.saveJournal(state, today, document.getElementById('journal').value);
+      save();
+      render();
+      toast(res.gained ? `<span class="t-icon">📝</span><div><small>회고 저장</small><b>+${res.gained} XP · 지혜 +1</b></div>` : `<span class="t-icon">📝</span><div><b>회고를 저장했어요</b></div>`);
+      announce(res.unlocked);
+      return;
+    }
+    case 'clear-msgs':
+      state.messages = [];
+      save();
+      return render();
+    case 'new-quest':
+      return openQuestForm(null);
+    case 'edit':
+      return openQuestForm(state.quests.find((q) => q.id === t.dataset.id));
+    case 'delete': {
+      const q = state.quests.find((x) => x.id === t.dataset.id);
+      if (!q || !confirm(`「${q.title}」 퀘스트를 삭제할까요?\n지난 기록과 받은 XP는 그대로 남아요.`)) return;
+      archiveQuest(q);
+      save();
+      return render();
+    }
+    case 'tpl-area':
+      ui.tplArea = t.dataset.id;
+      return render();
+    case 'add-tpl': {
+      const tp = C.TEMPLATES.find((x) => x.title === t.dataset.title);
+      state.quests.push(C.makeQuest({ ...tp, repeat: 'daily', createdDate: today }));
+      save();
+      render();
+      toast(`<span class="t-icon">📜</span><div><small>퀘스트 추가</small><b>${esc(tp.title)}</b></div>`);
+      return;
+    }
+    case 'close-modal':
+      return closeModal();
+    case 'close-modal-bg':
+      if (e.target === t) closeModal();
+      return;
+    case 'save-name': {
+      const v = document.getElementById('set-name').value.trim();
+      if (v) state.profile.name = v.slice(0, 16);
+      save();
+      toast('<span class="t-icon">✔</span><div><b>이름을 저장했어요</b></div>');
+      return render();
+    }
+    case 'export': {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `levelup-days-${today}.json`;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      return;
+    }
+    case 'new-season':
+      if (!confirm('오늘부터 새 66일 시즌을 시작할까요?\n레벨·능력치·업적·퀘스트는 그대로예요.')) return;
+      C.newSeason(state, today);
+      state.messages.unshift({ id: C.newId(), type: 'good', text: `시즌 ${state.profile.season} 시작! 다시 66일 동안 달려 봅시다.` });
+      save();
+      location.hash = '#/today';
+      return render();
+    case 'reset-all':
+      if (!confirm('정말 모든 기록을 지울까요? 되돌릴 수 없어요.')) return;
+      localStorage.removeItem(KEY);
+      state = null;
+      ui.onboard = { step: 0, name: '', areas: [], mode: 'normal', picks: null, custom: '' };
+      location.hash = '';
+      return render();
+  }
+});
+
+document.addEventListener('change', (e) => {
+  const t = e.target;
+  if (t.matches('form[data-form="quest"] input[name="repeat"]')) return syncRepeatFields();
+  if (t.dataset.action === 'set-mode') {
+    state.profile.mode = t.value;
+    save();
+    toast(`<span class="t-icon">${t.value === 'hard' ? '💀' : '🙂'}</span><div><b>${t.value === 'hard' ? '하드' : '일반'} 모드로 바꿨어요</b></div>`);
+    return render();
+  }
+  if (t.dataset.action === 'toggle-sound') {
+    state.settings.sound = t.checked;
+    save();
+    return;
+  }
+  if (t.id === 'import-file' && t.files[0]) {
+    t.files[0].text().then((txt) => {
+      try {
+        const s = JSON.parse(txt);
+        if (!C.validateState(s)) throw new Error('bad');
+        if (!confirm('백업을 불러오면 지금 기록을 덮어써요. 계속할까요?')) return;
+        state = s;
+        runEvaluation();
+        save();
+        render();
+        toast('<span class="t-icon">✔</span><div><b>백업을 불러왔어요</b></div>');
+      } catch {
+        alert('올바른 백업 파일이 아니에요.');
+      }
+    });
+  }
+});
+
+function archiveQuest(q) {
+  // 오늘 이미 완료했으면 오늘까지는 남겨 두고 내일부터 숨긴다
+  const doneToday = state.log[today]?.done[q.id] != null;
+  q.archived = doneToday ? C.addDays(today, 1) : today;
+}
+
+document.addEventListener('submit', (e) => {
+  const f = e.target;
+  const kind = f.dataset.form;
+  if (!kind) return;
+  e.preventDefault();
+  const fd = new FormData(f);
+  const title = String(fd.get('title') || '').trim();
+  if (!title) return;
+  if (kind === 'quick-add') {
+    state.quests.push(C.makeQuest({ title, stat: fd.get('stat'), difficulty: fd.get('difficulty'), repeat: 'once', date: today, createdDate: today }));
+    ui.showQuickAdd = false;
+    save();
+    return render();
+  }
+  if (kind === 'quest') {
+    const repeat = fd.get('repeat');
+    const days = fd.getAll('days').map(Number);
+    if (repeat === 'weekly' && !days.length) return alert('요일을 하나 이상 골라 주세요.');
+    const date = repeat === 'once' ? String(fd.get('date') || today) : null;
+    const data = { title, stat: fd.get('stat'), difficulty: fd.get('difficulty'), repeat, days: repeat === 'weekly' ? days : [], date, createdDate: today };
+    const id = f.dataset.id;
+    if (id) {
+      // 수정: 옛 퀘스트는 오늘부터(오늘 완료했으면 내일부터) 숨기고 새 퀘스트로 바꾼다 → 지난 기록은 그대로
+      const old = state.quests.find((q) => q.id === id);
+      const doneToday = state.log[today]?.done[id] != null;
+      if (old) archiveQuest(old);
+      const nq = C.makeQuest({ ...data, penalty: old?.penalty, createdDate: doneToday ? C.addDays(today, 1) : today });
+      if (repeat === 'once' && doneToday && date === today) {
+        // 오늘 완료한 하루짜리 퀘스트를 고치면 제목·속성만 바로 바꾼다
+        Object.assign(old, { title: nq.title, stat: nq.stat }, { archived: null });
+      } else state.quests.push(nq);
+    } else {
+      state.quests.push(C.makeQuest(data));
+    }
+    closeModal();
+    save();
+    render();
+    toast(`<span class="t-icon">📜</span><div><small>${id ? '퀘스트 수정' : '새 퀘스트'}</small><b>${esc(title)}</b></div>`);
+  }
+});
+
+window.addEventListener('hashchange', () => {
+  closeModal();
+  render();
+  window.scrollTo(0, 0);
+});
+
+// ---------- 시작 ----------
+runEvaluation();
+render();
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}

@@ -1,0 +1,385 @@
+// 레벨업 데이즈 — 순수 로직(화면과 무관). 날짜는 모두 기기 현지 날짜 'YYYY-MM-DD'.
+
+export const PLAN_DAYS = 66;
+
+export const STATS = [
+  { id: 'str', name: '체력', icon: '💪', color: '#ff6b6b' },
+  { id: 'wis', name: '지혜', icon: '📘', color: '#4dabf7' },
+  { id: 'foc', name: '집중', icon: '🎯', color: '#ffd43b' },
+  { id: 'dis', name: '절제', icon: '🛡️', color: '#69db7c' },
+  { id: 'cha', name: '자신감', icon: '✨', color: '#da77f2' },
+];
+
+export const DIFFICULTY = {
+  easy: { name: '쉬움', xp: 10, stat: 1 },
+  normal: { name: '보통', xp: 25, stat: 2 },
+  hard: { name: '어려움', xp: 50, stat: 3 },
+};
+
+export const PERFECT_BONUS = 30; // 오늘 퀘스트를 모두 끝냈을 때
+export const JOURNAL_XP = 10; // 오늘의 회고를 남겼을 때
+export const STREAK_BONUS = 100; // 7일 연속마다
+export const NORMAL_CLEAR_RATIO = 0.8; // 일반 모드: 80% 이상이면 하루 클리어
+export const PENALTY_QUESTS = ['푸시업 30개', '스쿼트 50개', '플랭크 2분', '버피 20개', '계단 10층 오르기'];
+
+export const RANKS = [
+  { id: 'E', min: 1, title: '각성 전의 자', color: '#adb5bd' },
+  { id: 'D', min: 5, title: '견습 모험가', color: '#69db7c' },
+  { id: 'C', min: 10, title: '단련하는 자', color: '#4dabf7' },
+  { id: 'B', min: 20, title: '숙련된 전사', color: '#9775fa' },
+  { id: 'A', min: 35, title: '정예 헌터', color: '#ff922b' },
+  { id: 'S', min: 50, title: '살아있는 전설', color: '#ffd43b' },
+];
+
+export const AREAS = [
+  { id: 'body', name: '운동·건강', icon: '🏃' },
+  { id: 'mind', name: '마음·멘탈', icon: '🧘' },
+  { id: 'study', name: '공부·성장', icon: '📚' },
+  { id: 'discipline', name: '절제·습관', icon: '⛓️' },
+  { id: 'work', name: '생산성', icon: '⚡' },
+  { id: 'social', name: '자신감·관계', icon: '🤝' },
+];
+
+export const TEMPLATES = [
+  { area: 'body', title: '물 2L 마시기', stat: 'str', difficulty: 'easy' },
+  { area: 'body', title: '푸시업 30개', stat: 'str', difficulty: 'normal' },
+  { area: 'body', title: '30분 걷기', stat: 'str', difficulty: 'easy' },
+  { area: 'body', title: '운동 1시간', stat: 'str', difficulty: 'hard' },
+  { area: 'body', title: '스트레칭 10분', stat: 'str', difficulty: 'easy' },
+  { area: 'mind', title: '명상 10분', stat: 'foc', difficulty: 'normal' },
+  { area: 'mind', title: '감사일기 3줄', stat: 'cha', difficulty: 'easy' },
+  { area: 'mind', title: '햇빛 받으며 산책', stat: 'foc', difficulty: 'easy' },
+  { area: 'study', title: '독서 30분', stat: 'wis', difficulty: 'normal' },
+  { area: 'study', title: '외국어 단어 10개', stat: 'wis', difficulty: 'easy' },
+  { area: 'study', title: '강의 1개 듣기', stat: 'wis', difficulty: 'normal' },
+  { area: 'discipline', title: 'SNS 1시간 이하', stat: 'dis', difficulty: 'hard' },
+  { area: 'discipline', title: '군것질 안 하기', stat: 'dis', difficulty: 'normal' },
+  { area: 'discipline', title: '밤 12시 전 취침', stat: 'dis', difficulty: 'normal' },
+  { area: 'discipline', title: '찬물 샤워', stat: 'cha', difficulty: 'hard' },
+  { area: 'work', title: '일어나서 이불 정리', stat: 'dis', difficulty: 'easy' },
+  { area: 'work', title: '오늘 할 일 3개 계획', stat: 'foc', difficulty: 'easy' },
+  { area: 'work', title: '딥워크 2시간', stat: 'foc', difficulty: 'hard' },
+  { area: 'work', title: '방 정리 15분', stat: 'dis', difficulty: 'easy' },
+  { area: 'social', title: '가족·친구에게 연락하기', stat: 'cha', difficulty: 'easy' },
+  { area: 'social', title: '거울 보고 자기 확언', stat: 'cha', difficulty: 'easy' },
+  { area: 'social', title: '새로운 사람과 대화', stat: 'cha', difficulty: 'hard' },
+];
+
+export const ACHIEVEMENTS = [
+  { id: 'first_quest', icon: '🗡️', name: '첫 번째 퀘스트', desc: '퀘스트를 처음 완료' },
+  { id: 'perfect_day', icon: '🌟', name: '완벽한 하루', desc: '하루 퀘스트를 모두 완료' },
+  { id: 'journal', icon: '📝', name: '기록하는 자', desc: '오늘의 회고를 처음 작성' },
+  { id: 'streak_3', icon: '🔥', name: '불씨', desc: '3일 연속 클리어' },
+  { id: 'streak_7', icon: '🔥', name: '일주일의 불꽃', desc: '7일 연속 클리어' },
+  { id: 'streak_21', icon: '☄️', name: '습관의 시작', desc: '21일 연속 클리어' },
+  { id: 'streak_66', icon: '👑', name: '리셋 완료', desc: '66일 연속 클리어' },
+  { id: 'quests_50', icon: '⚔️', name: '퀘스트 50', desc: '퀘스트 누적 50회 완료' },
+  { id: 'quests_200', icon: '🏹', name: '퀘스트 200', desc: '퀘스트 누적 200회 완료' },
+  { id: 'quests_500', icon: '🐉', name: '퀘스트 500', desc: '퀘스트 누적 500회 완료' },
+  { id: 'level_5', icon: '🥉', name: 'D랭크 승급', desc: '레벨 5 달성' },
+  { id: 'level_10', icon: '🥈', name: 'C랭크 승급', desc: '레벨 10 달성' },
+  { id: 'level_20', icon: '🥇', name: 'B랭크 승급', desc: '레벨 20 달성' },
+  { id: 'level_35', icon: '💎', name: 'A랭크 승급', desc: '레벨 35 달성' },
+  { id: 'level_50', icon: '🏆', name: 'S랭크 승급', desc: '레벨 50 달성' },
+  { id: 'hard_mode', icon: '💀', name: '하드코어', desc: '하드 모드로 하루 클리어' },
+  { id: 'plan_done', icon: '🎖️', name: '66일 완주', desc: '66일 여정을 끝까지 진행' },
+];
+
+// ---------- 날짜 ----------
+export function toDateStr(d) {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+export function parseDate(s) {
+  const [y, m, d] = s.split('-').map(Number);
+  return new Date(y, m - 1, d);
+}
+export function addDays(s, n) {
+  const d = parseDate(s);
+  d.setDate(d.getDate() + n);
+  return toDateStr(d);
+}
+export function daysBetween(a, b) {
+  // b - a (일)
+  return Math.round((parseDate(b) - parseDate(a)) / 86400000);
+}
+export function weekday(s) {
+  return parseDate(s).getDay();
+}
+
+// ---------- 레벨 ----------
+export function xpForNext(level) {
+  return 50 + 25 * level;
+}
+export function levelInfo(totalXp) {
+  let level = 1;
+  let rest = Math.max(0, Math.floor(totalXp));
+  while (rest >= xpForNext(level)) {
+    rest -= xpForNext(level);
+    level++;
+  }
+  return { level, current: rest, next: xpForNext(level) };
+}
+export function rankFor(level) {
+  let r = RANKS[0];
+  for (const rank of RANKS) if (level >= rank.min) r = rank;
+  return r;
+}
+
+// ---------- 상태 ----------
+let idCounter = 0;
+export function newId() {
+  idCounter++;
+  return Date.now().toString(36) + Math.random().toString(36).slice(2, 7) + idCounter;
+}
+
+export function createState({ name, mode, areas, quests, today }) {
+  return {
+    version: 1,
+    profile: { name: name || '플레이어', mode: mode === 'hard' ? 'hard' : 'normal', areas: areas || [], startDate: today, season: 1 },
+    settings: { sound: true },
+    xp: 0,
+    stats: Object.fromEntries(STATS.map((s) => [s.id, 0])),
+    quests: (quests || []).map((q) => makeQuest({ ...q, createdDate: today })),
+    log: {},
+    streak: { current: 0, best: 0 },
+    lastEvaluated: addDays(today, -1),
+    achievements: {},
+    totalCompleted: 0,
+    messages: [],
+  };
+}
+
+export function makeQuest({ title, stat = 'str', difficulty = 'normal', repeat = 'daily', days = [], date = null, createdDate, penalty = false }) {
+  return {
+    id: newId(),
+    title: String(title).trim().slice(0, 60),
+    stat: STATS.some((s) => s.id === stat) ? stat : 'str',
+    difficulty: DIFFICULTY[difficulty] ? difficulty : 'normal',
+    repeat, // 'daily' | 'weekly'(days) | 'once'(date)
+    days,
+    date,
+    createdDate,
+    archived: null, // 보관(삭제)된 날짜: 그날부터 안 보임
+    penalty,
+  };
+}
+
+export function questXp(q) {
+  return DIFFICULTY[q.difficulty].xp;
+}
+
+export function questsFor(state, date) {
+  return state.quests.filter((q) => {
+    if (q.archived && q.archived <= date) return false;
+    if (q.repeat === 'once') return q.date === date;
+    if (q.createdDate > date) return false;
+    if (q.repeat === 'weekly') return q.days.includes(weekday(date));
+    return true;
+  });
+}
+
+export function dayLog(state, date) {
+  if (!state.log[date]) state.log[date] = { done: {}, bonus: 0, journal: '', journalXp: 0 };
+  return state.log[date];
+}
+
+function addXp(state, amount) {
+  state.xp = Math.max(0, state.xp + amount);
+}
+
+/** 오늘 퀘스트 완료/취소. 돌려주는 값: { gained, levelUp, perfect, unlocked } */
+export function toggleQuest(state, questId, date) {
+  const q = state.quests.find((x) => x.id === questId);
+  if (!q) return null;
+  const log = dayLog(state, date);
+  const before = levelInfo(state.xp).level;
+  let gained = 0;
+  let perfect = false;
+  if (log.done[questId] != null) {
+    gained -= log.done[questId];
+    state.stats[q.stat] = Math.max(0, state.stats[q.stat] - DIFFICULTY[q.difficulty].stat);
+    delete log.done[questId];
+    state.totalCompleted = Math.max(0, state.totalCompleted - 1);
+    if (log.bonus) {
+      gained -= log.bonus;
+      log.bonus = 0;
+    }
+  } else {
+    const xp = questXp(q);
+    log.done[questId] = xp;
+    gained += xp;
+    state.stats[q.stat] += DIFFICULTY[q.difficulty].stat;
+    state.totalCompleted++;
+    const list = questsFor(state, date);
+    if (list.length > 0 && list.every((x) => log.done[x.id] != null) && !log.bonus) {
+      log.bonus = PERFECT_BONUS;
+      gained += PERFECT_BONUS;
+      perfect = true;
+    }
+  }
+  addXp(state, gained);
+  const after = levelInfo(state.xp).level;
+  const unlocked = checkAchievements(state, date, { perfect });
+  return { gained, levelUp: after > before ? after : 0, perfect, unlocked };
+}
+
+export function saveJournal(state, date, text) {
+  const log = dayLog(state, date);
+  log.journal = String(text).slice(0, 2000);
+  let gained = 0;
+  if (log.journal.trim() && !log.journalXp) {
+    log.journalXp = JOURNAL_XP;
+    gained = JOURNAL_XP;
+    state.stats.wis += 1;
+    addXp(state, gained);
+  }
+  const unlocked = checkAchievements(state, date, { journal: !!log.journal.trim() });
+  return { gained, unlocked };
+}
+
+export function dayProgress(state, date) {
+  const list = questsFor(state, date);
+  const log = state.log[date];
+  const done = log ? list.filter((q) => log.done[q.id] != null).length : 0;
+  return { total: list.length, done, ratio: list.length ? done / list.length : 0 };
+}
+
+function isCleared(state, ratio) {
+  return state.profile.mode === 'hard' ? ratio >= 1 : ratio >= NORMAL_CLEAR_RATIO - 1e-9;
+}
+
+/**
+ * 지난 날들을 정산한다(앱을 열 때·날짜가 바뀔 때). today 전날까지.
+ * 클리어 → 연속 +1, 실패 → 연속 0. 하드 모드 실패 → 못 한 퀘스트 XP 절반 차감 + 오늘 패널티 퀘스트.
+ * 퀘스트가 하나도 없는 날은 휴식일(연속 유지).
+ */
+export function evaluateUntil(state, today) {
+  const results = [];
+  let d = addDays(state.lastEvaluated, 1);
+  // 오래 안 열었으면 너무 많이 돌지 않게(최대 400일)
+  if (daysBetween(d, today) > 400) d = addDays(today, -400);
+  while (d < today) {
+    const { total, done, ratio } = dayProgress(state, d);
+    const log = dayLog(state, d);
+    if (total === 0) {
+      log.result = 'rest';
+    } else if (isCleared(state, ratio)) {
+      log.result = 'clear';
+      state.streak.current++;
+      state.streak.best = Math.max(state.streak.best, state.streak.current);
+      if (state.streak.current % 7 === 0) {
+        log.streakBonus = STREAK_BONUS;
+        addXp(state, STREAK_BONUS);
+      }
+      if (state.profile.mode === 'hard') unlock(state, 'hard_mode', d);
+      results.push({ date: d, result: 'clear', done, total, streak: state.streak.current, streakBonus: log.streakBonus || 0 });
+    } else {
+      log.result = 'fail';
+      const lost = state.streak.current;
+      state.streak.current = 0;
+      let penaltyXp = 0;
+      let penaltyQuest = null;
+      if (state.profile.mode === 'hard') {
+        const missed = questsFor(state, d).filter((q) => log.done[q.id] == null);
+        penaltyXp = Math.round(missed.reduce((s, q) => s + questXp(q), 0) / 2);
+        addXp(state, -penaltyXp);
+        log.penaltyXp = penaltyXp;
+        const next = addDays(d, 1);
+        if (next <= today) {
+          const title = PENALTY_QUESTS[Math.abs(hash(d)) % PENALTY_QUESTS.length];
+          const pq = makeQuest({ title: `[패널티] ${title}`, stat: 'str', difficulty: 'hard', repeat: 'once', date: next, createdDate: next, penalty: true });
+          state.quests.push(pq);
+          penaltyQuest = pq.title;
+        }
+      }
+      results.push({ date: d, result: 'fail', done, total, lostStreak: lost, penaltyXp, penaltyQuest });
+    }
+    d = addDays(d, 1);
+  }
+  if (state.lastEvaluated < addDays(today, -1)) state.lastEvaluated = addDays(today, -1);
+  checkAchievements(state, today, {});
+  return results;
+}
+
+function hash(s) {
+  let h = 0;
+  for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0;
+  return h;
+}
+
+export function planDay(state, today) {
+  return Math.min(PLAN_DAYS, Math.max(1, daysBetween(state.profile.startDate, today) + 1));
+}
+
+/** 66일 격자: 각 칸 상태 'clear' | 'fail' | 'rest' | 'today' | 'future' */
+export function planGrid(state, today) {
+  const cells = [];
+  for (let i = 0; i < PLAN_DAYS; i++) {
+    const d = addDays(state.profile.startDate, i);
+    let s = 'future';
+    if (d === today) s = 'today';
+    else if (d < today) s = state.log[d]?.result || 'rest';
+    cells.push({ date: d, day: i + 1, status: s });
+  }
+  return cells;
+}
+
+export function unlock(state, id, date) {
+  if (state.achievements[id]) return false;
+  state.achievements[id] = date;
+  return true;
+}
+
+export function checkAchievements(state, date, { perfect, journal } = {}) {
+  const got = [];
+  const t = (id, cond) => {
+    if (cond && unlock(state, id, date)) got.push(ACHIEVEMENTS.find((a) => a.id === id));
+  };
+  t('first_quest', state.totalCompleted >= 1);
+  t('quests_50', state.totalCompleted >= 50);
+  t('quests_200', state.totalCompleted >= 200);
+  t('quests_500', state.totalCompleted >= 500);
+  t('perfect_day', perfect);
+  t('journal', journal);
+  const s = state.streak.best;
+  t('streak_3', s >= 3);
+  t('streak_7', s >= 7);
+  t('streak_21', s >= 21);
+  t('streak_66', s >= 66);
+  const lv = levelInfo(state.xp).level;
+  t('level_5', lv >= 5);
+  t('level_10', lv >= 10);
+  t('level_20', lv >= 20);
+  t('level_35', lv >= 35);
+  t('level_50', lv >= 50);
+  t('hard_mode', !!state.achievements.hard_mode);
+  t('plan_done', daysBetween(state.profile.startDate, date) >= PLAN_DAYS);
+  return got;
+}
+
+/** 최근 n일 XP(퀘스트+보너스+회고, 패널티 차감) */
+export function xpHistory(state, today, n = 7) {
+  const out = [];
+  for (let i = n - 1; i >= 0; i--) {
+    const d = addDays(today, -i);
+    const l = state.log[d];
+    let xp = 0;
+    if (l) {
+      xp = Object.values(l.done).reduce((a, b) => a + b, 0) + (l.bonus || 0) + (l.journalXp || 0) + (l.streakBonus || 0);
+    }
+    out.push({ date: d, xp, penalty: l?.penaltyXp || 0 });
+  }
+  return out;
+}
+
+export function newSeason(state, today) {
+  state.profile.season = (state.profile.season || 1) + 1;
+  state.profile.startDate = today;
+}
+
+export function validateState(s) {
+  return !!(s && typeof s === 'object' && s.profile && Array.isArray(s.quests) && s.log && typeof s.xp === 'number' && s.stats);
+}

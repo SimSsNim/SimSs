@@ -1,0 +1,12 @@
+{
+  "name": "레벨업 데이즈 — 66일 습관 RPG",
+  "short_name": "레벨업 데이즈",
+  "description": "하루 계획을 퀘스트로, 완료할 때마다 경험치",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0f1e",
+  "theme_color": "#0b0f1e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

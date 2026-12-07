@@ -29,8 +29,10 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
-        globIgnores: ['lessons/**'],
+        globIgnores: ['lessons/**', 'levelup/**'],
         navigateFallback: 'index.html',
+        // /levelup/ 은 따로 돌아가는 습관 RPG 앱(자체 서비스 워커) → 영어 앱 index.html 로 바꾸지 않는다
+        navigateFallbackDenylist: [/\/levelup\//],
         cleanupOutdatedCaches: true,
         runtimeCaching: [
           {
