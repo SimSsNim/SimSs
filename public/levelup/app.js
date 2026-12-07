@@ -4,7 +4,7 @@ import * as V from './chara2d.js';
 import * as W from './workout.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-18'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-19'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -17,6 +17,7 @@ const ui = {
   closetSlot: 'gender',
   achCat: 'all',
   todayStat: 'all',
+  viewDate: null, // 오늘 화면에서 고른 지난 날(빼먹은 체크용). null 이면 오늘
   showQuickAdd: false,
   wkPart: 'all', // 운동 사전 부위
   wkGoal: 'all', // 운동 사전 목적
@@ -260,21 +261,29 @@ function questItem(q, date, editable) {
 function renderToday() {
   const li = C.levelInfo(state.xp);
   const rank = C.rankFor(li.level);
-  const list = C.questsFor(state, today);
-  const prog = C.dayProgress(state, today);
-  const log = state.log[today] || { journal: '' };
+  const minDay = C.backfillMin(state, today);
+  if (ui.viewDate && (ui.viewDate >= today || ui.viewDate < minDay)) ui.viewDate = null;
+  const date = ui.viewDate || today; // 지난 날을 골랐으면 그날 퀘스트를 체크한다
+  const past = date < today;
+  const list = C.questsFor(state, date);
+  const prog = C.dayProgress(state, date);
+  const log = state.log[date] || { journal: '' };
   const hard = state.profile.mode === 'hard';
   const need = hard ? prog.total : Math.ceil(prog.total * C.NORMAL_CLEAR_RATIO - 1e-9);
   const remain = Math.max(0, need - prog.done);
   let statusText;
-  if (!prog.total) statusText = '오늘 퀘스트가 없어요. 아래에서 추가해 보세요.';
+  if (!prog.total) statusText = past ? '이 날은 퀘스트가 없었어요.' : '오늘 퀘스트가 없어요. 아래에서 추가해 보세요.';
+  else if (past) {
+    const r = state.log[date]?.result;
+    statusText = `${r === 'clear' ? '<b class="good">클리어한 날</b>' : r === 'fail' ? '<b class="bad">실패한 날</b>' : '정산 전'} · ${prog.done}/${prog.total} 완료${remain && r !== 'clear' ? ` · 클리어까지 <b>${remain}개</b>` : ''}`;
+  }
   else if (prog.done === prog.total) statusText = `<b class="good">모든 퀘스트 완료!</b> 완벽한 하루 보너스 +${C.PERFECT_BONUS} XP`;
   else if (remain === 0) statusText = `<b class="good">오늘 클리어 조건 달성!</b> 남은 퀘스트까지 끝내면 보너스 +${C.PERFECT_BONUS} XP`;
   else statusText = `클리어까지 <b>${remain}개</b> 남음${hard ? ' · <span class="bad">미완료 시 패널티</span>' : ''}`;
-  const day = C.planDay(state, today);
+  const day = C.planDay(state, date);
   const sorted = [...list].sort((a, b) => (b.penalty ? 1 : 0) - (a.penalty ? 1 : 0));
   // 능력치별로 골라 보기(보기만 바뀌고 클리어 계산은 전체 기준)
-  const logToday = state.log[today];
+  const logToday = state.log[date];
   const isDone = (q) => !!logToday && logToday.done[q.id] != null;
   const statsHere = C.STATS.filter((st) => list.some((q) => q.stat === st.id));
   if (ui.todayStat !== 'all' && !statsHere.some((st) => st.id === ui.todayStat)) ui.todayStat = 'all';
@@ -307,12 +316,19 @@ function renderToday() {
   <section class="card daily">
     <div class="daily-head">${ring(prog.done, prog.total)}
       <div><div class="sys-title plain">DAILY QUEST · DAY ${day}/${C.PLAN_DAYS}</div>
-      <div class="today-date">${fmtDate(today)}</div>
+      <div class="date-nav">
+        <button class="icon-btn" data-action="day-prev" ${date <= minDay ? 'disabled' : ''} aria-label="전날">◀</button>
+        <label class="date-pick ${past ? 'past' : ''}">📅 <span>${fmtDate(date)}${past ? '' : ' · 오늘'}</span><input type="date" id="day-pick" min="${minDay}" max="${today}" value="${date}" aria-label="날짜 고르기"/></label>
+        <button class="icon-btn" data-action="day-next" ${past ? '' : 'disabled'} aria-label="다음 날">▶</button>
+      </div>
       <div class="status-text">${statusText}</div></div></div>
+    ${past ? `<div class="past-note">⏪ 지난 날 기록 중 · 빼먹은 체크를 여기서 하면 그날 결과와 연속 기록이 다시 계산돼요 <button class="link" data-action="day-today">오늘로 ▶</button></div>` : ''}
     ${filterChips}
-    <ul class="quests">${shown.map((q) => questItem(q, today, true)).join('') || '<li class="empty">퀘스트가 없습니다.</li>'}</ul>
+    <ul class="quests">${shown.map((q) => questItem(q, date, true)).join('') || '<li class="empty">퀘스트가 없습니다.</li>'}</ul>
     ${
-      ui.showQuickAdd
+      past
+        ? ''
+        : ui.showQuickAdd
         ? `<form class="quick-add" data-form="quick-add">
         <input name="title" maxlength="60" placeholder="오늘 할 일 (오늘만 나타나요)" required autofocus/>
         <div class="row">${statSelect('str')}${diffSelect('normal')}<button class="btn primary" type="submit">추가</button></div></form>`
@@ -320,10 +336,10 @@ function renderToday() {
     }
   </section>
 
-  ${todayExtras()}
+  ${past ? '' : todayExtras()}
 
   <section class="card">
-    <div class="sys-title plain">오늘의 회고 ${log.journalXp ? '<span class="chip ok">+10 XP 획득</span>' : `<span class="chip">첫 작성 +${C.JOURNAL_XP} XP</span>`}</div>
+    <div class="sys-title plain">${past ? `${fmtDate(date, false)} 회고` : '오늘의 회고'} ${log.journalXp ? '<span class="chip ok">+10 XP 획득</span>' : `<span class="chip">첫 작성 +${C.JOURNAL_XP} XP</span>`}</div>
     <textarea id="journal" rows="3" maxlength="2000" placeholder="오늘 잘한 점, 아쉬운 점, 내일의 다짐">${esc(log.journal)}</textarea>
     <button class="btn" data-action="save-journal">저장</button>
   </section>`;
@@ -645,6 +661,7 @@ function renderStatus() {
 // ---------- 화면: 기록 ----------
 function renderRecords() {
   const grid = C.planGrid(state, today);
+  const minDay = C.backfillMin(state, today);
   const cleared = grid.filter((c) => c.status === 'clear').length;
   const past = grid.filter((c) => c.status === 'clear' || c.status === 'fail').length;
   const hist = C.xpHistory(state, today, 7);
@@ -671,7 +688,14 @@ function renderRecords() {
     <div class="tile"><small>클리어율</small><b>📊 ${past ? Math.round((cleared / past) * 100) : 0}%</b></div>
   </section>
   <section class="card"><div class="sys-title plain">60일 여정 · 시즌 ${state.profile.season} <span class="muted">(${fmtDate(state.profile.startDate, false)} 시작)</span></div>
-    <div class="plan">${grid.map((c) => `<div class="cell ${c.status}" title="DAY ${c.day} · ${fmtDate(c.date)}">${c.day}</div>`).join('')}</div>
+    <div class="plan">${grid
+      .map((c) =>
+        c.date < today && c.date >= minDay
+          ? `<button class="cell ${c.status}" data-action="goto-day" data-date="${c.date}" title="DAY ${c.day} · ${fmtDate(c.date)} · 눌러서 체크 고치기">${c.day}</button>`
+          : `<div class="cell ${c.status}" title="DAY ${c.day} · ${fmtDate(c.date)}">${c.day}</div>`,
+      )
+      .join('')}</div>
+    <p class="muted small">지난 날 칸을 누르면 그날로 가서 빼먹은 체크를 할 수 있어요(최근 ${C.BACKFILL_DAYS}일).</p>
     <div class="legend"><span><i class="cell clear"></i>클리어</span><span><i class="cell fail"></i>실패</span><span><i class="cell rest"></i>휴식·기록 없음</span><span><i class="cell today"></i>오늘</span></div>
     ${C.daysBetween(state.profile.startDate, today) >= C.PLAN_DAYS ? '<button class="btn primary wide" data-action="new-season">🎖️ 60일 완주! 새 시즌 시작하기</button>' : ''}
   </section>
@@ -853,7 +877,10 @@ function announce(unlocked) {
 /** 퀘스트 완료/취소 + 효과(XP 글자, 소리, 업적, 레벨업) */
 function toggleAndShow(id, t) {
   const rect = t.getBoundingClientRect();
-  const res = C.toggleQuest(state, id, today, new Date().getHours());
+  const date = ui.viewDate && ui.viewDate < today ? ui.viewDate : today;
+  const res = C.toggleQuest(state, id, date, date === today ? new Date().getHours() : null);
+  const re = C.resettleDay(state, date, today); // 지난 날이면 그날 결과·연속 기록 다시 정산
+  if (re) res.unlocked = [...res.unlocked, ...re.unlocked];
   save();
   render();
   const cx = rect.left + rect.width / 2;
@@ -867,7 +894,16 @@ function toggleAndShow(id, t) {
     beep('undo');
     floatText(cx + 20, cy - 10, `${res.gained} XP`, 'neg');
   }
-  if (res.perfect) toast(`<span class="t-icon">🌟</span><div><small>일일 퀘스트 완료</small><b>완벽한 하루! +${C.PERFECT_BONUS} XP</b></div>`);
+  if (res.perfect) toast(`<span class="t-icon">🌟</span><div><small>${date === today ? '일일 퀘스트 완료' : fmtDate(date, false)}</small><b>완벽한 하루! +${C.PERFECT_BONUS} XP</b></div>`);
+  if (re && re.before !== re.after) {
+    const name = { clear: '클리어', fail: '실패', rest: '휴식' };
+    let text = `${name[re.before]} → <b>${name[re.after]}</b> · 연속 ${re.streak}일`;
+    if (re.bonus > 0) text += ` · 연속 보너스 +${re.bonus} XP`;
+    if (re.bonus < 0) text += ` · 연속 보너스 ${re.bonus} XP`;
+    if (re.penaltyBack > 0) text += ` · 패널티 +${re.penaltyBack} XP 돌려받음`;
+    if (re.penaltyBack < 0) text += ` · 패널티 ${re.penaltyBack} XP`;
+    toast(`<span class="t-icon">${re.after === 'clear' ? '🔥' : '📅'}</span><div><small>${fmtDate(date, false)} 다시 정산</small><b>${text}</b></div>`);
+  }
   announce(res.unlocked);
   checkLevelUp();
 }
@@ -931,6 +967,22 @@ document.addEventListener('click', (e) => {
     }
     case 'toggle':
       return toggleAndShow(t.dataset.id, t);
+    case 'day-prev':
+    case 'day-next': {
+      const cur = ui.viewDate || today;
+      const next = C.addDays(cur, a === 'day-prev' ? -1 : 1);
+      if (next < C.backfillMin(state, today)) return;
+      ui.viewDate = next >= today ? null : next;
+      return render();
+    }
+    case 'day-today':
+      ui.viewDate = null;
+      return render();
+    case 'goto-day':
+      ui.viewDate = t.dataset.date < today ? t.dataset.date : null;
+      ui.keepViewDate = true;
+      location.hash = '#/today';
+      return;
     case 'spin':
       return V.spinTo(Number(t.dataset.yaw));
     case 'plan-open':
@@ -999,7 +1051,7 @@ document.addEventListener('click', (e) => {
       document.querySelector('.quick-add input')?.focus();
       return;
     case 'save-journal': {
-      const res = C.saveJournal(state, today, document.getElementById('journal').value);
+      const res = C.saveJournal(state, ui.viewDate && ui.viewDate < today ? ui.viewDate : today, document.getElementById('journal').value);
       save();
       render();
       toast(res.gained ? `<span class="t-icon">📝</span><div><small>회고 저장</small><b>+${res.gained} XP · 지혜 +1</b></div>` : `<span class="t-icon">📝</span><div><b>회고를 저장했어요</b></div>`);
@@ -1144,6 +1196,11 @@ document.addEventListener('click', (e) => {
 
 document.addEventListener('change', (e) => {
   const t = e.target;
+  if (t.id === 'day-pick') {
+    const v = t.value;
+    ui.viewDate = v && v < today && v >= C.backfillMin(state, today) ? v : null;
+    return render();
+  }
   if (t.matches('form[data-form="quest"] input[name="repeat"]')) return syncRepeatFields();
   if (t.dataset.action === 'set-mode') {
     state.profile.mode = t.value;
@@ -1247,6 +1304,8 @@ document.addEventListener('keydown', (e) => {
 });
 
 window.addEventListener('hashchange', () => {
+  if (!ui.keepViewDate) ui.viewDate = null; // 다른 화면에 다녀오면 다시 오늘
+  ui.keepViewDate = false;
   closeModal();
   render();
   window.scrollTo(0, 0);

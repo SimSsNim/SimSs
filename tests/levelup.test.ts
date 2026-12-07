@@ -93,6 +93,56 @@ describe('levelup core', () => {
     expect(s.achievements.streak_7).toBeTruthy();
   });
 
+  it('빼먹은 지난 날 체크: 그날을 다시 정산해서 실패 → 클리어, 끊긴 연속 기록이 이어진다', () => {
+    const s = fresh();
+    const all = (d: string) => s.quests.forEach((q: { id: string }) => C.toggleQuest(s, q.id, d));
+    all('2026-12-01');
+    C.toggleQuest(s, s.quests[0].id, '2026-12-02'); // 1/5 → 실패
+    all('2026-12-03');
+    C.evaluateUntil(s, '2026-12-04');
+    expect(s.streak.current).toBe(1);
+    expect(s.log['2026-12-02'].result).toBe('fail');
+    // 12월 2일에 빼먹은 체크를 한다
+    s.quests.slice(1, 4).forEach((q: { id: string }) => C.toggleQuest(s, q.id, '2026-12-02', null));
+    const re = C.resettleDay(s, '2026-12-02', '2026-12-04');
+    expect(re.before).toBe('fail');
+    expect(re.after).toBe('clear');
+    expect(s.streak).toEqual({ current: 3, best: 3 });
+    // 다시 빼면 실패로 돌아간다
+    s.quests.slice(1, 4).forEach((q: { id: string }) => C.toggleQuest(s, q.id, '2026-12-02', null));
+    expect(C.resettleDay(s, '2026-12-02', '2026-12-04').after).toBe('fail');
+    expect(s.streak.current).toBe(1);
+    expect(s.streak.best).toBe(3);
+    // 오늘·정산 전 날은 다시 정산하지 않는다
+    expect(C.resettleDay(s, '2026-12-04', '2026-12-04')).toBe(null);
+  });
+
+  it('빼먹은 체크로 7일 연속이 되면 보너스, 하드 모드 패널티는 돌려받는다', () => {
+    const s = fresh('hard');
+    const all = (d: string) => s.quests.forEach((q: { id: string }) => C.toggleQuest(s, q.id, d));
+    for (let i = 0; i < 7; i++) if (i !== 3) all(C.addDays('2026-12-01', i));
+    C.evaluateUntil(s, '2026-12-08');
+    const pen = s.log['2026-12-04'].penaltyXp;
+    expect(pen).toBeGreaterThan(0);
+    expect(s.quests.some((q: { penalty: boolean; date: string }) => q.penalty && q.date === '2026-12-05')).toBe(true);
+    const xp = s.xp;
+    s.quests.filter((q: { penalty: boolean }) => !q.penalty).forEach((q: { id: string }) => C.toggleQuest(s, q.id, '2026-12-04', null));
+    const gained = s.xp - xp;
+    const re = C.resettleDay(s, '2026-12-04', '2026-12-08');
+    expect(re.after).toBe('clear');
+    expect(re.penaltyBack).toBeGreaterThanOrEqual(pen); // 다음 날(패널티 퀘스트가 없어져 클리어가 된 날) 패널티도 돌려받음
+    expect(re.bonus).toBe(C.STREAK_BONUS);
+    expect(s.streak.current).toBe(7);
+    expect(s.xp - xp - gained).toBeGreaterThanOrEqual(re.penaltyBack + C.STREAK_BONUS);
+    expect(s.quests.some((q: { penalty: boolean; date: string }) => q.penalty && q.date === '2026-12-05')).toBe(false); // 안 한 패널티 퀘스트는 없앰
+  });
+
+  it('지난 날 체크는 최근 30일, 처음 쓴 날부터', () => {
+    const s = fresh();
+    expect(C.backfillMin(s, '2026-12-05')).toBe('2026-12-01');
+    expect(C.backfillMin(s, '2027-03-01')).toBe(C.addDays('2027-03-01', -C.BACKFILL_DAYS));
+  });
+
   it('요일 반복·하루짜리·보관된 퀘스트', () => {
     const s = fresh();
     s.quests = [];

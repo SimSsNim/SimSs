@@ -535,6 +535,92 @@ export function evaluateUntil(state, today) {
   return results;
 }
 
+export const BACKFILL_DAYS = 30; // 지난 날 체크는 최근 30일까지
+
+/** 지난 날 체크로 고를 수 있는 가장 이른 날: 최근 30일 안에서, 기록·퀘스트가 생긴 날부터 */
+export function backfillMin(state, today) {
+  let first = state.profile.startDate;
+  for (const d of Object.keys(state.log)) if (d < first) first = d;
+  for (const q of state.quests) if (q.createdDate && q.createdDate < first) first = q.createdDate;
+  const limit = addDays(today, -BACKFILL_DAYS);
+  return first < limit ? limit : first;
+}
+
+/** 정산한 날 하나의 결과를 다시 정하고 하드 모드 패널티를 맞춘다 */
+function settleResult(state, d) {
+  const log = dayLog(state, d);
+  const before = log.result || 'rest';
+  const { total, ratio } = dayProgress(state, d);
+  const after = total === 0 ? 'rest' : isCleared(state, ratio) ? 'clear' : 'fail';
+  log.result = after;
+  let penaltyBack = 0;
+  if (after !== 'fail' && log.penaltyXp) {
+    // 하드 모드 패널티 되돌리기(다음 날 패널티 퀘스트도 안 했으면 없앤다)
+    penaltyBack = log.penaltyXp;
+    addXp(state, log.penaltyXp);
+    delete log.penaltyXp;
+    const next = addDays(d, 1);
+    state.quests = state.quests.filter((q) => !(q.penalty && q.date === next && state.log[next]?.done[q.id] == null));
+  } else if (after === 'fail' && before !== 'fail' && state.profile.mode === 'hard') {
+    const missed = questsFor(state, d).filter((q) => log.done[q.id] == null);
+    log.penaltyXp = Math.round(missed.reduce((n, q) => n + questXp(q), 0) / 2);
+    addXp(state, -log.penaltyXp);
+    penaltyBack = -log.penaltyXp;
+  }
+  return { before, after, penaltyBack };
+}
+
+/**
+ * 이미 정산한 지난 날의 체크를 바꾼 뒤 다시 정산한다.
+ * 그날 결과(클리어/실패/휴식)를 다시 정하고, 하드 모드 패널티를 되돌리거나 매기고,
+ * 그날부터 어제까지 연속 기록과 7일 연속 보너스를 다시 센다.
+ * 돌려주는 값: { date, before, after, streak, bonus, penaltyBack, unlocked } (정산 전 날이면 null)
+ */
+export function resettleDay(state, date, today) {
+  if (date >= today || date > state.lastEvaluated) return null;
+  // 그날부터 어제까지 결과를 다시 정한다(패널티 퀘스트가 없어지면 다음 날 결과도 바뀔 수 있어서)
+  let first = null;
+  let penaltyBack = 0;
+  for (let d = date; d <= state.lastEvaluated; d = addDays(d, 1)) {
+    const r = settleResult(state, d);
+    if (!first) first = r;
+    penaltyBack += r.penaltyBack;
+  }
+  const { before, after } = first;
+  // 그 전날까지 이어진 연속 기록
+  let run = 0;
+  for (let d = addDays(date, -1); state.log[d]?.result; d = addDays(d, -1)) {
+    const r = state.log[d].result;
+    if (r === 'fail') break;
+    if (r === 'clear') run++;
+  }
+  // 그날부터 어제까지 다시 세기(7일마다 보너스, 이제 7일째가 아닌 날의 보너스는 되돌림)
+  let best = state.streak.best;
+  let bonus = 0;
+  for (let d = date; d <= state.lastEvaluated; d = addDays(d, 1)) {
+    const l = state.log[d];
+    const r = l?.result || 'rest';
+    if (r === 'fail') run = 0;
+    else if (r === 'clear') run++;
+    const should = r === 'clear' && run % 7 === 0;
+    if (should && !l.streakBonus) {
+      l.streakBonus = STREAK_BONUS;
+      addXp(state, STREAK_BONUS);
+      bonus += STREAK_BONUS;
+    } else if (!should && l?.streakBonus) {
+      addXp(state, -l.streakBonus);
+      bonus -= l.streakBonus;
+      delete l.streakBonus;
+    }
+    best = Math.max(best, run);
+  }
+  state.streak.current = run;
+  state.streak.best = best;
+  if (after === 'clear' && state.profile.mode === 'hard') unlock(state, 'hard_mode', date);
+  const unlocked = checkAchievements(state, today, {});
+  return { date, before, after, streak: run, bonus, penaltyBack, unlocked };
+}
+
 function hash(s) {
   let h = 0;
   for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0;
