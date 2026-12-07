@@ -1,6 +1,6 @@
 // 오프라인용: 앱 파일을 저장해 두고, 온라인이면 새 파일을 먼저 받는다(network-first).
-const CACHE = 'levelup-v3';
-const FILES = ['./', './index.html', './style.css', './app.js', './core.js', './icon.svg', './manifest.webmanifest'];
+const CACHE = 'levelup-v4';
+const FILES = ['./', './index.html', './style.css', './app.js', './core.js', './avatar.js', './icon.svg', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));

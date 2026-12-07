@@ -48,7 +48,7 @@ b { font-weight: 700; }
 .tb-small { font-size: 11px; letter-spacing: 2px; color: var(--a2); font-weight: 700; }
 .bottom-nav {
   position: fixed; left: 50%; transform: translateX(-50%); bottom: 0; z-index: 5;
-  width: 100%; max-width: 520px; display: grid; grid-template-columns: repeat(4, 1fr);
+  width: 100%; max-width: 520px; display: grid; grid-template-columns: repeat(5, 1fr);
   padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
   background: rgba(13, 18, 38, 0.94); backdrop-filter: blur(10px);
   border-top: 1px solid rgba(124, 92, 255, 0.25);
@@ -257,7 +257,7 @@ textarea { resize: vertical; margin-bottom: 10px; }
 .dots { display: flex; justify-content: center; gap: 6px; }
 .dots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, 0.2); }
 .dots i.on { background: var(--a2); width: 20px; border-radius: 4px; }
-.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.grid2 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .pick { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 8px; border-radius: 14px; cursor: pointer; border: 1px solid rgba(255, 255, 255, 0.1); background: rgba(255, 255, 255, 0.03); font-weight: 600; }
 .pick-icon { font-size: 26px; }
 .pick.on { border-color: var(--a2); background: rgba(34, 211, 238, 0.1); box-shadow: 0 0 14px rgba(34, 211, 238, 0.25); }
@@ -295,3 +295,33 @@ textarea { resize: vertical; margin-bottom: 10px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* 꾸미기 */
+.avatar-link { position: relative; display: inline-flex; flex: none; border-radius: 50%; }
+.avatar-edit {
+  position: absolute; right: 2px; bottom: 4px; width: 24px; height: 24px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; font-size: 13px;
+  background: var(--grad); color: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+.closet-hero { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.closet-preview { flex: none; margin: 0 auto; animation: bob 2.4s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-5px); } }
+.closet-info { flex: 1; min-width: 160px; display: flex; flex-direction: column; gap: 4px; }
+.next-unlock { font-size: 13px; color: #c6bcff; }
+.closet-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 6px 0 10px; }
+.closet-grid.colors { grid-template-columns: repeat(4, 1fr); }
+.closet-item {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 4px;
+  border-radius: 14px; cursor: pointer; border: 1.5px solid rgba(255, 255, 255, 0.08); background: rgba(255, 255, 255, 0.03);
+}
+.closet-item.on { border-color: var(--a2); background: rgba(34, 211, 238, 0.1); box-shadow: 0 0 14px rgba(34, 211, 238, 0.25); }
+.closet-item.locked > svg, .closet-item.locked > .swatch { filter: grayscale(1) brightness(0.55); }
+.closet-item.locked .ci-name { color: var(--muted); }
+.ci-name { font-size: 12px; font-weight: 600; }
+.ci-lock { font-size: 10.5px; color: #ffd43b; font-weight: 700; }
+.ci-on { font-size: 10.5px; color: var(--a2); font-weight: 700; }
+.swatch { width: 44px; height: 44px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.5); margin: 6px 0; }
+.tab-chip small { opacity: 0.7; font-size: 10.5px; }
+.unlock-box { margin: 12px 0 4px; padding: 10px; border-radius: 12px; background: rgba(255, 212, 59, 0.08); border: 1px solid rgba(255, 212, 59, 0.35); }
+.unlock-list { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.levelup .row .btn { flex: none; }

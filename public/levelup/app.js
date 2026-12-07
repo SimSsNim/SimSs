@@ -1,4 +1,5 @@
 import * as C from './core.js';
+import * as A from './avatar.js';
 
 const KEY = 'levelup-days-state-v1';
 const $app = document.getElementById('app');
@@ -10,6 +11,7 @@ let state = load();
 const ui = {
   onboard: { step: 0, name: '', areas: [], mode: 'normal', picks: null, customMeta: {}, cStat: 'dis', cDiff: 'normal' },
   tplArea: 'all',
+  closetSlot: 'hair',
   showQuickAdd: false,
 };
 
@@ -19,7 +21,9 @@ function load() {
     const raw = localStorage.getItem(KEY);
     if (!raw) return null;
     const s = JSON.parse(raw);
-    return C.validateState(s) ? s : null;
+    if (!C.validateState(s)) return null;
+    s.look = A.normalizeLook(s.look); // 꾸미기가 생기기 전 기록도 그대로 쓴다
+    return s;
   } catch {
     return null;
   }
@@ -38,7 +42,7 @@ function fmtDate(s, withWeekday = true) {
 }
 function route() {
   const r = location.hash.replace(/^#\/?/, '');
-  return ['today', 'quests', 'status', 'records', 'settings'].includes(r) ? r : 'today';
+  return ['today', 'quests', 'closet', 'status', 'records', 'settings'].includes(r) ? r : 'today';
 }
 
 // ---------- 소리 ----------
@@ -101,27 +105,9 @@ function checkDateChange() {
 setInterval(checkDateChange, 30000);
 document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && checkDateChange());
 
-// ---------- 아바타(랭크마다 모습이 달라짐) ----------
-function avatar(level, size = 96) {
-  const rank = C.rankFor(level);
-  const ri = C.RANKS.indexOf(rank);
-  const c = rank.color;
-  const parts = [];
-  parts.push(`<circle cx="60" cy="62" r="54" fill="url(#aura${ri})" opacity="${0.35 + ri * 0.1}"/>`);
-  if (ri >= 5) parts.push(`<path d="M20 70 Q5 40 30 30 Q28 55 42 66Z M100 70 Q115 40 90 30 Q92 55 78 66Z" fill="${c}" opacity=".7"/>`); // 날개
-  if (ri >= 3) parts.push(`<path d="M38 70 L28 112 H92 L82 70Z" fill="${c}" opacity=".55"/>`); // 망토
-  parts.push(`<path d="M40 112 Q40 76 60 74 Q80 76 80 112Z" fill="#1d2547" stroke="${c}" stroke-width="2"/>`); // 몸
-  if (ri >= 2) parts.push(`<path d="M40 86 Q44 76 54 78 L50 90Z M80 86 Q76 76 66 78 L70 90Z" fill="${c}"/>`); // 어깨 갑옷
-  parts.push(`<circle cx="60" cy="54" r="19" fill="#f1d3b6"/>`); // 얼굴
-  parts.push(`<path d="M40 54 Q38 30 60 32 Q84 30 80 54 L76 44 L70 48 L64 40 L58 47 L50 41 L46 48Z" fill="#232a4d"/>`); // 머리카락
-  if (ri >= 1) parts.push(`<rect x="41" y="43" width="38" height="5" rx="2" fill="${c}"/>`); // 머리띠
-  parts.push(`<circle cx="53" cy="56" r="2.4" fill="${ri >= 4 ? c : '#232a4d'}"/><circle cx="67" cy="56" r="2.4" fill="${ri >= 4 ? c : '#232a4d'}"/>`);
-  parts.push(`<path d="M55 64 Q60 67 65 64" stroke="#8a5a44" stroke-width="1.6" fill="none" stroke-linecap="round"/>`);
-  if (ri >= 4) parts.push(`<path d="M92 112 L100 70 L104 72 L96 112Z" fill="#dfe6ff"/><rect x="95" y="68" width="12" height="3" rx="1" fill="${c}"/>`); // 검
-  if (ri >= 5) parts.push(`<path d="M47 32 L51 22 L56 30 L60 18 L64 30 L69 22 L73 32Z" fill="${c}"/>`); // 왕관
-  return `<svg class="avatar" width="${size}" height="${size}" viewBox="0 0 120 120" aria-hidden="true">
-    <defs><radialGradient id="aura${ri}"><stop offset="0" stop-color="${c}" stop-opacity=".9"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient></defs>
-    ${parts.join('')}</svg>`;
+// ---------- 아바타(꾸미기는 avatar.js) ----------
+function avatar(level, size = 96, look = state?.look) {
+  return A.renderAvatar(look || A.DEFAULT_LOOK, { size, rankColor: C.rankFor(level).color });
 }
 
 function rankBadge(level) {
@@ -244,7 +230,7 @@ function renderToday() {
 
   return `
   <section class="player card">
-    <div class="player-top">${avatar(li.level, 76)}
+    <div class="player-top"><a href="#/closet" class="avatar-link" aria-label="캐릭터 꾸미기">${avatar(li.level, 76)}<span class="avatar-edit">✎</span></a>
       <div class="player-info"><div class="pname">${esc(state.profile.name)} ${rankBadge(li.level)}</div>
         <div class="ptitle" style="color:${rank.color}">${rank.title}</div>
         <div class="plevel">Lv.<b>${li.level}</b></div></div>
@@ -350,6 +336,47 @@ function syncRepeatFields() {
   f.querySelector('.when-once').hidden = r !== 'once';
 }
 
+// ---------- 화면: 꾸미기 ----------
+function renderCloset() {
+  const li = C.levelInfo(state.xp);
+  const slot = A.SLOTS.find((x) => x.id === ui.closetSlot) || A.SLOTS[0];
+  const total = A.SLOTS.reduce((n, x) => n + A.ITEMS[x.id].length, 0);
+  const open = A.SLOTS.reduce((n, x) => n + A.ITEMS[x.id].filter((it) => it.lv <= li.level).length, 0);
+  const next = A.nextUnlock(li.level);
+  const colorSlot = slot.id === 'skin' || slot.id === 'hairColor';
+  const cards = A.ITEMS[slot.id]
+    .map((it) => {
+      const locked = it.lv > li.level;
+      const on = state.look[slot.id] === it.id;
+      let preview;
+      if (colorSlot) {
+        const bg = it.color === 'rainbow' ? 'conic-gradient(#ff6b6b,#fcc419,#51cf66,#4dabf7,#9775fa,#ff6b6b)' : it.color;
+        preview = `<span class="swatch" style="background:${bg}"></span>`;
+      } else {
+        preview = avatar(li.level, 72, { ...state.look, [slot.id]: it.id });
+      }
+      return `<button class="closet-item ${on ? 'on' : ''} ${locked ? 'locked' : ''}" data-action="wear" data-slot="${slot.id}" data-id="${it.id}" aria-pressed="${on}">
+        ${preview}<span class="ci-name">${esc(it.name)}</span>${locked ? `<span class="ci-lock">🔒 Lv.${it.lv}</span>` : on ? '<span class="ci-on">착용 중</span>' : ''}</button>`;
+    })
+    .join('');
+  return `
+  <section class="sys-window closet-hero">
+    <div class="closet-preview">${avatar(li.level, 168)}</div>
+    <div class="closet-info"><div class="pname">${esc(state.profile.name)} ${rankBadge(li.level)}</div>
+      <div class="muted small">Lv.${li.level} · 해금 ${open}/${total}</div>
+      ${next ? `<div class="next-unlock">다음 해금: <b>Lv.${next.item.lv}</b> ${next.slot.icon} ${esc(next.item.name)}</div>` : '<div class="next-unlock">모든 아이템을 해금했어요! 👑</div>'}
+      <div class="row wrap"><button class="btn" data-action="look-random">🎲 랜덤</button><button class="btn" data-action="look-reset">기본으로</button></div></div>
+  </section>
+  <section class="card">
+    <div class="tabs-scroll">${A.SLOTS.map((x) => {
+      const n = A.ITEMS[x.id].filter((it) => it.lv <= li.level).length;
+      return `<button class="tab-chip ${x.id === slot.id ? 'on' : ''}" data-action="closet-slot" data-id="${x.id}">${x.icon} ${x.name} <small>${n}/${A.ITEMS[x.id].length}</small></button>`;
+    }).join('')}</div>
+    <div class="closet-grid ${colorSlot ? 'colors' : ''}">${cards}</div>
+    <p class="muted small">레벨이 오를수록 더 많은 아이템이 열려요. 퀘스트를 완료해서 레벨을 올려 보세요!</p>
+  </section>`;
+}
+
 // ---------- 화면: 상태창 ----------
 function radar() {
   const n = C.STATS.length;
@@ -378,7 +405,7 @@ function renderStatus() {
   return `
   <section class="sys-window status">
     <div class="sys-title">[ 상태창 ]</div>
-    <div class="status-hero">${avatar(li.level, 140)}
+    <div class="status-hero"><a href="#/closet" class="avatar-link" aria-label="캐릭터 꾸미기">${avatar(li.level, 140)}<span class="avatar-edit">✎</span></a>
       <div><div class="pname big">${esc(state.profile.name)}</div>
       <div class="ptitle" style="color:${rank.color}">칭호: ${rank.title}</div>
       <div class="kv"><span>레벨</span><b>${li.level}</b></div>
@@ -464,11 +491,12 @@ function render() {
   if (!state) return renderOnboarding();
   const r = route();
   const day = C.planDay(state, today);
-  const page = { today: renderToday, quests: renderQuests, status: renderStatus, records: renderRecords, settings: renderSettings }[r]();
-  const titles = { today: '오늘', quests: '퀘스트', status: '상태창', records: '기록', settings: '설정' };
+  const page = { today: renderToday, quests: renderQuests, closet: renderCloset, status: renderStatus, records: renderRecords, settings: renderSettings }[r]();
+  const titles = { today: '오늘', quests: '퀘스트', closet: '꾸미기', status: '상태창', records: '기록', settings: '설정' };
   const nav = [
     ['today', '⚔️', '오늘'],
     ['quests', '📜', '퀘스트'],
+    ['closet', '👗', '꾸미기'],
     ['status', '🧍', '상태창'],
     ['records', '📊', '기록'],
   ];
@@ -528,9 +556,10 @@ function openModal(html) {
 function closeModal() {
   $modal.innerHTML = '';
 }
-function levelUpModal(level) {
+function levelUpModal(level, from = level - 1) {
   const rank = C.rankFor(level);
-  const prevRank = C.rankFor(level - 1);
+  const prevRank = C.rankFor(from);
+  const items = A.unlockedBetween(from, level);
   beep('level');
   openModal(`<div class="sys-window modal-box levelup">
     <div class="sys-title">[ 알림 ]</div>
@@ -538,7 +567,14 @@ function levelUpModal(level) {
     <div class="lv-big">LEVEL UP!</div>
     <p>레벨이 <b>${level}</b>(으)로 올랐습니다.</p>
     ${rank !== prevRank ? `<p class="rank-up">랭크 승급: ${rankBadge(level)} 「${rank.title}」</p>` : ''}
-    <button class="btn primary wide" data-action="close-modal">확인</button></div>`);
+    ${
+      items.length
+        ? `<div class="unlock-box"><div class="sys-title plain">🎁 새 꾸미기 해금</div><div class="unlock-list">${items
+            .map(({ slot, item }) => `<span class="chip">${slot.icon} ${esc(item.name)}</span>`)
+            .join('')}</div></div>
+    <div class="row"><button class="btn" data-action="close-modal">확인</button><a class="btn primary" href="#/closet" style="flex:1">꾸미러 가기 ▶</a></div>`
+        : '<button class="btn primary wide" data-action="close-modal">확인</button>'
+    }</div>`);
 }
 function announce(unlocked) {
   for (const a of unlocked || []) {
@@ -594,6 +630,7 @@ document.addEventListener('click', (e) => {
         return tp ? { title, stat: tp.stat, difficulty: tp.difficulty } : { title, ...(o.customMeta[title] || { stat: 'dis', difficulty: 'normal' }) };
       });
       state = C.createState({ name: o.name, mode: o.mode, areas: o.areas, quests, today });
+      state.look = A.normalizeLook(null);
       state.messages.unshift({ id: C.newId(), type: 'good', text: `66일 여정이 시작되었습니다. 오늘의 일일 퀘스트 ${quests.length}개를 완료하세요.` });
       save();
       location.hash = '#/today';
@@ -601,6 +638,7 @@ document.addEventListener('click', (e) => {
     }
     case 'toggle': {
       const rect = t.getBoundingClientRect();
+      const lvBefore = C.levelInfo(state.xp).level;
       const res = C.toggleQuest(state, t.dataset.id, today);
       save();
       render();
@@ -617,7 +655,7 @@ document.addEventListener('click', (e) => {
       }
       if (res.perfect) toast(`<span class="t-icon">🌟</span><div><small>일일 퀘스트 완료</small><b>완벽한 하루! +${C.PERFECT_BONUS} XP</b></div>`);
       announce(res.unlocked);
-      if (res.levelUp) setTimeout(() => levelUpModal(res.levelUp), 350);
+      if (res.levelUp) setTimeout(() => levelUpModal(res.levelUp, lvBefore), 350);
       return;
     }
     case 'quick-add':
@@ -626,7 +664,10 @@ document.addEventListener('click', (e) => {
       document.querySelector('.quick-add input')?.focus();
       return;
     case 'save-journal': {
+      const lvBefore = C.levelInfo(state.xp).level;
       const res = C.saveJournal(state, today, document.getElementById('journal').value);
+      const lvAfter = C.levelInfo(state.xp).level;
+      if (lvAfter > lvBefore) setTimeout(() => levelUpModal(lvAfter, lvBefore), 350);
       save();
       render();
       toast(res.gained ? `<span class="t-icon">📝</span><div><small>회고 저장</small><b>+${res.gained} XP · 지혜 +1</b></div>` : `<span class="t-icon">📝</span><div><b>회고를 저장했어요</b></div>`);
@@ -648,6 +689,38 @@ document.addEventListener('click', (e) => {
       save();
       return render();
     }
+    case 'closet-slot':
+      ui.closetSlot = t.dataset.id;
+      return render();
+    case 'wear': {
+      const lv = C.levelInfo(state.xp).level;
+      const it = A.itemOf(t.dataset.slot, t.dataset.id);
+      if (it.lv > lv) {
+        toast(`<span class="t-icon">🔒</span><div><small>아직 잠겨 있어요</small><b>Lv.${it.lv}에 「${esc(it.name)}」 해금</b></div>`);
+        return;
+      }
+      state.look[t.dataset.slot] = t.dataset.id;
+      save();
+      beep('done');
+      const y = window.scrollY;
+      render();
+      window.scrollTo(0, y);
+      return;
+    }
+    case 'look-random': {
+      const lv = C.levelInfo(state.xp).level;
+      for (const sl of A.SLOTS) {
+        const pool = A.ITEMS[sl.id].filter((it) => it.lv <= lv);
+        state.look[sl.id] = pool[Math.floor(Math.random() * pool.length)].id;
+      }
+      save();
+      beep('badge');
+      return render();
+    }
+    case 'look-reset':
+      state.look = A.normalizeLook(null);
+      save();
+      return render();
     case 'tpl-area':
       ui.tplArea = t.dataset.id;
       return render();
