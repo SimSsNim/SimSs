@@ -770,6 +770,15 @@ document.addEventListener('submit', (e) => {
   }
 });
 
+// 직접 추가 칸에서 엔터를 누르면 '추가' 버튼과 같게
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && !e.isComposing && e.target.id === 'ob-custom') {
+    e.preventDefault();
+    document.querySelector('[data-action="ob-custom"]')?.click();
+    document.getElementById('ob-custom')?.focus();
+  }
+});
+
 window.addEventListener('hashchange', () => {
   closeModal();
   render();
