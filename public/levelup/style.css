@@ -469,3 +469,9 @@ img.avatar.chara { background: #f3ebdd; border-radius: 14px; }
 .past-note { margin: 8px 0; padding: 8px 10px; border-radius: 10px; font-size: 13px; background: rgba(252, 196, 25, 0.08); border: 1px dashed rgba(252, 196, 25, 0.45); color: #ffe08a; }
 .past-note .link { margin-left: 4px; }
 button.cell { border: 0; padding: 0; font: inherit; font-size: 10px; cursor: pointer; }
+
+/* 퀘스트 연속 완료 보너스 */
+.chip.combo { background: rgba(255, 146, 43, 0.14); border-color: rgba(255, 146, 43, 0.5); color: #ffb366; }
+.float.combo { font-size: 13px; color: #ffb366; }
+.date-pick span { white-space: nowrap; }
+.date-pick small { font-size: 11px; font-weight: 700; color: var(--a2); margin-left: 2px; }

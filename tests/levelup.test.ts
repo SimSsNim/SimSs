@@ -35,9 +35,9 @@ describe('levelup core', () => {
     const s = fresh();
     const [a] = s.quests;
     const r = C.toggleQuest(s, a.id, '2026-12-01');
-    expect(r.gained).toBe(10);
+    expect(r.gained).toBe(10 + C.comboBonus(1)); // 완료 보너스 +3
     expect(r.achXp).toBe(C.achXp('first_quest'));
-    expect(s.xp).toBe(10 + C.achXp('first_quest')); // 퀘스트 + 첫 퀘스트 업적 보상
+    expect(s.xp).toBe(10 + C.comboBonus(1) + C.achXp('first_quest')); // 퀘스트 + 첫 퀘스트 업적 보상
     expect(s.stats.str).toBe(1);
     expect(r.unlocked.map((x: { id: string }) => x.id)).toContain('first_quest');
     C.toggleQuest(s, a.id, '2026-12-01');
@@ -51,9 +51,9 @@ describe('levelup core', () => {
     for (const q of s.quests) last = C.toggleQuest(s, q.id, '2026-12-01');
     expect(last.perfect).toBe(true);
     const ach = () => Object.keys(s.achievements).reduce((n: number, id: string) => n + C.achXp(id), 0);
-    expect(s.xp).toBe(10 + 25 + 50 + 25 + 25 + C.PERFECT_BONUS + ach());
+    expect(s.xp).toBe(10 + 25 + 50 + 25 + 25 + 5 * C.comboBonus(1) + C.PERFECT_BONUS + ach());
     C.toggleQuest(s, s.quests[0].id, '2026-12-01');
-    expect(s.xp).toBe(25 + 50 + 25 + 25 + ach());
+    expect(s.xp).toBe(25 + 50 + 25 + 25 + 4 * C.comboBonus(1) + ach());
   });
 
   it('일반 모드: 80% 이상이면 클리어, 미만이면 연속 끊김', () => {
@@ -91,6 +91,33 @@ describe('levelup core', () => {
     expect(res.at(-1).streakBonus).toBe(C.STREAK_BONUS);
     expect(s.streak.current).toBe(7);
     expect(s.achievements.streak_7).toBeTruthy();
+  });
+
+  it('퀘스트 완료 보너스: 같은 퀘스트를 연속으로 할수록 더 많이(10일째부터 +30), 하루 쉬면 처음부터', () => {
+    const s = fresh();
+    const q = s.quests[1]; // 보통 25
+    const got = [];
+    for (let i = 0; i < 12; i++) got.push(C.toggleQuest(s, q.id, C.addDays('2026-12-01', i)));
+    expect(got.map((r: { combo: number }) => r.combo).slice(0, 4)).toEqual([1, 2, 3, 4]);
+    expect(got[0].gained).toBe(25 + 3);
+    expect(got[2].gained).toBe(25 + 9);
+    expect(got[11].comboXp).toBe(30); // 최대
+    // 하루 건너뛰면 다시 1일째
+    expect(C.toggleQuest(s, q.id, '2026-12-14').combo).toBe(1);
+    // 취소하면 받은 만큼 정확히 되돌림
+    const xp = s.xp;
+    const r = C.toggleQuest(s, q.id, '2026-12-14');
+    expect(r.gained).toBe(-(25 + 3));
+    expect(s.xp).toBe(xp - 28);
+  });
+
+  it('요일 반복 퀘스트는 그 요일끼리 이어서 센다', () => {
+    const s = fresh();
+    s.quests = [C.makeQuest({ title: '월수금', repeat: 'weekly', days: [1, 3, 5], createdDate: '2026-11-30' })];
+    const q = s.quests[0];
+    C.toggleQuest(s, q.id, '2026-11-30'); // 월
+    C.toggleQuest(s, q.id, '2026-12-02'); // 수
+    expect(C.toggleQuest(s, q.id, '2026-12-04').combo).toBe(3); // 금: 3번째 연속
   });
 
   it('빼먹은 지난 날 체크: 그날을 다시 정산해서 실패 → 클리어, 끊긴 연속 기록이 이어진다', () => {
@@ -274,7 +301,7 @@ describe('주간 계획', () => {
     expect(r.unlocked.map((a: { id: string }) => a.id)).toContain('plan_first');
     expect(C.plansFor(s, '2026-12-02').map((q: { title: string }) => q.title)).toEqual(['장보기']);
     expect(C.questsFor(s, '2026-12-02').some((q: { id: string }) => q.id === r.quest.id)).toBe(true);
-    expect(C.toggleQuest(s, r.quest.id, '2026-12-02').gained).toBe(25 + C.PLAN_BONUS);
+    expect(C.toggleQuest(s, r.quest.id, '2026-12-02').gained).toBe(25 + C.PLAN_BONUS + C.comboBonus(1));
     // 오늘 적은 오늘 일은 보너스 없음
     expect(C.addPlan(s, '2026-12-01', '2026-12-01', { title: '오늘 일' }).quest.planned).toBe(false);
   });

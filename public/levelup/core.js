@@ -21,6 +21,8 @@ export const JOURNAL_XP = 10; // 오늘의 회고를 남겼을 때
 export const PLAN_BONUS = 5; // 미리 계획해 둔 일을 그날 해냈을 때 더 주는 XP
 export const PLAN_AHEAD = 6; // 오늘부터 며칠 뒤까지 미리 계획할 수 있나(일주일)
 export const STREAK_BONUS = 100; // 7일 연속마다
+export const COMBO_STEP = 3; // 퀘스트 완료 보너스: 같은 퀘스트를 연속으로 할수록 +3씩(첫날 +3)
+export const COMBO_MAX_DAYS = 10; // 10일 연속부터는 +30 으로 고정
 export const NORMAL_CLEAR_RATIO = 0.8; // 일반 모드: 80% 이상이면 하루 클리어
 export const PENALTY_QUESTS = ['푸시업 30개', '스쿼트 50개', '플랭크 2분', '버피 20개', '계단 10층 오르기'];
 
@@ -353,6 +355,27 @@ export function questXp(q) {
   return DIFFICULTY[q.difficulty].xp + (q.planned ? PLAN_BONUS : 0);
 }
 
+/** 연속 n일째 완료할 때 더 주는 XP (1일째 +3, 2일째 +6 … 10일째부터 +30) */
+export function comboBonus(days) {
+  return Math.min(Math.max(days, 1), COMBO_MAX_DAYS) * COMBO_STEP;
+}
+
+/**
+ * 이 퀘스트를 date 에 하면 연속 며칠째인지: 그 퀘스트가 있던 앞선 날(요일 반복이면 그 요일들)을
+ * 거꾸로 보면서 이어서 한 날을 센다. 하루짜리 퀘스트는 늘 1일째.
+ */
+export function questRun(state, q, date) {
+  if (q.repeat === 'once') return 1;
+  let n = 1;
+  let d = addDays(date, -1);
+  for (let i = 0; i < 400 && d >= q.createdDate; i++, d = addDays(d, -1)) {
+    if (!questsFor(state, d).some((x) => x.id === q.id)) continue; // 그 퀘스트가 없던 날(다른 요일)은 건너뜀
+    if (state.log[d]?.done[q.id] == null) break;
+    n++;
+  }
+  return n;
+}
+
 /** 그날만 하는(하루짜리) 일 — 주간 계획에 보이는 것 */
 export function plansFor(state, date) {
   return state.quests.filter((q) => q.repeat === 'once' && q.date === date && !q.penalty && !(q.archived && q.archived <= date));
@@ -417,6 +440,7 @@ export function toggleQuest(state, questId, date, hour = null) {
   const before = levelInfo(state.xp).level;
   let gained = 0;
   let perfect = false;
+  let combo = 0;
   if (log.done[questId] != null) {
     gained -= log.done[questId];
     state.stats[q.stat] = Math.max(0, state.stats[q.stat] - DIFFICULTY[q.difficulty].stat);
@@ -427,7 +451,8 @@ export function toggleQuest(state, questId, date, hour = null) {
       log.bonus = 0;
     }
   } else {
-    const xp = questXp(q);
+    combo = questRun(state, q, date);
+    const xp = questXp(q) + comboBonus(combo); // 완료 보너스 + 연속할수록 더
     log.done[questId] = xp;
     gained += xp;
     state.stats[q.stat] += DIFFICULTY[q.difficulty].stat;
@@ -443,7 +468,7 @@ export function toggleQuest(state, questId, date, hour = null) {
   const done = log.done[questId] != null;
   const unlocked = checkAchievements(state, date, { perfect, completedHour: done ? hour : null, penaltyDone: done && q.penalty });
   const after = levelInfo(state.xp).level;
-  return { gained, achXp: unlocked.reduce((n, a) => n + a.xp, 0), levelUp: after > before ? after : 0, perfect, unlocked };
+  return { gained, achXp: unlocked.reduce((n, a) => n + a.xp, 0), levelUp: after > before ? after : 0, perfect, unlocked, combo, comboXp: combo ? comboBonus(combo) : 0 };
 }
 
 export function saveJournal(state, date, text) {

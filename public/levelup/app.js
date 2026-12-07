@@ -4,7 +4,7 @@ import * as V from './chara2d.js';
 import * as W from './workout.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-19'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-20'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -249,13 +249,17 @@ function renderOnboarding() {
 function questItem(q, date, editable) {
   const log = state.log[date];
   const done = log && log.done[q.id] != null;
+  // 완료 보너스: 같은 퀘스트를 연속으로 할수록 더(받은 XP 는 기록 그대로, 안 했으면 지금 하면 받을 XP)
+  const run = C.questRun(state, q, date);
+  const xp = done ? log.done[q.id] : C.questXp(q) + C.comboBonus(run);
+  const comboTag = run >= 2 ? `<span class="chip combo" title="연속 완료 보너스 +${C.comboBonus(run)} XP">🔥 ${run}일 연속</span>` : '';
   const st = statOf(q.stat);
   const df = C.DIFFICULTY[q.difficulty];
   return `<li class="quest ${done ? 'done' : ''} ${q.penalty ? 'penalty' : ''}">
     <button class="check" data-action="toggle" data-id="${q.id}" ${editable ? '' : 'disabled'} aria-label="${esc(q.title)} ${done ? '완료 취소' : '완료'}">${done ? '✓' : ''}</button>
     <div class="qbody"><div class="qtitle">${esc(q.title)}</div>
-      <div class="qmeta"><span class="chip" style="--sc:${st.color}">${st.icon} ${st.name} +${df.stat}</span><span class="diff d-${q.difficulty}">${df.name}</span>${q.kind === 'workout' ? '<a class="chip plan-tag" href="#/workout">🏋️ 운동 보기</a>' : q.planned ? `<span class="chip plan-tag">📅 계획 +${C.PLAN_BONUS}</span>` : q.repeat === 'once' ? '<span class="muted">오늘만</span>' : ''}</div></div>
-    <div class="qxp">+${C.questXp(q)}<small>XP</small></div></li>`;
+      <div class="qmeta"><span class="chip" style="--sc:${st.color}">${st.icon} ${st.name} +${df.stat}</span><span class="diff d-${q.difficulty}">${df.name}</span>${comboTag}${q.kind === 'workout' ? '<a class="chip plan-tag" href="#/workout">🏋️ 운동 보기</a>' : q.planned ? `<span class="chip plan-tag">📅 계획 +${C.PLAN_BONUS}</span>` : q.repeat === 'once' ? '<span class="muted">오늘만</span>' : ''}</div></div>
+    <div class="qxp">+${xp}<small>XP</small></div></li>`;
 }
 
 function renderToday() {
@@ -318,7 +322,7 @@ function renderToday() {
       <div><div class="sys-title plain">DAILY QUEST · DAY ${day}/${C.PLAN_DAYS}</div>
       <div class="date-nav">
         <button class="icon-btn" data-action="day-prev" ${date <= minDay ? 'disabled' : ''} aria-label="전날">◀</button>
-        <label class="date-pick ${past ? 'past' : ''}">📅 <span>${fmtDate(date)}${past ? '' : ' · 오늘'}</span><input type="date" id="day-pick" min="${minDay}" max="${today}" value="${date}" aria-label="날짜 고르기"/></label>
+        <label class="date-pick ${past ? 'past' : ''}">📅 <span>${fmtDate(date)}${past ? '' : ' <small>오늘</small>'}</span><input type="date" id="day-pick" min="${minDay}" max="${today}" value="${date}" aria-label="날짜 고르기"/></label>
         <button class="icon-btn" data-action="day-next" ${past ? '' : 'disabled'} aria-label="다음 날">▶</button>
       </div>
       <div class="status-text">${statusText}</div></div></div>
@@ -443,7 +447,7 @@ function renderWorkout() {
   const action = wDone
     ? `<div class="wk-done">✓ 오늘 운동 완료! <button class="link" data-action="wk-done">취소</button></div>`
     : wq
-      ? `<button class="btn primary wide" data-action="wk-done">✅ 운동 완료 체크 (+${C.questXp(wq)} XP)</button>`
+      ? `<button class="btn primary wide" data-action="wk-done">✅ 운동 완료 체크 (+${C.questXp(wq) + C.comboBonus(C.questRun(state, wq, today))} XP)</button>`
       : `<div class="row"><button class="btn" data-action="wk-add">＋ 오늘 퀘스트에 넣기</button><button class="btn primary" data-action="wk-done" style="flex:1">✅ 다 했어요 (+${xp} XP)</button></div>`;
   const chip = (key, val, label, on) => `<button class="tab-chip ${on ? 'on' : ''}" data-action="wk-set" data-key="${key}" data-val="${val}">${label}</button>`;
   const wd = C.weekday(today);
@@ -888,6 +892,9 @@ function toggleAndShow(id, t) {
   if (res.gained > 0) {
     beep(res.perfect ? 'perfect' : 'done');
     floatText(cx + 20, cy - 10, `+${res.gained} XP`);
+    setTimeout(() => floatText(cx + 20, cy + 14, res.combo >= 2 ? `🔥 ${res.combo}일 연속 +${res.comboXp}` : `완료 보너스 +${res.comboXp}`, 'combo'), 180);
+    if (res.combo >= 2 && (res.combo === C.COMBO_MAX_DAYS || res.combo % 5 === 0))
+      toast(`<span class="t-icon">🔥</span><div><small>연속 완료</small><b>「${esc(state.quests.find((x) => x.id === id)?.title || '')}」 ${res.combo}일 연속! +${res.comboXp} XP</b></div>`);
     burst(cx, cy, '#22d3ee');
     if (navigator.vibrate) navigator.vibrate(20);
   } else {
