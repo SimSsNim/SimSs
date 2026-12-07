@@ -1021,6 +1021,7 @@ function buildBody(root, L, P, anim) {
   if (outfit.cape) {
     const capeGeo = new THREE.CylinderGeometry(0.26, 0.5, 1.15, 28, 6, true, Math.PI * 0.62, Math.PI * 0.76);
     const cape = M(capeGeo, toon(outfit.cape, { side: THREE.DoubleSide }), 0, 0.83, -0.02, false);
+    cape.userData.keepShape = true; // 펄럭이는 움직임이 있어 모양을 굽지 않는다
     root.add(cape);
     anim.push((t) => {
       cape.rotation.x = -0.05 - Math.sin(t * 2.2) * 0.03;
@@ -1469,6 +1470,77 @@ function bgTexture(id) {
  * 꾸미기 값으로 3D 캐릭터를 만든다.
  * @returns {{ group: THREE.Group, update: (t:number) => void }}
  */
+// ---------- 사람 비율(약 5등신) ----------
+// 몸은 원래 2등신 좌표로 만든 뒤, 다리·몸통을 늘리고 머리는 작게 줄여 얹는다.
+const PROP = {
+  head: 0.56, // 머리(머리카락·모자 포함) 크기
+  pivot: 1.44, // 원래 좌표에서 턱 밑(목) 높이
+  ys: [[0, 0], [0.14, 0.14], [0.74, 1.28], [1.44, 2.19]], // 원래 높이 → 새 높이(꺾은선)
+  top: 1.3, // 1.44 위쪽 기울기
+};
+function propY(y) {
+  const k = PROP.ys;
+  if (y <= 0) return y;
+  for (let i = 1; i < k.length; i++) if (y <= k[i][0]) return k[i - 1][1] + ((y - k[i - 1][0]) * (k[i][1] - k[i - 1][1])) / (k[i][0] - k[i - 1][0]);
+  return k[k.length - 1][1] + (y - k[k.length - 1][0]) * PROP.top;
+}
+// 폭: 다리는 조금, 몸통(어깨)은 더 넓게
+function propW(y) {
+  const t = Math.min(1, Math.max(0, (y - 0.62) / 0.24));
+  return { x: 1.1 + t * 0.12, z: 1.06 + t * 0.08 };
+}
+function bakeProp(mesh, m) {
+  const geo = mesh.geometry.clone();
+  geo.applyMatrix4(m);
+  const pos = geo.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const y = pos.getY(i);
+    const w = propW(y);
+    pos.setXYZ(i, pos.getX(i) * w.x, propY(y), pos.getZ(i) * w.z);
+  }
+  geo.computeVertexNormals();
+  mesh.geometry = geo;
+  mesh.position.set(0, 0, 0);
+  mesh.rotation.set(0, 0, 0);
+  mesh.scale.set(1, 1, 1);
+}
+function reproportion(body, headParts, joints, keep) {
+  body.updateMatrixWorld(true);
+  const inv = new THREE.Matrix4().copy(body.matrixWorld).invert();
+  const pivots = new Set([joints[-1].pivot, joints[1].pivot]);
+  // 머리 묶음: 목 위치를 기준으로 줄인다
+  const head = new THREE.Group();
+  head.position.y = propY(PROP.pivot);
+  head.scale.setScalar(PROP.head);
+  for (const o of headParts) {
+    body.remove(o);
+    o.position.y -= PROP.pivot;
+    head.add(o);
+  }
+  for (const o of [...body.children]) {
+    if (pivots.has(o)) {
+      const w = propW(o.position.y);
+      o.position.set(o.position.x * w.x, propY(o.position.y), o.position.z * w.z);
+      o.scale.set(1.1, 1.42, 1.1); // 팔 길이(손이 허벅지 중간까지)
+    } else if (keep.has(o)) {
+      const w = propW(o.position.y);
+      const k = (propY(o.position.y + 0.05) - propY(o.position.y - 0.05)) / 0.1;
+      o.position.set(o.position.x * w.x, propY(o.position.y), o.position.z * w.z);
+      o.scale.set(w.x, k, w.z);
+    } else {
+      const meshes = [];
+      o.traverse((c) => c.isMesh && meshes.push(c));
+      for (const c of meshes) {
+        const m = new THREE.Matrix4().multiplyMatrices(inv, c.matrixWorld);
+        bakeProp(c, m);
+        if (c !== o) body.add(c);
+      }
+      if (!o.isMesh) body.remove(o);
+    }
+  }
+  body.add(head);
+}
+
 export function buildCharacter(look, { rankColor = '#adb5bd' } = {}) {
   const L = normalizeLook(look);
   const skin = itemOf('skin', L.skin).color;
@@ -1499,6 +1571,10 @@ export function buildCharacter(look, { rankColor = '#adb5bd' } = {}) {
   if (FACE_ITEMS[L.face]) FACE_ITEMS[L.face](deco);
   if (HELD[L.item]) HELD[L.item](arms[1], anim, arms);
   body.add(deco);
+  // 사람 비율로: 머리(얼굴·귀·머리카락·모자)는 작게, 다리·몸통은 길게
+  const headParts = [hair, deco, ...body.children.filter((o) => o.isMesh && o.position.y > 1.55)];
+  const keep = new Set(body.children.filter((o) => o.userData.keepShape));
+  reproportion(body, headParts, joints, keep);
 
   const aura = new THREE.Group();
   if (AURAS[L.aura]) AURAS[L.aura](aura, anim, rankColor);
@@ -1520,9 +1596,9 @@ export function buildCharacter(look, { rankColor = '#adb5bd' } = {}) {
         pivot.rotation.set(0, 0, s * (0.17 + br * 0.02));
         elbow.rotation.set(ITEM_BEND, 0, 0);
       } else {
-        // 참고 그림처럼 두 주먹을 가슴 앞에 모은 자세
-        pivot.rotation.set(-0.12 + br * 0.03, -s * 0.55, s * 0.14);
-        elbow.rotation.set(-1.95 - br * 0.05, 0, 0);
+        // 편하게 선 자세: 팔은 옆으로 내리고 팔꿈치만 살짝 굽힌다
+        pivot.rotation.set(0.04 + br * 0.02, 0, s * (0.13 + br * 0.015));
+        elbow.rotation.set(-0.28 - br * 0.03, 0, 0);
       }
     }
     for (const f of anim) f(t);
