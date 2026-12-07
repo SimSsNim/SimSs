@@ -327,3 +327,4 @@ textarea { resize: vertical; margin-bottom: 10px; }
 
 .gender-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .gender-pick .pick { padding: 8px; }
+.version { text-align: center; margin: 0; }

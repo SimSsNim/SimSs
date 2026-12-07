@@ -2,6 +2,7 @@ import * as C from './core.js';
 import * as A from './avatar.js';
 
 const KEY = 'levelup-days-state-v1';
+const APP_VERSION = '2026.12.07-6'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -489,7 +490,8 @@ function renderSettings() {
   <section class="card"><div class="sys-title plain">여정</div>
     <div class="row wrap"><button class="btn" data-action="new-season">새 66일 시즌 시작</button>
     <button class="btn danger" data-action="reset-all">모든 기록 초기화</button></div>
-    <p class="muted small">새 시즌: 레벨·능력치·업적은 유지하고 66일 카운트만 오늘부터 다시 시작해요.</p></section>`;
+    <p class="muted small">새 시즌: 레벨·능력치·업적은 유지하고 66일 카운트만 오늘부터 다시 시작해요.</p></section>
+  <p class="muted small version">앱 버전 ${APP_VERSION}</p>`;
 }
 
 // ---------- 레이아웃 ----------
@@ -881,5 +883,19 @@ window.addEventListener('hashchange', () => {
 runEvaluation();
 render();
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  navigator.serviceWorker.register('./sw.js').catch(() => {});
+  // 새 버전이 배포되면: 새 서비스 워커가 자리를 잡는 순간 한 번 새로고침해서 바로 새 화면을 보여 준다
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloaded) return;
+    reloaded = true;
+    location.reload();
+  });
+  navigator.serviceWorker
+    .register('./sw.js', { updateViaCache: 'none' })
+    .then((reg) => {
+      // 앱으로 돌아올 때마다 새 버전이 있는지 확인
+      document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && reg.update().catch(() => {}));
+    })
+    .catch(() => {});
 }
