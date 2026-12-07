@@ -873,6 +873,17 @@ function dotsTexture(base, dot) {
   return t;
 }
 
+/** 꺾은선 보간(각이 그대로 남는다): pts = [[y, v], ...] (y 내림차순) */
+function linearPts(pts, y) {
+  if (y >= pts[0][0]) return pts[0][1];
+  for (let k = 1; k < pts.length; k++) {
+    const [y1, v1] = pts[k];
+    const [y0, v0] = pts[k - 1];
+    if (y >= y1) return v1 + ((v0 - v1) * (y - y1)) / (y0 - y1);
+  }
+  return pts[pts.length - 1][1];
+}
+
 /** 부드러운 곡선 보간(Catmull-Rom): pts = [[y, v], ...] (y 내림차순). 꺾인 각이 생기지 않는다 */
 function piecewise(pts, y) {
   if (y >= pts[0][0]) return pts[0][1];
@@ -900,11 +911,13 @@ function animeHead(female) {
   const geo = new THREE.SphereGeometry(HEAD_R, 72, 56);
   const pos = geo.attributes.position;
   // 아래 얼굴의 폭(옆 실루엣): 0 = 눈높이, -1 = 턱 끝
+  // 사람 얼굴형: 볼은 통통하게 내려오다가 턱 모서리(각)에서 꺾이고, 끝이 조금 넓은 턱으로 마무리
   const W = female
-    ? [[0, 1], [-0.3, 0.97], [-0.55, 0.85], [-0.75, 0.64], [-0.9, 0.42], [-0.97, 0.26], [-1, 0]]
-    : [[0, 1], [-0.3, 0.98], [-0.55, 0.88], [-0.75, 0.7], [-0.9, 0.48], [-0.97, 0.3], [-1, 0]];
+    ? [[0, 1], [-0.3, 0.97], [-0.52, 0.88], [-0.7, 0.7], [-0.88, 0.4], [-1, 0.24]]
+    : [[0, 1], [-0.3, 0.98], [-0.52, 0.92], [-0.7, 0.78], [-0.88, 0.47], [-1, 0.3]];
   // 앞으로 나온 정도(얼굴 앞면): 턱 끝이 살짝 앞으로
-  const D = [[0, 0.9], [-0.3, 0.88], [-0.6, 0.78], [-0.85, 0.6], [-0.95, 0.4], [-1, 0]];
+  const D = [[0, 0.9], [-0.3, 0.89], [-0.55, 0.84], [-0.75, 0.74], [-0.9, 0.62], [-1, 0.5]];
+  const CHIN = -0.95; // 턱 밑을 평평하게(뾰족한 점이 되지 않게)
   for (let i = 0; i < pos.count; i++) {
     let x = pos.getX(i);
     let y = pos.getY(i);
@@ -913,14 +926,16 @@ function animeHead(female) {
     const ring = Math.hypot(x, z) / HEAD_R; // 이 높이의 원 반지름(0~1)
     const a = Math.atan2(x, z); // 0 = 정면
     const back = Math.abs(a) / Math.PI; // 0 정면 ~ 1 뒤
-    if (yn < 0 && ring > 1e-6) {
+    if (yn < 0) {
       // 앞~옆은 얼굴형, 뒤통수 쪽은 둥글게(목으로 이어짐)
-      const f = 1 - Math.min(1, Math.max(0, (back - 0.55) / 0.35));
-      const w = ring * (1 - f) + piecewise(W, yn) * f;
-      const d = ring * (1 - f) + piecewise(D, yn) * f;
-      x = Math.sin(a) * w * HEAD_R;
-      z = Math.cos(a) * (Math.cos(a) > 0 ? d : w) * HEAD_R;
-      y *= 1 + 0.07 * f; // 아래 얼굴을 살짝 길게
+      const f = ring > 1e-6 ? 1 - Math.min(1, Math.max(0, (back - 0.55) / 0.35)) : 1;
+      const w = ring * (1 - f) + linearPts(W, yn) * f;
+      const d = ring * (1 - f) + linearPts(D, yn) * f;
+      if (ring > 1e-6) {
+        x = Math.sin(a) * w * HEAD_R;
+        z = Math.cos(a) * (Math.cos(a) > 0 ? d : w) * HEAD_R;
+      } else z = linearPts(D, -1) * 0.5 * HEAD_R; // 턱 밑 가운데 점
+      y = Math.max(yn, CHIN * (1 - f) + CHIN * f) * HEAD_R * (1 + 0.12 * f); // 아래 얼굴을 살짝 길게
     } else if (z > 0) z *= 0.9; // 이마·얼굴 위쪽은 살짝 납작하게
     pos.setXYZ(i, x * HS.x, y * HS.y, z * HS.z);
   }
@@ -1021,7 +1036,6 @@ function buildBody(root, L, P, anim) {
   if (outfit.cape) {
     const capeGeo = new THREE.CylinderGeometry(0.26, 0.5, 1.15, 28, 6, true, Math.PI * 0.62, Math.PI * 0.76);
     const cape = M(capeGeo, toon(outfit.cape, { side: THREE.DoubleSide }), 0, 0.83, -0.02, false);
-    cape.userData.keepShape = true; // 펄럭이는 움직임이 있어 모양을 굽지 않는다
     root.add(cape);
     anim.push((t) => {
       cape.rotation.x = -0.05 - Math.sin(t * 2.2) * 0.03;
@@ -1470,77 +1484,6 @@ function bgTexture(id) {
  * 꾸미기 값으로 3D 캐릭터를 만든다.
  * @returns {{ group: THREE.Group, update: (t:number) => void }}
  */
-// ---------- 사람 비율(약 5등신) ----------
-// 몸은 원래 2등신 좌표로 만든 뒤, 다리·몸통을 늘리고 머리는 작게 줄여 얹는다.
-const PROP = {
-  head: 0.56, // 머리(머리카락·모자 포함) 크기
-  pivot: 1.44, // 원래 좌표에서 턱 밑(목) 높이
-  ys: [[0, 0], [0.14, 0.14], [0.74, 1.28], [1.44, 2.19]], // 원래 높이 → 새 높이(꺾은선)
-  top: 1.3, // 1.44 위쪽 기울기
-};
-function propY(y) {
-  const k = PROP.ys;
-  if (y <= 0) return y;
-  for (let i = 1; i < k.length; i++) if (y <= k[i][0]) return k[i - 1][1] + ((y - k[i - 1][0]) * (k[i][1] - k[i - 1][1])) / (k[i][0] - k[i - 1][0]);
-  return k[k.length - 1][1] + (y - k[k.length - 1][0]) * PROP.top;
-}
-// 폭: 다리는 조금, 몸통(어깨)은 더 넓게
-function propW(y) {
-  const t = Math.min(1, Math.max(0, (y - 0.62) / 0.24));
-  return { x: 1.1 + t * 0.12, z: 1.06 + t * 0.08 };
-}
-function bakeProp(mesh, m) {
-  const geo = mesh.geometry.clone();
-  geo.applyMatrix4(m);
-  const pos = geo.attributes.position;
-  for (let i = 0; i < pos.count; i++) {
-    const y = pos.getY(i);
-    const w = propW(y);
-    pos.setXYZ(i, pos.getX(i) * w.x, propY(y), pos.getZ(i) * w.z);
-  }
-  geo.computeVertexNormals();
-  mesh.geometry = geo;
-  mesh.position.set(0, 0, 0);
-  mesh.rotation.set(0, 0, 0);
-  mesh.scale.set(1, 1, 1);
-}
-function reproportion(body, headParts, joints, keep) {
-  body.updateMatrixWorld(true);
-  const inv = new THREE.Matrix4().copy(body.matrixWorld).invert();
-  const pivots = new Set([joints[-1].pivot, joints[1].pivot]);
-  // 머리 묶음: 목 위치를 기준으로 줄인다
-  const head = new THREE.Group();
-  head.position.y = propY(PROP.pivot);
-  head.scale.setScalar(PROP.head);
-  for (const o of headParts) {
-    body.remove(o);
-    o.position.y -= PROP.pivot;
-    head.add(o);
-  }
-  for (const o of [...body.children]) {
-    if (pivots.has(o)) {
-      const w = propW(o.position.y);
-      o.position.set(o.position.x * w.x, propY(o.position.y), o.position.z * w.z);
-      o.scale.set(1.1, 1.42, 1.1); // 팔 길이(손이 허벅지 중간까지)
-    } else if (keep.has(o)) {
-      const w = propW(o.position.y);
-      const k = (propY(o.position.y + 0.05) - propY(o.position.y - 0.05)) / 0.1;
-      o.position.set(o.position.x * w.x, propY(o.position.y), o.position.z * w.z);
-      o.scale.set(w.x, k, w.z);
-    } else {
-      const meshes = [];
-      o.traverse((c) => c.isMesh && meshes.push(c));
-      for (const c of meshes) {
-        const m = new THREE.Matrix4().multiplyMatrices(inv, c.matrixWorld);
-        bakeProp(c, m);
-        if (c !== o) body.add(c);
-      }
-      if (!o.isMesh) body.remove(o);
-    }
-  }
-  body.add(head);
-}
-
 export function buildCharacter(look, { rankColor = '#adb5bd' } = {}) {
   const L = normalizeLook(look);
   const skin = itemOf('skin', L.skin).color;
@@ -1571,10 +1514,6 @@ export function buildCharacter(look, { rankColor = '#adb5bd' } = {}) {
   if (FACE_ITEMS[L.face]) FACE_ITEMS[L.face](deco);
   if (HELD[L.item]) HELD[L.item](arms[1], anim, arms);
   body.add(deco);
-  // 사람 비율로: 머리(얼굴·귀·머리카락·모자)는 작게, 다리·몸통은 길게
-  const headParts = [hair, deco, ...body.children.filter((o) => o.isMesh && o.position.y > 1.55)];
-  const keep = new Set(body.children.filter((o) => o.userData.keepShape));
-  reproportion(body, headParts, joints, keep);
 
   const aura = new THREE.Group();
   if (AURAS[L.aura]) AURAS[L.aura](aura, anim, rankColor);
@@ -1596,9 +1535,9 @@ export function buildCharacter(look, { rankColor = '#adb5bd' } = {}) {
         pivot.rotation.set(0, 0, s * (0.17 + br * 0.02));
         elbow.rotation.set(ITEM_BEND, 0, 0);
       } else {
-        // 편하게 선 자세: 팔은 옆으로 내리고 팔꿈치만 살짝 굽힌다
-        pivot.rotation.set(0.04 + br * 0.02, 0, s * (0.13 + br * 0.015));
-        elbow.rotation.set(-0.28 - br * 0.03, 0, 0);
+        // 참고 그림처럼 두 주먹을 가슴 앞에 모은 자세
+        pivot.rotation.set(-0.12 + br * 0.03, -s * 0.55, s * 0.14);
+        elbow.rotation.set(-1.95 - br * 0.05, 0, 0);
       }
     }
     for (const f of anim) f(t);
