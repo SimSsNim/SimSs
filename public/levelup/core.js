@@ -1,6 +1,6 @@
 // 레벨업 데이즈 — 순수 로직(화면과 무관). 날짜는 모두 기기 현지 날짜 'YYYY-MM-DD'.
 
-export const PLAN_DAYS = 66;
+export const PLAN_DAYS = 60;
 
 export const STATS = [
   { id: 'str', name: '체력', icon: '💪', color: '#ff6b6b' },
@@ -18,6 +18,8 @@ export const DIFFICULTY = {
 
 export const PERFECT_BONUS = 30; // 오늘 퀘스트를 모두 끝냈을 때
 export const JOURNAL_XP = 10; // 오늘의 회고를 남겼을 때
+export const PLAN_BONUS = 5; // 미리 계획해 둔 일을 그날 해냈을 때 더 주는 XP
+export const PLAN_AHEAD = 6; // 오늘부터 며칠 뒤까지 미리 계획할 수 있나(일주일)
 export const STREAK_BONUS = 100; // 7일 연속마다
 export const NORMAL_CLEAR_RATIO = 0.8; // 일반 모드: 80% 이상이면 하루 클리어
 export const PENALTY_QUESTS = ['푸시업 30개', '스쿼트 50개', '플랭크 2분', '버피 20개', '계단 10층 오르기'];
@@ -148,6 +150,8 @@ export const ACH_CATS = [
   { id: 'level', name: '레벨' },
   { id: 'stat', name: '능력치' },
   { id: 'style', name: '꾸미기' },
+  { id: 'plan', name: '계획' },
+  { id: 'workout', name: '운동' },
   { id: 'special', name: '특별' },
 ];
 
@@ -190,7 +194,7 @@ export const ACHIEVEMENTS = [
   { cat: 'streak', id: 'streak_14', icon: '🕯️', name: '2주의 의지', desc: '14일 연속 클리어' },
   { cat: 'streak', id: 'streak_21', icon: '☄️', name: '습관의 시작', desc: '21일 연속 클리어' },
   { cat: 'streak', id: 'streak_30', icon: '🌙', name: '한 달의 기적', desc: '30일 연속 클리어' },
-  { cat: 'streak', id: 'streak_66', icon: '👑', name: '리셋 완료', desc: '66일 연속 클리어' },
+  { cat: 'streak', id: 'streak_60', icon: '👑', name: '리셋 완료', desc: '60일 연속 클리어' },
   { cat: 'streak', id: 'streak_100', icon: '💎', name: '백일의 전설', desc: '100일 연속 클리어' },
   { cat: 'streak', id: 'hard_mode', icon: '💀', name: '하드코어', desc: '하드 모드로 하루 클리어' },
   { cat: 'streak', id: 'hard_7', icon: '☠️', name: '지옥의 일주일', desc: '하드 모드로 7일 연속 클리어' },
@@ -223,10 +227,41 @@ export const ACHIEVEMENTS = [
   { cat: 'style', id: 'fashion_20', icon: '🛍️', name: '패셔니스타', desc: '꾸미기 20번 바꾸기' },
   { cat: 'style', id: 'rare_item', icon: '💍', name: '레어템', desc: '레벨 30 이상 아이템 착용' },
   { cat: 'style', id: 'full_set', icon: '🎭', name: '풀세트', desc: '머리·얼굴 장식, 손 아이템, 후광, 배경 모두 착용' },
+  // 계획
+  { cat: 'plan', id: 'plan_first', icon: '📅', name: '내일의 나에게', desc: '내일 이후 할 일을 처음 계획' },
+  { cat: 'plan', id: 'plan_3', icon: '🗓️', name: '사흘 앞을 보다', desc: '앞으로 3일 모두 계획 세우기' },
+  { cat: 'plan', id: 'plan_week', icon: '📆', name: '일주일 설계자', desc: '앞으로 7일 모두 계획 세우기' },
+  { cat: 'plan', id: 'plan_done_10', icon: '✅', name: '계획 실천가', desc: '미리 계획한 일 10개 완료' },
+  { cat: 'plan', id: 'plan_done_50', icon: '🧭', name: '계획의 달인', desc: '미리 계획한 일 50개 완료' },
+  // 운동
+  { cat: 'workout', id: 'workout_first', icon: '🏃', name: '첫 운동 루틴', desc: '오늘의 운동 루틴을 처음 완료' },
+  { cat: 'workout', id: 'workout_7', icon: '🏋️', name: '운동 7일', desc: '운동 루틴 7일 완료' },
+  { cat: 'workout', id: 'workout_30', icon: '🥇', name: '운동 30일', desc: '운동 루틴 30일 완료' },
   // 특별
-  { cat: 'special', id: 'plan_done', icon: '🎖️', name: '66일 완주', desc: '66일 여정을 끝까지 진행' },
-  { cat: 'special', id: 'season_2', icon: '🔁', name: '두 번째 시즌', desc: '새 66일 시즌 시작' },
+  { cat: 'special', id: 'plan_done', icon: '🎖️', name: '60일 완주', desc: '60일 여정을 끝까지 진행' },
+  { cat: 'special', id: 'season_2', icon: '🔁', name: '두 번째 시즌', desc: '새 60일 시즌 시작' },
 ];
+
+// 업적 보상 XP: 어려운 업적일수록 많이
+const ACH_XP = {
+  first_quest: 20, quests_10: 30, quests_50: 50, quests_100: 80, quests_200: 120, quests_500: 200, quests_1000: 300,
+  hard_10: 50, hard_50: 120, penalty_clear: 30, planner: 30, early_bird: 30, night_owl: 30,
+  perfect_day: 30, perfect_7: 80, perfect_30: 200, weekend_warrior: 50, xp_day_200: 50,
+  journal: 20, journal_7: 50, journal_30: 150, comeback: 40,
+  streak_3: 30, streak_7: 60, streak_14: 100, streak_21: 150, streak_30: 200, streak_60: 400, streak_100: 600, hard_mode: 40, hard_7: 150,
+  xp_10000: 300, all_20: 100, all_50: 250,
+  dress_up: 10, fashion_20: 40, rare_item: 60, full_set: 60,
+  plan_first: 20, plan_3: 40, plan_week: 80, plan_done_10: 60, plan_done_50: 150,
+  workout_first: 20, workout_7: 70, workout_30: 200,
+  plan_done: 500, season_2: 100,
+};
+for (const a of ACHIEVEMENTS) {
+  const lv = /^level_(\d+)$/.exec(a.id);
+  const st = /^stat_\w+_(\d+)$/.exec(a.id);
+  a.xp = ACH_XP[a.id] ?? (lv ? Number(lv[1]) * 5 : st ? (Number(st[1]) >= 100 ? 150 : 50) : 30);
+}
+/** 업적 하나의 보상 XP */
+export const achXp = (id) => ACHIEVEMENTS.find((a) => a.id === id)?.xp || 0;
 
 // ---------- 날짜 ----------
 export function toDateStr(d) {
@@ -290,12 +325,13 @@ export function createState({ name, mode, areas, quests, today }) {
     streak: { current: 0, best: 0 },
     lastEvaluated: addDays(today, -1),
     achievements: {},
+    achXpGranted: true, // 업적 보상 XP 규칙이 처음부터 적용된 기록
     totalCompleted: 0,
     messages: [],
   };
 }
 
-export function makeQuest({ title, stat = 'str', difficulty = 'normal', repeat = 'daily', days = [], date = null, createdDate, penalty = false }) {
+export function makeQuest({ title, stat = 'str', difficulty = 'normal', repeat = 'daily', days = [], date = null, createdDate, penalty = false, kind = null }) {
   return {
     id: newId(),
     title: String(title).trim().slice(0, 60),
@@ -307,11 +343,51 @@ export function makeQuest({ title, stat = 'str', difficulty = 'normal', repeat =
     createdDate,
     archived: null, // 보관(삭제)된 날짜: 그날부터 안 보임
     penalty,
+    // 미리 계획한 하루짜리 일(만든 날보다 뒤의 날짜) → 해내면 계획 보너스
+    planned: repeat === 'once' && !!date && !!createdDate && date > createdDate && !penalty,
+    kind, // 'workout': 오늘의 운동 루틴
   };
 }
 
 export function questXp(q) {
-  return DIFFICULTY[q.difficulty].xp;
+  return DIFFICULTY[q.difficulty].xp + (q.planned ? PLAN_BONUS : 0);
+}
+
+/** 그날만 하는(하루짜리) 일 — 주간 계획에 보이는 것 */
+export function plansFor(state, date) {
+  return state.quests.filter((q) => q.repeat === 'once' && q.date === date && !q.penalty && !(q.archived && q.archived <= date));
+}
+
+/** 오늘(today) 기준으로 date 에 할 일을 미리 적는다. 오늘~일주일 뒤까지 */
+export function addPlan(state, today, date, { title, stat = 'foc', difficulty = 'normal' }) {
+  const ahead = daysBetween(today, date);
+  if (ahead < 0 || ahead > PLAN_AHEAD || !String(title || '').trim()) return null;
+  const quest = makeQuest({ title, stat, difficulty, repeat: 'once', date, createdDate: today });
+  state.quests.push(quest);
+  return { quest, unlocked: planAchievements(state, today) };
+}
+
+/** 앞으로 며칠이 계획으로 채워져 있나(내일부터 이어서) */
+export function plannedDaysAhead(state, today) {
+  let n = 0;
+  for (let i = 1; i <= PLAN_AHEAD + 1; i++) {
+    if (plansFor(state, addDays(today, i)).length) n++;
+    else break;
+  }
+  return n;
+}
+
+function planAchievements(state, today) {
+  const got = [];
+  const t = (id, cond) => {
+    if (cond && unlock(state, id, today)) got.push(ACHIEVEMENTS.find((a) => a.id === id));
+  };
+  const ahead = plannedDaysAhead(state, today);
+  t('plan_first', state.quests.some((q) => q.planned));
+  t('plan_3', ahead >= 3);
+  // 일주일: 오늘을 포함해 7일(오늘 + 6일 뒤까지) 모두 할 일이 있어야 한다
+  t('plan_week', ahead >= PLAN_AHEAD && plansFor(state, today).length + questsFor(state, today).length > 0);
+  return got;
 }
 
 export function questsFor(state, date) {
@@ -364,10 +440,10 @@ export function toggleQuest(state, questId, date, hour = null) {
     }
   }
   addXp(state, gained);
-  const after = levelInfo(state.xp).level;
   const done = log.done[questId] != null;
   const unlocked = checkAchievements(state, date, { perfect, completedHour: done ? hour : null, penaltyDone: done && q.penalty });
-  return { gained, levelUp: after > before ? after : 0, perfect, unlocked };
+  const after = levelInfo(state.xp).level;
+  return { gained, achXp: unlocked.reduce((n, a) => n + a.xp, 0), levelUp: after > before ? after : 0, perfect, unlocked };
 }
 
 export function saveJournal(state, date, text) {
@@ -469,7 +545,7 @@ export function planDay(state, today) {
   return Math.min(PLAN_DAYS, Math.max(1, daysBetween(state.profile.startDate, today) + 1));
 }
 
-/** 66일 격자: 각 칸 상태 'clear' | 'fail' | 'rest' | 'today' | 'future' */
+/** 60일 격자: 각 칸 상태 'clear' | 'fail' | 'rest' | 'today' | 'future' */
 export function planGrid(state, today) {
   const cells = [];
   for (let i = 0; i < PLAN_DAYS; i++) {
@@ -482,10 +558,35 @@ export function planGrid(state, today) {
   return cells;
 }
 
+/** 업적 달성: 날짜를 적고 보상 XP 를 준다(그날 기록에도 남김) */
 export function unlock(state, id, date) {
   if (state.achievements[id]) return false;
   state.achievements[id] = date;
+  const xp = achXp(id);
+  if (xp) {
+    addXp(state, xp);
+    const log = dayLog(state, date);
+    log.achXp = (log.achXp || 0) + xp;
+  }
   return true;
+}
+
+/**
+ * 예전 기록을 지금 규칙에 맞춘다. 돌려주는 값: { achXp } (예전에 딴 업적에 이번에 준 보상 XP)
+ * - 66일 → 60일 여정: streak_66 업적은 streak_60 으로
+ * - 업적 보상 XP 가 생기기 전에 딴 업적은 한 번에 보상
+ */
+export function migrateState(state) {
+  const a = state.achievements || (state.achievements = {});
+  if (a.streak_66 && !a.streak_60) a.streak_60 = a.streak_66;
+  delete a.streak_66;
+  let given = 0;
+  if (!state.achXpGranted) {
+    for (const id of Object.keys(a)) given += achXp(id);
+    addXp(state, given);
+    state.achXpGranted = true;
+  }
+  return { achXp: given };
 }
 
 /** 기록에서 세는 값들(업적용) */
@@ -493,22 +594,42 @@ export function achievementCounts(state) {
   let perfectDays = 0;
   let journalDays = 0;
   let hardDone = 0;
+  let plannedDone = 0;
+  let workoutDays = 0;
   const byId = new Map(state.quests.map((q) => [q.id, q]));
   for (const l of Object.values(state.log)) {
     if (l.bonus) perfectDays++;
     if (l.journal && l.journal.trim()) journalDays++;
-    for (const id of Object.keys(l.done || {})) if (byId.get(id)?.difficulty === 'hard') hardDone++;
+    let workout = false;
+    for (const id of Object.keys(l.done || {})) {
+      const q = byId.get(id);
+      if (q?.difficulty === 'hard') hardDone++;
+      if (q?.planned) plannedDone++;
+      if (q?.kind === 'workout') workout = true;
+    }
+    if (workout) workoutDays++;
   }
-  return { perfectDays, journalDays, hardDone };
+  return { perfectDays, journalDays, hardDone, plannedDone, workoutDays };
 }
 
 export function dayXp(state, date) {
   const l = state.log[date];
   if (!l) return 0;
-  return Object.values(l.done).reduce((a, b) => a + b, 0) + (l.bonus || 0) + (l.journalXp || 0) + (l.streakBonus || 0);
+  return Object.values(l.done).reduce((a, b) => a + b, 0) + (l.bonus || 0) + (l.journalXp || 0) + (l.streakBonus || 0) + (l.achXp || 0);
 }
 
-export function checkAchievements(state, date, { perfect, journal, completedHour = null, penaltyDone = false } = {}) {
+export function checkAchievements(state, date, opts = {}) {
+  // 업적 XP 로 레벨이 오르면 레벨 업적이 또 열릴 수 있어서, 새 업적이 없을 때까지 다시 본다
+  const got = [];
+  for (let i = 0; i < 5; i++) {
+    const more = checkOnce(state, date, opts);
+    got.push(...more);
+    if (!more.length) break;
+  }
+  return got;
+}
+
+function checkOnce(state, date, { perfect, journal, completedHour = null, penaltyDone = false } = {}) {
   const got = [];
   const t = (id, cond) => {
     if (cond && unlock(state, id, date)) got.push(ACHIEVEMENTS.find((a) => a.id === id));
@@ -519,6 +640,11 @@ export function checkAchievements(state, date, { perfect, journal, completedHour
   t('hard_10', c.hardDone >= 10);
   t('hard_50', c.hardDone >= 50);
   t('penalty_clear', penaltyDone);
+  t('plan_done_10', c.plannedDone >= 10);
+  t('plan_done_50', c.plannedDone >= 50);
+  t('workout_first', c.workoutDays >= 1);
+  t('workout_7', c.workoutDays >= 7);
+  t('workout_30', c.workoutDays >= 30);
   t('planner', state.quests.filter((q) => !q.penalty).length >= 10);
   t('early_bird', completedHour != null && completedHour < 7);
   t('night_owl', completedHour != null && completedHour >= 23);
@@ -526,12 +652,12 @@ export function checkAchievements(state, date, { perfect, journal, completedHour
   t('perfect_7', c.perfectDays >= 7);
   t('perfect_30', c.perfectDays >= 30);
   t('weekend_warrior', perfect && [0, 6].includes(weekday(date)));
-  t('xp_day_200', dayXp(state, date) >= 200);
+  t('xp_day_200', dayXp(state, date) - (state.log[date]?.achXp || 0) >= 200); // 업적 보상은 빼고
   t('journal', journal || c.journalDays >= 1);
   t('journal_7', c.journalDays >= 7);
   t('journal_30', c.journalDays >= 30);
   const s = state.streak.best;
-  for (const k of [3, 7, 14, 21, 30, 66, 100]) t(`streak_${k}`, s >= k);
+  for (const k of [3, 7, 14, 21, 30, 60, 100]) t(`streak_${k}`, s >= k);
   const lv = levelInfo(state.xp).level;
   for (const k of [3, 5, 10, 15, 20, 25, 30, 35, 40, 50, 75, 100]) t(`level_${k}`, lv >= k);
   t('xp_10000', state.xp >= 10000);
@@ -560,7 +686,7 @@ export function lookChanged(state, date, look, itemLevel) {
   return got;
 }
 
-/** 최근 n일 XP(퀘스트+보너스+회고, 패널티 차감) */
+/** 최근 n일 XP(퀘스트+보너스+회고+업적, 패널티 차감) */
 export function xpHistory(state, today, n = 7) {
   const out = [];
   for (let i = n - 1; i >= 0; i--) {
@@ -568,7 +694,7 @@ export function xpHistory(state, today, n = 7) {
     const l = state.log[d];
     let xp = 0;
     if (l) {
-      xp = Object.values(l.done).reduce((a, b) => a + b, 0) + (l.bonus || 0) + (l.journalXp || 0) + (l.streakBonus || 0);
+      xp = Object.values(l.done || {}).reduce((a, b) => a + b, 0) + (l.bonus || 0) + (l.journalXp || 0) + (l.streakBonus || 0) + (l.achXp || 0);
     }
     out.push({ date: d, xp, penalty: l?.penaltyXp || 0 });
   }

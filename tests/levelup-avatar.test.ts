@@ -1,12 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import * as Av from '../public/levelup/avatar.js';
 import * as Core from '../public/levelup/core.js';
+import * as Chara from '../public/levelup/chara3d.js';
 
 // 브라우저용 순수 JS 모듈이라 테스트에서는 느슨한 타입으로 쓴다
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const A: any = Av;
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const C: any = Core;
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const V: any = Chara;
 
 describe('levelup 꾸미기', () => {
   it('슬롯마다 레벨 1 아이템이 있고 기본값은 레벨 1', () => {
@@ -16,15 +19,17 @@ describe('levelup 꾸미기', () => {
     }
   });
 
-  it('모든 아이템이 그려지고 id 가 겹치지 않는다', () => {
+  it('모든 아이템이 3D 로 만들어지고 id 가 겹치지 않는다', () => {
     for (const s of A.SLOTS) {
       const ids = A.ITEMS[s.id].map((it: { id: string }) => it.id);
       expect(new Set(ids).size).toBe(ids.length);
       for (const id of ids) {
-        const svg = A.renderAvatar({ ...A.DEFAULT_LOOK, [s.id]: id }, { size: 40 });
-        expect(svg.startsWith('<svg')).toBe(true);
-        expect(svg).not.toContain('undefined');
-        expect(svg).not.toContain('NaN');
+        const { group, update } = V.buildCharacter({ ...A.DEFAULT_LOOK, [s.id]: id });
+        expect(group.children.length).toBeGreaterThan(0);
+        update(1.5);
+        group.traverse((o: { position: { x: number; y: number; z: number } }) => {
+          expect(Number.isFinite(o.position.x + o.position.y + o.position.z)).toBe(true);
+        });
       }
     }
   });
@@ -37,15 +42,14 @@ describe('levelup 꾸미기', () => {
   });
 
   it('성별: 기본 모습과 바꿀 때 머리', () => {
-    expect(A.defaultLook('female')).toMatchObject({ gender: 'female', hair: 'long', aura: 'none', bg: 'none' });
-    expect(A.withGender(A.defaultLook('male'), 'female').hair).toBe('long');
+    expect(A.defaultLook('female')).toMatchObject({ gender: 'female', hair: 'ponytail', hairColor: 'orange', aura: 'none', bg: 'none' });
+    expect(A.withGender(A.defaultLook('male'), 'female').hair).toBe('ponytail');
     expect(A.withGender({ ...A.defaultLook('male'), hair: 'spiky' }, 'female').hair).toBe('spiky');
-    expect(A.renderAvatar(A.defaultLook('female'))).toContain('#d6336c');
   });
 
   it('레벨업 구간에서 새로 열린 아이템과 다음 해금', () => {
     const got = A.unlockedBetween(8, 9).map((x: { item: { id: string } }) => x.item.id);
-    expect(got).toEqual(expect.arrayContaining(['ponytail', 'dumbbell']));
+    expect(got).toEqual(expect.arrayContaining(['dumbbell']));
     expect(A.unlockedBetween(49, 50).map((x: { item: { id: string } }) => x.item.id)).toEqual(expect.arrayContaining(['golden', 'crown']));
     expect(A.unlockedBetween(9, 9)).toEqual([]);
     expect(A.nextUnlock(9).item.lv).toBe(10);
@@ -66,12 +70,21 @@ describe('levelup 꾸미기', () => {
   });
 });
 
-describe('도트 캐릭터', () => {
-  it('남성 헤어와 대머리가 있고 32x32 격자로 그린다', () => {
-    const hair = A.ITEMS.hair.map((h: { id: string }) => h.id);
-    expect(hair).toEqual(expect.arrayContaining(['bald', 'twoblock', 'buzz', 'dandy', 'spiky', 'slick', 'perm', 'mohawk']));
-    const svg = A.renderAvatar({ ...A.defaultLook('male'), hair: 'bald' });
-    expect(svg).toContain('viewBox="0 0 32 32"');
-    expect(svg).toContain('crispEdges');
+describe('캐릭터 선택', () => {
+  it('캐릭터 id 가 겹치지 않고, 모든 값이 있는 아이템이며, 처음부터 고를 수 있는 캐릭터가 있다', () => {
+    const ids = A.CHARACTERS.map((c: { id: string }) => c.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(ids.length).toBeGreaterThanOrEqual(10);
+    for (const c of A.CHARACTERS) {
+      for (const [k, v] of Object.entries(c.look)) expect(A.ITEMS[k].some((it: { id: string }) => it.id === v)).toBe(true);
+      expect(A.matchCharacter(A.characterLook(c)).id).toBe(c.id);
+    }
+    expect(A.CHARACTERS.filter((c: unknown) => A.characterLevel(c) === 1).length).toBeGreaterThanOrEqual(2);
+    expect(A.characterLevel(A.CHARACTERS.find((c: { id: string }) => c.id === 'king'))).toBe(50);
+  });
+
+  it('참고 그림 스타일 아이템: 모험가 조끼, 성기사 갑옷, 기사 투구, 검과 방패', () => {
+    expect(A.itemOf('outfit', 'adventurer').lv).toBe(1);
+    for (const [slot, id] of [['outfit', 'paladin'], ['hat', 'helmet'], ['item', 'swordshield'], ['item', 'shield']]) expect(A.itemOf(slot, id).id).toBe(id);
   });
 });

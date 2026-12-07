@@ -36,11 +36,12 @@ describe('levelup core', () => {
     const [a] = s.quests;
     const r = C.toggleQuest(s, a.id, '2026-12-01');
     expect(r.gained).toBe(10);
-    expect(s.xp).toBe(10);
+    expect(r.achXp).toBe(C.achXp('first_quest'));
+    expect(s.xp).toBe(10 + C.achXp('first_quest')); // 퀘스트 + 첫 퀘스트 업적 보상
     expect(s.stats.str).toBe(1);
     expect(r.unlocked.map((x: { id: string }) => x.id)).toContain('first_quest');
     C.toggleQuest(s, a.id, '2026-12-01');
-    expect(s.xp).toBe(0);
+    expect(s.xp).toBe(C.achXp('first_quest')); // 업적 보상은 그대로
     expect(s.stats.str).toBe(0);
   });
 
@@ -49,9 +50,10 @@ describe('levelup core', () => {
     let last;
     for (const q of s.quests) last = C.toggleQuest(s, q.id, '2026-12-01');
     expect(last.perfect).toBe(true);
-    expect(s.xp).toBe(10 + 25 + 50 + 25 + 25 + C.PERFECT_BONUS);
+    const ach = () => Object.keys(s.achievements).reduce((n: number, id: string) => n + C.achXp(id), 0);
+    expect(s.xp).toBe(10 + 25 + 50 + 25 + 25 + C.PERFECT_BONUS + ach());
     C.toggleQuest(s, s.quests[0].id, '2026-12-01');
-    expect(s.xp).toBe(25 + 50 + 25 + 25);
+    expect(s.xp).toBe(25 + 50 + 25 + 25 + ach());
   });
 
   it('일반 모드: 80% 이상이면 클리어, 미만이면 연속 끊김', () => {
@@ -109,15 +111,15 @@ describe('levelup core', () => {
     const s = fresh();
     expect(C.saveJournal(s, '2026-12-01', '좋은 하루').gained).toBe(C.JOURNAL_XP);
     expect(C.saveJournal(s, '2026-12-01', '수정').gained).toBe(0);
-    expect(s.xp).toBe(C.JOURNAL_XP);
+    expect(s.xp).toBe(C.JOURNAL_XP + C.achXp('journal'));
   });
 
-  it('66일 격자와 진행 일차', () => {
+  it('60일 격자와 진행 일차', () => {
     const s = fresh();
     expect(C.planDay(s, '2026-12-01')).toBe(1);
     expect(C.planDay(s, '2026-12-10')).toBe(10);
     const g = C.planGrid(s, '2026-12-03');
-    expect(g).toHaveLength(66);
+    expect(g).toHaveLength(60);
     expect(g[2].status).toBe('today');
     expect(g[3].status).toBe('future');
   });
@@ -178,5 +180,60 @@ describe('업적 (확장)', () => {
     const got = C.lookChanged(s, '2026-12-01', look, 6).map((a: { id: string }) => a.id);
     expect(got).toEqual(expect.arrayContaining(['dress_up', 'full_set']));
     expect(C.lookChanged(s, '2026-12-01', { ...look, hat: 'none' }, 30).map((a: { id: string }) => a.id)).toEqual(['rare_item']);
+  });
+});
+
+describe('업적 보상 XP', () => {
+  it('모든 업적에 보상 XP 가 있고, 달성하면 XP 와 그날 기록에 더해진다', () => {
+    for (const a of C.ACHIEVEMENTS) expect(a.xp).toBeGreaterThan(0);
+    const s = fresh();
+    expect(C.unlock(s, 'streak_7', '2026-12-01')).toBe(true);
+    expect(s.xp).toBe(C.achXp('streak_7'));
+    expect(s.log['2026-12-01'].achXp).toBe(C.achXp('streak_7'));
+    expect(C.unlock(s, 'streak_7', '2026-12-01')).toBe(false); // 두 번은 안 준다
+    expect(s.xp).toBe(C.achXp('streak_7'));
+  });
+
+  it('예전 기록: 66일 업적은 60일로, 이미 딴 업적은 한 번만 보상', () => {
+    const s = fresh();
+    delete s.achXpGranted;
+    s.achievements = { first_quest: '2026-11-01', streak_66: '2026-11-20' };
+    const m = C.migrateState(s);
+    expect(s.achievements.streak_60).toBe('2026-11-20');
+    expect(s.achievements.streak_66).toBeUndefined();
+    expect(m.achXp).toBe(C.achXp('first_quest') + C.achXp('streak_60'));
+    expect(C.migrateState(s).achXp).toBe(0);
+    expect(C.migrateState(fresh()).achXp).toBe(0); // 새 기록은 처음부터 규칙 적용
+  });
+
+  it('업적 보상은 하루 200 XP 업적에 세지 않는다', () => {
+    const s = fresh();
+    C.unlock(s, 'streak_100', '2026-12-01');
+    C.checkAchievements(s, '2026-12-01', {});
+    expect(s.achievements.xp_day_200).toBeUndefined();
+  });
+});
+
+describe('주간 계획', () => {
+  it('일주일 안에서만 계획, 미리 계획한 일은 보너스 XP', () => {
+    const s = fresh();
+    expect(C.addPlan(s, '2026-12-01', '2026-12-09', { title: '너무 먼 날' })).toBeNull();
+    expect(C.addPlan(s, '2026-12-01', '2026-11-30', { title: '지난 날' })).toBeNull();
+    const r = C.addPlan(s, '2026-12-01', '2026-12-02', { title: '장보기', difficulty: 'normal' });
+    expect(r.quest.planned).toBe(true);
+    expect(r.unlocked.map((a: { id: string }) => a.id)).toContain('plan_first');
+    expect(C.plansFor(s, '2026-12-02').map((q: { title: string }) => q.title)).toEqual(['장보기']);
+    expect(C.questsFor(s, '2026-12-02').some((q: { id: string }) => q.id === r.quest.id)).toBe(true);
+    expect(C.toggleQuest(s, r.quest.id, '2026-12-02').gained).toBe(25 + C.PLAN_BONUS);
+    // 오늘 적은 오늘 일은 보너스 없음
+    expect(C.addPlan(s, '2026-12-01', '2026-12-01', { title: '오늘 일' }).quest.planned).toBe(false);
+  });
+
+  it('앞으로 7일 모두 채우면 일주일 설계자', () => {
+    const s = fresh();
+    let got: string[] = [];
+    for (let i = 1; i <= C.PLAN_AHEAD; i++) got = got.concat(C.addPlan(s, '2026-12-01', C.addDays('2026-12-01', i), { title: `할 일 ${i}` }).unlocked.map((a: { id: string }) => a.id));
+    expect(C.plannedDaysAhead(s, '2026-12-01')).toBe(C.PLAN_AHEAD);
+    expect(got).toEqual(expect.arrayContaining(['plan_first', 'plan_3', 'plan_week']));
   });
 });

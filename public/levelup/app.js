@@ -1,8 +1,10 @@
 import * as C from './core.js';
 import * as A from './avatar.js';
+import * as V from './chara3d.js';
+import * as W from './workout.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-10'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-11'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -16,6 +18,10 @@ const ui = {
   achCat: 'all',
   todayStat: 'all',
   showQuickAdd: false,
+  wkPart: 'all', // 운동 사전 부위
+  wkGoal: 'all', // 운동 사전 목적
+  wkSeed: 0, // '다른 루틴' 누를 때마다 +1
+  planOpen: null, // 할 일 추가 칸이 열린 날짜
 };
 
 // ---------- 저장 ----------
@@ -26,6 +32,8 @@ function load() {
     const s = JSON.parse(raw);
     if (!C.validateState(s)) return null;
     s.look = A.normalizeLook(s.look); // 꾸미기가 생기기 전 기록도 그대로 쓴다
+    const m = C.migrateState(s);
+    if (m.achXp) s.messages.unshift({ id: C.newId(), type: 'good', text: `업적 보상이 생겼어요! 지금까지 달성한 업적 보상 +${m.achXp} XP` });
     return s;
   } catch {
     return null;
@@ -45,7 +53,7 @@ function fmtDate(s, withWeekday = true) {
 }
 function route() {
   const r = location.hash.replace(/^#\/?/, '');
-  return ['today', 'quests', 'closet', 'status', 'records', 'settings'].includes(r) ? r : 'today';
+  return ['today', 'plan', 'workout', 'quests', 'closet', 'status', 'records', 'settings'].includes(r) ? r : 'today';
 }
 
 // ---------- 소리 ----------
@@ -93,7 +101,7 @@ function runEvaluation() {
     }
     state.messages.unshift({ id: C.newId(), type, text });
   }
-  for (const a of results.unlocked || []) state.messages.unshift({ id: C.newId(), type: 'good', text: `업적 달성: ${a.icon} ${a.name} — ${a.desc}` });
+  for (const a of results.unlocked || []) state.messages.unshift({ id: C.newId(), type: 'good', text: `업적 달성: ${a.icon} ${a.name} — ${a.desc} (+${a.xp} XP)` });
   state.messages = state.messages.slice(0, 8);
   save();
 }
@@ -109,9 +117,27 @@ function checkDateChange() {
 setInterval(checkDateChange, 30000);
 document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && checkDateChange());
 
-// ---------- 아바타(꾸미기는 avatar.js) ----------
+// ---------- 캐릭터(꾸미기 규칙은 avatar.js, 3D 그리기는 chara3d.js) ----------
 function avatar(level, size = 96, look = state?.look) {
-  return A.renderAvatar(look || A.DEFAULT_LOOK, { size, rankColor: C.rankFor(level).color });
+  return V.avatarImg(look || A.DEFAULT_LOOK, { size, rankColor: C.rankFor(level).color });
+}
+/** 손가락으로 돌려 보는 큰 캐릭터 자리(render 뒤에 mountViewer 가 채운다) */
+function stage(cls = '') {
+  let rotated = false;
+  try {
+    rotated = localStorage.getItem('levelup-days-rotated') === '1';
+  } catch {
+    /* 무시 */
+  }
+  return `<div class="chara-stage ${cls}">
+    ${rotated ? '' : '<div class="chara-hint">👆 좌우로 끌어서 돌려 보세요</div>'}
+    <div class="spin-btns">${[
+      ['앞', 0],
+      ['옆', -Math.PI / 2],
+      ['뒤', Math.PI],
+    ]
+      .map(([l, y]) => `<button class="spin-btn" data-action="spin" data-yaw="${y}">${l}</button>`)
+      .join('')}</div></div>`;
 }
 
 function rankBadge(level) {
@@ -147,14 +173,15 @@ function renderOnboarding() {
     body = `<div class="sys-window intro">
       <div class="sys-title">[ 알림 ]</div>
       <p class="big">당신은 <b>플레이어</b>로 선택되었습니다.</p>
-      <p>앞으로 <b>66일</b> 동안 매일 주어지는 <b>일일 퀘스트</b>를 완료하세요.<br/>퀘스트를 완료할 때마다 <b>경험치(XP)</b>와 <b>능력치</b>가 오르고, 레벨이 오르면 랭크가 E → S로 올라갑니다.</p>
+      <p>앞으로 <b>60일</b> 동안 매일 주어지는 <b>일일 퀘스트</b>를 완료하세요.<br/>퀘스트를 완료할 때마다 <b>경험치(XP)</b>와 <b>능력치</b>가 오르고, 레벨이 오르면 랭크가 E → S로 올라갑니다.</p>
       <ul class="intro-list">
         <li>✅ 하루 계획 = 퀘스트, 완료하면 XP 획득</li>
         <li>🔥 매일 클리어하면 연속 기록과 보너스</li>
         <li>📈 체력·지혜·집중·절제·자신감 5가지 능력치</li>
+        <li>📅 일주일 계획 · 🏋️ 매일 운동 추천 · 🏆 업적 보너스 XP</li>
         <li>💀 하드 모드: 실패하면 XP 차감과 패널티 퀘스트</li>
       </ul>
-      <p class="muted small">66일은 새 습관이 자리잡는 데 걸리는 평균 기간으로 알려진 숫자예요.</p>
+      <p class="muted small">두 달(60일)이면 새 습관이 몸에 붙기 시작해요. 하루하루 쌓아 봐요.</p>
     </div>
     <button class="btn primary wide" data-action="ob-next">수락한다</button>`;
   } else if (o.step === 1) {
@@ -170,7 +197,7 @@ function renderOnboarding() {
       <button class="btn primary wide" data-action="ob-next">다음</button>`;
   } else if (o.step === 2) {
     body = `<div class="sys-window"><div class="sys-title">[ 리셋할 영역 ]</div>
-      <p class="muted">66일 동안 바꾸고 싶은 영역을 고르세요(여러 개).</p>
+      <p class="muted">60일 동안 바꾸고 싶은 영역을 고르세요(여러 개).</p>
       <div class="grid2">${C.AREAS.map((a) => `<button class="pick ${o.areas.includes(a.id) ? 'on' : ''}" data-action="ob-area" data-id="${a.id}"><span class="pick-icon">${a.icon}</span>${a.name}</button>`).join('')}</div></div>
       <button class="btn primary wide" data-action="ob-next" ${o.areas.length ? '' : 'disabled'}>다음</button>`;
   } else if (o.step === 3) {
@@ -204,8 +231,9 @@ function renderOnboarding() {
       <button class="btn primary wide" data-action="ob-finish" ${o.picks.length ? '' : 'disabled'}>여정 시작하기 ▶</button>`;
   }
   $app.innerHTML = `<main class="onboard">${o.step > 0 ? `<button class="back" data-action="ob-back">← 이전</button>` : ''}
-    <div class="brand">${avatar(1, 72, A.defaultLook(o.gender))}<div><div class="brand-name">LEVEL UP DAYS</div><div class="muted small">66일 습관 RPG</div></div></div>
+    <div class="brand">${avatar(1, 72, A.defaultLook(o.gender))}<div><div class="brand-name">LEVEL UP DAYS</div><div class="muted small">60일 습관 RPG</div></div></div>
     ${body}${dots}</main>`;
+  V.hydrateAvatars();
 }
 
 // ---------- 화면: 오늘 ----------
@@ -217,8 +245,8 @@ function questItem(q, date, editable) {
   return `<li class="quest ${done ? 'done' : ''} ${q.penalty ? 'penalty' : ''}">
     <button class="check" data-action="toggle" data-id="${q.id}" ${editable ? '' : 'disabled'} aria-label="${esc(q.title)} ${done ? '완료 취소' : '완료'}">${done ? '✓' : ''}</button>
     <div class="qbody"><div class="qtitle">${esc(q.title)}</div>
-      <div class="qmeta"><span class="chip" style="--sc:${st.color}">${st.icon} ${st.name} +${df.stat}</span><span class="diff d-${q.difficulty}">${df.name}</span>${q.repeat === 'once' ? '<span class="muted">오늘만</span>' : ''}</div></div>
-    <div class="qxp">+${df.xp}<small>XP</small></div></li>`;
+      <div class="qmeta"><span class="chip" style="--sc:${st.color}">${st.icon} ${st.name} +${df.stat}</span><span class="diff d-${q.difficulty}">${df.name}</span>${q.kind === 'workout' ? '<a class="chip plan-tag" href="#/workout">🏋️ 운동 보기</a>' : q.planned ? `<span class="chip plan-tag">📅 계획 +${C.PLAN_BONUS}</span>` : q.repeat === 'once' ? '<span class="muted">오늘만</span>' : ''}</div></div>
+    <div class="qxp">+${C.questXp(q)}<small>XP</small></div></li>`;
 }
 
 function renderToday() {
@@ -284,10 +312,138 @@ function renderToday() {
     }
   </section>
 
+  ${todayExtras()}
+
   <section class="card">
     <div class="sys-title plain">오늘의 회고 ${log.journalXp ? '<span class="chip ok">+10 XP 획득</span>' : `<span class="chip">첫 작성 +${C.JOURNAL_XP} XP</span>`}</div>
     <textarea id="journal" rows="3" maxlength="2000" placeholder="오늘 잘한 점, 아쉬운 점, 내일의 다짐">${esc(log.journal)}</textarea>
     <button class="btn" data-action="save-journal">저장</button>
+  </section>`;
+}
+
+// ---------- 오늘 화면의 바로가기(운동 추천·내일 계획) ----------
+function wkSettings() {
+  if (!state.workout) state.workout = { goal: 'strength', level: 1, part: 'auto', quiet: false };
+  return state.workout;
+}
+function routineFor(date) {
+  return W.dailyRoutine(date, { ...wkSettings(), seed: date === today ? ui.wkSeed : 0 });
+}
+function workoutQuest() {
+  return state.quests.find((q) => q.kind === 'workout' && q.date === today && !(q.archived && q.archived <= today));
+}
+function dayLabel(i, date) {
+  return i === 0 ? '오늘' : i === 1 ? '내일' : i === 2 ? '모레' : `${WD[C.weekday(date)]}요일`;
+}
+function todayExtras() {
+  const r = routineFor(today);
+  const wq = workoutQuest();
+  const wDone = wq && state.log[today]?.done[wq.id] != null;
+  const tmr = C.plansFor(state, C.addDays(today, 1));
+  const ahead = C.plannedDaysAhead(state, today);
+  return `<section class="mini-cards">
+    <a class="mini-card" href="#/workout"><span class="mc-icon">🏋️</span><div class="mc-body"><small>오늘의 운동 추천</small><b>${esc(r.title)}</b>
+      <span class="muted small">약 ${r.minutes}분 · 운동 ${r.items.length}개</span></div>${wDone ? '<span class="mc-done">✓</span>' : '<span class="mc-go">›</span>'}</a>
+    <a class="mini-card" href="#/plan"><span class="mc-icon">📅</span><div class="mc-body"><small>내일 할 일</small><b>${tmr.length ? `${tmr.length}개 계획됨` : '아직 비어 있어요'}</b>
+      <span class="muted small">일주일 계획 ${Math.min(ahead, C.PLAN_AHEAD)}/${C.PLAN_AHEAD}일</span></div><span class="mc-go">›</span></a>
+  </section>`;
+}
+
+// ---------- 화면: 주간 계획 ----------
+function planRow(q, date) {
+  if (date === today) {
+    return questItem(q, today, true).replace('</li>', `<button class="icon-btn" data-action="plan-del" data-id="${q.id}" aria-label="삭제">🗑</button></li>`);
+  }
+  const st = statOf(q.stat);
+  return `<li class="quest future"><span class="check ghost" aria-hidden="true"></span>
+    <div class="qbody"><div class="qtitle">${esc(q.title)}</div>
+      <div class="qmeta"><span class="chip" style="--sc:${st.color}">${st.icon} ${st.name}</span><span class="diff d-${q.difficulty}">${C.DIFFICULTY[q.difficulty].name}</span>${q.planned ? `<span class="chip plan-tag">📅 +${C.PLAN_BONUS}</span>` : ''}</div></div>
+    <div class="qxp">+${C.questXp(q)}<small>XP</small></div>
+    <button class="icon-btn" data-action="plan-del" data-id="${q.id}" aria-label="삭제">🗑</button></li>`;
+}
+function renderPlan() {
+  const ahead = C.plannedDaysAhead(state, today);
+  const planAch = C.ACHIEVEMENTS.filter((a) => a.cat === 'plan');
+  const days = [];
+  for (let i = 0; i <= C.PLAN_AHEAD; i++) {
+    const date = C.addDays(today, i);
+    const plans = C.plansFor(state, date);
+    const reps = C.questsFor(state, date).filter((q) => q.repeat !== 'once').length;
+    const log = state.log[date];
+    const done = plans.filter((q) => log?.done[q.id] != null).length;
+    const open = ui.planOpen === date;
+    days.push(`<section class="card plan-day ${i === 0 ? 'is-today' : ''}">
+      <div class="pd-head"><div><b>${dayLabel(i, date)}</b> <span class="muted small">${fmtDate(date)}</span></div>
+        <span class="muted small">${plans.length ? (i === 0 ? `${done}/${plans.length} 완료 · ` : `${plans.length}개 · `) : ''}반복 ${reps}개</span></div>
+      ${plans.length ? `<ul class="quests">${plans.map((q) => planRow(q, date)).join('')}</ul>` : ''}
+      ${
+        open
+          ? `<form class="quick-add" data-form="plan" data-date="${date}">
+        <input name="title" maxlength="60" placeholder="${dayLabel(i, date)} 할 일 (예: 장보기, 독서 30분)" required autofocus/>
+        <div class="row">${statSelect('foc')}${diffSelect('normal')}<button class="btn primary" type="submit">추가</button></div></form>`
+          : `<button class="btn ghost wide" data-action="plan-open" data-date="${date}">＋ ${dayLabel(i, date)} 할 일 적기</button>`
+      }
+    </section>`);
+  }
+  return `
+  <section class="sys-window plan-intro"><div class="sys-title">[ 주간 계획 ]</div>
+    <p>오늘부터 <b>일주일</b> 동안 할 일을 미리 적어 두세요. 그날이 되면 오늘의 퀘스트에 나타나고, 체크하면 XP를 받아요.</p>
+    <p class="small">📅 <b>미리 계획한 일</b>은 그날 완료하면 <b class="good">계획 보너스 +${C.PLAN_BONUS} XP</b> · 앞으로 계획된 날 <b>${Math.min(ahead, C.PLAN_AHEAD)}/${C.PLAN_AHEAD}일</b></p>
+    <div class="ach-mini">${planAch.map((a) => `<span class="chip ${state.achievements[a.id] ? 'ok' : ''}" title="${esc(a.desc)}">${state.achievements[a.id] ? a.icon : '🔒'} ${esc(a.name)} +${a.xp}</span>`).join('')}</div>
+  </section>
+  ${days.join('')}
+  <a class="btn wide" href="#/quests">📜 매일 반복하는 퀘스트 관리 ›</a>`;
+}
+
+// ---------- 화면: 운동 ----------
+const PHASE = { warm: '준비 운동', main: '본운동', cool: '마무리 스트레칭' };
+function howTo(ex) {
+  const parts = ex.parts.map((id) => W.PARTS.find((p) => p.id === id)).filter(Boolean);
+  const goals = ex.goals.map((id) => W.GOALS.find((g) => g.id === id)).filter(Boolean);
+  return `<div class="wk-how">
+    <ol>${ex.steps.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>
+    ${ex.tips?.length ? `<ul class="wk-tips">${ex.tips.map((x) => `<li>💡 ${esc(x)}</li>`).join('')}</ul>` : ''}
+    <div class="wk-var">${ex.easier ? `<span>⬇️ 쉽게: ${esc(ex.easier)}</span>` : ''}${ex.harder ? `<span>⬆️ 어렵게: ${esc(ex.harder)}</span>` : ''}</div>
+    <div class="wk-tags">${parts.map((p) => `<span class="chip">${p.icon} ${p.name}</span>`).join('')}${goals.map((g) => `<span class="chip">${g.icon} ${g.short}</span>`).join('')}
+      <span class="chip">${W.LEVELS.find((l) => l.id === ex.level)?.name || ''}</span>${ex.quiet ? '<span class="chip">🤫 조용히</span>' : ''}</div></div>`;
+}
+function exRow(ex, extra = '', dose = W.doseText(ex, 3)) {
+  return `<li class="wk-item"><details><summary><span class="wk-ic">${ex.icon}</span><span class="wk-name">${esc(ex.name)}${extra}</span><span class="wk-dose">${esc(dose)}</span></summary>${howTo(ex)}</details></li>`;
+}
+function renderWorkout() {
+  const w = wkSettings();
+  const r = routineFor(today);
+  const wq = workoutQuest();
+  const wDone = wq && state.log[today]?.done[wq.id] != null;
+  const xp = C.DIFFICULTY[w.level >= 3 ? 'hard' : 'normal'].xp;
+  const action = wDone
+    ? `<div class="wk-done">✓ 오늘 운동 완료! <button class="link" data-action="wk-done">취소</button></div>`
+    : wq
+      ? `<button class="btn primary wide" data-action="wk-done">✅ 운동 완료 체크 (+${C.questXp(wq)} XP)</button>`
+      : `<div class="row"><button class="btn" data-action="wk-add">＋ 오늘 퀘스트에 넣기</button><button class="btn primary" data-action="wk-done" style="flex:1">✅ 다 했어요 (+${xp} XP)</button></div>`;
+  const chip = (key, val, label, on) => `<button class="tab-chip ${on ? 'on' : ''}" data-action="wk-set" data-key="${key}" data-val="${val}">${label}</button>`;
+  const wd = C.weekday(today);
+  const lib = W.filterExercises({ part: ui.wkPart, goal: ui.wkGoal });
+  return `
+  <section class="sys-window wk-hero"><div class="sys-title">[ 오늘의 운동 ]</div>
+    <div class="wk-title">${esc(r.title)}</div>
+    <div class="muted small">${fmtDate(today)} · 약 ${r.minutes}분 · ${r.goal.icon} ${esc(r.goal.desc)}</div>
+    <ol class="wk-list">${r.items.map((it) => exRow(it.ex, `<small class="ph-${it.phase}">${PHASE[it.phase]}</small>`, it.text)).join('')}</ol>
+    <p class="muted small">운동 이름을 누르면 방법이 나와요. 아프면 바로 멈추고 쉬운 동작으로 바꾸세요.</p>
+    <div class="wk-actions">${action}<button class="btn ghost wide" data-action="wk-reroll">🔀 다른 운동으로 바꾸기</button></div>
+  </section>
+  <section class="card"><div class="sys-title plain">루틴 설정</div>
+    <div class="field"><span>운동 목적</span><div class="tabs-scroll">${W.GOALS.map((g) => chip('goal', g.id, `${g.icon} ${g.short}`, w.goal === g.id)).join('')}</div></div>
+    <div class="field"><span>몸 부위</span><div class="tabs-scroll">${chip('part', 'auto', `📆 요일 추천(${W.WEEK_PLAN[wd].name})`, w.part === 'auto')}${chip('part', 'all', '🌐 전신 고르게', w.part === 'all')}${W.PARTS.map((p) => chip('part', p.id, `${p.icon} ${p.name}`, w.part === p.id)).join('')}</div></div>
+    <div class="field"><span>수준</span><div class="tabs-scroll">${W.LEVELS.map((l) => chip('level', l.id, `${l.name} <small>${l.desc}</small>`, w.level === l.id)).join('')}</div></div>
+    <label class="switch"><input type="checkbox" data-action="wk-quiet" ${w.quiet ? 'checked' : ''}/><span>🤫 층간소음 없는 운동만 (점프 X)</span></label>
+  </section>
+  <section class="card"><div class="sys-title plain">요일별 추천 부위</div>
+    <ul class="week-plan">${W.WEEK_PLAN.map((d, i) => `<li class="${i === wd ? 'on' : ''}"><b>${WD[i]}</b><span>${esc(d.name)}</span></li>`).join('')}</ul></section>
+  <section class="card"><div class="sys-title plain">맨몸 운동 사전 · ${lib.length}개</div>
+    <div class="field"><span>부위별</span><div class="tabs-scroll">${[{ id: 'all', icon: '📋', name: '전체' }, ...W.PARTS].map((p) => `<button class="tab-chip ${ui.wkPart === p.id ? 'on' : ''}" data-action="wk-lib" data-key="part" data-val="${p.id}">${p.icon} ${p.name}</button>`).join('')}</div></div>
+    <div class="field"><span>목적별</span><div class="tabs-scroll">${[{ id: 'all', icon: '📋', short: '전체' }, ...W.GOALS].map((g) => `<button class="tab-chip ${ui.wkGoal === g.id ? 'on' : ''}" data-action="wk-lib" data-key="goal" data-val="${g.id}">${g.icon} ${g.short}</button>`).join('')}</div></div>
+    <ul class="wk-list lib">${lib.map((ex) => exRow(ex, '', W.doseText(ex, ex.role === 'main' ? 3 : 1))).join('') || '<li class="empty">조건에 맞는 운동이 없어요.</li>'}</ul>
   </section>`;
 }
 
@@ -388,12 +544,21 @@ function renderCloset() {
     .join('');
   return `
   <section class="sys-window closet-hero">
-    <div class="closet-preview">${avatar(li.level, 168)}</div>
+    ${stage('closet')}
     <div class="closet-info"><div class="pname">${esc(state.profile.name)} ${rankBadge(li.level)}</div>
       <div class="muted small">Lv.${li.level} · 해금 ${open}/${total}</div>
       ${next ? `<div class="next-unlock">다음 해금: <b>Lv.${next.item.lv}</b> ${next.slot.icon} ${esc(next.item.name)}</div>` : '<div class="next-unlock">모든 아이템을 해금했어요! 👑</div>'}
       <div class="row wrap"><button class="btn" data-action="look-random">🎲 랜덤</button><button class="btn" data-action="look-reset">기본으로</button></div></div>
   </section>
+  <section class="card"><div class="sys-title plain">캐릭터 선택 <span class="muted small">${A.CHARACTERS.filter((c) => A.characterLevel(c) <= li.level).length}/${A.CHARACTERS.length}</span></div>
+    <div class="chara-pick">${A.CHARACTERS.map((c) => {
+      const need = A.characterLevel(c);
+      const locked = need > li.level;
+      const on = A.matchCharacter(state.look)?.id === c.id;
+      return `<button class="chara-card ${on ? 'on' : ''} ${locked ? 'locked' : ''}" data-action="pick-chara" data-id="${c.id}" aria-pressed="${on}">
+        ${avatar(li.level, 84, A.characterLook(c))}<b>${esc(c.name)}</b><small>${esc(c.role)}</small>${locked ? `<span class="ci-lock">🔒 Lv.${need}</span>` : on ? '<span class="ci-on">선택됨</span>' : ''}</button>`;
+    }).join('')}</div>
+    <p class="muted small">캐릭터를 고른 뒤 아래에서 머리·옷·장식을 하나씩 바꿀 수도 있어요.</p></section>
   <section class="card">
     <div class="tabs-scroll">${A.SLOTS.map((x) => {
       const n = A.ITEMS[x.id].filter((it) => it.lv <= li.level).length;
@@ -432,12 +597,13 @@ function renderStatus() {
   return `
   <section class="sys-window status">
     <div class="sys-title">[ 상태창 ]</div>
-    <div class="status-hero"><a href="#/closet" class="avatar-link" aria-label="캐릭터 꾸미기">${avatar(li.level, 140)}<span class="avatar-edit">✎</span></a>
-      <div><div class="pname big">${esc(state.profile.name)}</div>
+    ${stage('status')}
+    <div class="status-hero"><div><div class="pname big">${esc(state.profile.name)}</div>
       <div class="ptitle" style="color:${rank.color}">칭호: ${rank.title}</div>
       <div class="kv"><span>레벨</span><b>${li.level}</b></div>
       <div class="kv"><span>랭크</span>${rankBadge(li.level)}</div>
-      <div class="kv"><span>모드</span><b>${state.profile.mode === 'hard' ? '💀 하드' : '🙂 일반'}</b></div></div></div>
+      <div class="kv"><span>모드</span><b>${state.profile.mode === 'hard' ? '💀 하드' : '🙂 일반'}</b></div></div>
+      <a class="btn" href="#/closet">👗 꾸미기</a></div>
     ${xpBar()}
     ${nextRank ? `<p class="muted small">레벨 ${nextRank.min}에 ${nextRank.id}랭크 「${nextRank.title}」로 승급합니다.</p>` : '<p class="muted small">최고 랭크에 도달했습니다.</p>'}
   </section>
@@ -446,6 +612,7 @@ function renderStatus() {
     <ul class="stat-list">${C.STATS.map((s) => `<li><span>${s.icon} ${s.name}</span><div class="sbar"><i style="width:${(state.stats[s.id] / max) * 100}%;background:${s.color}"></i></div><b>${state.stats[s.id]}</b></li>`).join('')}</ul>
     <p class="muted small">퀘스트 난이도에 따라 능력치가 +1 / +2 / +3 올라요.</p></section>
   <section class="card"><div class="sys-title plain">업적 ${gotCount}/${C.ACHIEVEMENTS.length}</div>
+    <p class="muted small">업적을 달성하면 보너스 XP를 받아요. 지금까지 업적으로 받은 XP: <b>${C.ACHIEVEMENTS.filter((a) => state.achievements[a.id]).reduce((n, a) => n + a.xp, 0).toLocaleString()}</b></p>
     <div class="xpbar ach-bar"><div class="xpfill" style="width:${(gotCount / C.ACHIEVEMENTS.length) * 100}%"></div></div>
     <div class="tabs-scroll ach-tabs">${[{ id: 'all', name: '전체' }, ...C.ACH_CATS]
       .map((c) => {
@@ -458,7 +625,7 @@ function renderStatus() {
       .sort((a, b) => (state.achievements[b.id] ? 1 : 0) - (state.achievements[a.id] ? 1 : 0))
       .map((a) => {
         const got = state.achievements[a.id];
-        return `<div class="badge ${got ? 'got' : ''}"><div class="b-icon">${got ? a.icon : '🔒'}</div><div class="b-name">${esc(a.name)}</div><div class="b-desc">${esc(a.desc)}</div>${got ? `<div class="b-date">${fmtDate(got, false)} 달성</div>` : ''}</div>`;
+        return `<div class="badge ${got ? 'got' : ''}"><div class="b-icon">${got ? a.icon : '🔒'}</div><div class="b-name">${esc(a.name)}</div><div class="b-desc">${esc(a.desc)}</div><div class="b-xp">+${a.xp} XP</div>${got ? `<div class="b-date">${fmtDate(got, false)} 달성</div>` : ''}</div>`;
       })
       .join('')}</div></section>`;
 }
@@ -491,10 +658,10 @@ function renderRecords() {
     <div class="tile"><small>완료한 퀘스트</small><b>⚔️ ${state.totalCompleted}</b></div>
     <div class="tile"><small>클리어율</small><b>📊 ${past ? Math.round((cleared / past) * 100) : 0}%</b></div>
   </section>
-  <section class="card"><div class="sys-title plain">66일 여정 · 시즌 ${state.profile.season} <span class="muted">(${fmtDate(state.profile.startDate, false)} 시작)</span></div>
+  <section class="card"><div class="sys-title plain">60일 여정 · 시즌 ${state.profile.season} <span class="muted">(${fmtDate(state.profile.startDate, false)} 시작)</span></div>
     <div class="plan">${grid.map((c) => `<div class="cell ${c.status}" title="DAY ${c.day} · ${fmtDate(c.date)}">${c.day}</div>`).join('')}</div>
     <div class="legend"><span><i class="cell clear"></i>클리어</span><span><i class="cell fail"></i>실패</span><span><i class="cell rest"></i>휴식·기록 없음</span><span><i class="cell today"></i>오늘</span></div>
-    ${C.daysBetween(state.profile.startDate, today) >= C.PLAN_DAYS ? '<button class="btn primary wide" data-action="new-season">🎖️ 66일 완주! 새 시즌 시작하기</button>' : ''}
+    ${C.daysBetween(state.profile.startDate, today) >= C.PLAN_DAYS ? '<button class="btn primary wide" data-action="new-season">🎖️ 60일 완주! 새 시즌 시작하기</button>' : ''}
   </section>
   <section class="card"><div class="sys-title plain">최근 7일 획득 XP</div>
     <svg viewBox="0 0 320 168" class="bars" role="img" aria-label="최근 7일 XP">${bars}</svg></section>
@@ -519,9 +686,9 @@ function renderSettings() {
     <div class="row wrap"><button class="btn" data-action="export">백업 내보내기</button>
     <label class="btn">백업 가져오기<input type="file" accept="application/json" id="import-file" hidden/></label></div></section>
   <section class="card"><div class="sys-title plain">여정</div>
-    <div class="row wrap"><button class="btn" data-action="new-season">새 66일 시즌 시작</button>
+    <div class="row wrap"><button class="btn" data-action="new-season">새 60일 시즌 시작</button>
     <button class="btn danger" data-action="reset-all">모든 기록 초기화</button></div>
-    <p class="muted small">새 시즌: 레벨·능력치·업적은 유지하고 66일 카운트만 오늘부터 다시 시작해요.</p></section>
+    <p class="muted small">새 시즌: 레벨·능력치·업적은 유지하고 60일 카운트만 오늘부터 다시 시작해요.</p></section>
   <p class="muted small version">앱 버전 ${APP_VERSION}</p>`;
 }
 
@@ -530,11 +697,12 @@ function render() {
   if (!state) return renderOnboarding();
   const r = route();
   const day = C.planDay(state, today);
-  const page = { today: renderToday, quests: renderQuests, closet: renderCloset, status: renderStatus, records: renderRecords, settings: renderSettings }[r]();
-  const titles = { today: '오늘', quests: '퀘스트', closet: '꾸미기', status: '상태창', records: '기록', settings: '설정' };
+  const page = { today: renderToday, plan: renderPlan, workout: renderWorkout, quests: renderQuests, closet: renderCloset, status: renderStatus, records: renderRecords, settings: renderSettings }[r]();
+  const titles = { today: '오늘', plan: '주간 계획', workout: '운동', quests: '퀘스트 관리', closet: '꾸미기', status: '상태창', records: '기록', settings: '설정' };
   const nav = [
     ['today', '⚔️', '오늘'],
-    ['quests', '📜', '퀘스트'],
+    ['plan', '📅', '계획'],
+    ['workout', '🏋️', '운동'],
     ['closet', '👗', '꾸미기'],
     ['status', '🧍', '상태창'],
     ['records', '📊', '기록'],
@@ -543,7 +711,19 @@ function render() {
   <header class="topbar"><div><div class="tb-small">DAY ${day} / ${C.PLAN_DAYS}${state.profile.mode === 'hard' ? ' · 💀 HARD' : ''}</div><h1>${titles[r]}</h1></div>
     <a class="icon-btn" href="#/settings" aria-label="설정">⚙️</a></header>
   <main class="page">${page}</main>
-  <nav class="bottom-nav">${nav.map(([id, ic, l]) => `<a href="#/${id}" class="${r === id ? 'on' : ''}"><span>${ic}</span>${l}</a>`).join('')}</nav>`;
+  <nav class="bottom-nav">${nav.map(([id, ic, l]) => `<a href="#/${id}" class="${r === id || (r === 'quests' && id === 'plan') ? 'on' : ''}"><span>${ic}</span>${l}</a>`).join('')}</nav>`;
+  drawCharacters();
+}
+
+/** 화면의 캐릭터 그림 채우기 + 돌려 보는 캐릭터 붙이기 */
+function drawCharacters() {
+  V.hydrateAvatars();
+  if (state && $app.querySelector('.chara-stage')) V.mountViewer($app, state.look, { rankColor: C.rankFor(C.levelInfo(state.xp).level).color });
+}
+/** XP 가 오른 뒤 레벨이 올랐으면 레벨업 창 */
+function checkLevelUp(lvBefore) {
+  const lv = C.levelInfo(state.xp).level;
+  if (lv > lvBefore) setTimeout(() => levelUpModal(lv, lvBefore), 350);
 }
 
 // ---------- 효과 ----------
@@ -591,6 +771,7 @@ function toast(html) {
 }
 function openModal(html) {
   $modal.innerHTML = `<div class="modal-bg" data-action="close-modal-bg">${html}</div>`;
+  V.hydrateAvatars();
 }
 function closeModal() {
   $modal.innerHTML = '';
@@ -618,8 +799,31 @@ function levelUpModal(level, from = level - 1) {
 function announce(unlocked) {
   for (const a of unlocked || []) {
     beep('badge');
-    toast(`<span class="t-icon">${a.icon}</span><div><small>업적 달성</small><b>${a.name}</b></div>`);
+    toast(`<span class="t-icon">${a.icon}</span><div><small>업적 달성 · 보너스 +${a.xp} XP</small><b>${a.name}</b></div>`);
   }
+}
+
+/** 퀘스트 완료/취소 + 효과(XP 글자, 소리, 업적, 레벨업) */
+function toggleAndShow(id, t) {
+  const rect = t.getBoundingClientRect();
+  const lvBefore = C.levelInfo(state.xp).level;
+  const res = C.toggleQuest(state, id, today, new Date().getHours());
+  save();
+  render();
+  const cx = rect.left + rect.width / 2;
+  const cy = rect.top + rect.height / 2;
+  if (res.gained > 0) {
+    beep(res.perfect ? 'perfect' : 'done');
+    floatText(cx + 20, cy - 10, `+${res.gained} XP`);
+    burst(cx, cy, '#22d3ee');
+    if (navigator.vibrate) navigator.vibrate(20);
+  } else {
+    beep('undo');
+    floatText(cx + 20, cy - 10, `${res.gained} XP`, 'neg');
+  }
+  if (res.perfect) toast(`<span class="t-icon">🌟</span><div><small>일일 퀘스트 완료</small><b>완벽한 하루! +${C.PERFECT_BONUS} XP</b></div>`);
+  announce(res.unlocked);
+  if (res.levelUp) setTimeout(() => levelUpModal(res.levelUp, lvBefore), 350);
 }
 
 // ---------- 이벤트 ----------
@@ -674,32 +878,74 @@ document.addEventListener('click', (e) => {
       });
       state = C.createState({ name: o.name, mode: o.mode, areas: o.areas, quests, today });
       state.look = A.defaultLook(o.gender);
-      state.messages.unshift({ id: C.newId(), type: 'good', text: `66일 여정이 시작되었습니다. 오늘의 일일 퀘스트 ${quests.length}개를 완료하세요.` });
+      state.messages.unshift({ id: C.newId(), type: 'good', text: `60일 여정이 시작되었습니다. 오늘의 일일 퀘스트 ${quests.length}개를 완료하세요.` });
       save();
       location.hash = '#/today';
       return render();
     }
-    case 'toggle': {
-      const rect = t.getBoundingClientRect();
-      const lvBefore = C.levelInfo(state.xp).level;
-      const res = C.toggleQuest(state, t.dataset.id, today, new Date().getHours());
-      save();
+    case 'toggle':
+      return toggleAndShow(t.dataset.id, t);
+    case 'spin':
+      return V.spinTo(Number(t.dataset.yaw));
+    case 'plan-open':
+      ui.planOpen = t.dataset.date;
       render();
-      const cx = rect.left + rect.width / 2;
-      const cy = rect.top + rect.height / 2;
-      if (res.gained > 0) {
-        beep(res.perfect ? 'perfect' : 'done');
-        floatText(cx + 20, cy - 10, `+${res.gained} XP`);
-        burst(cx, cy, '#22d3ee');
-        if (navigator.vibrate) navigator.vibrate(20);
-      } else {
-        beep('undo');
-        floatText(cx + 20, cy - 10, `${res.gained} XP`, 'neg');
-      }
-      if (res.perfect) toast(`<span class="t-icon">🌟</span><div><small>일일 퀘스트 완료</small><b>완벽한 하루! +${C.PERFECT_BONUS} XP</b></div>`);
-      announce(res.unlocked);
-      if (res.levelUp) setTimeout(() => levelUpModal(res.levelUp, lvBefore), 350);
+      document.querySelector('form[data-form="plan"] input')?.focus();
       return;
+    case 'plan-del': {
+      const q = state.quests.find((x) => x.id === t.dataset.id);
+      if (!q) return;
+      if (state.log[q.date]?.done[q.id] != null) C.toggleQuest(state, q.id, q.date); // 완료했던 일이면 XP 도 되돌린다
+      state.quests = state.quests.filter((x) => x !== q);
+      save();
+      return render();
+    }
+    case 'wk-set': {
+      const w = wkSettings();
+      const k = t.dataset.key;
+      w[k] = k === 'level' ? Number(t.dataset.val) : t.dataset.val;
+      ui.wkSeed = 0;
+      save();
+      const y = window.scrollY;
+      render();
+      window.scrollTo(0, y);
+      return;
+    }
+    case 'wk-lib': {
+      if (t.dataset.key === 'part') ui.wkPart = t.dataset.val;
+      else ui.wkGoal = t.dataset.val;
+      const y = window.scrollY;
+      render();
+      window.scrollTo(0, y);
+      return;
+    }
+    case 'wk-reroll':
+      ui.wkSeed++;
+      return render();
+    case 'wk-add':
+    case 'wk-done': {
+      let q = workoutQuest();
+      if (!q) {
+        const w = wkSettings();
+        const r = routineFor(today);
+        q = C.makeQuest({
+          title: `오늘의 운동: ${r.title} (${r.minutes}분)`,
+          stat: ['flex', 'relax', 'posture'].includes(r.goal.id) ? 'dis' : 'str',
+          difficulty: w.level >= 3 ? 'hard' : 'normal',
+          repeat: 'once',
+          date: today,
+          createdDate: today,
+          kind: 'workout',
+        });
+        state.quests.push(q);
+        save();
+      }
+      if (a === 'wk-add') {
+        render();
+        toast(`<span class="t-icon">🏋️</span><div><small>오늘 퀘스트에 추가</small><b>${esc(q.title)}</b></div>`);
+        return;
+      }
+      return toggleAndShow(q.id, t);
     }
     case 'quick-add':
       ui.showQuickAdd = true;
@@ -748,12 +994,34 @@ document.addEventListener('click', (e) => {
         toast(`<span class="t-icon">🔒</span><div><small>아직 잠겨 있어요</small><b>Lv.${it.lv}에 「${esc(it.name)}」 해금</b></div>`);
         return;
       }
+      const lvBefore = C.levelInfo(state.xp).level;
       if (t.dataset.slot === 'gender') state.look = A.withGender(state.look, t.dataset.id);
       else state.look[t.dataset.slot] = t.dataset.id;
       const got = C.lookChanged(state, today, state.look, it.lv);
       save();
       announce(got);
+      checkLevelUp(lvBefore);
       beep('done');
+      const y = window.scrollY;
+      render();
+      window.scrollTo(0, y);
+      return;
+    }
+    case 'pick-chara': {
+      const c = A.CHARACTERS.find((x) => x.id === t.dataset.id);
+      if (!c) return;
+      const need = A.characterLevel(c);
+      if (need > C.levelInfo(state.xp).level) {
+        toast(`<span class="t-icon">🔒</span><div><small>아직 잠겨 있어요</small><b>Lv.${need}에 「${esc(c.name)}」 해금</b></div>`);
+        return;
+      }
+      const lvBefore = C.levelInfo(state.xp).level;
+      state.look = A.characterLook(c);
+      announce(C.lookChanged(state, today, state.look, need));
+      checkLevelUp(lvBefore);
+      save();
+      beep('badge');
+      toast(`<span class="t-icon">✨</span><div><small>캐릭터 변경</small><b>${esc(c.role)} ${esc(c.name)}</b></div>`);
       const y = window.scrollY;
       render();
       window.scrollTo(0, y);
@@ -761,6 +1029,7 @@ document.addEventListener('click', (e) => {
     }
     case 'look-random': {
       const lv = C.levelInfo(state.xp).level;
+      const lvBefore = lv;
       for (const sl of A.SLOTS) {
         if (sl.id === 'gender') continue; // 성별은 그대로
         const pool = A.ITEMS[sl.id].filter((it) => it.lv <= lv);
@@ -768,6 +1037,7 @@ document.addEventListener('click', (e) => {
       }
       const topLv = Math.max(...A.SLOTS.map((sl) => A.itemOf(sl.id, state.look[sl.id]).lv));
       announce(C.lookChanged(state, today, state.look, topLv));
+      checkLevelUp(lvBefore);
       save();
       beep('badge');
       return render();
@@ -810,10 +1080,10 @@ document.addEventListener('click', (e) => {
       return;
     }
     case 'new-season':
-      if (!confirm('오늘부터 새 66일 시즌을 시작할까요?\n레벨·능력치·업적·퀘스트는 그대로예요.')) return;
+      if (!confirm('오늘부터 새 60일 시즌을 시작할까요?\n레벨·능력치·업적·퀘스트는 그대로예요.')) return;
       C.newSeason(state, today);
       announce(C.checkAchievements(state, today, {}));
-      state.messages.unshift({ id: C.newId(), type: 'good', text: `시즌 ${state.profile.season} 시작! 다시 66일 동안 달려 봅시다.` });
+      state.messages.unshift({ id: C.newId(), type: 'good', text: `시즌 ${state.profile.season} 시작! 다시 60일 동안 달려 봅시다.` });
       save();
       location.hash = '#/today';
       return render();
@@ -834,6 +1104,12 @@ document.addEventListener('change', (e) => {
     state.profile.mode = t.value;
     save();
     toast(`<span class="t-icon">${t.value === 'hard' ? '💀' : '🙂'}</span><div><b>${t.value === 'hard' ? '하드' : '일반'} 모드로 바꿨어요</b></div>`);
+    return render();
+  }
+  if (t.dataset.action === 'wk-quiet') {
+    wkSettings().quiet = t.checked;
+    ui.wkSeed = 0;
+    save();
     return render();
   }
   if (t.dataset.action === 'toggle-sound') {
@@ -873,6 +1149,17 @@ document.addEventListener('submit', (e) => {
   const fd = new FormData(f);
   const title = String(fd.get('title') || '').trim();
   if (!title) return;
+  if (kind === 'plan') {
+    const lvBefore = C.levelInfo(state.xp).level;
+    const res = C.addPlan(state, today, f.dataset.date, { title, stat: fd.get('stat'), difficulty: fd.get('difficulty') });
+    if (!res) return;
+    save();
+    render();
+    document.querySelector(`form[data-form="plan"][data-date="${f.dataset.date}"] input`)?.focus();
+    announce(res.unlocked);
+    checkLevelUp(lvBefore);
+    return;
+  }
   if (kind === 'quick-add') {
     state.quests.push(C.makeQuest({ title, stat: fd.get('stat'), difficulty: fd.get('difficulty'), repeat: 'once', date: today, createdDate: today }));
     ui.showQuickAdd = false;
@@ -922,8 +1209,14 @@ window.addEventListener('hashchange', () => {
 });
 
 // ---------- 시작 ----------
-runEvaluation();
-render();
+{
+  const lvBefore = state ? C.levelInfo(state.xp).level : 0;
+  const saved = state && JSON.parse(localStorage.getItem(KEY) || 'null');
+  const lvSaved = saved ? C.levelInfo(saved.xp).level : lvBefore; // 업적 보상(처음 한 번)으로 오른 레벨까지
+  runEvaluation();
+  render();
+  if (state) checkLevelUp(Math.min(lvBefore, lvSaved));
+}
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   // 새 버전이 배포되면: 새 서비스 워커가 자리를 잡는 순간 한 번 새로고침해서 바로 새 화면을 보여 준다
   const hadController = !!navigator.serviceWorker.controller;
