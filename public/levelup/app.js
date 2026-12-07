@@ -701,12 +701,30 @@ function render() {
     ['status', '🧍', '상태창'],
     ['records', '📊', '기록'],
   ];
+  // 같은 화면을 다시 그릴 때 가로로 넘기는 목록(탭·캐릭터 고르기)의 위치를 그대로 둔다
+  const keepX = lastRoute === r ? [...$app.querySelectorAll(H_SCROLL)].map((e) => e.scrollLeft) : [];
+  lastRoute = r;
   $app.innerHTML = `
   <header class="topbar"><div><div class="tb-small">DAY ${day} / ${C.PLAN_DAYS}${state.profile.mode === 'hard' ? ' · 💀 HARD' : ''}</div><h1>${titles[r]}</h1></div>
     <a class="icon-btn" href="#/settings" aria-label="설정">⚙️</a></header>
   <main class="page">${page}</main>
   <nav class="bottom-nav">${nav.map(([id, ic, l]) => `<a href="#/${id}" class="${r === id || (r === 'quests' && id === 'plan') ? 'on' : ''}"><span>${ic}</span>${l}</a>`).join('')}</nav>`;
+  $app.querySelectorAll(H_SCROLL).forEach((e, i) => {
+    if (keepX[i] !== undefined) e.scrollLeft = keepX[i];
+    keepInView(e);
+  });
   drawCharacters();
+}
+const H_SCROLL = '.tabs-scroll, .chara-pick';
+let lastRoute = null;
+/** 고른 탭이 가로 목록 밖에 있으면 보이는 곳까지만 살짝 민다(화면 세로 위치는 그대로) */
+function keepInView(list) {
+  const on = list.querySelector('.on');
+  if (!on) return;
+  const l = on.offsetLeft - list.offsetLeft;
+  const pad = 12;
+  if (l < list.scrollLeft) list.scrollLeft = Math.max(0, l - pad);
+  else if (l + on.offsetWidth > list.scrollLeft + list.clientWidth) list.scrollLeft = l + on.offsetWidth - list.clientWidth + pad;
 }
 
 /** 화면의 캐릭터 그림 채우기 + 돌려 보는 캐릭터 붙이기 */
@@ -978,9 +996,13 @@ document.addEventListener('click', (e) => {
     case 'ach-cat':
       ui.achCat = t.dataset.id;
       return render();
-    case 'closet-slot':
+    case 'closet-slot': {
       ui.closetSlot = t.dataset.id;
-      return render();
+      const y = window.scrollY;
+      render();
+      window.scrollTo(0, y);
+      return;
+    }
     case 'wear': {
       const lv = C.levelInfo(state.xp).level;
       const it = A.itemOf(t.dataset.slot, t.dataset.id);
