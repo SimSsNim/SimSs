@@ -153,8 +153,10 @@ function fan(g, matAt, { n, from, to, jag = 0, ...rest }) {
  * 머리 위를 덮는 머리카락 껍질 하나(이음매 없이).
  * top: 옆(귀 쪽)까지 덮는 각, back: 뒤통수까지 덮는 각, front: 이마까지 덮는 각(앞머리 끝선)
  */
-function hairCap(g, mat, top, back = top, r = 0.53, front = Math.min(top, 82)) {
-  const maxT = Math.max(top, back, front) * D2R;
+// 방위각(0 정면 ~ 180 뒤)별 머리카락이 내려오는 최소 극각(도). piecewise 는 내림차순이라 -az 로 쓴다
+const HAIRLINE = [[-30, 0], [-48, 86], [-66, 100], [-84, 98], [-100, 102], [-122, 124], [-150, 142], [-180, 146]];
+function hairCap(g, mat, top, back = top, r = 0.53, front = Math.min(top, 82), natural = top >= 60) {
+  const maxT = Math.max(top, back, front, natural ? 146 : 0) * D2R;
   const geo = new THREE.SphereGeometry(r, 56, 30, 0, Math.PI * 2, 0, maxT);
   const pos = geo.attributes.position;
   const sm = (e0, e1, x) => {
@@ -167,7 +169,10 @@ function hairCap(g, mat, top, back = top, r = 0.53, front = Math.min(top, 82)) {
     const z = pos.getZ(i);
     const theta = Math.acos(Math.max(-1, Math.min(1, y / r)));
     const az = Math.abs(Math.atan2(x, z)) / D2R; // 0 = 정면, 180 = 뒤
-    const allowed = (az < 100 ? front + (top - front) * sm(40, 100, az) : top + (back - top) * sm(100, 170, az)) * D2R;
+    let deg = az < 100 ? front + (top - front) * sm(40, 100, az) : top + (back - top) * sm(100, 170, az);
+    // 사람 머리선: 관자놀이·구레나룻은 귀 높이까지, 귀 뒤와 뒤통수는 목덜미까지 덮는다(옆·뒤가 맨살로 비지 않게)
+    if (natural) deg = Math.max(deg, piecewise(HAIRLINE, -az));
+    const allowed = deg * D2R;
     if (theta > allowed) {
       const k = Math.sin(allowed) / Math.max(1e-6, Math.sin(theta));
       pos.setXYZ(i, x * k, r * Math.cos(allowed), z * k);
@@ -373,7 +378,7 @@ const FACE_H = 512;
 const CX = FACE_W / 4; // 정면(+z)이 그림 가로 1/4 지점
 const PX = FACE_W / (2 * Math.PI * HEAD_R); // 1 유닛 = 몇 px(적도 기준)
 const EYE_Y = FACE_H / 2 + 0.1 * PX;
-const EYE_DX = 0.19 * PX;
+const EYE_DX = 0.17 * PX;
 
 function irisColor(L) {
   const hc = itemOf('hairColor', L.hairColor).color;
@@ -406,8 +411,8 @@ function starPath(g, x, y, r, inner = 0.45, pts = 5) {
 
 /** 만화풍 큰 눈 하나(참고 그림: 흰자 + 큰 호박색 눈동자 + 굵은 윗눈꺼풀과 바깥쪽 뾰족한 속눈썹). side: -1 왼쪽, 1 오른쪽 */
 function drawEye(g, x, y, side, style, iris, female) {
-  const w = 0.205 * PX;
-  const h = 0.245 * PX;
+  const w = 0.185 * PX;
+  const h = 0.145 * PX;
   const ink = '#14100f';
   g.lineCap = 'round';
   g.lineJoin = 'round';
@@ -420,99 +425,101 @@ function drawEye(g, x, y, side, style, iris, female) {
     g.stroke();
     return;
   }
-  // 흰자(위는 평평, 아래는 둥글게)
-  g.fillStyle = '#ffffff';
-  g.beginPath();
-  g.moveTo(x - w * 0.56, y - h * 0.22);
-  g.quadraticCurveTo(x, y - h * 0.5, x + w * 0.56, y - h * 0.26);
-  g.bezierCurveTo(x + w * 0.62, y + h * 0.28, x + w * 0.3, y + h * 0.5, x, y + h * 0.5);
-  g.bezierCurveTo(x - w * 0.3, y + h * 0.5, x - w * 0.62, y + h * 0.28, x - w * 0.56, y - h * 0.22);
+  // 아몬드형 눈: 안쪽 눈머리는 낮고, 바깥 눈꼬리는 살짝 올라간다
+  const inX = x - side * w * 0.6;
+  const inY = y + h * 0.12;
+  const outX = x + side * w * 0.64;
+  const outY = y - h * 0.08;
+  const almond = () => {
+    g.beginPath();
+    g.moveTo(inX, inY);
+    g.bezierCurveTo(x - side * w * 0.42, y - h * 0.5, x + side * w * 0.3, y - h * 0.62, outX, outY);
+    g.bezierCurveTo(x + side * w * 0.42, y + h * 0.42, x - side * w * 0.3, y + h * 0.5, inX, inY);
+    g.closePath();
+  };
+  g.fillStyle = '#fbf7f0';
+  almond();
   g.fill();
-  // 눈동자: 위는 진하고 아래로 밝아지는 호박색 + 진한 테두리
-  const ix = x - side * w * 0.04;
-  const iy = y + h * 0.03;
-  const rx = w * 0.4;
-  const ry = h * 0.44;
-  const gr = g.createLinearGradient(0, iy - ry, 0, iy + ry);
-  gr.addColorStop(0, shade(iris, -0.7));
-  gr.addColorStop(0.45, shade(iris, -0.25));
-  gr.addColorStop(0.8, iris);
-  gr.addColorStop(1, shade(iris, 0.35));
+  // 눈동자: 눈 모양 안쪽만 보이게 잘라서 그린다(위가 눈꺼풀에 살짝 가려진다)
+  const ix = x - side * w * 0.02;
+  const iy = y + h * 0.02;
+  const rx = w * 0.34;
+  const ry = h * 0.56;
+  g.save();
+  almond();
+  g.clip();
   if (style === 'heart') {
     g.fillStyle = '#f06595';
-    heartPath(g, ix, iy, w * 0.45);
+    heartPath(g, ix, iy, w * 0.38);
     g.fill();
   } else {
+    const gr = g.createLinearGradient(0, iy - ry, 0, iy + ry);
+    gr.addColorStop(0, shade(iris, -0.55));
+    gr.addColorStop(0.5, iris);
+    gr.addColorStop(1, shade(iris, 0.4));
     g.fillStyle = gr;
     ellipsePath(g, ix, iy, rx, ry);
     g.fill();
-    g.strokeStyle = shade(iris, -0.75);
-    g.lineWidth = 4;
+    g.strokeStyle = shade(iris, -0.7);
+    g.lineWidth = 3;
     ellipsePath(g, ix, iy, rx, ry);
     g.stroke();
     if (style === 'star') {
       g.fillStyle = '#ffd43b';
-      starPath(g, ix, iy + 4, w * 0.26);
+      starPath(g, ix, iy + 2, w * 0.22);
       g.fill();
     } else {
-      g.fillStyle = shade(iris, -0.82); // 동공
-      ellipsePath(g, ix, iy + h * 0.02, rx * 0.42, ry * 0.46);
+      g.fillStyle = shade(iris, -0.85); // 동공
+      ellipsePath(g, ix, iy, rx * 0.36, ry * 0.36);
       g.fill();
     }
+    // 위 눈꺼풀 그림자(눈동자 위쪽이 어둡게)
+    g.fillStyle = 'rgba(40,20,20,0.28)';
+    g.fillRect(x - w, y - h, w * 2, h * 0.62);
   }
-  // 반짝이: 큰 것 하나(빛 쪽) + 작은 것 하나
+  // 반짝이: 작고 또렷하게
   g.fillStyle = '#ffffff';
-  ellipsePath(g, ix - rx * 0.32, iy - ry * 0.36, rx * 0.34, ry * 0.3);
-  g.fill();
-  ellipsePath(g, ix + rx * 0.4, iy + ry * 0.4, rx * 0.13, ry * 0.11);
+  ellipsePath(g, ix - side * rx * 0.3, iy - ry * 0.28, rx * 0.2, ry * 0.15);
   g.fill();
   if (style === 'sparkle') {
-    starPath(g, ix + rx * 0.3, iy - ry * 0.05, w * 0.15, 0.3, 4);
-    g.fill();
-    g.fillStyle = '#ffc9de';
-    starPath(g, ix - rx * 0.2, iy + ry * 0.45, w * 0.09, 0.3, 4);
+    starPath(g, ix + rx * 0.3, iy + ry * 0.1, w * 0.14, 0.3, 4);
     g.fill();
   }
+  g.restore();
   if (style === 'sleepy') {
     g.fillStyle = g.__skin;
-    g.fillRect(x - w * 0.72, y - h * 0.8, w * 1.44, h * 0.78);
+    g.fillRect(x - w * 0.75, y - h * 0.9, w * 1.5, h * 0.92);
     g.strokeStyle = ink;
-    g.lineWidth = 7;
+    g.lineWidth = 6;
     g.beginPath();
-    g.moveTo(x - w * 0.6, y - h * 0.02);
-    g.quadraticCurveTo(x, y + h * 0.06, x + w * 0.6, y - h * 0.04);
+    g.moveTo(inX, inY);
+    g.quadraticCurveTo(x, y + h * 0.12, outX, outY + h * 0.06);
     g.stroke();
     return;
   }
-  // 굵은 윗눈꺼풀(안쪽은 가늘고 바깥으로 갈수록 두껍게)
+  // 윗눈꺼풀: 굵은 선, 바깥 눈꼬리에서 살짝 길게 빠진다
   g.fillStyle = ink;
-  const inner = x - side * w * 0.6;
-  const outer = x + side * w * 0.66;
   g.beginPath();
-  g.moveTo(inner, y - h * 0.16);
-  g.quadraticCurveTo(x - side * w * 0.1, y - h * 0.66, outer, y - h * 0.36);
-  g.lineTo(outer + side * w * 0.04, y - h * 0.18);
-  g.quadraticCurveTo(x, y - h * 0.48, inner, y - h * 0.1);
+  g.moveTo(inX, inY + 1);
+  g.bezierCurveTo(x - side * w * 0.42, y - h * 0.5, x + side * w * 0.3, y - h * 0.62, outX, outY);
+  g.lineTo(outX + side * w * (female ? 0.16 : 0.1), outY - h * (female ? 0.12 : 0.04));
+  g.lineTo(outX - side * w * 0.04, outY - h * 0.22);
+  g.bezierCurveTo(x + side * w * 0.3, y - h * 0.82, x - side * w * 0.42, y - h * 0.7, inX, inY - 2);
   g.closePath();
   g.fill();
-  // 바깥쪽 눈꼬리 속눈썹: 윗눈꺼풀 끝에서 이어져 뻗는 뾰족한 두 가닥
-  const flicks = female
-    ? [[-0.34, 0.26, -0.56, -0.18], [-0.22, 0.24, -0.14, -0.1]]
-    : [[-0.32, 0.14, -0.4, -0.2]];
-  for (const [y0, len, yTip, y1] of flicks) {
-    g.beginPath();
-    g.moveTo(outer - side * w * 0.06, y + h * y0);
-    g.lineTo(outer + side * w * len, y + h * yTip);
-    g.lineTo(outer + side * w * 0.02, y + h * y1);
-    g.closePath();
-    g.fill();
-  }
-  // 아래 눈꼬리(짧고 가는 선)
-  g.strokeStyle = ink;
-  g.lineWidth = 3;
+  // 쌍꺼풀 선(가늘게)
+  g.strokeStyle = shade(g.__skin, -0.4);
+  g.lineWidth = 2.5;
   g.beginPath();
-  g.moveTo(x + side * w * 0.18, y + h * 0.5);
-  g.quadraticCurveTo(x + side * w * 0.48, y + h * 0.42, x + side * w * 0.6, y + h * 0.2);
+  g.moveTo(x - side * w * 0.3, y - h * 0.78);
+  g.quadraticCurveTo(x + side * w * 0.2, y - h * 1.02, x + side * w * 0.62, y - h * 0.42);
+  g.stroke();
+  // 아래 눈꺼풀(바깥 절반만 가늘게)
+  g.strokeStyle = shade(g.__skin, -0.5);
+  g.lineWidth = 2.5;
+  g.beginPath();
+  g.moveTo(x - side * w * 0.05, y + h * 0.48);
+  g.quadraticCurveTo(x + side * w * 0.42, y + h * 0.38, outX, outY + h * 0.04);
   g.stroke();
 }
 
@@ -540,37 +547,49 @@ function faceTexture(L, P) {
     const bx = CX + s * 0.27 * PX;
     const by = EYE_Y + 0.15 * PX;
     const bg = g.createRadialGradient(bx, by, 2, bx, by, 0.08 * PX);
-    bg.addColorStop(0, 'rgba(255,130,140,0.32)');
+    bg.addColorStop(0, 'rgba(255,130,140,0.18)');
     bg.addColorStop(1, 'rgba(255,130,140,0)');
     g.fillStyle = bg;
     ellipsePath(g, bx, by, 0.09 * PX, 0.05 * PX);
     g.fill();
   }
-  // 눈썹: 가늘고 높게 둥근 아치
+  // 눈썹: 곧고 또렷하게, 안쪽이 굵고 바깥으로 가늘어진다(살짝 올라간 각)
   const hc = P.hairBase;
-  g.strokeStyle = shade(hc === 'rainbow' ? '#7048e8' : hc, -0.3);
-  g.lineWidth = female ? 3.5 : 6;
-  g.lineCap = 'round';
+  g.fillStyle = shade(hc === 'rainbow' ? '#7048e8' : hc, -0.35);
   for (const s of [-1, 1]) {
-    const bx = CX + s * (EYE_DX + 0.01 * PX);
-    const by = EYE_Y - 0.22 * PX;
+    const x0 = CX + s * 0.05 * PX;
+    const x1 = CX + s * 0.28 * PX;
+    const by = EYE_Y - 0.15 * PX;
+    const t = female ? 5 : 7;
     g.beginPath();
-    g.moveTo(bx - s * 0.08 * PX, by + 6);
-    g.quadraticCurveTo(bx, by - 7, bx + s * 0.09 * PX, by + 4);
-    g.stroke();
+    g.moveTo(x0, by + t);
+    g.quadraticCurveTo(CX + s * 0.17 * PX, by - t * 1.4, x1, by - t * 0.2 + 4);
+    g.quadraticCurveTo(CX + s * 0.17 * PX, by - t * 2.3, x0, by - t * 0.8);
+    g.closePath();
+    g.fill();
   }
   // 눈
   drawEye(g, CX - EYE_DX, EYE_Y, -1, L.eyes, iris, female);
   drawEye(g, CX + EYE_DX, EYE_Y, 1, L.eyes, iris, female);
-  // 코(작은 그림자 하나)
-  g.strokeStyle = shade(P.skin, -0.28);
-  g.lineWidth = 3;
+  // 코: 콧대 옆 셀 그림자 + 코끝 아래 짧은 선
+  const nose = shade(P.skin, -0.22);
+  g.fillStyle = nose;
   g.beginPath();
-  g.moveTo(CX + 2, EYE_Y + 0.11 * PX);
-  g.lineTo(CX - 2, EYE_Y + 0.135 * PX);
+  g.moveTo(CX + 0.035 * PX, EYE_Y + 0.02 * PX);
+  g.quadraticCurveTo(CX + 0.05 * PX, EYE_Y + 0.12 * PX, CX + 0.035 * PX, EYE_Y + 0.185 * PX);
+  g.lineTo(CX + 0.005 * PX, EYE_Y + 0.17 * PX);
+  g.quadraticCurveTo(CX + 0.03 * PX, EYE_Y + 0.11 * PX, CX + 0.02 * PX, EYE_Y + 0.03 * PX);
+  g.closePath();
+  g.fill();
+  g.strokeStyle = shade(P.skin, -0.38);
+  g.lineWidth = 3;
+  g.lineCap = 'round';
+  g.beginPath();
+  g.moveTo(CX - 0.025 * PX, EYE_Y + 0.195 * PX);
+  g.quadraticCurveTo(CX, EYE_Y + 0.21 * PX, CX + 0.03 * PX, EYE_Y + 0.19 * PX);
   g.stroke();
-  // 입: 작은 미소 선
-  const my = EYE_Y + 0.235 * PX;
+  // 입: 짧은 입선 + 아랫입술 그림자
+  const my = EYE_Y + 0.28 * PX;
   if (L.face === 'mustache') {
     g.fillStyle = '#4a3226';
     for (const s of [-1, 1]) {
@@ -579,11 +598,17 @@ function faceTexture(L, P) {
       g.fill();
     }
   }
-  g.strokeStyle = '#6b3426';
-  g.lineWidth = female ? 3.5 : 4;
+  g.strokeStyle = '#7a3e30';
+  g.lineWidth = 3.5;
   g.beginPath();
-  g.moveTo(CX - 13, my - 2);
-  g.quadraticCurveTo(CX - 1, my + 7, CX + 12, my - 4);
+  g.moveTo(CX - 0.055 * PX, my);
+  g.quadraticCurveTo(CX, my + 3, CX + 0.055 * PX, my - 1);
+  g.stroke();
+  g.strokeStyle = shade(P.skin, -0.18);
+  g.lineWidth = 3;
+  g.beginPath();
+  g.moveTo(CX - 0.025 * PX, my + 0.035 * PX);
+  g.lineTo(CX + 0.025 * PX, my + 0.035 * PX);
   g.stroke();
   // 얼굴 스티커
   const cheekY = EYE_Y + 0.12 * PX;
@@ -848,27 +873,55 @@ function dotsTexture(base, dot) {
   return t;
 }
 
+/** 부드러운 곡선 보간(Catmull-Rom): pts = [[y, v], ...] (y 내림차순). 꺾인 각이 생기지 않는다 */
+function piecewise(pts, y) {
+  if (y >= pts[0][0]) return pts[0][1];
+  for (let k = 1; k < pts.length; k++) {
+    const [y1, v1] = pts[k];
+    const [y0, v0] = pts[k - 1];
+    if (y >= y1) {
+      const t = (y0 - y) / (y0 - y1);
+      const vm = k >= 2 ? pts[k - 2][1] : v0;
+      const vp = k + 1 < pts.length ? pts[k + 1][1] : v1;
+      const t2 = t * t;
+      const t3 = t2 * t;
+      return 0.5 * (2 * v0 + (-vm + v1) * t + (2 * vm - 5 * v0 + 4 * v1 - vp) * t2 + (-vm + 3 * v0 - 3 * v1 + vp) * t3);
+    }
+  }
+  return pts[pts.length - 1][1];
+}
+
 /**
- * 만화풍 얼굴형: 위는 둥근 머리, 아래는 볼에서 갸름하게 좁아져 작고 뾰족한 턱.
- * 얼굴 그림(uv)은 그대로라서 눈·입 자리는 따라 움직인다.
+ * 사람 얼굴형: 위는 둥근 머리, 아래는 광대 → 턱선(각) → 갸름한 턱 끝.
+ * 꺾은선으로 폭·깊이를 정해서 앞·옆에서 볼 때 턱의 각이 보이게 한다.
+ * 얼굴 그림(uv)은 그대로라 눈·입이 따라 움직인다.
  */
-function animeHead() {
-  const geo = new THREE.SphereGeometry(HEAD_R, 64, 44);
+function animeHead(female) {
+  const geo = new THREE.SphereGeometry(HEAD_R, 72, 56);
   const pos = geo.attributes.position;
+  // 아래 얼굴의 폭(옆 실루엣): 0 = 눈높이, -1 = 턱 끝
+  const W = female
+    ? [[0, 1], [-0.3, 0.97], [-0.55, 0.85], [-0.75, 0.64], [-0.9, 0.42], [-0.97, 0.26], [-1, 0]]
+    : [[0, 1], [-0.3, 0.98], [-0.55, 0.88], [-0.75, 0.7], [-0.9, 0.48], [-0.97, 0.3], [-1, 0]];
+  // 앞으로 나온 정도(얼굴 앞면): 턱 끝이 살짝 앞으로
+  const D = [[0, 0.9], [-0.3, 0.88], [-0.6, 0.78], [-0.85, 0.6], [-0.95, 0.4], [-1, 0]];
   for (let i = 0; i < pos.count; i++) {
     let x = pos.getX(i);
     let y = pos.getY(i);
     let z = pos.getZ(i);
-    const front = Math.max(0, z / HEAD_R); // 0 = 옆·뒤, 1 = 얼굴 정면
-    if (z > 0) z *= 0.92; // 얼굴은 살짝 납작하게
-    if (y < 0) {
-      const t = Math.min(1, -y / HEAD_R); // 0 = 눈높이, 1 = 턱 끝
-      // 볼은 통통하게 두고 아래에서만 좁아져 작고 둥근 턱(주먹밥형)
-      const jaw = Math.pow(t, 2.1);
-      x *= 1 - 0.5 * jaw * (0.35 + 0.65 * front);
-      z *= 1 - 0.2 * jaw * (1 - front * 0.5);
-      y *= 0.95 + 0.12 * t * front * front; // 아래 얼굴은 짧게, 턱 끝만 살짝
-    }
+    const yn = y / HEAD_R;
+    const ring = Math.hypot(x, z) / HEAD_R; // 이 높이의 원 반지름(0~1)
+    const a = Math.atan2(x, z); // 0 = 정면
+    const back = Math.abs(a) / Math.PI; // 0 정면 ~ 1 뒤
+    if (yn < 0 && ring > 1e-6) {
+      // 앞~옆은 얼굴형, 뒤통수 쪽은 둥글게(목으로 이어짐)
+      const f = 1 - Math.min(1, Math.max(0, (back - 0.55) / 0.35));
+      const w = ring * (1 - f) + piecewise(W, yn) * f;
+      const d = ring * (1 - f) + piecewise(D, yn) * f;
+      x = Math.sin(a) * w * HEAD_R;
+      z = Math.cos(a) * (Math.cos(a) > 0 ? d : w) * HEAD_R;
+      y *= 1 + 0.07 * f; // 아래 얼굴을 살짝 길게
+    } else if (z > 0) z *= 0.9; // 이마·얼굴 위쪽은 살짝 납작하게
     pos.setXYZ(i, x * HS.x, y * HS.y, z * HS.z);
   }
   geo.computeVertexNormals();
@@ -890,7 +943,7 @@ function buildBody(root, L, P, anim) {
   const skirtColor = female && outfit.skirt;
 
   // 머리
-  const headGeo = animeHead();
+  const headGeo = animeHead(female);
   const face = faceTexture(L, P);
   const headMat = face ? new THREE.MeshToonMaterial({ map: face, gradientMap: toonGradient() }) : skin;
   const head = M(headGeo, headMat, 0, HEAD_Y, 0);
@@ -907,6 +960,8 @@ function buildBody(root, L, P, anim) {
   root.add(M(cyl(0.07, 0.08, 0.2), skin, 0, 1.42, 0));
   const sw = female ? 1.06 : 1.2;
   root.add(M(capsule(0.2, 0.3, sw, 0.8), topMat, 0, 1.08, 0));
+  // 골반(엉덩이): 몸통과 다리를 이어 준다
+  if (!outfit.robe) root.add(M(ell(0.225 * (sw / 1.2) + 0.01, 0.15, 0.165), outfit.knickers ? toon(outfit.knickers) : skirtColor ? toon(skirtColor) : pantsMat, 0, 0.74, 0));
   // 팔: 어깨 → 위팔 → 팔꿈치 → 아래팔·손. 손에 드는 아이템은 anchor(예전 곧은 팔 좌표: 손 = y −0.47)에 붙는다
   const arms = {};
   const joints = {};
@@ -939,7 +994,7 @@ function buildBody(root, L, P, anim) {
   // 다리·신발
   const legMat = outfit.legs ? toon(outfit.legs) : skirtColor ? skin : pantsMat;
   for (const s of [-1, 1]) {
-    root.add(M(capsule(0.095, 0.44), legMat, s * 0.115, 0.42, 0));
+    root.add(M(capsule(0.095, 0.48), legMat, s * 0.115, 0.44, 0));
     if (skirtColor && !outfit.legs) root.add(M(capsule(0.1, 0.12), toon('#ffffff'), s * 0.115, 0.24, 0)); // 양말
     if (outfit.shorts) root.add(M(cyl(0.118, 0.13, 0.2, 18), toon(outfit.shorts), s * 0.118, 0.64, 0)); // 반바지 통
     if (outfit.knickers) {

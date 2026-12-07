@@ -4,7 +4,7 @@ import * as V from './chara3d.js';
 import * as W from './workout.js';
 
 const KEY = 'levelup-days-state-v1';
-const APP_VERSION = '2026.12.07-11'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
+const APP_VERSION = '2026.12.07-12'; // 배포할 때 sw.js 의 CACHE 와 같이 올린다
 const $app = document.getElementById('app');
 const $fx = document.getElementById('fx');
 const $modal = document.getElementById('modal-root');
@@ -542,9 +542,10 @@ function renderCloset() {
         ${preview}<span class="ci-name">${esc(it.name)}</span>${locked ? `<span class="ci-lock">🔒 Lv.${it.lv}</span>` : on ? '<span class="ci-on">착용 중</span>' : ''}</button>`;
     })
     .join('');
+  // 캐릭터는 화면 위에 붙어 있어서, 아래로 내려 아이템을 고를 때도 바로 보인다
   return `
+  ${stage('closet sticky')}
   <section class="sys-window closet-hero">
-    ${stage('closet')}
     <div class="closet-info"><div class="pname">${esc(state.profile.name)} ${rankBadge(li.level)}</div>
       <div class="muted small">Lv.${li.level} · 해금 ${open}/${total}</div>
       ${next ? `<div class="next-unlock">다음 해금: <b>Lv.${next.item.lv}</b> ${next.slot.icon} ${esc(next.item.name)}</div>` : '<div class="next-unlock">모든 아이템을 해금했어요! 👑</div>'}
