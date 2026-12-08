@@ -1,0 +1,1870 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part7",
+  "id": "2026-12-09-L3-part7",
+  "date": "2026-12-09",
+  "level": 3,
+  "title": "Office Chair Delivery Delay E-mail",
+  "titleKo": "사무용 의자 배송 지연 안내 이메일",
+  "genre": "email",
+  "tags": [
+    "TOEIC Part 7",
+    "이메일",
+    "주문·배송"
+  ],
+  "source": {
+    "work": "TOEIC-style practice passage",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 215,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "오르테가 씨께,"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "코벨 퍼니싱스에서 할든 사무용 의자 12개를 최근 주문해 주셔서 감사합니다. 원래 10월 14일에 도착할 예정이었던 배송이 약 일주일 늦어진다는 점을 알려 드리고자 연락드립니다. 공급업체로부터 특정 원단 하나가 부족해서 고객님이 선택하신 회색 모델의 생산이 늦어졌다는 연락을 받았습니다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "고객님께서 새 지사 개설을 준비하고 계시며 이번 지연으로 어려움을 겪으실 수 있다는 점을 잘 알고 있습니다. 그래서 두 가지 선택지를 드리고자 합니다. 첫째, 원래 주문을 유지하시고 10월 21일까지 의자 12개를 모두 받으실 수 있습니다. 둘째, 디자인이 똑같고 현재 리버사이드 창고에 재고가 있는 차콜 모델로 바꾸실 수 있습니다. 이 방법을 선택하시면 영업일 기준 2일 안에 의자를 배송해 드릴 수 있습니다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "ko": "어느 쪽을 택하시든 사과의 뜻으로 85달러의 배송비를 면제해 드리겠습니다. 요청을 처리할 수 있도록 금요일까지 이 이메일에 답장하시거나 고객 지원 전화 555-0148로 연락해 주십시오. 그때까지 연락이 없으시면 원래 주문대로 진행하겠습니다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s13"
+      ],
+      "ko": "불편을 드려 죄송하며 기다려 주셔서 감사합니다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s14"
+      ],
+      "ko": "감사합니다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s15"
+      ],
+      "ko": "레나 휫필드, 고객 지원 매니저"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Dear Mr. Ortega,",
+      "ko": "오르테가 씨께,",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "Thank you for your recent order of twelve Halden office chairs from Corvell Furnishings.",
+      "ko": "코벨 퍼니싱스에서 할든 사무용 의자 12개를 최근 주문해 주셔서 감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "We are writing to let you know that your shipment, which was originally scheduled to arrive on October 14, will be delayed by approximately one week.",
+      "ko": "원래 10월 14일에 도착할 예정이었던 배송이 약 일주일 늦어진다는 점을 알려 드리고자 연락드립니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Our supplier has informed us that a shortage of one particular fabric has slowed production of the gray model you selected.",
+      "ko": "공급업체로부터 특정 원단 하나가 부족해서 고객님이 선택하신 회색 모델의 생산이 늦어졌다는 연락을 받았습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "We understand that you are preparing to open a new branch office and that this delay may cause difficulties.",
+      "ko": "고객님께서 새 지사 개설을 준비하고 계시며 이번 지연으로 어려움을 겪으실 수 있다는 점을 잘 알고 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "For this reason, we would like to offer you two options.",
+      "ko": "그래서 두 가지 선택지를 드리고자 합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "First, you may keep your original order and receive all twelve chairs by October 21.",
+      "ko": "첫째, 원래 주문을 유지하시고 10월 21일까지 의자 12개를 모두 받으실 수 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "Second, you may switch to the charcoal model, which is identical in design and is currently in stock at our Riverside warehouse.",
+      "ko": "둘째, 디자인이 똑같고 현재 리버사이드 창고에 재고가 있는 차콜 모델로 바꾸실 수 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "If you choose this option, the chairs can be delivered within two business days.",
+      "ko": "이 방법을 선택하시면 영업일 기준 2일 안에 의자를 배송해 드릴 수 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "Whichever option you prefer, we will waive the delivery fee of $85 as a gesture of goodwill.",
+      "ko": "어느 쪽을 택하시든 사과의 뜻으로 85달러의 배송비를 면제해 드리겠습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p4",
+      "en": "Please reply to this e-mail or call our customer care line at 555-0148 by Friday so that we can process your request.",
+      "ko": "요청을 처리할 수 있도록 금요일까지 이 이메일에 답장하시거나 고객 지원 전화 555-0148로 연락해 주십시오.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p4",
+      "en": "If we do not hear from you by then, we will proceed with your original order.",
+      "ko": "그때까지 연락이 없으시면 원래 주문대로 진행하겠습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p5",
+      "en": "We apologize for the inconvenience and appreciate your patience.",
+      "ko": "불편을 드려 죄송하며 기다려 주셔서 감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p6",
+      "en": "Sincerely,",
+      "ko": "감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p7",
+      "en": "Lena Whitfield, Customer Care Manager",
+      "ko": "레나 휫필드, 고객 지원 매니저",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "shortage",
+      "pos": "noun",
+      "meaningKo": "부족, 품귀",
+      "ipa": "/ˈʃɔrtɪdʒ/",
+      "synonyms": [
+        "lack",
+        "scarcity"
+      ],
+      "matchText": "shortage",
+      "sentenceId": "s4",
+      "example": {
+        "en": "A shortage of parts delayed the factory's output.",
+        "ko": "부품 부족으로 공장 생산이 늦어졌다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "identical",
+      "pos": "adjective",
+      "meaningKo": "똑같은, 동일한",
+      "ipa": "/aɪˈdɛntɪkəl/",
+      "synonyms": [
+        "the same",
+        "matching"
+      ],
+      "matchText": "identical",
+      "sentenceId": "s8",
+      "example": {
+        "en": "The two offices have identical layouts.",
+        "ko": "두 사무실은 배치가 똑같다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "in stock",
+      "pos": "phrase",
+      "meaningKo": "재고가 있는",
+      "ipa": "/ɪn stɑk/",
+      "synonyms": [
+        "available",
+        "on hand"
+      ],
+      "matchText": "in stock",
+      "sentenceId": "s8",
+      "example": {
+        "en": "The blue version is not in stock right now.",
+        "ko": "파란색 제품은 지금 재고가 없다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "waive",
+      "pos": "verb",
+      "meaningKo": "(요금·규칙을) 면제하다, 받지 않다",
+      "ipa": "/weɪv/",
+      "synonyms": [
+        "cancel",
+        "drop"
+      ],
+      "matchText": "waive",
+      "sentenceId": "s10",
+      "example": {
+        "en": "The bank agreed to waive the late fee.",
+        "ko": "은행은 연체료를 면제해 주기로 했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "gesture of goodwill",
+      "pos": "phrase",
+      "meaningKo": "호의(사과)의 표시",
+      "ipa": "/ˈdʒɛstʃər əv ˌɡʊdˈwɪl/",
+      "synonyms": [
+        "token of goodwill",
+        "goodwill gesture"
+      ],
+      "matchText": "gesture of goodwill",
+      "sentenceId": "s10",
+      "example": {
+        "en": "The hotel offered a free breakfast as a gesture of goodwill.",
+        "ko": "호텔은 호의의 표시로 무료 조식을 제공했다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "We",
+          "role": "S",
+          "ko": "우리는"
+        },
+        {
+          "text": "are writing",
+          "role": "V",
+          "ko": "글을 쓰고 있다"
+        },
+        {
+          "text": "to let you know",
+          "role": "M",
+          "ko": "당신에게 알리기 위해"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "ko": "~라는 것을",
+          "sub": true
+        },
+        {
+          "text": "your shipment,",
+          "role": "S",
+          "ko": "당신의 배송품이",
+          "sub": true
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "ko": "그것은",
+          "sub": true
+        },
+        {
+          "text": "was originally scheduled",
+          "role": "V",
+          "ko": "원래 예정되었다",
+          "sub": true
+        },
+        {
+          "text": "to arrive on October 14,",
+          "role": "M",
+          "ko": "10월 14일에 도착하기로",
+          "sub": true
+        },
+        {
+          "text": "will be delayed",
+          "role": "V",
+          "ko": "늦어질 것이다",
+          "sub": true
+        },
+        {
+          "text": "by approximately one week.",
+          "role": "M",
+          "ko": "약 일주일만큼",
+          "sub": true
+        }
+      ],
+      "skeleton": "S + V + to V + that + S'(, which ~,) + V'",
+      "explanation": "that절의 주어 your shipment 뒤에 쉼표로 묶인 which절이 끼어들어 설명을 더합니다. that절의 진짜 동사는 will be delayed입니다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "Whichever option",
+          "role": "O",
+          "ko": "어느 쪽 선택지를",
+          "sub": true
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "ko": "당신이",
+          "sub": true
+        },
+        {
+          "text": "prefer,",
+          "role": "V",
+          "ko": "선호하든",
+          "sub": true
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "ko": "우리는"
+        },
+        {
+          "text": "will waive",
+          "role": "V",
+          "ko": "면제할 것이다"
+        },
+        {
+          "text": "the delivery fee of $85",
+          "role": "O",
+          "ko": "85달러의 배송비를"
+        },
+        {
+          "text": "as a gesture of goodwill.",
+          "role": "M",
+          "ko": "호의의 표시로"
+        }
+      ],
+      "skeleton": "Whichever + 명사 + S' + V', S + V + O",
+      "explanation": "Whichever option you prefer는 '어느 쪽을 선호하든'이라는 양보의 부사절입니다. 이 절 안에서 Whichever option은 prefer의 목적어입니다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s11",
+      "chunks": [
+        {
+          "text": "Please",
+          "role": "M",
+          "ko": "부디"
+        },
+        {
+          "text": "reply",
+          "role": "V",
+          "ko": "답장하세요"
+        },
+        {
+          "text": "to this e-mail",
+          "role": "M",
+          "ko": "이 이메일에"
+        },
+        {
+          "text": "or",
+          "role": "CONJ",
+          "ko": "또는"
+        },
+        {
+          "text": "call",
+          "role": "V",
+          "ko": "전화하세요"
+        },
+        {
+          "text": "our customer care line at 555-0148",
+          "role": "O",
+          "ko": "555-0148번 고객 지원 전화로"
+        },
+        {
+          "text": "by Friday",
+          "role": "M",
+          "ko": "금요일까지"
+        },
+        {
+          "text": "so that",
+          "role": "CONJ",
+          "ko": "~하도록",
+          "sub": true
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "ko": "우리가",
+          "sub": true
+        },
+        {
+          "text": "can process",
+          "role": "V",
+          "ko": "처리할 수 있다",
+          "sub": true
+        },
+        {
+          "text": "your request.",
+          "role": "O",
+          "ko": "당신의 요청을",
+          "sub": true
+        }
+      ],
+      "skeleton": "Please + V ~ or V + O + by 기한 + so that + S' + can V'",
+      "explanation": "명령문 두 개가 or로 이어지고, so that절이 목적(~하도록)을 나타냅니다. by Friday의 by는 '~까지(기한)'입니다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "계속적 용법의 관계대명사 which",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        ", which is identical in design"
+      ],
+      "explanation": "쉼표 뒤의 which는 앞 명사(the charcoal model)에 대한 정보를 덧붙입니다. '차콜 모델로 바꿀 수 있는데, 그것은 디자인이 같고 재고가 있다'처럼 풀어 읽으면 됩니다.",
+      "example": {
+        "en": "We visited the new branch, which opened last month.",
+        "ko": "우리는 새 지점을 방문했는데, 그곳은 지난달에 문을 열었다."
+      },
+      "note": "쉼표 + which는 가능, 쉼표 + that은 불가."
+    },
+    {
+      "id": "g2",
+      "title": "목적의 so that + 조동사",
+      "tags": [
+        "접속사",
+        "부사절"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "so that we can process"
+      ],
+      "explanation": "so that 뒤에는 주어 + can/will/may + 동사원형이 와서 '~할 수 있도록'이라는 목적을 나타냅니다.",
+      "example": {
+        "en": "Please arrive early so that we can start on time.",
+        "ko": "제시간에 시작할 수 있도록 일찍 와 주세요."
+      },
+      "note": "so that + S + can V = in order that, 전치사구 in order to V와 구별."
+    }
+  ],
+  "glossary": {
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "~께 (편지 첫머리 인사)",
+      "form": null,
+      "synonyms": [
+        "respected"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "mr": {
+      "lemma": "Mr.",
+      "pos": "noun",
+      "ko": "~씨 (남성 존칭)",
+      "form": "줄임말",
+      "synonyms": [
+        "mister"
+      ],
+      "ipa": "/ˈmɪstər/"
+    },
+    "ortega": {
+      "lemma": "Ortega",
+      "pos": "proper-noun",
+      "ko": "오르테가(사람 성)",
+      "form": null,
+      "ipa": "/ɔrˈteɪɡə/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "감사하다",
+      "form": null,
+      "synonyms": [
+        "be grateful to"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "ko": "최근의",
+      "form": null,
+      "synonyms": [
+        "new",
+        "fresh"
+      ],
+      "ipa": "/ˈriːsənt/"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "ko": "주문",
+      "form": null,
+      "synonyms": [
+        "purchase",
+        "request"
+      ],
+      "ipa": "/ˈɔːrdər/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "twelve": {
+      "lemma": "twelve",
+      "pos": "number",
+      "ko": "12, 열둘",
+      "form": null,
+      "ipa": "/twɛlv/"
+    },
+    "halden": {
+      "lemma": "Halden",
+      "pos": "proper-noun",
+      "ko": "할든 (가상의 의자 제품 이름)",
+      "form": null,
+      "ipa": "/ˈhɔːldən/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실",
+      "form": null,
+      "synonyms": [
+        "bureau"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "chairs": {
+      "lemma": "chair",
+      "pos": "noun",
+      "ko": "의자",
+      "form": "복수형",
+      "synonyms": [
+        "seat"
+      ],
+      "ipa": "/tʃɛrz/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "corvell": {
+      "lemma": "Corvell",
+      "pos": "proper-noun",
+      "ko": "코벨 (가상의 가구 회사 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "furnishings": {
+      "lemma": "Furnishings",
+      "pos": "proper-noun",
+      "ko": "퍼니싱스 (회사 이름의 일부, '가구')",
+      "form": null,
+      "ipa": "/ˈfɜːrnɪʃɪŋz/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "복수 현재형",
+      "synonyms": [
+        "remain"
+      ],
+      "ipa": "/ɑːr/"
+    },
+    "writing": {
+      "lemma": "write",
+      "pos": "verb",
+      "ko": "(편지를) 쓰다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "compose",
+        "send"
+      ],
+      "ipa": "/ˈraɪtɪŋ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기 위해 (to부정사), ~에",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 하다",
+      "form": null,
+      "synonyms": [
+        "allowed"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "be sure"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "shipment": {
+      "lemma": "shipment",
+      "pos": "noun",
+      "ko": "배송품, 화물",
+      "form": null,
+      "synonyms": [
+        "delivery",
+        "cargo",
+        "consignment"
+      ],
+      "ipa": "/ˈʃɪpmənt/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "그것은 (계속적 용법 관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "originally": {
+      "lemma": "originally",
+      "pos": "adverb",
+      "ko": "원래",
+      "form": null,
+      "synonyms": [
+        "initially",
+        "at first"
+      ],
+      "ipa": "/əˈrɪdʒənəli/"
+    },
+    "scheduled": {
+      "lemma": "schedule",
+      "pos": "verb",
+      "ko": "예정하다",
+      "form": "과거분사",
+      "synonyms": [
+        "plan",
+        "arrange"
+      ],
+      "ipa": "/ˈskɛdʒʊld/"
+    },
+    "arrive": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "ko": "도착하다",
+      "form": null,
+      "synonyms": [
+        "come",
+        "reach",
+        "get here"
+      ],
+      "ipa": "/əˈraɪv/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에 (날짜·층·거리)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "october": {
+      "lemma": "October",
+      "pos": "proper-noun",
+      "ko": "10월",
+      "form": null,
+      "ipa": "/ɑkˈtoʊbər/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다",
+      "form": null,
+      "synonyms": [
+        "become"
+      ],
+      "ipa": "/biː/"
+    },
+    "delayed": {
+      "lemma": "delay",
+      "pos": "verb",
+      "ko": "지연시키다",
+      "form": "과거분사",
+      "synonyms": [
+        "postpone",
+        "hold up"
+      ],
+      "ipa": "/dɪˈleɪd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "approximately": {
+      "lemma": "approximately",
+      "pos": "adverb",
+      "ko": "대략, 약",
+      "form": null,
+      "synonyms": [
+        "about",
+        "roughly",
+        "around"
+      ],
+      "ipa": "/əˈprɑːksəmətli/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나의, 1",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "week": {
+      "lemma": "week",
+      "pos": "noun",
+      "ko": "주, 일주일",
+      "form": null,
+      "synonyms": [
+        "seven days"
+      ],
+      "ipa": "/wiːk/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "supplier": {
+      "lemma": "supplier",
+      "pos": "noun",
+      "ko": "공급업체",
+      "form": null,
+      "synonyms": [
+        "vendor",
+        "provider"
+      ],
+      "ipa": "/səˈplaɪər/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~했다",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "informed": {
+      "lemma": "inform",
+      "pos": "verb",
+      "ko": "알리다, 통지하다",
+      "form": "과거분사",
+      "synonyms": [
+        "notify",
+        "tell"
+      ],
+      "ipa": "/ˌɪnˈfɔːrmd/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리를",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "shortage": {
+      "lemma": "shortage",
+      "pos": "noun",
+      "ko": "부족",
+      "form": null,
+      "synonyms": [
+        "lack",
+        "scarcity"
+      ],
+      "ipa": "/ˈʃɔːrtədʒ/"
+    },
+    "particular": {
+      "lemma": "particular",
+      "pos": "adjective",
+      "ko": "개별적인, 특정한",
+      "form": null,
+      "synonyms": [
+        "individual",
+        "specific"
+      ],
+      "ipa": "/pərˈtɪkjələr/"
+    },
+    "fabric": {
+      "lemma": "fabric",
+      "pos": "noun",
+      "ko": "원단, 천",
+      "form": null,
+      "synonyms": [
+        "cloth",
+        "material"
+      ],
+      "ipa": "/ˈfæbrɪk/"
+    },
+    "slowed": {
+      "lemma": "slow",
+      "pos": "verb",
+      "ko": "늦추다, 둔화시키다",
+      "form": "과거분사",
+      "synonyms": [
+        "delay",
+        "hold up"
+      ],
+      "ipa": "/sloʊd/"
+    },
+    "production": {
+      "lemma": "production",
+      "pos": "noun",
+      "ko": "생산",
+      "form": null,
+      "synonyms": [
+        "output",
+        "growing"
+      ],
+      "ipa": "/prəˈdʌkʃən/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "gray": {
+      "lemma": "gray",
+      "pos": "adjective",
+      "ko": "회색의, 잿빛의",
+      "form": null,
+      "synonyms": [
+        "grey",
+        "ashen"
+      ],
+      "ipa": "/ɡreɪ/"
+    },
+    "model": {
+      "lemma": "model",
+      "pos": "noun",
+      "ko": "모델, 제품 종류",
+      "form": null,
+      "synonyms": [
+        "design",
+        "version"
+      ],
+      "ipa": "/ˈmɑːdəl/"
+    },
+    "selected": {
+      "lemma": "select",
+      "pos": "verb",
+      "ko": "고르다",
+      "form": "과거형",
+      "synonyms": [
+        "choose",
+        "pick"
+      ],
+      "ipa": "/səˈlɛktɪd/"
+    },
+    "understand": {
+      "lemma": "understand",
+      "pos": "verb",
+      "ko": "이해하다",
+      "form": null,
+      "synonyms": [
+        "grasp",
+        "comprehend",
+        "realize"
+      ],
+      "ipa": "/ˌʌndərˈstænd/"
+    },
+    "preparing": {
+      "lemma": "prepare",
+      "pos": "verb",
+      "ko": "준비하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "arrange",
+        "plan",
+        "organize"
+      ],
+      "ipa": "/priˈpɛrɪŋ/"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "verb",
+      "ko": "열다, 개설하다",
+      "form": null,
+      "synonyms": [
+        "launch",
+        "establish"
+      ],
+      "ipa": "/ˈoʊpən/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "fresh",
+        "recent",
+        "modern"
+      ],
+      "ipa": "/nuː/"
+    },
+    "branch": {
+      "lemma": "branch",
+      "pos": "noun",
+      "ko": "지점, 지사",
+      "form": null,
+      "synonyms": [
+        "office",
+        "location"
+      ],
+      "ipa": "/bræntʃ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "delay": {
+      "lemma": "delay",
+      "pos": "noun",
+      "ko": "지연",
+      "form": null,
+      "synonyms": [
+        "holdup",
+        "setback"
+      ],
+      "ipa": "/dɪˈleɪ/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~일 수 있다, ~해도 된다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "cause": {
+      "lemma": "cause",
+      "pos": "verb",
+      "ko": "일으키다, 초래하다",
+      "form": null,
+      "synonyms": [
+        "create",
+        "bring about"
+      ],
+      "ipa": "/kɑːz/"
+    },
+    "difficulties": {
+      "lemma": "difficulty",
+      "pos": "noun",
+      "ko": "문제, 어려움",
+      "form": "복수형",
+      "synonyms": [
+        "problems",
+        "issues"
+      ],
+      "ipa": "/ˈdɪfəkəltiz/"
+    },
+    "reason": {
+      "lemma": "reason",
+      "pos": "noun",
+      "ko": "이유",
+      "form": null,
+      "synonyms": [
+        "cause",
+        "explanation"
+      ],
+      "ipa": "/ˈriːzən/"
+    },
+    "would": {
+      "lemma": "would",
+      "pos": "auxiliary",
+      "ko": "(would like to) ~하고 싶다",
+      "form": null,
+      "ipa": "/wʊd/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "(would like to) ~하고 싶다",
+      "form": null,
+      "synonyms": [
+        "want",
+        "wish"
+      ],
+      "ipa": "/laɪk/"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "verb",
+      "ko": "제공하다",
+      "form": null,
+      "synonyms": [
+        "provide",
+        "give"
+      ],
+      "ipa": "/ˈɔːfər/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "2, 둘",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "options": {
+      "lemma": "option",
+      "pos": "noun",
+      "ko": "선택지, 방법",
+      "form": "복수형",
+      "synonyms": [
+        "choice",
+        "alternative"
+      ],
+      "ipa": "/ˈɑːpʃənz/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adverb",
+      "ko": "첫째로",
+      "form": null,
+      "synonyms": [
+        "firstly"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "유지하다",
+      "form": null,
+      "synonyms": [
+        "retain",
+        "maintain"
+      ],
+      "ipa": "/kiːp/"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "adjective",
+      "ko": "원래의",
+      "form": null,
+      "synonyms": [
+        "initial",
+        "first"
+      ],
+      "ipa": "/əˈrɪdʒənəl/"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "ko": "받다",
+      "form": null,
+      "synonyms": [
+        "get",
+        "obtain"
+      ],
+      "ipa": "/rəˈsiːv/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "second": {
+      "lemma": "second",
+      "pos": "adverb",
+      "ko": "둘째로",
+      "form": null,
+      "synonyms": [
+        "secondly"
+      ],
+      "ipa": "/ˈsɛkənd/"
+    },
+    "switch": {
+      "lemma": "switch",
+      "pos": "verb",
+      "ko": "바꾸다, 전환하다",
+      "form": null,
+      "synonyms": [
+        "change",
+        "move"
+      ],
+      "ipa": "/swɪtʃ/"
+    },
+    "charcoal": {
+      "lemma": "charcoal",
+      "pos": "adjective",
+      "ko": "짙은 회색(차콜)의",
+      "form": null,
+      "synonyms": [
+        "dark gray"
+      ],
+      "ipa": "/ˈtʃɑːrˌkoʊl/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "remains"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "identical": {
+      "lemma": "identical",
+      "pos": "adjective",
+      "ko": "똑같은, 동일한",
+      "form": null,
+      "synonyms": [
+        "the same",
+        "matching"
+      ],
+      "ipa": "/aɪˈdɛntɪkəl/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "design": {
+      "lemma": "design",
+      "pos": "noun",
+      "ko": "디자인, 모양",
+      "form": null,
+      "synonyms": [
+        "style",
+        "look"
+      ],
+      "ipa": "/dɪˈzaɪn/"
+    },
+    "currently": {
+      "lemma": "currently",
+      "pos": "adverb",
+      "ko": "현재",
+      "form": null,
+      "synonyms": [
+        "now",
+        "at the moment"
+      ],
+      "ipa": "/ˈkɜːrəntli/"
+    },
+    "stock": {
+      "lemma": "stock",
+      "pos": "noun",
+      "ko": "재고 (in stock: 재고가 있는)",
+      "form": null,
+      "synonyms": [
+        "inventory",
+        "supply"
+      ],
+      "ipa": "/stɑːk/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "riverside": {
+      "lemma": "Riverside",
+      "pos": "proper-noun",
+      "ko": "리버사이드 (지역 이름, '강변')",
+      "form": null,
+      "ipa": "/ˈrɪvərˌsaɪd/"
+    },
+    "warehouse": {
+      "lemma": "warehouse",
+      "pos": "noun",
+      "ko": "창고",
+      "form": null,
+      "synonyms": [
+        "storehouse",
+        "depot",
+        "storage"
+      ],
+      "ipa": "/ˈwɛrˌhaʊs/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "choose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "ko": "고르다, 선택하다",
+      "form": null,
+      "synonyms": [
+        "pick",
+        "select"
+      ],
+      "ipa": "/tʃuːz/"
+    },
+    "option": {
+      "lemma": "option",
+      "pos": "noun",
+      "ko": "선택지",
+      "form": null,
+      "synonyms": [
+        "choice",
+        "alternative"
+      ],
+      "ipa": "/ˈɑːpʃən/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "delivered": {
+      "lemma": "deliver",
+      "pos": "verb",
+      "ko": "배달하다",
+      "form": "과거분사",
+      "synonyms": [
+        "bring",
+        "drop off"
+      ],
+      "ipa": "/dɪˈlɪvərd/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~ 이내에",
+      "form": null,
+      "ipa": "/wɪˈðɪn/"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "ko": "업무, 사업",
+      "form": null,
+      "synonyms": [
+        "work",
+        "commerce"
+      ],
+      "ipa": "/ˈbɪznəs/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 일",
+      "form": "복수형",
+      "synonyms": [
+        "dates"
+      ],
+      "ipa": "/deɪz/"
+    },
+    "whichever": {
+      "lemma": "whichever",
+      "pos": "determiner",
+      "ko": "어느 ~이든",
+      "form": null,
+      "ipa": "/wɪˈtʃɛvər/"
+    },
+    "prefer": {
+      "lemma": "prefer",
+      "pos": "verb",
+      "ko": "더 좋아하다, 선호하다",
+      "form": null,
+      "synonyms": [
+        "favor",
+        "choose"
+      ],
+      "ipa": "/prəˈfɜːr/"
+    },
+    "waive": {
+      "lemma": "waive",
+      "pos": "verb",
+      "ko": "(요금을) 면제하다",
+      "form": null,
+      "synonyms": [
+        "cancel",
+        "exempt"
+      ],
+      "ipa": "/weɪv/"
+    },
+    "delivery": {
+      "lemma": "delivery",
+      "pos": "noun",
+      "ko": "배송, 배달",
+      "form": null,
+      "synonyms": [
+        "shipping",
+        "shipment"
+      ],
+      "ipa": "/dɪˈlɪvəri/"
+    },
+    "fee": {
+      "lemma": "fee",
+      "pos": "noun",
+      "ko": "요금",
+      "form": null,
+      "synonyms": [
+        "charge",
+        "cost"
+      ],
+      "ipa": "/fiː/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "preposition",
+      "ko": "~로서",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "gesture": {
+      "lemma": "gesture",
+      "pos": "noun",
+      "ko": "(감정·의도의) 표시",
+      "form": null,
+      "synonyms": [
+        "sign",
+        "token"
+      ],
+      "ipa": "/ˈdʒɛstʃər/"
+    },
+    "goodwill": {
+      "lemma": "goodwill",
+      "pos": "noun",
+      "ko": "호의, 선의",
+      "form": null,
+      "synonyms": [
+        "kindness",
+        "good faith"
+      ],
+      "ipa": "/ˈɡʊˈdwɪl/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "~해 주세요",
+      "form": null,
+      "synonyms": [
+        "kindly"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "reply": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "답장하다",
+      "form": null,
+      "synonyms": [
+        "respond",
+        "write back"
+      ],
+      "ipa": "/rɪˈplaɪ/"
+    },
+    "e-mail": {
+      "lemma": "e-mail",
+      "pos": "noun",
+      "ko": "이메일",
+      "form": null,
+      "synonyms": [
+        "email",
+        "message",
+        "mail"
+      ],
+      "ipa": "/iː-meɪl/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "전화하다",
+      "form": null,
+      "synonyms": [
+        "phone",
+        "ring",
+        "contact"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "customer": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "고객",
+      "form": null,
+      "synonyms": [
+        "client",
+        "buyer",
+        "shopper"
+      ],
+      "ipa": "/ˈkʌstəmər/"
+    },
+    "care": {
+      "lemma": "care",
+      "pos": "noun",
+      "ko": "관리, 돌봄 (customer care: 고객 지원)",
+      "form": null,
+      "synonyms": [
+        "service",
+        "support"
+      ],
+      "ipa": "/kɛr/"
+    },
+    "line": {
+      "lemma": "line",
+      "pos": "noun",
+      "ko": "전화(선), 상담 전화",
+      "form": null,
+      "synonyms": [
+        "number",
+        "phone line"
+      ],
+      "ipa": "/laɪn/"
+    },
+    "555-0148": {
+      "lemma": "555-0148",
+      "pos": "number",
+      "ko": "555-0148 (전화번호)",
+      "form": null,
+      "ipa": null
+    },
+    "friday": {
+      "lemma": "Friday",
+      "pos": "proper-noun",
+      "ko": "금요일",
+      "form": null,
+      "ipa": "/ˈfraɪdi/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "(so that) ~하도록",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "process": {
+      "lemma": "process",
+      "pos": "verb",
+      "ko": "처리하다",
+      "form": null,
+      "synonyms": [
+        "handle",
+        "deal with"
+      ],
+      "ipa": "/ˈprɑːˌsɛs/"
+    },
+    "request": {
+      "lemma": "request",
+      "pos": "noun",
+      "ko": "요청",
+      "form": null,
+      "synonyms": [
+        "demand",
+        "inquiry"
+      ],
+      "ipa": "/rɪˈkwɛst/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "hear": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다",
+      "form": null,
+      "synonyms": [
+        "listen to"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "(by then) 그때",
+      "form": null,
+      "synonyms": [
+        "at that time"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "proceed": {
+      "lemma": "proceed",
+      "pos": "verb",
+      "ko": "진행되다, 계속하다",
+      "form": null,
+      "synonyms": [
+        "go ahead",
+        "continue"
+      ],
+      "ipa": "/prəˈsiːd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "apologize": {
+      "lemma": "apologize",
+      "pos": "verb",
+      "ko": "사과하다",
+      "form": null,
+      "synonyms": [
+        "say sorry",
+        "express regret"
+      ],
+      "ipa": "/əˈpɑːləˌdʒaɪz/"
+    },
+    "inconvenience": {
+      "lemma": "inconvenience",
+      "pos": "noun",
+      "ko": "불편",
+      "form": null,
+      "synonyms": [
+        "trouble",
+        "bother",
+        "disruption"
+      ],
+      "ipa": "/ˌɪnkənˈviːnjəns/"
+    },
+    "appreciate": {
+      "lemma": "appreciate",
+      "pos": "verb",
+      "ko": "감사하다",
+      "form": null,
+      "synonyms": [
+        "value",
+        "be grateful for"
+      ],
+      "ipa": "/əˈpriːʃiˌeɪt/"
+    },
+    "patience": {
+      "lemma": "patience",
+      "pos": "noun",
+      "ko": "인내, 양해",
+      "form": null,
+      "synonyms": [
+        "understanding",
+        "tolerance"
+      ],
+      "ipa": "/ˈpeɪʃəns/"
+    },
+    "sincerely": {
+      "lemma": "sincerely",
+      "pos": "adverb",
+      "ko": "진심으로 (편지 맺음말)",
+      "form": null,
+      "synonyms": [
+        "truly",
+        "faithfully"
+      ],
+      "ipa": "/sɪnˈsɪrli/"
+    },
+    "lena": {
+      "lemma": "Lena",
+      "pos": "proper-noun",
+      "ko": "레나 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈliːnə/"
+    },
+    "whitfield": {
+      "lemma": "Whitfield",
+      "pos": "proper-noun",
+      "ko": "휫필드 (사람 성)",
+      "form": null,
+      "ipa": "/ˈwɪtfild/"
+    },
+    "manager": {
+      "lemma": "manager",
+      "pos": "noun",
+      "ko": "관리자, 매니저",
+      "form": null,
+      "synonyms": [
+        "director",
+        "head"
+      ],
+      "ipa": "/ˈmænədʒər/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part7-purpose",
+      "prompt": "What is the main purpose of the e-mail?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To confirm that an order has been delivered"
+        },
+        {
+          "key": "B",
+          "text": "To introduce a new line of office furniture"
+        },
+        {
+          "key": "C",
+          "text": "To report a delay and suggest alternatives"
+        },
+        {
+          "key": "D",
+          "text": "To request payment for an outstanding bill"
+        }
+      ],
+      "answer": "C",
+      "evidenceSentenceIds": [
+        "s3",
+        "s6"
+      ],
+      "explanationKo": "둘째 문단에서 배송이 일주일 늦어진다고 알리고(s3), 셋째 문단에서 두 가지 선택지를 제시합니다(s6). '지연을 알리고 대안을 제안하기 위해'로 바꿔 말한 C가 정답입니다.",
+      "choiceNotesKo": {
+        "A": "배송이 완료된 것이 아니라 늦어지는 상황입니다.",
+        "B": "차콜 모델은 새 제품군이 아니라 같은 디자인의 다른 색상입니다."
+      },
+      "skill": "목적·주제"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part7-detail",
+      "prompt": "According to the e-mail, why has the shipment been delayed?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A material needed for production is in short supply."
+        },
+        {
+          "key": "B",
+          "text": "A delivery truck broke down on the way."
+        },
+        {
+          "key": "C",
+          "text": "The warehouse has moved to a new location."
+        },
+        {
+          "key": "D",
+          "text": "Mr. Ortega's payment has not been received."
+        }
+      ],
+      "answer": "A",
+      "evidenceSentenceIds": [
+        "s4"
+      ],
+      "explanationKo": "s4에서 특정 원단이 부족해(a shortage of one particular fabric) 생산이 늦어졌다고 합니다. fabric → material, shortage → in short supply로 바꿔 말한 A가 정답입니다.",
+      "choiceNotesKo": {
+        "C": "창고 이야기는 차콜 모델의 재고 위치로만 나옵니다."
+      },
+      "skill": "세부 사항(패러프레이징)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part7-inference",
+      "prompt": "What will most likely happen if Mr. Ortega does not respond by Friday?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "His order will be canceled."
+        },
+        {
+          "key": "B",
+          "text": "He will be charged a delivery fee."
+        },
+        {
+          "key": "C",
+          "text": "The charcoal model will be sent to him immediately."
+        },
+        {
+          "key": "D",
+          "text": "The chairs he first selected will arrive about a week later than planned."
+        }
+      ],
+      "answer": "D",
+      "evidenceSentenceIds": [
+        "s12",
+        "s7",
+        "s3"
+      ],
+      "explanationKo": "s12에서 연락이 없으면 원래 주문대로 진행한다고 했습니다. 원래 주문은 회색 의자로, 약 일주일 늦게(s3) 10월 21일까지(s7) 도착합니다. 따라서 D가 정답입니다.",
+      "choiceNotesKo": {
+        "B": "s10에서 어느 쪽을 택하든 배송비를 면제한다고 했습니다.",
+        "C": "차콜 모델은 고객이 그 방법을 선택했을 때만 보냅니다."
+      },
+      "skill": "추론(조건 연결)"
+    }
+  ]
+}
