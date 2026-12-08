@@ -1,0 +1,1409 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part6",
+  "id": "2026-12-09-L2-part6",
+  "date": "2026-12-09",
+  "level": 2,
+  "title": "Harbor View Hotel Reopens",
+  "titleKo": "Harbor View 호텔 재개장 기사",
+  "genre": "article",
+  "tags": [
+    "TOEIC Part 6",
+    "기사",
+    "시설 보수"
+  ],
+  "source": {
+    "work": "TOEIC-style practice passage",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 115,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "Lakeport의 Harbor View 호텔이 6개월간의 보수 공사를 마치고 지난주 다시 손님을 받기 시작했다. 약 400만 달러가 든 이 공사는 예정보다 2주 일찍 완료되었다. 120개 객실 모두에 이제 더 큰 창문과 현대식 욕실이 갖춰져 있다. 또한 로비는 새 조명과 편안한 좌석으로 새롭게 꾸며졌다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "호텔 식당도 바뀌었다. 이제 이 식당은 지역 어부들이 잡은 해산물을 중심으로 한다. 총지배인 Rita Feldman에 따르면 지금까지 손님들의 반응은 매우 좋다. 그녀는 많은 단골손님들이 이미 여름 시즌 객실을 예약했다고 덧붙였다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "재개장을 기념해 호텔은 7월 말까지 모든 숙박에 15퍼센트 할인을 제공한다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "The Harbor View Hotel in Lakeport reopened to guests last week after a six-month renovation.",
+      "ko": "Lakeport의 Harbor View 호텔이 6개월간의 보수 공사를 마치고 지난주 다시 손님을 받기 시작했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The project, which cost about $4 million, was completed two weeks ahead of schedule.",
+      "ko": "약 400만 달러가 든 이 공사는 예정보다 2주 일찍 완료되었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "All 120 guest rooms now feature larger windows and modern bathrooms.",
+      "ko": "120개 객실 모두에 이제 더 큰 창문과 현대식 욕실이 갖춰져 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "In addition, the lobby has been redesigned with new lighting and comfortable seating.",
+      "ko": "또한 로비는 새 조명과 편안한 좌석으로 새롭게 꾸며졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "The hotel's restaurant has also changed.",
+      "ko": "호텔 식당도 바뀌었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "It now focuses on seafood caught by local fishermen.",
+      "ko": "이제 이 식당은 지역 어부들이 잡은 해산물을 중심으로 한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "According to general manager Rita Feldman, guest reactions have been very positive so far.",
+      "ko": "총지배인 Rita Feldman에 따르면 지금까지 손님들의 반응은 매우 좋다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "She added that many regular guests have already booked rooms for the summer.",
+      "ko": "그녀는 많은 단골손님들이 이미 여름 시즌 객실을 예약했다고 덧붙였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "To celebrate the reopening, the hotel is offering a 15 percent discount on all stays through the end of July.",
+      "ko": "재개장을 기념해 호텔은 7월 말까지 모든 숙박에 15퍼센트 할인을 제공한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "renovation",
+      "pos": "noun",
+      "meaningKo": "보수 공사, 개조",
+      "ipa": "/ˌrɛnəˈveɪʃən/",
+      "synonyms": [
+        "remodeling",
+        "refurbishment"
+      ],
+      "matchText": "renovation",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The office is closed for renovation.",
+        "ko": "사무실은 보수 공사로 문을 닫았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "feature",
+      "pos": "verb",
+      "meaningKo": "(특징으로) 갖추다, 포함하다",
+      "ipa": "/ˈfitʃɚ/",
+      "synonyms": [
+        "include",
+        "offer",
+        "have"
+      ],
+      "matchText": "feature",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The new phone features a larger screen.",
+        "ko": "새 휴대폰은 더 큰 화면을 갖추고 있다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "redesign",
+      "pos": "verb",
+      "meaningKo": "새로 디자인하다, 다시 꾸미다",
+      "ipa": "/ˌridɪˈzaɪn/",
+      "synonyms": [
+        "remodel",
+        "rework"
+      ],
+      "matchText": "redesigned",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The company redesigned its website.",
+        "ko": "그 회사는 웹사이트를 새로 디자인했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "according to",
+      "pos": "phrase",
+      "meaningKo": "~에 따르면",
+      "ipa": "/əˈkɔrdɪŋ tu/",
+      "synonyms": [
+        "as stated by",
+        "based on"
+      ],
+      "matchText": "According to",
+      "sentenceId": "s7",
+      "example": {
+        "en": "According to the report, sales rose by 5 percent.",
+        "ko": "보고서에 따르면 매출이 5퍼센트 올랐다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "celebrate",
+      "pos": "verb",
+      "meaningKo": "기념하다, 축하하다",
+      "ipa": "/ˈsɛləˌbreɪt/",
+      "synonyms": [
+        "mark",
+        "honor"
+      ],
+      "matchText": "celebrate",
+      "sentenceId": "s9",
+      "example": {
+        "en": "We held a party to celebrate our tenth year.",
+        "ko": "우리는 10주년을 기념하는 파티를 열었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "The project,",
+          "role": "S",
+          "ko": "그 공사는"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "ko": "그런데 그것은",
+          "sub": true
+        },
+        {
+          "text": "cost",
+          "role": "V",
+          "ko": "들었다",
+          "sub": true
+        },
+        {
+          "text": "about $4 million,",
+          "role": "O",
+          "ko": "약 400만 달러가",
+          "sub": true
+        },
+        {
+          "text": "was completed",
+          "role": "V",
+          "ko": "완료되었다"
+        },
+        {
+          "text": "two weeks ahead of schedule.",
+          "role": "M",
+          "ko": "예정보다 2주 일찍"
+        }
+      ],
+      "skeleton": "The project was completed.",
+      "explanation": "콤마 사이의 which ~ 절이 주어를 덧붙여 설명한다. 본동사는 수동태 was completed."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "To celebrate the reopening,",
+          "role": "M",
+          "ko": "재개장을 기념하기 위해"
+        },
+        {
+          "text": "the hotel",
+          "role": "S",
+          "ko": "호텔은"
+        },
+        {
+          "text": "is offering",
+          "role": "V",
+          "ko": "제공하고 있다"
+        },
+        {
+          "text": "a 15 percent discount",
+          "role": "O",
+          "ko": "15퍼센트 할인을"
+        },
+        {
+          "text": "on all stays",
+          "role": "M",
+          "ko": "모든 숙박에"
+        },
+        {
+          "text": "through the end of July.",
+          "role": "M",
+          "ko": "7월 말까지"
+        }
+      ],
+      "skeleton": "The hotel is offering a discount.",
+      "explanation": "문장 앞 To부정사는 목적(~하기 위해). through + 시점 = ~까지 (계속)."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "It",
+          "role": "S",
+          "ko": "그것(식당)은"
+        },
+        {
+          "text": "now",
+          "role": "M",
+          "ko": "이제"
+        },
+        {
+          "text": "focuses on",
+          "role": "V",
+          "ko": "~에 집중한다"
+        },
+        {
+          "text": "seafood",
+          "role": "O",
+          "ko": "해산물에"
+        },
+        {
+          "text": "caught by local fishermen.",
+          "role": "M",
+          "ko": "지역 어부들이 잡은"
+        }
+      ],
+      "skeleton": "It focuses on seafood.",
+      "explanation": "caught by ~는 seafood를 뒤에서 꾸미는 과거분사구(잡힌 해산물)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "수동태 과거: was/were + p.p.",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "was completed"
+      ],
+      "explanation": "주어 The project는 '완료되는' 대상이므로 was completed(완료되었다)를 쓴다. complete는 타동사라 능동이면 뒤에 목적어가 필요하다.",
+      "example": {
+        "en": "The bridge was built in 1990.",
+        "ko": "그 다리는 1990년에 지어졌다."
+      },
+      "note": "타동사 뒤에 목적어가 없으면 수동태를 의심하자."
+    },
+    {
+      "id": "g2",
+      "title": "계속적 용법 관계대명사 which",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "which cost about $4 million"
+      ],
+      "explanation": "콤마 + which 절은 앞 명사에 정보를 덧붙인다. 주어와 동사 사이에 끼어들 수 있다.",
+      "example": {
+        "en": "The museum, which opened in 2010, is very popular.",
+        "ko": "2010년에 개관한 그 박물관은 인기가 매우 많다."
+      },
+      "note": "콤마 사이 삽입절을 빼고 주어-동사를 찾자."
+    },
+    {
+      "id": "g3",
+      "title": "과거분사의 뒤 수식",
+      "tags": [
+        "분사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "seafood caught by local fishermen"
+      ],
+      "explanation": "과거분사(p.p.)가 이끄는 구가 명사 뒤에서 '~된, ~받은'의 뜻으로 꾸민다.",
+      "example": {
+        "en": "These are photos taken in Paris.",
+        "ko": "이것들은 파리에서 찍은 사진이다."
+      },
+      "note": "명사 + p.p. + by ~ = ~에 의해 …된 명사."
+    }
+  ],
+  "glossary": {
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "harbor": {
+      "lemma": "Harbor",
+      "pos": "proper-noun",
+      "ko": "하버 (호텔 이름 Harbor View의 일부)",
+      "form": null,
+      "ipa": "/ˈhɑːrbər/"
+    },
+    "view": {
+      "lemma": "View",
+      "pos": "proper-noun",
+      "ko": "뷰 (호텔 이름 Harbor View의 일부)",
+      "form": null,
+      "ipa": "/vjuː/"
+    },
+    "hotel": {
+      "lemma": "hotel",
+      "pos": "noun",
+      "ko": "호텔",
+      "form": null,
+      "synonyms": [
+        "inn",
+        "lodge"
+      ],
+      "ipa": "/hoʊˈtɛl/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~에서, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "lakeport": {
+      "lemma": "Lakeport",
+      "pos": "proper-noun",
+      "ko": "레이크포트 (도시 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "reopened": {
+      "lemma": "reopen",
+      "pos": "verb",
+      "ko": "다시 문을 열다",
+      "form": "과거형",
+      "synonyms": [
+        "open again",
+        "resume"
+      ],
+      "ipa": "/riˈoʊpənd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게, ~하기 위해",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "guests": {
+      "lemma": "guest",
+      "pos": "noun",
+      "ko": "손님",
+      "form": "복수형",
+      "synonyms": [
+        "visitor",
+        "customer"
+      ],
+      "ipa": "/ɡɛsts/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "adjective",
+      "ko": "지난",
+      "form": null,
+      "synonyms": [
+        "previous",
+        "past"
+      ],
+      "ipa": "/læst/"
+    },
+    "week": {
+      "lemma": "week",
+      "pos": "noun",
+      "ko": "주, 일주일",
+      "form": null,
+      "ipa": "/wiːk/",
+      "synonyms": [
+        "seven days"
+      ]
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~ 후에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "six-month": {
+      "lemma": "six-month",
+      "pos": "adjective",
+      "ko": "6개월간의",
+      "form": null,
+      "synonyms": [
+        "half-year"
+      ],
+      "ipa": "/sɪks-mʌnθ/"
+    },
+    "renovation": {
+      "lemma": "renovation",
+      "pos": "noun",
+      "ko": "보수 공사, 개조",
+      "form": null,
+      "synonyms": [
+        "remodeling",
+        "refurbishment"
+      ],
+      "ipa": "/ˌrɛnəˈveɪʃən/"
+    },
+    "project": {
+      "lemma": "project",
+      "pos": "noun",
+      "ko": "프로젝트, 사업, 공사",
+      "form": null,
+      "synonyms": [
+        "undertaking",
+        "task"
+      ],
+      "ipa": "/ˈprɑːdʒɛkt/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "그런데 그것은 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "cost": {
+      "lemma": "cost",
+      "pos": "verb",
+      "ko": "(비용이) 들다",
+      "form": "과거형",
+      "synonyms": [
+        "amount to",
+        "come to"
+      ],
+      "ipa": "/kɑːst/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "약, 대략",
+      "form": null,
+      "synonyms": [
+        "approximately",
+        "around"
+      ],
+      "ipa": "/əˈbaʊt/"
+    },
+    "million": {
+      "lemma": "million",
+      "pos": "number",
+      "ko": "백만",
+      "form": null,
+      "ipa": "/ˈmɪljən/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~되었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "completed": {
+      "lemma": "complete",
+      "pos": "verb",
+      "ko": "완료하다, 끝내다",
+      "form": "과거분사",
+      "synonyms": [
+        "finish",
+        "conclude"
+      ],
+      "ipa": "/kəmˈpliːtəd/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 2",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "ko": "주, 일주일",
+      "form": "복수형",
+      "ipa": "/wiːks/",
+      "synonyms": [
+        "seven days"
+      ]
+    },
+    "ahead": {
+      "lemma": "ahead",
+      "pos": "adverb",
+      "ko": "(ahead of) ~보다 앞서",
+      "form": null,
+      "synonyms": [
+        "before",
+        "early"
+      ],
+      "ipa": "/əˈhɛd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~에 대한",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "schedule": {
+      "lemma": "schedule",
+      "pos": "noun",
+      "ko": "일정, 예정",
+      "form": null,
+      "synonyms": [
+        "plan",
+        "timetable"
+      ],
+      "ipa": "/ˈskɛdʒʊl/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "guest": {
+      "lemma": "guest",
+      "pos": "noun",
+      "ko": "손님, 투숙객",
+      "form": null,
+      "synonyms": [
+        "visitor",
+        "customer"
+      ],
+      "ipa": "/ɡɛst/"
+    },
+    "rooms": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "객실, 방",
+      "form": "복수형",
+      "synonyms": [
+        "accommodation",
+        "suite"
+      ],
+      "ipa": "/ruːmz/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 지금",
+      "form": null,
+      "synonyms": [
+        "currently",
+        "presently"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "feature": {
+      "lemma": "feature",
+      "pos": "verb",
+      "ko": "(특징으로) 갖추다",
+      "form": null,
+      "synonyms": [
+        "include",
+        "offer",
+        "have"
+      ],
+      "ipa": "/ˈfiːtʃər/"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "더 큰",
+      "form": "비교급",
+      "synonyms": [
+        "bigger",
+        "wider"
+      ],
+      "ipa": "/ˈlɑːrdʒər/"
+    },
+    "windows": {
+      "lemma": "window",
+      "pos": "noun",
+      "ko": "창문",
+      "form": "복수형",
+      "synonyms": [
+        "pane"
+      ],
+      "ipa": "/ˈwɪndoʊz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "modern": {
+      "lemma": "modern",
+      "pos": "adjective",
+      "ko": "현대식의",
+      "form": null,
+      "synonyms": [
+        "contemporary",
+        "up-to-date"
+      ],
+      "ipa": "/ˈmɑːdərn/"
+    },
+    "bathrooms": {
+      "lemma": "bathroom",
+      "pos": "noun",
+      "ko": "욕실",
+      "form": "복수형",
+      "synonyms": [
+        "washroom",
+        "restroom"
+      ],
+      "ipa": "/ˈbæˌθruːmz/"
+    },
+    "addition": {
+      "lemma": "addition",
+      "pos": "noun",
+      "ko": "(In addition) 추가, 덧붙여",
+      "form": null,
+      "synonyms": [
+        "moreover"
+      ],
+      "ipa": "/əˈdɪʃən/"
+    },
+    "lobby": {
+      "lemma": "lobby",
+      "pos": "noun",
+      "ko": "로비",
+      "form": null,
+      "synonyms": [
+        "entrance hall",
+        "foyer"
+      ],
+      "ipa": "/ˈlɑːbi/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~했다",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~되어 왔다 (현재완료 수동)",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "redesigned": {
+      "lemma": "redesign",
+      "pos": "verb",
+      "ko": "새로 디자인하다, 다시 꾸미다",
+      "form": "과거분사",
+      "synonyms": [
+        "remodel",
+        "rework"
+      ],
+      "ipa": "/ˌriːdɪˈzaɪnd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로, ~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "latest",
+        "recent"
+      ],
+      "ipa": "/nuː/"
+    },
+    "lighting": {
+      "lemma": "lighting",
+      "pos": "noun",
+      "ko": "조명",
+      "form": null,
+      "synonyms": [
+        "lights",
+        "illumination"
+      ],
+      "ipa": "/ˈlaɪtɪŋ/"
+    },
+    "comfortable": {
+      "lemma": "comfortable",
+      "pos": "adjective",
+      "ko": "편안한",
+      "form": null,
+      "synonyms": [
+        "cozy",
+        "relaxing"
+      ],
+      "ipa": "/ˈkʌmfərtəbəl/"
+    },
+    "seating": {
+      "lemma": "seating",
+      "pos": "noun",
+      "ko": "좌석",
+      "form": null,
+      "synonyms": [
+        "seats",
+        "chairs"
+      ],
+      "ipa": "/ˈsiːtɪŋ/"
+    },
+    "hotel's": {
+      "lemma": "hotel",
+      "pos": "noun",
+      "ko": "호텔의",
+      "form": "소유격",
+      "synonyms": [
+        "inn's"
+      ],
+      "ipa": "/hoʊˈtɛlz/"
+    },
+    "restaurant": {
+      "lemma": "restaurant",
+      "pos": "noun",
+      "ko": "식당",
+      "form": null,
+      "synonyms": [
+        "eatery",
+        "diner"
+      ],
+      "ipa": "/ˈrɛstəˌrɑːnt/"
+    },
+    "also": {
+      "lemma": "also",
+      "pos": "adverb",
+      "ko": "또한",
+      "form": null,
+      "synonyms": [
+        "too",
+        "as well"
+      ],
+      "ipa": "/ˈɔːlsoʊ/"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "ko": "바뀌다",
+      "form": "과거분사",
+      "synonyms": [
+        "alter",
+        "shift"
+      ],
+      "ipa": "/tʃeɪndʒd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (식당)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "focuses": {
+      "lemma": "focus",
+      "pos": "verb",
+      "ko": "(focus on) ~에 집중하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "concentrate",
+        "center"
+      ],
+      "ipa": "/ˈfoʊkəsɪz/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에 대해 (focus on / discount on)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "seafood": {
+      "lemma": "seafood",
+      "pos": "noun",
+      "ko": "해산물",
+      "form": null,
+      "synonyms": [
+        "fish",
+        "shellfish"
+      ],
+      "ipa": "/ˈsiːˌfuːd/"
+    },
+    "caught": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "잡다",
+      "form": "과거분사",
+      "synonyms": [
+        "trap",
+        "land"
+      ],
+      "ipa": "/kɑːt/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~로(수단), ~에 의해, ~까지",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "local": {
+      "lemma": "local",
+      "pos": "adjective",
+      "ko": "지역의, 현지의",
+      "form": null,
+      "synonyms": [
+        "nearby",
+        "regional"
+      ],
+      "ipa": "/ˈloʊkəl/"
+    },
+    "fishermen": {
+      "lemma": "fisherman",
+      "pos": "noun",
+      "ko": "어부",
+      "form": "복수형",
+      "synonyms": [
+        "angler"
+      ],
+      "ipa": "/ˈfɪʃərmɪn/"
+    },
+    "according": {
+      "lemma": "according",
+      "pos": "adverb",
+      "ko": "(according to) ~에 따르면",
+      "form": null,
+      "synonyms": [
+        "as stated by"
+      ],
+      "ipa": "/əˈkɔːrdɪŋ/"
+    },
+    "general": {
+      "lemma": "general",
+      "pos": "adjective",
+      "ko": "총괄하는 (general manager: 총지배인)",
+      "form": null,
+      "synonyms": [
+        "chief",
+        "head"
+      ],
+      "ipa": "/ˈdʒɛnərəl/"
+    },
+    "manager": {
+      "lemma": "manager",
+      "pos": "noun",
+      "ko": "관리자, 부장",
+      "form": null,
+      "synonyms": [
+        "supervisor",
+        "head"
+      ],
+      "ipa": "/ˈmænədʒər/"
+    },
+    "rita": {
+      "lemma": "Rita",
+      "pos": "proper-noun",
+      "ko": "리타 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈriːtə/"
+    },
+    "feldman": {
+      "lemma": "Feldman",
+      "pos": "proper-noun",
+      "ko": "펠드먼 (사람 성)",
+      "form": null,
+      "ipa": "/ˈfɛldmən/"
+    },
+    "reactions": {
+      "lemma": "reaction",
+      "pos": "noun",
+      "ko": "반응",
+      "form": "복수형",
+      "synonyms": [
+        "response",
+        "feedback"
+      ],
+      "ipa": "/riˈækʃənz/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~해 왔다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "highly"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "positive": {
+      "lemma": "positive",
+      "pos": "adjective",
+      "ko": "긍정적인, 좋은",
+      "form": null,
+      "synonyms": [
+        "favorable",
+        "good"
+      ],
+      "ipa": "/ˈpɑːzətɪv/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "(so far) 지금까지",
+      "form": null,
+      "ipa": "/soʊ/",
+      "synonyms": [
+        "thus"
+      ]
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "ko": "(so far) 지금까지",
+      "form": null,
+      "synonyms": [
+        "yet",
+        "until now"
+      ],
+      "ipa": "/fɑːr/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "added": {
+      "lemma": "add",
+      "pos": "verb",
+      "ko": "덧붙여 말하다",
+      "form": "과거형",
+      "synonyms": [
+        "mention",
+        "remark"
+      ],
+      "ipa": "/ˈædəd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라고 (명사절 접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "regular": {
+      "lemma": "regular",
+      "pos": "adjective",
+      "ko": "단골의, 자주 오는",
+      "form": null,
+      "synonyms": [
+        "frequent",
+        "loyal"
+      ],
+      "ipa": "/ˈrɛɡjələr/"
+    },
+    "already": {
+      "lemma": "already",
+      "pos": "adverb",
+      "ko": "이미",
+      "form": null,
+      "synonyms": [
+        "previously",
+        "by now"
+      ],
+      "ipa": "/ɔlˈrɛdi/"
+    },
+    "booked": {
+      "lemma": "book",
+      "pos": "verb",
+      "ko": "예약하다",
+      "form": "과거분사",
+      "synonyms": [
+        "reserve"
+      ],
+      "ipa": "/bʊkt/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위한, ~ 동안, ~에 대해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "ko": "여름",
+      "form": null,
+      "synonyms": [
+        "summertime"
+      ],
+      "ipa": "/ˈsʌmər/"
+    },
+    "celebrate": {
+      "lemma": "celebrate",
+      "pos": "verb",
+      "ko": "기념하다, 축하하다",
+      "form": null,
+      "synonyms": [
+        "mark",
+        "honor"
+      ],
+      "ipa": "/ˈsɛləˌbreɪt/"
+    },
+    "reopening": {
+      "lemma": "reopening",
+      "pos": "noun",
+      "ko": "재개장",
+      "form": null,
+      "synonyms": [
+        "relaunch"
+      ],
+      "ipa": "/riˈoʊpənɪŋ/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "offering": {
+      "lemma": "offer",
+      "pos": "verb",
+      "ko": "제공하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "provide",
+        "give"
+      ],
+      "ipa": "/ˈɔːfərɪŋ/"
+    },
+    "percent": {
+      "lemma": "percent",
+      "pos": "noun",
+      "ko": "퍼센트",
+      "form": null,
+      "ipa": "/pərˈsɛnt/",
+      "synonyms": [
+        "per hundred"
+      ]
+    },
+    "discount": {
+      "lemma": "discount",
+      "pos": "noun",
+      "ko": "할인",
+      "form": null,
+      "synonyms": [
+        "reduction",
+        "price cut"
+      ],
+      "ipa": "/dɪˈskaʊnt/"
+    },
+    "stays": {
+      "lemma": "stay",
+      "pos": "noun",
+      "ko": "숙박, 머무름",
+      "form": "복수형",
+      "synonyms": [
+        "visit",
+        "lodging"
+      ],
+      "ipa": "/steɪz/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~까지 (계속), ~을 통해",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "verb",
+      "ko": "끝나다",
+      "form": null,
+      "synonyms": [
+        "finish",
+        "expire"
+      ],
+      "ipa": "/ɛnd/"
+    },
+    "july": {
+      "lemma": "July",
+      "pos": "noun",
+      "ko": "7월",
+      "form": null,
+      "ipa": "/ˌdʒuːˈlaɪ/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s2",
+        "answerText": "was completed"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "completed"
+        },
+        {
+          "key": "B",
+          "text": "was completed"
+        },
+        {
+          "key": "C",
+          "text": "has completed"
+        },
+        {
+          "key": "D",
+          "text": "completing"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "주어 The project는 '완료되는' 대상이고 complete 뒤에 목적어가 없으므로 수동태 was completed가 맞다. 앞 문장의 last week로 과거임을 알 수 있다.",
+      "choiceNotesKo": {
+        "A": "능동 completed 뒤에는 목적어가 필요하다.",
+        "D": "-ing 혼자서는 문장의 동사가 될 수 없다."
+      },
+      "skill": "수동태 과거(목적어 없음 단서)"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s3",
+        "answerText": "feature"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "attend"
+        },
+        {
+          "key": "B",
+          "text": "describe"
+        },
+        {
+          "key": "C",
+          "text": "require"
+        },
+        {
+          "key": "D",
+          "text": "feature"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "'객실들이 더 큰 창문과 현대식 욕실을 갖추고 있다'가 자연스럽다. feature = (특징으로) 갖추다.",
+      "choiceNotesKo": {
+        "C": "require는 '필요로 하다'로, 공사가 끝난 객실 설명과 맞지 않는다.",
+        "A": "attend는 사람이 '참석하다'."
+      },
+      "skill": "동사 어휘(feature)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part6-sentence",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s6",
+        "answerText": "It now focuses on seafood caught by local fishermen."
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "The renovation is expected to begin next spring."
+        },
+        {
+          "key": "B",
+          "text": "It now focuses on seafood caught by local fishermen."
+        },
+        {
+          "key": "C",
+          "text": "Guests must check out by 11:00 in the morning."
+        },
+        {
+          "key": "D",
+          "text": "Lakeport is home to about 40,000 people."
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "앞 문장 The hotel's restaurant has also changed(식당도 바뀌었다) 뒤에 '어떻게 바뀌었는지'가 이어져야 한다. It이 restaurant를 받는다.",
+      "choiceNotesKo": {
+        "A": "공사는 이미 끝났다(reopened, was completed).",
+        "C": "체크아웃 시간은 식당 변화와 관련이 없다.",
+        "D": "도시 인구는 앞뒤 흐름과 관련이 없다."
+      },
+      "skill": "문장 넣기(대명사 It·changed 단서)"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s7",
+        "answerText": "reactions"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "react"
+        },
+        {
+          "key": "B",
+          "text": "reactive"
+        },
+        {
+          "key": "C",
+          "text": "reactively"
+        },
+        {
+          "key": "D",
+          "text": "reactions"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "guest(손님)와 함께 주어가 되는 명사 자리이고, 동사가 have been이므로 복수 명사 reactions가 맞다.",
+      "choiceNotesKo": {
+        "A": "동사는 주어가 될 수 없다.",
+        "B": "형용사는 혼자 주어가 될 수 없다."
+      },
+      "skill": "명사 자리(주어 + 수 일치)"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s9",
+        "answerText": "through"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "through"
+        },
+        {
+          "key": "B",
+          "text": "since"
+        },
+        {
+          "key": "C",
+          "text": "among"
+        },
+        {
+          "key": "D",
+          "text": "despite"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "'7월 말까지 (계속) 할인을 제공한다'는 기간의 끝을 나타내므로 through가 맞다.",
+      "choiceNotesKo": {
+        "B": "since는 '~ 이후로'이며 현재완료와 주로 쓴다.",
+        "D": "despite는 '~에도 불구하고'로 의미가 맞지 않는다."
+      },
+      "skill": "기간의 전치사 through"
+    }
+  ]
+}
