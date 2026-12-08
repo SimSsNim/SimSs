@@ -1,0 +1,1137 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-09-L1",
+  "date": "2026-12-09",
+  "level": 1,
+  "title": "The Gnat and the Bull",
+  "titleKo": "각다귀와 황소",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 두 줄. [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_05_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_05_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Janet",
+    "durationSec": 382,
+    "startSec": 265,
+    "endSec": 324,
+    "note": "LibriVox The Aesop for Children, 05번 트랙(우화 17~20번 묶음, 6:22, 세 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 112,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "각다귀 한 마리가 그렇게 작은 생물치고는 꽤 요란하게 윙윙거리며 풀밭 위를 날아가다가, 황소의 뿔 하나 끝에 내려앉았다. 잠깐 쉬고 나서, 각다귀는 날아갈 준비를 했다. 하지만 떠나기 전에 그는 황소의 뿔을 쉼터로 쓴 것에 대해 황소에게 용서를 빌었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "\"이제 내가 가 주니 무척 기쁘겠지요.\" 각다귀가 말했다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s5",
+        "s6"
+      ],
+      "ko": "\"나한테는 아무래도 상관없어.\" 황소가 대답했다. \"나는 네가 거기 있는 줄도 몰랐거든.\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "우리는 흔히 이웃의 눈에 비친 것보다 자기 눈에 비친 자신을 더 중요하게 여긴다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "마음이 작을수록 자만심은 더 크다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Gnat flew over the meadow with much buzzing for so small a creature and settled on the tip of one of the horns of a Bull.",
+      "ko": "각다귀 한 마리가 그렇게 작은 생물치고는 꽤 요란하게 윙윙거리며 풀밭 위를 날아가다가, 황소의 뿔 하나 끝에 내려앉았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "After he had rested a short time, he made ready to fly away.",
+      "ko": "잠깐 쉬고 나서, 각다귀는 날아갈 준비를 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "But before he left he begged the Bull's pardon for having used his horn for a resting place.",
+      "ko": "하지만 떠나기 전에 그는 황소의 뿔을 쉼터로 쓴 것에 대해 황소에게 용서를 빌었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"You must be very glad to have me go now,\" he said.",
+      "ko": "\"이제 내가 가 주니 무척 기쁘겠지요.\" 각다귀가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "\"It's all the same to me,\" replied the Bull.",
+      "ko": "\"나한테는 아무래도 상관없어.\" 황소가 대답했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "\"I did not even know you were there.\"",
+      "ko": "\"나는 네가 거기 있는 줄도 몰랐거든.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p4",
+      "en": "We are often of greater importance in our own eyes than in the eyes of our neighbor.",
+      "ko": "우리는 흔히 이웃의 눈에 비친 것보다 자기 눈에 비친 자신을 더 중요하게 여긴다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p5",
+      "en": "The smaller the mind the greater the conceit.",
+      "ko": "마음이 작을수록 자만심은 더 크다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "settle on",
+      "pos": "phrasal-verb",
+      "meaningKo": "~에 내려앉다",
+      "ipa": "/ˈsɛtəl ɑn/",
+      "synonyms": [
+        "land on",
+        "alight on"
+      ],
+      "matchText": "settled on",
+      "sentenceId": "s1",
+      "example": {
+        "en": "A butterfly settled on the flower.",
+        "ko": "나비 한 마리가 꽃에 내려앉았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "make ready to",
+      "pos": "phrase",
+      "meaningKo": "~할 준비를 하다",
+      "ipa": "/meɪk ˈrɛdi tu/",
+      "synonyms": [
+        "get ready to",
+        "prepare to"
+      ],
+      "matchText": "made ready to",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The birds made ready to fly south.",
+        "ko": "새들은 남쪽으로 날아갈 준비를 했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "beg someone's pardon",
+      "pos": "idiom",
+      "meaningKo": "~에게 용서를 빌다, 사과하다",
+      "ipa": "/bɛɡ ˈsʌmwʌnz ˈpɑrdən/",
+      "synonyms": [
+        "apologize",
+        "say sorry"
+      ],
+      "matchText": "begged the Bull's pardon",
+      "sentenceId": "s3",
+      "example": {
+        "en": "He begged my pardon for stepping on my foot.",
+        "ko": "그는 내 발을 밟은 것에 대해 나에게 사과했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "all the same",
+      "pos": "idiom",
+      "meaningKo": "(어느 쪽이든) 상관없는, 마찬가지인",
+      "ipa": "/ɔl ðə seɪm/",
+      "synonyms": [
+        "no matter",
+        "no different"
+      ],
+      "matchText": "all the same",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Tea or coffee? It's all the same to me.",
+        "ko": "차, 아니면 커피? 나는 아무거나 상관없어."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "conceit",
+      "pos": "noun",
+      "meaningKo": "자만심, 우쭐함",
+      "ipa": "/kənˈsit/",
+      "synonyms": [
+        "vanity",
+        "pride",
+        "arrogance"
+      ],
+      "matchText": "conceit",
+      "sentenceId": "s8",
+      "example": {
+        "en": "His conceit made him unpopular.",
+        "ko": "그는 자만심 때문에 인기가 없었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Gnat",
+          "role": "S",
+          "sub": false,
+          "ko": "각다귀 한 마리가"
+        },
+        {
+          "text": "flew",
+          "role": "V",
+          "sub": false,
+          "ko": "날아갔다"
+        },
+        {
+          "text": "over the meadow",
+          "role": "M",
+          "sub": false,
+          "ko": "풀밭 위로"
+        },
+        {
+          "text": "with much buzzing",
+          "role": "M",
+          "sub": false,
+          "ko": "요란하게 윙윙거리며"
+        },
+        {
+          "text": "for so small a creature",
+          "role": "M",
+          "sub": false,
+          "ko": "그렇게 작은 생물치고는"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "settled",
+          "role": "V",
+          "sub": false,
+          "ko": "내려앉았다"
+        },
+        {
+          "text": "on the tip of one of the horns of a Bull.",
+          "role": "M",
+          "sub": false,
+          "ko": "황소의 뿔 하나의 끝에"
+        }
+      ],
+      "skeleton": "A Gnat flew ... and settled ...",
+      "explanation": "주어 A Gnat 하나에 동사 두 개(flew, settled)가 and로 이어져 있어요. 'for so small a creature'의 for는 '~치고는'이라는 뜻이에요. 'so + 형용사 + a + 명사' 어순(so small a creature)도 눈여겨보세요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "before",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하기 전에"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "left",
+          "role": "V",
+          "sub": true,
+          "ko": "떠나기"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "begged",
+          "role": "V",
+          "sub": false,
+          "ko": "빌었다"
+        },
+        {
+          "text": "the Bull's pardon",
+          "role": "O",
+          "sub": false,
+          "ko": "황소의 용서를"
+        },
+        {
+          "text": "for having used his horn for a resting place.",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 뿔을 쉼터로 쓴 것에 대해"
+        }
+      ],
+      "skeleton": "he begged the Bull's pardon",
+      "explanation": "'before he left'는 시간을 나타내는 부사절이고, 뼈대는 'he begged the Bull's pardon(그는 황소에게 용서를 빌었다)'이에요. 'for having used ~'는 이유를 나타내요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "The smaller",
+          "role": "C",
+          "sub": true,
+          "ko": "더 작을수록"
+        },
+        {
+          "text": "the mind",
+          "role": "S",
+          "sub": true,
+          "ko": "마음이"
+        },
+        {
+          "text": "the greater",
+          "role": "C",
+          "sub": false,
+          "ko": "더 크다"
+        },
+        {
+          "text": "the conceit.",
+          "role": "S",
+          "sub": false,
+          "ko": "자만심은"
+        }
+      ],
+      "skeleton": "The smaller the mind, the greater the conceit.",
+      "explanation": "'The 비교급 ~, the 비교급 …' 구조예요. 원래는 'The smaller the mind is, the greater the conceit is'인데 be동사가 생략됐어요. 앞부분이 조건, 뒷부분이 결과예요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "동명사의 완료형 having + 과거분사",
+      "tags": [
+        "동명사",
+        "시제"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "for having used"
+      ],
+      "explanation": "전치사(for) 뒤에는 동사가 -ing(동명사) 형태로 와요. 'having used'처럼 having + 과거분사를 쓰면 '(사과하는 시점보다) 이미 ~한 것'을 나타내요. 뿔을 쓴 일이 사과하기 전에 일어났다는 뜻이에요.",
+      "example": {
+        "en": "Thank you for having helped me yesterday.",
+        "ko": "어제 저를 도와주셔서 고마워요."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "사역동사 have + 목적어 + 동사원형",
+      "tags": [
+        "to부정사",
+        "어순"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "have me go"
+      ],
+      "explanation": "'have + 사람 + 동사원형'은 '(사람)이 ~하게 하다'라는 뜻이에요. 'have me go'는 '내가 가게 하다'예요. 이때 go 앞에 to를 쓰지 않아요.",
+      "example": {
+        "en": "Mom had me clean my room.",
+        "ko": "엄마는 내가 방을 치우게 하셨다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "the + 비교급, the + 비교급",
+      "tags": [
+        "비교",
+        "생략"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "The smaller",
+        "the greater"
+      ],
+      "explanation": "'~할수록 더 …하다'라는 뜻이에요. 속담이나 교훈에서는 be동사를 자주 생략해요.",
+      "example": {
+        "en": "The more you read, the more you learn.",
+        "ko": "더 많이 읽을수록 더 많이 배운다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "gnat": {
+      "lemma": "gnat",
+      "pos": "noun",
+      "ko": "각다귀, 작은 날벌레",
+      "form": null,
+      "synonyms": [
+        "midge",
+        "fly"
+      ],
+      "ipa": "/næt/"
+    },
+    "flew": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "날다, 날아가다",
+      "form": "과거형",
+      "synonyms": [
+        "soar",
+        "wing"
+      ],
+      "ipa": "/fluː/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "~위로, ~위를",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "meadow": {
+      "lemma": "meadow",
+      "pos": "noun",
+      "ko": "풀밭, 목초지",
+      "form": null,
+      "synonyms": [
+        "field",
+        "pasture"
+      ],
+      "ipa": "/ˈmɛˌdoʊ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~하며, ~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "buzzing": {
+      "lemma": "buzz",
+      "pos": "noun",
+      "ko": "윙윙거림 (윙윙거리는 소리)",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "humming",
+        "droning"
+      ],
+      "ipa": "/ˈbʌzɪŋ/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~치고는; ~을 위해; ~에 대해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게, 아주",
+      "form": null,
+      "synonyms": [
+        "such",
+        "very"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "little",
+        "tiny"
+      ],
+      "ipa": "/smɔːl/"
+    },
+    "creature": {
+      "lemma": "creature",
+      "pos": "noun",
+      "ko": "생물, 생명체",
+      "form": null,
+      "synonyms": [
+        "animal",
+        "being"
+      ],
+      "ipa": "/ˈkriːtʃər/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "settled": {
+      "lemma": "settle",
+      "pos": "verb",
+      "ko": "내려앉다",
+      "form": "과거형",
+      "synonyms": [
+        "land",
+        "alight"
+      ],
+      "ipa": "/ˈsɛtəld/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "tip": {
+      "lemma": "tip",
+      "pos": "noun",
+      "ko": "끝, 끝부분",
+      "form": null,
+      "synonyms": [
+        "end",
+        "point"
+      ],
+      "ipa": "/tɪp/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "horns": {
+      "lemma": "horn",
+      "pos": "noun",
+      "ko": "뿔",
+      "form": "복수형",
+      "ipa": "/hɔːrnz/"
+    },
+    "bull": {
+      "lemma": "bull",
+      "pos": "noun",
+      "ko": "황소",
+      "form": null,
+      "synonyms": [
+        "ox"
+      ],
+      "ipa": "/bʊl/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "conjunction",
+      "ko": "~한 후에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (그가)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사) 과거완료",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "rested": {
+      "lemma": "rest",
+      "pos": "verb",
+      "ko": "쉬다",
+      "form": "과거분사",
+      "synonyms": [
+        "relax",
+        "pause"
+      ],
+      "ipa": "/ˈrɛstəd/"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "ko": "짧은",
+      "form": null,
+      "synonyms": [
+        "brief"
+      ],
+      "ipa": "/ʃɔːrt/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간, 동안",
+      "form": null,
+      "synonyms": [
+        "while",
+        "period"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make ready) 준비하다",
+      "form": "과거형",
+      "synonyms": [
+        "get"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "ready": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "ko": "준비된",
+      "form": null,
+      "synonyms": [
+        "prepared",
+        "set"
+      ],
+      "ipa": "/ˈrɛdi/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to + 동사원형) ~하려고, ~하기; ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "fly": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "날다, 날아가다",
+      "form": null,
+      "synonyms": [
+        "soar",
+        "flit"
+      ],
+      "ipa": "/flaɪ/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "멀리, 떠나서",
+      "form": null,
+      "synonyms": [
+        "off"
+      ],
+      "ipa": "/əˈweɪ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만, 그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "떠나다",
+      "form": "과거형",
+      "synonyms": [
+        "depart",
+        "go"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "begged": {
+      "lemma": "beg",
+      "pos": "verb",
+      "ko": "간청하다, (용서를) 빌다",
+      "form": "과거형",
+      "synonyms": [
+        "ask",
+        "plead"
+      ],
+      "ipa": "/bɛɡd/"
+    },
+    "bull's": {
+      "lemma": "bull",
+      "pos": "noun",
+      "ko": "황소의",
+      "form": "소유격",
+      "ipa": "/bʊlz/"
+    },
+    "pardon": {
+      "lemma": "pardon",
+      "pos": "noun",
+      "ko": "용서",
+      "form": null,
+      "synonyms": [
+        "forgiveness"
+      ],
+      "ipa": "/ˈpɑːrdən/"
+    },
+    "having": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(having + 과거분사) ~한 것",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈhævɪŋ/"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "쓰다, 사용하다",
+      "form": "과거분사",
+      "synonyms": [
+        "employ"
+      ],
+      "ipa": "/juːzd/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "horn": {
+      "lemma": "horn",
+      "pos": "noun",
+      "ko": "뿔",
+      "form": null,
+      "ipa": "/hɔːrn/"
+    },
+    "resting": {
+      "lemma": "rest",
+      "pos": "verb",
+      "ko": "쉬는 (resting place: 쉼터)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "relaxing"
+      ],
+      "ipa": "/ˈrɛstɪŋ/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "ko": "장소, 곳",
+      "form": null,
+      "synonyms": [
+        "spot",
+        "site"
+      ],
+      "ipa": "/pleɪs/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "~임에 틀림없다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~하다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우, 아주",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "glad": {
+      "lemma": "glad",
+      "pos": "adjective",
+      "ko": "기쁜",
+      "form": null,
+      "synonyms": [
+        "happy",
+        "pleased"
+      ],
+      "ipa": "/ɡlæd/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(have + 사람 + 동사원형) ~하게 하다",
+      "form": null,
+      "synonyms": [
+        "let",
+        "get"
+      ],
+      "ipa": "/hæv/"
+    },
+    "me": {
+      "lemma": "me",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": null,
+      "ipa": "/miː/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다, 떠나다",
+      "form": null,
+      "synonyms": [
+        "leave",
+        "depart"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 지금",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "it's": {
+      "lemma": "it is",
+      "pos": "phrase",
+      "ko": "그것은 ~이다",
+      "form": "줄임말",
+      "ipa": "/ɪts/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "(all the same) 완전히, 아주",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "same": {
+      "lemma": "same",
+      "pos": "adjective",
+      "ko": "같은, 마찬가지인",
+      "form": null,
+      "synonyms": [
+        "equal",
+        "identical"
+      ],
+      "ipa": "/seɪm/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "answer",
+        "respond"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나 (내가)",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "even": {
+      "lemma": "even",
+      "pos": "adverb",
+      "ko": "~조차, ~도",
+      "form": null,
+      "ipa": "/ˈiːvɪn/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "realize",
+        "notice"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리 (우리가)",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형(복수)",
+      "ipa": "/ɑːr/"
+    },
+    "often": {
+      "lemma": "often",
+      "pos": "adverb",
+      "ko": "흔히, 자주",
+      "form": null,
+      "synonyms": [
+        "frequently",
+        "usually"
+      ],
+      "ipa": "/ˈɔːfən/"
+    },
+    "greater": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "더 큰, 더 많은",
+      "form": "비교급",
+      "synonyms": [
+        "bigger",
+        "larger"
+      ],
+      "ipa": "/ˈɡreɪtər/"
+    },
+    "importance": {
+      "lemma": "importance",
+      "pos": "noun",
+      "ko": "중요성",
+      "form": null,
+      "synonyms": [
+        "significance",
+        "value"
+      ],
+      "ipa": "/ˌɪmˈpɔːrtəns/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~안에서, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "ipa": "/oʊn/"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈; (in one's eyes) ~가 보기에",
+      "form": "복수형",
+      "synonyms": [
+        "view",
+        "sight"
+      ],
+      "ipa": "/aɪz/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "neighbor": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "ko": "이웃",
+      "form": null,
+      "synonyms": [
+        "neighbour",
+        "fellow"
+      ],
+      "ipa": "/ˈneɪbər/"
+    },
+    "smaller": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "더 작은",
+      "form": "비교급",
+      "synonyms": [
+        "littler",
+        "narrower"
+      ],
+      "ipa": "/ˈsmɔːlər/"
+    },
+    "mind": {
+      "lemma": "mind",
+      "pos": "noun",
+      "ko": "마음, 생각",
+      "form": null,
+      "synonyms": [
+        "spirit",
+        "heart"
+      ],
+      "ipa": "/maɪnd/"
+    },
+    "conceit": {
+      "lemma": "conceit",
+      "pos": "noun",
+      "ko": "자만심, 우쭐함",
+      "form": null,
+      "synonyms": [
+        "vanity",
+        "pride"
+      ],
+      "ipa": "/kənˈsiːt/"
+    }
+  }
+}
