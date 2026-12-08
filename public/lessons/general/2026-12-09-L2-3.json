@@ -1,0 +1,1484 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-09-L2-3",
+  "date": "2026-12-09",
+  "level": 2,
+  "title": "The Monkey and the Cat",
+  "titleKo": "원숭이와 고양이",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "1~4단락 발췌 (\"Once upon a time...\" ~ \"...the Monkey ate them up.\"). 주인이 들어오는 마지막 단락과 끝의 교훈은 제외. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_16_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_16_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Lee Smalley",
+    "durationSec": 226,
+    "startSec": 18,
+    "endSec": 78,
+    "note": "LibriVox The Aesop for Children, 16번 트랙(우화 61~64번 묶음, 3:46, 첫 번째 우화) 중 해당 우화의 앞부분(1~4단락). 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 182,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "옛날 옛적에 고양이 한 마리와 원숭이 한 마리가 같은 집에서 애완동물로 살았다. 둘은 아주 친한 친구여서 늘 함께 온갖 말썽을 부렸다. 둘이 무엇보다 많이 생각하는 듯한 것은 먹을 것을 구하는 일이었고, 그것을 어떻게 구하든 별로 상관하지 않았다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "어느 날 둘은 난롯가에 앉아 화롯바닥에서 밤 몇 알이 구워지는 것을 지켜보고 있었다. 그것을 어떻게 꺼내느냐가 문제였다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6",
+        "s7"
+      ],
+      "ko": "\"내가 기꺼이 꺼내고 싶지만,\" 꾀 많은 원숭이가 말했다. \"너는 그런 일에 나보다 훨씬 더 솜씨가 좋잖아. 네가 꺼내면 내가 우리 둘이 나눌게.\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "ko": "고양이는 아주 조심스럽게 앞발을 뻗어 타다 남은 재를 조금 밀어 놓고는, 재빨리 앞발을 다시 거두었다. 그러고는 다시 해 보았는데, 이번에는 밤 한 알을 불에서 반쯤 끄집어냈다. 세 번째에 고양이는 밤을 꺼냈다. 고양이는 이 일을 여러 번 되풀이했는데, 그때마다 앞발을 심하게 그슬렸다. 고양이가 불에서 밤을 꺼내는 족족 원숭이가 그것을 먹어 치웠다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Once upon a time a Cat and a Monkey lived as pets in the same house.",
+      "ko": "옛날 옛적에 고양이 한 마리와 원숭이 한 마리가 같은 집에서 애완동물로 살았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "They were great friends and were constantly in all sorts of mischief together.",
+      "ko": "둘은 아주 친한 친구여서 늘 함께 온갖 말썽을 부렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "What they seemed to think of more than anything else was to get something to eat, and it did not matter much to them how they got it.",
+      "ko": "둘이 무엇보다 많이 생각하는 듯한 것은 먹을 것을 구하는 일이었고, 그것을 어떻게 구하든 별로 상관하지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "One day they were sitting by the fire, watching some chestnuts roasting on the hearth.",
+      "ko": "어느 날 둘은 난롯가에 앉아 화롯바닥에서 밤 몇 알이 구워지는 것을 지켜보고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "How to get them was the question.",
+      "ko": "그것을 어떻게 꺼내느냐가 문제였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "\"I would gladly get them,\" said the cunning Monkey, \"but you are much more skillful at such things than I am.",
+      "ko": "\"내가 기꺼이 꺼내고 싶지만,\" 꾀 많은 원숭이가 말했다. \"너는 그런 일에 나보다 훨씬 더 솜씨가 좋잖아.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "Pull them out and I'll divide them between us.\"",
+      "ko": "네가 꺼내면 내가 우리 둘이 나눌게.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "Pussy stretched out her paw very carefully, pushed aside some of the cinders, and drew back her paw very quickly.",
+      "ko": "고양이는 아주 조심스럽게 앞발을 뻗어 타다 남은 재를 조금 밀어 놓고는, 재빨리 앞발을 다시 거두었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "Then she tried it again, this time pulling a chestnut half out of the fire.",
+      "ko": "그러고는 다시 해 보았는데, 이번에는 밤 한 알을 불에서 반쯤 끄집어냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "A third time and she drew out the chestnut.",
+      "ko": "세 번째에 고양이는 밤을 꺼냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p4",
+      "en": "This performance she went through several times, each time singeing her paw severely.",
+      "ko": "고양이는 이 일을 여러 번 되풀이했는데, 그때마다 앞발을 심하게 그슬렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p4",
+      "en": "As fast as she pulled the chestnuts out of the fire, the Monkey ate them up.",
+      "ko": "고양이가 불에서 밤을 꺼내는 족족 원숭이가 그것을 먹어 치웠다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "mischief",
+      "pos": "noun",
+      "meaningKo": "장난, 말썽",
+      "ipa": "/ˈmɪstʃɪf/",
+      "synonyms": [
+        "trouble",
+        "naughtiness",
+        "pranks"
+      ],
+      "matchText": "mischief",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The twins are always getting into mischief.",
+        "ko": "그 쌍둥이는 늘 말썽을 부린다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "cunning",
+      "pos": "adjective",
+      "meaningKo": "교활한, 꾀 많은",
+      "ipa": "/ˈkʌnɪŋ/",
+      "synonyms": [
+        "sly",
+        "crafty",
+        "clever"
+      ],
+      "matchText": "cunning",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The cunning fox tricked the crow.",
+        "ko": "교활한 여우가 까마귀를 속였다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "skillful",
+      "pos": "adjective",
+      "meaningKo": "솜씨 좋은, 능숙한",
+      "ipa": "/ˈskɪlfəl/",
+      "synonyms": [
+        "skilled",
+        "handy",
+        "expert"
+      ],
+      "matchText": "skillful",
+      "sentenceId": "s6",
+      "example": {
+        "en": "She is skillful at drawing.",
+        "ko": "그녀는 그림 그리기에 능숙하다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "go through",
+      "pos": "phrasal-verb",
+      "meaningKo": "(일·과정을) 거치다, 해내다",
+      "ipa": "/ɡoʊ θru/",
+      "synonyms": [
+        "carry out",
+        "perform",
+        "repeat"
+      ],
+      "matchText": "went through",
+      "sentenceId": "s11",
+      "example": {
+        "en": "We went through the plan again.",
+        "ko": "우리는 그 계획을 다시 한 번 짚어 보았다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "singe",
+      "pos": "verb",
+      "meaningKo": "(겉을) 그슬리다, 살짝 태우다",
+      "ipa": "/sɪndʒ/",
+      "synonyms": [
+        "scorch",
+        "burn",
+        "sear"
+      ],
+      "matchText": "singeing",
+      "sentenceId": "s11",
+      "example": {
+        "en": "He singed his hair on the candle.",
+        "ko": "그는 촛불에 머리카락을 그슬렸다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "What",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하는 것은"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "seemed to think of",
+          "role": "V",
+          "sub": true,
+          "ko": "생각하는 것 같았던"
+        },
+        {
+          "text": "more than anything else",
+          "role": "M",
+          "sub": true,
+          "ko": "다른 무엇보다 더"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~이었다"
+        },
+        {
+          "text": "to get something to eat,",
+          "role": "C",
+          "sub": false,
+          "ko": "먹을 것을 구하는 일"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "(가주어)"
+        },
+        {
+          "text": "did not matter",
+          "role": "V",
+          "sub": false,
+          "ko": "상관이 없었다"
+        },
+        {
+          "text": "much",
+          "role": "M",
+          "sub": false,
+          "ko": "별로"
+        },
+        {
+          "text": "to them",
+          "role": "M",
+          "sub": false,
+          "ko": "그들에게는"
+        },
+        {
+          "text": "how",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "어떻게"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "got it.",
+          "role": "V",
+          "sub": true,
+          "ko": "그것을 구하는지"
+        }
+      ],
+      "skeleton": "What they seemed to think of ... was to get something to eat",
+      "explanation": "앞부분은 'What + 주어 + 동사' 덩어리 전체가 주어예요(관계대명사 what = ~하는 것). 뒷부분은 it이 가주어이고, 진짜 주어는 'how they got it(그것을 어떻게 구하는지)'이에요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "Pussy",
+          "role": "S",
+          "sub": false,
+          "ko": "고양이는"
+        },
+        {
+          "text": "stretched out",
+          "role": "V",
+          "sub": false,
+          "ko": "뻗었다"
+        },
+        {
+          "text": "her paw",
+          "role": "O",
+          "sub": false,
+          "ko": "앞발을"
+        },
+        {
+          "text": "very carefully,",
+          "role": "M",
+          "sub": false,
+          "ko": "아주 조심스럽게"
+        },
+        {
+          "text": "pushed aside",
+          "role": "V",
+          "sub": false,
+          "ko": "옆으로 밀어 놓았다"
+        },
+        {
+          "text": "some of the cinders,",
+          "role": "O",
+          "sub": false,
+          "ko": "타다 남은 재 일부를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "drew back",
+          "role": "V",
+          "sub": false,
+          "ko": "거두었다"
+        },
+        {
+          "text": "her paw",
+          "role": "O",
+          "sub": false,
+          "ko": "앞발을"
+        },
+        {
+          "text": "very quickly.",
+          "role": "M",
+          "sub": false,
+          "ko": "아주 재빨리"
+        }
+      ],
+      "skeleton": "Pussy stretched out ..., pushed aside ..., and drew back ...",
+      "explanation": "주어 하나(Pussy)에 동사 세 개가 'A, B, and C' 형태로 나란히 이어져요. 고양이가 한 동작을 순서대로 보여 주는 문장이에요. Pussy는 고양이를 부르는 애칭이에요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s11",
+      "chunks": [
+        {
+          "text": "This performance",
+          "role": "O",
+          "sub": false,
+          "ko": "이 일을"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "went through",
+          "role": "V",
+          "sub": false,
+          "ko": "해냈다"
+        },
+        {
+          "text": "several times,",
+          "role": "M",
+          "sub": false,
+          "ko": "여러 번"
+        },
+        {
+          "text": "each time singeing her paw severely.",
+          "role": "M",
+          "sub": false,
+          "ko": "그때마다 앞발을 심하게 그슬리며"
+        }
+      ],
+      "skeleton": "she went through this performance",
+      "explanation": "원래 어순은 'She went through this performance several times'인데, 목적어 'This performance'를 강조하려고 문장 맨 앞으로 옮겼어요. 'each time singeing ~'은 그때마다 함께 일어난 일을 덧붙이는 분사구문이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "관계대명사 what (~하는 것)",
+      "tags": [
+        "관계사",
+        "명사절"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "What they seemed to think of"
+      ],
+      "explanation": "what은 선행사를 품은 관계대명사로 '~하는 것'이라는 뜻이에요. 'What they seemed to think of'는 '그들이 생각하는 것 같았던 것'으로, 문장 전체의 주어 역할을 해요.",
+      "example": {
+        "en": "What I want is a cup of tea.",
+        "ko": "내가 원하는 것은 차 한 잔이다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "의문사 + to부정사",
+      "tags": [
+        "to부정사",
+        "명사절"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "How to get them"
+      ],
+      "explanation": "'how to + 동사원형'은 '어떻게 ~할지, ~하는 방법'이라는 뜻의 명사구예요. 여기서는 'How to get them(그것을 어떻게 꺼낼지)'이 문장의 주어예요.",
+      "example": {
+        "en": "I don't know how to swim.",
+        "ko": "나는 수영하는 방법을 모른다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "목적어를 앞으로: 강조 어순",
+      "tags": [
+        "어순",
+        "강조"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "This performance she went through"
+      ],
+      "explanation": "영어는 보통 '주어 + 동사 + 목적어' 순서지만, 강조하고 싶은 목적어를 맨 앞에 둘 수 있어요. 'This performance she went through'는 '바로 이 일을 그녀는 해냈다'는 느낌이에요.",
+      "example": {
+        "en": "This song I will never forget.",
+        "ko": "이 노래만은 나는 절대 잊지 못할 것이다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(once upon a time) 옛날 옛적에",
+      "form": null,
+      "ipa": "/wʌns/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~에 (once upon a time: 옛날에)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 번",
+      "form": null,
+      "synonyms": [
+        "occasion"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "cat": {
+      "lemma": "cat",
+      "pos": "noun",
+      "ko": "고양이",
+      "form": null,
+      "synonyms": [
+        "kitty",
+        "pussy"
+      ],
+      "ipa": "/kæt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "monkey": {
+      "lemma": "monkey",
+      "pos": "noun",
+      "ko": "원숭이",
+      "form": null,
+      "synonyms": [
+        "ape"
+      ],
+      "ipa": "/ˈmʌŋki/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": "과거형",
+      "synonyms": [
+        "dwelt",
+        "resided"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "preposition",
+      "ko": "~로서; (as fast as) ~하자마자, ~하는 대로",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "pets": {
+      "lemma": "pet",
+      "pos": "noun",
+      "ko": "애완동물",
+      "form": "복수형",
+      "synonyms": [
+        "companions"
+      ],
+      "ipa": "/pɛts/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "same": {
+      "lemma": "same",
+      "pos": "adjective",
+      "ko": "같은",
+      "form": null,
+      "synonyms": [
+        "identical"
+      ],
+      "ipa": "/seɪm/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "home"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들 (그들이)",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형(복수)",
+      "ipa": "/wɜːr/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "(great friends) 아주 친한",
+      "form": null,
+      "synonyms": [
+        "close",
+        "good"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "friends": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": "복수형",
+      "synonyms": [
+        "companions",
+        "pals"
+      ],
+      "ipa": "/frɛndz/"
+    },
+    "constantly": {
+      "lemma": "constantly",
+      "pos": "adverb",
+      "ko": "끊임없이, 늘",
+      "form": null,
+      "synonyms": [
+        "always",
+        "continually"
+      ],
+      "ipa": "/ˈkɑːnstəntli/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든, 온갖",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "sorts": {
+      "lemma": "sort",
+      "pos": "noun",
+      "ko": "종류 (all sorts of: 온갖)",
+      "form": "복수형",
+      "synonyms": [
+        "kinds",
+        "types"
+      ],
+      "ipa": "/sɔːrts/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "mischief": {
+      "lemma": "mischief",
+      "pos": "noun",
+      "ko": "장난, 말썽",
+      "form": null,
+      "synonyms": [
+        "trouble",
+        "pranks"
+      ],
+      "ipa": "/ˈmɪstʃəf/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "seemed": {
+      "lemma": "seem",
+      "pos": "verb",
+      "ko": "~인 것 같다",
+      "form": "과거형",
+      "synonyms": [
+        "appeared"
+      ],
+      "ipa": "/siːmd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to + 동사원형) ~하는 것, ~할; ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다 (think of: ~을 생각하다)",
+      "form": null,
+      "synonyms": [
+        "consider",
+        "dwell on"
+      ],
+      "ipa": "/θɪŋk/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더",
+      "form": "비교급",
+      "ipa": "/mɔːr/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "anything": {
+      "lemma": "anything",
+      "pos": "pronoun",
+      "ko": "무엇이든",
+      "form": null,
+      "ipa": "/ˈɛniˌθɪŋ/"
+    },
+    "else": {
+      "lemma": "else",
+      "pos": "adverb",
+      "ko": "그 밖의, 다른",
+      "form": null,
+      "ipa": "/ɛls/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻다, 구하다; 꺼내다",
+      "form": null,
+      "synonyms": [
+        "obtain",
+        "fetch"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "ko": "무언가",
+      "form": null,
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": null,
+      "synonyms": [
+        "consume"
+      ],
+      "ipa": "/iːt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것; (가주어)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "verb",
+      "ko": "중요하다, 상관있다",
+      "form": null,
+      "synonyms": [
+        "count",
+        "be important"
+      ],
+      "ipa": "/ˈmætər/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "많이, 훨씬",
+      "form": null,
+      "synonyms": [
+        "greatly",
+        "far"
+      ],
+      "ipa": "/mʌtʃ/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들에게, 그것들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "어떻게",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻다, 구하다",
+      "form": "과거형",
+      "synonyms": [
+        "obtained",
+        "acquired"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느, 한",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "sitting": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉아 있다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "resting"
+      ],
+      "ipa": "/ˈsɪtɪŋ/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~옆에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "fire": {
+      "lemma": "fire",
+      "pos": "noun",
+      "ko": "불, 난롯불",
+      "form": null,
+      "synonyms": [
+        "flames",
+        "hearth"
+      ],
+      "ipa": "/ˈfaɪər/"
+    },
+    "watching": {
+      "lemma": "watch",
+      "pos": "verb",
+      "ko": "지켜보다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "observing",
+        "eyeing"
+      ],
+      "ipa": "/ˈwɑːtʃɪŋ/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "몇몇의, 일부",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "chestnuts": {
+      "lemma": "chestnut",
+      "pos": "noun",
+      "ko": "밤",
+      "form": "복수형",
+      "synonyms": [
+        "nuts"
+      ],
+      "ipa": "/ˈtʃɛsnəts/"
+    },
+    "roasting": {
+      "lemma": "roast",
+      "pos": "verb",
+      "ko": "구워지다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "baking",
+        "toasting"
+      ],
+      "ipa": "/ˈroʊstɪŋ/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~위에서",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "hearth": {
+      "lemma": "hearth",
+      "pos": "noun",
+      "ko": "난로 바닥, 화롯가",
+      "form": null,
+      "synonyms": [
+        "fireplace",
+        "fireside"
+      ],
+      "ipa": "/hɑːrθ/"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "noun",
+      "ko": "문제, 질문",
+      "form": null,
+      "synonyms": [
+        "problem",
+        "issue"
+      ],
+      "ipa": "/ˈkwɛstʃən/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나 (내가)",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~하고 싶다, ~할 텐데",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "gladly": {
+      "lemma": "gladly",
+      "pos": "adverb",
+      "ko": "기꺼이",
+      "form": null,
+      "synonyms": [
+        "happily",
+        "willingly"
+      ],
+      "ipa": "/ˈɡlædli/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "remarked",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "cunning": {
+      "lemma": "cunning",
+      "pos": "adjective",
+      "ko": "교활한, 꾀 많은",
+      "form": null,
+      "synonyms": [
+        "sly",
+        "crafty"
+      ],
+      "ipa": "/ˈkʌnɪŋ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형",
+      "ipa": "/ɑːr/"
+    },
+    "skillful": {
+      "lemma": "skillful",
+      "pos": "adjective",
+      "ko": "솜씨 좋은, 능숙한",
+      "form": null,
+      "synonyms": [
+        "skilled",
+        "handy"
+      ],
+      "ipa": "/ˈskɪlfəl/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (be skillful at: ~을 잘하다)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "그런",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "일, 것",
+      "form": "복수형",
+      "synonyms": [
+        "tasks",
+        "matters"
+      ],
+      "ipa": "/θɪŋz/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형(1인칭)",
+      "ipa": "/æm/"
+    },
+    "pull": {
+      "lemma": "pull",
+      "pos": "verb",
+      "ko": "당기다, 끄집어내다",
+      "form": null,
+      "synonyms": [
+        "draw",
+        "drag"
+      ],
+      "ipa": "/pʊl/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로; (out of) ~에서",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "i'll": {
+      "lemma": "I will",
+      "pos": "phrase",
+      "ko": "나는 ~할게",
+      "form": "줄임말",
+      "ipa": "/aɪl/"
+    },
+    "divide": {
+      "lemma": "divide",
+      "pos": "verb",
+      "ko": "나누다",
+      "form": null,
+      "synonyms": [
+        "share",
+        "split"
+      ],
+      "ipa": "/dɪˈvaɪd/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~사이에서",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    },
+    "pussy": {
+      "lemma": "pussy",
+      "pos": "noun",
+      "ko": "야옹이 (고양이를 부르는 애칭)",
+      "form": null,
+      "synonyms": [
+        "kitty",
+        "cat"
+      ],
+      "ipa": "/ˈpʊsi/"
+    },
+    "stretched": {
+      "lemma": "stretch",
+      "pos": "verb",
+      "ko": "뻗다, 펴다",
+      "form": "과거형",
+      "synonyms": [
+        "reached",
+        "extended"
+      ],
+      "ipa": "/strɛtʃt/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "paw": {
+      "lemma": "paw",
+      "pos": "noun",
+      "ko": "(동물의) 발, 앞발",
+      "form": null,
+      "synonyms": [
+        "foot"
+      ],
+      "ipa": "/pɔː/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "carefully": {
+      "lemma": "carefully",
+      "pos": "adverb",
+      "ko": "조심스럽게",
+      "form": null,
+      "synonyms": [
+        "cautiously",
+        "gently"
+      ],
+      "ipa": "/ˈkɛrfəli/"
+    },
+    "pushed": {
+      "lemma": "push",
+      "pos": "verb",
+      "ko": "밀다 (push aside: 옆으로 밀어내다)",
+      "form": "과거형",
+      "synonyms": [
+        "moved",
+        "shoved"
+      ],
+      "ipa": "/pʊʃt/"
+    },
+    "aside": {
+      "lemma": "aside",
+      "pos": "adverb",
+      "ko": "옆으로, 한쪽으로",
+      "form": null,
+      "ipa": "/əˈsaɪd/"
+    },
+    "cinders": {
+      "lemma": "cinder",
+      "pos": "noun",
+      "ko": "타다 남은 재, 잉걸불",
+      "form": "복수형",
+      "synonyms": [
+        "embers",
+        "ashes"
+      ],
+      "ipa": "/ˈsɪndərz/"
+    },
+    "drew": {
+      "lemma": "draw",
+      "pos": "verb",
+      "ko": "당기다, 꺼내다 (draw back: 거두다)",
+      "form": "과거형",
+      "synonyms": [
+        "pulled",
+        "took"
+      ],
+      "ipa": "/druː/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "뒤로, 다시",
+      "form": null,
+      "ipa": "/bæk/"
+    },
+    "quickly": {
+      "lemma": "quickly",
+      "pos": "adverb",
+      "ko": "재빨리",
+      "form": null,
+      "synonyms": [
+        "fast",
+        "swiftly"
+      ],
+      "ipa": "/ˈkwɪkli/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러고는, 그다음에",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterward"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀 (그녀가)",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "tried": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "시도하다, 해 보다",
+      "form": "과거형",
+      "synonyms": [
+        "attempted"
+      ],
+      "ipa": "/traɪd/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "ipa": "/əˈɡɛn/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이, 이번",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "pulling": {
+      "lemma": "pull",
+      "pos": "verb",
+      "ko": "끄집어내다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "drawing",
+        "dragging"
+      ],
+      "ipa": "/ˈpʊlɪŋ/"
+    },
+    "chestnut": {
+      "lemma": "chestnut",
+      "pos": "noun",
+      "ko": "밤",
+      "form": null,
+      "synonyms": [
+        "nut"
+      ],
+      "ipa": "/ˈtʃɛˌsnʌt/"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "adverb",
+      "ko": "반쯤",
+      "form": null,
+      "synonyms": [
+        "partly"
+      ],
+      "ipa": "/hæf/"
+    },
+    "third": {
+      "lemma": "third",
+      "pos": "adjective",
+      "ko": "세 번째의",
+      "form": null,
+      "ipa": "/θɜːrd/"
+    },
+    "performance": {
+      "lemma": "performance",
+      "pos": "noun",
+      "ko": "행위, (해내는) 일",
+      "form": null,
+      "synonyms": [
+        "act",
+        "routine"
+      ],
+      "ipa": "/pərˈfɔːrməns/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(go through) 해내다, 거치다",
+      "form": "과거형",
+      "synonyms": [
+        "did",
+        "repeated"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "(go through) ~을 거쳐",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "ko": "여러, 몇몇의",
+      "form": null,
+      "ipa": "/ˈsɛvrəl/"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "번, 회",
+      "form": "복수형",
+      "ipa": "/taɪmz/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각의, 매",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "singeing": {
+      "lemma": "singe",
+      "pos": "verb",
+      "ko": "그슬리다, 살짝 태우다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "scorching",
+        "burning"
+      ],
+      "ipa": "/ˈsɪndʒɪŋ/"
+    },
+    "severely": {
+      "lemma": "severely",
+      "pos": "adverb",
+      "ko": "심하게",
+      "form": null,
+      "synonyms": [
+        "badly",
+        "seriously"
+      ],
+      "ipa": "/səˈvɪrli/"
+    },
+    "fast": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "ko": "빨리",
+      "form": null,
+      "synonyms": [
+        "quickly",
+        "soon"
+      ],
+      "ipa": "/fæst/"
+    },
+    "pulled": {
+      "lemma": "pull",
+      "pos": "verb",
+      "ko": "꺼내다",
+      "form": "과거형",
+      "synonyms": [
+        "drew",
+        "took"
+      ],
+      "ipa": "/pʊld/"
+    },
+    "ate": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다 (eat up: 먹어 치우다)",
+      "form": "과거형",
+      "synonyms": [
+        "devoured",
+        "consumed"
+      ],
+      "ipa": "/eɪt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(eat up) 다, 완전히",
+      "form": null,
+      "ipa": "/ʌp/"
+    }
+  }
+}
