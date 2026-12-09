@@ -1,0 +1,1770 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-10-L3-2",
+  "date": "2026-12-10",
+  "level": 3,
+  "title": "Snow-White and Rose-Red",
+  "titleKo": "흰눈이와 빨강장미",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy tale",
+    "sisters"
+  ],
+  "source": {
+    "work": "Grimms' Fairy Tales (Snow-White and Rose-Red)",
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Edgar Taylor and Marian Edwardes",
+    "year": 1823,
+    "edition": "Project Gutenberg #2591",
+    "url": "https://www.gutenberg.org/ebooks/2591",
+    "license": "public-domain",
+    "excerptNote": "'Snow-White and Rose-Red'(「흰눈이와 빨강장미」, 백설공주와는 다른 이야기) 첫 3개 단락 전체 (‘There was once a poor widow…’부터 ‘…sang whatever they knew.’까지, 235단어). 외딴 오두막의 과부와 두 장미나무를 닮은 두 딸, 서로 떨어지지 않으려는 자매와 숲속 짐승들이 그들을 믿고 따르는 모습을 그린 도입부 (밤에 숲에서 잠드는 넷째 단락부터는 뺌). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg2591.txt)에서 가져왔고 줄바꿈만 공백 하나로 이음. 곡선 작은따옴표와 세미콜론은 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/grimms_english_librivox/grimm_62_snowwhiterosered.mp3",
+    "mp3Low": "https://www.archive.org/download/grimms_english_librivox/grimm_62_snowwhiterosered_64kb.mp3",
+    "pageUrl": "https://librivox.org/fairy-tales-by-the-brothers-grimm/",
+    "reader": "Steve Andersen",
+    "durationSec": 983,
+    "startSec": 20,
+    "endSec": 100,
+    "note": "LibriVox Grimms' Fairy Tales (Version 1, 낭독 대본 PG #2591), 트랙 62 'Snow White and Rose Red'(전체 16:22, 낭독 Steve Andersen). 지문은 이야기 첫 세 단락으로, 안내 멘트·제목 뒤 약 0:20~1:40 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox 페이지와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 235,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "옛날에 외딴 오두막에 사는 가난한 과부가 있었습니다. 오두막 앞에는 정원이 있었고, 그 안에는 장미나무 두 그루가 서 있었는데, 하나는 하얀 장미를, 다른 하나는 빨간 장미를 피웠습니다. 그녀에게는 그 두 장미나무를 닮은 두 아이가 있었는데, 하나는 흰눈이, 다른 하나는 빨강장미라고 불렸습니다. 두 아이는 세상 어느 두 아이 못지않게 착하고 행복했으며 부지런하고 명랑했습니다. 다만 흰눈이가 빨강장미보다 더 조용하고 얌전했습니다. 빨강장미는 풀밭과 들판을 뛰어다니며 꽃을 찾고 나비 잡기를 더 좋아했지만, 흰눈이는 집에서 어머니 곁에 앉아 집안일을 돕거나, 할 일이 없을 때는 어머니에게 책을 읽어 드렸습니다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "두 아이는 서로를 무척 좋아해서 함께 밖에 나갈 때면 늘 손을 꼭 잡고 다녔습니다. 흰눈이가 “우리 서로 떠나지 말자.” 하고 말하면 빨강장미는 “우리가 살아 있는 한 절대로.” 하고 대답했고, 어머니는 “하나가 가진 것은 다른 하나와 꼭 나눠야 한단다.” 하고 덧붙이곤 했습니다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7",
+        "s8"
+      ],
+      "ko": "두 아이는 자주 둘이서만 숲속을 뛰어다니며 빨간 산딸기를 땄는데, 어떤 짐승도 아이들을 해치지 않았고 오히려 믿고 가까이 다가왔습니다. 어린 토끼는 아이들 손에서 양배추 잎을 받아먹곤 했고, 노루는 아이들 곁에서 풀을 뜯었으며, 수사슴은 아이들 옆을 즐겁게 뛰어 지나갔고, 새들은 나뭇가지에 가만히 앉아 아는 노래를 모두 불러 주었습니다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "There was once a poor widow who lived in a lonely cottage.",
+      "ko": "옛날에 외딴 오두막에 사는 가난한 과부가 있었습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "In front of the cottage was a garden wherein stood two rose-trees, one of which bore white and the other red roses.",
+      "ko": "오두막 앞에는 정원이 있었고, 그 안에는 장미나무 두 그루가 서 있었는데, 하나는 하얀 장미를, 다른 하나는 빨간 장미를 피웠습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "She had two children who were like the two rose-trees, and one was called Snow-white, and the other Rose-red.",
+      "ko": "그녀에게는 그 두 장미나무를 닮은 두 아이가 있었는데, 하나는 흰눈이, 다른 하나는 빨강장미라고 불렸습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "They were as good and happy, as busy and cheerful as ever two children in the world were, only Snow-white was more quiet and gentle than Rose-red.",
+      "ko": "두 아이는 세상 어느 두 아이 못지않게 착하고 행복했으며 부지런하고 명랑했습니다. 다만 흰눈이가 빨강장미보다 더 조용하고 얌전했습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "Rose-red liked better to run about in the meadows and fields seeking flowers and catching butterflies; but Snow-white sat at home with her mother, and helped her with her housework, or read to her when there was nothing to do.",
+      "ko": "빨강장미는 풀밭과 들판을 뛰어다니며 꽃을 찾고 나비 잡기를 더 좋아했지만, 흰눈이는 집에서 어머니 곁에 앉아 집안일을 돕거나, 할 일이 없을 때는 어머니에게 책을 읽어 드렸습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "The two children were so fond of one another that they always held each other by the hand when they went out together, and when Snow-white said: ‘We will not leave each other,’ Rose-red answered: ‘Never so long as we live,’ and their mother would add: ‘What one has she must share with the other.’",
+      "ko": "두 아이는 서로를 무척 좋아해서 함께 밖에 나갈 때면 늘 손을 꼭 잡고 다녔습니다. 흰눈이가 “우리 서로 떠나지 말자.” 하고 말하면 빨강장미는 “우리가 살아 있는 한 절대로.” 하고 대답했고, 어머니는 “하나가 가진 것은 다른 하나와 꼭 나눠야 한단다.” 하고 덧붙이곤 했습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "They often ran about the forest alone and gathered red berries, and no beasts did them any harm, but came close to them trustfully.",
+      "ko": "두 아이는 자주 둘이서만 숲속을 뛰어다니며 빨간 산딸기를 땄는데, 어떤 짐승도 아이들을 해치지 않았고 오히려 믿고 가까이 다가왔습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "The little hare would eat a cabbage-leaf out of their hands, the roe grazed by their side, the stag leapt merrily by them, and the birds sat still upon the boughs, and sang whatever they knew.",
+      "ko": "어린 토끼는 아이들 손에서 양배추 잎을 받아먹곤 했고, 노루는 아이들 곁에서 풀을 뜯었으며, 수사슴은 아이들 옆을 즐겁게 뛰어 지나갔고, 새들은 나뭇가지에 가만히 앉아 아는 노래를 모두 불러 주었습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "lonely",
+      "pos": "adjective",
+      "meaningKo": "외딴, 인적이 드문; 외로운",
+      "ipa": "/ˈloʊnli/",
+      "synonyms": [
+        "remote",
+        "isolated",
+        "solitary"
+      ],
+      "matchText": "lonely",
+      "sentenceId": "s1",
+      "example": {
+        "en": "They lived in a lonely house on the hill.",
+        "ko": "그들은 언덕 위 외딴 집에 살았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "cheerful",
+      "pos": "adjective",
+      "meaningKo": "명랑한, 쾌활한",
+      "ipa": "/ˈtʃɪrfəl/",
+      "synonyms": [
+        "merry",
+        "bright",
+        "jolly"
+      ],
+      "matchText": "cheerful",
+      "sentenceId": "s4",
+      "example": {
+        "en": "She is always cheerful in the morning.",
+        "ko": "그녀는 아침에 늘 명랑하다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "be fond of",
+      "pos": "phrase",
+      "meaningKo": "~을 좋아하다, 아끼다",
+      "ipa": "/bi ˈfɑnd əv/",
+      "synonyms": [
+        "like",
+        "love",
+        "care for"
+      ],
+      "matchText": "fond of",
+      "sentenceId": "s6",
+      "example": {
+        "en": "My grandfather is very fond of gardening.",
+        "ko": "우리 할아버지는 정원 가꾸기를 무척 좋아하신다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "share",
+      "pos": "verb",
+      "meaningKo": "나누다, 함께 쓰다",
+      "ipa": "/ʃɛr/",
+      "synonyms": [
+        "divide",
+        "split"
+      ],
+      "matchText": "share",
+      "sentenceId": "s6",
+      "example": {
+        "en": "Please share your snacks with your brother.",
+        "ko": "네 간식을 동생과 나눠 먹으렴."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "trustfully",
+      "pos": "adverb",
+      "meaningKo": "믿고, 의심 없이",
+      "ipa": "/ˈtrʌstfəli/",
+      "synonyms": [
+        "confidently",
+        "trustingly"
+      ],
+      "matchText": "trustfully",
+      "sentenceId": "s7",
+      "example": {
+        "en": "The puppy looked up at me trustfully.",
+        "ko": "강아지가 나를 믿는 눈빛으로 올려다보았다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "In front of the cottage",
+          "role": "M",
+          "sub": false,
+          "ko": "오두막 앞에"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "있었다"
+        },
+        {
+          "text": "a garden",
+          "role": "S",
+          "sub": false,
+          "ko": "정원이"
+        },
+        {
+          "text": "wherein",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 안에"
+        },
+        {
+          "text": "stood",
+          "role": "V",
+          "sub": true,
+          "ko": "서 있었다"
+        },
+        {
+          "text": "two rose-trees,",
+          "role": "S",
+          "sub": true,
+          "ko": "장미나무 두 그루가,"
+        },
+        {
+          "text": "one of which",
+          "role": "S",
+          "sub": true,
+          "ko": "그중 하나는"
+        },
+        {
+          "text": "bore",
+          "role": "V",
+          "sub": true,
+          "ko": "피웠다"
+        },
+        {
+          "text": "white",
+          "role": "O",
+          "sub": true,
+          "ko": "하얀 장미를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "the other",
+          "role": "S",
+          "sub": true,
+          "ko": "다른 하나는"
+        },
+        {
+          "text": "red roses.",
+          "role": "O",
+          "sub": true,
+          "ko": "빨간 장미를"
+        }
+      ],
+      "skeleton": "a garden was (in front of the cottage)",
+      "explanation": "장소 부사구(In front of the cottage)가 앞에 나오면서 주어와 동사가 뒤바뀐 문장이다(A garden was in front of the cottage → In front of the cottage was a garden). wherein(= in which) 절 안에서도 stood two rose-trees로 동사가 주어 앞에 왔다. one of which bore white (roses) and the other (bore) red roses에서는 반복되는 말이 생략되었다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "They",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": false,
+          "ko": "~이었다"
+        },
+        {
+          "text": "as good and happy, as busy and cheerful",
+          "role": "C",
+          "sub": false,
+          "ko": "착하고 행복하며 부지런하고 명랑했다"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~만큼"
+        },
+        {
+          "text": "ever two children",
+          "role": "S",
+          "sub": true,
+          "ko": "세상 어느 두 아이가"
+        },
+        {
+          "text": "in the world",
+          "role": "M",
+          "sub": true,
+          "ko": "세상에서"
+        },
+        {
+          "text": "were,",
+          "role": "V",
+          "sub": true,
+          "ko": "그랬던 것"
+        },
+        {
+          "text": "only",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "다만"
+        },
+        {
+          "text": "Snow-white",
+          "role": "S",
+          "sub": false,
+          "ko": "흰눈이는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "more quiet and gentle",
+          "role": "C",
+          "sub": false,
+          "ko": "더 조용하고 얌전한"
+        },
+        {
+          "text": "than Rose-red.",
+          "role": "M",
+          "sub": false,
+          "ko": "빨강장미보다"
+        }
+      ],
+      "skeleton": "They were as good ~ as ever two children were",
+      "explanation": "as + 형용사 + as ever ~ were는 \"지금까지 있었던 어떤 ~ 못지않게 …한\"이라는 강조 표현이다. 뒤의 only는 접속사처럼 쓰여 \"다만, 단지\"라는 뜻으로 차이점을 덧붙인다. more quiet and gentle than은 비교급이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "The two children",
+          "role": "S",
+          "sub": false,
+          "ko": "두 아이는"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "so fond of one another",
+          "role": "C",
+          "sub": false,
+          "ko": "서로를 무척 좋아해서"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들은"
+        },
+        {
+          "text": "always held",
+          "role": "V",
+          "sub": true,
+          "ko": "늘 잡았다"
+        },
+        {
+          "text": "each other",
+          "role": "O",
+          "sub": true,
+          "ko": "서로를"
+        },
+        {
+          "text": "by the hand",
+          "role": "M",
+          "sub": true,
+          "ko": "손으로"
+        },
+        {
+          "text": "when they went out together,",
+          "role": "M",
+          "sub": true,
+          "ko": "함께 나갈 때,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "when Snow-white said: ‘We will not leave each other,’",
+          "role": "M",
+          "sub": false,
+          "ko": "흰눈이가 \"서로 떠나지 말자\"라고 하면"
+        },
+        {
+          "text": "Rose-red",
+          "role": "S",
+          "sub": false,
+          "ko": "빨강장미는"
+        },
+        {
+          "text": "answered: ‘Never so long as we live,’",
+          "role": "V",
+          "sub": false,
+          "ko": "\"살아 있는 한 절대로\"라고 대답했다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "their mother",
+          "role": "S",
+          "sub": false,
+          "ko": "어머니는"
+        },
+        {
+          "text": "would add:",
+          "role": "V",
+          "sub": false,
+          "ko": "덧붙이곤 했다:"
+        },
+        {
+          "text": "‘What one has she must share with the other.’",
+          "role": "O",
+          "sub": false,
+          "ko": "\"하나가 가진 것은 다른 하나와 나눠야 한다\""
+        }
+      ],
+      "skeleton": "The two children were so fond ~ that they held ~; Rose-red answered ~; their mother would add ~",
+      "explanation": "so ~ that 구문(너무 ~해서 …하다)으로 시작해, and로 세 사람의 말을 이어 붙인 긴 문장이다. 어머니의 말 What one has she must share with the other는 목적어 What one has(하나가 가진 것)를 강조하려고 문장 앞으로 보낸 형태다(= She must share what one has with the other)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "장소 부사구 도치",
+      "tags": [
+        "도치",
+        "어순"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "In front of the cottage was a garden",
+        "wherein stood two rose-trees"
+      ],
+      "explanation": "장소나 방향을 나타내는 부사구가 문장 맨 앞에 오면 \"동사 + 주어\" 순서로 뒤바뀌는 경우가 많다. 장면을 묘사할 때 독자의 눈이 장소부터 따라가게 하는 효과가 있다. wherein은 \"그 안에(= in which)\"라는 뜻의 옛 관계부사다.",
+      "example": {
+        "en": "On the hill stood an old castle.",
+        "ko": "언덕 위에 오래된 성 하나가 서 있었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "would (과거의 습관)",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "would eat"
+      ],
+      "explanation": "would + 동사원형은 \"(과거에) ~하곤 했다\"라는 반복된 습관을 나타낸다. 6번째 문장의 their mother would add도 같은 용법이다. used to와 비슷하지만 would는 동작에만 쓴다.",
+      "example": {
+        "en": "When I was young, my father would read to me every night.",
+        "ko": "내가 어렸을 때 아버지는 매일 밤 책을 읽어 주시곤 했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "so long as (~하는 한)",
+      "tags": [
+        "접속사",
+        "부사절"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "so long as we live"
+      ],
+      "explanation": "so long as(= as long as)는 \"~하는 한, ~하는 동안은\"이라는 조건·기간을 나타내는 접속사다. Never so long as we live는 \"우리가 살아 있는 한 절대로 (떠나지 않아)\"라는 뜻으로 앞 문장의 내용을 받아 생략한 형태다.",
+      "example": {
+        "en": "You can stay here so long as you are quiet.",
+        "ko": "조용히만 한다면 여기 있어도 돼."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(There + be) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "옛날에, 한때",
+      "form": null,
+      "synonyms": [
+        "formerly",
+        "long ago"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "가난한",
+      "form": null,
+      "synonyms": [
+        "needy",
+        "penniless"
+      ],
+      "ipa": "/puːr/"
+    },
+    "widow": {
+      "lemma": "widow",
+      "pos": "noun",
+      "ko": "과부 (남편을 잃은 여자)",
+      "form": null,
+      "ipa": "/ˈwɪdoʊ/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 (사람)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": "과거형",
+      "synonyms": [
+        "dwelt",
+        "resided"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "lonely": {
+      "lemma": "lonely",
+      "pos": "adjective",
+      "ko": "외딴, 인적 드문",
+      "form": null,
+      "synonyms": [
+        "remote",
+        "isolated"
+      ],
+      "ipa": "/ˈloʊnli/"
+    },
+    "cottage": {
+      "lemma": "cottage",
+      "pos": "noun",
+      "ko": "오두막, 작은 시골집",
+      "form": null,
+      "synonyms": [
+        "cabin",
+        "hut"
+      ],
+      "ipa": "/ˈkɑːtədʒ/"
+    },
+    "front": {
+      "lemma": "front",
+      "pos": "noun",
+      "ko": "(in front of) ~ 앞에",
+      "form": null,
+      "synonyms": [
+        "face"
+      ],
+      "ipa": "/frʌnt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "garden": {
+      "lemma": "garden",
+      "pos": "noun",
+      "ko": "정원, 뜰",
+      "form": null,
+      "synonyms": [
+        "yard",
+        "plot"
+      ],
+      "ipa": "/ˈɡɑːrdən/"
+    },
+    "wherein": {
+      "lemma": "wherein",
+      "pos": "adverb",
+      "ko": "(관계부사, 옛말) 그 안에 (= in which)",
+      "form": null,
+      "ipa": "/wɛˈrɪn/"
+    },
+    "stood": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "서 있다",
+      "form": "과거형",
+      "synonyms": [
+        "rose",
+        "was placed"
+      ],
+      "ipa": "/stʊd/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두 개의",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "rose-trees": {
+      "lemma": "rose-tree",
+      "pos": "noun",
+      "ko": "장미나무",
+      "form": "복수형",
+      "synonyms": [
+        "rosebushes"
+      ],
+      "ipa": "/roʊz-triːz/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나, 한 사람",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것 (one of which: 그중 하나)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "bore": {
+      "lemma": "bear",
+      "pos": "verb",
+      "ko": "(꽃·열매를) 피우다, 맺다",
+      "form": "과거형",
+      "synonyms": [
+        "produced",
+        "grew"
+      ],
+      "ipa": "/bɔːr/"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "ko": "하얀",
+      "form": null,
+      "synonyms": [
+        "snowy",
+        "pale"
+      ],
+      "ipa": "/waɪt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "(the other) 다른 하나",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "red": {
+      "lemma": "red",
+      "pos": "adjective",
+      "ko": "빨간",
+      "form": null,
+      "synonyms": [
+        "scarlet",
+        "crimson"
+      ],
+      "ipa": "/rɛd/"
+    },
+    "roses": {
+      "lemma": "rose",
+      "pos": "noun",
+      "ko": "장미",
+      "form": "복수형",
+      "ipa": "/ˈroʊzɪz/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "owned",
+        "possessed"
+      ],
+      "ipa": "/hæd/"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이들",
+      "form": "복수형",
+      "synonyms": [
+        "kids",
+        "little ones"
+      ],
+      "ipa": "/ˈtʃɪldrən/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~와 같은, ~을 닮은",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "부르다",
+      "form": "과거분사",
+      "synonyms": [
+        "named",
+        "known as"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "snow-white": {
+      "lemma": "Snow-white",
+      "pos": "proper-noun",
+      "ko": "흰눈이 (스노화이트, 언니 이름)",
+      "form": null,
+      "ipa": "/snoʊ-waɪt/"
+    },
+    "rose-red": {
+      "lemma": "Rose-red",
+      "pos": "proper-noun",
+      "ko": "빨강장미 (로즈레드, 동생 이름)",
+      "form": null,
+      "ipa": "/roʊz-rɛd/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "(as ~ as) ~만큼; (so long as) ~하는 한",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "착한, 좋은",
+      "form": null,
+      "synonyms": [
+        "kind",
+        "well-behaved"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "happy": {
+      "lemma": "happy",
+      "pos": "adjective",
+      "ko": "행복한",
+      "form": null,
+      "synonyms": [
+        "joyful",
+        "content"
+      ],
+      "ipa": "/ˈhæpi/"
+    },
+    "busy": {
+      "lemma": "busy",
+      "pos": "adjective",
+      "ko": "부지런한, 바쁜",
+      "form": null,
+      "synonyms": [
+        "active",
+        "industrious"
+      ],
+      "ipa": "/ˈbɪzi/"
+    },
+    "cheerful": {
+      "lemma": "cheerful",
+      "pos": "adjective",
+      "ko": "명랑한, 쾌활한",
+      "form": null,
+      "synonyms": [
+        "merry",
+        "bright"
+      ],
+      "ipa": "/ˈtʃɪrfəl/"
+    },
+    "ever": {
+      "lemma": "ever",
+      "pos": "adverb",
+      "ko": "지금까지, 언제든",
+      "form": null,
+      "ipa": "/ˈɛvər/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세상",
+      "form": null,
+      "synonyms": [
+        "earth"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "conjunction",
+      "ko": "다만, 단지",
+      "form": null,
+      "ipa": "/ˈoʊnli/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더 (비교급)",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "quiet": {
+      "lemma": "quiet",
+      "pos": "adjective",
+      "ko": "조용한",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "silent"
+      ],
+      "ipa": "/ˈkwaɪət/"
+    },
+    "gentle": {
+      "lemma": "gentle",
+      "pos": "adjective",
+      "ko": "얌전한, 온화한",
+      "form": null,
+      "synonyms": [
+        "mild",
+        "tender",
+        "soft"
+      ],
+      "ipa": "/ˈdʒɛntəl/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "liked": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "좋아하다",
+      "form": "과거형",
+      "synonyms": [
+        "enjoyed",
+        "preferred"
+      ],
+      "ipa": "/laɪkt/"
+    },
+    "better": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "(like better) 더 좋아하다",
+      "form": "비교급",
+      "ipa": "/ˈbɛtər/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~하는 것; ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "뛰다, 달리다",
+      "form": null,
+      "synonyms": [
+        "race",
+        "dash"
+      ],
+      "ipa": "/rʌn/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "여기저기, 이리저리",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "meadows": {
+      "lemma": "meadow",
+      "pos": "noun",
+      "ko": "풀밭, 목초지",
+      "form": "복수형",
+      "synonyms": [
+        "grasslands",
+        "pastures"
+      ],
+      "ipa": "/ˈmɛˌdoʊz/"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "들판",
+      "form": "복수형",
+      "synonyms": [
+        "plains",
+        "pastures"
+      ],
+      "ipa": "/fiːldz/"
+    },
+    "seeking": {
+      "lemma": "seek",
+      "pos": "verb",
+      "ko": "찾다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "looking for",
+        "searching for"
+      ],
+      "ipa": "/ˈsiːkɪŋ/"
+    },
+    "flowers": {
+      "lemma": "flower",
+      "pos": "noun",
+      "ko": "꽃",
+      "form": "복수형",
+      "synonyms": [
+        "blossoms",
+        "blooms"
+      ],
+      "ipa": "/ˈflaʊərz/"
+    },
+    "catching": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "잡다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "capturing",
+        "trapping"
+      ],
+      "ipa": "/ˈkætʃɪŋ/"
+    },
+    "butterflies": {
+      "lemma": "butterfly",
+      "pos": "noun",
+      "ko": "나비",
+      "form": "복수형",
+      "ipa": "/ˈbʌtərˌflaɪz/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나; (but came) 오히려",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "sat": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉다, 앉아 있다",
+      "form": "과거형",
+      "synonyms": [
+        "rested",
+        "perched"
+      ],
+      "ipa": "/sæt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "house"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께; (help ~ with) ~을 돕다",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀의; 그녀를",
+      "form": "소유격·목적격",
+      "ipa": "/hɜːr/"
+    },
+    "mother": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "어머니",
+      "form": null,
+      "synonyms": [
+        "mom",
+        "parent"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "helped": {
+      "lemma": "help",
+      "pos": "verb",
+      "ko": "돕다",
+      "form": "과거형",
+      "synonyms": [
+        "assisted",
+        "aided"
+      ],
+      "ipa": "/hɛlpt/"
+    },
+    "housework": {
+      "lemma": "housework",
+      "pos": "noun",
+      "ko": "집안일",
+      "form": null,
+      "synonyms": [
+        "chores",
+        "housekeeping"
+      ],
+      "ipa": "/ˈhaʊˌswɜːrk/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "ko": "(책을) 읽어 주다",
+      "form": "과거형",
+      "synonyms": [
+        "recited"
+      ],
+      "ipa": "/rɛd/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~ 아님",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "synonyms": [
+        "perform",
+        "carry out"
+      ],
+      "ipa": "/duː/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "(so ~ that) 너무 ~해서; (so long as) ~하는 한",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "fond": {
+      "lemma": "fond",
+      "pos": "adjective",
+      "ko": "(be fond of) ~을 좋아하는",
+      "form": null,
+      "synonyms": [
+        "loving",
+        "attached"
+      ],
+      "ipa": "/fɑːnd/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "pronoun",
+      "ko": "(one another) 서로",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "(so ~ that) 그래서 ~하다",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "항상",
+      "form": null,
+      "synonyms": [
+        "constantly",
+        "ever"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "ko": "잡다",
+      "form": "과거형",
+      "synonyms": [
+        "grasped",
+        "clasped"
+      ],
+      "ipa": "/hɛld/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "pronoun",
+      "ko": "(each other) 서로",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~을 (잡고); ~ 곁에, ~ 옆을",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": null,
+      "ipa": "/hænd/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(go out) 나가다",
+      "form": "과거형",
+      "synonyms": [
+        "headed",
+        "set off"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "side by side",
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "declared"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "떠나다, 버리고 가다",
+      "form": null,
+      "synonyms": [
+        "abandon",
+        "desert",
+        "part from"
+      ],
+      "ipa": "/liːv/"
+    },
+    "answered": {
+      "lemma": "answer",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "replied",
+        "responded"
+      ],
+      "ipa": "/ˈænsərd/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "(so long as) ~하는 한",
+      "form": null,
+      "ipa": "/lɔːŋ/"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다, 살아 있다",
+      "form": null,
+      "synonyms": [
+        "exist",
+        "survive"
+      ],
+      "ipa": "/laɪv/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "would": {
+      "lemma": "would",
+      "pos": "auxiliary",
+      "ko": "~하곤 했다 (과거 습관)",
+      "form": null,
+      "ipa": "/wʊd/"
+    },
+    "add": {
+      "lemma": "add",
+      "pos": "verb",
+      "ko": "덧붙여 말하다",
+      "form": null,
+      "synonyms": [
+        "put in",
+        "remark"
+      ],
+      "ipa": "/æd/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "~하는 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "owns",
+        "possesses"
+      ],
+      "ipa": "/hæz/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "~해야 한다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "verb",
+      "ko": "나누다",
+      "form": null,
+      "synonyms": [
+        "divide",
+        "split"
+      ],
+      "ipa": "/ʃɛr/"
+    },
+    "often": {
+      "lemma": "often",
+      "pos": "adverb",
+      "ko": "자주",
+      "form": null,
+      "synonyms": [
+        "frequently",
+        "regularly"
+      ],
+      "ipa": "/ˈɔːfən/"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "뛰다, 달리다",
+      "form": "과거형",
+      "synonyms": [
+        "raced",
+        "dashed"
+      ],
+      "ipa": "/ræn/"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "woods",
+        "woodland"
+      ],
+      "ipa": "/ˈfɔːrəst/"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "ko": "(어른 없이) 자기들끼리, 홀로",
+      "form": null,
+      "synonyms": [
+        "by themselves",
+        "unaccompanied"
+      ],
+      "ipa": "/əˈloʊn/"
+    },
+    "gathered": {
+      "lemma": "gather",
+      "pos": "verb",
+      "ko": "따다, 모으다",
+      "form": "과거형",
+      "synonyms": [
+        "picked",
+        "collected"
+      ],
+      "ipa": "/ˈɡæðərd/"
+    },
+    "berries": {
+      "lemma": "berry",
+      "pos": "noun",
+      "ko": "산딸기류 열매",
+      "form": "복수형",
+      "synonyms": [
+        "fruits"
+      ],
+      "ipa": "/ˈbɛriz/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "아무 ~도 아닌",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "beasts": {
+      "lemma": "beast",
+      "pos": "noun",
+      "ko": "짐승",
+      "form": "복수형",
+      "synonyms": [
+        "animals",
+        "creatures"
+      ],
+      "ipa": "/biːsts/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "(do ~ harm) 해를 끼치다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을, 그들에게",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤 ~도",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "harm": {
+      "lemma": "harm",
+      "pos": "noun",
+      "ko": "해, 피해",
+      "form": null,
+      "synonyms": [
+        "hurt",
+        "injury",
+        "damage"
+      ],
+      "ipa": "/hɑːrm/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": "과거형",
+      "synonyms": [
+        "approached",
+        "drew near"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adverb",
+      "ko": "가까이",
+      "form": null,
+      "synonyms": [
+        "near",
+        "nearby"
+      ],
+      "ipa": "/kloʊs/"
+    },
+    "trustfully": {
+      "lemma": "trustfully",
+      "pos": "adverb",
+      "ko": "믿고, 의심 없이",
+      "form": null,
+      "synonyms": [
+        "trustingly",
+        "confidently"
+      ],
+      "ipa": null
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "어린, 작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "young"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "hare": {
+      "lemma": "hare",
+      "pos": "noun",
+      "ko": "산토끼",
+      "form": null,
+      "synonyms": [
+        "rabbit"
+      ],
+      "ipa": "/hɛr/"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": null,
+      "synonyms": [
+        "nibble",
+        "consume"
+      ],
+      "ipa": "/iːt/"
+    },
+    "cabbage-leaf": {
+      "lemma": "cabbage-leaf",
+      "pos": "noun",
+      "ko": "양배추 잎",
+      "form": null,
+      "ipa": "/ˈkæbədʒ-liːf/"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": "복수형",
+      "ipa": "/hændz/"
+    },
+    "roe": {
+      "lemma": "roe",
+      "pos": "noun",
+      "ko": "노루 (roe deer)",
+      "form": null,
+      "synonyms": [
+        "deer"
+      ],
+      "ipa": "/roʊ/"
+    },
+    "grazed": {
+      "lemma": "graze",
+      "pos": "verb",
+      "ko": "풀을 뜯다",
+      "form": "과거형",
+      "synonyms": [
+        "fed",
+        "browsed"
+      ],
+      "ipa": "/ɡreɪzd/"
+    },
+    "side": {
+      "lemma": "side",
+      "pos": "noun",
+      "ko": "곁, 옆",
+      "form": null,
+      "synonyms": [
+        "flank"
+      ],
+      "ipa": "/saɪd/"
+    },
+    "stag": {
+      "lemma": "stag",
+      "pos": "noun",
+      "ko": "수사슴",
+      "form": null,
+      "synonyms": [
+        "buck",
+        "hart"
+      ],
+      "ipa": "/stæɡ/"
+    },
+    "leapt": {
+      "lemma": "leap",
+      "pos": "verb",
+      "ko": "뛰다, 뛰어오르다",
+      "form": "과거형",
+      "synonyms": [
+        "jumped",
+        "bounded"
+      ],
+      "ipa": "/lɛpt/"
+    },
+    "merrily": {
+      "lemma": "merrily",
+      "pos": "adverb",
+      "ko": "즐겁게",
+      "form": null,
+      "synonyms": [
+        "cheerfully",
+        "happily",
+        "gaily"
+      ],
+      "ipa": "/ˈmɛrəli/"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새",
+      "form": "복수형",
+      "ipa": "/bɜːrdz/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "가만히, 움직이지 않고",
+      "form": null,
+      "synonyms": [
+        "motionless",
+        "quietly"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~ 위에 (= on)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "boughs": {
+      "lemma": "bough",
+      "pos": "noun",
+      "ko": "큰 나뭇가지",
+      "form": "복수형",
+      "synonyms": [
+        "branches",
+        "limbs"
+      ],
+      "ipa": "/baʊz/"
+    },
+    "sang": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래하다",
+      "form": "과거형",
+      "synonyms": [
+        "chirped",
+        "warbled"
+      ],
+      "ipa": "/sæŋ/"
+    },
+    "whatever": {
+      "lemma": "whatever",
+      "pos": "pronoun",
+      "ko": "~하는 것은 무엇이든",
+      "form": null,
+      "ipa": "/ˌwʌˈtɛvər/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": "과거형",
+      "synonyms": [
+        "were familiar with"
+      ],
+      "ipa": "/nuː/"
+    }
+  }
+}
