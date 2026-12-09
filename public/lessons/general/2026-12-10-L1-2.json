@@ -1,0 +1,1258 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-10-L1-2",
+  "date": "2026-12-10",
+  "level": 1,
+  "title": "The Ass and the Grasshoppers",
+  "titleKo": "당나귀와 메뚜기들",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_18_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_18_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "missfinn",
+    "durationSec": 314,
+    "startSec": 172,
+    "endSec": 256,
+    "note": "LibriVox The Aesop for Children, 18번 트랙(우화 69~72번 묶음, 5:14, 세 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 136,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "어느 날 당나귀 한 마리가 풀밭을 걷다가, 들판의 풀이 무성한 구석에서 메뚜기들이 즐겁게 울고 있는 것을 발견했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2",
+        "s3"
+      ],
+      "ko": "그는 몹시 감탄하며 메뚜기들의 노래를 들었다. 그것은 너무나 즐거운 노래여서, 즐거움을 좋아하는 그의 마음은 메뚜기들처럼 노래하고 싶다는 바람으로 가득 찼다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "\"무엇이죠?\" 그는 아주 공손하게 물었다. \"여러분에게 그렇게 아름다운 목소리를 준 것이요? 여러분이 먹는 특별한 음식이 있나요, 아니면 여러분을 그렇게 멋지게 노래하게 하는 신들의 음료라도 있나요?\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s6",
+        "s7"
+      ],
+      "ko": "\"그럼요.\" 장난을 무척 좋아하는 메뚜기들이 말했다. \"그건 우리가 마시는 이슬이에요! 좀 마셔 보세요.\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "그래서 그 뒤로 당나귀는 이슬 말고는 아무것도 먹지 않고 아무것도 마시지 않았다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "당연히, 불쌍하고 어리석은 당나귀는 곧 죽고 말았다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "자연의 법칙은 바꿀 수 없다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "One day as an Ass was walking in the pasture, he found some Grasshoppers chirping merrily in a grassy corner of the field.",
+      "ko": "어느 날 당나귀 한 마리가 풀밭을 걷다가, 들판의 풀이 무성한 구석에서 메뚜기들이 즐겁게 울고 있는 것을 발견했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "He listened with a great deal of admiration to the song of the Grasshoppers.",
+      "ko": "그는 몹시 감탄하며 메뚜기들의 노래를 들었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "It was such a joyful song that his pleasure-loving heart was filled with a wish to sing as they did.",
+      "ko": "그것은 너무나 즐거운 노래여서, 즐거움을 좋아하는 그의 마음은 메뚜기들처럼 노래하고 싶다는 바람으로 가득 찼다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p3",
+      "en": "\"What is it?\" he asked very respectfully, \"that has given you such beautiful voices?",
+      "ko": "\"무엇이죠?\" 그는 아주 공손하게 물었다. \"여러분에게 그렇게 아름다운 목소리를 준 것이요?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "Is there any special food you eat, or is it some divine nectar that makes you sing so wonderfully?\"",
+      "ko": "여러분이 먹는 특별한 음식이 있나요, 아니면 여러분을 그렇게 멋지게 노래하게 하는 신들의 음료라도 있나요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p4",
+      "en": "\"Yes,\" said the Grasshoppers, who were very fond of a joke; \"it is the dew we drink!",
+      "ko": "\"그럼요.\" 장난을 무척 좋아하는 메뚜기들이 말했다. \"그건 우리가 마시는 이슬이에요!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p4",
+      "en": "Try some and see.\"",
+      "ko": "좀 마셔 보세요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p5",
+      "en": "So thereafter the Ass would eat nothing and drink nothing but dew.",
+      "ko": "그래서 그 뒤로 당나귀는 이슬 말고는 아무것도 먹지 않고 아무것도 마시지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p6",
+      "en": "Naturally, the poor foolish Ass soon died.",
+      "ko": "당연히, 불쌍하고 어리석은 당나귀는 곧 죽고 말았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p7",
+      "en": "The laws of nature are unchangeable.",
+      "ko": "자연의 법칙은 바꿀 수 없다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "pasture",
+      "pos": "noun",
+      "meaningKo": "목초지, 풀밭",
+      "ipa": "/ˈpæstʃər/",
+      "synonyms": [
+        "meadow",
+        "field",
+        "grassland"
+      ],
+      "matchText": "pasture",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The cows are eating grass in the pasture.",
+        "ko": "소들이 목초지에서 풀을 먹고 있다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "admiration",
+      "pos": "noun",
+      "meaningKo": "감탄, 존경",
+      "ipa": "/ˌædməˈreɪʃən/",
+      "synonyms": [
+        "wonder",
+        "respect",
+        "praise"
+      ],
+      "matchText": "admiration",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She looked at the painting with admiration.",
+        "ko": "그녀는 감탄하며 그 그림을 바라보았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "respectfully",
+      "pos": "adverb",
+      "meaningKo": "공손하게, 정중하게",
+      "ipa": "/rɪˈspɛktfəli/",
+      "synonyms": [
+        "politely",
+        "courteously"
+      ],
+      "matchText": "respectfully",
+      "sentenceId": "s4",
+      "example": {
+        "en": "He bowed respectfully to the teacher.",
+        "ko": "그는 선생님께 공손하게 인사했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "be fond of",
+      "pos": "phrase",
+      "meaningKo": "~을 좋아하다",
+      "ipa": "/bi fɑnd ʌv/",
+      "synonyms": [
+        "like",
+        "love",
+        "enjoy"
+      ],
+      "matchText": "were very fond of",
+      "sentenceId": "s6",
+      "example": {
+        "en": "My sister is fond of cats.",
+        "ko": "내 여동생은 고양이를 좋아한다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "dew",
+      "pos": "noun",
+      "meaningKo": "이슬",
+      "ipa": "/du/",
+      "synonyms": [
+        "moisture",
+        "droplets"
+      ],
+      "matchText": "dew",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The grass was wet with dew in the morning.",
+        "ko": "아침에 풀이 이슬에 젖어 있었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "It",
+          "role": "S",
+          "sub": false,
+          "ko": "그것은"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "such a joyful song",
+          "role": "C",
+          "sub": false,
+          "ko": "아주 즐거운 노래"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "his pleasure-loving heart",
+          "role": "S",
+          "sub": true,
+          "ko": "즐거움을 좋아하는 그의 마음은"
+        },
+        {
+          "text": "was filled",
+          "role": "V",
+          "sub": true,
+          "ko": "가득 찼다"
+        },
+        {
+          "text": "with a wish",
+          "role": "M",
+          "sub": true,
+          "ko": "바람으로"
+        },
+        {
+          "text": "to sing",
+          "role": "M",
+          "sub": true,
+          "ko": "노래하고 싶은"
+        },
+        {
+          "text": "as they did.",
+          "role": "M",
+          "sub": true,
+          "ko": "그들이 하는 것처럼"
+        }
+      ],
+      "skeleton": "It was such a joyful song",
+      "explanation": "'such + a + 형용사 + 명사 + that ~'은 '너무 ~한 …라서 ~하다'예요. 'to sing'은 앞의 a wish를 꾸며 '노래하고 싶은 바람'이 돼요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "One day",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 날"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하고 있을 때"
+        },
+        {
+          "text": "an Ass",
+          "role": "S",
+          "sub": true,
+          "ko": "당나귀 한 마리가"
+        },
+        {
+          "text": "was walking",
+          "role": "V",
+          "sub": true,
+          "ko": "걷고 있었다"
+        },
+        {
+          "text": "in the pasture,",
+          "role": "M",
+          "sub": true,
+          "ko": "풀밭에서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "found",
+          "role": "V",
+          "sub": false,
+          "ko": "발견했다"
+        },
+        {
+          "text": "some Grasshoppers",
+          "role": "O",
+          "sub": false,
+          "ko": "메뚜기 몇 마리를"
+        },
+        {
+          "text": "chirping merrily",
+          "role": "OC",
+          "sub": false,
+          "ko": "즐겁게 울고 있는"
+        },
+        {
+          "text": "in a grassy corner of the field.",
+          "role": "M",
+          "sub": false,
+          "ko": "들판의 풀이 무성한 구석에서"
+        }
+      ],
+      "skeleton": "he found some Grasshoppers chirping",
+      "explanation": "'find + 목적어 + -ing'는 '~가 …하고 있는 것을 발견하다'예요. 'as'는 여기서 '~할 때'라는 뜻이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "such ~ that …: 너무 ~해서 …하다",
+      "tags": [
+        "접속사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "such a joyful song that"
+      ],
+      "explanation": "'such + (a) + 형용사 + 명사 + that ~'은 '아주 ~한 …라서 ~하다'라는 결과를 나타내요. 'so + 형용사 + that'과 비슷해요.",
+      "example": {
+        "en": "It was such a hot day that we went swimming.",
+        "ko": "너무 더운 날이라서 우리는 수영하러 갔다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "사역동사 make + 목적어 + 동사원형",
+      "tags": [
+        "기타"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "makes you sing"
+      ],
+      "explanation": "'make + 사람 + 동사원형'은 '~가 …하게 만들다'예요. to 없이 동사원형(sing)을 써요.",
+      "example": {
+        "en": "The movie made me cry.",
+        "ko": "그 영화는 나를 울게 만들었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "nothing but ~: 오직 ~만",
+      "tags": [
+        "어휘"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "nothing but dew"
+      ],
+      "explanation": "'nothing but ~'은 '~ 말고는 아무것도 (없다)', 즉 '오직 ~만'이라는 뜻이에요. 'would'는 과거의 반복된 행동(~하곤 했다)을 나타내요.",
+      "example": {
+        "en": "He ate nothing but bread.",
+        "ko": "그는 빵만 먹었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느 (one day: 어느 날)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "synonyms": [
+        "time"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때; ~처럼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "an": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": "모음 앞 형태",
+      "ipa": "/æn/"
+    },
+    "ass": {
+      "lemma": "ass",
+      "pos": "noun",
+      "ko": "당나귀",
+      "form": null,
+      "synonyms": [
+        "donkey"
+      ],
+      "ipa": "/æs/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(진행형) ~하고 있었다; (수동태)",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "walking": {
+      "lemma": "walk",
+      "pos": "verb",
+      "ko": "걷다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "stroll",
+        "wander"
+      ],
+      "ipa": "/ˈwɔːkɪŋ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "pasture": {
+      "lemma": "pasture",
+      "pos": "noun",
+      "ko": "목초지, 풀밭",
+      "form": null,
+      "synonyms": [
+        "meadow",
+        "field"
+      ],
+      "ipa": "/ˈpæstʃər/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "발견하다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered",
+        "came upon"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "몇몇의, 약간의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "grasshoppers": {
+      "lemma": "grasshopper",
+      "pos": "noun",
+      "ko": "메뚜기",
+      "form": "복수형",
+      "synonyms": [
+        "cricket",
+        "locust"
+      ],
+      "ipa": "/ˈɡræsˌhɑːpərz/"
+    },
+    "chirping": {
+      "lemma": "chirp",
+      "pos": "verb",
+      "ko": "(벌레·새가) 짹짹 울다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "singing",
+        "tweeting"
+      ],
+      "ipa": "/ˈtʃɜːrpɪŋ/"
+    },
+    "merrily": {
+      "lemma": "merrily",
+      "pos": "adverb",
+      "ko": "즐겁게",
+      "form": null,
+      "synonyms": [
+        "happily",
+        "cheerfully"
+      ],
+      "ipa": "/ˈmɛrəli/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "grassy": {
+      "lemma": "grassy",
+      "pos": "adjective",
+      "ko": "풀이 무성한",
+      "form": null,
+      "synonyms": [
+        "green",
+        "leafy"
+      ],
+      "ipa": "/ˈɡræsi/"
+    },
+    "corner": {
+      "lemma": "corner",
+      "pos": "noun",
+      "ko": "구석, 모퉁이",
+      "form": null,
+      "synonyms": [
+        "nook",
+        "spot"
+      ],
+      "ipa": "/ˈkɔːrnər/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "들판, 밭",
+      "form": null,
+      "synonyms": [
+        "meadow",
+        "pasture"
+      ],
+      "ipa": "/fiːld/"
+    },
+    "listened": {
+      "lemma": "listen",
+      "pos": "verb",
+      "ko": "듣다",
+      "form": "과거형",
+      "synonyms": [
+        "heard",
+        "attended"
+      ],
+      "ipa": "/ˈlɪsənd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가지고, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 많은",
+      "form": null,
+      "synonyms": [
+        "large",
+        "big"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "noun",
+      "ko": "(a great deal of) 많은 양",
+      "form": null,
+      "synonyms": [
+        "amount",
+        "lot"
+      ],
+      "ipa": "/diːl/"
+    },
+    "admiration": {
+      "lemma": "admiration",
+      "pos": "noun",
+      "ko": "감탄",
+      "form": null,
+      "synonyms": [
+        "wonder",
+        "respect"
+      ],
+      "ipa": "/ˌædməˈreɪʃən/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에, ~을; ~하는(to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "song": {
+      "lemma": "song",
+      "pos": "noun",
+      "ko": "노래",
+      "form": null,
+      "synonyms": [
+        "tune",
+        "melody"
+      ],
+      "ipa": "/sɔːŋ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "그렇게, 아주 ~한",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "joyful": {
+      "lemma": "joyful",
+      "pos": "adjective",
+      "ko": "즐거운",
+      "form": null,
+      "synonyms": [
+        "happy",
+        "cheerful"
+      ],
+      "ipa": "/ˈdʒɔɪfəl/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "그래서 ~하다; (관계대명사) ~하는",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "pleasure-loving": {
+      "lemma": "pleasure-loving",
+      "pos": "adjective",
+      "ko": "즐거움을 좋아하는",
+      "form": null,
+      "synonyms": [
+        "fun-loving"
+      ],
+      "ipa": "/ˈplɛʒər-ˈlʌvɪŋ/"
+    },
+    "heart": {
+      "lemma": "heart",
+      "pos": "noun",
+      "ko": "마음",
+      "form": null,
+      "synonyms": [
+        "spirit",
+        "soul"
+      ],
+      "ipa": "/hɑːrt/"
+    },
+    "filled": {
+      "lemma": "fill",
+      "pos": "verb",
+      "ko": "가득 채우다",
+      "form": "과거분사",
+      "synonyms": [
+        "packed",
+        "crowded"
+      ],
+      "ipa": "/fɪld/"
+    },
+    "wish": {
+      "lemma": "wish",
+      "pos": "noun",
+      "ko": "바람, 소원",
+      "form": null,
+      "synonyms": [
+        "desire",
+        "longing"
+      ],
+      "ipa": "/wɪʃ/"
+    },
+    "sing": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래하다",
+      "form": null,
+      "synonyms": [
+        "chant",
+        "chirp"
+      ],
+      "ipa": "/sɪŋ/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다 (앞의 동사 sing 대신)",
+      "form": "과거형",
+      "synonyms": [
+        "sang",
+        "performed"
+      ],
+      "ipa": "/dɪd/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "묻다",
+      "form": "과거형",
+      "synonyms": [
+        "inquired",
+        "questioned"
+      ],
+      "ipa": "/æskt/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "synonyms": [
+        "really",
+        "quite"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "respectfully": {
+      "lemma": "respectfully",
+      "pos": "adverb",
+      "ko": "공손하게",
+      "form": null,
+      "synonyms": [
+        "politely",
+        "courteously"
+      ],
+      "ipa": "/rɪˈspɛktfəli/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~했다",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "given": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다",
+      "form": "과거분사",
+      "synonyms": [
+        "granted",
+        "provided"
+      ],
+      "ipa": "/ˈɡɪvən/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너희, 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "beautiful": {
+      "lemma": "beautiful",
+      "pos": "adjective",
+      "ko": "아름다운",
+      "form": null,
+      "synonyms": [
+        "lovely",
+        "sweet"
+      ],
+      "ipa": "/ˈbjuːtəfəl/"
+    },
+    "voices": {
+      "lemma": "voice",
+      "pos": "noun",
+      "ko": "목소리",
+      "form": "복수형",
+      "synonyms": [
+        "sound",
+        "tone"
+      ],
+      "ipa": "/ˈvɔɪsəz/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "pronoun",
+      "ko": "(there is) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "special": {
+      "lemma": "special",
+      "pos": "adjective",
+      "ko": "특별한",
+      "form": null,
+      "synonyms": [
+        "particular",
+        "unusual"
+      ],
+      "ipa": "/ˈspɛʃəl/"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "ko": "음식",
+      "form": null,
+      "synonyms": [
+        "meal",
+        "diet"
+      ],
+      "ipa": "/fuːd/"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": null,
+      "synonyms": [
+        "consume"
+      ],
+      "ipa": "/iːt/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "divine": {
+      "lemma": "divine",
+      "pos": "adjective",
+      "ko": "신의, 신성한",
+      "form": null,
+      "synonyms": [
+        "heavenly",
+        "godly"
+      ],
+      "ipa": "/dɪˈvaɪn/"
+    },
+    "nectar": {
+      "lemma": "nectar",
+      "pos": "noun",
+      "ko": "(신화 속) 신들의 음료, 꿀물",
+      "form": null,
+      "synonyms": [
+        "drink",
+        "elixir"
+      ],
+      "ipa": "/ˈnɛktər/"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "causes",
+        "gets"
+      ],
+      "ipa": "/meɪks/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게; 그래서",
+      "form": null,
+      "synonyms": [
+        "such",
+        "therefore"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "wonderfully": {
+      "lemma": "wonderfully",
+      "pos": "adverb",
+      "ko": "멋지게",
+      "form": null,
+      "synonyms": [
+        "beautifully",
+        "marvelously"
+      ],
+      "ipa": "/ˈwʌndərfəli/"
+    },
+    "yes": {
+      "lemma": "yes",
+      "pos": "interjection",
+      "ko": "그래요, 네",
+      "form": null,
+      "ipa": "/jɛs/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "replied",
+        "answered"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그런데 그들은",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "fond": {
+      "lemma": "fond",
+      "pos": "adjective",
+      "ko": "(be fond of) 좋아하는",
+      "form": null,
+      "synonyms": [
+        "keen",
+        "loving"
+      ],
+      "ipa": "/fɑːnd/"
+    },
+    "joke": {
+      "lemma": "joke",
+      "pos": "noun",
+      "ko": "농담, 장난",
+      "form": null,
+      "synonyms": [
+        "jest",
+        "prank"
+      ],
+      "ipa": "/dʒoʊk/"
+    },
+    "dew": {
+      "lemma": "dew",
+      "pos": "noun",
+      "ko": "이슬",
+      "form": null,
+      "synonyms": [
+        "moisture",
+        "droplets"
+      ],
+      "ipa": "/duː/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "drink": {
+      "lemma": "drink",
+      "pos": "verb",
+      "ko": "마시다",
+      "form": null,
+      "synonyms": [
+        "sip",
+        "swallow"
+      ],
+      "ipa": "/drɪŋk/"
+    },
+    "try": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "해 보다",
+      "form": null,
+      "synonyms": [
+        "test",
+        "sample"
+      ],
+      "ipa": "/traɪ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "알다, 보다",
+      "form": null,
+      "synonyms": [
+        "find out",
+        "discover"
+      ],
+      "ipa": "/siː/"
+    },
+    "thereafter": {
+      "lemma": "thereafter",
+      "pos": "adverb",
+      "ko": "그 후로",
+      "form": null,
+      "synonyms": [
+        "afterward",
+        "from then on"
+      ],
+      "ipa": "/ðɛˈræftər/"
+    },
+    "would": {
+      "lemma": "would",
+      "pos": "auxiliary",
+      "ko": "(과거의 습관) ~하곤 했다",
+      "form": null,
+      "ipa": "/wʊd/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "preposition",
+      "ko": "~ 말고는, ~ 외에",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "naturally": {
+      "lemma": "naturally",
+      "pos": "adverb",
+      "ko": "당연히",
+      "form": null,
+      "synonyms": [
+        "of course",
+        "obviously"
+      ],
+      "ipa": "/ˈnætʃərəli/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "불쌍한",
+      "form": null,
+      "synonyms": [
+        "unlucky",
+        "pitiful"
+      ],
+      "ipa": "/puːr/"
+    },
+    "foolish": {
+      "lemma": "foolish",
+      "pos": "adjective",
+      "ko": "어리석은",
+      "form": null,
+      "synonyms": [
+        "silly",
+        "stupid"
+      ],
+      "ipa": "/ˈfuːlɪʃ/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "synonyms": [
+        "shortly",
+        "quickly"
+      ],
+      "ipa": "/suːn/"
+    },
+    "died": {
+      "lemma": "die",
+      "pos": "verb",
+      "ko": "죽다",
+      "form": "과거형",
+      "synonyms": [
+        "perished",
+        "passed away"
+      ],
+      "ipa": "/daɪd/"
+    },
+    "laws": {
+      "lemma": "law",
+      "pos": "noun",
+      "ko": "법칙",
+      "form": "복수형",
+      "synonyms": [
+        "rule",
+        "principle"
+      ],
+      "ipa": "/lɔːz/"
+    },
+    "nature": {
+      "lemma": "nature",
+      "pos": "noun",
+      "ko": "자연",
+      "form": null,
+      "synonyms": [
+        "the natural world"
+      ],
+      "ipa": "/ˈneɪtʃər/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "unchangeable": {
+      "lemma": "unchangeable",
+      "pos": "adjective",
+      "ko": "바꿀 수 없는",
+      "form": null,
+      "synonyms": [
+        "fixed",
+        "permanent"
+      ],
+      "ipa": "/ʌnˈtʃeɪndʒəbəl/"
+    }
+  }
+}
