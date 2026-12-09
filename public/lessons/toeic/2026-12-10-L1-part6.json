@@ -1,0 +1,1233 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part6",
+  "id": "2026-12-10-L1-part6",
+  "date": "2026-12-10",
+  "level": 1,
+  "title": "Window Replacement in Building B",
+  "titleKo": "B동 창문 교체 공사 안내문",
+  "genre": "notice",
+  "tags": [
+    "TOEIC Part 6",
+    "공지",
+    "시설 보수"
+  ],
+  "source": {
+    "work": "TOEIC-style practice passage",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 99,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "입주민 여러분께,"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "다음 주 월요일부터 작업자들이 B동의 낡은 창문을 교체합니다. 새 창문은 겨울에 집을 따뜻하게 유지하는 데 도움이 될 것입니다. 세대마다 약 세 시간의 작업이 필요합니다. 층별 일정표가 정문 근처에 게시되어 있습니다. 작업자가 언제 여러분 세대에 오는지 일정표를 확인해 주세요."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "그 시간에 집에 계실 수 없다면 건물 관리인에게 열쇠를 맡겨 주세요. 작업자들은 작업을 마친 뒤 각 방을 꼼꼼하게 청소할 것입니다. 소음에 대해 사과드리며, 양해해 주셔서 감사합니다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "Pinewood 아파트 관리사무소"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Dear Residents,",
+      "ko": "입주민 여러분께,",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "Starting next Monday, workers will replace the old windows in Building B.",
+      "ko": "다음 주 월요일부터 작업자들이 B동의 낡은 창문을 교체합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "The new windows will help keep your home warm in winter.",
+      "ko": "새 창문은 겨울에 집을 따뜻하게 유지하는 데 도움이 될 것입니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Each apartment will need about three hours of work.",
+      "ko": "세대마다 약 세 시간의 작업이 필요합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "A schedule for each floor has been posted near the main entrance.",
+      "ko": "층별 일정표가 정문 근처에 게시되어 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Please check it to find out when workers will come to your unit.",
+      "ko": "작업자가 언제 여러분 세대에 오는지 일정표를 확인해 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "If you cannot be at home at that time, please leave your key with the building manager.",
+      "ko": "그 시간에 집에 계실 수 없다면 건물 관리인에게 열쇠를 맡겨 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "Workers will clean each room thoroughly after they finish.",
+      "ko": "작업자들은 작업을 마친 뒤 각 방을 꼼꼼하게 청소할 것입니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "We apologize for the noise and thank you for your patience.",
+      "ko": "소음에 대해 사과드리며, 양해해 주셔서 감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "Pinewood Apartments Management",
+      "ko": "Pinewood 아파트 관리사무소",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "replace",
+      "pos": "verb",
+      "meaningKo": "교체하다, 바꾸다",
+      "ipa": "/rɪˈpleɪs/",
+      "synonyms": [
+        "change",
+        "substitute"
+      ],
+      "matchText": "replace",
+      "sentenceId": "s2",
+      "example": {
+        "en": "We need to replace the printer ink.",
+        "ko": "프린터 잉크를 교체해야 한다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "post",
+      "pos": "verb",
+      "meaningKo": "(게시판 등에) 게시하다, 붙이다",
+      "ipa": "/poʊst/",
+      "synonyms": [
+        "put up",
+        "display"
+      ],
+      "matchText": "posted",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The results will be posted online.",
+        "ko": "결과는 온라인에 게시될 것이다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "entrance",
+      "pos": "noun",
+      "meaningKo": "입구, 출입구",
+      "ipa": "/ˈɛntrəns/",
+      "synonyms": [
+        "entry",
+        "door"
+      ],
+      "matchText": "entrance",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Please use the side entrance today.",
+        "ko": "오늘은 옆문을 이용해 주세요."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "unit",
+      "pos": "noun",
+      "meaningKo": "(아파트의) 한 세대, 호",
+      "ipa": "/ˈjunɪt/",
+      "synonyms": [
+        "apartment",
+        "residence"
+      ],
+      "matchText": "unit",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The building has forty units.",
+        "ko": "그 건물에는 40세대가 있다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "patience",
+      "pos": "noun",
+      "meaningKo": "인내, 기다려 줌",
+      "ipa": "/ˈpeɪʃəns/",
+      "synonyms": [
+        "understanding",
+        "tolerance"
+      ],
+      "matchText": "patience",
+      "sentenceId": "s9",
+      "example": {
+        "en": "Thank you for your patience during the repairs.",
+        "ko": "수리 기간 동안 기다려 주셔서 감사합니다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "The new windows",
+          "role": "S",
+          "ko": "새 창문은"
+        },
+        {
+          "text": "will help",
+          "role": "V",
+          "ko": "도울 것이다"
+        },
+        {
+          "text": "keep",
+          "role": "O",
+          "ko": "유지하는 것을"
+        },
+        {
+          "text": "your home",
+          "role": "O",
+          "ko": "여러분의 집을"
+        },
+        {
+          "text": "warm",
+          "role": "C",
+          "ko": "따뜻하게"
+        },
+        {
+          "text": "in winter.",
+          "role": "M",
+          "ko": "겨울에"
+        }
+      ],
+      "skeleton": "The new windows will help keep your home warm.",
+      "explanation": "help + 동사원형(keep). keep + 목적어 + 형용사 = ~을 …한 상태로 유지하다(5형식)."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "If",
+          "role": "CONJ",
+          "ko": "만약",
+          "sub": true
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "ko": "여러분이",
+          "sub": true
+        },
+        {
+          "text": "cannot be",
+          "role": "V",
+          "ko": "있을 수 없다면",
+          "sub": true
+        },
+        {
+          "text": "at home",
+          "role": "M",
+          "ko": "집에",
+          "sub": true
+        },
+        {
+          "text": "at that time,",
+          "role": "M",
+          "ko": "그 시간에",
+          "sub": true
+        },
+        {
+          "text": "please leave",
+          "role": "V",
+          "ko": "맡겨 주세요"
+        },
+        {
+          "text": "your key",
+          "role": "O",
+          "ko": "열쇠를"
+        },
+        {
+          "text": "with the building manager.",
+          "role": "M",
+          "ko": "건물 관리인에게"
+        }
+      ],
+      "skeleton": "Please leave your key with the building manager.",
+      "explanation": "If 조건절 + 명령문. leave A with B = A를 B에게 맡기다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "미래 시제(next 단서)",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "will replace",
+        "next Monday"
+      ],
+      "explanation": "next Monday(다음 주 월요일)부터 일어날 일이므로 will + 동사원형.",
+      "example": {
+        "en": "The shop will open next week.",
+        "ko": "그 가게는 다음 주에 문을 연다."
+      },
+      "note": "Starting next ~ / next ~ 가 보이면 will!"
+    },
+    {
+      "id": "g2",
+      "title": "현재완료 수동태 has been + p.p.",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "has been posted"
+      ],
+      "explanation": "일정표는 '게시되는' 대상이라 수동태. 이미 게시되어 지금 볼 수 있다는 뜻으로 현재완료를 썼다.",
+      "example": {
+        "en": "The package has been delivered.",
+        "ko": "소포가 배달되었다."
+      },
+      "note": "has/have been + p.p. = (이미) ~되었다."
+    },
+    {
+      "id": "g3",
+      "title": "조건의 접속사 If",
+      "tags": [
+        "부사절"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "If you cannot be at home"
+      ],
+      "explanation": "If + 주어 + 동사 = 만약 ~라면. 뒤에 주절(명령문)이 온다.",
+      "example": {
+        "en": "If you have questions, please call me.",
+        "ko": "질문이 있으면 전화 주세요."
+      },
+      "note": "조건이면 If, 양보면 Although!"
+    }
+  ],
+  "glossary": {
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "~께 (편지 첫머리)",
+      "form": null,
+      "ipa": "/dɪr/"
+    },
+    "residents": {
+      "lemma": "resident",
+      "pos": "noun",
+      "ko": "입주민, 주민",
+      "form": "복수형",
+      "synonyms": [
+        "tenants",
+        "occupants"
+      ],
+      "ipa": "/ˈrɛzɪdənts/"
+    },
+    "starting": {
+      "lemma": "start",
+      "pos": "verb",
+      "ko": "(Starting ~) ~부터",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "beginning"
+      ],
+      "ipa": "/ˈstɑːrtɪŋ/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following",
+        "coming"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "monday": {
+      "lemma": "Monday",
+      "pos": "proper-noun",
+      "ko": "월요일",
+      "form": null,
+      "ipa": "/ˈmʌndi/"
+    },
+    "workers": {
+      "lemma": "worker",
+      "pos": "noun",
+      "ko": "작업자, 일꾼",
+      "form": "복수형",
+      "synonyms": [
+        "crew",
+        "laborers"
+      ],
+      "ipa": "/ˈwɜːrkərz/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "replace": {
+      "lemma": "replace",
+      "pos": "verb",
+      "ko": "교체하다, 바꾸다",
+      "form": null,
+      "synonyms": [
+        "change",
+        "substitute"
+      ],
+      "ipa": "/ˌriːˈpleɪs/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "낡은, 오래된",
+      "form": null,
+      "synonyms": [
+        "worn",
+        "aging"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "windows": {
+      "lemma": "window",
+      "pos": "noun",
+      "ko": "창문",
+      "form": "복수형",
+      "synonyms": [
+        "glass panes"
+      ],
+      "ipa": "/ˈwɪndoʊz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "building": {
+      "lemma": "building",
+      "pos": "noun",
+      "ko": "건물, (아파트의) 동",
+      "form": null,
+      "synonyms": [
+        "structure",
+        "block"
+      ],
+      "ipa": "/ˈbɪldɪŋ/"
+    },
+    "b": {
+      "lemma": "B",
+      "pos": "proper-noun",
+      "ko": "B (건물 이름의 알파벳)",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "recent",
+        "fresh"
+      ],
+      "ipa": "/nuː/"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "ko": "돕다",
+      "form": null,
+      "synonyms": [
+        "assist",
+        "aid"
+      ],
+      "ipa": "/hɛlp/"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "(~한 상태로) 유지하다",
+      "form": null,
+      "synonyms": [
+        "maintain",
+        "hold"
+      ],
+      "ipa": "/kiːp/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의, 여러분의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "house",
+        "residence"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "ko": "따뜻한",
+      "form": null,
+      "synonyms": [
+        "cozy",
+        "heated"
+      ],
+      "ipa": "/wɔːrm/"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "ko": "겨울",
+      "form": null,
+      "synonyms": [
+        "cold season"
+      ],
+      "ipa": "/ˈwɪntər/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각의",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "apartment": {
+      "lemma": "apartment",
+      "pos": "noun",
+      "ko": "아파트 (한 세대)",
+      "form": null,
+      "synonyms": [
+        "flat",
+        "unit"
+      ],
+      "ipa": "/əˈpɑːrtmənt/"
+    },
+    "need": {
+      "lemma": "need",
+      "pos": "verb",
+      "ko": "필요로 하다, ~해야 하다",
+      "form": null,
+      "synonyms": [
+        "require"
+      ],
+      "ipa": "/niːd/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "약, 대략",
+      "form": null,
+      "synonyms": [
+        "approximately",
+        "around"
+      ],
+      "ipa": "/əˈbaʊt/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "3, 셋",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "ko": "시간 (60분)",
+      "form": "복수형",
+      "synonyms": [
+        "time"
+      ],
+      "ipa": "/ˈaʊərz/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "ko": "작업, 공사",
+      "form": null,
+      "synonyms": [
+        "job",
+        "labor"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "schedule": {
+      "lemma": "schedule",
+      "pos": "noun",
+      "ko": "일정표",
+      "form": null,
+      "synonyms": [
+        "timetable",
+        "plan"
+      ],
+      "ipa": "/ˈskɛdʒʊl/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~ 동안, ~에 대해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "ko": "층",
+      "form": null,
+      "synonyms": [
+        "level",
+        "story"
+      ],
+      "ipa": "/flɔːr/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(has + p.p.) 현재완료를 만드는 조동사",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(have been + p.p.) ~되었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "posted": {
+      "lemma": "post",
+      "pos": "verb",
+      "ko": "게시하다, 붙이다",
+      "form": "과거분사",
+      "synonyms": [
+        "put up",
+        "displayed"
+      ],
+      "ipa": "/ˈpoʊstɪd/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "preposition",
+      "ko": "~ 근처에",
+      "form": null,
+      "ipa": "/nɪr/"
+    },
+    "main": {
+      "lemma": "main",
+      "pos": "adjective",
+      "ko": "주된, 정(正)~",
+      "form": null,
+      "synonyms": [
+        "chief",
+        "primary"
+      ],
+      "ipa": "/meɪn/"
+    },
+    "entrance": {
+      "lemma": "entrance",
+      "pos": "noun",
+      "ko": "입구, 출입구",
+      "form": null,
+      "synonyms": [
+        "entry",
+        "door"
+      ],
+      "ipa": "/ˈɛntrəns/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "~해 주세요",
+      "form": null,
+      "ipa": "/pliːz/"
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "verb",
+      "ko": "확인하다",
+      "form": null,
+      "synonyms": [
+        "look at",
+        "review"
+      ],
+      "ipa": "/tʃɛk/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "(find out) 알아내다",
+      "form": null,
+      "synonyms": [
+        "learn",
+        "discover"
+      ],
+      "ipa": "/faɪnd/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(find out) 알아내다",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": null,
+      "synonyms": [
+        "arrive",
+        "visit"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "unit": {
+      "lemma": "unit",
+      "pos": "noun",
+      "ko": "(아파트의) 한 세대",
+      "form": null,
+      "synonyms": [
+        "apartment",
+        "residence"
+      ],
+      "ipa": "/ˈjuːnət/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "cannot": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 없다",
+      "form": "부정형(can not)",
+      "ipa": "/ˈkænɑt/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다 (동사원형)",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "그",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간, 때",
+      "form": null,
+      "synonyms": [
+        "moment"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "맡기다, 두고 가다",
+      "form": null,
+      "synonyms": [
+        "give",
+        "drop off"
+      ],
+      "ipa": "/liːv/"
+    },
+    "key": {
+      "lemma": "key",
+      "pos": "noun",
+      "ko": "열쇠",
+      "form": null,
+      "synonyms": [
+        "house key"
+      ],
+      "ipa": "/kiː/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 갖춘, ~에게",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "manager": {
+      "lemma": "manager",
+      "pos": "noun",
+      "ko": "관리자, 매니저",
+      "form": null,
+      "synonyms": [
+        "supervisor",
+        "head"
+      ],
+      "ipa": "/ˈmænədʒər/"
+    },
+    "clean": {
+      "lemma": "clean",
+      "pos": "verb",
+      "ko": "청소하다, 깨끗이 하다",
+      "form": null,
+      "synonyms": [
+        "tidy",
+        "wash"
+      ],
+      "ipa": "/kliːn/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방, 실",
+      "form": null,
+      "synonyms": [
+        "space"
+      ],
+      "ipa": "/ruːm/"
+    },
+    "thoroughly": {
+      "lemma": "thoroughly",
+      "pos": "adverb",
+      "ko": "꼼꼼하게, 철저히",
+      "form": null,
+      "synonyms": [
+        "carefully",
+        "completely"
+      ],
+      "ipa": "/ˈθɜːroʊli/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~ 후에, ~ 뒤에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "finish": {
+      "lemma": "finish",
+      "pos": "verb",
+      "ko": "끝내다, 마치다",
+      "form": null,
+      "synonyms": [
+        "complete",
+        "end"
+      ],
+      "ipa": "/ˈfɪnɪʃ/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "apologize": {
+      "lemma": "apologize",
+      "pos": "verb",
+      "ko": "사과하다",
+      "form": null,
+      "synonyms": [
+        "say sorry"
+      ],
+      "ipa": "/əˈpɑːləˌdʒaɪz/"
+    },
+    "noise": {
+      "lemma": "noise",
+      "pos": "noun",
+      "ko": "소음",
+      "form": null,
+      "synonyms": [
+        "sound",
+        "racket"
+      ],
+      "ipa": "/nɔɪz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "감사하다",
+      "form": null,
+      "synonyms": [
+        "appreciate"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "patience": {
+      "lemma": "patience",
+      "pos": "noun",
+      "ko": "인내, 기다려 줌",
+      "form": null,
+      "synonyms": [
+        "understanding",
+        "tolerance"
+      ],
+      "ipa": "/ˈpeɪʃəns/"
+    },
+    "pinewood": {
+      "lemma": "Pinewood",
+      "pos": "proper-noun",
+      "ko": "파인우드 (아파트 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "apartments": {
+      "lemma": "apartment",
+      "pos": "noun",
+      "ko": "아파트 (단지 이름의 일부)",
+      "form": "복수형",
+      "synonyms": [
+        "flats"
+      ],
+      "ipa": "/əˈpɑːrtmənts/"
+    },
+    "management": {
+      "lemma": "management",
+      "pos": "noun",
+      "ko": "관리(사무소), 경영진",
+      "form": null,
+      "synonyms": [
+        "administration",
+        "office"
+      ],
+      "ipa": "/ˈmænədʒmənt/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s2",
+        "answerText": "will replace"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "replace"
+        },
+        {
+          "key": "B",
+          "text": "replaced"
+        },
+        {
+          "key": "C",
+          "text": "will replace"
+        },
+        {
+          "key": "D",
+          "text": "replacing"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "Starting next Monday(다음 주 월요일부터)는 앞으로의 일이므로 미래 시제 will replace.",
+      "choiceNotesKo": {
+        "B": "과거형은 next와 함께 쓸 수 없다.",
+        "D": "replacing만으로는 문장의 동사가 될 수 없다."
+      },
+      "skill": "미래 시제(next 단서)"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part6-sentence",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s5",
+        "answerText": "A schedule for each floor has been posted near the main entrance."
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "A schedule for each floor has been posted near the main entrance."
+        },
+        {
+          "key": "B",
+          "text": "The new windows were made by a local company."
+        },
+        {
+          "key": "C",
+          "text": "Building B was built more than thirty years ago."
+        },
+        {
+          "key": "D",
+          "text": "Please close all windows when it rains."
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "다음 문장 'Please check it to find out when workers will come'의 it이 가리킬 것이 필요하다. 일정표(schedule)를 확인하면 작업 시간을 알 수 있으므로 A가 자연스럽다.",
+      "choiceNotesKo": {
+        "B": "창문 제조사를 확인한다고 작업 시간을 알 수는 없다.",
+        "D": "작업 일정과 관계없는 부탁이다."
+      },
+      "skill": "문장 넣기(대명사 it 단서)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s7",
+        "answerText": "If"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "Although"
+        },
+        {
+          "key": "B",
+          "text": "If"
+        },
+        {
+          "key": "C",
+          "text": "Until"
+        },
+        {
+          "key": "D",
+          "text": "So"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "'그 시간에 집에 있을 수 없다면 → 열쇠를 맡겨 달라'는 조건 관계. 조건 접속사 If.",
+      "choiceNotesKo": {
+        "A": "Although(비록 ~지만)는 앞뒤가 반대될 때 쓴다.",
+        "C": "Until(~할 때까지)은 의미가 맞지 않는다."
+      },
+      "skill": "조건 접속사 If"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s8",
+        "answerText": "thoroughly"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "thorough"
+        },
+        {
+          "key": "B",
+          "text": "more thorough"
+        },
+        {
+          "key": "C",
+          "text": "thoroughness"
+        },
+        {
+          "key": "D",
+          "text": "thoroughly"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "동사 clean + 목적어 each room 뒤에서 동사를 꾸미는 것은 부사 thoroughly(꼼꼼하게).",
+      "choiceNotesKo": {
+        "A": "형용사는 동사를 꾸밀 수 없다.",
+        "C": "명사는 이미 목적어가 있는 자리에 올 수 없다."
+      },
+      "skill": "부사 자리(동사 + 목적어 뒤)"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s9",
+        "answerText": "patience"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "patient"
+        },
+        {
+          "key": "B",
+          "text": "patiently"
+        },
+        {
+          "key": "C",
+          "text": "patience"
+        },
+        {
+          "key": "D",
+          "text": "more patient"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "소유격 your 뒤는 명사 자리. thank you for your patience = 기다려 주셔서 감사합니다.",
+      "choiceNotesKo": {
+        "A": "patient는 형용사(참을성 있는)이거나 '환자'라는 명사라 문맥에 맞지 않는다."
+      },
+      "skill": "명사 자리(소유격 뒤)"
+    }
+  ]
+}
