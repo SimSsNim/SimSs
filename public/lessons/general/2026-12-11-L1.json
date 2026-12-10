@@ -1,0 +1,1145 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-11-L1",
+  "date": "2026-12-11",
+  "level": 1,
+  "title": "The Travelers and the Sea",
+  "titleKo": "나그네와 바다",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_13_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_13_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Lee Smalley",
+    "durationSec": 218,
+    "startSec": 15,
+    "endSec": 52,
+    "note": "LibriVox The Aesop for Children, 13번 트랙(우화 49~52번 묶음, 3:38, 첫 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 110,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "두 나그네가 바닷가를 따라 걷고 있었다. 저 멀리 그들은 파도 위를 타고 오는 무언가를 보았다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "\"봐,\" 한 사람이 말했다. \"커다란 배가 귀한 보물을 싣고 먼 나라에서 들어오고 있어!\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "그들이 본 물체는 점점 더 해안 가까이 다가왔다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s5",
+        "s6"
+      ],
+      "ko": "\"아니야,\" 다른 사람이 말했다. \"저건 보물선이 아니야. 저건 그날 잡은 맛있는 생선을 실은 어느 어부의 작은 배야.\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s7",
+        "s8"
+      ],
+      "ko": "물체는 더욱 가까이 다가왔다. 파도가 그것을 해안으로 밀어 올렸다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s9",
+        "s10"
+      ],
+      "ko": "\"난파선에서 잃어버린 금 상자다!\" 그들은 외쳤다. 두 나그네는 해변으로 달려갔지만, 그곳에서 발견한 것은 물에 흠뻑 젖은 통나무 하나뿐이었다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s11"
+      ],
+      "ko": "희망에 들떠 현실을 잊지 마라."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Two Travelers were walking along the seashore.",
+      "ko": "두 나그네가 바닷가를 따라 걷고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Far out they saw something riding on the waves.",
+      "ko": "저 멀리 그들은 파도 위를 타고 오는 무언가를 보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"Look,\" said one, \"a great ship rides in from distant lands, bearing rich treasures!\"",
+      "ko": "\"봐,\" 한 사람이 말했다. \"커다란 배가 귀한 보물을 싣고 먼 나라에서 들어오고 있어!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p3",
+      "en": "The object they saw came ever nearer the shore.",
+      "ko": "그들이 본 물체는 점점 더 해안 가까이 다가왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p4",
+      "en": "\"No,\" said the other, \"that is not a treasure ship.",
+      "ko": "\"아니야,\" 다른 사람이 말했다. \"저건 보물선이 아니야.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p4",
+      "en": "That is some fisherman's skiff, with the day's catch of savoury fish.\"",
+      "ko": "저건 그날 잡은 맛있는 생선을 실은 어느 어부의 작은 배야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p5",
+      "en": "Still nearer came the object.",
+      "ko": "물체는 더욱 가까이 다가왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p5",
+      "en": "The waves washed it up on shore.",
+      "ko": "파도가 그것을 해안으로 밀어 올렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p6",
+      "en": "\"It is a chest of gold lost from some wreck,\" they cried.",
+      "ko": "\"난파선에서 잃어버린 금 상자다!\" 그들은 외쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p6",
+      "en": "Both Travelers rushed to the beach, but there they found nothing but a water-soaked log.",
+      "ko": "두 나그네는 해변으로 달려갔지만, 그곳에서 발견한 것은 물에 흠뻑 젖은 통나무 하나뿐이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p7",
+      "en": "Do not let your hopes carry you away from reality.",
+      "ko": "희망에 들떠 현실을 잊지 마라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "seashore",
+      "pos": "noun",
+      "meaningKo": "바닷가, 해변",
+      "ipa": "/ˈsiˌʃɔr/",
+      "synonyms": [
+        "coast",
+        "beach"
+      ],
+      "matchText": "seashore",
+      "sentenceId": "s1",
+      "example": {
+        "en": "We collected shells on the seashore.",
+        "ko": "우리는 바닷가에서 조개껍데기를 주웠다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "treasure",
+      "pos": "noun",
+      "meaningKo": "보물",
+      "ipa": "/ˈtrɛʒər/",
+      "synonyms": [
+        "riches",
+        "fortune"
+      ],
+      "matchText": "treasures",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The pirates hid their treasure on an island.",
+        "ko": "해적들은 보물을 섬에 숨겼다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "wreck",
+      "pos": "noun",
+      "meaningKo": "난파선, 잔해",
+      "ipa": "/rɛk/",
+      "synonyms": [
+        "shipwreck",
+        "ruin"
+      ],
+      "matchText": "wreck",
+      "sentenceId": "s9",
+      "example": {
+        "en": "Divers found an old wreck under the sea.",
+        "ko": "잠수부들이 바닷속에서 오래된 난파선을 발견했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "rush",
+      "pos": "verb",
+      "meaningKo": "급히 달려가다",
+      "ipa": "/rʌʃ/",
+      "synonyms": [
+        "hurry",
+        "dash",
+        "run"
+      ],
+      "matchText": "rushed",
+      "sentenceId": "s10",
+      "example": {
+        "en": "The children rushed to the door.",
+        "ko": "아이들이 문으로 급히 달려갔다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "carry ... away",
+      "pos": "phrasal-verb",
+      "meaningKo": "(감정이) ~을 들뜨게 하다, 정신을 빼앗다",
+      "ipa": "/ˈkæri əˈweɪ/",
+      "synonyms": [
+        "excite",
+        "sweep away"
+      ],
+      "matchText": "carry you away",
+      "sentenceId": "s11",
+      "example": {
+        "en": "Don't let your anger carry you away.",
+        "ko": "화에 휩쓸리지 마라."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "\"Look,\"",
+          "role": "M",
+          "sub": false,
+          "ko": "\"봐,\""
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "one,",
+          "role": "S",
+          "sub": false,
+          "ko": "한 사람이"
+        },
+        {
+          "text": "\"a great ship",
+          "role": "S",
+          "sub": false,
+          "ko": "\"커다란 배가"
+        },
+        {
+          "text": "rides in",
+          "role": "V",
+          "sub": false,
+          "ko": "들어오고 있다"
+        },
+        {
+          "text": "from distant lands,",
+          "role": "M",
+          "sub": false,
+          "ko": "먼 나라에서"
+        },
+        {
+          "text": "bearing rich treasures!\"",
+          "role": "M",
+          "sub": false,
+          "ko": "귀한 보물을 싣고!\""
+        }
+      ],
+      "skeleton": "a great ship rides in",
+      "explanation": "앞의 \"said one\"은 주어(one)와 동사(said)의 순서가 바뀐 형태예요(대화문에서 자주 나와요). 따옴표 안의 뼈대는 \"a great ship rides in\"이고, \"bearing rich treasures\"는 배의 모습을 덧붙이는 분사구(~을 싣고)예요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "Both Travelers",
+          "role": "S",
+          "sub": false,
+          "ko": "두 나그네는"
+        },
+        {
+          "text": "rushed",
+          "role": "V",
+          "sub": false,
+          "ko": "달려갔다"
+        },
+        {
+          "text": "to the beach,",
+          "role": "M",
+          "sub": false,
+          "ko": "해변으로"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "there",
+          "role": "M",
+          "sub": false,
+          "ko": "그곳에서"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "found",
+          "role": "V",
+          "sub": false,
+          "ko": "발견했다"
+        },
+        {
+          "text": "nothing but a water-soaked log.",
+          "role": "O",
+          "sub": false,
+          "ko": "물에 젖은 통나무 하나뿐"
+        }
+      ],
+      "skeleton": "Both Travelers rushed ..., but they found nothing but a log",
+      "explanation": "but으로 두 문장이 이어져 있어요. 앞의 but은 접속사(그러나)이고, 뒤의 \"nothing but\"은 \"~ 말고는 아무것도 없다 = 오직 ~뿐\"이라는 뜻의 표현이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거진행형: was/were + -ing",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "were walking"
+      ],
+      "explanation": "\"were walking\"은 과거의 그때 하고 있던 동작(걷고 있었다)을 나타내요. 이야기를 시작할 때 배경을 설명하는 데 자주 써요.",
+      "example": {
+        "en": "I was reading a book when you called.",
+        "ko": "네가 전화했을 때 나는 책을 읽고 있었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "도치: Still nearer came the object",
+      "tags": [
+        "도치",
+        "어순"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "Still nearer came the object"
+      ],
+      "explanation": "원래 순서는 \"The object came still nearer.\"예요. 장소·방향을 나타내는 말(Still nearer)을 앞으로 보내면 동사(came)가 주어(the object)보다 먼저 와요. 장면을 생생하게 보여 주는 효과가 있어요.",
+      "example": {
+        "en": "Down came the rain.",
+        "ko": "비가 쏟아져 내렸다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "let + 목적어 + 동사원형",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "let your hopes carry"
+      ],
+      "explanation": "\"let + 목적어 + 동사원형\"은 \"~가 …하게 두다\"라는 뜻이에요. \"Do not let your hopes carry you away\"는 \"네 희망이 너를 끌고 가게 두지 마라\"예요.",
+      "example": {
+        "en": "My mom let me play outside.",
+        "ko": "엄마는 내가 밖에서 놀게 해 주셨다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 2",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "travelers": {
+      "lemma": "traveler",
+      "pos": "noun",
+      "ko": "나그네, 여행자",
+      "form": "복수형",
+      "synonyms": [
+        "wayfarer",
+        "tourist"
+      ],
+      "ipa": "/ˈtrævələrz/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "walking": {
+      "lemma": "walk",
+      "pos": "verb",
+      "ko": "걷다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "stroll",
+        "go on foot"
+      ],
+      "ipa": "/ˈwɔːkɪŋ/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "preposition",
+      "ko": "~을 따라",
+      "form": null,
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "seashore": {
+      "lemma": "seashore",
+      "pos": "noun",
+      "ko": "바닷가, 해변",
+      "form": null,
+      "synonyms": [
+        "coast",
+        "beach"
+      ],
+      "ipa": "/ˈsiːˌʃɔːr/"
+    },
+    "far": {
+      "lemma": "far",
+      "pos": "adverb",
+      "ko": "멀리",
+      "form": null,
+      "synonyms": [
+        "distantly",
+        "a long way"
+      ],
+      "ipa": "/fɑːr/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "바깥쪽에, 멀리",
+      "form": null,
+      "synonyms": [
+        "afar"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보았다",
+      "form": "과거형",
+      "synonyms": [
+        "spotted",
+        "noticed"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "ko": "무언가",
+      "form": null,
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "riding": {
+      "lemma": "ride",
+      "pos": "verb",
+      "ko": "(파도 등을) 타고 가다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "float",
+        "travel"
+      ],
+      "ipa": "/ˈraɪdɪŋ/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "waves": {
+      "lemma": "wave",
+      "pos": "noun",
+      "ko": "파도",
+      "form": "복수형",
+      "synonyms": [
+        "breaker",
+        "swell"
+      ],
+      "ipa": "/weɪvz/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "봐, 보다",
+      "form": null,
+      "synonyms": [
+        "see",
+        "watch"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "told"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나, 한 사람",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 거대한",
+      "form": null,
+      "synonyms": [
+        "big",
+        "huge"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "ship": {
+      "lemma": "ship",
+      "pos": "noun",
+      "ko": "배",
+      "form": null,
+      "synonyms": [
+        "vessel",
+        "boat"
+      ],
+      "ipa": "/ʃɪp/"
+    },
+    "rides": {
+      "lemma": "ride",
+      "pos": "verb",
+      "ko": "(물 위로) 타고 오다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "sail",
+        "travel"
+      ],
+      "ipa": "/raɪdz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "distant": {
+      "lemma": "distant",
+      "pos": "adjective",
+      "ko": "먼",
+      "form": null,
+      "synonyms": [
+        "faraway",
+        "remote"
+      ],
+      "ipa": "/ˈdɪstənt/"
+    },
+    "lands": {
+      "lemma": "land",
+      "pos": "noun",
+      "ko": "나라, 땅",
+      "form": "복수형",
+      "synonyms": [
+        "country",
+        "region"
+      ],
+      "ipa": "/lændz/"
+    },
+    "bearing": {
+      "lemma": "bear",
+      "pos": "verb",
+      "ko": "싣고 있다, 지니다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "carry",
+        "hold"
+      ],
+      "ipa": "/ˈbɛrɪŋ/"
+    },
+    "rich": {
+      "lemma": "rich",
+      "pos": "adjective",
+      "ko": "값진, 귀한",
+      "form": null,
+      "synonyms": [
+        "valuable",
+        "precious"
+      ],
+      "ipa": "/rɪtʃ/"
+    },
+    "treasures": {
+      "lemma": "treasure",
+      "pos": "noun",
+      "ko": "보물",
+      "form": "복수형",
+      "synonyms": [
+        "riches",
+        "fortune"
+      ],
+      "ipa": "/ˈtrɛʒərz/"
+    },
+    "object": {
+      "lemma": "object",
+      "pos": "noun",
+      "ko": "물체",
+      "form": null,
+      "synonyms": [
+        "thing",
+        "item"
+      ],
+      "ipa": "/ˈɑːbdʒɛkt/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "approached",
+        "arrived"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "ever": {
+      "lemma": "ever",
+      "pos": "adverb",
+      "ko": "점점 더, 계속",
+      "form": null,
+      "synonyms": [
+        "always",
+        "continually"
+      ],
+      "ipa": "/ˈɛvər/"
+    },
+    "nearer": {
+      "lemma": "near",
+      "pos": "adverb",
+      "ko": "더 가까이",
+      "form": "비교급",
+      "synonyms": [
+        "closer"
+      ],
+      "ipa": "/ˈnɪrər/"
+    },
+    "shore": {
+      "lemma": "shore",
+      "pos": "noun",
+      "ko": "해안, 물가",
+      "form": null,
+      "synonyms": [
+        "coast",
+        "beach"
+      ],
+      "ipa": "/ʃɔːr/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "아무 ~도 없는; 아니",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 하나",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것, 저것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "3인칭 단수 현재",
+      "ipa": "/ɪz/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "treasure": {
+      "lemma": "treasure",
+      "pos": "noun",
+      "ko": "보물",
+      "form": null,
+      "synonyms": [
+        "riches",
+        "fortune"
+      ],
+      "ipa": "/ˈtrɛʒər/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "어떤, 약간의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "fisherman's": {
+      "lemma": "fisherman",
+      "pos": "noun",
+      "ko": "어부의",
+      "form": "소유격",
+      "synonyms": [
+        "angler"
+      ],
+      "ipa": "/ˈfɪʃərmənz/"
+    },
+    "skiff": {
+      "lemma": "skiff",
+      "pos": "noun",
+      "ko": "작은 배, 쪽배",
+      "form": null,
+      "synonyms": [
+        "boat",
+        "dinghy"
+      ],
+      "ipa": "/skɪf/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가진",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "day's": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "그날의",
+      "form": "소유격",
+      "synonyms": [
+        "daily"
+      ],
+      "ipa": "/deɪz/"
+    },
+    "catch": {
+      "lemma": "catch",
+      "pos": "noun",
+      "ko": "잡은 것, 어획량",
+      "form": null,
+      "synonyms": [
+        "haul",
+        "take"
+      ],
+      "ipa": "/kætʃ/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "savoury": {
+      "lemma": "savoury",
+      "pos": "adjective",
+      "ko": "맛 좋은 (영국식 철자)",
+      "form": null,
+      "synonyms": [
+        "tasty",
+        "delicious"
+      ],
+      "ipa": "/ˈseɪvəri/"
+    },
+    "fish": {
+      "lemma": "fish",
+      "pos": "noun",
+      "ko": "생선, 물고기",
+      "form": null,
+      "synonyms": [
+        "seafood"
+      ],
+      "ipa": "/fɪʃ/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "훨씬, 더욱",
+      "form": null,
+      "synonyms": [
+        "even",
+        "yet"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "washed": {
+      "lemma": "wash",
+      "pos": "verb",
+      "ko": "(파도가) 밀어 올렸다",
+      "form": "과거형",
+      "synonyms": [
+        "swept",
+        "carried"
+      ],
+      "ipa": "/wɑːʃt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "chest": {
+      "lemma": "chest",
+      "pos": "noun",
+      "ko": "상자, 궤",
+      "form": null,
+      "synonyms": [
+        "box",
+        "trunk"
+      ],
+      "ipa": "/tʃɛst/"
+    },
+    "gold": {
+      "lemma": "gold",
+      "pos": "noun",
+      "ko": "금",
+      "form": null,
+      "synonyms": [
+        "bullion"
+      ],
+      "ipa": "/ɡoʊld/"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "ko": "잃어버린",
+      "form": "과거분사",
+      "synonyms": [
+        "missing",
+        "dropped"
+      ],
+      "ipa": "/lɔːst/"
+    },
+    "wreck": {
+      "lemma": "wreck",
+      "pos": "noun",
+      "ko": "난파선",
+      "form": null,
+      "synonyms": [
+        "shipwreck",
+        "ruin"
+      ],
+      "ipa": "/rɛk/"
+    },
+    "cried": {
+      "lemma": "cry",
+      "pos": "verb",
+      "ko": "외쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "shouted",
+        "exclaimed"
+      ],
+      "ipa": "/kraɪd/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "determiner",
+      "ko": "둘 다",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "rushed": {
+      "lemma": "rush",
+      "pos": "verb",
+      "ko": "급히 달려갔다",
+      "form": "과거형",
+      "synonyms": [
+        "hurried",
+        "dashed"
+      ],
+      "ipa": "/rʌʃt/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "beach": {
+      "lemma": "beach",
+      "pos": "noun",
+      "ko": "해변",
+      "form": null,
+      "synonyms": [
+        "shore",
+        "seashore"
+      ],
+      "ipa": "/biːtʃ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에; (there is) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "발견했다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~ 않음",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "water-soaked": {
+      "lemma": "water-soaked",
+      "pos": "adjective",
+      "ko": "물에 흠뻑 젖은",
+      "form": null,
+      "synonyms": [
+        "soaked",
+        "drenched"
+      ],
+      "ipa": "/ˈwɔːtər-soʊkt/"
+    },
+    "log": {
+      "lemma": "log",
+      "pos": "noun",
+      "ko": "통나무",
+      "form": null,
+      "synonyms": [
+        "timber",
+        "trunk"
+      ],
+      "ipa": "/lɔːɡ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(강조·부정·의문 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 두다",
+      "form": null,
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "your": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너의, 너희의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "hopes": {
+      "lemma": "hope",
+      "pos": "noun",
+      "ko": "희망, 기대",
+      "form": "복수형",
+      "synonyms": [
+        "wishes",
+        "expectations"
+      ],
+      "ipa": "/hoʊps/"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "(carry away) 들뜨게 하다, 휩쓸다",
+      "form": null,
+      "synonyms": [
+        "sweep",
+        "take"
+      ],
+      "ipa": "/ˈkæri/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너희",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "멀리, 떨어져",
+      "form": null,
+      "synonyms": [
+        "off"
+      ],
+      "ipa": "/əˈweɪ/"
+    },
+    "reality": {
+      "lemma": "reality",
+      "pos": "noun",
+      "ko": "현실",
+      "form": null,
+      "synonyms": [
+        "truth",
+        "fact"
+      ],
+      "ipa": "/ˌriːˈæləˌtiː/"
+    }
+  }
+}
