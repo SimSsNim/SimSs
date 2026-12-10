@@ -1,0 +1,1064 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-11-L1-3",
+  "date": "2026-12-11",
+  "level": 1,
+  "title": "The Fisherman and the Little Fish",
+  "titleKo": "어부와 작은 물고기",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_37_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_37_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "A LibriVox Volunteer",
+    "durationSec": 118,
+    "startSec": 15,
+    "endSec": 59,
+    "note": "LibriVox The Aesop for Children, 37번 트랙(우화 145~146번 묶음, 1:58, 첫 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 111,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "자기가 잡은 물고기로 먹고사는 가난한 어부가 어느 날 운이 나빠서 아주 작은 새끼 물고기 한 마리밖에 잡지 못했다. 어부가 그것을 바구니에 막 넣으려고 할 때 작은 물고기가 말했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "\"제발 살려 주세요, 어부 아저씨! 저는 너무 작아서 집에 가져가실 가치도 없어요. 제가 더 크면, 훨씬 더 좋은 식사가 되어 드릴게요.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "하지만 어부는 재빨리 물고기를 바구니에 넣었다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s7",
+        "s8"
+      ],
+      "ko": "\"너를 다시 놓아준다면 내가 얼마나 어리석겠니.\" 그가 말했다. \"네가 아무리 작다 해도, 아무것도 없는 것보다는 낫단다.\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "작은 이익이 큰 약속보다 더 가치 있다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A poor Fisherman, who lived on the fish he caught, had bad luck one day and caught nothing but a very small fry.",
+      "ko": "자기가 잡은 물고기로 먹고사는 가난한 어부가 어느 날 운이 나빠서 아주 작은 새끼 물고기 한 마리밖에 잡지 못했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The Fisherman was about to put it in his basket when the little Fish said:",
+      "ko": "어부가 그것을 바구니에 막 넣으려고 할 때 작은 물고기가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"Please spare me, Mr. Fisherman!",
+      "ko": "\"제발 살려 주세요, 어부 아저씨!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "I am so small it is not worth while to carry me home.",
+      "ko": "저는 너무 작아서 집에 가져가실 가치도 없어요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "When I am bigger, I shall make you a much better meal.\"",
+      "ko": "제가 더 크면, 훨씬 더 좋은 식사가 되어 드릴게요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "But the Fisherman quickly put the fish into his basket.",
+      "ko": "하지만 어부는 재빨리 물고기를 바구니에 넣었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p4",
+      "en": "\"How foolish I should be,\" he said, \"to throw you back.",
+      "ko": "\"너를 다시 놓아준다면 내가 얼마나 어리석겠니.\" 그가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "However small you may be, you are better than nothing at all.\"",
+      "ko": "\"네가 아무리 작다 해도, 아무것도 없는 것보다는 낫단다.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p5",
+      "en": "A small gain is worth more than a large promise.",
+      "ko": "작은 이익이 큰 약속보다 더 가치 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "luck",
+      "pos": "noun",
+      "meaningKo": "운",
+      "ipa": "/lʌk/",
+      "synonyms": [
+        "fortune",
+        "chance"
+      ],
+      "matchText": "luck",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Good luck on your test!",
+        "ko": "시험 잘 봐!(행운을 빌어!)"
+      }
+    },
+    {
+      "id": "v2",
+      "term": "be about to",
+      "pos": "phrase",
+      "meaningKo": "막 ~하려고 하다",
+      "ipa": "/bi əˈbaʊt tu/",
+      "synonyms": [
+        "be going to",
+        "be on the point of"
+      ],
+      "matchText": "was about to",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The movie is about to start.",
+        "ko": "영화가 막 시작하려고 한다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "spare",
+      "pos": "verb",
+      "meaningKo": "(목숨을) 살려 주다",
+      "ipa": "/spɛr/",
+      "synonyms": [
+        "save",
+        "let go"
+      ],
+      "matchText": "spare",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Please spare the poor bird.",
+        "ko": "제발 그 불쌍한 새를 살려 주세요."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "worth while",
+      "pos": "adjective",
+      "meaningKo": "~할 가치가 있는",
+      "ipa": "/wɜrθ waɪl/",
+      "synonyms": [
+        "worth it",
+        "valuable"
+      ],
+      "matchText": "worth while",
+      "sentenceId": "s4",
+      "example": {
+        "en": "It is worth while to read this book.",
+        "ko": "이 책은 읽을 가치가 있다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "promise",
+      "pos": "noun",
+      "meaningKo": "약속",
+      "ipa": "/ˈprɑməs/",
+      "synonyms": [
+        "pledge",
+        "word"
+      ],
+      "matchText": "promise",
+      "sentenceId": "s9",
+      "example": {
+        "en": "She kept her promise.",
+        "ko": "그녀는 약속을 지켰다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A poor Fisherman,",
+          "role": "S",
+          "sub": false,
+          "ko": "한 가난한 어부가"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "lived",
+          "role": "V",
+          "sub": true,
+          "ko": "살았다"
+        },
+        {
+          "text": "on the fish",
+          "role": "M",
+          "sub": true,
+          "ko": "물고기를 먹고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "caught,",
+          "role": "V",
+          "sub": true,
+          "ko": "잡은"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "겪었다"
+        },
+        {
+          "text": "bad luck",
+          "role": "O",
+          "sub": false,
+          "ko": "나쁜 운을"
+        },
+        {
+          "text": "one day",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 날"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "caught",
+          "role": "V",
+          "sub": false,
+          "ko": "잡았다"
+        },
+        {
+          "text": "nothing but a very small fry.",
+          "role": "O",
+          "sub": false,
+          "ko": "아주 작은 새끼 물고기 한 마리만"
+        }
+      ],
+      "skeleton": "A poor Fisherman had bad luck and caught nothing but a small fry",
+      "explanation": "주어 A poor Fisherman 뒤에 \"who ~ caught\"가 끼어들어 어떤 어부인지 설명해요. \"the fish he caught\"는 \"그가 잡은 물고기\"로, fish 뒤에 관계대명사 that이 생략됐어요. 동사 had와 caught가 and로 이어져요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "am",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "so small",
+          "role": "C",
+          "sub": false,
+          "ko": "너무 작아서"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "(그것은)"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "not worth while",
+          "role": "C",
+          "sub": true,
+          "ko": "가치가 없다"
+        },
+        {
+          "text": "to carry me home.",
+          "role": "M",
+          "sub": true,
+          "ko": "나를 집에 가져가는 것은"
+        }
+      ],
+      "skeleton": "I am so small (that) it is not worth while ...",
+      "explanation": "\"so + 형용사 + (that) 문장\"은 \"너무 ~해서 …하다\"라는 뜻이에요. 여기서는 that이 생략됐어요. 뒤 문장의 it은 가짜 주어이고, 진짜 주어는 \"to carry me home\"이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "so ~ (that) …: 너무 ~해서 …하다",
+      "tags": [
+        "접속사",
+        "생략"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "so small it is not"
+      ],
+      "explanation": "\"so + 형용사 + (that) + 문장\"은 결과를 나타내요. 말할 때는 that을 자주 빼요.",
+      "example": {
+        "en": "I was so tired I fell asleep early.",
+        "ko": "나는 너무 피곤해서 일찍 잠들었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "비교급 + than",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "better than nothing"
+      ],
+      "explanation": "\"better than ~\"은 \"~보다 더 나은\"이에요. good의 비교급은 better예요. \"much better\"처럼 much를 앞에 붙이면 \"훨씬 더\"가 돼요.",
+      "example": {
+        "en": "This cake is better than that one.",
+        "ko": "이 케이크가 저것보다 더 맛있다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "However + 형용사: 아무리 ~해도",
+      "tags": [
+        "부사절",
+        "접속사"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "However small you may be"
+      ],
+      "explanation": "\"However + 형용사 + 주어 + (may) 동사\"는 \"아무리 ~하더라도\"라는 양보의 뜻이에요.",
+      "example": {
+        "en": "However hard it is, I will finish it.",
+        "ko": "아무리 어려워도 나는 그것을 끝낼 것이다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "가난한",
+      "form": null,
+      "synonyms": [
+        "needy",
+        "penniless"
+      ],
+      "ipa": "/puːr/"
+    },
+    "fisherman": {
+      "lemma": "fisherman",
+      "pos": "noun",
+      "ko": "어부",
+      "form": null,
+      "synonyms": [
+        "angler"
+      ],
+      "ipa": "/ˈfɪʃərˌmæn/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 사람",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "(live on) ~을 먹고 살았다",
+      "form": "과거형",
+      "synonyms": [
+        "survived",
+        "subsisted"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "fish": {
+      "lemma": "fish",
+      "pos": "noun",
+      "ko": "물고기",
+      "form": null,
+      "synonyms": [
+        "catch"
+      ],
+      "ipa": "/fɪʃ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "caught": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "잡았다",
+      "form": "과거형",
+      "synonyms": [
+        "captured",
+        "landed"
+      ],
+      "ipa": "/kɑːt/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가졌다; (과거완료 조동사)",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "bad": {
+      "lemma": "bad",
+      "pos": "adjective",
+      "ko": "나쁜",
+      "form": null,
+      "synonyms": [
+        "poor",
+        "unlucky"
+      ],
+      "ipa": "/bæd/"
+    },
+    "luck": {
+      "lemma": "luck",
+      "pos": "noun",
+      "ko": "운",
+      "form": null,
+      "synonyms": [
+        "fortune",
+        "chance"
+      ],
+      "ipa": "/lʌk/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나, 한 사람",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "synonyms": [
+        "date"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 없음",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "little",
+        "tiny"
+      ],
+      "ipa": "/smɔːl/"
+    },
+    "fry": {
+      "lemma": "fry",
+      "pos": "noun",
+      "ko": "새끼 물고기",
+      "form": null,
+      "synonyms": [
+        "young fish",
+        "fingerling"
+      ],
+      "ipa": "/fraɪ/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adjective",
+      "ko": "(be about to) 막 ~하려는",
+      "form": null,
+      "synonyms": [
+        "ready",
+        "going"
+      ],
+      "ipa": "/əˈbaʊt/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "넣다",
+      "form": null,
+      "synonyms": [
+        "place",
+        "set"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "basket": {
+      "lemma": "basket",
+      "pos": "noun",
+      "ko": "바구니",
+      "form": null,
+      "synonyms": [
+        "hamper",
+        "creel"
+      ],
+      "ipa": "/ˈbæskət/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "replied"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "제발",
+      "form": null,
+      "synonyms": [
+        "kindly"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "spare": {
+      "lemma": "spare",
+      "pos": "verb",
+      "ko": "살려 주다",
+      "form": null,
+      "synonyms": [
+        "save",
+        "let go"
+      ],
+      "ipa": "/spɛr/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "mr": {
+      "lemma": "Mr.",
+      "pos": "noun",
+      "ko": "~ 씨, ~ 아저씨",
+      "form": null,
+      "synonyms": [
+        "Mister",
+        "sir"
+      ],
+      "ipa": "/ˈmɪstər/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재",
+      "ipa": "/æm/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "너무, 그렇게",
+      "form": null,
+      "synonyms": [
+        "very",
+        "too"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "3인칭 단수 현재",
+      "ipa": "/ɪz/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "worth": {
+      "lemma": "worth",
+      "pos": "adjective",
+      "ko": "~의 가치가 있는",
+      "form": null,
+      "synonyms": [
+        "deserving",
+        "valuable"
+      ],
+      "ipa": "/wɜːrθ/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "noun",
+      "ko": "(worth while) 시간·수고",
+      "form": null,
+      "synonyms": [
+        "time",
+        "effort"
+      ],
+      "ipa": "/waɪl/"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "가져가다, 나르다",
+      "form": null,
+      "synonyms": [
+        "take",
+        "bring"
+      ],
+      "ipa": "/ˈkæri/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "ko": "집으로",
+      "form": null,
+      "synonyms": [
+        "homeward"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "bigger": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "더 큰",
+      "form": "비교급",
+      "synonyms": [
+        "larger",
+        "older"
+      ],
+      "ipa": "/ˈbɪɡər/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~이 되다",
+      "form": null,
+      "synonyms": [
+        "become",
+        "be"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너희",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "훨씬",
+      "form": null,
+      "synonyms": [
+        "far",
+        "a lot"
+      ],
+      "ipa": "/mʌtʃ/"
+    },
+    "better": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "더 좋은, 더 나은",
+      "form": "비교급",
+      "synonyms": [
+        "finer",
+        "superior"
+      ],
+      "ipa": "/ˈbɛtər/"
+    },
+    "meal": {
+      "lemma": "meal",
+      "pos": "noun",
+      "ko": "식사",
+      "form": null,
+      "synonyms": [
+        "dinner",
+        "dish"
+      ],
+      "ipa": "/miːl/"
+    },
+    "quickly": {
+      "lemma": "quickly",
+      "pos": "adverb",
+      "ko": "재빨리",
+      "form": null,
+      "synonyms": [
+        "fast",
+        "swiftly"
+      ],
+      "ipa": "/ˈkwɪkli/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "얼마나",
+      "form": null,
+      "synonyms": [
+        "to what extent"
+      ],
+      "ipa": "/haʊ/"
+    },
+    "foolish": {
+      "lemma": "foolish",
+      "pos": "adjective",
+      "ko": "어리석은",
+      "form": null,
+      "synonyms": [
+        "silly",
+        "stupid"
+      ],
+      "ipa": "/ˈfuːlɪʃ/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "~해야 한다; (만약) ~한다면",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "throw": {
+      "lemma": "throw",
+      "pos": "verb",
+      "ko": "던지다",
+      "form": null,
+      "synonyms": [
+        "toss",
+        "cast"
+      ],
+      "ipa": "/θroʊ/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "도로, 다시 (원래 자리로)",
+      "form": null,
+      "synonyms": [
+        "again"
+      ],
+      "ipa": "/bæk/"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "ko": "아무리 ~해도",
+      "form": null,
+      "synonyms": [
+        "no matter how"
+      ],
+      "ipa": "/ˌhaʊˈɛvər/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~일지도 모른다; ~하기를",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형",
+      "ipa": "/ɑːr/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든, 전부",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "gain": {
+      "lemma": "gain",
+      "pos": "noun",
+      "ko": "이익, 얻은 것",
+      "form": null,
+      "synonyms": [
+        "profit",
+        "benefit"
+      ],
+      "ipa": "/ɡeɪn/"
+    },
+    "more": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "더 많이",
+      "form": "비교급",
+      "synonyms": [
+        "further"
+      ],
+      "ipa": "/mɔːr/"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "big",
+        "great"
+      ],
+      "ipa": "/lɑːrdʒ/"
+    },
+    "promise": {
+      "lemma": "promise",
+      "pos": "noun",
+      "ko": "약속",
+      "form": null,
+      "synonyms": [
+        "pledge",
+        "word"
+      ],
+      "ipa": "/ˈprɑːməs/"
+    }
+  }
+}
