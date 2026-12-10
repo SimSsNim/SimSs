@@ -1,0 +1,1777 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-11-L3-2",
+  "date": "2026-12-11",
+  "level": 3,
+  "title": "Doctor Knowall",
+  "titleKo": "척척박사",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy tale",
+    "humor"
+  ],
+  "source": {
+    "work": "Grimms' Fairy Tales (Doctor Knowall)",
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Edgar Taylor and Marian Edwardes",
+    "year": 1823,
+    "edition": "Project Gutenberg #2591",
+    "url": "https://www.gutenberg.org/ebooks/2591",
+    "license": "public-domain",
+    "excerptNote": "'Doctor Knowall'(「척척박사」, 원제 Doktor Allwissend) 한 단락짜리 본문의 앞부분 10문장 (‘There was once upon a time a poor peasant called Crabb…’부터 ‘…what had become of the money.’까지, 229단어). 가난한 농부 크래브가 의사가 되고 싶어 'I am Doctor Knowall' 간판을 내걸고, 돈을 도둑맞은 귀족이 그를 찾아오기 직전까지 (귀족이 마을로 찾아오는 다음 문장부터는 뺌). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg2591.txt)에서 가져왔고 줄바꿈만 공백 하나로 이음. 원문이 한 단락이라 단락 구분 없이 실음. ‘‘What must I do?’ asked the peasant.’는 물음표에서 문장을 나눔."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/grimms_english_librivox/grimm_54_drKnowall.mp3",
+    "mp3Low": "https://www.archive.org/download/grimms_english_librivox/grimm_54_drKnowall_64kb.mp3",
+    "pageUrl": "https://librivox.org/fairy-tales-by-the-brothers-grimm/",
+    "reader": "Kristen McQuillin",
+    "durationSec": 259,
+    "startSec": 15,
+    "endSec": 100,
+    "note": "LibriVox Grimms' Fairy Tales (Version 1, 낭독 대본 PG #2591), 트랙 54 'Doctor Knowall'(전체 4:19, 낭독 Kristen McQuillin). 지문은 이야기 앞부분 10문장으로, 안내 멘트·제목 뒤 약 0:15~1:40 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 229,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "옛날 옛적에 크래브라는 가난한 농부가 있었는데, 그는 황소 두 마리로 땔나무 한 짐을 읍내로 실어 가서 한 의사에게 2탈러를 받고 팔았습니다. 돈을 세어 받는 동안 마침 의사가 식탁에 앉아 있었는데, 농부는 그가 얼마나 잘 먹고 마시는지 보자 그것이 탐이 나서 자기도 의사가 되고 싶은 마음이 간절해졌습니다. 그래서 잠시 그대로 서 있다가, 마침내 자기도 의사가 될 수 없겠느냐고 물었습니다. “아, 그럼요.” 의사가 말했습니다. “그건 금방 됩니다.” “무엇을 해야 합니까?” 농부가 물었습니다. “우선, 앞장에 수탉이 그려진 그런 ABC 책을 한 권 사시오. 둘째로, 수레와 황소 두 마리를 팔아 돈으로 바꾸어 옷가지와 그 밖에 의술에 필요한 것은 무엇이든 마련하시오. 셋째로, ‘나는 척척박사다’라는 글귀를 넣은 간판을 그리게 해서 집 문 위에 못 박아 거시오.” 농부는 들은 대로 모든 것을 했습니다. 그가 얼마 동안, 그리 오래는 아니지만 사람들을 진찰하고 있을 때, 돈 많고 높은 귀족 한 사람이 돈을 도둑맞았습니다. 그러자 누군가 그 귀족에게 아무개 마을에 사는 척척박사 이야기를 해 주며, 그 사람이라면 돈이 어떻게 되었는지 틀림없이 알 거라고 했습니다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "There was once upon a time a poor peasant called Crabb, who drove with two oxen a load of wood to the town, and sold it to a doctor for two talers.",
+      "ko": "옛날 옛적에 크래브라는 가난한 농부가 있었는데, 그는 황소 두 마리로 땔나무 한 짐을 읍내로 실어 가서 한 의사에게 2탈러를 받고 팔았습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "When the money was being counted out to him, it so happened that the doctor was sitting at table, and when the peasant saw how well he ate and drank, his heart desired what he saw, and would willingly have been a doctor too.",
+      "ko": "돈을 세어 받는 동안 마침 의사가 식탁에 앉아 있었는데, 농부는 그가 얼마나 잘 먹고 마시는지 보자 자기가 본 것이 마음속으로 탐이 나서, 자기도 의사가 되고 싶은 마음이 간절해졌습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "So he remained standing a while, and at length inquired if he too could not be a doctor.",
+      "ko": "그래서 그는 잠시 그대로 서 있다가, 마침내 자기도 의사가 될 수 없겠느냐고 물었습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "‘Oh, yes,’ said the doctor, ‘that is soon managed.’",
+      "ko": "“아, 그럼요.” 의사가 말했습니다. “그건 금방 됩니다.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "‘What must I do?’",
+      "ko": "“무엇을 해야 합니까?”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "asked the peasant.",
+      "ko": "농부가 물었습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p1",
+      "en": "‘In the first place buy yourself an A B C book of the kind which has a cock on the frontispiece; in the second, turn your cart and your two oxen into money, and get yourself some clothes, and whatsoever else pertains to medicine; thirdly, have a sign painted for yourself with the words: “I am Doctor Knowall,” and have that nailed up above your house-door.’",
+      "ko": "“우선, 겉표지 앞장에 수탉이 그려진 그런 ABC 책을 한 권 사시오. 둘째로, 당신의 수레와 황소 두 마리를 팔아 돈으로 바꾸어 옷가지와 그 밖에 의술에 필요한 것은 무엇이든 마련하시오. 셋째로, ‘나는 척척박사다’라는 글귀를 넣은 간판을 그리게 해서 그것을 당신 집 문 위에 못 박아 거시오.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p1",
+      "en": "The peasant did everything that he had been told to do.",
+      "ko": "농부는 들은 대로 모든 것을 했습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p1",
+      "en": "When he had doctored people awhile, but not long, a rich and great lord had some money stolen.",
+      "ko": "그가 사람들을 얼마 동안, 그리 오래는 아니지만 진찰하고 있을 때, 돈 많고 높은 귀족 한 사람이 돈을 도둑맞았습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p1",
+      "en": "Then he was told about Doctor Knowall who lived in such and such a village, and must know what had become of the money.",
+      "ko": "그러자 누군가 그에게 아무개 마을에 사는 척척박사 이야기를 해 주며, 그 사람이라면 돈이 어떻게 되었는지 틀림없이 알 거라고 했습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "peasant",
+      "pos": "noun",
+      "meaningKo": "(옛날의 가난한) 농부, 소작농",
+      "ipa": "/ˈpɛzənt/",
+      "synonyms": [
+        "farmer",
+        "villager",
+        "countryman"
+      ],
+      "matchText": "peasant",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The peasant worked in the fields from morning till night.",
+        "ko": "그 농부는 아침부터 밤까지 들판에서 일했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "it so happened that",
+      "pos": "phrase",
+      "meaningKo": "마침 ~이었다, 우연히 ~했다",
+      "ipa": "/ɪt soʊ ˈhæpənd ðæt/",
+      "synonyms": [
+        "by chance",
+        "as it happened",
+        "coincidentally"
+      ],
+      "matchText": "it so happened that",
+      "sentenceId": "s2",
+      "example": {
+        "en": "It so happened that my teacher was on the same bus.",
+        "ko": "마침 우리 선생님이 같은 버스에 타고 계셨다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "at length",
+      "pos": "phrase",
+      "meaningKo": "마침내, 한참 뒤에",
+      "ipa": "/æt lɛŋkθ/",
+      "synonyms": [
+        "finally",
+        "at last",
+        "eventually"
+      ],
+      "matchText": "at length",
+      "sentenceId": "s3",
+      "example": {
+        "en": "At length the rain stopped and the sun came out.",
+        "ko": "마침내 비가 그치고 해가 나왔다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "inquire",
+      "pos": "verb",
+      "meaningKo": "묻다, 문의하다",
+      "ipa": "/ɪnˈkwaɪər/",
+      "synonyms": [
+        "ask",
+        "query",
+        "question"
+      ],
+      "matchText": "inquired",
+      "sentenceId": "s3",
+      "example": {
+        "en": "She inquired whether the museum was open on Sundays.",
+        "ko": "그녀는 박물관이 일요일에 문을 여는지 물었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "become of",
+      "pos": "phrasal-verb",
+      "meaningKo": "(~이) 어떻게 되다 (what has become of ~ : ~은 어떻게 되었나)",
+      "ipa": "/bɪˈkʌm ʌv/",
+      "synonyms": [
+        "happen to",
+        "befall"
+      ],
+      "matchText": "had become of",
+      "sentenceId": "s10",
+      "example": {
+        "en": "Nobody knows what became of the old house.",
+        "ko": "그 오래된 집이 어떻게 되었는지 아무도 모른다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "There",
+          "role": "M",
+          "sub": false,
+          "ko": "(유도부사)"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "있었다"
+        },
+        {
+          "text": "once upon a time",
+          "role": "M",
+          "sub": false,
+          "ko": "옛날 옛적에"
+        },
+        {
+          "text": "a poor peasant",
+          "role": "S",
+          "sub": false,
+          "ko": "가난한 농부가"
+        },
+        {
+          "text": "called Crabb,",
+          "role": "M",
+          "sub": false,
+          "ko": "크래브라고 불리는"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데 그는"
+        },
+        {
+          "text": "drove",
+          "role": "V",
+          "sub": true,
+          "ko": "몰고 갔다"
+        },
+        {
+          "text": "with two oxen",
+          "role": "M",
+          "sub": true,
+          "ko": "황소 두 마리로"
+        },
+        {
+          "text": "a load of wood",
+          "role": "O",
+          "sub": true,
+          "ko": "나무 한 짐을"
+        },
+        {
+          "text": "to the town,",
+          "role": "M",
+          "sub": true,
+          "ko": "읍내로"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "sold",
+          "role": "V",
+          "sub": true,
+          "ko": "팔았다"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": true,
+          "ko": "그것을"
+        },
+        {
+          "text": "to a doctor",
+          "role": "M",
+          "sub": true,
+          "ko": "한 의사에게"
+        },
+        {
+          "text": "for two talers.",
+          "role": "M",
+          "sub": true,
+          "ko": "2탈러를 받고"
+        }
+      ],
+      "skeleton": "There was a poor peasant, who drove a load … and sold it …",
+      "explanation": "There was ~ 구문에서 진짜 주어는 a poor peasant이다. called Crabb는 '크래브라고 불리는'이라는 과거분사 수식어다. 쉼표 뒤 who는 계속적 용법의 관계대명사로 '그런데 그는'으로 이어 읽는다. 관계절 안에서 drove와 sold 두 동사가 and로 연결되어 있다. drove with two oxen a load of wood에서 목적어(a load of wood)가 길어서 수식어 with two oxen 뒤로 밀려났다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하는 동안(~할 때)"
+        },
+        {
+          "text": "the money",
+          "role": "S",
+          "sub": true,
+          "ko": "돈이"
+        },
+        {
+          "text": "was being counted out",
+          "role": "V",
+          "sub": true,
+          "ko": "세어지고 있었다"
+        },
+        {
+          "text": "to him,",
+          "role": "M",
+          "sub": true,
+          "ko": "그에게"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "(가주어)"
+        },
+        {
+          "text": "so happened",
+          "role": "V",
+          "sub": false,
+          "ko": "마침 ~했다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~라는 것이"
+        },
+        {
+          "text": "the doctor",
+          "role": "S",
+          "sub": true,
+          "ko": "의사가"
+        },
+        {
+          "text": "was sitting",
+          "role": "V",
+          "sub": true,
+          "ko": "앉아 있었다"
+        },
+        {
+          "text": "at table,",
+          "role": "M",
+          "sub": true,
+          "ko": "식탁에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "the peasant",
+          "role": "S",
+          "sub": true,
+          "ko": "농부가"
+        },
+        {
+          "text": "saw",
+          "role": "V",
+          "sub": true,
+          "ko": "보았다"
+        },
+        {
+          "text": "how well he ate and drank,",
+          "role": "O",
+          "sub": true,
+          "ko": "그가 얼마나 잘 먹고 마시는지를"
+        },
+        {
+          "text": "his heart",
+          "role": "S",
+          "sub": false,
+          "ko": "그의 마음은"
+        },
+        {
+          "text": "desired",
+          "role": "V",
+          "sub": false,
+          "ko": "원했다"
+        },
+        {
+          "text": "what he saw,",
+          "role": "O",
+          "sub": false,
+          "ko": "그가 본 것을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "would willingly have been",
+          "role": "V",
+          "sub": false,
+          "ko": "기꺼이 ~이 되었으면 했다"
+        },
+        {
+          "text": "a doctor too.",
+          "role": "C",
+          "sub": false,
+          "ko": "자기도 의사가"
+        }
+      ],
+      "skeleton": "it so happened that the doctor was sitting …, and his heart desired what he saw",
+      "explanation": "앞부분은 it(가주어) so happened that ~(진주어) 구문으로 '마침 ~였다'는 뜻이다. 뒷부분의 주절은 his heart(S) desired(V) what he saw(O)이고, would willingly have been a doctor는 '(할 수만 있다면) 기꺼이 의사가 되었으면 했다'는 바람을 나타낸다. when절 두 개가 각각 '언제'를 알려 준다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "Then",
+          "role": "M",
+          "sub": false,
+          "ko": "그러자"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그(귀족)는"
+        },
+        {
+          "text": "was told",
+          "role": "V",
+          "sub": false,
+          "ko": "이야기를 들었다"
+        },
+        {
+          "text": "about Doctor Knowall",
+          "role": "M",
+          "sub": false,
+          "ko": "척척박사에 대해"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는"
+        },
+        {
+          "text": "lived",
+          "role": "V",
+          "sub": true,
+          "ko": "살았다"
+        },
+        {
+          "text": "in such and such a village,",
+          "role": "M",
+          "sub": true,
+          "ko": "아무개 마을에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "must know",
+          "role": "V",
+          "sub": false,
+          "ko": "틀림없이 알 것이다"
+        },
+        {
+          "text": "what had become of the money.",
+          "role": "O",
+          "sub": false,
+          "ko": "돈이 어떻게 되었는지를"
+        }
+      ],
+      "skeleton": "he was told about Doctor Knowall, and (that he) must know what …",
+      "explanation": "was told는 수동태로 '(누군가에게서) 이야기를 들었다'는 뜻이고, 여기서 he는 돈을 잃은 귀족이다. who lived ~는 Doctor Knowall을 꾸미는 관계절이다. and 뒤의 must know의 주어는 Doctor Knowall이며, '틀림없이 알 것이다'라는 강한 추측이다. what had become of the money는 '돈이 어떻게 되었는지'라는 명사절 목적어다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거진행 수동태 was being p.p.",
+      "tags": [
+        "수동태",
+        "시제"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "was being counted out"
+      ],
+      "explanation": "be being + 과거분사는 '~되고 있는 중이다'라는 진행형 수동태다. was being counted out은 '(돈이) 세어지고 있던 중이었다'라는 뜻으로, 돈을 세는 동안 바로 그때 의사가 식탁에 앉아 있었다는 장면을 생생하게 보여 준다.",
+      "example": {
+        "en": "The bridge was being repaired when we arrived.",
+        "ko": "우리가 도착했을 때 다리는 수리되고 있었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "have + 목적어 + 과거분사 (~을 …하게 하다 / …당하다)",
+      "tags": [
+        "분사",
+        "수동태"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "have a sign painted",
+        "have that nailed up"
+      ],
+      "explanation": "have + 목적어 + 과거분사는 '(남을 시켜) 목적어가 ~되게 하다'라는 뜻이다. have a sign painted는 '간판을 (화가에게) 그리게 하다', have that nailed up은 '그것을 (못으로) 박아 걸게 하다'이다. s9의 had some money stolen처럼 원치 않는 일이면 '~을 당하다(도둑맞다)'라는 뜻이 된다.",
+      "example": {
+        "en": "I had my hair cut yesterday, and my brother had his bike stolen.",
+        "ko": "나는 어제 머리를 잘랐고, 남동생은 자전거를 도둑맞았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "간접의문문 if ~ (~인지 아닌지)",
+      "tags": [
+        "명사절",
+        "접속사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "inquired if he too could not be a doctor"
+      ],
+      "explanation": "inquire(묻다) 뒤의 if는 '만약'이 아니라 '~인지 (아닌지)'라는 뜻의 접속사로, 질문을 명사절로 만든다. 직접 물으면 'Could I not be a doctor too?'인데, 간접의문문이 되면서 주어+동사 순서(he could not be)로 바뀌고 시제도 과거에 맞춰진다.",
+      "example": {
+        "en": "He asked me if I could help him.",
+        "ko": "그는 내가 자기를 도와줄 수 있는지 물었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(There + be) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있다, ~이다; (was being, was sitting) ~하고 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(once upon a time) 옛날 옛적에",
+      "form": null,
+      "synonyms": [
+        "formerly"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "(once upon a time) 옛날 옛적에",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사); (A B C) 알파벳 A",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시절 (once upon a time 옛날 옛적에)",
+      "form": null,
+      "synonyms": [
+        "period",
+        "age"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "가난한",
+      "form": null,
+      "synonyms": [
+        "needy",
+        "penniless"
+      ],
+      "ipa": "/puːr/"
+    },
+    "peasant": {
+      "lemma": "peasant",
+      "pos": "noun",
+      "ko": "(가난한) 농부, 소작농",
+      "form": null,
+      "synonyms": [
+        "farmer",
+        "villager"
+      ],
+      "ipa": "/ˈpɛzənt/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "~라고 부르다 (called ~ : ~라고 불리는)",
+      "form": "과거분사",
+      "synonyms": [
+        "named"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "crabb": {
+      "lemma": "Crabb",
+      "pos": "proper-noun",
+      "ko": "크래브 (농부의 이름, '게'라는 뜻의 crab과 발음이 같음)",
+      "form": null,
+      "ipa": "/kræb/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그런데 그는, ~하는 (사람)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "drove": {
+      "lemma": "drive",
+      "pos": "verb",
+      "ko": "(가축·수레를) 몰고 가다; (마차로) 가다",
+      "form": "과거형",
+      "synonyms": [
+        "herd",
+        "steer"
+      ],
+      "ipa": "/droʊv/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로, ~을 가지고; ~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 2",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "oxen": {
+      "lemma": "ox",
+      "pos": "noun",
+      "ko": "황소 (일하는 소)",
+      "form": "복수형",
+      "synonyms": [
+        "bullocks",
+        "cattle"
+      ],
+      "ipa": "/ˈɑːksən/"
+    },
+    "load": {
+      "lemma": "load",
+      "pos": "noun",
+      "ko": "짐, 한 짐",
+      "form": null,
+      "synonyms": [
+        "burden",
+        "cargo"
+      ],
+      "ipa": "/loʊd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "ko": "나무, 땔나무",
+      "form": null,
+      "synonyms": [
+        "timber",
+        "firewood"
+      ],
+      "ipa": "/wʊd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게; (to부정사) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "town": {
+      "lemma": "town",
+      "pos": "noun",
+      "ko": "읍내, 도시",
+      "form": null,
+      "synonyms": [
+        "city",
+        "village"
+      ],
+      "ipa": "/taʊn/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "sold": {
+      "lemma": "sell",
+      "pos": "verb",
+      "ko": "팔다",
+      "form": "과거형",
+      "synonyms": [
+        "trade",
+        "vend"
+      ],
+      "ipa": "/soʊld/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것; (가주어) it so happened that ~",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "doctor": {
+      "lemma": "doctor",
+      "pos": "noun",
+      "ko": "의사",
+      "form": null,
+      "synonyms": [
+        "physician",
+        "medic"
+      ],
+      "ipa": "/ˈdɑːktər/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 받고 (대가); ~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "talers": {
+      "lemma": "taler",
+      "pos": "noun",
+      "ko": "탈러 (옛 독일의 은화)",
+      "form": "복수형",
+      "synonyms": [
+        "coins",
+        "thalers"
+      ],
+      "ipa": "/ˈtɑlərz/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때, ~하는 동안",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "money": {
+      "lemma": "money",
+      "pos": "noun",
+      "ko": "돈",
+      "form": null,
+      "synonyms": [
+        "cash",
+        "funds"
+      ],
+      "ipa": "/ˈmʌni/"
+    },
+    "being": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(was being + 과거분사) ~되고 있었다 (진행 수동)",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    "counted": {
+      "lemma": "count",
+      "pos": "verb",
+      "ko": "(count out) 하나씩 세어 주다",
+      "form": "과거분사",
+      "synonyms": [
+        "tally",
+        "number"
+      ],
+      "ipa": "/ˈkaʊntɪd/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(count out) 하나씩 세어 내어",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "(it so happened) 마침, 그렇게; (접속사처럼) 그래서",
+      "form": null,
+      "synonyms": [
+        "thus",
+        "therefore"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "happened": {
+      "lemma": "happen",
+      "pos": "verb",
+      "ko": "(it so happened that) 마침 ~하게 되다",
+      "form": "과거형",
+      "synonyms": [
+        "occur",
+        "chance"
+      ],
+      "ipa": "/ˈhæpənd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것; (관계대명사) ~하는",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "sitting": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉아 있다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "be seated",
+        "rest"
+      ],
+      "ipa": "/ˈsɪtɪŋ/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (at table 식탁에, 식사 중)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "ko": "식탁 (at table 식사 중인)",
+      "form": null,
+      "synonyms": [
+        "dining table",
+        "board"
+      ],
+      "ipa": "/ˈteɪbəl/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거형",
+      "synonyms": [
+        "notice",
+        "watch"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "얼마나",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "잘",
+      "form": null,
+      "synonyms": [
+        "heartily",
+        "fully"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "ate": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": "과거형",
+      "synonyms": [
+        "dine",
+        "feed"
+      ],
+      "ipa": "/eɪt/"
+    },
+    "drank": {
+      "lemma": "drink",
+      "pos": "verb",
+      "ko": "마시다",
+      "form": "과거형",
+      "synonyms": [
+        "sip",
+        "swallow"
+      ],
+      "ipa": "/dræŋk/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "heart": {
+      "lemma": "heart",
+      "pos": "noun",
+      "ko": "마음",
+      "form": null,
+      "synonyms": [
+        "soul",
+        "spirit"
+      ],
+      "ipa": "/hɑːrt/"
+    },
+    "desired": {
+      "lemma": "desire",
+      "pos": "verb",
+      "ko": "몹시 바라다, 탐내다",
+      "form": "과거형",
+      "synonyms": [
+        "want",
+        "crave",
+        "long for"
+      ],
+      "ipa": "/dɪˈzaɪərd/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "~하는 것; 무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "(would have been) ~이 되었으면 했다 (바람)",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "willingly": {
+      "lemma": "willingly",
+      "pos": "adverb",
+      "ko": "기꺼이",
+      "form": null,
+      "synonyms": [
+        "gladly",
+        "readily"
+      ],
+      "ipa": "/ˈwɪlɪŋli/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(would have been) 완료; (have + 목적어 + 과거분사) ~하게 하다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~이 되다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "~도, 역시",
+      "form": null,
+      "synonyms": [
+        "also",
+        "as well"
+      ],
+      "ipa": "/tuː/"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "ko": "계속 ~한 채로 있다",
+      "form": "과거형",
+      "synonyms": [
+        "stay",
+        "continue"
+      ],
+      "ipa": "/rɪˈmeɪnd/"
+    },
+    "standing": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "서 있다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "be upright"
+      ],
+      "ipa": "/ˈstændɪŋ/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "noun",
+      "ko": "잠시, 동안 (a while 잠깐)",
+      "form": null,
+      "synonyms": [
+        "moment",
+        "spell"
+      ],
+      "ipa": "/waɪl/"
+    },
+    "length": {
+      "lemma": "length",
+      "pos": "noun",
+      "ko": "(at length) 마침내",
+      "form": null,
+      "synonyms": [
+        "end",
+        "last"
+      ],
+      "ipa": "/lɛŋkθ/"
+    },
+    "inquired": {
+      "lemma": "inquire",
+      "pos": "verb",
+      "ko": "묻다, 문의하다",
+      "form": "과거형",
+      "synonyms": [
+        "ask",
+        "query"
+      ],
+      "ipa": "/ˌɪnˈkwaɪərd/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "~인지 (아닌지)",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다 (부정)",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이 되다, ~이다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "oh": {
+      "lemma": "oh",
+      "pos": "interjection",
+      "ko": "아, 오",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "yes": {
+      "lemma": "yes",
+      "pos": "adverb",
+      "ko": "네, 그럼요",
+      "form": null,
+      "ipa": "/jɛs/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "remark",
+        "reply"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧, 금방",
+      "form": null,
+      "synonyms": [
+        "quickly",
+        "shortly"
+      ],
+      "ipa": "/suːn/"
+    },
+    "managed": {
+      "lemma": "manage",
+      "pos": "verb",
+      "ko": "해내다, 처리하다 (is soon managed 금방 된다)",
+      "form": "과거분사",
+      "synonyms": [
+        "handle",
+        "arrange"
+      ],
+      "ipa": "/ˈmænədʒd/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "~해야 한다; 틀림없이 ~일 것이다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "synonyms": [
+        "perform",
+        "carry out"
+      ],
+      "ipa": "/duː/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "묻다",
+      "form": "과거형",
+      "synonyms": [
+        "inquire",
+        "question"
+      ],
+      "ipa": "/æskt/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에 (in the first place 우선)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adjective",
+      "ko": "첫째의 (in the first place 우선)",
+      "form": null,
+      "synonyms": [
+        "initial",
+        "opening"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "ko": "(in the first place) 첫째로, 우선",
+      "form": null,
+      "synonyms": [
+        "position",
+        "order"
+      ],
+      "ipa": "/pleɪs/"
+    },
+    "buy": {
+      "lemma": "buy",
+      "pos": "verb",
+      "ko": "사다",
+      "form": null,
+      "synonyms": [
+        "purchase",
+        "get"
+      ],
+      "ipa": "/baɪ/"
+    },
+    "yourself": {
+      "lemma": "yourself",
+      "pos": "pronoun",
+      "ko": "당신 자신 (buy yourself ~ 자신을 위해 ~을 사다)",
+      "form": null,
+      "ipa": "/jərˈsɛlf/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (모음 앞 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "b": {
+      "lemma": "B",
+      "pos": "noun",
+      "ko": "알파벳 B (A B C book 글자 익히는 책)",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "c": {
+      "lemma": "C",
+      "pos": "noun",
+      "ko": "알파벳 C (A B C book 초보 읽기 책)",
+      "form": null,
+      "ipa": "/siː/"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "ko": "책",
+      "form": null,
+      "synonyms": [
+        "volume",
+        "primer"
+      ],
+      "ipa": "/bʊk/"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "ko": "종류",
+      "form": null,
+      "synonyms": [
+        "sort",
+        "type"
+      ],
+      "ipa": "/kaɪnd/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 (것)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다, 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "bear",
+        "feature"
+      ],
+      "ipa": "/hæz/"
+    },
+    "cock": {
+      "lemma": "cock",
+      "pos": "noun",
+      "ko": "수탉",
+      "form": null,
+      "synonyms": [
+        "rooster"
+      ],
+      "ipa": "/kɑːk/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "frontispiece": {
+      "lemma": "frontispiece",
+      "pos": "noun",
+      "ko": "(책의) 권두 그림, 첫 장 그림",
+      "form": null,
+      "synonyms": [
+        "illustration",
+        "title page"
+      ],
+      "ipa": "/ˈfrʌntɪˌspis/"
+    },
+    "second": {
+      "lemma": "second",
+      "pos": "adjective",
+      "ko": "둘째의 (in the second 둘째로)",
+      "form": null,
+      "synonyms": [
+        "next"
+      ],
+      "ipa": "/ˈsɛkənd/"
+    },
+    "turn": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "(turn A into B) A를 B로 바꾸다",
+      "form": null,
+      "synonyms": [
+        "convert",
+        "change"
+      ],
+      "ipa": "/tɜːrn/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "cart": {
+      "lemma": "cart",
+      "pos": "noun",
+      "ko": "수레",
+      "form": null,
+      "synonyms": [
+        "wagon",
+        "barrow"
+      ],
+      "ipa": "/kɑːrt/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~으로 (변화)",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "구하다, 마련하다",
+      "form": null,
+      "synonyms": [
+        "obtain",
+        "acquire"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "약간의, 몇몇",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "clothes": {
+      "lemma": "clothes",
+      "pos": "noun",
+      "ko": "옷",
+      "form": null,
+      "synonyms": [
+        "clothing",
+        "garments"
+      ],
+      "ipa": "/kloʊðz/"
+    },
+    "whatsoever": {
+      "lemma": "whatsoever",
+      "pos": "pronoun",
+      "ko": "무엇이든 (whatever의 강조형)",
+      "form": null,
+      "ipa": "/ˌwʌtsoʊˈɛvər/"
+    },
+    "else": {
+      "lemma": "else",
+      "pos": "adverb",
+      "ko": "그 밖의, 다른",
+      "form": null,
+      "ipa": "/ɛls/"
+    },
+    "pertains": {
+      "lemma": "pertain",
+      "pos": "verb",
+      "ko": "(pertain to) ~에 속하다, 관계되다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "relate",
+        "belong"
+      ],
+      "ipa": "/pərˈteɪnz/"
+    },
+    "medicine": {
+      "lemma": "medicine",
+      "pos": "noun",
+      "ko": "의술, 의학; 약",
+      "form": null,
+      "synonyms": [
+        "medical science",
+        "healing"
+      ],
+      "ipa": "/ˈmɛdəsən/"
+    },
+    "thirdly": {
+      "lemma": "thirdly",
+      "pos": "adverb",
+      "ko": "셋째로",
+      "form": null,
+      "ipa": "/ˈθɜːrdli/"
+    },
+    "sign": {
+      "lemma": "sign",
+      "pos": "noun",
+      "ko": "간판, 표지판",
+      "form": null,
+      "synonyms": [
+        "signboard",
+        "notice"
+      ],
+      "ipa": "/saɪn/"
+    },
+    "painted": {
+      "lemma": "paint",
+      "pos": "verb",
+      "ko": "(글씨·그림을) 그리다, 칠하다",
+      "form": "과거분사",
+      "synonyms": [
+        "draw",
+        "letter"
+      ],
+      "ipa": "/ˈpeɪntɪd/"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "ko": "말, 글귀 (the words ~ : ~라는 글귀)",
+      "form": "복수형",
+      "synonyms": [
+        "phrase",
+        "text"
+      ],
+      "ipa": "/wɜːrdz/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다 (I am)",
+      "form": "현재형",
+      "ipa": "/æm/"
+    },
+    "knowall": {
+      "lemma": "Knowall",
+      "pos": "proper-noun",
+      "ko": "척척박사 ('모든 것을 아는 사람'이라는 뜻의 이름)",
+      "form": null,
+      "ipa": "/ˈnoʊˌɔl/"
+    },
+    "nailed": {
+      "lemma": "nail",
+      "pos": "verb",
+      "ko": "못으로 박다 (nail up 못 박아 걸다)",
+      "form": "과거분사",
+      "synonyms": [
+        "fasten",
+        "fix"
+      ],
+      "ipa": "/neɪld/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로 (nail up 위에 박아 걸다)",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "above": {
+      "lemma": "above",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/əˈbʌv/"
+    },
+    "house-door": {
+      "lemma": "house-door",
+      "pos": "noun",
+      "ko": "집 대문, 현관문",
+      "form": null,
+      "synonyms": [
+        "front door",
+        "door"
+      ],
+      "ipa": "/haʊs-dɔːr/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": "과거형",
+      "synonyms": [
+        "perform",
+        "carry out"
+      ],
+      "ipa": "/dɪd/"
+    },
+    "everything": {
+      "lemma": "everything",
+      "pos": "pronoun",
+      "ko": "모든 것",
+      "form": null,
+      "ipa": "/ˈɛvriˌθɪŋ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사) ~했었다 (과거완료); (had money stolen) 도둑맞았다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다, 이야기하다 (be told ~ : ~라는 말을 듣다)",
+      "form": "과거분사",
+      "synonyms": [
+        "instruct",
+        "inform"
+      ],
+      "ipa": "/toʊld/"
+    },
+    "doctored": {
+      "lemma": "doctor",
+      "pos": "verb",
+      "ko": "진찰하다, 치료하다",
+      "form": "과거분사",
+      "synonyms": [
+        "treat",
+        "tend"
+      ],
+      "ipa": "/ˈdɑːktərd/"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": null,
+      "synonyms": [
+        "folk",
+        "persons"
+      ],
+      "ipa": "/ˈpiːpəl/"
+    },
+    "awhile": {
+      "lemma": "awhile",
+      "pos": "adverb",
+      "ko": "잠시, 얼마 동안",
+      "form": null,
+      "synonyms": [
+        "for a while",
+        "briefly"
+      ],
+      "ipa": "/əˈwaɪl/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "오래, 오랫동안",
+      "form": null,
+      "synonyms": [
+        "for long",
+        "lengthily"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "rich": {
+      "lemma": "rich",
+      "pos": "adjective",
+      "ko": "부유한",
+      "form": null,
+      "synonyms": [
+        "wealthy",
+        "well-off"
+      ],
+      "ipa": "/rɪtʃ/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "높은, 위대한 (신분이 높은)",
+      "form": null,
+      "synonyms": [
+        "noble",
+        "important"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "lord": {
+      "lemma": "lord",
+      "pos": "noun",
+      "ko": "귀족, 영주",
+      "form": null,
+      "synonyms": [
+        "nobleman",
+        "noble"
+      ],
+      "ipa": "/lɔːrd/"
+    },
+    "stolen": {
+      "lemma": "steal",
+      "pos": "verb",
+      "ko": "훔치다 (have ~ stolen ~을 도둑맞다)",
+      "form": "과거분사",
+      "synonyms": [
+        "rob",
+        "take"
+      ],
+      "ipa": "/ˈstoʊlən/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러자, 그때",
+      "form": null,
+      "ipa": "/ðɛn/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": "과거형",
+      "synonyms": [
+        "dwell",
+        "reside"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "(such and such) 아무개의, 이러이러한",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "ko": "마을",
+      "form": null,
+      "synonyms": [
+        "hamlet",
+        "settlement"
+      ],
+      "ipa": "/ˈvɪlədʒ/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "be aware"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "ko": "(become of) ~이 어떻게 되다",
+      "form": "과거분사",
+      "synonyms": [
+        "happen to"
+      ],
+      "ipa": "/bɪˈkʌm/"
+    }
+  }
+}
