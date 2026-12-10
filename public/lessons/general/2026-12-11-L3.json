@@ -1,0 +1,1914 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-11-L3",
+  "date": "2026-12-11",
+  "level": 3,
+  "title": "The Sphinx Without a Secret",
+  "titleKo": "비밀 없는 스핑크스",
+  "genre": "short-story",
+  "tags": [
+    "Oscar Wilde",
+    "short story",
+    "mystery",
+    "friendship"
+  ],
+  "source": {
+    "work": "Lord Arthur Savile's Crime and Other Stories (The Sphinx Without a Secret: An Etching)",
+    "author": "Oscar Wilde",
+    "translator": null,
+    "year": 1891,
+    "edition": "Project Gutenberg #773",
+    "url": "https://www.gutenberg.org/ebooks/773",
+    "license": "public-domain",
+    "excerptNote": "'The Sphinx Without a Secret'(「비밀 없는 스핑크스」, 1887년 잡지 발표, 1891년 단편집 수록) 첫 4개 단락 전체 (‘ONE afternoon I was sitting outside the Café de la Paix…’부터 ‘…he replied.’까지, 235단어). 파리 카페에서 10년 만에 옥스퍼드 동창 머치슨 경을 만난 '나'가, 걱정스러워 보이는 친구에게 여자 문제냐고 묻는 도입부 (마차를 타고 떠나며 사진을 보여 주는 다섯째 단락부터는 뺌). 부제 'An Etching'은 지문에서 뺌. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg773.txt)에서 가져왔고 줄바꿈과 문장 뒤 이중 공백만 공백 하나로 이음. 첫 단어 ‘ONE’의 대문자, 영국식 철자(splendour, honourable, scepticism)와 ‘some one’ 띄어쓰기는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/lord_arthur_savile_1502_librivox/lordarthursavile_07_wilde.mp3",
+    "mp3Low": "https://www.archive.org/download/lord_arthur_savile_1502_librivox/lordarthursavile_07_wilde_64kb.mp3",
+    "pageUrl": "https://librivox.org/lord-arthur-saviles-crime-and-other-stories-by-oscar-wilde/",
+    "reader": "Alex Lau",
+    "durationSec": 795,
+    "startSec": 15,
+    "endSec": 100,
+    "note": "LibriVox Lord Arthur Savile's Crime and Other Stories, 트랙 7 'The Sphinx Without A Secret'(전체 13:15, 낭독 Alex Lau). 지문은 이야기 첫 네 단락으로, 안내 멘트·제목 뒤 약 0:15~1:40 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 235,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "어느 날 오후 나는 카페 드 라 페 바깥에 앉아 파리 생활의 화려함과 초라함을 구경하며, 내 앞을 지나가는 자부심과 가난의 기묘한 풍경을 베르무트 잔을 앞에 두고 곰곰이 생각하고 있었는데, 그때 누군가 내 이름을 부르는 소리가 들렸다. 돌아보니 머치슨 경이었다. 우리는 거의 10년 전 대학을 함께 다닌 뒤로 만난 적이 없었기에, 나는 그를 다시 우연히 만나 무척 기뻤고, 우리는 따뜻하게 악수를 나누었다. 옥스퍼드에서 우리는 아주 친한 친구였다. 나는 그를 무척 좋아했는데, 그는 정말 잘생기고, 기운차고, 명예를 중시하는 사람이었다. 우리는 그가 늘 진실만 말하지 않는다면 최고의 친구일 거라고 말하곤 했지만, 사실 그 솔직함 때문에 그를 더욱 존경했던 것 같다. 그는 꽤 많이 변해 있었다. 걱정스럽고 어리둥절해 보였으며, 무언가를 망설이는 것 같았다. 머치슨은 누구보다 완고한 토리당원이었고 상원을 믿는 것만큼 굳게 모세 오경을 믿는 사람이었으니, 요즘 유행하는 회의주의 때문일 리는 없다고 나는 느꼈다. 그래서 여자 문제라고 결론짓고, 아직 결혼하지 않았느냐고 물었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "“나는 여자를 충분히 잘 이해하지 못하네.” 그가 대답했다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s11"
+      ],
+      "ko": "“이보게 제럴드, 여자는 사랑받으라고 있는 거지, 이해받으라고 있는 게 아니야.” 내가 말했다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s12"
+      ],
+      "ko": "“나는 믿을 수 없는 사람은 사랑할 수 없네.” 그가 대답했다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "ONE afternoon I was sitting outside the Café de la Paix, watching the splendour and shabbiness of Parisian life, and wondering over my vermouth at the strange panorama of pride and poverty that was passing before me, when I heard some one call my name.",
+      "ko": "어느 날 오후 나는 카페 드 라 페 바깥에 앉아 파리 생활의 화려함과 초라함을 구경하며, 내 앞을 지나가는 자부심과 가난의 기묘한 풍경을 베르무트 잔을 앞에 두고 곰곰이 생각하고 있었는데, 그때 누군가 내 이름을 부르는 소리가 들렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "I turned round, and saw Lord Murchison.",
+      "ko": "나는 돌아보았고, 머치슨 경을 보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "We had not met since we had been at college together, nearly ten years before, so I was delighted to come across him again, and we shook hands warmly.",
+      "ko": "우리는 거의 10년 전에 대학을 함께 다닌 뒤로 만난 적이 없었기에, 나는 그를 다시 우연히 만나 무척 기뻤고, 우리는 따뜻하게 악수를 나누었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "At Oxford we had been great friends.",
+      "ko": "옥스퍼드에서 우리는 아주 친한 친구였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "I had liked him immensely, he was so handsome, so high-spirited, and so honourable.",
+      "ko": "나는 그를 무척 좋아했는데, 그는 정말 잘생기고, 정말 기운차고, 정말 명예를 중시하는 사람이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "We used to say of him that he would be the best of fellows, if he did not always speak the truth, but I think we really admired him all the more for his frankness.",
+      "ko": "우리는 그가 늘 진실만 말하지 않는다면 최고의 친구일 거라고 그를 두고 말하곤 했지만, 사실 우리는 그 솔직함 때문에 그를 더욱 존경했던 것 같다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p1",
+      "en": "I found him a good deal changed.",
+      "ko": "나는 그가 꽤 많이 변했다는 것을 알았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p1",
+      "en": "He looked anxious and puzzled, and seemed to be in doubt about something.",
+      "ko": "그는 걱정스럽고 어리둥절해 보였으며, 무언가에 대해 망설이고 있는 것 같았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p1",
+      "en": "I felt it could not be modern scepticism, for Murchison was the stoutest of Tories, and believed in the Pentateuch as firmly as he believed in the House of Peers; so I concluded that it was a woman, and asked him if he was married yet.",
+      "ko": "머치슨은 누구보다 완고한 토리당원이었고, 상원을 믿는 것만큼이나 굳게 모세 오경을 믿는 사람이었으니, 그것이 요즘 유행하는 회의주의일 리는 없다고 나는 느꼈다. 그래서 나는 여자 문제라고 결론짓고, 그에게 아직 결혼하지 않았느냐고 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p2",
+      "en": "‘I don’t understand women well enough,’ he answered.",
+      "ko": "“나는 여자를 충분히 잘 이해하지 못하네.” 그가 대답했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p3",
+      "en": "‘My dear Gerald,’ I said, ‘women are meant to be loved, not to be understood.’",
+      "ko": "“이보게 제럴드, 여자는 사랑받으라고 있는 거지, 이해받으라고 있는 게 아니야.” 내가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p4",
+      "en": "‘I cannot love where I cannot trust,’ he replied.",
+      "ko": "“나는 믿을 수 없는 사람은 사랑할 수 없네.” 그가 대답했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "splendour",
+      "pos": "noun",
+      "meaningKo": "화려함, 웅장함 (미국식 철자 splendor)",
+      "ipa": "/ˈsplɛndər/",
+      "synonyms": [
+        "magnificence",
+        "grandeur",
+        "glory"
+      ],
+      "matchText": "splendour",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The splendour of the palace amazed the visitors.",
+        "ko": "궁전의 화려함이 방문객들을 놀라게 했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "come across",
+      "pos": "phrasal-verb",
+      "meaningKo": "(사람·물건을) 우연히 만나다, 마주치다",
+      "ipa": "/kʌm əˈkrɔs/",
+      "synonyms": [
+        "run into",
+        "bump into",
+        "encounter"
+      ],
+      "matchText": "come across",
+      "sentenceId": "s3",
+      "example": {
+        "en": "I came across an old friend at the station yesterday.",
+        "ko": "나는 어제 역에서 옛 친구를 우연히 만났다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "frankness",
+      "pos": "noun",
+      "meaningKo": "솔직함, 숨김없음",
+      "ipa": "/ˈfræŋknəs/",
+      "synonyms": [
+        "honesty",
+        "candor",
+        "openness"
+      ],
+      "matchText": "frankness",
+      "sentenceId": "s6",
+      "example": {
+        "en": "I appreciate your frankness, even if it hurts.",
+        "ko": "마음이 아프더라도 너의 솔직함이 고맙다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "puzzled",
+      "pos": "adjective",
+      "meaningKo": "어리둥절한, 당혹스러운",
+      "ipa": "/ˈpʌzəld/",
+      "synonyms": [
+        "confused",
+        "baffled",
+        "perplexed"
+      ],
+      "matchText": "puzzled",
+      "sentenceId": "s8",
+      "example": {
+        "en": "She looked puzzled by the strange question.",
+        "ko": "그녀는 그 이상한 질문에 어리둥절해 보였다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "conclude",
+      "pos": "verb",
+      "meaningKo": "(이유를 따져) 결론을 내리다, 판단하다",
+      "ipa": "/kənˈklud/",
+      "synonyms": [
+        "decide",
+        "infer",
+        "deduce"
+      ],
+      "matchText": "concluded",
+      "sentenceId": "s9",
+      "example": {
+        "en": "After hearing both sides, he concluded that she was right.",
+        "ko": "양쪽 이야기를 다 듣고 그는 그녀가 옳다고 결론지었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "We",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "had not met",
+          "role": "V",
+          "sub": false,
+          "ko": "만난 적이 없었다"
+        },
+        {
+          "text": "since",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~한 이후로"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": true,
+          "ko": "우리가"
+        },
+        {
+          "text": "had been",
+          "role": "V",
+          "sub": true,
+          "ko": "있었던"
+        },
+        {
+          "text": "at college together,",
+          "role": "M",
+          "sub": true,
+          "ko": "대학에 함께"
+        },
+        {
+          "text": "nearly ten years before,",
+          "role": "M",
+          "sub": true,
+          "ko": "거의 10년 전에"
+        },
+        {
+          "text": "so",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "delighted",
+          "role": "C",
+          "sub": false,
+          "ko": "기쁜"
+        },
+        {
+          "text": "to come across him again,",
+          "role": "M",
+          "sub": false,
+          "ko": "그를 다시 우연히 만나서"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "shook",
+          "role": "V",
+          "sub": false,
+          "ko": "흔들었다(나누었다)"
+        },
+        {
+          "text": "hands",
+          "role": "O",
+          "sub": false,
+          "ko": "악수를"
+        },
+        {
+          "text": "warmly.",
+          "role": "M",
+          "sub": false,
+          "ko": "따뜻하게"
+        }
+      ],
+      "skeleton": "We had not met …, so I was delighted …, and we shook hands",
+      "explanation": "세 개의 절이 so(그래서)와 and(그리고)로 이어진 문장이다. 첫 절의 had not met은 과거완료로, '그날 오후(과거)까지 계속 만나지 못했다'는 뜻이다. since 절은 '언제부터'를 알려 주는 부사절이고, to come across him again은 '왜 기뻤는지(감정의 원인)'를 나타내는 to부정사다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "We",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "used to say",
+          "role": "V",
+          "sub": false,
+          "ko": "말하곤 했다"
+        },
+        {
+          "text": "of him",
+          "role": "M",
+          "sub": false,
+          "ko": "그에 대해"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~라고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "would be",
+          "role": "V",
+          "sub": true,
+          "ko": "~일 것이다"
+        },
+        {
+          "text": "the best of fellows,",
+          "role": "C",
+          "sub": true,
+          "ko": "최고의 친구"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "만약 ~라면"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "did not always speak",
+          "role": "V",
+          "sub": true,
+          "ko": "늘 말하지 않는다면"
+        },
+        {
+          "text": "the truth,",
+          "role": "O",
+          "sub": true,
+          "ko": "진실을"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "think",
+          "role": "V",
+          "sub": false,
+          "ko": "생각한다"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": true,
+          "ko": "우리가"
+        },
+        {
+          "text": "really admired",
+          "role": "V",
+          "sub": true,
+          "ko": "정말로 존경했다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": true,
+          "ko": "그를"
+        },
+        {
+          "text": "all the more",
+          "role": "M",
+          "sub": true,
+          "ko": "더욱 더"
+        },
+        {
+          "text": "for his frankness.",
+          "role": "M",
+          "sub": true,
+          "ko": "그의 솔직함 때문에"
+        }
+      ],
+      "skeleton": "We used to say that …, but I think (that) we admired him",
+      "explanation": "but 앞뒤 두 문장이다. 앞 문장은 used to say(~하곤 했다) 뒤에 that절이 목적어로 오고, 그 안에 if절(가정)이 들어 있다. 뒤 문장의 think 뒤에는 that이 생략된 명사절이 온다. all the more for ~는 '~ 때문에 더욱더'라는 뜻이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s11",
+      "chunks": [
+        {
+          "text": "‘My dear Gerald,’",
+          "role": "M",
+          "sub": false,
+          "ko": "“이보게 제럴드,”"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "said,",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "‘women",
+          "role": "S",
+          "sub": false,
+          "ko": "“여자는"
+        },
+        {
+          "text": "are meant",
+          "role": "V",
+          "sub": false,
+          "ko": "~하도록 되어 있다"
+        },
+        {
+          "text": "to be loved,",
+          "role": "C",
+          "sub": false,
+          "ko": "사랑받도록"
+        },
+        {
+          "text": "not to be understood.’",
+          "role": "C",
+          "sub": false,
+          "ko": "이해받도록이 아니라”"
+        }
+      ],
+      "skeleton": "women are meant to be loved, not to be understood",
+      "explanation": "인용문 안의 뼈대는 women(S) are meant(V)이다. be meant to ~는 '~하도록 되어 있다, ~하라고 있는 것이다'라는 뜻이고, 뒤에 수동형 to부정사 to be loved(사랑받다)와 not to be understood(이해받지 않다)가 대조를 이룬다. 따라서 이 두 부분을 보어(C)로 표시했다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거완료 had p.p. (그 전부터 그때까지)",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "had not met",
+        "had been"
+      ],
+      "explanation": "이야기의 기준 시점(카페에서 만난 그날, 과거)보다 더 앞선 일이나 그때까지 이어진 상태는 had + 과거분사로 쓴다. had not met은 '(그날까지) 계속 만나지 못했었다', had been at college는 '(그보다 전에) 대학에 다녔었다'는 뜻이다. 다음 문장 At Oxford we had been great friends.도 같은 과거완료다.",
+      "example": {
+        "en": "When I arrived at the station, the train had already left.",
+        "ko": "내가 역에 도착했을 때, 기차는 이미 떠나 버렸었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "all the more for ~ (~ 때문에 오히려 더욱)",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "all the more for his frankness"
+      ],
+      "explanation": "the + 비교급 + for/because ~ 는 '~ 때문에 그만큼 더 …하다'라는 뜻이다. all은 강조어다. 진실만 말하는 것은 단점처럼 들렸지만, 바로 그 솔직함 때문에 오히려 그를 더 존경했다는 반전의 뜻을 만든다.",
+      "example": {
+        "en": "I like her all the more for her honesty.",
+        "ko": "나는 그녀가 정직해서 그녀를 더욱 좋아한다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "be meant to + 수동형 to부정사",
+      "tags": [
+        "to부정사",
+        "수동태"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "are meant to be loved",
+        "not to be understood"
+      ],
+      "explanation": "be meant to ~는 '~하도록 의도되어 있다, ~하라고 있는 것이다'라는 뜻이다. 그 뒤에 to be + 과거분사(수동형 to부정사)가 오면 '~되도록'이 된다. not to be understood처럼 to부정사의 부정은 not을 to 앞에 둔다.",
+      "example": {
+        "en": "Rules are meant to be followed, not to be broken.",
+        "ko": "규칙은 지키라고 있는 것이지, 깨라고 있는 것이 아니다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느, 한 ((one afternoon) 어느 날 오후); (some one) 누구",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "afternoon": {
+      "lemma": "afternoon",
+      "pos": "noun",
+      "ko": "오후",
+      "form": null,
+      "synonyms": [
+        "midday",
+        "day"
+      ],
+      "ipa": "/ˌæftərˈnuːn/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(was + -ing) ~하고 있었다; ~였다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "sitting": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉다, 앉아 있다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "be seated",
+        "rest"
+      ],
+      "ipa": "/ˈsɪtɪŋ/"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "preposition",
+      "ko": "~의 바깥에",
+      "form": null,
+      "ipa": "/ˈaʊtˈsaɪd/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "caf": {
+      "lemma": "café",
+      "pos": "noun",
+      "ko": "카페 (Café 의 앞부분; 지문에서는 Café de la Paix)",
+      "form": null,
+      "synonyms": [
+        "coffeehouse",
+        "coffee shop"
+      ],
+      "ipa": "/kæˈfeɪ/"
+    },
+    "de": {
+      "lemma": "de",
+      "pos": "proper-noun",
+      "ko": "(프랑스어) ~의 — Café de la Paix(카페 드 라 페)의 일부",
+      "form": null,
+      "ipa": "/diː/"
+    },
+    "la": {
+      "lemma": "la",
+      "pos": "proper-noun",
+      "ko": "(프랑스어 여성 정관사) 그 — Café de la Paix의 일부",
+      "form": null,
+      "ipa": "/lɑː/"
+    },
+    "paix": {
+      "lemma": "Paix",
+      "pos": "proper-noun",
+      "ko": "(프랑스어) 평화 — 카페 드 라 페: 파리 오페라 극장 앞의 유명한 카페",
+      "form": null,
+      "ipa": "/pɛ/"
+    },
+    "watching": {
+      "lemma": "watch",
+      "pos": "verb",
+      "ko": "구경하다, 지켜보다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "observe",
+        "view"
+      ],
+      "ipa": "/ˈwɑːtʃɪŋ/"
+    },
+    "splendour": {
+      "lemma": "splendour",
+      "pos": "noun",
+      "ko": "화려함, 웅장함 (영국식 철자)",
+      "form": null,
+      "synonyms": [
+        "magnificence",
+        "grandeur"
+      ],
+      "ipa": "/ˈsplɛndər/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "shabbiness": {
+      "lemma": "shabbiness",
+      "pos": "noun",
+      "ko": "초라함, 허름함",
+      "form": null,
+      "synonyms": [
+        "poverty",
+        "meanness"
+      ],
+      "ipa": "/ˈʃæbinəs/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의; (of him) ~에 대해",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "parisian": {
+      "lemma": "Parisian",
+      "pos": "adjective",
+      "ko": "파리의, 파리 사람의",
+      "form": null,
+      "ipa": "/pəˈrɪʒən/"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "생활, 삶",
+      "form": null,
+      "synonyms": [
+        "existence",
+        "living"
+      ],
+      "ipa": "/laɪf/"
+    },
+    "wondering": {
+      "lemma": "wonder",
+      "pos": "verb",
+      "ko": "곰곰이 생각하다, 궁금해하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "ponder",
+        "muse"
+      ],
+      "ipa": "/ˈwʌndərɪŋ/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "(술잔 등)을 앞에 두고, ~하면서",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "vermouth": {
+      "lemma": "vermouth",
+      "pos": "noun",
+      "ko": "베르무트 (향을 넣은 포도주의 일종)",
+      "form": null,
+      "synonyms": [
+        "aperitif",
+        "wine"
+      ],
+      "ipa": "/vərˈmuːθ/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~을 (보고); ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "strange": {
+      "lemma": "strange",
+      "pos": "adjective",
+      "ko": "기묘한, 이상한",
+      "form": null,
+      "synonyms": [
+        "odd",
+        "curious"
+      ],
+      "ipa": "/streɪndʒ/"
+    },
+    "panorama": {
+      "lemma": "panorama",
+      "pos": "noun",
+      "ko": "전경, 파노라마 (펼쳐지는 광경)",
+      "form": null,
+      "synonyms": [
+        "scene",
+        "spectacle",
+        "view"
+      ],
+      "ipa": "/ˌpænəˈræmə/"
+    },
+    "pride": {
+      "lemma": "pride",
+      "pos": "noun",
+      "ko": "자부심, 오만",
+      "form": null,
+      "synonyms": [
+        "vanity",
+        "arrogance"
+      ],
+      "ipa": "/praɪd/"
+    },
+    "poverty": {
+      "lemma": "poverty",
+      "pos": "noun",
+      "ko": "가난",
+      "form": null,
+      "synonyms": [
+        "want",
+        "need"
+      ],
+      "ipa": "/ˈpɑːvərti/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는; (접속사) ~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "passing": {
+      "lemma": "pass",
+      "pos": "verb",
+      "ko": "지나가다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "go by",
+        "move past"
+      ],
+      "ipa": "/ˈpæsɪŋ/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "preposition",
+      "ko": "~ 앞에; (부사) 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "me": {
+      "lemma": "me",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": null,
+      "ipa": "/miː/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "그때 ~했다; ~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다, 들리다",
+      "form": "과거형",
+      "synonyms": [
+        "catch",
+        "make out"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "(some one) 어떤 (사람) — 지금은 someone으로 붙여 씀",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "부르다",
+      "form": null,
+      "synonyms": [
+        "shout",
+        "cry"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "ko": "이름",
+      "form": null,
+      "synonyms": [
+        "title"
+      ],
+      "ipa": "/neɪm/"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "(turn round) 돌아보다",
+      "form": "과거형",
+      "synonyms": [
+        "spin",
+        "swing"
+      ],
+      "ipa": "/tɜːrnd/"
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "adverb",
+      "ko": "(turn round) 빙 돌아",
+      "form": null,
+      "synonyms": [
+        "around",
+        "about"
+      ],
+      "ipa": "/raʊnd/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거형",
+      "synonyms": [
+        "spot",
+        "notice"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "lord": {
+      "lemma": "Lord",
+      "pos": "proper-noun",
+      "ko": "경(卿) (귀족의 칭호)",
+      "form": null,
+      "ipa": "/lɔːrd/"
+    },
+    "murchison": {
+      "lemma": "Murchison",
+      "pos": "proper-noun",
+      "ko": "머치슨 (등장인물의 성)",
+      "form": null,
+      "ipa": "/ˈmɜːrtʃɪsən/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사) ~했었다 (과거완료)",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다 (부정)",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만나다",
+      "form": "과거분사",
+      "synonyms": [
+        "see",
+        "encounter"
+      ],
+      "ipa": "/mɛt/"
+    },
+    "since": {
+      "lemma": "since",
+      "pos": "conjunction",
+      "ko": "~한 이후로",
+      "form": null,
+      "ipa": "/sɪns/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있다, ~이다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "college": {
+      "lemma": "college",
+      "pos": "noun",
+      "ko": "대학",
+      "form": null,
+      "synonyms": [
+        "university",
+        "school"
+      ],
+      "ipa": "/ˈkɑːlɪdʒ/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "jointly",
+        "side by side"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "almost",
+        "about"
+      ],
+      "ipa": "/ˈnɪrli/"
+    },
+    "ten": {
+      "lemma": "ten",
+      "pos": "number",
+      "ko": "10, 열",
+      "form": null,
+      "ipa": "/tɛn/"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "해, 년",
+      "form": "복수형",
+      "ipa": "/jɪrz/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "(접속사처럼) 그래서; 매우, 정말 (so handsome)",
+      "form": null,
+      "synonyms": [
+        "therefore",
+        "very"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "delighted": {
+      "lemma": "delighted",
+      "pos": "adjective",
+      "ko": "아주 기쁜",
+      "form": null,
+      "synonyms": [
+        "glad",
+        "pleased",
+        "thrilled"
+      ],
+      "ipa": "/dɪˈlaɪtəd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~해서, ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(come across) 우연히 만나다",
+      "form": null,
+      "synonyms": [
+        "arrive",
+        "approach"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "across": {
+      "lemma": "across",
+      "pos": "adverb",
+      "ko": "(come across) 우연히 마주쳐",
+      "form": null,
+      "ipa": "/əˈkrɔːs/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "synonyms": [
+        "once more",
+        "anew"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "shook": {
+      "lemma": "shake",
+      "pos": "verb",
+      "ko": "(shake hands) 악수하다",
+      "form": "과거형",
+      "synonyms": [
+        "grip",
+        "clasp"
+      ],
+      "ipa": "/ʃʊk/"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손 (shake hands 악수하다)",
+      "form": "복수형",
+      "ipa": "/hændz/"
+    },
+    "warmly": {
+      "lemma": "warmly",
+      "pos": "adverb",
+      "ko": "따뜻하게, 다정하게",
+      "form": null,
+      "synonyms": [
+        "cordially",
+        "heartily"
+      ],
+      "ipa": "/ˈwɔːrmli/"
+    },
+    "oxford": {
+      "lemma": "Oxford",
+      "pos": "proper-noun",
+      "ko": "옥스퍼드 (영국의 대학 도시, 옥스퍼드 대학)",
+      "form": null,
+      "ipa": "/ˈɑːksfərd/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "아주 친한, 큰",
+      "form": null,
+      "synonyms": [
+        "close",
+        "good"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "friends": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": "복수형",
+      "synonyms": [
+        "companion",
+        "pal"
+      ],
+      "ipa": "/frɛndz/"
+    },
+    "liked": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "좋아하다",
+      "form": "과거분사",
+      "synonyms": [
+        "be fond of",
+        "admire"
+      ],
+      "ipa": "/laɪkt/"
+    },
+    "immensely": {
+      "lemma": "immensely",
+      "pos": "adverb",
+      "ko": "엄청나게, 무척",
+      "form": null,
+      "synonyms": [
+        "hugely",
+        "greatly"
+      ],
+      "ipa": "/ˌɪˈmɛnsli/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "handsome": {
+      "lemma": "handsome",
+      "pos": "adjective",
+      "ko": "잘생긴",
+      "form": null,
+      "synonyms": [
+        "good-looking",
+        "attractive"
+      ],
+      "ipa": "/ˈhænsəm/"
+    },
+    "high-spirited": {
+      "lemma": "high-spirited",
+      "pos": "adjective",
+      "ko": "기운찬, 활발한",
+      "form": null,
+      "synonyms": [
+        "lively",
+        "spirited",
+        "energetic"
+      ],
+      "ipa": "/haɪ-ˈspɪrɪtɪd/"
+    },
+    "honourable": {
+      "lemma": "honourable",
+      "pos": "adjective",
+      "ko": "명예를 중시하는, 고결한 (영국식 철자)",
+      "form": null,
+      "synonyms": [
+        "honest",
+        "noble",
+        "upright"
+      ],
+      "ipa": "/ˈɑːnərəbəl/"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "(used to + 동사) ~하곤 했다",
+      "form": "과거형",
+      "ipa": "/juːzd/"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "state",
+        "remark"
+      ],
+      "ipa": "/seɪ/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~일 것이다 (가정·추측)",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "best": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "가장 좋은, 최고의",
+      "form": "최상급",
+      "synonyms": [
+        "finest",
+        "greatest"
+      ],
+      "ipa": "/bɛst/"
+    },
+    "fellows": {
+      "lemma": "fellow",
+      "pos": "noun",
+      "ko": "녀석, 사람, 친구",
+      "form": "복수형",
+      "synonyms": [
+        "chap",
+        "man",
+        "companion"
+      ],
+      "ipa": "/ˈfɛloʊz/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면; ~인지 (asked if)",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "항상, 늘",
+      "form": null,
+      "synonyms": [
+        "constantly",
+        "ever"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "speak": {
+      "lemma": "speak",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "tell",
+        "say"
+      ],
+      "ipa": "/spiːk/"
+    },
+    "truth": {
+      "lemma": "truth",
+      "pos": "noun",
+      "ko": "진실, 사실",
+      "form": null,
+      "synonyms": [
+        "fact",
+        "honesty"
+      ],
+      "ipa": "/truːθ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": null,
+      "synonyms": [
+        "believe",
+        "suppose"
+      ],
+      "ipa": "/θɪŋk/"
+    },
+    "really": {
+      "lemma": "really",
+      "pos": "adverb",
+      "ko": "정말로",
+      "form": null,
+      "synonyms": [
+        "truly",
+        "actually"
+      ],
+      "ipa": "/ˈrɪli/"
+    },
+    "admired": {
+      "lemma": "admire",
+      "pos": "verb",
+      "ko": "존경하다, 높이 평가하다",
+      "form": "과거형",
+      "synonyms": [
+        "respect",
+        "esteem"
+      ],
+      "ipa": "/ədˈmaɪərd/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "(all the more) 더욱 더 (강조)",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더 (all the more 더욱더)",
+      "form": "비교급",
+      "ipa": "/mɔːr/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 때문에; (접속사) 왜냐하면 ~이니까",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "frankness": {
+      "lemma": "frankness",
+      "pos": "noun",
+      "ko": "솔직함",
+      "form": null,
+      "synonyms": [
+        "honesty",
+        "candor"
+      ],
+      "ipa": "/ˈfræŋknəs/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "(find + 목적어 + 형용사) ~이 …하다는 것을 알게 되다",
+      "form": "과거형",
+      "synonyms": [
+        "discover",
+        "notice"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (a good deal 꽤 많이)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "(a good deal) 꽤 많이, 상당히",
+      "form": null,
+      "synonyms": [
+        "considerable",
+        "large"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "noun",
+      "ko": "(a good deal) 상당한 양, 꽤",
+      "form": null,
+      "synonyms": [
+        "amount",
+        "lot"
+      ],
+      "ipa": "/diːl/"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "ko": "변하다",
+      "form": "과거분사",
+      "synonyms": [
+        "alter",
+        "transform"
+      ],
+      "ipa": "/tʃeɪndʒd/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "~해 보이다",
+      "form": "과거형",
+      "synonyms": [
+        "seem",
+        "appear"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "anxious": {
+      "lemma": "anxious",
+      "pos": "adjective",
+      "ko": "걱정하는, 불안한",
+      "form": null,
+      "synonyms": [
+        "worried",
+        "uneasy",
+        "nervous"
+      ],
+      "ipa": "/ˈæŋkʃəs/"
+    },
+    "puzzled": {
+      "lemma": "puzzled",
+      "pos": "adjective",
+      "ko": "어리둥절한, 당혹스러운",
+      "form": null,
+      "synonyms": [
+        "confused",
+        "baffled"
+      ],
+      "ipa": "/ˈpʌzəld/"
+    },
+    "seemed": {
+      "lemma": "seem",
+      "pos": "verb",
+      "ko": "~인 것 같다",
+      "form": "과거형",
+      "synonyms": [
+        "appear",
+        "look"
+      ],
+      "ipa": "/siːmd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에 (in doubt 망설이는)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "noun",
+      "ko": "의심, 망설임 (in doubt 확신이 없는)",
+      "form": null,
+      "synonyms": [
+        "uncertainty",
+        "hesitation"
+      ],
+      "ipa": "/daʊt/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "ko": "무언가",
+      "form": null,
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "felt": {
+      "lemma": "feel",
+      "pos": "verb",
+      "ko": "느끼다, ~라고 생각하다",
+      "form": "과거형",
+      "synonyms": [
+        "sense",
+        "believe"
+      ],
+      "ipa": "/fɛlt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "(could not be) ~일 리 없다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "modern": {
+      "lemma": "modern",
+      "pos": "adjective",
+      "ko": "현대의, 요즘의",
+      "form": null,
+      "synonyms": [
+        "contemporary",
+        "current"
+      ],
+      "ipa": "/ˈmɑːdərn/"
+    },
+    "scepticism": {
+      "lemma": "scepticism",
+      "pos": "noun",
+      "ko": "회의주의, 의심하는 태도 (영국식 철자)",
+      "form": null,
+      "synonyms": [
+        "doubt",
+        "disbelief"
+      ],
+      "ipa": "/ˈskɛptɪˌsɪzəm/"
+    },
+    "stoutest": {
+      "lemma": "stout",
+      "pos": "adjective",
+      "ko": "가장 완고한, 가장 확고한",
+      "form": "최상급",
+      "synonyms": [
+        "staunchest",
+        "firmest"
+      ],
+      "ipa": "/ˈstaʊtəst/"
+    },
+    "tories": {
+      "lemma": "Tory",
+      "pos": "proper-noun",
+      "ko": "토리당원 (영국 보수당 사람)",
+      "form": "복수형",
+      "ipa": "/ˈtɔːˌriːz/"
+    },
+    "believed": {
+      "lemma": "believe",
+      "pos": "verb",
+      "ko": "믿다 (believe in ~을 믿다)",
+      "form": "과거형",
+      "synonyms": [
+        "trust",
+        "accept"
+      ],
+      "ipa": "/bɪˈliːvd/"
+    },
+    "pentateuch": {
+      "lemma": "Pentateuch",
+      "pos": "proper-noun",
+      "ko": "모세 오경 (구약 성서의 첫 다섯 권)",
+      "form": null,
+      "ipa": "/ˈpɛntəˌtuk/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "(as ~ as) …만큼 ~하게",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "firmly": {
+      "lemma": "firmly",
+      "pos": "adverb",
+      "ko": "굳게, 확고하게",
+      "form": null,
+      "synonyms": [
+        "strongly",
+        "steadfastly"
+      ],
+      "ipa": "/ˈfɜːrmli/"
+    },
+    "house": {
+      "lemma": "House",
+      "pos": "proper-noun",
+      "ko": "(the House of Peers) 상원, 귀족원",
+      "form": null,
+      "ipa": "/haʊs/"
+    },
+    "peers": {
+      "lemma": "peer",
+      "pos": "noun",
+      "ko": "귀족 (the House of Peers 귀족원)",
+      "form": "복수형",
+      "synonyms": [
+        "nobleman",
+        "lord"
+      ],
+      "ipa": "/pɪrz/"
+    },
+    "concluded": {
+      "lemma": "conclude",
+      "pos": "verb",
+      "ko": "결론을 내리다",
+      "form": "과거형",
+      "synonyms": [
+        "decide",
+        "infer"
+      ],
+      "ipa": "/kənˈkluːdəd/"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "ko": "여자, 여성",
+      "form": null,
+      "synonyms": [
+        "lady"
+      ],
+      "ipa": "/ˈwʊmən/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "묻다",
+      "form": "과거형",
+      "synonyms": [
+        "inquire",
+        "question"
+      ],
+      "ipa": "/æskt/"
+    },
+    "married": {
+      "lemma": "married",
+      "pos": "adjective",
+      "ko": "결혼한",
+      "form": null,
+      "synonyms": [
+        "wed",
+        "wedded"
+      ],
+      "ipa": "/ˈmɛrid/"
+    },
+    "yet": {
+      "lemma": "yet",
+      "pos": "adverb",
+      "ko": "(의문문) 벌써, 이제",
+      "form": null,
+      "synonyms": [
+        "already",
+        "so far"
+      ],
+      "ipa": "/jɛt/"
+    },
+    "don't": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(do not의 줄임말) ~하지 않다",
+      "form": "줄임말",
+      "ipa": "/doʊnt/"
+    },
+    "understand": {
+      "lemma": "understand",
+      "pos": "verb",
+      "ko": "이해하다",
+      "form": null,
+      "synonyms": [
+        "comprehend",
+        "grasp"
+      ],
+      "ipa": "/ˌʌndərˈstænd/"
+    },
+    "women": {
+      "lemma": "woman",
+      "pos": "noun",
+      "ko": "여자, 여성",
+      "form": "복수형",
+      "synonyms": [
+        "ladies"
+      ],
+      "ipa": "/ˈwɪmən/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "잘",
+      "form": null,
+      "synonyms": [
+        "properly",
+        "thoroughly"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "ko": "충분히",
+      "form": null,
+      "synonyms": [
+        "sufficiently",
+        "adequately"
+      ],
+      "ipa": "/ɪˈnʌf/"
+    },
+    "answered": {
+      "lemma": "answer",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "reply",
+        "respond"
+      ],
+      "ipa": "/ˈænsərd/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "(부를 때) 이보게, 친애하는",
+      "form": null,
+      "synonyms": [
+        "beloved",
+        "darling"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "gerald": {
+      "lemma": "Gerald",
+      "pos": "proper-noun",
+      "ko": "제럴드 (머치슨 경의 이름)",
+      "form": null,
+      "ipa": "/ˈdʒɛrəld/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "remark",
+        "state"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(are meant) ~하도록 되어 있다 (수동태)",
+      "form": "현재형",
+      "ipa": "/ɑːr/"
+    },
+    "meant": {
+      "lemma": "mean",
+      "pos": "verb",
+      "ko": "(be meant to) ~하도록 되어 있다",
+      "form": "과거분사",
+      "synonyms": [
+        "intend",
+        "design"
+      ],
+      "ipa": "/mɛnt/"
+    },
+    "loved": {
+      "lemma": "love",
+      "pos": "verb",
+      "ko": "사랑하다 (to be loved 사랑받다)",
+      "form": "과거분사",
+      "synonyms": [
+        "adore",
+        "cherish"
+      ],
+      "ipa": "/lʌvd/"
+    },
+    "understood": {
+      "lemma": "understand",
+      "pos": "verb",
+      "ko": "이해하다 (to be understood 이해받다)",
+      "form": "과거분사",
+      "synonyms": [
+        "comprehend",
+        "grasp"
+      ],
+      "ipa": "/ˌʌndərˈstʊd/"
+    },
+    "cannot": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 없다 (can not)",
+      "form": "부정형",
+      "ipa": "/ˈkænɑt/"
+    },
+    "love": {
+      "lemma": "love",
+      "pos": "verb",
+      "ko": "사랑하다",
+      "form": null,
+      "synonyms": [
+        "adore",
+        "cherish"
+      ],
+      "ipa": "/lʌv/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "conjunction",
+      "ko": "~하는 곳에서, ~하는 경우에",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "trust": {
+      "lemma": "trust",
+      "pos": "verb",
+      "ko": "믿다, 신뢰하다",
+      "form": null,
+      "synonyms": [
+        "rely on",
+        "believe in"
+      ],
+      "ipa": "/trʌst/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "answer",
+        "respond"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    }
+  }
+}
