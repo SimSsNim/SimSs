@@ -1,0 +1,1284 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-12-L1",
+  "date": "2026-12-12",
+  "level": 1,
+  "title": "The Oxen and the Wheels",
+  "titleKo": "황소와 바퀴",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_04_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_04_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Katalina Watt",
+    "durationSec": 276,
+    "startSec": 213,
+    "endSec": 268,
+    "note": "LibriVox The Aesop for Children, 04번 트랙(우화 13~16번 묶음, 4:36, 네 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 146,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "황소 두 마리가 짐을 무겁게 실은 수레를 끌고 진창인 시골길을 가고 있었다. 황소들은 수레를 끌기 위해 온 힘을 다해야 했지만, 불평하지 않았다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "수레의 바퀴들은 성격이 달랐다. 바퀴들이 해야 할 일은 황소들의 일에 비하면 아주 가벼웠는데도, 바퀴들은 한 바퀴 돌 때마다 삐걱거리고 끙끙 앓는 소리를 냈다. 가엾은 황소들은 깊은 진흙탕 속으로 수레를 끌어당기느라 온 힘을 쓰면서, 바퀴들의 시끄러운 불평 소리를 귀가 따갑도록 들어야 했다. 그리고 짐작하겠지만, 이 때문에 황소들의 일은 훨씬 더 견디기 힘들어졌다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "\"조용히 해!\" 마침내 참다못한 황소들이 소리쳤다. \"너희 바퀴들이 뭐가 불만이라고 그렇게 시끄럽게 구는 거야? 무게는 너희가 아니라 우리가 다 끌고 있어. 게다가 우리는 그것에 대해 아무 말도 안 하고 있잖아.\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "가장 적게 고생하는 자가 가장 많이 불평한다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A pair of Oxen were drawing a heavily loaded wagon along a miry country road.",
+      "ko": "황소 두 마리가 짐을 무겁게 실은 수레를 끌고 진창인 시골길을 가고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "They had to use all their strength to pull the wagon, but they did not complain.",
+      "ko": "황소들은 수레를 끌기 위해 온 힘을 다해야 했지만, 불평하지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "The Wheels of the wagon were of a different sort.",
+      "ko": "수레의 바퀴들은 성격이 달랐다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Though the task they had to do was very light compared with that of the Oxen, they creaked and groaned at every turn.",
+      "ko": "바퀴들이 해야 할 일은 황소들의 일에 비하면 아주 가벼웠는데도, 바퀴들은 한 바퀴 돌 때마다 삐걱거리고 끙끙 앓는 소리를 냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "The poor Oxen, pulling with all their might to draw the wagon through the deep mud, had their ears filled with the loud complaining of the Wheels.",
+      "ko": "가엾은 황소들은 깊은 진흙탕 속으로 수레를 끌어당기느라 온 힘을 쓰면서, 바퀴들의 시끄러운 불평 소리를 귀가 따갑도록 들어야 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "And this, you may well know, made their work so much the harder to endure.",
+      "ko": "그리고 짐작하겠지만, 이 때문에 황소들의 일은 훨씬 더 견디기 힘들어졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "\"Silence!\" the Oxen cried at last, out of patience.",
+      "ko": "\"조용히 해!\" 마침내 참다못한 황소들이 소리쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "\"What have you Wheels to complain about so loudly?",
+      "ko": "\"너희 바퀴들이 뭐가 불만이라고 그렇게 시끄럽게 구는 거야?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "We are drawing all the weight, not you, and we are keeping still about it besides.\"",
+      "ko": "무게는 너희가 아니라 우리가 다 끌고 있어. 게다가 우리는 그것에 대해 아무 말도 안 하고 있잖아.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "They complain most who suffer least.",
+      "ko": "가장 적게 고생하는 자가 가장 많이 불평한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "term": "miry",
+      "pos": "adjective",
+      "meaningKo": "진흙투성이의, 질척한",
+      "ipa": "/ˈmaɪəri/",
+      "synonyms": [
+        "muddy",
+        "boggy"
+      ],
+      "matchText": "miry",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Our shoes got dirty on the miry path.",
+        "ko": "질척한 길에서 우리 신발이 더러워졌다."
+      },
+      "id": "v1"
+    },
+    {
+      "term": "complain",
+      "pos": "verb",
+      "meaningKo": "불평하다",
+      "ipa": "/kəmˈpleɪn/",
+      "synonyms": [
+        "grumble",
+        "whine"
+      ],
+      "matchText": "complain",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She never complains about her homework.",
+        "ko": "그녀는 숙제에 대해 절대 불평하지 않는다."
+      },
+      "id": "v2"
+    },
+    {
+      "term": "creak",
+      "pos": "verb",
+      "meaningKo": "삐걱거리다",
+      "ipa": "/krik/",
+      "synonyms": [
+        "squeak",
+        "groan"
+      ],
+      "matchText": "creaked",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The old door creaked when I opened it.",
+        "ko": "내가 열자 낡은 문이 삐걱거렸다."
+      },
+      "id": "v3"
+    },
+    {
+      "term": "endure",
+      "pos": "verb",
+      "meaningKo": "견디다, 참다",
+      "ipa": "/ɪnˈdʊr/",
+      "synonyms": [
+        "bear",
+        "stand",
+        "put up with"
+      ],
+      "matchText": "endure",
+      "sentenceId": "s6",
+      "example": {
+        "en": "I can't endure this noise any longer.",
+        "ko": "나는 이 소음을 더 이상 못 참겠다."
+      },
+      "id": "v4"
+    },
+    {
+      "term": "out of patience",
+      "pos": "phrase",
+      "meaningKo": "참을성이 바닥난, 참다못해",
+      "ipa": "/aʊt əv ˈpeɪʃəns/",
+      "synonyms": [
+        "fed up",
+        "impatient"
+      ],
+      "matchText": "out of patience",
+      "sentenceId": "s7",
+      "example": {
+        "en": "After waiting an hour, he was out of patience.",
+        "ko": "한 시간을 기다린 뒤, 그는 참을성이 바닥났다."
+      },
+      "id": "v5"
+    }
+  ],
+  "structures": [
+    {
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "Though",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~인데도"
+        },
+        {
+          "text": "the task",
+          "role": "S",
+          "sub": true,
+          "ko": "일이"
+        },
+        {
+          "text": "they had to do",
+          "role": "M",
+          "sub": true,
+          "ko": "그들이 해야 하는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "very light",
+          "role": "C",
+          "sub": true,
+          "ko": "아주 가벼운"
+        },
+        {
+          "text": "compared with that of the Oxen,",
+          "role": "M",
+          "sub": true,
+          "ko": "황소들의 일에 비하면"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은(바퀴들은)"
+        },
+        {
+          "text": "creaked and groaned",
+          "role": "V",
+          "sub": false,
+          "ko": "삐걱거리고 끙끙거렸다"
+        },
+        {
+          "text": "at every turn.",
+          "role": "M",
+          "sub": false,
+          "ko": "한 바퀴 돌 때마다"
+        }
+      ],
+      "skeleton": "they creaked and groaned",
+      "explanation": "Though가 이끄는 부사절(~인데도)이 앞에 오고, 주절의 뼈대는 \"they creaked and groaned\"예요. 부사절 안에서는 \"the task was very light\"가 뼈대이고, \"they had to do\"는 task를 꾸며 주는 말(관계대명사 that/which가 생략됨)이에요. \"that of the Oxen\"의 that은 앞의 the task를 대신해요.",
+      "id": "st1"
+    },
+    {
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "The poor Oxen,",
+          "role": "S",
+          "sub": false,
+          "ko": "가엾은 황소들은"
+        },
+        {
+          "text": "pulling with all their might",
+          "role": "M",
+          "sub": false,
+          "ko": "온 힘을 다해 끌면서"
+        },
+        {
+          "text": "to draw the wagon through the deep mud,",
+          "role": "M",
+          "sub": false,
+          "ko": "깊은 진흙 속으로 수레를 끌어가려고"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "~하게 했다(당했다)"
+        },
+        {
+          "text": "their ears",
+          "role": "O",
+          "sub": false,
+          "ko": "그들의 귀가"
+        },
+        {
+          "text": "filled",
+          "role": "OC",
+          "sub": false,
+          "ko": "가득 차게"
+        },
+        {
+          "text": "with the loud complaining of the Wheels.",
+          "role": "M",
+          "sub": false,
+          "ko": "바퀴들의 시끄러운 불평으로"
+        }
+      ],
+      "skeleton": "The poor Oxen had their ears filled",
+      "explanation": "뼈대는 \"The Oxen had their ears filled\"(황소들은 귀가 가득 채워졌다)예요. 'have + 목적어 + 과거분사'는 '목적어가 ~되게 하다/당하다'라는 뜻이에요. 주어 뒤 쉼표 사이의 pulling ~ mud는 황소들의 상태를 덧붙이는 분사구예요.",
+      "id": "st2"
+    },
+    {
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "We",
+          "role": "S",
+          "sub": false,
+          "ko": "우리가"
+        },
+        {
+          "text": "are drawing",
+          "role": "V",
+          "sub": false,
+          "ko": "끌고 있다"
+        },
+        {
+          "text": "all the weight,",
+          "role": "O",
+          "sub": false,
+          "ko": "모든 무게를"
+        },
+        {
+          "text": "not you,",
+          "role": "M",
+          "sub": false,
+          "ko": "너희가 아니라"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "are keeping",
+          "role": "V",
+          "sub": false,
+          "ko": "유지하고 있다"
+        },
+        {
+          "text": "still",
+          "role": "C",
+          "sub": false,
+          "ko": "조용한 상태를"
+        },
+        {
+          "text": "about it besides.\"",
+          "role": "M",
+          "sub": false,
+          "ko": "게다가 그것에 대해"
+        }
+      ],
+      "skeleton": "We are drawing all the weight, and we are keeping still",
+      "explanation": "두 문장이 and로 이어졌어요. 둘 다 'be + -ing' 현재진행형이에요. \"keep still\"은 '조용히(가만히) 있다'라는 뜻으로, still이 주어의 상태를 나타내는 보어 역할을 해요.",
+      "id": "st3"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "과거진행형: were + -ing",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "were drawing"
+      ],
+      "explanation": "\"were drawing\"은 과거의 어느 때에 '끌고 있었다'라는 진행 중인 동작을 나타내요. 이야기의 첫 장면을 보여 줄 때 자주 써요.",
+      "example": {
+        "en": "We were eating dinner when the phone rang.",
+        "ko": "전화가 울렸을 때 우리는 저녁을 먹고 있었다."
+      },
+      "note": null,
+      "id": "g1"
+    },
+    {
+      "title": "have + 목적어 + 과거분사",
+      "tags": [
+        "분사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "had their ears filled"
+      ],
+      "explanation": "'have + 목적어 + 과거분사'는 '목적어가 ~되다(당하다)'라는 뜻이에요. 여기서는 귀가 바퀴 소리로 '채워졌다', 즉 시끄러운 소리를 계속 들어야 했다는 뜻이에요.",
+      "example": {
+        "en": "I had my hair cut yesterday.",
+        "ko": "나는 어제 머리를 잘랐다(잘림을 당했다)."
+      },
+      "note": null,
+      "id": "g2"
+    },
+    {
+      "title": "비교급 강조: so much the + 비교급",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "so much the harder"
+      ],
+      "explanation": "\"so much the harder\"는 '그만큼 훨씬 더 힘든'이라는 뜻이에요. much가 비교급(harder)을 강조하고, the는 '그 때문에 그만큼'이라는 느낌을 더해 줘요.",
+      "example": {
+        "en": "The rain made the trip all the more difficult.",
+        "ko": "비 때문에 여행이 그만큼 더 힘들어졌다."
+      },
+      "note": null,
+      "id": "g3"
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "pair": {
+      "lemma": "pair",
+      "pos": "noun",
+      "ko": "한 쌍, 두 마리",
+      "form": null,
+      "synonyms": [
+        "couple",
+        "two"
+      ],
+      "ipa": "/pɛr/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "oxen": {
+      "lemma": "ox",
+      "pos": "noun",
+      "ko": "황소들",
+      "form": "복수형",
+      "synonyms": [
+        "bullocks",
+        "cattle"
+      ],
+      "ipa": "/ˈɑːksən/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~하고 있었다 (진행형)",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "drawing": {
+      "lemma": "draw",
+      "pos": "verb",
+      "ko": "끌다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "pull",
+        "haul"
+      ],
+      "ipa": "/ˈdrɔːɪŋ/"
+    },
+    "heavily": {
+      "lemma": "heavily",
+      "pos": "adverb",
+      "ko": "무겁게, 잔뜩",
+      "form": null,
+      "synonyms": [
+        "greatly",
+        "densely"
+      ],
+      "ipa": "/ˈhɛvəli/"
+    },
+    "loaded": {
+      "lemma": "load",
+      "pos": "verb",
+      "ko": "(짐을) 실은",
+      "form": "과거분사",
+      "synonyms": [
+        "filled",
+        "packed"
+      ],
+      "ipa": "/ˈloʊdɪd/"
+    },
+    "wagon": {
+      "lemma": "wagon",
+      "pos": "noun",
+      "ko": "짐수레, 마차",
+      "form": null,
+      "synonyms": [
+        "cart",
+        "carriage"
+      ],
+      "ipa": "/ˈwæɡən/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "preposition",
+      "ko": "~을 따라",
+      "form": null,
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "miry": {
+      "lemma": "miry",
+      "pos": "adjective",
+      "ko": "진흙투성이의, 질척한",
+      "form": null,
+      "synonyms": [
+        "muddy",
+        "boggy"
+      ],
+      "ipa": "/ˈmaɪəri/"
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "ko": "시골",
+      "form": null,
+      "synonyms": [
+        "countryside",
+        "rural area"
+      ],
+      "ipa": "/ˈkʌntri/"
+    },
+    "road": {
+      "lemma": "road",
+      "pos": "noun",
+      "ko": "길, 도로",
+      "form": null,
+      "synonyms": [
+        "path",
+        "way"
+      ],
+      "ipa": "/roʊd/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은, 그것들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(had to) ~해야 했다; (have+목적어+과거분사) ~되게 하다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기 위해, ~하는 것 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "쓰다, 사용하다",
+      "form": null,
+      "synonyms": [
+        "employ",
+        "apply"
+      ],
+      "ipa": "/juːs/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "pronoun",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "strength": {
+      "lemma": "strength",
+      "pos": "noun",
+      "ko": "힘",
+      "form": null,
+      "synonyms": [
+        "power",
+        "might"
+      ],
+      "ipa": "/strɛŋkθ/"
+    },
+    "pull": {
+      "lemma": "pull",
+      "pos": "verb",
+      "ko": "끌다, 당기다",
+      "form": null,
+      "synonyms": [
+        "draw",
+        "drag"
+      ],
+      "ipa": "/pʊl/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "complain": {
+      "lemma": "complain",
+      "pos": "verb",
+      "ko": "불평하다",
+      "form": null,
+      "synonyms": [
+        "grumble",
+        "whine"
+      ],
+      "ipa": "/kəmˈpleɪn/"
+    },
+    "wheels": {
+      "lemma": "wheel",
+      "pos": "noun",
+      "ko": "바퀴들",
+      "form": "복수형",
+      "synonyms": [
+        "tires",
+        "rollers"
+      ],
+      "ipa": "/wiːlz/"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "unlike",
+        "distinct"
+      ],
+      "ipa": "/ˈdɪfərənt/"
+    },
+    "sort": {
+      "lemma": "sort",
+      "pos": "noun",
+      "ko": "종류, 부류",
+      "form": null,
+      "synonyms": [
+        "kind",
+        "type"
+      ],
+      "ipa": "/sɔːrt/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "conjunction",
+      "ko": "~인데도, 비록 ~이지만",
+      "form": null,
+      "ipa": "/ðoʊ/"
+    },
+    "task": {
+      "lemma": "task",
+      "pos": "noun",
+      "ko": "일, 임무",
+      "form": null,
+      "synonyms": [
+        "job",
+        "work"
+      ],
+      "ipa": "/tæsk/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "synonyms": [
+        "perform",
+        "carry out"
+      ],
+      "ipa": "/duː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "adjective",
+      "ko": "가벼운",
+      "form": null,
+      "synonyms": [
+        "easy",
+        "slight"
+      ],
+      "ipa": "/laɪt/"
+    },
+    "compared": {
+      "lemma": "compare",
+      "pos": "verb",
+      "ko": "(compared with) ~와 비교하면",
+      "form": "과거분사",
+      "synonyms": [
+        "contrasted",
+        "measured"
+      ],
+      "ipa": "/kəmˈpɛrd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것 (앞의 명사를 대신함)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "creaked": {
+      "lemma": "creak",
+      "pos": "verb",
+      "ko": "삐걱거렸다",
+      "form": "과거형",
+      "synonyms": [
+        "squeaked",
+        "groaned"
+      ],
+      "ipa": "/kriːkt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "groaned": {
+      "lemma": "groan",
+      "pos": "verb",
+      "ko": "끙끙거렸다, 신음했다",
+      "form": "과거형",
+      "synonyms": [
+        "moaned",
+        "grumbled"
+      ],
+      "ipa": "/ɡroʊnd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~마다",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든, ~마다",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "turn": {
+      "lemma": "turn",
+      "pos": "noun",
+      "ko": "(바퀴의) 회전",
+      "form": null,
+      "synonyms": [
+        "rotation",
+        "revolution"
+      ],
+      "ipa": "/tɜːrn/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "가엾은, 불쌍한",
+      "form": null,
+      "synonyms": [
+        "unfortunate",
+        "pitiful"
+      ],
+      "ipa": "/puːr/"
+    },
+    "pulling": {
+      "lemma": "pull",
+      "pos": "verb",
+      "ko": "끌다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "drawing",
+        "hauling"
+      ],
+      "ipa": "/ˈpʊlɪŋ/"
+    },
+    "might": {
+      "lemma": "might",
+      "pos": "noun",
+      "ko": "힘, 완력",
+      "form": null,
+      "synonyms": [
+        "strength",
+        "power"
+      ],
+      "ipa": "/maɪt/"
+    },
+    "draw": {
+      "lemma": "draw",
+      "pos": "verb",
+      "ko": "끌다",
+      "form": null,
+      "synonyms": [
+        "pull",
+        "haul"
+      ],
+      "ipa": "/drɔː/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 통과하여, ~ 속으로",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "deep": {
+      "lemma": "deep",
+      "pos": "adjective",
+      "ko": "깊은",
+      "form": null,
+      "synonyms": [
+        "thick",
+        "bottomless"
+      ],
+      "ipa": "/diːp/"
+    },
+    "mud": {
+      "lemma": "mud",
+      "pos": "noun",
+      "ko": "진흙",
+      "form": null,
+      "synonyms": [
+        "mire",
+        "muck"
+      ],
+      "ipa": "/mʌd/"
+    },
+    "ears": {
+      "lemma": "ear",
+      "pos": "noun",
+      "ko": "귀",
+      "form": "복수형",
+      "synonyms": [
+        "hearing"
+      ],
+      "ipa": "/ɪrz/"
+    },
+    "filled": {
+      "lemma": "fill",
+      "pos": "verb",
+      "ko": "채워진, 가득 찬",
+      "form": "과거분사",
+      "synonyms": [
+        "packed",
+        "stuffed"
+      ],
+      "ipa": "/fɪld/"
+    },
+    "loud": {
+      "lemma": "loud",
+      "pos": "adjective",
+      "ko": "시끄러운, 큰 소리의",
+      "form": null,
+      "synonyms": [
+        "noisy",
+        "booming"
+      ],
+      "ipa": "/laʊd/"
+    },
+    "complaining": {
+      "lemma": "complain",
+      "pos": "noun",
+      "ko": "불평, 투덜거림",
+      "form": "동명사",
+      "synonyms": [
+        "grumbling",
+        "whining"
+      ],
+      "ipa": "/kəmˈpleɪnɪŋ/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너(희), 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다, ~일 것이다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "충분히, 잘",
+      "form": null,
+      "synonyms": [
+        "easily",
+        "surely"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "realize"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들었다",
+      "form": "과거형",
+      "synonyms": [
+        "caused",
+        "rendered"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "ko": "일",
+      "form": null,
+      "synonyms": [
+        "labor",
+        "task"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그만큼, 매우",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "훨씬 (비교급 강조)",
+      "form": null,
+      "synonyms": [
+        "far",
+        "a lot"
+      ],
+      "ipa": "/mʌtʃ/"
+    },
+    "harder": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "ko": "더 힘든",
+      "form": "비교급",
+      "synonyms": [
+        "tougher",
+        "more difficult"
+      ],
+      "ipa": "/ˈhɑːrdər/"
+    },
+    "endure": {
+      "lemma": "endure",
+      "pos": "verb",
+      "ko": "견디다, 참다",
+      "form": null,
+      "synonyms": [
+        "bear",
+        "stand",
+        "put up with"
+      ],
+      "ipa": "/ɛndˈjʊr/"
+    },
+    "silence": {
+      "lemma": "silence",
+      "pos": "interjection",
+      "ko": "조용히 해!",
+      "form": null,
+      "ipa": "/ˈsaɪləns/"
+    },
+    "cried": {
+      "lemma": "cry",
+      "pos": "verb",
+      "ko": "외쳤다, 소리쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "shouted",
+        "yelled"
+      ],
+      "ipa": "/kraɪd/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "(at last) 마침내",
+      "form": null,
+      "synonyms": [
+        "end",
+        "finally"
+      ],
+      "ipa": "/læst/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(out of) ~이 바닥나서",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "patience": {
+      "lemma": "patience",
+      "pos": "noun",
+      "ko": "참을성, 인내",
+      "form": null,
+      "synonyms": [
+        "tolerance",
+        "endurance"
+      ],
+      "ipa": "/ˈpeɪʃəns/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다, (have ~ to) ~할 것이 있다",
+      "form": null,
+      "synonyms": [
+        "possess",
+        "hold"
+      ],
+      "ipa": "/hæv/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "loudly": {
+      "lemma": "loudly",
+      "pos": "adverb",
+      "ko": "시끄럽게, 큰 소리로",
+      "form": null,
+      "synonyms": [
+        "noisily"
+      ],
+      "ipa": "/ˈlaʊdli/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~하고 있다 (진행형)",
+      "form": "현재형",
+      "ipa": "/ɑːr/"
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "ko": "무게, 짐",
+      "form": null,
+      "synonyms": [
+        "load",
+        "burden"
+      ],
+      "ipa": "/weɪt/"
+    },
+    "keeping": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "(keep still) 가만히 있다, 유지하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "staying",
+        "remaining"
+      ],
+      "ipa": "/ˈkiːpɪŋ/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adjective",
+      "ko": "조용한, 가만히 있는",
+      "form": null,
+      "synonyms": [
+        "quiet",
+        "silent"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "besides": {
+      "lemma": "besides",
+      "pos": "adverb",
+      "ko": "게다가",
+      "form": null,
+      "synonyms": [
+        "also",
+        "moreover"
+      ],
+      "ipa": "/bɪˈsaɪdz/"
+    },
+    "most": {
+      "lemma": "most",
+      "pos": "adverb",
+      "ko": "가장 많이",
+      "form": "최상급",
+      "synonyms": [
+        "the most"
+      ],
+      "ipa": "/moʊst/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 사람(들) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "suffer": {
+      "lemma": "suffer",
+      "pos": "verb",
+      "ko": "고생하다, 괴로워하다",
+      "form": null,
+      "synonyms": [
+        "struggle",
+        "endure hardship"
+      ],
+      "ipa": "/ˈsʌfər/"
+    },
+    "least": {
+      "lemma": "least",
+      "pos": "adverb",
+      "ko": "가장 적게",
+      "form": "최상급",
+      "synonyms": [
+        "the least"
+      ],
+      "ipa": "/liːst/"
+    }
+  }
+}
