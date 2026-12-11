@@ -1,0 +1,1208 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-12-L1-2",
+  "date": "2026-12-12",
+  "level": 1,
+  "title": "The Cat and the Birds",
+  "titleKo": "고양이와 새들",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭 표시(_)는 빼고 글자만 옮김(교훈 한 줄과 본문의 'you'). Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_22_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_22_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "GenesisMyers",
+    "durationSec": 270,
+    "startSec": 84,
+    "endSec": 133,
+    "note": "LibriVox The Aesop for Children, 22번 트랙(우화 85~88번 묶음, 4:30, 두 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 112,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "고양이 한 마리가 점점 야위어 가고 있었다. 짐작했겠지만, 그는 먹을 것을 충분히 얻지 못했다. 어느 날 그는 이웃에 사는 새들이 아파서 의사가 필요하다는 소식을 들었다. 그래서 그는 안경을 쓰고, 손에 가죽 가방을 든 채 새들의 집 문을 두드렸다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5",
+        "s6"
+      ],
+      "ko": "새들이 밖을 살짝 내다보자, 고양이 의사는 아주 걱정스러운 척하며 새들에게 몸이 어떠냐고 물었다. 그는 새들에게 기꺼이 약을 좀 주겠다고 했다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "\"짹짹,\" 새들이 웃었다. \"아주 똑똑하시네요, 그렇죠? 저희는 아주 건강해요, 고마워요. 그리고 당신이 여기 오지만 않으면 더 건강할 거예요.\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "현명하게 굴고 돌팔이를 멀리하라."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Cat was growing very thin.",
+      "ko": "고양이 한 마리가 점점 야위어 가고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "As you have guessed, he did not get enough to eat.",
+      "ko": "짐작했겠지만, 그는 먹을 것을 충분히 얻지 못했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "One day he heard that some Birds in the neighborhood were ailing and needed a doctor.",
+      "ko": "어느 날 그는 이웃에 사는 새들이 아파서 의사가 필요하다는 소식을 들었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "So he put on a pair of spectacles, and with a leather box in his hand, knocked at the door of the Bird's home.",
+      "ko": "그래서 그는 안경을 쓰고, 손에 가죽 가방을 든 채 새들의 집 문을 두드렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "The Birds peeped out, and Dr. Cat, with much solicitude, asked how they were.",
+      "ko": "새들이 밖을 살짝 내다보자, 고양이 의사는 아주 걱정스러운 척하며 새들에게 몸이 어떠냐고 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "He would be very happy to give them some medicine.",
+      "ko": "그는 새들에게 기꺼이 약을 좀 주겠다고 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "\"Tweet, tweet,\" laughed the Birds.",
+      "ko": "\"짹짹,\" 새들이 웃었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "\"Very smart, aren't you?",
+      "ko": "\"아주 똑똑하시네요, 그렇죠?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "We are very well, thank you, and more so, if you only keep away from here.\"",
+      "ko": "저희는 아주 건강해요, 고마워요. 그리고 당신이 여기 오지만 않으면 더 건강할 거예요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "Be wise and shun the quack.",
+      "ko": "현명하게 굴고 돌팔이를 멀리하라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "term": "ailing",
+      "pos": "adjective",
+      "meaningKo": "아픈, 병든",
+      "ipa": "/ˈeɪlɪŋ/",
+      "synonyms": [
+        "sick",
+        "ill",
+        "unwell"
+      ],
+      "matchText": "ailing",
+      "sentenceId": "s3",
+      "example": {
+        "en": "She visited her ailing grandmother every weekend.",
+        "ko": "그녀는 주말마다 아프신 할머니를 찾아뵈었다."
+      },
+      "id": "v1"
+    },
+    {
+      "term": "spectacles",
+      "pos": "noun",
+      "meaningKo": "안경",
+      "ipa": "/ˈspɛktəkəlz/",
+      "synonyms": [
+        "glasses",
+        "eyeglasses"
+      ],
+      "matchText": "spectacles",
+      "sentenceId": "s4",
+      "example": {
+        "en": "My grandfather reads with his spectacles on.",
+        "ko": "할아버지는 안경을 쓰고 책을 읽으신다."
+      },
+      "id": "v2"
+    },
+    {
+      "term": "peep out",
+      "pos": "phrasal-verb",
+      "meaningKo": "(밖을) 살짝 내다보다",
+      "ipa": "/pip aʊt/",
+      "synonyms": [
+        "peek out",
+        "look out"
+      ],
+      "matchText": "peeped out",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The kitten peeped out from under the bed.",
+        "ko": "새끼 고양이가 침대 밑에서 살짝 내다봤다."
+      },
+      "id": "v3"
+    },
+    {
+      "term": "solicitude",
+      "pos": "noun",
+      "meaningKo": "걱정, 염려(해 주는 마음)",
+      "ipa": "/səˈlɪsɪˌtud/",
+      "synonyms": [
+        "concern",
+        "care"
+      ],
+      "matchText": "solicitude",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The nurse spoke to the child with great solicitude.",
+        "ko": "간호사는 큰 염려를 담아 아이에게 말했다."
+      },
+      "id": "v4"
+    },
+    {
+      "term": "shun",
+      "pos": "verb",
+      "meaningKo": "피하다, 멀리하다",
+      "ipa": "/ʃʌn/",
+      "synonyms": [
+        "avoid",
+        "keep away from"
+      ],
+      "matchText": "shun",
+      "sentenceId": "s10",
+      "example": {
+        "en": "Wise people shun bad habits.",
+        "ko": "현명한 사람은 나쁜 습관을 멀리한다."
+      },
+      "id": "v5"
+    }
+  ],
+  "structures": [
+    {
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "One day",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 날"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "heard",
+          "role": "V",
+          "sub": false,
+          "ko": "들었다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~라는 것을"
+        },
+        {
+          "text": "some Birds",
+          "role": "S",
+          "sub": true,
+          "ko": "몇몇 새들이"
+        },
+        {
+          "text": "in the neighborhood",
+          "role": "M",
+          "sub": true,
+          "ko": "이웃에 있는"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "ailing",
+          "role": "C",
+          "sub": true,
+          "ko": "아픈"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "needed",
+          "role": "V",
+          "sub": true,
+          "ko": "필요로 했다"
+        },
+        {
+          "text": "a doctor.",
+          "role": "O",
+          "sub": true,
+          "ko": "의사를"
+        }
+      ],
+      "skeleton": "he heard that ~",
+      "explanation": "뼈대는 \"he heard that ~\"(그는 ~라는 것을 들었다)예요. that 뒤는 들은 내용(명사절)으로, 그 안에서 \"some Birds were ailing and needed a doctor\"가 다시 주어와 동사 두 개(were, needed)로 이루어져 있어요.",
+      "id": "st1"
+    },
+    {
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "So",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "put on",
+          "role": "V",
+          "sub": false,
+          "ko": "썼다"
+        },
+        {
+          "text": "a pair of spectacles,",
+          "role": "O",
+          "sub": false,
+          "ko": "안경 하나를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "with a leather box in his hand,",
+          "role": "M",
+          "sub": false,
+          "ko": "손에 가죽 가방을 들고"
+        },
+        {
+          "text": "knocked",
+          "role": "V",
+          "sub": false,
+          "ko": "두드렸다"
+        },
+        {
+          "text": "at the door of the Bird's home.",
+          "role": "M",
+          "sub": false,
+          "ko": "새들의 집 문을"
+        }
+      ],
+      "skeleton": "he put on spectacles and knocked",
+      "explanation": "주어 he 하나에 동사 두 개(put on, knocked)가 and로 이어졌어요. 쉼표 사이의 \"with a leather box in his hand\"는 '손에 가죽 가방을 든 채'라는 뜻으로 그때의 모습을 덧붙여요.",
+      "id": "st2"
+    },
+    {
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "We",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "are",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "very well,",
+          "role": "C",
+          "sub": false,
+          "ko": "아주 건강한"
+        },
+        {
+          "text": "thank you,",
+          "role": "M",
+          "sub": false,
+          "ko": "고마워요"
+        },
+        {
+          "text": "and more so,",
+          "role": "M",
+          "sub": false,
+          "ko": "그리고 더욱 그럴 것이다"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "만약 ~하면"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "당신이"
+        },
+        {
+          "text": "only keep away",
+          "role": "V",
+          "sub": true,
+          "ko": "떨어져 있기만 하면"
+        },
+        {
+          "text": "from here.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "여기서"
+        }
+      ],
+      "skeleton": "We are very well",
+      "explanation": "뼈대는 \"We are very well\"(우리는 아주 건강하다)이에요. \"more so\"는 '더욱 그렇다(더 건강하다)'라는 뜻이고, if절은 그 조건(당신이 여기서 떨어져 있기만 하면)을 말해요.",
+      "id": "st3"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "과거진행형: was + -ing",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "was growing"
+      ],
+      "explanation": "\"was growing very thin\"은 '점점 야위어 가고 있었다'라는 뜻이에요. grow + 형용사는 '점점 ~해지다'이고, 진행형으로 쓰면 변화가 계속되고 있었다는 느낌이 나요.",
+      "example": {
+        "en": "It was growing dark outside.",
+        "ko": "밖이 점점 어두워지고 있었다."
+      },
+      "note": null,
+      "id": "g1"
+    },
+    {
+      "title": "부가의문문: ~, aren't you?",
+      "tags": [
+        "기타"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "aren't you?"
+      ],
+      "explanation": "문장 끝에 붙는 \"aren't you?\"는 '그렇지 않나요?'라고 확인하는 부가의문문이에요. 여기서는 \"(You are) very smart\" 앞부분이 생략되었고, 새들이 고양이를 비꼬는 말투예요.",
+      "example": {
+        "en": "You are a student, aren't you?",
+        "ko": "너는 학생이지, 그렇지 않니?"
+      },
+      "note": null,
+      "id": "g2"
+    },
+    {
+      "title": "명령문: Be + 형용사",
+      "tags": [
+        "기타"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "Be wise"
+      ],
+      "explanation": "주어 없이 동사원형으로 시작하면 '~해라'라는 명령문이 돼요. 형용사를 쓸 때는 Be를 앞에 붙여요. 이 교훈은 \"Be wise\"와 \"shun the quack\" 두 명령이 and로 이어졌어요.",
+      "example": {
+        "en": "Be quiet and listen.",
+        "ko": "조용히 하고 들어라."
+      },
+      "note": null,
+      "id": "g3"
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "cat": {
+      "lemma": "cat",
+      "pos": "noun",
+      "ko": "고양이",
+      "form": null,
+      "synonyms": [
+        "feline",
+        "kitty"
+      ],
+      "ipa": "/kæt/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~하고 있었다 (진행형)",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "growing": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "(grow+형용사) 점점 ~해지다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "becoming",
+        "getting"
+      ],
+      "ipa": "/ˈɡroʊɪŋ/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "thin": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "ko": "마른, 야윈",
+      "form": null,
+      "synonyms": [
+        "skinny",
+        "lean"
+      ],
+      "ipa": "/θɪn/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~하듯이, ~처럼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너(희), 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(완료형을 만드는 조동사)",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "guessed": {
+      "lemma": "guess",
+      "pos": "verb",
+      "ko": "짐작했다, 추측했다",
+      "form": "과거분사",
+      "synonyms": [
+        "supposed",
+        "figured"
+      ],
+      "ipa": "/ɡɛst/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻다, 구하다",
+      "form": null,
+      "synonyms": [
+        "obtain",
+        "receive"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "ko": "충분히",
+      "form": null,
+      "ipa": "/ɪˈnʌf/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~할 (to부정사); ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": null,
+      "synonyms": [
+        "feed",
+        "dine"
+      ],
+      "ipa": "/iːt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나의, 어느",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 하루",
+      "form": null,
+      "synonyms": [
+        "date",
+        "time"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "들었다",
+      "form": "과거형",
+      "synonyms": [
+        "learned",
+        "was told"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (명사절)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "몇몇의, 약간의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새들",
+      "form": "복수형",
+      "synonyms": [
+        "fowls"
+      ],
+      "ipa": "/bɜːrdz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "neighborhood": {
+      "lemma": "neighborhood",
+      "pos": "noun",
+      "ko": "이웃, 근처",
+      "form": null,
+      "synonyms": [
+        "vicinity",
+        "area"
+      ],
+      "ipa": "/ˈneɪbərˌhʊd/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "ailing": {
+      "lemma": "ailing",
+      "pos": "adjective",
+      "ko": "아픈, 병든",
+      "form": null,
+      "synonyms": [
+        "sick",
+        "ill",
+        "unwell"
+      ],
+      "ipa": "/ˈeɪlɪŋ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "needed": {
+      "lemma": "need",
+      "pos": "verb",
+      "ko": "필요로 했다",
+      "form": "과거형",
+      "synonyms": [
+        "required",
+        "wanted"
+      ],
+      "ipa": "/ˈniːdəd/"
+    },
+    "doctor": {
+      "lemma": "doctor",
+      "pos": "noun",
+      "ko": "의사",
+      "form": null,
+      "synonyms": [
+        "physician",
+        "medic"
+      ],
+      "ipa": "/ˈdɑːktər/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "(put on) 쓰다, 입다",
+      "form": "과거형",
+      "synonyms": [
+        "placed",
+        "wore"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "adverb",
+      "ko": "(put on) 착용하여",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "pair": {
+      "lemma": "pair",
+      "pos": "noun",
+      "ko": "한 쌍, 한 벌",
+      "form": null,
+      "synonyms": [
+        "set",
+        "couple"
+      ],
+      "ipa": "/pɛr/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "spectacles": {
+      "lemma": "spectacles",
+      "pos": "noun",
+      "ko": "안경",
+      "form": null,
+      "synonyms": [
+        "glasses",
+        "eyeglasses"
+      ],
+      "ipa": "/ˈspɛktəkəlz/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가지고, ~하며",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "leather": {
+      "lemma": "leather",
+      "pos": "noun",
+      "ko": "가죽",
+      "form": null,
+      "synonyms": [
+        "hide",
+        "skin"
+      ],
+      "ipa": "/ˈlɛðər/"
+    },
+    "box": {
+      "lemma": "box",
+      "pos": "noun",
+      "ko": "상자, 가방",
+      "form": null,
+      "synonyms": [
+        "case",
+        "container"
+      ],
+      "ipa": "/bɑːks/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": null,
+      "synonyms": [
+        "palm",
+        "fist"
+      ],
+      "ipa": "/hænd/"
+    },
+    "knocked": {
+      "lemma": "knock",
+      "pos": "verb",
+      "ko": "두드렸다, 노크했다",
+      "form": "과거형",
+      "synonyms": [
+        "tapped",
+        "rapped"
+      ],
+      "ipa": "/nɑːkt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "door": {
+      "lemma": "door",
+      "pos": "noun",
+      "ko": "문",
+      "form": null,
+      "synonyms": [
+        "entrance",
+        "gate"
+      ],
+      "ipa": "/dɔːr/"
+    },
+    "bird's": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새의",
+      "form": "소유격",
+      "ipa": "/bɜːrdz/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "house",
+        "nest"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "peeped": {
+      "lemma": "peep",
+      "pos": "verb",
+      "ko": "(peep out) 살짝 내다봤다",
+      "form": "과거형",
+      "synonyms": [
+        "peeked",
+        "glanced"
+      ],
+      "ipa": "/piːpt/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "dr": {
+      "lemma": "Dr.",
+      "pos": "noun",
+      "ko": "~ 박사, ~ 의사 (Doctor의 줄임말)",
+      "form": "줄임말",
+      "synonyms": [
+        "doctor"
+      ],
+      "ipa": "/draɪv/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "solicitude": {
+      "lemma": "solicitude",
+      "pos": "noun",
+      "ko": "걱정, 염려",
+      "form": null,
+      "synonyms": [
+        "concern",
+        "care"
+      ],
+      "ipa": "/səˈlɪsɪˌtuːd/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "물었다",
+      "form": "과거형",
+      "synonyms": [
+        "inquired",
+        "questioned"
+      ],
+      "ipa": "/æskt/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "어떻게, 어떤 상태로",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (will의 과거)",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~하다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "happy": {
+      "lemma": "happy",
+      "pos": "adjective",
+      "ko": "기쁜, 기꺼이 ~하는",
+      "form": null,
+      "synonyms": [
+        "glad",
+        "pleased"
+      ],
+      "ipa": "/ˈhæpi/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다",
+      "form": null,
+      "synonyms": [
+        "offer",
+        "provide"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들에게",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "medicine": {
+      "lemma": "medicine",
+      "pos": "noun",
+      "ko": "약",
+      "form": null,
+      "synonyms": [
+        "remedy",
+        "drug"
+      ],
+      "ipa": "/ˈmɛdəsən/"
+    },
+    "tweet": {
+      "lemma": "tweet",
+      "pos": "interjection",
+      "ko": "짹짹 (새 우는 소리)",
+      "form": null,
+      "ipa": "/twiːt/"
+    },
+    "laughed": {
+      "lemma": "laugh",
+      "pos": "verb",
+      "ko": "웃었다",
+      "form": "과거형",
+      "synonyms": [
+        "giggled",
+        "chuckled"
+      ],
+      "ipa": "/læft/"
+    },
+    "smart": {
+      "lemma": "smart",
+      "pos": "adjective",
+      "ko": "똑똑한, 영리한",
+      "form": null,
+      "synonyms": [
+        "clever",
+        "bright"
+      ],
+      "ipa": "/smɑːrt/"
+    },
+    "aren't": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이지 않니? (are not의 줄임말)",
+      "form": "줄임말",
+      "ipa": "/ˈɑːrənt/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형",
+      "ipa": "/ɑːr/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adjective",
+      "ko": "건강한",
+      "form": null,
+      "synonyms": [
+        "healthy",
+        "fine"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "고마워하다",
+      "form": null,
+      "synonyms": [
+        "appreciate"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더, 더욱",
+      "form": "비교급",
+      "synonyms": [
+        "further"
+      ],
+      "ipa": "/mɔːr/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~하면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "~하기만 하면",
+      "form": null,
+      "synonyms": [
+        "just",
+        "simply"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "(keep away) 멀리 있다",
+      "form": null,
+      "synonyms": [
+        "stay",
+        "remain"
+      ],
+      "ipa": "/kiːp/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "떨어져, 멀리",
+      "form": null,
+      "synonyms": [
+        "off",
+        "afar"
+      ],
+      "ipa": "/əˈweɪ/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "here": {
+      "lemma": "here",
+      "pos": "adverb",
+      "ko": "여기",
+      "form": null,
+      "synonyms": [
+        "this place"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "wise": {
+      "lemma": "wise",
+      "pos": "adjective",
+      "ko": "현명한, 지혜로운",
+      "form": null,
+      "synonyms": [
+        "sensible",
+        "smart"
+      ],
+      "ipa": "/waɪz/"
+    },
+    "shun": {
+      "lemma": "shun",
+      "pos": "verb",
+      "ko": "피하다, 멀리하다",
+      "form": null,
+      "synonyms": [
+        "avoid",
+        "keep away from"
+      ],
+      "ipa": "/ʃʌn/"
+    },
+    "quack": {
+      "lemma": "quack",
+      "pos": "noun",
+      "ko": "돌팔이 의사, 사기꾼",
+      "form": null,
+      "synonyms": [
+        "charlatan",
+        "fraud"
+      ],
+      "ipa": "/kwæk/"
+    }
+  }
+}
