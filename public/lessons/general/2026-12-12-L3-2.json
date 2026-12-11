@@ -1,0 +1,1741 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-12-L3-2",
+  "date": "2026-12-12",
+  "level": 3,
+  "title": "Thumbelina",
+  "titleKo": "엄지 공주",
+  "genre": "fairy-tale",
+  "tags": [
+    "Andersen",
+    "fairy-tale"
+  ],
+  "source": {
+    "work": "Fairy Tales of Hans Christian Andersen (Little Tiny or Thumbelina)",
+    "author": "Hans Christian Andersen",
+    "translator": null,
+    "year": 1835,
+    "edition": "Project Gutenberg #27200",
+    "url": "https://www.gutenberg.org/ebooks/27200",
+    "license": "public-domain",
+    "excerptNote": "'Little Tiny or Thumbelina'(「엄지 공주」, 1835년 발표) 첫 두 단락 전체와 셋째 단락의 앞 다섯 문장 (‘There was once a woman who wished very much to have a little child…’부터 ‘…because she was so small.’까지, 218단어). 아이를 원하던 여인이 요정에게 보리알을 받아 심자 튤립이 피어나고, 그 속에서 엄지손가락 반만 한 소녀가 나타나 이름을 얻는 장면까지 (엄지 공주의 호두 껍데기 요람을 묘사하는 다음 문장부터는 뺌). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg27200.txt, Gutenberg에 번역자 표기 없음)에서 가져왔고 줄바꿈만 공백 하나로 이음. 곧은 큰따옴표(\"), golden-colored, flower-pot 표기는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/emperorsnewclothes_1311_librivox/emperorsnewclothes_03_andersen.mp3",
+    "mp3Low": "https://www.archive.org/download/emperorsnewclothes_1311_librivox/emperorsnewclothes_03_andersen_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-emperors-new-clothes-by-hans-christian-andersen/",
+    "reader": "Phil Chenevert",
+    "durationSec": 1743,
+    "startSec": 20,
+    "endSec": 110,
+    "note": "LibriVox 'The Emperor's New Clothes'(Andersen 동화 모음, 낭독 대본 PG #27200), 트랙 3 'Thumbellina'(전체 29:03, 낭독 Phil Chenevert). 지문은 이야기 첫머리로, 안내 멘트·제목 뒤 약 0:20~1:50 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox 페이지와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 218,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "옛날에 아이를 몹시 갖고 싶어 하는 한 여인이 있었지만, 그 소원을 이룰 수가 없었다. 마침내 여인은 한 요정을 찾아가 말했다. \"저는 정말로 아이를 하나 갖고 싶어요. 어디에서 아이를 찾을 수 있는지 알려 주시겠어요?\""
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4"
+      ],
+      "ko": "\"아, 그건 쉽게 해결할 수 있지.\" 요정이 말했다. \"여기 보리알이 하나 있는데, 농부의 밭에서 자라 닭들이 먹는 보리알과는 다른 종류란다. 이걸 화분에 심고 무슨 일이 일어나는지 지켜보렴.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "\"고맙습니다.\" 여인은 말하고 요정에게 보리알 값으로 12실링을 주었다. 그런 다음 집에 돌아가 보리알을 심었더니, 곧바로 크고 멋진 꽃 한 송이가 자라났다. 생김새는 튤립과 비슷했지만, 아직 꽃봉오리인 것처럼 잎이 꼭 닫혀 있었다. \"정말 아름다운 꽃이구나.\" 여인은 말하며 빨갛고 금빛 도는 꽃잎에 입을 맞추었다. 그러자 그 순간 꽃이 활짝 열렸고, 여인은 그것이 진짜 튤립이라는 것을 알 수 있었다. 꽃 속, 초록색 벨벳 같은 수술 위에 아주 여리고 우아한 작은 소녀가 앉아 있었다. 소녀는 키가 엄지손가락의 절반도 채 되지 않았고, 그렇게 작았기 때문에 사람들은 소녀에게 '엄지 공주', 또는 '꼬마'라는 이름을 붙여 주었다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "There was once a woman who wished very much to have a little child, but she could not obtain her wish.",
+      "ko": "옛날에 아이를 몹시 갖고 싶어 하는 한 여인이 있었지만, 그 소원을 이룰 수가 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "At last she went to a fairy, and said, \"I should so very much like to have a little child; can you tell me where I can find one?\"",
+      "ko": "마침내 여인은 한 요정을 찾아가 말했다. \"저는 정말로 아이를 하나 갖고 싶어요. 어디에서 아이를 찾을 수 있는지 알려 주시겠어요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"Oh, that can be easily managed,\" said the fairy.",
+      "ko": "\"아, 그건 쉽게 해결할 수 있지.\" 요정이 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"Here is a barleycorn of a different kind to those which grow in the farmer's fields, and which the chickens eat; put it into a flower-pot, and see what will happen.\"",
+      "ko": "\"여기 보리알이 하나 있는데, 농부의 밭에서 자라 닭들이 먹는 보리알과는 다른 종류란다. 이걸 화분에 심고 무슨 일이 일어나는지 지켜보렴.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "\"Thank you,\" said the woman, and she gave the fairy twelve shillings, which was the price of the barleycorn.",
+      "ko": "\"고맙습니다.\" 여인은 말하고 요정에게 보리알 값으로 12실링을 주었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "Then she went home and planted it, and immediately there grew up a large handsome flower, something like a tulip in appearance, but with its leaves tightly closed as if it were still a bud.",
+      "ko": "그런 다음 집에 돌아가 보리알을 심었더니, 곧바로 크고 멋진 꽃 한 송이가 자라났다. 생김새는 튤립과 비슷했지만, 아직 꽃봉오리인 것처럼 잎이 꼭 닫혀 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "\"It is a beautiful flower,\" said the woman, and she kissed the red and golden-colored leaves, and while she did so the flower opened, and she could see that it was a real tulip.",
+      "ko": "\"정말 아름다운 꽃이구나.\" 여인은 말하며 빨갛고 금빛 도는 꽃잎에 입을 맞추었다. 그러자 그 순간 꽃이 활짝 열렸고, 여인은 그것이 진짜 튤립이라는 것을 알 수 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "Within the flower, upon the green velvet stamens, sat a very delicate and graceful little maiden.",
+      "ko": "꽃 속, 초록색 벨벳 같은 수술 위에 아주 여리고 우아한 작은 소녀가 앉아 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "She was scarcely half as long as a thumb, and they gave her the name of \"Thumbelina,\" or Tiny, because she was so small.",
+      "ko": "소녀는 키가 엄지손가락의 절반도 채 되지 않았고, 그렇게 작았기 때문에 사람들은 소녀에게 '엄지 공주', 또는 '꼬마'라는 이름을 붙여 주었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "obtain",
+      "pos": "verb",
+      "meaningKo": "얻다, 획득하다",
+      "ipa": "/əbˈteɪn/",
+      "synonyms": [
+        "get",
+        "gain",
+        "achieve"
+      ],
+      "matchText": "obtain",
+      "sentenceId": "s1",
+      "example": {
+        "en": "You need a permit to obtain a visa.",
+        "ko": "비자를 얻으려면 허가증이 필요하다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "manage",
+      "pos": "verb",
+      "meaningKo": "(어떻게든) 해내다, 처리하다",
+      "ipa": "/ˈmænɪdʒ/",
+      "synonyms": [
+        "handle",
+        "arrange",
+        "deal with"
+      ],
+      "matchText": "managed",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Don't worry, it can be easily managed.",
+        "ko": "걱정 마, 그건 쉽게 해결할 수 있어."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "immediately",
+      "pos": "adverb",
+      "meaningKo": "즉시, 곧바로",
+      "ipa": "/ɪˈmidiətli/",
+      "synonyms": [
+        "at once",
+        "instantly",
+        "right away"
+      ],
+      "matchText": "immediately",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The doctor came immediately.",
+        "ko": "의사가 즉시 왔다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "delicate",
+      "pos": "adjective",
+      "meaningKo": "여린, 섬세한, 연약한",
+      "ipa": "/ˈdɛlɪkət/",
+      "synonyms": [
+        "fragile",
+        "dainty",
+        "fine"
+      ],
+      "matchText": "delicate",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Handle the delicate glass with care.",
+        "ko": "그 연약한 유리잔은 조심해서 다뤄라."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "scarcely",
+      "pos": "adverb",
+      "meaningKo": "거의 ~ 않다, 겨우",
+      "ipa": "/ˈskɛrsli/",
+      "synonyms": [
+        "barely",
+        "hardly"
+      ],
+      "matchText": "scarcely",
+      "sentenceId": "s9",
+      "example": {
+        "en": "I could scarcely believe my eyes.",
+        "ko": "나는 내 눈을 거의 믿을 수 없었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "\"Here",
+          "role": "M",
+          "sub": false,
+          "ko": "\"여기"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "있다"
+        },
+        {
+          "text": "a barleycorn",
+          "role": "S",
+          "sub": false,
+          "ko": "보리알 하나가"
+        },
+        {
+          "text": "of a different kind",
+          "role": "M",
+          "sub": false,
+          "ko": "다른 종류의"
+        },
+        {
+          "text": "to those",
+          "role": "M",
+          "sub": false,
+          "ko": "~것들과는"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그것들은)"
+        },
+        {
+          "text": "grow",
+          "role": "V",
+          "sub": true,
+          "ko": "자라는"
+        },
+        {
+          "text": "in the farmer's fields,",
+          "role": "M",
+          "sub": true,
+          "ko": "농부의 밭에서"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그것들은)"
+        },
+        {
+          "text": "the chickens",
+          "role": "S",
+          "sub": true,
+          "ko": "닭들이"
+        },
+        {
+          "text": "eat;",
+          "role": "V",
+          "sub": true,
+          "ko": "먹는"
+        },
+        {
+          "text": "put",
+          "role": "V",
+          "sub": false,
+          "ko": "넣어라"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을"
+        },
+        {
+          "text": "into a flower-pot,",
+          "role": "M",
+          "sub": false,
+          "ko": "화분에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "see",
+          "role": "V",
+          "sub": false,
+          "ko": "보아라"
+        },
+        {
+          "text": "what",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "무엇이"
+        },
+        {
+          "text": "will happen.\"",
+          "role": "V",
+          "sub": true,
+          "ko": "일어날지"
+        }
+      ],
+      "skeleton": "Here is a barleycorn; put it ~ and see what will happen",
+      "explanation": "Here is + 주어는 '여기 ~이 있다'라는 도치 구문이다. those는 앞의 barleycorn을 받는 대명사(= barleycorns)이며, 두 개의 which절이 those를 꾸민다. 쌍반점(;) 뒤는 put, see로 시작하는 명령문이고, what will happen은 see의 목적어가 되는 명사절(간접의문문)이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "Then",
+          "role": "M",
+          "sub": false,
+          "ko": "그런 다음"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "went",
+          "role": "V",
+          "sub": false,
+          "ko": "갔다"
+        },
+        {
+          "text": "home",
+          "role": "M",
+          "sub": false,
+          "ko": "집에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "planted",
+          "role": "V",
+          "sub": false,
+          "ko": "심었다"
+        },
+        {
+          "text": "it,",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "immediately",
+          "role": "M",
+          "sub": false,
+          "ko": "곧바로"
+        },
+        {
+          "text": "there",
+          "role": "M",
+          "sub": false,
+          "ko": "(유도부사)"
+        },
+        {
+          "text": "grew up",
+          "role": "V",
+          "sub": false,
+          "ko": "자라났다"
+        },
+        {
+          "text": "a large handsome flower,",
+          "role": "S",
+          "sub": false,
+          "ko": "크고 멋진 꽃 한 송이가"
+        },
+        {
+          "text": "something like a tulip in appearance,",
+          "role": "M",
+          "sub": false,
+          "ko": "생김새는 튤립과 비슷한"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "with its leaves tightly closed",
+          "role": "M",
+          "sub": false,
+          "ko": "잎이 꼭 닫힌 채로"
+        },
+        {
+          "text": "as if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "마치 ~인 것처럼"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "그것이"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": true,
+          "ko": "~인"
+        },
+        {
+          "text": "still a bud.",
+          "role": "C",
+          "sub": true,
+          "ko": "아직 꽃봉오리"
+        }
+      ],
+      "skeleton": "she went home and planted it, and there grew up a large handsome flower",
+      "explanation": "there + 동사 + 주어 형태로, there is 대신 grew up이 와서 '~이 자라났다'는 뜻이 된다(주어는 a large handsome flower). 뒤의 something like ~와 with its leaves tightly closed(with + 명사 + 과거분사: ~가 …된 채로)는 꽃을 설명하는 수식어이다. as if it were는 사실이 아닌 것을 가정하는 표현이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "She",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "scarcely half as long as a thumb,",
+          "role": "C",
+          "sub": false,
+          "ko": "엄지손가락 절반 길이도 채 안 되는"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "사람들은"
+        },
+        {
+          "text": "gave",
+          "role": "V",
+          "sub": false,
+          "ko": "주었다"
+        },
+        {
+          "text": "her",
+          "role": "IO",
+          "sub": false,
+          "ko": "그녀에게"
+        },
+        {
+          "text": "the name of \"Thumbelina,\" or Tiny,",
+          "role": "O",
+          "sub": false,
+          "ko": "엄지 공주, 또는 꼬마라는 이름을"
+        },
+        {
+          "text": "because",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~ 때문에"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀가"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "so small.",
+          "role": "C",
+          "sub": true,
+          "ko": "너무 작은"
+        }
+      ],
+      "skeleton": "She was scarcely half as long as a thumb, and they gave her the name",
+      "explanation": "앞 절은 2형식(S+V+C)으로, half as long as ~는 '~의 절반 길이'라는 배수 비교이고 scarcely가 '채 ~도 안 되는'이라는 뜻을 더한다. 뒤 절은 give + 간접목적어(her) + 직접목적어(the name ~)의 4형식이며, because절이 이유를 나타낸다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "as if + 가정법 과거 (were)",
+      "tags": [
+        "가정법",
+        "접속사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "as if it were still a bud"
+      ],
+      "explanation": "as if 뒤에 과거형(be동사는 주로 were)을 쓰면 '마치 ~인 것처럼'이라는 뜻으로 사실과 다른 상황을 나타낸다. 꽃은 이미 다 자랐지만 잎이 닫혀 있어서 아직 봉오리인 것처럼 보였다는 뜻이다. 주어가 it이어도 가정법에서는 were를 쓴다.",
+      "example": {
+        "en": "He talks as if he were a king.",
+        "ko": "그는 마치 자기가 왕인 것처럼 말한다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "배수 비교: half as + 원급 + as",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "half as long as a thumb"
+      ],
+      "explanation": "as + 형용사 + as(~만큼 …한) 앞에 half, twice, three times 같은 배수를 붙이면 '~의 절반만큼/두 배만큼 …한'이 된다. 여기에 scarcely(거의 ~않다)가 붙어 '엄지손가락 절반 길이도 채 안 되는'이라는 뜻이다.",
+      "example": {
+        "en": "My room is twice as big as yours.",
+        "ko": "내 방은 네 방보다 두 배 크다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "수동태 + 조동사: can be + p.p.",
+      "tags": [
+        "수동태",
+        "조동사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "can be easily managed"
+      ],
+      "explanation": "조동사 뒤에 수동태를 쓰면 '조동사 + be + 과거분사' 형태가 된다. that(아이를 얻는 일)은 스스로 해결하는 것이 아니라 '해결되는' 대상이므로 수동태를 썼다. 부사 easily는 be와 과거분사 사이에 들어갔다.",
+      "example": {
+        "en": "This problem can be solved in five minutes.",
+        "ko": "이 문제는 5분이면 풀 수 있다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(There was ~) ~이 있었다; (there grew up) ~이 자라났다",
+      "form": null,
+      "synonyms": [],
+      "ipa": "/ðɛr/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "existed",
+        "lived"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "옛날에, 한때",
+      "form": null,
+      "synonyms": [
+        "formerly",
+        "long ago"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "ko": "여자, 여인",
+      "form": null,
+      "synonyms": [
+        "lady"
+      ],
+      "ipa": "/ˈwʊmən/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "wished": {
+      "lemma": "wish",
+      "pos": "verb",
+      "ko": "바랐다, 원했다",
+      "form": "과거형",
+      "synonyms": [
+        "wanted",
+        "longed",
+        "desired"
+      ],
+      "ipa": "/wɪʃt/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우, 아주",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "많이, 대단히",
+      "form": null,
+      "synonyms": [
+        "greatly",
+        "a lot"
+      ],
+      "ipa": "/mʌtʃ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하는 것 (to부정사); ~에게, ~로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다, (아이를) 얻다",
+      "form": null,
+      "synonyms": [
+        "get",
+        "possess"
+      ],
+      "ipa": "/hæv/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은, 어린",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "child": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이",
+      "form": null,
+      "synonyms": [
+        "baby",
+        "kid"
+      ],
+      "ipa": "/tʃaɪld/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "synonyms": [],
+      "ipa": "/nɑːt/"
+    },
+    "obtain": {
+      "lemma": "obtain",
+      "pos": "verb",
+      "ko": "얻다, 획득하다",
+      "form": null,
+      "synonyms": [
+        "get",
+        "gain",
+        "achieve"
+      ],
+      "ipa": "/əbˈteɪn/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "pronoun",
+      "ko": "그녀의; 그녀를, 그녀에게",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "wish": {
+      "lemma": "wish",
+      "pos": "noun",
+      "ko": "소원, 바람",
+      "form": null,
+      "synonyms": [
+        "desire",
+        "hope"
+      ],
+      "ipa": "/wɪʃ/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at last) 마침내",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "(at last) 마침내, 결국",
+      "form": null,
+      "synonyms": [
+        "end"
+      ],
+      "ipa": "/læst/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "갔다",
+      "form": "과거형",
+      "synonyms": [
+        "walked",
+        "traveled"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "fairy": {
+      "lemma": "fairy",
+      "pos": "noun",
+      "ko": "요정",
+      "form": null,
+      "synonyms": [
+        "sprite",
+        "elf"
+      ],
+      "ipa": "/ˈfɛri/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "replied"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "(I should like) ~하고 싶다 (공손한 표현)",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "정말, 매우",
+      "form": null,
+      "synonyms": [
+        "very",
+        "really"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "(should like) ~하고 싶다",
+      "form": null,
+      "synonyms": [
+        "want",
+        "wish"
+      ],
+      "ipa": "/laɪk/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신은",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말해 주다, 알려 주다",
+      "form": null,
+      "synonyms": [
+        "inform",
+        "show"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "me": {
+      "lemma": "me",
+      "pos": "pronoun",
+      "ko": "나에게",
+      "form": null,
+      "ipa": "/miː/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "어디에서 (관계·의문부사)",
+      "form": null,
+      "synonyms": [],
+      "ipa": "/wɛr/"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "찾다",
+      "form": null,
+      "synonyms": [
+        "discover",
+        "locate"
+      ],
+      "ipa": "/faɪnd/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나 (앞의 a child를 가리킴)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "oh": {
+      "lemma": "oh",
+      "pos": "interjection",
+      "ko": "오, 아",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것, 그 일",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다",
+      "form": "원형",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/biː/"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "adverb",
+      "ko": "쉽게",
+      "form": null,
+      "synonyms": [
+        "simply",
+        "readily"
+      ],
+      "ipa": "/ˈiːzəli/"
+    },
+    "managed": {
+      "lemma": "manage",
+      "pos": "verb",
+      "ko": "해결하다, 처리하다",
+      "form": "과거분사",
+      "synonyms": [
+        "handled",
+        "arranged"
+      ],
+      "ipa": "/ˈmænədʒd/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "here": {
+      "lemma": "here",
+      "pos": "adverb",
+      "ko": "여기에",
+      "form": null,
+      "synonyms": [
+        "in this place"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "exists"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "barleycorn": {
+      "lemma": "barleycorn",
+      "pos": "noun",
+      "ko": "보리알",
+      "form": null,
+      "synonyms": [
+        "grain",
+        "seed"
+      ],
+      "ipa": "/ˈbɑrliˌkɔrn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "distinct",
+        "unusual"
+      ],
+      "ipa": "/ˈdɪfərənt/"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "ko": "종류",
+      "form": null,
+      "synonyms": [
+        "sort",
+        "type",
+        "variety"
+      ],
+      "ipa": "/kaɪnd/"
+    },
+    "those": {
+      "lemma": "those",
+      "pos": "pronoun",
+      "ko": "그것들 (앞의 barleycorn을 받음)",
+      "form": null,
+      "ipa": "/ðoʊz/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "~하는 (것) (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "자라다",
+      "form": null,
+      "synonyms": [
+        "sprout",
+        "develop"
+      ],
+      "ipa": "/ɡroʊ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "farmer's": {
+      "lemma": "farmer",
+      "pos": "noun",
+      "ko": "농부의",
+      "form": "소유격",
+      "synonyms": [
+        "grower's",
+        "peasant's"
+      ],
+      "ipa": "/ˈfɑːrmərz/"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "밭, 들판",
+      "form": "복수형",
+      "synonyms": [
+        "farmland",
+        "meadows"
+      ],
+      "ipa": "/fiːldz/"
+    },
+    "chickens": {
+      "lemma": "chicken",
+      "pos": "noun",
+      "ko": "닭",
+      "form": "복수형",
+      "synonyms": [
+        "hens",
+        "fowl"
+      ],
+      "ipa": "/ˈtʃɪkənz/"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": null,
+      "synonyms": [
+        "consume",
+        "feed on"
+      ],
+      "ipa": "/iːt/"
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "넣다, 놓다",
+      "form": null,
+      "synonyms": [
+        "place",
+        "set"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "flower-pot": {
+      "lemma": "flowerpot",
+      "pos": "noun",
+      "ko": "화분",
+      "form": null,
+      "synonyms": [
+        "planter",
+        "pot"
+      ],
+      "ipa": "/ˈflaʊər-pɑːt/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다, 알다",
+      "form": null,
+      "synonyms": [
+        "watch",
+        "observe"
+      ],
+      "ipa": "/siː/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇이 (~하는지)",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "happen": {
+      "lemma": "happen",
+      "pos": "verb",
+      "ko": "일어나다, 생기다",
+      "form": null,
+      "synonyms": [
+        "occur",
+        "take place"
+      ],
+      "ipa": "/ˈhæpən/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "(Thank you) 고맙다",
+      "form": null,
+      "synonyms": [
+        "appreciate"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주었다",
+      "form": "과거형",
+      "synonyms": [
+        "handed",
+        "paid"
+      ],
+      "ipa": "/ɡeɪv/"
+    },
+    "twelve": {
+      "lemma": "twelve",
+      "pos": "number",
+      "ko": "12, 열둘",
+      "form": null,
+      "ipa": "/twɛlv/"
+    },
+    "shillings": {
+      "lemma": "shilling",
+      "pos": "noun",
+      "ko": "실링 (옛 영국 화폐 단위)",
+      "form": "복수형",
+      "synonyms": [
+        "coins"
+      ],
+      "ipa": "/ˈʃɪlɪŋz/"
+    },
+    "price": {
+      "lemma": "price",
+      "pos": "noun",
+      "ko": "값, 가격",
+      "form": null,
+      "synonyms": [
+        "cost",
+        "charge"
+      ],
+      "ipa": "/praɪs/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그런 다음",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterwards"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "ko": "집으로",
+      "form": null,
+      "synonyms": [
+        "homeward"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "planted": {
+      "lemma": "plant",
+      "pos": "verb",
+      "ko": "심었다",
+      "form": "과거형",
+      "synonyms": [
+        "sowed",
+        "set"
+      ],
+      "ipa": "/ˈplæntɪd/"
+    },
+    "immediately": {
+      "lemma": "immediately",
+      "pos": "adverb",
+      "ko": "즉시, 곧바로",
+      "form": null,
+      "synonyms": [
+        "at once",
+        "instantly"
+      ],
+      "ipa": "/ˌɪˈmiːˌdiːətli/"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "자랐다 (grow up 자라나다)",
+      "form": "과거형",
+      "synonyms": [
+        "sprouted",
+        "rose"
+      ],
+      "ipa": "/ɡruː/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(grow up) 위로 자라",
+      "form": null,
+      "synonyms": [],
+      "ipa": "/ʌp/"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "big",
+        "great"
+      ],
+      "ipa": "/lɑːrdʒ/"
+    },
+    "handsome": {
+      "lemma": "handsome",
+      "pos": "adjective",
+      "ko": "멋진, 훌륭한",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "attractive",
+        "lovely"
+      ],
+      "ipa": "/ˈhænsəm/"
+    },
+    "flower": {
+      "lemma": "flower",
+      "pos": "noun",
+      "ko": "꽃",
+      "form": null,
+      "synonyms": [
+        "bloom",
+        "blossom"
+      ],
+      "ipa": "/ˈflaʊər/"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "ko": "(something like) 어느 정도 ~ 같은",
+      "form": null,
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "tulip": {
+      "lemma": "tulip",
+      "pos": "noun",
+      "ko": "튤립",
+      "form": null,
+      "synonyms": [],
+      "ipa": "/ˈtuːləp/"
+    },
+    "appearance": {
+      "lemma": "appearance",
+      "pos": "noun",
+      "ko": "겉모습, 외관",
+      "form": null,
+      "synonyms": [
+        "look",
+        "shape"
+      ],
+      "ipa": "/əˈpɪrəns/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~한 채로, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "leaves": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "ko": "잎, 꽃잎",
+      "form": "복수형",
+      "synonyms": [
+        "petals",
+        "foliage"
+      ],
+      "ipa": "/liːvz/"
+    },
+    "tightly": {
+      "lemma": "tightly",
+      "pos": "adverb",
+      "ko": "단단히, 꼭",
+      "form": null,
+      "synonyms": [
+        "firmly",
+        "closely"
+      ],
+      "ipa": "/ˈtaɪtli/"
+    },
+    "closed": {
+      "lemma": "close",
+      "pos": "verb",
+      "ko": "닫힌",
+      "form": "과거분사",
+      "synonyms": [
+        "shut",
+        "sealed"
+      ],
+      "ipa": "/kloʊzd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "(as if) 마치 ~처럼; (as ~ as) ~만큼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "(as if) 마치 ~처럼",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다 (가정법)",
+      "form": "과거형",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/wɜːr/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "아직, 여전히",
+      "form": null,
+      "synonyms": [
+        "yet"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "bud": {
+      "lemma": "bud",
+      "pos": "noun",
+      "ko": "꽃봉오리",
+      "form": null,
+      "synonyms": [
+        "shoot",
+        "sprout"
+      ],
+      "ipa": "/bʌd/"
+    },
+    "beautiful": {
+      "lemma": "beautiful",
+      "pos": "adjective",
+      "ko": "아름다운",
+      "form": null,
+      "synonyms": [
+        "lovely",
+        "pretty",
+        "gorgeous"
+      ],
+      "ipa": "/ˈbjuːtəfəl/"
+    },
+    "kissed": {
+      "lemma": "kiss",
+      "pos": "verb",
+      "ko": "입 맞추었다",
+      "form": "과거형",
+      "synonyms": [
+        "pecked",
+        "smooched"
+      ],
+      "ipa": "/kɪst/"
+    },
+    "red": {
+      "lemma": "red",
+      "pos": "adjective",
+      "ko": "빨간",
+      "form": null,
+      "synonyms": [
+        "crimson",
+        "scarlet"
+      ],
+      "ipa": "/rɛd/"
+    },
+    "golden-colored": {
+      "lemma": "golden-colored",
+      "pos": "adjective",
+      "ko": "금빛의",
+      "form": null,
+      "synonyms": [
+        "golden",
+        "gilded"
+      ],
+      "ipa": "/ˈɡoʊldən-ˈkʌlərd/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "conjunction",
+      "ko": "~하는 동안",
+      "form": null,
+      "ipa": "/waɪl/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "했다 (앞의 동작을 대신함)",
+      "form": "과거형",
+      "synonyms": [
+        "performed"
+      ],
+      "ipa": "/dɪd/"
+    },
+    "opened": {
+      "lemma": "open",
+      "pos": "verb",
+      "ko": "열렸다, 피었다",
+      "form": "과거형",
+      "synonyms": [
+        "bloomed",
+        "unfolded"
+      ],
+      "ipa": "/ˈoʊpənd/"
+    },
+    "real": {
+      "lemma": "real",
+      "pos": "adjective",
+      "ko": "진짜의",
+      "form": null,
+      "synonyms": [
+        "genuine",
+        "true"
+      ],
+      "ipa": "/riːl/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~ 안에",
+      "form": null,
+      "ipa": "/wɪˈðɪn/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~ 위에 (= on)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "green": {
+      "lemma": "green",
+      "pos": "adjective",
+      "ko": "초록색의",
+      "form": null,
+      "synonyms": [],
+      "ipa": "/ɡriːn/"
+    },
+    "velvet": {
+      "lemma": "velvet",
+      "pos": "noun",
+      "ko": "벨벳 (같은)",
+      "form": null,
+      "synonyms": [
+        "plush"
+      ],
+      "ipa": "/ˈvɛlvət/"
+    },
+    "stamens": {
+      "lemma": "stamen",
+      "pos": "noun",
+      "ko": "수술 (꽃의 기관)",
+      "form": "복수형",
+      "synonyms": [],
+      "ipa": "/ˈsteɪmənz/"
+    },
+    "sat": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉아 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "rested",
+        "perched"
+      ],
+      "ipa": "/sæt/"
+    },
+    "delicate": {
+      "lemma": "delicate",
+      "pos": "adjective",
+      "ko": "여린, 섬세한",
+      "form": null,
+      "synonyms": [
+        "fragile",
+        "dainty"
+      ],
+      "ipa": "/ˈdɛləkət/"
+    },
+    "graceful": {
+      "lemma": "graceful",
+      "pos": "adjective",
+      "ko": "우아한",
+      "form": null,
+      "synonyms": [
+        "elegant",
+        "lovely"
+      ],
+      "ipa": "/ˈɡreɪsfəl/"
+    },
+    "maiden": {
+      "lemma": "maiden",
+      "pos": "noun",
+      "ko": "소녀, 처녀",
+      "form": null,
+      "synonyms": [
+        "girl",
+        "lass"
+      ],
+      "ipa": "/ˈmeɪdən/"
+    },
+    "scarcely": {
+      "lemma": "scarcely",
+      "pos": "adverb",
+      "ko": "거의 ~ 않다, 채 ~ 안 되는",
+      "form": null,
+      "synonyms": [
+        "barely",
+        "hardly"
+      ],
+      "ipa": "/ˈskɛrsli/"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "adverb",
+      "ko": "절반만큼",
+      "form": null,
+      "synonyms": [
+        "partly"
+      ],
+      "ipa": "/hæf/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴, (길이가) ~인",
+      "form": null,
+      "synonyms": [
+        "lengthy",
+        "tall"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "thumb": {
+      "lemma": "thumb",
+      "pos": "noun",
+      "ko": "엄지손가락",
+      "form": null,
+      "synonyms": [
+        "digit"
+      ],
+      "ipa": "/θʌm/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들, 사람들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "ko": "이름",
+      "form": null,
+      "synonyms": [
+        "title"
+      ],
+      "ipa": "/neɪm/"
+    },
+    "thumbelina": {
+      "lemma": "Thumbelina",
+      "pos": "proper-noun",
+      "ko": "썸벨리나, 엄지 공주 (주인공 이름)",
+      "form": null,
+      "ipa": "/ˌθʌmbəˈlinə/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "tiny": {
+      "lemma": "Tiny",
+      "pos": "proper-noun",
+      "ko": "타이니, '꼬마' (주인공의 다른 이름)",
+      "form": null,
+      "ipa": "/ˈtaɪni/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "little",
+        "tiny"
+      ],
+      "ipa": "/smɔːl/"
+    }
+  }
+}
