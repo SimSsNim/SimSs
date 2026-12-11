@@ -1,0 +1,1765 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-12-L2-2",
+  "date": "2026-12-12",
+  "level": 2,
+  "title": "The Cat and the Fox",
+  "titleKo": "고양이와 여우",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 (끝의 이탤릭 교훈 한 줄 'Common sense is always worth more than cunning.'은 단어 수 때문에 제외). Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표와 두 개의 하이픈(--)으로 쓴 줄표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_28_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_28_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Niki Kernow",
+    "durationSec": 270,
+    "startSec": 139,
+    "endSec": 230,
+    "note": "LibriVox The Aesop for Children, 28번 트랙(우화 109~112번 묶음, 4:29, 세 번째 우화) 중 해당 우화. 끝에 교훈 한 줄이 낭독됨. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 210,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "옛날에 고양이와 여우가 함께 여행을 하고 있었다. 그들은 길을 가며 가는 길에 먹을 것을 주웠는데—여기서는 길 잃은 쥐 한 마리, 저기서는 살찐 닭 한 마리—음식을 먹는 사이사이 심심풀이로 말다툼을 시작했다. 그리고 친구끼리 다툴 때 흔히 그렇듯, 말다툼은 점점 서로를 헐뜯는 쪽으로 흘러갔다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "\"너는 네가 아주 영리하다고 생각하지, 그렇지?\" 여우가 말했다. \"네가 나보다 더 많이 안다고 우기는 거야? 이봐, 나는 꾀를 한 자루 가득 알고 있다고!\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "\"글쎄,\" 고양이가 되받아쳤다. \"나는 꾀를 딱 하나만 안다는 걸 인정해. 하지만 내 말하는데, 그 하나가 네 꾀 천 개만큼의 값어치가 있어!\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8",
+        "s9"
+      ],
+      "ko": "바로 그때, 가까운 곳에서 사냥꾼의 뿔나팔 소리와 사냥개 떼가 짖어 대는 소리가 들렸다. 눈 깜짝할 사이에 고양이는 나무 위로 올라가 나뭇잎 사이에 숨었다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s10",
+        "s11"
+      ],
+      "ko": "\"이게 내 꾀야.\" 고양이가 여우에게 외쳤다. \"이제 네 꾀들이 얼마나 값진지 한번 보자.\""
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s12",
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "ko": "하지만 여우는 달아날 계획이 너무 많아서 어느 것을 먼저 써야 할지 정할 수가 없었다. 그는 사냥개들에게 바짝 쫓기며 이리저리 피해 다녔다. 그는 왔던 길로 되돌아가기도 하고, 전속력으로 달리기도 하고, 굴을 열두 개나 들어가 보기도 했다—하지만 모두 헛수고였다. 사냥개들은 그를 붙잡았고, 곧 그 허풍쟁이와 그의 온갖 꾀를 끝장내 버렸다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Once a Cat and a Fox were traveling together.",
+      "ko": "옛날에 고양이와 여우가 함께 여행을 하고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "As they went along, picking up provisions on the way--a stray mouse here, a fat chicken there--they began an argument to while away the time between bites.",
+      "ko": "그들은 길을 가며 가는 길에 먹을 것을 주웠는데—여기서는 길 잃은 쥐 한 마리, 저기서는 살찐 닭 한 마리—음식을 먹는 사이사이 심심풀이로 말다툼을 시작했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "And, as usually happens when comrades argue, the talk began to get personal.",
+      "ko": "그리고 친구끼리 다툴 때 흔히 그렇듯, 말다툼은 점점 서로를 헐뜯는 쪽으로 흘러갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"You think you are extremely clever, don't you?\" said the Fox.",
+      "ko": "\"너는 네가 아주 영리하다고 생각하지, 그렇지?\" 여우가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "\"Do you pretend to know more than I?",
+      "ko": "\"네가 나보다 더 많이 안다고 우기는 거야?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Why, I know a whole sackful of tricks!\"",
+      "ko": "이봐, 나는 꾀를 한 자루 가득 알고 있다고!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "\"Well,\" retorted the Cat, \"I admit I know one trick only, but that one, let me tell you, is worth a thousand of yours!\"",
+      "ko": "\"글쎄,\" 고양이가 되받아쳤다. \"나는 꾀를 딱 하나만 안다는 걸 인정해. 하지만 내 말하는데, 그 하나가 네 꾀 천 개만큼의 값어치가 있어!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "Just then, close by, they heard a hunter's horn and the yelping of a pack of hounds.",
+      "ko": "바로 그때, 가까운 곳에서 사냥꾼의 뿔나팔 소리와 사냥개 떼가 짖어 대는 소리가 들렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "In an instant the Cat was up a tree, hiding among the leaves.",
+      "ko": "눈 깜짝할 사이에 고양이는 나무 위로 올라가 나뭇잎 사이에 숨었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p5",
+      "en": "\"This is my trick,\" he called to the Fox.",
+      "ko": "\"이게 내 꾀야.\" 고양이가 여우에게 외쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p5",
+      "en": "\"Now let me see what yours are worth.\"",
+      "ko": "\"이제 네 꾀들이 얼마나 값진지 한번 보자.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p6",
+      "en": "But the Fox had so many plans for escape he could not decide which one to try first.",
+      "ko": "하지만 여우는 달아날 계획이 너무 많아서 어느 것을 먼저 써야 할지 정할 수가 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p6",
+      "en": "He dodged here and there with the hounds at his heels.",
+      "ko": "그는 사냥개들에게 바짝 쫓기며 이리저리 피해 다녔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p6",
+      "en": "He doubled on his tracks, he ran at top speed, he entered a dozen burrows,--but all in vain.",
+      "ko": "그는 왔던 길로 되돌아가기도 하고, 전속력으로 달리기도 하고, 굴을 열두 개나 들어가 보기도 했다—하지만 모두 헛수고였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p6",
+      "en": "The hounds caught him, and soon put an end to the boaster and all his tricks.",
+      "ko": "사냥개들은 그를 붙잡았고, 곧 그 허풍쟁이와 그의 온갖 꾀를 끝장내 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "term": "provisions",
+      "pos": "noun",
+      "meaningKo": "식량, 먹을거리",
+      "ipa": "/prəˈvɪʒənz/",
+      "synonyms": [
+        "food",
+        "supplies"
+      ],
+      "matchText": "provisions",
+      "sentenceId": "s2",
+      "example": {
+        "en": "We packed enough provisions for three days.",
+        "ko": "우리는 사흘 동안 먹을 식량을 충분히 챙겼다."
+      },
+      "id": "v1"
+    },
+    {
+      "term": "while away",
+      "pos": "phrasal-verb",
+      "meaningKo": "(시간을) 느긋하게 보내다",
+      "ipa": "/waɪl əˈweɪ/",
+      "synonyms": [
+        "pass",
+        "kill time"
+      ],
+      "matchText": "while away",
+      "sentenceId": "s2",
+      "example": {
+        "en": "We whiled away the afternoon playing cards.",
+        "ko": "우리는 카드놀이를 하며 오후를 보냈다."
+      },
+      "id": "v2"
+    },
+    {
+      "term": "retort",
+      "pos": "verb",
+      "meaningKo": "되받아치다, 쏘아붙이다",
+      "ipa": "/rɪˈtɔrt/",
+      "synonyms": [
+        "reply sharply",
+        "answer back"
+      ],
+      "matchText": "retorted",
+      "sentenceId": "s7",
+      "example": {
+        "en": "\"That's not my fault!\" she retorted.",
+        "ko": "\"그건 내 잘못이 아니야!\" 그녀가 쏘아붙였다."
+      },
+      "id": "v3"
+    },
+    {
+      "term": "at one's heels",
+      "pos": "idiom",
+      "meaningKo": "바로 뒤에 바짝 붙어서",
+      "ipa": "/æt wʌnz hilz/",
+      "synonyms": [
+        "close behind",
+        "right behind"
+      ],
+      "matchText": "at his heels",
+      "sentenceId": "s13",
+      "example": {
+        "en": "The puppy followed me with its nose at my heels.",
+        "ko": "강아지가 내 뒤를 바짝 따라왔다."
+      },
+      "id": "v4"
+    },
+    {
+      "term": "in vain",
+      "pos": "phrase",
+      "meaningKo": "헛되이, 보람 없이",
+      "ipa": "/ɪn veɪn/",
+      "synonyms": [
+        "uselessly",
+        "for nothing"
+      ],
+      "matchText": "in vain",
+      "sentenceId": "s14",
+      "example": {
+        "en": "He tried in vain to open the locked door.",
+        "ko": "그는 잠긴 문을 열려고 했지만 헛수고였다."
+      },
+      "id": "v5"
+    }
+  ],
+  "structures": [
+    {
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "As",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하면서"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "went along,",
+          "role": "V",
+          "sub": true,
+          "ko": "길을 갈 때"
+        },
+        {
+          "text": "picking up provisions",
+          "role": "M",
+          "sub": false,
+          "ko": "먹을 것을 주우며"
+        },
+        {
+          "text": "on the way--a stray mouse here,",
+          "role": "M",
+          "sub": false,
+          "ko": "가는 길에—여기서는 길 잃은 쥐,"
+        },
+        {
+          "text": "a fat chicken there--they",
+          "role": "S",
+          "sub": false,
+          "ko": "저기서는 살찐 닭—그들은"
+        },
+        {
+          "text": "began",
+          "role": "V",
+          "sub": false,
+          "ko": "시작했다"
+        },
+        {
+          "text": "an argument",
+          "role": "O",
+          "sub": false,
+          "ko": "말다툼을"
+        },
+        {
+          "text": "to while away the time",
+          "role": "M",
+          "sub": false,
+          "ko": "시간을 보내려고"
+        },
+        {
+          "text": "between bites.",
+          "role": "M",
+          "sub": false,
+          "ko": "먹는 사이사이에"
+        }
+      ],
+      "skeleton": "they began an argument",
+      "explanation": "뼈대는 \"they began an argument\"(그들은 말다툼을 시작했다)예요. 앞의 As절은 '길을 가면서'라는 배경이고, picking up ~은 그때 한 일을 덧붙이는 분사구예요. 두 줄표(--) 사이는 주운 먹이의 예를 든 삽입 부분이에요. 원문에서 줄표와 붙어 있는 'there--they'는 한 조각으로 묶었는데, 주어는 끝의 they예요. to while away는 '~하려고'라는 목적이에요.",
+      "id": "st1"
+    },
+    {
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "\"Well,\"",
+          "role": "M",
+          "sub": false,
+          "ko": "\"글쎄,\""
+        },
+        {
+          "text": "retorted",
+          "role": "V",
+          "sub": false,
+          "ko": "되받아쳤다"
+        },
+        {
+          "text": "the Cat,",
+          "role": "S",
+          "sub": false,
+          "ko": "고양이가"
+        },
+        {
+          "text": "\"I",
+          "role": "S",
+          "sub": false,
+          "ko": "\"나는"
+        },
+        {
+          "text": "admit",
+          "role": "V",
+          "sub": false,
+          "ko": "인정한다"
+        },
+        {
+          "text": "I know one trick only,",
+          "role": "O",
+          "sub": false,
+          "ko": "내가 꾀를 하나만 안다는 것을"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "that one,",
+          "role": "S",
+          "sub": false,
+          "ko": "그 하나는"
+        },
+        {
+          "text": "let me tell you,",
+          "role": "M",
+          "sub": false,
+          "ko": "내 말하는데"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "worth a thousand of yours!\"",
+          "role": "C",
+          "sub": false,
+          "ko": "네 것 천 개만큼의 가치가 있는"
+        }
+      ],
+      "skeleton": "I admit ~, but that one is worth a thousand of yours",
+      "explanation": "admit 뒤에 that이 생략된 명사절(I know one trick only)이 목적어예요. but 뒤의 뼈대는 \"that one is worth a thousand\"이고, 'be worth + 명사'는 '~만큼의 가치가 있다'예요. \"let me tell you\"는 '내 말하는데'라는 삽입 표현이에요.",
+      "id": "st2"
+    },
+    {
+      "sentenceId": "s12",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "the Fox",
+          "role": "S",
+          "sub": false,
+          "ko": "여우는"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "가지고 있었다"
+        },
+        {
+          "text": "so many plans for escape",
+          "role": "O",
+          "sub": false,
+          "ko": "너무 많은 탈출 계획을"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그래서 그는"
+        },
+        {
+          "text": "could not decide",
+          "role": "V",
+          "sub": true,
+          "ko": "정할 수 없었다"
+        },
+        {
+          "text": "which one to try first.",
+          "role": "O",
+          "sub": true,
+          "ko": "어느 것을 먼저 해 볼지"
+        }
+      ],
+      "skeleton": "the Fox had so many plans (that) he could not decide",
+      "explanation": "'so many ~ (that) …'은 '너무 많은 ~이 있어서 …하다'라는 뜻이에요. 여기서는 that이 생략되었어요. 'which one to try'는 '의문사 + to부정사'로 '어느 것을 해 볼지'라는 명사구예요.",
+      "id": "st3"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "과거진행형: were + -ing",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "were traveling"
+      ],
+      "explanation": "\"were traveling together\"는 '함께 여행하고 있었다'라는 뜻으로, 이야기의 배경이 되는 진행 중인 상황을 보여 줘요.",
+      "example": {
+        "en": "They were walking home when it started to rain.",
+        "ko": "비가 오기 시작했을 때 그들은 집으로 걸어가고 있었다."
+      },
+      "note": null,
+      "id": "g1"
+    },
+    {
+      "title": "부가의문문: ~, don't you?",
+      "tags": [
+        "기타"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "don't you?"
+      ],
+      "explanation": "\"You think ~, don't you?\"처럼 긍정문 뒤에 부정 의문을 붙이면 '~하지, 그렇지?'라고 확인하거나 따지는 말투가 돼요. 일반동사(think) 문장이라 do를 써요.",
+      "example": {
+        "en": "You like pizza, don't you?",
+        "ko": "너 피자 좋아하지, 그렇지?"
+      },
+      "note": null,
+      "id": "g2"
+    },
+    {
+      "title": "의문사 + to부정사",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s12",
+      "highlight": [
+        "which one to try"
+      ],
+      "explanation": "'의문사 + to부정사'는 '무엇을/어느 것을/어떻게 ~할지'라는 명사 덩어리가 돼요. \"which one to try first\"는 '어느 것을 먼저 해 볼지'라는 뜻으로 decide의 목적어예요.",
+      "example": {
+        "en": "I don't know what to say.",
+        "ko": "나는 무슨 말을 해야 할지 모르겠다."
+      },
+      "note": null,
+      "id": "g3"
+    }
+  ],
+  "glossary": {
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "옛날에, 한때",
+      "form": null,
+      "synonyms": [
+        "formerly",
+        "long ago"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "cat": {
+      "lemma": "cat",
+      "pos": "noun",
+      "ko": "고양이",
+      "form": null,
+      "synonyms": [
+        "feline",
+        "kitty"
+      ],
+      "ipa": "/kæt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "fox": {
+      "lemma": "fox",
+      "pos": "noun",
+      "ko": "여우",
+      "form": null,
+      "synonyms": [
+        "vixen"
+      ],
+      "ipa": "/fɑːks/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~하고 있었다 (진행형)",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "traveling": {
+      "lemma": "travel",
+      "pos": "verb",
+      "ko": "여행하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "journeying",
+        "wandering"
+      ],
+      "ipa": "/ˈtrævəlɪŋ/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "side by side",
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~하면서, ~하듯이",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "갔다",
+      "form": "과거형",
+      "synonyms": [
+        "moved",
+        "traveled"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "adverb",
+      "ko": "(길을) 따라, 계속",
+      "form": null,
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "picking": {
+      "lemma": "pick",
+      "pos": "verb",
+      "ko": "(pick up) 줍다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "gathering",
+        "collecting"
+      ],
+      "ipa": "/ˈpɪkɪŋ/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(pick up) 집어 올려",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "provisions": {
+      "lemma": "provision",
+      "pos": "noun",
+      "ko": "식량, 먹을거리",
+      "form": "복수형",
+      "synonyms": [
+        "food",
+        "supplies"
+      ],
+      "ipa": "/prəˈvɪʒənz/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에서, (on the way) 가는 길에; (doubled on) ~을 되짚어",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길",
+      "form": null,
+      "synonyms": [
+        "road",
+        "route"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "stray": {
+      "lemma": "stray",
+      "pos": "adjective",
+      "ko": "길 잃은, 떠돌아다니는",
+      "form": null,
+      "synonyms": [
+        "lost",
+        "wandering"
+      ],
+      "ipa": "/streɪ/"
+    },
+    "mouse": {
+      "lemma": "mouse",
+      "pos": "noun",
+      "ko": "쥐",
+      "form": null,
+      "synonyms": [
+        "rodent"
+      ],
+      "ipa": "/maʊs/"
+    },
+    "here": {
+      "lemma": "here",
+      "pos": "adverb",
+      "ko": "여기서",
+      "form": null,
+      "ipa": "/hiːr/"
+    },
+    "fat": {
+      "lemma": "fat",
+      "pos": "adjective",
+      "ko": "살찐, 통통한",
+      "form": null,
+      "synonyms": [
+        "plump",
+        "chubby"
+      ],
+      "ipa": "/fæt/"
+    },
+    "chicken": {
+      "lemma": "chicken",
+      "pos": "noun",
+      "ko": "닭",
+      "form": null,
+      "synonyms": [
+        "hen",
+        "fowl"
+      ],
+      "ipa": "/ˈtʃɪkən/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "저기서",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작했다",
+      "form": "과거형",
+      "synonyms": [
+        "started",
+        "commenced"
+      ],
+      "ipa": "/bɪˈɡæn/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "argument": {
+      "lemma": "argument",
+      "pos": "noun",
+      "ko": "말다툼, 논쟁",
+      "form": null,
+      "synonyms": [
+        "quarrel",
+        "dispute"
+      ],
+      "ipa": "/ˈɑːrɡjəmənt/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하려고, ~하는 것 (to부정사); ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "verb",
+      "ko": "(while away) 느긋하게 보내다",
+      "form": null,
+      "synonyms": [
+        "pass",
+        "spend"
+      ],
+      "ipa": "/waɪl/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "(while away) 시간을 흘려보내며",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간",
+      "form": null,
+      "synonyms": [
+        "hours",
+        "period"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~ 사이에",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "bites": {
+      "lemma": "bite",
+      "pos": "noun",
+      "ko": "한 입, 먹기",
+      "form": "복수형",
+      "synonyms": [
+        "mouthfuls",
+        "morsels"
+      ],
+      "ipa": "/baɪts/"
+    },
+    "usually": {
+      "lemma": "usually",
+      "pos": "adverb",
+      "ko": "대개, 흔히",
+      "form": null,
+      "synonyms": [
+        "normally",
+        "often"
+      ],
+      "ipa": "/ˈjuːʒəwəli/"
+    },
+    "happens": {
+      "lemma": "happen",
+      "pos": "verb",
+      "ko": "일어나다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "occurs",
+        "takes place"
+      ],
+      "ipa": "/ˈhæpənz/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "comrades": {
+      "lemma": "comrade",
+      "pos": "noun",
+      "ko": "동료, 친구",
+      "form": "복수형",
+      "synonyms": [
+        "companions",
+        "friends"
+      ],
+      "ipa": "/ˈkɑːmˌrædz/"
+    },
+    "argue": {
+      "lemma": "argue",
+      "pos": "verb",
+      "ko": "다투다, 언쟁하다",
+      "form": null,
+      "synonyms": [
+        "quarrel",
+        "bicker"
+      ],
+      "ipa": "/ˈɑːrɡju/"
+    },
+    "talk": {
+      "lemma": "talk",
+      "pos": "noun",
+      "ko": "대화, 이야기",
+      "form": null,
+      "synonyms": [
+        "conversation",
+        "discussion"
+      ],
+      "ipa": "/tɔːk/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get+형용사) ~해지다",
+      "form": null,
+      "synonyms": [
+        "become",
+        "grow"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "personal": {
+      "lemma": "personal",
+      "pos": "adjective",
+      "ko": "인신공격적인, 개인적인",
+      "form": null,
+      "synonyms": [
+        "insulting",
+        "rude"
+      ],
+      "ipa": "/ˈpɜːrsɪnəl/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": null,
+      "synonyms": [
+        "believe",
+        "suppose"
+      ],
+      "ipa": "/θɪŋk/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형",
+      "ipa": "/ɑːr/"
+    },
+    "extremely": {
+      "lemma": "extremely",
+      "pos": "adverb",
+      "ko": "극도로, 아주",
+      "form": null,
+      "synonyms": [
+        "very",
+        "highly"
+      ],
+      "ipa": "/ɛkˈstriːmli/"
+    },
+    "clever": {
+      "lemma": "clever",
+      "pos": "adjective",
+      "ko": "영리한, 똑똑한",
+      "form": null,
+      "synonyms": [
+        "smart",
+        "bright"
+      ],
+      "ipa": "/ˈklɛvər/"
+    },
+    "don't": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(do not의 줄임말) ~하지 않니?",
+      "form": "줄임말",
+      "ipa": "/doʊnt/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "remarked",
+        "stated"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(의문문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "pretend": {
+      "lemma": "pretend",
+      "pos": "verb",
+      "ko": "(~이라고) 우기다, 자처하다",
+      "form": null,
+      "synonyms": [
+        "claim",
+        "profess"
+      ],
+      "ipa": "/priˈtɛnd/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "be aware of"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더 많이",
+      "form": "비교급",
+      "synonyms": [
+        "further"
+      ],
+      "ipa": "/mɔːr/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "why": {
+      "lemma": "why",
+      "pos": "interjection",
+      "ko": "아니, 이봐 (놀람·강조)",
+      "form": null,
+      "ipa": "/waɪ/"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "ko": "전체의, 통째의",
+      "form": null,
+      "synonyms": [
+        "entire",
+        "full"
+      ],
+      "ipa": "/hoʊl/"
+    },
+    "sackful": {
+      "lemma": "sackful",
+      "pos": "noun",
+      "ko": "한 자루 가득(한 양)",
+      "form": null,
+      "synonyms": [
+        "bagful",
+        "load"
+      ],
+      "ipa": "/ˈsækfʊl/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "tricks": {
+      "lemma": "trick",
+      "pos": "noun",
+      "ko": "꾀, 재주",
+      "form": "복수형",
+      "synonyms": [
+        "tactics",
+        "ploys"
+      ],
+      "ipa": "/trɪks/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "interjection",
+      "ko": "글쎄, 음",
+      "form": null,
+      "ipa": "/wɛl/"
+    },
+    "retorted": {
+      "lemma": "retort",
+      "pos": "verb",
+      "ko": "되받아쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "answered back",
+        "snapped"
+      ],
+      "ipa": "/riˈtɔːrtɪd/"
+    },
+    "admit": {
+      "lemma": "admit",
+      "pos": "verb",
+      "ko": "인정하다",
+      "form": null,
+      "synonyms": [
+        "confess",
+        "acknowledge"
+      ],
+      "ipa": "/ədˈmɪt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나의, 하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "trick": {
+      "lemma": "trick",
+      "pos": "noun",
+      "ko": "꾀, 재주",
+      "form": null,
+      "synonyms": [
+        "tactic",
+        "ploy"
+      ],
+      "ipa": "/trɪk/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, ~만",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "그 (that one: 그 하나)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 하다 (let me: 내가 ~할게)",
+      "form": null,
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "say to",
+        "inform"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "worth": {
+      "lemma": "worth",
+      "pos": "adjective",
+      "ko": "~의 가치가 있는",
+      "form": null,
+      "synonyms": [
+        "valued at",
+        "equal to"
+      ],
+      "ipa": "/wɜːrθ/"
+    },
+    "thousand": {
+      "lemma": "thousand",
+      "pos": "number",
+      "ko": "천, 1000",
+      "form": null,
+      "ipa": "/ˈθaʊzənd/"
+    },
+    "yours": {
+      "lemma": "yours",
+      "pos": "pronoun",
+      "ko": "너의 것",
+      "form": null,
+      "ipa": "/jʊrz/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "바로, 막",
+      "form": null,
+      "synonyms": [
+        "exactly",
+        "right"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그때",
+      "form": null,
+      "ipa": "/ðɛn/"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adverb",
+      "ko": "가까이",
+      "form": null,
+      "synonyms": [
+        "near",
+        "nearby"
+      ],
+      "ipa": "/kloʊs/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "adverb",
+      "ko": "(close by) 가까이에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "들었다",
+      "form": "과거형",
+      "synonyms": [
+        "caught",
+        "picked up"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "hunter's": {
+      "lemma": "hunter",
+      "pos": "noun",
+      "ko": "사냥꾼의",
+      "form": "소유격",
+      "synonyms": [
+        "huntsman's"
+      ],
+      "ipa": "/ˈhʌntərz/"
+    },
+    "horn": {
+      "lemma": "horn",
+      "pos": "noun",
+      "ko": "뿔나팔",
+      "form": null,
+      "synonyms": [
+        "bugle",
+        "trumpet"
+      ],
+      "ipa": "/hɔːrn/"
+    },
+    "yelping": {
+      "lemma": "yelp",
+      "pos": "noun",
+      "ko": "(개가) 깽깽 짖는 소리",
+      "form": "동명사",
+      "synonyms": [
+        "barking",
+        "yapping"
+      ],
+      "ipa": "/ˈjɛlpɪŋ/"
+    },
+    "pack": {
+      "lemma": "pack",
+      "pos": "noun",
+      "ko": "(사냥개의) 무리, 떼",
+      "form": null,
+      "synonyms": [
+        "group",
+        "band"
+      ],
+      "ipa": "/pæk/"
+    },
+    "hounds": {
+      "lemma": "hound",
+      "pos": "noun",
+      "ko": "사냥개들",
+      "form": "복수형",
+      "synonyms": [
+        "hunting dogs",
+        "dogs"
+      ],
+      "ipa": "/haʊndz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, (in an instant) 순식간에; (in vain) 헛되이",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "instant": {
+      "lemma": "instant",
+      "pos": "noun",
+      "ko": "순간",
+      "form": null,
+      "synonyms": [
+        "moment",
+        "flash"
+      ],
+      "ipa": "/ˈɪnstənt/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "ko": "나무",
+      "form": null,
+      "ipa": "/triː/"
+    },
+    "hiding": {
+      "lemma": "hide",
+      "pos": "verb",
+      "ko": "숨다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "concealing oneself",
+        "lurking"
+      ],
+      "ipa": "/ˈhaɪdɪŋ/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "~ 사이에",
+      "form": null,
+      "ipa": "/əˈmʌŋ/"
+    },
+    "leaves": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "ko": "나뭇잎들",
+      "form": "복수형",
+      "synonyms": [
+        "foliage"
+      ],
+      "ipa": "/liːvz/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "pronoun",
+      "ko": "나의",
+      "form": "소유격",
+      "ipa": "/maɪ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "외쳤다, 불렀다",
+      "form": "과거형",
+      "synonyms": [
+        "shouted",
+        "cried"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다, 알다",
+      "form": null,
+      "synonyms": [
+        "find out",
+        "watch"
+      ],
+      "ipa": "/siː/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇, 얼마만큼",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "possessed",
+        "held"
+      ],
+      "ipa": "/hæd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "너무, 그렇게",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "plans": {
+      "lemma": "plan",
+      "pos": "noun",
+      "ko": "계획들",
+      "form": "복수형",
+      "synonyms": [
+        "schemes",
+        "ideas"
+      ],
+      "ipa": "/plænz/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위한",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "escape": {
+      "lemma": "escape",
+      "pos": "noun",
+      "ko": "탈출, 도망",
+      "form": null,
+      "synonyms": [
+        "getaway",
+        "flight"
+      ],
+      "ipa": "/ɪˈskeɪp/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "decide": {
+      "lemma": "decide",
+      "pos": "verb",
+      "ko": "결정하다, 정하다",
+      "form": null,
+      "synonyms": [
+        "choose",
+        "determine"
+      ],
+      "ipa": "/ˌdɪˈsaɪd/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "determiner",
+      "ko": "어느, 어떤",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "try": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "해 보다, 시도하다",
+      "form": null,
+      "synonyms": [
+        "attempt",
+        "test"
+      ],
+      "ipa": "/traɪ/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adverb",
+      "ko": "먼저, 처음에",
+      "form": null,
+      "synonyms": [
+        "initially",
+        "firstly"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "dodged": {
+      "lemma": "dodge",
+      "pos": "verb",
+      "ko": "(재빨리) 피했다",
+      "form": "과거형",
+      "synonyms": [
+        "ducked",
+        "swerved"
+      ],
+      "ipa": "/dɑːdʒd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~한 채로, ~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "heels": {
+      "lemma": "heel",
+      "pos": "noun",
+      "ko": "발뒤꿈치, (at one's heels) 바로 뒤에",
+      "form": "복수형",
+      "synonyms": [
+        "feet"
+      ],
+      "ipa": "/hiːlz/"
+    },
+    "doubled": {
+      "lemma": "double",
+      "pos": "verb",
+      "ko": "(double on one's tracks) 왔던 길로 되돌아갔다",
+      "form": "과거형",
+      "synonyms": [
+        "turned back",
+        "retraced"
+      ],
+      "ipa": "/ˈdʌbəld/"
+    },
+    "tracks": {
+      "lemma": "track",
+      "pos": "noun",
+      "ko": "지나온 자국, 발자취",
+      "form": "복수형",
+      "synonyms": [
+        "trail",
+        "path"
+      ],
+      "ipa": "/træks/"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달렸다",
+      "form": "과거형",
+      "synonyms": [
+        "raced",
+        "dashed"
+      ],
+      "ipa": "/ræn/"
+    },
+    "top": {
+      "lemma": "top",
+      "pos": "adjective",
+      "ko": "최고의 (at top speed: 전속력으로)",
+      "form": null,
+      "synonyms": [
+        "maximum",
+        "highest"
+      ],
+      "ipa": "/tɑːp/"
+    },
+    "speed": {
+      "lemma": "speed",
+      "pos": "noun",
+      "ko": "속도",
+      "form": null,
+      "synonyms": [
+        "pace",
+        "rate"
+      ],
+      "ipa": "/spiːd/"
+    },
+    "entered": {
+      "lemma": "enter",
+      "pos": "verb",
+      "ko": "들어갔다",
+      "form": "과거형",
+      "synonyms": [
+        "went into",
+        "got into"
+      ],
+      "ipa": "/ˈɛntərd/"
+    },
+    "dozen": {
+      "lemma": "dozen",
+      "pos": "noun",
+      "ko": "열두 개, 다스",
+      "form": null,
+      "synonyms": [
+        "twelve"
+      ],
+      "ipa": "/ˈdʌzən/"
+    },
+    "burrows": {
+      "lemma": "burrow",
+      "pos": "noun",
+      "ko": "(동물의) 굴",
+      "form": "복수형",
+      "synonyms": [
+        "holes",
+        "dens"
+      ],
+      "ipa": "/ˈbɜːroʊz/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든, 모두",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "vain": {
+      "lemma": "vain",
+      "pos": "adjective",
+      "ko": "(in vain) 헛된",
+      "form": null,
+      "synonyms": [
+        "useless",
+        "futile"
+      ],
+      "ipa": "/veɪn/"
+    },
+    "caught": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "붙잡았다",
+      "form": "과거형",
+      "synonyms": [
+        "captured",
+        "seized"
+      ],
+      "ipa": "/kɑːt/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "synonyms": [
+        "shortly",
+        "quickly"
+      ],
+      "ipa": "/suːn/"
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "(put an end to) ~을 끝내다",
+      "form": "과거형",
+      "synonyms": [
+        "brought",
+        "set"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "noun",
+      "ko": "끝",
+      "form": null,
+      "synonyms": [
+        "finish",
+        "close"
+      ],
+      "ipa": "/ɛnd/"
+    },
+    "boaster": {
+      "lemma": "boaster",
+      "pos": "noun",
+      "ko": "허풍쟁이, 자랑꾼",
+      "form": null,
+      "synonyms": [
+        "bragger",
+        "show-off"
+      ],
+      "ipa": "/ˈboʊstər/"
+    }
+  }
+}
