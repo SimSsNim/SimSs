@@ -1,0 +1,1774 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-13-L3-3",
+  "date": "2026-12-13",
+  "level": 3,
+  "title": "The Story of the Bad Little Boy",
+  "titleKo": "나쁜 꼬마 이야기",
+  "genre": "short-story",
+  "tags": [
+    "Mark Twain",
+    "short-story",
+    "humor",
+    "satire"
+  ],
+  "source": {
+    "work": "Sketches New and Old (The Story of the Bad Little Boy)",
+    "author": "Mark Twain",
+    "translator": null,
+    "year": 1865,
+    "edition": "Project Gutenberg #3189",
+    "url": "https://www.gutenberg.org/ebooks/3189",
+    "license": "public-domain",
+    "excerptNote": "'The Story of the Bad Little Boy'(「나쁜 꼬마 이야기」, 1865년경 발표, 단편집 『Sketches New and Old』 수록) 첫 두 단락 전체 (‘Once there was a bad little boy whose name was Jim…’부터 ‘…she boxed his ears when she was ready to leave him.’까지, 238단어). 주일학교 교훈 책의 '나쁜 아이' 이야기를 비꼬며, 짐에게는 병든 신앙심 깊은 어머니도 없다고 소개하는 대목 (짐이 잼을 훔쳐 먹는 셋째 단락부터는 뺌). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg3189.txt)에서 가져왔고 줄바꿈만 공백 하나로 이음. 이중 하이픈(Jim--though, either--a), ‘mother --no’의 띄어쓰기, 곧은 아포스트로피(didn't)와 곡선 큰따옴표(“ ”)가 섞인 표기는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/sketches_newandold_0912_librivox/sketches_05_twain.mp3",
+    "mp3Low": "https://www.archive.org/download/sketches_newandold_0912_librivox/sketches_05_twain_64kb.mp3",
+    "pageUrl": "https://librivox.org/sketches-new-and-old-by-mark-twain/",
+    "reader": "John Greenman",
+    "durationSec": 473,
+    "startSec": 15,
+    "endSec": 115,
+    "note": "LibriVox Sketches New and Old (낭독 대본 PG #3189), 트랙 5 'Chapter 5 The Story of the Bad Little Boy'(전체 7:53, 낭독 John Greenman). 지문은 이야기 첫머리 두 단락으로, 안내 멘트·제목 뒤 약 0:15~1:55 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 238,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "옛날에 짐이라는 이름의 나쁜 꼬마가 있었다. 그런데 눈여겨보면 알겠지만, 주일학교 책에 나오는 나쁜 꼬마들은 거의 언제나 제임스라고 불린다. 이상한 일이지만, 그래도 이 아이가 짐이라고 불렸다는 건 사실이었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "짐에게는 병든 어머니도 없었다. 신앙심이 깊고 폐병을 앓으며, 아들을 향한 강한 사랑과, 자기가 떠나고 나면 세상이 아들에게 가혹하고 차갑게 굴지도 모른다는 걱정만 아니라면 기꺼이 무덤에 누워 쉬고 싶어 하는 그런 병든 어머니 말이다. 주일학교 책에 나오는 나쁜 아이들은 대개 이름이 제임스이고 병든 어머니가 있는데, 그 어머니들은 아이들에게 \"이제 저는 누워 잠듭니다\" 같은 기도를 가르치고, 다정하고 구슬픈 목소리로 노래를 불러 재운 다음, 잘 자라고 입을 맞추고는 침대 곁에 무릎을 꿇고 운다. 하지만 이 녀석은 사정이 달랐다. 이름은 짐이었고, 어머니는 어디 아픈 데가 없었다. 폐병도, 그 비슷한 어떤 병도 없었다. 어머니는 오히려 통통한 편이었고, 신앙심이 깊지도 않았다. 게다가 짐 때문에 걱정하지도 않았다. 어머니는 짐이 목이 부러진다 해도 별로 손해 볼 건 없다고 말했다. 어머니는 늘 짐의 엉덩이를 때려서 재웠고, 잘 자라는 입맞춤은 한 번도 해 주지 않았다. 오히려 방을 나갈 때가 되면 짐의 따귀를 때렸다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Once there was a bad little boy whose name was Jim--though, if you will notice, you will find that bad little boys are nearly always called James in your Sunday-school books.",
+      "ko": "옛날에 짐이라는 이름의 나쁜 꼬마가 있었다. 그런데 눈여겨보면 알겠지만, 주일학교 책에 나오는 나쁜 꼬마들은 거의 언제나 제임스라고 불린다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "It was strange, but still it was true, that this one was called Jim.",
+      "ko": "이상한 일이지만, 그래도 이 아이가 짐이라고 불렸다는 건 사실이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "He didn't have any sick mother, either--a sick mother who was pious and had the consumption, and would be glad to lie down in the grave and be at rest but for the strong love she bore her boy, and the anxiety she felt that the world might be harsh and cold toward him when she was gone.",
+      "ko": "짐에게는 병든 어머니도 없었다. 신앙심이 깊고 폐병을 앓으며, 아들을 향한 강한 사랑과, 자기가 떠나고 나면 세상이 아들에게 가혹하고 차갑게 굴지도 모른다는 걱정만 아니라면 기꺼이 무덤에 누워 쉬고 싶어 하는 그런 병든 어머니 말이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Most bad boys in the Sunday books are named James, and have sick mothers, who teach them to say, “Now, I lay me down,” etc., and sing them to sleep with sweet, plaintive voices, and then kiss them good night, and kneel down by the bedside and weep.",
+      "ko": "주일학교 책에 나오는 나쁜 아이들은 대개 이름이 제임스이고 병든 어머니가 있는데, 그 어머니들은 아이들에게 \"이제 저는 누워 잠듭니다\" 같은 기도를 가르치고, 다정하고 구슬픈 목소리로 노래를 불러 재운 다음, 잘 자라고 입을 맞추고는 침대 곁에 무릎을 꿇고 운다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "But it was different with this fellow.",
+      "ko": "하지만 이 녀석은 사정이 달랐다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "He was named Jim, and there wasn't anything the matter with his mother --no consumption, nor anything of that kind.",
+      "ko": "이름은 짐이었고, 어머니는 어디 아픈 데가 없었다. 폐병도, 그 비슷한 어떤 병도 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "She was rather stout than otherwise, and she was not pious; moreover, she was not anxious on Jim's account.",
+      "ko": "어머니는 오히려 통통한 편이었고, 신앙심이 깊지도 않았다. 게다가 짐 때문에 걱정하지도 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "She said if he were to break his neck it wouldn't be much loss.",
+      "ko": "어머니는 짐이 목이 부러진다 해도 별로 손해 볼 건 없다고 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "She always spanked Jim to sleep, and she never kissed him good night; on the contrary, she boxed his ears when she was ready to leave him.",
+      "ko": "어머니는 늘 짐의 엉덩이를 때려서 재웠고, 잘 자라는 입맞춤은 한 번도 해 주지 않았다. 오히려 방을 나갈 때가 되면 짐의 따귀를 때렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "pious",
+      "pos": "adjective",
+      "meaningKo": "신앙심이 깊은, 경건한",
+      "ipa": "/ˈpaɪəs/",
+      "synonyms": [
+        "devout",
+        "religious",
+        "godly"
+      ],
+      "matchText": "pious",
+      "sentenceId": "s3",
+      "example": {
+        "en": "His pious grandmother went to church every morning.",
+        "ko": "신앙심 깊은 그의 할머니는 매일 아침 교회에 갔다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "consumption",
+      "pos": "noun",
+      "meaningKo": "(옛말) 폐병, 결핵",
+      "ipa": "/kənˈsʌmpʃən/",
+      "synonyms": [
+        "tuberculosis",
+        "TB"
+      ],
+      "matchText": "consumption",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Many poets in the 1800s died of consumption.",
+        "ko": "1800년대에는 많은 시인이 폐병으로 죽었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "anxiety",
+      "pos": "noun",
+      "meaningKo": "걱정, 불안",
+      "ipa": "/æŋˈzaɪəti/",
+      "synonyms": [
+        "worry",
+        "concern",
+        "unease"
+      ],
+      "matchText": "anxiety",
+      "sentenceId": "s3",
+      "example": {
+        "en": "She waited for the test results with great anxiety.",
+        "ko": "그녀는 몹시 불안해하며 검사 결과를 기다렸다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "plaintive",
+      "pos": "adjective",
+      "meaningKo": "구슬픈, 애처로운",
+      "ipa": "/ˈpleɪntɪv/",
+      "synonyms": [
+        "mournful",
+        "sad",
+        "sorrowful"
+      ],
+      "matchText": "plaintive",
+      "sentenceId": "s4",
+      "example": {
+        "en": "We heard the plaintive cry of a lost kitten.",
+        "ko": "길 잃은 새끼 고양이의 애처로운 울음소리가 들렸다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "on the contrary",
+      "pos": "idiom",
+      "meaningKo": "오히려, 그와는 반대로",
+      "ipa": "/ɑn ðə ˈkɑntrɛri/",
+      "synonyms": [
+        "quite the opposite",
+        "rather",
+        "instead"
+      ],
+      "matchText": "on the contrary",
+      "sentenceId": "s9",
+      "example": {
+        "en": "The movie wasn't boring; on the contrary, it was exciting.",
+        "ko": "그 영화는 지루하지 않았다. 오히려 흥미진진했다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "Once",
+          "role": "M",
+          "sub": false,
+          "ko": "옛날에"
+        },
+        {
+          "text": "there",
+          "role": "M",
+          "sub": false,
+          "ko": "(유도부사)"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "있었다"
+        },
+        {
+          "text": "a bad little boy",
+          "role": "S",
+          "sub": false,
+          "ko": "나쁜 꼬마가"
+        },
+        {
+          "text": "whose name",
+          "role": "S",
+          "sub": true,
+          "ko": "그의 이름은"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "Jim--though,",
+          "role": "C",
+          "sub": true,
+          "ko": "짐 — 그런데"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "만약 ~한다면"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "여러분이"
+        },
+        {
+          "text": "will notice,",
+          "role": "V",
+          "sub": true,
+          "ko": "눈여겨본다면"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": false,
+          "ko": "여러분은"
+        },
+        {
+          "text": "will find",
+          "role": "V",
+          "sub": false,
+          "ko": "알게 될 것이다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~라는 것을"
+        },
+        {
+          "text": "bad little boys",
+          "role": "S",
+          "sub": true,
+          "ko": "나쁜 꼬마들은"
+        },
+        {
+          "text": "are nearly always called",
+          "role": "V",
+          "sub": true,
+          "ko": "거의 언제나 불린다"
+        },
+        {
+          "text": "James",
+          "role": "C",
+          "sub": true,
+          "ko": "제임스라고"
+        },
+        {
+          "text": "in your Sunday-school books.",
+          "role": "M",
+          "sub": true,
+          "ko": "주일학교 책에서"
+        }
+      ],
+      "skeleton": "there was a bad little boy … you will find that …",
+      "explanation": "'There + be동사 + 주어'는 '~이 있었다'. whose name was Jim은 boy를 꾸미는 관계사절(그의 이름이 짐인). 줄표 뒤에서는 작가가 독자에게 말을 건다. find의 목적어는 that이 이끄는 명사절이고, 그 안의 are called James는 '제임스라고 불린다'는 수동태(+보어)다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "He",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "didn't have",
+          "role": "V",
+          "sub": false,
+          "ko": "갖고 있지 않았다"
+        },
+        {
+          "text": "any sick mother,",
+          "role": "O",
+          "sub": false,
+          "ko": "어떤 병든 어머니도"
+        },
+        {
+          "text": "either--a sick mother",
+          "role": "M",
+          "sub": false,
+          "ko": "~도 — (즉) 병든 어머니"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 어머니는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "pious",
+          "role": "C",
+          "sub": true,
+          "ko": "신앙심이 깊은"
+        },
+        {
+          "text": "and had the consumption,",
+          "role": "V",
+          "sub": true,
+          "ko": "그리고 폐병을 앓았다"
+        },
+        {
+          "text": "and would be glad",
+          "role": "V",
+          "sub": true,
+          "ko": "그리고 기꺼이 ~할 것이다"
+        },
+        {
+          "text": "to lie down in the grave and be at rest",
+          "role": "M",
+          "sub": true,
+          "ko": "무덤에 누워 쉬기를"
+        },
+        {
+          "text": "but for the strong love",
+          "role": "M",
+          "sub": true,
+          "ko": "강한 사랑만 없다면"
+        },
+        {
+          "text": "she bore her boy,",
+          "role": "M",
+          "sub": true,
+          "ko": "그녀가 아들에게 품은"
+        },
+        {
+          "text": "and the anxiety",
+          "role": "M",
+          "sub": true,
+          "ko": "그리고 걱정만 없다면"
+        },
+        {
+          "text": "she felt",
+          "role": "M",
+          "sub": true,
+          "ko": "그녀가 느낀"
+        },
+        {
+          "text": "that the world might be harsh and cold toward him",
+          "role": "M",
+          "sub": true,
+          "ko": "세상이 그에게 가혹하고 차가울지도 모른다는"
+        },
+        {
+          "text": "when she was gone.",
+          "role": "M",
+          "sub": true,
+          "ko": "그녀가 떠났을 때"
+        }
+      ],
+      "skeleton": "He didn't have any sick mother, either",
+      "explanation": "뼈대는 'He didn't have any sick mother(그에게는 병든 어머니도 없었다)'뿐이다. 줄표 뒤의 a sick mother를 who 관계사절이 길게 꾸민다. but for ~는 '~이 없다면'이라는 뜻으로, 사랑(love)과 걱정(anxiety) 두 명사가 and로 이어진다. 각 명사 뒤의 she bore her boy, she felt …는 목적격 관계대명사가 생략된 수식절이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "She",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "만약 ~한다 해도"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "were to break",
+          "role": "V",
+          "sub": true,
+          "ko": "부러뜨린다 해도"
+        },
+        {
+          "text": "his neck",
+          "role": "O",
+          "sub": true,
+          "ko": "목을"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "그것은"
+        },
+        {
+          "text": "wouldn't be",
+          "role": "V",
+          "sub": false,
+          "ko": "~이 아닐 것이다"
+        },
+        {
+          "text": "much loss.",
+          "role": "C",
+          "sub": false,
+          "ko": "큰 손해"
+        }
+      ],
+      "skeleton": "She said (if …) it wouldn't be much loss",
+      "explanation": "said 뒤에 접속사 that이 생략된 명사절이 목적어로 온다. 그 안에 'if + 주어 + were to + 동사원형, 주어 + would …' 형태의 가정법(만에 하나 ~한다면)이 들어 있다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "관계대명사 whose: ~의 이름이",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "whose name was Jim"
+      ],
+      "explanation": "whose는 '그 사람의 ~'라는 뜻의 소유격 관계대명사다. a bad little boy whose name was Jim은 '이름이 짐인 나쁜 꼬마'. whose 뒤에는 곧바로 명사(name)가 온다.",
+      "example": {
+        "en": "I have a friend whose father is a pilot.",
+        "ko": "나에게는 아버지가 조종사인 친구가 있다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "but for ~: ~이 없다면",
+      "tags": [
+        "가정법"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "but for the strong love"
+      ],
+      "explanation": "but for + 명사는 '~이 없다면(없었다면)'이라는 가정의 뜻이다. would be glad … but for the strong love는 '강한 사랑만 없다면 기꺼이 ~할 텐데'. 주일학교 책 속 어머니들의 뻔한 모습을 꼬집는 표현이다.",
+      "example": {
+        "en": "But for your help, I would have failed.",
+        "ko": "너의 도움이 없었다면 나는 실패했을 거야."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "가정법 미래: if + 주어 + were to …",
+      "tags": [
+        "가정법"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "if he were to break his neck",
+        "wouldn't be"
+      ],
+      "explanation": "'if + 주어 + were to + 동사원형'은 일어날 가능성이 아주 낮은 미래의 일을 가정할 때 쓴다. 주절에는 would(not)가 온다. '만에 하나 그가 목이 부러진다 해도 별 손해가 아닐 것'이라는 어머니의 냉정한 말이다.",
+      "example": {
+        "en": "If the sun were to disappear, all life would end.",
+        "ko": "만약 태양이 사라진다면 모든 생명은 끝날 것이다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "옛날에, 한때",
+      "form": null,
+      "synonyms": [
+        "long ago",
+        "formerly"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there was) ~이 있었다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "bad": {
+      "lemma": "bad",
+      "pos": "adjective",
+      "ko": "나쁜, 못된",
+      "form": null,
+      "synonyms": [
+        "naughty",
+        "wicked",
+        "mischievous"
+      ],
+      "ipa": "/bæd/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은, 어린",
+      "form": null,
+      "synonyms": [
+        "small",
+        "young"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "boy": {
+      "lemma": "boy",
+      "pos": "noun",
+      "ko": "소년, 남자아이",
+      "form": null,
+      "synonyms": [
+        "lad",
+        "kid"
+      ],
+      "ipa": "/bɔɪ/"
+    },
+    "whose": {
+      "lemma": "whose",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그의 ~가",
+      "form": null,
+      "ipa": "/huːz/"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "ko": "이름",
+      "form": null,
+      "ipa": "/neɪm/"
+    },
+    "jim": {
+      "lemma": "Jim",
+      "pos": "proper-noun",
+      "ko": "짐 (남자 이름, James의 애칭)",
+      "form": null,
+      "ipa": "/dʒɪm/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "adverb",
+      "ko": "그렇지만, 그런데",
+      "form": null,
+      "ipa": "/ðoʊ/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "여러분, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "notice": {
+      "lemma": "notice",
+      "pos": "verb",
+      "ko": "눈여겨보다, 알아차리다",
+      "form": null,
+      "synonyms": [
+        "observe",
+        "note",
+        "see"
+      ],
+      "ipa": "/ˈnoʊtəs/"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "알게 되다, 발견하다",
+      "form": null,
+      "synonyms": [
+        "discover",
+        "learn"
+      ],
+      "ipa": "/faɪnd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 / (지시) 그, 저",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "boys": {
+      "lemma": "boy",
+      "pos": "noun",
+      "ko": "소년들",
+      "form": "복수형",
+      "synonyms": [
+        "lads",
+        "kids"
+      ],
+      "ipa": "/bɔɪz/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다 (are called: ~라고 불린다)",
+      "form": "현재형(복수)",
+      "ipa": "/ɑːr/"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "almost",
+        "practically"
+      ],
+      "ipa": "/ˈnɪrli/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "언제나, 항상",
+      "form": null,
+      "synonyms": [
+        "invariably",
+        "constantly"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "~라고 불리는",
+      "form": "과거분사",
+      "synonyms": [
+        "named",
+        "known as"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "james": {
+      "lemma": "James",
+      "pos": "proper-noun",
+      "ko": "제임스 (남자 이름)",
+      "form": null,
+      "ipa": "/dʒeɪmz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "여러분의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "sunday-school": {
+      "lemma": "Sunday school",
+      "pos": "noun",
+      "ko": "주일학교 (교회의 어린이 교육)",
+      "form": null,
+      "ipa": "/ˈsʌnˌdeɪ-skuːl/"
+    },
+    "books": {
+      "lemma": "book",
+      "pos": "noun",
+      "ko": "책",
+      "form": "복수형",
+      "synonyms": [
+        "volumes"
+      ],
+      "ipa": "/bʊks/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (가주어)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "strange": {
+      "lemma": "strange",
+      "pos": "adjective",
+      "ko": "이상한",
+      "form": null,
+      "synonyms": [
+        "odd",
+        "peculiar",
+        "curious"
+      ],
+      "ipa": "/streɪndʒ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만; (but for) ~이 없다면",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "그래도, 그럼에도",
+      "form": null,
+      "synonyms": [
+        "nevertheless",
+        "yet"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "ko": "사실인, 참인",
+      "form": null,
+      "synonyms": [
+        "factual",
+        "real"
+      ],
+      "ipa": "/truː/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(this one) 이 아이",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그, 그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "didn't": {
+      "lemma": "do not",
+      "pos": "auxiliary",
+      "ko": "~하지 않았다 (did not의 줄임)",
+      "form": "줄임말",
+      "ipa": "/ˈdɪdənt/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다, 있다; 앓다",
+      "form": null,
+      "synonyms": [
+        "possess",
+        "own"
+      ],
+      "ipa": "/hæv/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤 ~도",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "sick": {
+      "lemma": "sick",
+      "pos": "adjective",
+      "ko": "병든, 아픈",
+      "form": null,
+      "synonyms": [
+        "ill",
+        "ailing",
+        "unwell"
+      ],
+      "ipa": "/sɪk/"
+    },
+    "mother": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "어머니",
+      "form": null,
+      "synonyms": [
+        "mom",
+        "parent"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "either": {
+      "lemma": "either",
+      "pos": "adverb",
+      "ko": "(부정문에서) ~도 역시",
+      "form": null,
+      "ipa": "/ˈiːðər/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그 사람은",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "pious": {
+      "lemma": "pious",
+      "pos": "adjective",
+      "ko": "신앙심이 깊은",
+      "form": null,
+      "synonyms": [
+        "devout",
+        "religious",
+        "godly"
+      ],
+      "ipa": "/ˈpaɪəs/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(병을) 앓았다; 가졌다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "consumption": {
+      "lemma": "consumption",
+      "pos": "noun",
+      "ko": "(옛말) 폐병, 결핵",
+      "form": null,
+      "synonyms": [
+        "tuberculosis",
+        "TB"
+      ],
+      "ipa": "/kənˈsʌmpʃən/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (가정)",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~이 되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "glad": {
+      "lemma": "glad",
+      "pos": "adjective",
+      "ko": "기쁜, 기꺼이 ~하는",
+      "form": null,
+      "synonyms": [
+        "happy",
+        "willing",
+        "pleased"
+      ],
+      "ipa": "/ɡlæd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기를 (to부정사); ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "lie": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "눕다",
+      "form": null,
+      "synonyms": [
+        "rest",
+        "recline"
+      ],
+      "ipa": "/laɪ/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로 (lie down: 눕다)",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "grave": {
+      "lemma": "grave",
+      "pos": "noun",
+      "ko": "무덤",
+      "form": null,
+      "synonyms": [
+        "tomb",
+        "burial place"
+      ],
+      "ipa": "/ɡreɪv/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at rest) ~한 상태로",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "ko": "휴식, 영면 (at rest: 편히 쉬는)",
+      "form": null,
+      "synonyms": [
+        "peace",
+        "repose"
+      ],
+      "ipa": "/rɛst/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "(but for) ~이 없다면; ~ 때문에",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "ko": "강한",
+      "form": null,
+      "synonyms": [
+        "deep",
+        "powerful",
+        "intense"
+      ],
+      "ipa": "/strɔːŋ/"
+    },
+    "love": {
+      "lemma": "love",
+      "pos": "noun",
+      "ko": "사랑",
+      "form": null,
+      "synonyms": [
+        "affection",
+        "devotion"
+      ],
+      "ipa": "/lʌv/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀, 그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "bore": {
+      "lemma": "bear",
+      "pos": "verb",
+      "ko": "(감정을) 품었다",
+      "form": "과거형",
+      "synonyms": [
+        "held",
+        "felt",
+        "had"
+      ],
+      "ipa": "/bɔːr/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "anxiety": {
+      "lemma": "anxiety",
+      "pos": "noun",
+      "ko": "걱정, 불안",
+      "form": null,
+      "synonyms": [
+        "worry",
+        "concern",
+        "unease"
+      ],
+      "ipa": "/æŋˈzaɪəti/"
+    },
+    "felt": {
+      "lemma": "feel",
+      "pos": "verb",
+      "ko": "느꼈다",
+      "form": "과거형",
+      "synonyms": [
+        "sensed",
+        "experienced"
+      ],
+      "ipa": "/fɛlt/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세상",
+      "form": null,
+      "synonyms": [
+        "society",
+        "earth"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "might": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~일지도 모른다",
+      "form": "과거형",
+      "ipa": "/maɪt/"
+    },
+    "harsh": {
+      "lemma": "harsh",
+      "pos": "adjective",
+      "ko": "가혹한, 거친",
+      "form": null,
+      "synonyms": [
+        "cruel",
+        "severe",
+        "rough"
+      ],
+      "ipa": "/hɑːrʃ/"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "ko": "차가운, 냉정한",
+      "form": null,
+      "synonyms": [
+        "unfriendly",
+        "unkind",
+        "icy"
+      ],
+      "ipa": "/koʊld/"
+    },
+    "toward": {
+      "lemma": "toward",
+      "pos": "preposition",
+      "ko": "~에게, ~을 향해",
+      "form": null,
+      "ipa": "/təˈwɔːrd/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "gone": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "떠난, 죽은 (was gone: 세상을 떠났다)",
+      "form": "과거분사",
+      "synonyms": [
+        "dead",
+        "departed"
+      ],
+      "ipa": "/ɡɔːn/"
+    },
+    "most": {
+      "lemma": "most",
+      "pos": "determiner",
+      "ko": "대부분의",
+      "form": null,
+      "ipa": "/moʊst/"
+    },
+    "sunday": {
+      "lemma": "Sunday",
+      "pos": "proper-noun",
+      "ko": "일요일 (Sunday books: 주일학교 책)",
+      "form": null,
+      "ipa": "/ˈsʌnˌdeɪ/"
+    },
+    "named": {
+      "lemma": "name",
+      "pos": "verb",
+      "ko": "~라는 이름이 붙은",
+      "form": "과거분사",
+      "synonyms": [
+        "called"
+      ],
+      "ipa": "/neɪmd/"
+    },
+    "mothers": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "어머니들",
+      "form": "복수형",
+      "synonyms": [
+        "moms",
+        "parents"
+      ],
+      "ipa": "/ˈmʌðərz/"
+    },
+    "teach": {
+      "lemma": "teach",
+      "pos": "verb",
+      "ko": "가르치다",
+      "form": null,
+      "synonyms": [
+        "instruct",
+        "train"
+      ],
+      "ipa": "/tiːtʃ/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들에게, 그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다, (기도문을) 외다",
+      "form": null,
+      "synonyms": [
+        "recite",
+        "speak"
+      ],
+      "ipa": "/seɪ/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나, 저",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "lay": {
+      "lemma": "lay",
+      "pos": "verb",
+      "ko": "(lay me down) 눕히다 (기도문의 첫 구절)",
+      "form": null,
+      "synonyms": [
+        "put",
+        "place"
+      ],
+      "ipa": "/leɪ/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 저를",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "etc": {
+      "lemma": "et cetera",
+      "pos": "adverb",
+      "ko": "기타 등등 (etc.)",
+      "form": "줄임말",
+      "ipa": "/ˌɛtˈsɛtərə/"
+    },
+    "sing": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래하다 (sing to sleep: 노래로 재우다)",
+      "form": null,
+      "synonyms": [
+        "croon",
+        "lull"
+      ],
+      "ipa": "/sɪŋ/"
+    },
+    "sleep": {
+      "lemma": "sleep",
+      "pos": "noun",
+      "ko": "잠",
+      "form": null,
+      "synonyms": [
+        "slumber",
+        "rest"
+      ],
+      "ipa": "/sliːp/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로, ~을 가지고; ~에 관해",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "sweet": {
+      "lemma": "sweet",
+      "pos": "adjective",
+      "ko": "다정한, 감미로운",
+      "form": null,
+      "synonyms": [
+        "gentle",
+        "tender",
+        "soft"
+      ],
+      "ipa": "/swiːt/"
+    },
+    "plaintive": {
+      "lemma": "plaintive",
+      "pos": "adjective",
+      "ko": "구슬픈, 애처로운",
+      "form": null,
+      "synonyms": [
+        "mournful",
+        "sad",
+        "sorrowful"
+      ],
+      "ipa": "/ˈpleɪntɪv/"
+    },
+    "voices": {
+      "lemma": "voice",
+      "pos": "noun",
+      "ko": "목소리",
+      "form": "복수형",
+      "synonyms": [
+        "tones"
+      ],
+      "ipa": "/ˈvɔɪsəz/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterward"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "kiss": {
+      "lemma": "kiss",
+      "pos": "verb",
+      "ko": "입 맞추다",
+      "form": null,
+      "synonyms": [
+        "peck",
+        "smooch"
+      ],
+      "ipa": "/kɪs/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "(good night) 잘 자라는",
+      "form": null,
+      "ipa": "/ɡʊd/"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "ko": "밤 (good night: 잘 자)",
+      "form": null,
+      "ipa": "/naɪt/"
+    },
+    "kneel": {
+      "lemma": "kneel",
+      "pos": "verb",
+      "ko": "무릎을 꿇다",
+      "form": null,
+      "synonyms": [
+        "bow",
+        "bend the knee"
+      ],
+      "ipa": "/niːl/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~ 옆에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "bedside": {
+      "lemma": "bedside",
+      "pos": "noun",
+      "ko": "침대 곁, 머리맡",
+      "form": null,
+      "synonyms": [
+        "side of the bed"
+      ],
+      "ipa": "/ˈbɛdˌsaɪd/"
+    },
+    "weep": {
+      "lemma": "weep",
+      "pos": "verb",
+      "ko": "울다, 눈물 흘리다",
+      "form": null,
+      "synonyms": [
+        "cry",
+        "sob"
+      ],
+      "ipa": "/wiːp/"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "unlike",
+        "dissimilar"
+      ],
+      "ipa": "/ˈdɪfərənt/"
+    },
+    "fellow": {
+      "lemma": "fellow",
+      "pos": "noun",
+      "ko": "녀석, 놈",
+      "form": null,
+      "synonyms": [
+        "guy",
+        "chap",
+        "lad"
+      ],
+      "ipa": "/ˈfɛloʊ/"
+    },
+    "wasn't": {
+      "lemma": "be not",
+      "pos": "verb",
+      "ko": "~이 아니었다, 없었다 (was not의 줄임)",
+      "form": "줄임말",
+      "ipa": "/ˈwɑːzənt/"
+    },
+    "anything": {
+      "lemma": "anything",
+      "pos": "pronoun",
+      "ko": "아무것도, 무엇이든",
+      "form": null,
+      "ipa": "/ˈɛniˌθɪŋ/"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "noun",
+      "ko": "(the matter with) ~의 이상, 문제",
+      "form": null,
+      "synonyms": [
+        "trouble",
+        "problem"
+      ],
+      "ipa": "/ˈmætər/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "nor": {
+      "lemma": "nor",
+      "pos": "conjunction",
+      "ko": "~도 또한 아니다",
+      "form": null,
+      "ipa": "/nɔːr/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "ko": "종류",
+      "form": null,
+      "synonyms": [
+        "sort",
+        "type"
+      ],
+      "ipa": "/kaɪnd/"
+    },
+    "rather": {
+      "lemma": "rather",
+      "pos": "adverb",
+      "ko": "(rather ~ than …) …라기보다는 오히려 ~",
+      "form": null,
+      "synonyms": [
+        "more",
+        "somewhat"
+      ],
+      "ipa": "/ˈræðər/"
+    },
+    "stout": {
+      "lemma": "stout",
+      "pos": "adjective",
+      "ko": "통통한, 뚱뚱한",
+      "form": null,
+      "synonyms": [
+        "plump",
+        "chubby",
+        "heavy"
+      ],
+      "ipa": "/staʊt/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "ko": "그렇지 않게 (rather stout than otherwise: 마른 편이라기보다 통통한 편)",
+      "form": null,
+      "synonyms": [
+        "differently"
+      ],
+      "ipa": "/ˈʌðərˌwaɪz/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다, 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "moreover": {
+      "lemma": "moreover",
+      "pos": "adverb",
+      "ko": "게다가, 더욱이",
+      "form": null,
+      "synonyms": [
+        "besides",
+        "furthermore",
+        "also"
+      ],
+      "ipa": "/mɔˈroʊvər/"
+    },
+    "anxious": {
+      "lemma": "anxious",
+      "pos": "adjective",
+      "ko": "걱정하는, 불안해하는",
+      "form": null,
+      "synonyms": [
+        "worried",
+        "concerned",
+        "uneasy"
+      ],
+      "ipa": "/ˈæŋkʃəs/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "(on ~'s account) ~ 때문에; (on the contrary) 오히려",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "jim's": {
+      "lemma": "Jim",
+      "pos": "proper-noun",
+      "ko": "짐의",
+      "form": "소유격",
+      "ipa": "/dʒɪmz/"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "ko": "(on ~'s account) ~ 때문에, ~을 위해",
+      "form": null,
+      "synonyms": [
+        "sake",
+        "behalf"
+      ],
+      "ipa": "/əˈkaʊnt/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "declared"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(if ~ were to) 만약 ~한다면",
+      "form": "과거형(가정법)",
+      "ipa": "/wɜːr/"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "verb",
+      "ko": "부러뜨리다",
+      "form": null,
+      "synonyms": [
+        "snap",
+        "fracture"
+      ],
+      "ipa": "/breɪk/"
+    },
+    "neck": {
+      "lemma": "neck",
+      "pos": "noun",
+      "ko": "목",
+      "form": null,
+      "synonyms": [
+        "throat"
+      ],
+      "ipa": "/nɛk/"
+    },
+    "wouldn't": {
+      "lemma": "will not",
+      "pos": "auxiliary",
+      "ko": "~하지 않을 것이다 (would not의 줄임)",
+      "form": "줄임말",
+      "ipa": "/ˈwʊdənt/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adjective",
+      "ko": "많은, 큰",
+      "form": null,
+      "synonyms": [
+        "great",
+        "big"
+      ],
+      "ipa": "/mʌtʃ/"
+    },
+    "loss": {
+      "lemma": "loss",
+      "pos": "noun",
+      "ko": "손해, 손실",
+      "form": null,
+      "synonyms": [
+        "damage",
+        "harm"
+      ],
+      "ipa": "/lɔːs/"
+    },
+    "spanked": {
+      "lemma": "spank",
+      "pos": "verb",
+      "ko": "(엉덩이를) 찰싹 때렸다",
+      "form": "과거형",
+      "synonyms": [
+        "smacked",
+        "slapped",
+        "paddled"
+      ],
+      "ipa": "/spæŋkt/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "한 번도 ~않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "kissed": {
+      "lemma": "kiss",
+      "pos": "verb",
+      "ko": "입 맞췄다",
+      "form": "과거형",
+      "synonyms": [
+        "pecked"
+      ],
+      "ipa": "/kɪst/"
+    },
+    "contrary": {
+      "lemma": "contrary",
+      "pos": "noun",
+      "ko": "(on the contrary) 오히려, 반대로",
+      "form": null,
+      "synonyms": [
+        "opposite",
+        "reverse"
+      ],
+      "ipa": "/ˈkɑːntrɛri/"
+    },
+    "boxed": {
+      "lemma": "box",
+      "pos": "verb",
+      "ko": "(box one's ears) 따귀를 때렸다",
+      "form": "과거형",
+      "synonyms": [
+        "slapped",
+        "cuffed",
+        "hit"
+      ],
+      "ipa": "/bɑːkst/"
+    },
+    "ears": {
+      "lemma": "ear",
+      "pos": "noun",
+      "ko": "귀",
+      "form": "복수형",
+      "ipa": "/ɪrz/"
+    },
+    "ready": {
+      "lemma": "ready",
+      "pos": "adjective",
+      "ko": "준비가 된",
+      "form": null,
+      "synonyms": [
+        "prepared",
+        "set"
+      ],
+      "ipa": "/ˈrɛdi/"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "떠나다, 두고 가다",
+      "form": null,
+      "synonyms": [
+        "go away from",
+        "quit"
+      ],
+      "ipa": "/liːv/"
+    }
+  }
+}
