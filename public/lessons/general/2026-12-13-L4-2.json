@@ -1,0 +1,2216 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-13-L4-2",
+  "date": "2026-12-13",
+  "level": 4,
+  "title": "The Enchanted Profile",
+  "titleKo": "마법에 걸린 옆얼굴",
+  "genre": "short-story",
+  "tags": [
+    "O. Henry",
+    "short-story",
+    "New York",
+    "humor"
+  ],
+  "source": {
+    "work": "Roads of Destiny (The Enchanted Profile)",
+    "author": "O. Henry",
+    "translator": null,
+    "year": 1909,
+    "edition": "Project Gutenberg #1646",
+    "url": "https://www.gutenberg.org/ebooks/1646",
+    "license": "public-domain",
+    "excerptNote": "'The Enchanted Profile'(「마법에 걸린 옆얼굴」, 단편집 『Roads of Destiny』 수록) 첫 세 단락 전체와 넷째 단락의 앞 두 문장 (‘There are few Caliphesses.’부터 ‘…that Adam decided to call an alligator.’까지, 275단어). 『천일야화』에 빗대어 '여자 칼리프' 이야기를 꺼내고, 헐릴 날을 앞둔 뉴욕의 낡은 호텔과 그곳에 늘 묵는 매기 브라운 부인을 소개하는 대목까지 (부인이 묵는 방을 묘사하는 다음 문장부터는 뺌). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg1646.txt)에서 가져왔고 줄바꿈만 공백 하나로 이음. 이중 하이픈(built--let's see--at), 영국식 철자 flavour, 'em, Bagdad 표기는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/roadsofdestiny_1608_librivox/roadsofdestiny_05_henry.mp3",
+    "mp3Low": "https://www.archive.org/download/roadsofdestiny_1608_librivox/roadsofdestiny_05_henry_64kb.mp3",
+    "pageUrl": "https://librivox.org/roads-of-destiny-by-o-henry/",
+    "reader": "Scott Foster",
+    "durationSec": 917,
+    "startSec": 15,
+    "endSec": 130,
+    "note": "LibriVox Roads of Destiny (낭독 대본 PG #1646), 트랙 5 'The Enchanted Profile'(전체 15:17, 낭독 Scott Foster). 지문은 이야기 첫머리로, 안내 멘트·제목 뒤 약 0:15~2:10 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 275,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "여자 칼리프는 드물다. 여자들은 타고난 천성과 취향과 본능, 그리고 성대의 생김새부터가 셰헤라자데다. 수많은 대신의 딸들이 날마다 저마다의 술탄에게 천일야화를 들려주고 있다. 하지만 조심하지 않으면 그중 몇몇은 언젠가 활시위에 목이 졸리고 말 것이다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "ko": "그런데 나는 여자 칼리프 한 사람의 이야기를 들은 적이 있다. 딱 『아라비안나이트』 이야기라고 할 수는 없는데, 시대도 나라도 다른 곳에서 행주를 휘두르던 신데렐라가 나오기 때문이다. 그러니 시대가 뒤섞여도 괜찮다면(어쨌든 그 덕에 동양적인 맛이 나는 것 같기도 하니), 이야기를 진행해 보자."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13"
+      ],
+      "ko": "뉴욕에는 아주아주 오래된 호텔이 하나 있다. 여러분도 잡지에서 그 호텔의 목판화를 본 적이 있을 것이다. 그 호텔이 지어진 것은, 가만있자, 14번가 위쪽으로는 보스턴으로 가는 옛 인디언 오솔길과 해머스타인의 사무실 말고는 아무것도 없던 시절이었다. 머지않아 그 낡은 여관은 헐릴 것이다. 그리고 튼튼한 벽이 갈라지고 벽돌이 활송 장치를 타고 요란하게 굴러떨어질 때, 시민들이 가장 가까운 길모퉁이마다 몰려들어 정든 옛 명소가 무너지는 것을 보며 눈물을 흘릴 것이다. 시민의 자부심은 새 바그다드(뉴욕)에서 가장 강하다. 그리고 우상 파괴자들에게 맞서 가장 펑펑 울고 가장 크게 울부짖는 사람은, 그 낡은 호텔에 대한 애틋한 추억이라고 해 봐야 1873년에 그곳의 공짜 점심 카운터에서 쫓겨난 것밖에 없는 (원래 테러호트 출신의) 사내일 것이다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s14",
+        "s15"
+      ],
+      "ko": "이 호텔에는 매기 브라운 부인이 늘 묵었다. 브라운 부인은 예순 살의 깡마른 여자로, 아주 낡아 빛바랜 검은 옷을 입고, 보아하니 아담이 처음으로 '악어'라고 이름 붙이기로 한 바로 그 동물의 가죽으로 만든 듯한 손가방을 들고 다녔다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "There are few Caliphesses.",
+      "ko": "여자 칼리프는 드물다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Women are Scheherazades by birth, predilection, instinct, and arrangement of the vocal cords.",
+      "ko": "여자들은 타고난 천성과 취향과 본능, 그리고 성대의 생김새부터가 셰헤라자데다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The thousand and one stories are being told every day by hundreds of thousands of viziers' daughters to their respective sultans.",
+      "ko": "수많은 대신의 딸들이 날마다 저마다의 술탄에게 천일야화를 들려주고 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "But the bowstring will get some of 'em yet if they don't watch out.",
+      "ko": "하지만 조심하지 않으면 그중 몇몇은 언젠가 활시위에 목이 졸리고 말 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "I heard a story, though, of one lady Caliph.",
+      "ko": "그런데 나는 여자 칼리프 한 사람의 이야기를 들은 적이 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "It isn't precisely an Arabian Nights story, because it brings in Cinderella, who flourished her dishrag in another epoch and country.",
+      "ko": "딱 『아라비안나이트』 이야기라고 할 수는 없는데, 시대도 나라도 다른 곳에서 행주를 휘두르던 신데렐라가 나오기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "So, if you don't mind the mixed dates (which seem to give it an Eastern flavour, after all), we'll get along.",
+      "ko": "그러니 시대가 뒤섞여도 괜찮다면(어쨌든 그 덕에 동양적인 맛이 나는 것 같기도 하니), 이야기를 진행해 보자.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "In New York there is an old, old hotel.",
+      "ko": "뉴욕에는 아주아주 오래된 호텔이 하나 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "You have seen woodcuts of it in the magazines.",
+      "ko": "여러분도 잡지에서 그 호텔의 목판화를 본 적이 있을 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p3",
+      "en": "It was built--let's see--at a time when there was nothing above Fourteenth Street except the old Indian trail to Boston and Hammerstein's office.",
+      "ko": "그 호텔이 지어진 것은, 가만있자, 14번가 위쪽으로는 보스턴으로 가는 옛 인디언 오솔길과 해머스타인의 사무실 말고는 아무것도 없던 시절이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p3",
+      "en": "Soon the old hostelry will be torn down.",
+      "ko": "머지않아 그 낡은 여관은 헐릴 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p3",
+      "en": "And, as the stout walls are riven apart and the bricks go roaring down the chutes, crowds of citizens will gather at the nearest corners and weep over the destruction of a dear old landmark.",
+      "ko": "그리고 튼튼한 벽이 갈라지고 벽돌이 활송 장치를 타고 요란하게 굴러떨어질 때, 시민들이 가장 가까운 길모퉁이마다 몰려들어 정든 옛 명소가 무너지는 것을 보며 눈물을 흘릴 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p3",
+      "en": "Civic pride is strongest in New Bagdad; and the wettest weeper and the loudest howler against the iconoclasts will be the man (originally from Terre Haute) whose fond memories of the old hotel are limited to his having been kicked out from its free-lunch counter in 1873.",
+      "ko": "시민의 자부심은 새 바그다드(뉴욕)에서 가장 강하다. 그리고 우상 파괴자들에게 맞서 가장 펑펑 울고 가장 크게 울부짖는 사람은, 그 낡은 호텔에 대한 애틋한 추억이라고 해 봐야 1873년에 그곳의 공짜 점심 카운터에서 쫓겨난 것밖에 없는 (원래 테러호트 출신의) 사내일 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p4",
+      "en": "At this hotel always stopped Mrs. Maggie Brown.",
+      "ko": "이 호텔에는 매기 브라운 부인이 늘 묵었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p4",
+      "en": "Mrs. Brown was a bony woman of sixty, dressed in the rustiest black, and carrying a handbag made, apparently, from the hide of the original animal that Adam decided to call an alligator.",
+      "ko": "브라운 부인은 예순 살의 깡마른 여자로, 아주 낡아 빛바랜 검은 옷을 입고, 보아하니 아담이 처음으로 '악어'라고 이름 붙이기로 한 바로 그 동물의 가죽으로 만든 듯한 손가방을 들고 다녔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "respective",
+      "pos": "adjective",
+      "meaningKo": "각자의, 각각의",
+      "ipa": "/rɪˈspɛktɪv/",
+      "synonyms": [
+        "individual",
+        "separate",
+        "own"
+      ],
+      "matchText": "respective",
+      "sentenceId": "s3",
+      "example": {
+        "en": "After the meeting, we went back to our respective offices.",
+        "ko": "회의가 끝나고 우리는 각자의 사무실로 돌아갔다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "tear down",
+      "pos": "phrasal-verb",
+      "meaningKo": "(건물을) 허물다, 철거하다",
+      "ipa": "/tɛr daʊn/",
+      "synonyms": [
+        "demolish",
+        "knock down",
+        "raze"
+      ],
+      "matchText": "torn down",
+      "sentenceId": "s11",
+      "example": {
+        "en": "The old theater will be torn down next year.",
+        "ko": "그 낡은 극장은 내년에 철거될 것이다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "landmark",
+      "pos": "noun",
+      "meaningKo": "랜드마크, 명소, 상징적인 건물",
+      "ipa": "/ˈlændˌmɑrk/",
+      "synonyms": [
+        "monument",
+        "famous site"
+      ],
+      "matchText": "landmark",
+      "sentenceId": "s12",
+      "example": {
+        "en": "The tower is the city's best-known landmark.",
+        "ko": "그 탑은 그 도시의 가장 유명한 명소다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "be limited to",
+      "pos": "phrase",
+      "meaningKo": "~에 한정되다, ~뿐이다",
+      "ipa": "/bi ˈlɪmɪtɪd tu/",
+      "synonyms": [
+        "be confined to",
+        "be restricted to"
+      ],
+      "matchText": "are limited to",
+      "sentenceId": "s13",
+      "example": {
+        "en": "His cooking skills are limited to boiling eggs.",
+        "ko": "그의 요리 실력은 달걀 삶기가 전부다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "apparently",
+      "pos": "adverb",
+      "meaningKo": "보아하니, 듣자 하니",
+      "ipa": "/əˈpɛrəntli/",
+      "synonyms": [
+        "seemingly",
+        "evidently",
+        "by the look of it"
+      ],
+      "matchText": "apparently",
+      "sentenceId": "s15",
+      "example": {
+        "en": "Apparently, the store is closed on Mondays.",
+        "ko": "보아하니 그 가게는 월요일에 쉬는 모양이다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "The thousand and one stories",
+          "role": "S",
+          "sub": false,
+          "ko": "천일야화(천하고도 하나의 이야기)가"
+        },
+        {
+          "text": "are being told",
+          "role": "V",
+          "sub": false,
+          "ko": "이야기되고 있다"
+        },
+        {
+          "text": "every day",
+          "role": "M",
+          "sub": false,
+          "ko": "매일"
+        },
+        {
+          "text": "by hundreds of thousands of viziers' daughters",
+          "role": "M",
+          "sub": false,
+          "ko": "수십만 명의 대신의 딸들에 의해"
+        },
+        {
+          "text": "to their respective sultans.",
+          "role": "M",
+          "sub": false,
+          "ko": "각자의 술탄에게"
+        }
+      ],
+      "skeleton": "The thousand and one stories are being told",
+      "explanation": "'be being + 과거분사'는 진행형 수동태로 '(지금) ~되고 있다'. by 이하가 행위자, to 이하가 이야기를 듣는 상대다. 세상의 아내들이 매일 남편에게 이야기(핑계·변명)를 늘어놓는다는 O. 헨리식 농담이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s12",
+      "chunks": [
+        {
+          "text": "And,",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "the stout walls",
+          "role": "S",
+          "sub": true,
+          "ko": "튼튼한 벽들이"
+        },
+        {
+          "text": "are riven apart",
+          "role": "V",
+          "sub": true,
+          "ko": "쪼개져 갈라지고"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "the bricks",
+          "role": "S",
+          "sub": true,
+          "ko": "벽돌들이"
+        },
+        {
+          "text": "go roaring",
+          "role": "V",
+          "sub": true,
+          "ko": "요란한 소리를 내며 가다"
+        },
+        {
+          "text": "down the chutes,",
+          "role": "M",
+          "sub": true,
+          "ko": "활송 장치를 따라 아래로"
+        },
+        {
+          "text": "crowds of citizens",
+          "role": "S",
+          "sub": false,
+          "ko": "시민들의 무리가"
+        },
+        {
+          "text": "will gather",
+          "role": "V",
+          "sub": false,
+          "ko": "모일 것이다"
+        },
+        {
+          "text": "at the nearest corners",
+          "role": "M",
+          "sub": false,
+          "ko": "가장 가까운 길모퉁이에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "weep",
+          "role": "V",
+          "sub": false,
+          "ko": "울 것이다"
+        },
+        {
+          "text": "over the destruction of a dear old landmark.",
+          "role": "M",
+          "sub": false,
+          "ko": "정든 옛 명소의 파괴를 두고"
+        }
+      ],
+      "skeleton": "crowds of citizens will gather … and weep …",
+      "explanation": "as가 이끄는 부사절(벽이 갈라지고 벽돌이 떨어질 때)이 먼저 나오고, 주절의 주어 crowds of citizens에 동사 will gather와 (will) weep이 and로 이어진다. go roaring은 'go + -ing'로 '~하며 가다'."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s15",
+      "chunks": [
+        {
+          "text": "Mrs. Brown",
+          "role": "S",
+          "sub": false,
+          "ko": "브라운 부인은"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "a bony woman of sixty,",
+          "role": "C",
+          "sub": false,
+          "ko": "예순 살의 깡마른 여자"
+        },
+        {
+          "text": "dressed in the rustiest black,",
+          "role": "M",
+          "sub": false,
+          "ko": "가장 낡아 빛바랜 검은 옷을 입고"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "carrying a handbag",
+          "role": "M",
+          "sub": false,
+          "ko": "손가방을 들고"
+        },
+        {
+          "text": "made, apparently,",
+          "role": "M",
+          "sub": true,
+          "ko": "보아하니 만들어진"
+        },
+        {
+          "text": "from the hide of the original animal",
+          "role": "M",
+          "sub": true,
+          "ko": "최초의 그 동물의 가죽으로"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 동물을"
+        },
+        {
+          "text": "Adam",
+          "role": "S",
+          "sub": true,
+          "ko": "아담이"
+        },
+        {
+          "text": "decided",
+          "role": "V",
+          "sub": true,
+          "ko": "결정했다"
+        },
+        {
+          "text": "to call an alligator.",
+          "role": "O",
+          "sub": true,
+          "ko": "악어라고 부르기로"
+        }
+      ],
+      "skeleton": "Mrs. Brown was a bony woman of sixty",
+      "explanation": "뼈대는 '주어 + was + 보어'다. dressed in ~(과거분사구)와 carrying ~(현재분사구)이 부인의 모습을 덧붙인다. made from ~은 handbag을 꾸미고, that 관계사절은 animal을 꾸민다. 가방이 '태초의 악어' 가죽만큼 낡았다는 과장이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "진행형 수동태: are being told",
+      "tags": [
+        "수동태",
+        "시제"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "are being told"
+      ],
+      "explanation": "'be동사 + being + 과거분사'는 '~되고 있는 중이다'라는 진행형 수동태다. 이야기가 지금도 날마다 이야기되고 있다는 생생한 느낌을 준다.",
+      "example": {
+        "en": "The road is being repaired, so we have to take a detour.",
+        "ko": "도로가 보수 중이라 우리는 돌아가야 한다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "미래 수동태: will be torn down",
+      "tags": [
+        "수동태",
+        "조동사"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "will be torn down"
+      ],
+      "explanation": "'will be + 과거분사'는 '~될 것이다'라는 미래 수동태다. tear(찢다, 허물다)의 과거분사는 torn. tear down은 '(건물을) 철거하다'.",
+      "example": {
+        "en": "A new library will be built here next year.",
+        "ko": "내년에 이곳에 새 도서관이 지어질 것이다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "동명사의 완료 수동형: his having been kicked out",
+      "tags": [
+        "동명사",
+        "수동태"
+      ],
+      "sentenceId": "s13",
+      "highlight": [
+        "his having been kicked out"
+      ],
+      "explanation": "전치사 to 뒤에 동명사가 왔다. having been + 과거분사는 '(이전에) ~당했던 것'이라는 완료 수동 동명사이고, 앞의 his는 동명사의 의미상 주어다. '그가 쫓겨났던 일'로 해석한다.",
+      "example": {
+        "en": "She was proud of having been chosen as captain.",
+        "ko": "그녀는 주장으로 뽑혔던 것을 자랑스러워했다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there are/is) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "현재형(복수)",
+      "ipa": "/ɑːr/"
+    },
+    "few": {
+      "lemma": "few",
+      "pos": "adjective",
+      "ko": "거의 없는, 적은",
+      "form": null,
+      "synonyms": [
+        "scarce",
+        "not many",
+        "rare"
+      ],
+      "ipa": "/fjuː/"
+    },
+    "caliphesses": {
+      "lemma": "caliphess",
+      "pos": "noun",
+      "ko": "여자 칼리프 (O. 헨리가 만든 말; 칼리프는 이슬람 군주)",
+      "form": "복수형",
+      "ipa": "/ˈkeɪlɪfɛsɪz/"
+    },
+    "women": {
+      "lemma": "woman",
+      "pos": "noun",
+      "ko": "여자들",
+      "form": "복수형",
+      "synonyms": [
+        "ladies",
+        "females"
+      ],
+      "ipa": "/ˈwɪmən/"
+    },
+    "scheherazades": {
+      "lemma": "Scheherazade",
+      "pos": "proper-noun",
+      "ko": "셰헤라자데 (『천일야화』에서 밤마다 이야기를 들려주는 왕비)",
+      "form": "복수형",
+      "ipa": "/ʃəˌhɛrəˈzɑdəz/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~으로 (by birth: 태어날 때부터); ~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "birth": {
+      "lemma": "birth",
+      "pos": "noun",
+      "ko": "태생, 출생",
+      "form": null,
+      "synonyms": [
+        "nature",
+        "origin"
+      ],
+      "ipa": "/bɜːrθ/"
+    },
+    "predilection": {
+      "lemma": "predilection",
+      "pos": "noun",
+      "ko": "좋아함, 편애, 취향",
+      "form": null,
+      "synonyms": [
+        "preference",
+        "liking",
+        "fondness"
+      ],
+      "ipa": "/ˌprɛdəˈlɛkʃən/"
+    },
+    "instinct": {
+      "lemma": "instinct",
+      "pos": "noun",
+      "ko": "본능",
+      "form": null,
+      "synonyms": [
+        "intuition",
+        "nature",
+        "impulse"
+      ],
+      "ipa": "/ˈɪnstɪŋkt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "arrangement": {
+      "lemma": "arrangement",
+      "pos": "noun",
+      "ko": "배치, 구조",
+      "form": null,
+      "synonyms": [
+        "structure",
+        "configuration",
+        "layout"
+      ],
+      "ipa": "/əˈreɪndʒmənt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "vocal": {
+      "lemma": "vocal",
+      "pos": "adjective",
+      "ko": "목소리의 (vocal cords: 성대)",
+      "form": null,
+      "synonyms": [
+        "voice"
+      ],
+      "ipa": "/ˈvoʊkəl/"
+    },
+    "cords": {
+      "lemma": "cord",
+      "pos": "noun",
+      "ko": "줄 (vocal cords: 성대)",
+      "form": "복수형",
+      "synonyms": [
+        "strings"
+      ],
+      "ipa": "/kɔːrdz/"
+    },
+    "thousand": {
+      "lemma": "thousand",
+      "pos": "number",
+      "ko": "천 (thousand and one: 천일야화의 '천하고도 하나')",
+      "form": null,
+      "ipa": "/ˈθaʊzənd/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "stories": {
+      "lemma": "story",
+      "pos": "noun",
+      "ko": "이야기들",
+      "form": "복수형",
+      "synonyms": [
+        "tales",
+        "yarns"
+      ],
+      "ipa": "/ˈstɔːriz/"
+    },
+    "being": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(are being told) ~되고 있는",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "이야기된",
+      "form": "과거분사",
+      "synonyms": [
+        "narrated",
+        "recounted"
+      ],
+      "ipa": "/toʊld/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "매 ~, 모든",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "ko": "수백 (hundreds of thousands: 수십만)",
+      "form": "복수형",
+      "ipa": "/ˈhʌndrədz/"
+    },
+    "thousands": {
+      "lemma": "thousand",
+      "pos": "noun",
+      "ko": "수천",
+      "form": "복수형",
+      "ipa": "/ˈθaʊzəndz/"
+    },
+    "viziers": {
+      "lemma": "vizier",
+      "pos": "noun",
+      "ko": "대신들의 (이슬람 국가의 고관)",
+      "form": "소유격(복수)",
+      "ipa": "/vɪˈzɪrz/"
+    },
+    "daughters": {
+      "lemma": "daughter",
+      "pos": "noun",
+      "ko": "딸들",
+      "form": "복수형",
+      "synonyms": [
+        "girls"
+      ],
+      "ipa": "/ˈdɔːtərz/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게; ~로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "respective": {
+      "lemma": "respective",
+      "pos": "adjective",
+      "ko": "각자의",
+      "form": null,
+      "synonyms": [
+        "individual",
+        "separate",
+        "own"
+      ],
+      "ipa": "/rɪˈspɛktɪv/"
+    },
+    "sultans": {
+      "lemma": "sultan",
+      "pos": "noun",
+      "ko": "술탄 (이슬람 국가의 군주)",
+      "form": "복수형",
+      "synonyms": [
+        "rulers",
+        "monarchs"
+      ],
+      "ipa": "/ˈsʌltənz/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "bowstring": {
+      "lemma": "bowstring",
+      "pos": "noun",
+      "ko": "활시위 (옛 오스만 제국의 교수형 도구)",
+      "form": null,
+      "synonyms": [
+        "cord",
+        "noose"
+      ],
+      "ipa": "/ˈboʊˌstrɪŋ/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "잡다, 해치우다",
+      "form": null,
+      "synonyms": [
+        "catch",
+        "finish off"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "pronoun",
+      "ko": "일부, 몇몇",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "em": {
+      "lemma": "them",
+      "pos": "pronoun",
+      "ko": "그들 ('em = them의 구어체 줄임)",
+      "form": "줄임말",
+      "ipa": "/ɛm/"
+    },
+    "yet": {
+      "lemma": "yet",
+      "pos": "adverb",
+      "ko": "언젠가는, 결국에는",
+      "form": null,
+      "synonyms": [
+        "eventually",
+        "still"
+      ],
+      "ipa": "/jɛt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "don't": {
+      "lemma": "do not",
+      "pos": "auxiliary",
+      "ko": "~하지 않다 (do not의 줄임)",
+      "form": "줄임말",
+      "ipa": "/doʊnt/"
+    },
+    "watch": {
+      "lemma": "watch",
+      "pos": "verb",
+      "ko": "(watch out) 조심하다",
+      "form": null,
+      "synonyms": [
+        "look out",
+        "beware"
+      ],
+      "ipa": "/wɑːtʃ/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로; (watch out) 조심하여",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나, 나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "들었다",
+      "form": "과거형",
+      "synonyms": [
+        "learned",
+        "was told"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "ko": "이야기",
+      "form": null,
+      "synonyms": [
+        "tale",
+        "account"
+      ],
+      "ipa": "/ˈstɔːri/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "adverb",
+      "ko": "그렇지만, 그런데",
+      "form": null,
+      "synonyms": [
+        "however"
+      ],
+      "ipa": "/ðoʊ/"
+    },
+    "lady": {
+      "lemma": "lady",
+      "pos": "noun",
+      "ko": "여성, 숙녀 (lady Caliph: 여자 칼리프)",
+      "form": null,
+      "synonyms": [
+        "woman"
+      ],
+      "ipa": "/ˈleɪdi/"
+    },
+    "caliph": {
+      "lemma": "caliph",
+      "pos": "noun",
+      "ko": "칼리프 (이슬람 세계의 최고 통치자)",
+      "form": null,
+      "synonyms": [
+        "ruler",
+        "sultan"
+      ],
+      "ipa": "/ˈkæləf/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "isn't": {
+      "lemma": "be not",
+      "pos": "verb",
+      "ko": "~이 아니다 (is not의 줄임)",
+      "form": "줄임말",
+      "ipa": "/ˈɪzənt/"
+    },
+    "precisely": {
+      "lemma": "precisely",
+      "pos": "adverb",
+      "ko": "정확히, 꼭",
+      "form": null,
+      "synonyms": [
+        "exactly",
+        "strictly"
+      ],
+      "ipa": "/prɪˈsaɪsli/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "한 (모음 앞 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "arabian": {
+      "lemma": "Arabian",
+      "pos": "adjective",
+      "ko": "아라비아의 (Arabian Nights: 『아라비안나이트』)",
+      "form": null,
+      "ipa": "/əˈreɪbiən/"
+    },
+    "nights": {
+      "lemma": "night",
+      "pos": "noun",
+      "ko": "밤 (Arabian Nights: 『아라비안나이트』)",
+      "form": "복수형",
+      "ipa": "/naɪts/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "brings": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "(bring in) 끌어들인다, 등장시킨다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "introduces",
+        "includes"
+      ],
+      "ipa": "/brɪŋz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~에; (bring in) 끌어들여",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "cinderella": {
+      "lemma": "Cinderella",
+      "pos": "proper-noun",
+      "ko": "신데렐라 (동화 주인공)",
+      "form": null,
+      "ipa": "/ˌsɪndəˈrɛlə/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그 사람은",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "flourished": {
+      "lemma": "flourish",
+      "pos": "verb",
+      "ko": "(손에 든 것을) 휘둘렀다; 활약했다",
+      "form": "과거형",
+      "synonyms": [
+        "waved",
+        "brandished"
+      ],
+      "ipa": "/ˈflɜːrɪʃt/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "dishrag": {
+      "lemma": "dishrag",
+      "pos": "noun",
+      "ko": "행주",
+      "form": null,
+      "synonyms": [
+        "dishcloth",
+        "dish towel"
+      ],
+      "ipa": "/ˈdɪʃˌræɡ/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "determiner",
+      "ko": "다른",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "epoch": {
+      "lemma": "epoch",
+      "pos": "noun",
+      "ko": "시대",
+      "form": null,
+      "synonyms": [
+        "era",
+        "age",
+        "period"
+      ],
+      "ipa": "/ˈɛpək/"
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "ko": "나라",
+      "form": null,
+      "synonyms": [
+        "land",
+        "nation"
+      ],
+      "ipa": "/ˈkʌntri/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그러니, 그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "mind": {
+      "lemma": "mind",
+      "pos": "verb",
+      "ko": "꺼리다, 신경 쓰다",
+      "form": null,
+      "synonyms": [
+        "object to",
+        "care about"
+      ],
+      "ipa": "/maɪnd/"
+    },
+    "mixed": {
+      "lemma": "mixed",
+      "pos": "adjective",
+      "ko": "뒤섞인",
+      "form": null,
+      "synonyms": [
+        "jumbled",
+        "mingled",
+        "confused"
+      ],
+      "ipa": "/mɪkst/"
+    },
+    "dates": {
+      "lemma": "date",
+      "pos": "noun",
+      "ko": "연대, 날짜",
+      "form": "복수형",
+      "synonyms": [
+        "periods",
+        "times"
+      ],
+      "ipa": "/deɪts/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것은",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "seem": {
+      "lemma": "seem",
+      "pos": "verb",
+      "ko": "~인 것 같다",
+      "form": null,
+      "synonyms": [
+        "appear",
+        "look"
+      ],
+      "ipa": "/siːm/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다",
+      "form": null,
+      "synonyms": [
+        "lend",
+        "add"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "eastern": {
+      "lemma": "Eastern",
+      "pos": "adjective",
+      "ko": "동양의",
+      "form": null,
+      "synonyms": [
+        "Oriental"
+      ],
+      "ipa": "/ˈiːstərn/"
+    },
+    "flavour": {
+      "lemma": "flavour",
+      "pos": "noun",
+      "ko": "맛, 풍미, 느낌 (영국식 철자)",
+      "form": null,
+      "synonyms": [
+        "taste",
+        "feel",
+        "tone"
+      ],
+      "ipa": "/ˈfleɪvər/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "(after all) 어쨌든, 결국",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "(after all) 어쨌든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "we'll": {
+      "lemma": "we will",
+      "pos": "phrase",
+      "ko": "우리는 ~할 것이다 (we will의 줄임)",
+      "form": "줄임말",
+      "ipa": "/wiːl/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "adverb",
+      "ko": "(get along) 진행해 나가다",
+      "form": null,
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "(New York) 뉴; 새로운",
+      "form": null,
+      "ipa": "/nuː/"
+    },
+    "york": {
+      "lemma": "York",
+      "pos": "proper-noun",
+      "ko": "(New York) 뉴욕",
+      "form": null,
+      "ipa": "/jɔːrk/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있다, ~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "오래된, 낡은",
+      "form": null,
+      "synonyms": [
+        "ancient",
+        "aged"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "hotel": {
+      "lemma": "hotel",
+      "pos": "noun",
+      "ko": "호텔",
+      "form": null,
+      "synonyms": [
+        "inn",
+        "lodge"
+      ],
+      "ipa": "/hoʊˈtɛl/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~한 적이 있다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "본",
+      "form": "과거분사",
+      "synonyms": [
+        "viewed",
+        "noticed"
+      ],
+      "ipa": "/siːn/"
+    },
+    "woodcuts": {
+      "lemma": "woodcut",
+      "pos": "noun",
+      "ko": "목판화",
+      "form": "복수형",
+      "synonyms": [
+        "engravings",
+        "prints"
+      ],
+      "ipa": "/ˈwʊdˌkʌts/"
+    },
+    "magazines": {
+      "lemma": "magazine",
+      "pos": "noun",
+      "ko": "잡지",
+      "form": "복수형",
+      "synonyms": [
+        "periodicals",
+        "journals"
+      ],
+      "ipa": "/ˈmæɡəˌziːnz/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "built": {
+      "lemma": "build",
+      "pos": "verb",
+      "ko": "지어진",
+      "form": "과거분사",
+      "synonyms": [
+        "constructed",
+        "erected"
+      ],
+      "ipa": "/bɪlt/"
+    },
+    "let's": {
+      "lemma": "let us",
+      "pos": "phrase",
+      "ko": "~하자 (let's see: 가만있자)",
+      "form": "줄임말",
+      "ipa": "/lɛts/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "(let's see) 생각해 보다",
+      "form": null,
+      "synonyms": [
+        "think",
+        "consider"
+      ],
+      "ipa": "/siː/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시절",
+      "form": null,
+      "synonyms": [
+        "period",
+        "era"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "(관계부사) ~했던",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 없음",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "above": {
+      "lemma": "above",
+      "pos": "preposition",
+      "ko": "~ 위쪽에 (맨해튼 북쪽)",
+      "form": null,
+      "ipa": "/əˈbʌv/"
+    },
+    "fourteenth": {
+      "lemma": "fourteenth",
+      "pos": "adjective",
+      "ko": "14번째의 (Fourteenth Street: 14번가)",
+      "form": null,
+      "ipa": "/ˈfɔːrˈtiːnθ/"
+    },
+    "street": {
+      "lemma": "street",
+      "pos": "noun",
+      "ko": "거리, 가",
+      "form": null,
+      "synonyms": [
+        "road",
+        "avenue"
+      ],
+      "ipa": "/striːt/"
+    },
+    "except": {
+      "lemma": "except",
+      "pos": "preposition",
+      "ko": "~을 제외하고",
+      "form": null,
+      "ipa": "/ɪkˈsɛpt/"
+    },
+    "indian": {
+      "lemma": "Indian",
+      "pos": "adjective",
+      "ko": "아메리카 원주민의",
+      "form": null,
+      "ipa": "/ˈɪndiən/"
+    },
+    "trail": {
+      "lemma": "trail",
+      "pos": "noun",
+      "ko": "오솔길, 자취",
+      "form": null,
+      "synonyms": [
+        "path",
+        "track",
+        "route"
+      ],
+      "ipa": "/treɪl/"
+    },
+    "boston": {
+      "lemma": "Boston",
+      "pos": "proper-noun",
+      "ko": "보스턴 (미국 동부의 도시)",
+      "form": null,
+      "ipa": "/ˈbɑːstən/"
+    },
+    "hammerstein's": {
+      "lemma": "Hammerstein",
+      "pos": "proper-noun",
+      "ko": "해머스타인의 (당시 뉴욕의 유명 극장주 오스카 해머스타인)",
+      "form": "소유격",
+      "ipa": "/ˈhæmərˌstiːnz/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실",
+      "form": null,
+      "synonyms": [
+        "bureau",
+        "workplace"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "synonyms": [
+        "shortly",
+        "before long"
+      ],
+      "ipa": "/suːn/"
+    },
+    "hostelry": {
+      "lemma": "hostelry",
+      "pos": "noun",
+      "ko": "여관, 숙소 (옛말)",
+      "form": null,
+      "synonyms": [
+        "inn",
+        "hotel",
+        "lodging"
+      ],
+      "ipa": "/ˈhɑstəlri/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(will be + p.p.) ~될 것이다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "torn": {
+      "lemma": "tear",
+      "pos": "verb",
+      "ko": "(tear down) 허물어진",
+      "form": "과거분사",
+      "synonyms": [
+        "demolished",
+        "pulled"
+      ],
+      "ipa": "/tɔːrn/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "stout": {
+      "lemma": "stout",
+      "pos": "adjective",
+      "ko": "튼튼한, 단단한",
+      "form": null,
+      "synonyms": [
+        "sturdy",
+        "solid",
+        "strong"
+      ],
+      "ipa": "/staʊt/"
+    },
+    "walls": {
+      "lemma": "wall",
+      "pos": "noun",
+      "ko": "벽",
+      "form": "복수형",
+      "ipa": "/wɔːlz/"
+    },
+    "riven": {
+      "lemma": "rive",
+      "pos": "verb",
+      "ko": "쪼개진, 갈라진",
+      "form": "과거분사",
+      "synonyms": [
+        "split",
+        "torn",
+        "rent"
+      ],
+      "ipa": "/ˈrɪvən/"
+    },
+    "apart": {
+      "lemma": "apart",
+      "pos": "adverb",
+      "ko": "산산이, 따로따로",
+      "form": null,
+      "synonyms": [
+        "asunder",
+        "to pieces"
+      ],
+      "ipa": "/əˈpɑːrt/"
+    },
+    "bricks": {
+      "lemma": "brick",
+      "pos": "noun",
+      "ko": "벽돌",
+      "form": "복수형",
+      "ipa": "/brɪks/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다 (go roaring: 요란하게 굴러가다)",
+      "form": null,
+      "synonyms": [
+        "move",
+        "travel"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "roaring": {
+      "lemma": "roar",
+      "pos": "verb",
+      "ko": "요란한 소리를 내며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "thundering",
+        "rumbling",
+        "booming"
+      ],
+      "ipa": "/ˈrɔːrɪŋ/"
+    },
+    "chutes": {
+      "lemma": "chute",
+      "pos": "noun",
+      "ko": "활송 장치 (물건을 미끄러뜨려 내리는 통로)",
+      "form": "복수형",
+      "synonyms": [
+        "slides",
+        "shafts"
+      ],
+      "ipa": "/ʃuːts/"
+    },
+    "crowds": {
+      "lemma": "crowd",
+      "pos": "noun",
+      "ko": "군중, 무리",
+      "form": "복수형",
+      "synonyms": [
+        "throngs",
+        "masses",
+        "hordes"
+      ],
+      "ipa": "/kraʊdz/"
+    },
+    "citizens": {
+      "lemma": "citizen",
+      "pos": "noun",
+      "ko": "시민",
+      "form": "복수형",
+      "synonyms": [
+        "residents",
+        "townspeople"
+      ],
+      "ipa": "/ˈsɪtəzənz/"
+    },
+    "gather": {
+      "lemma": "gather",
+      "pos": "verb",
+      "ko": "모이다",
+      "form": null,
+      "synonyms": [
+        "assemble",
+        "collect",
+        "congregate"
+      ],
+      "ipa": "/ˈɡæðər/"
+    },
+    "nearest": {
+      "lemma": "near",
+      "pos": "adjective",
+      "ko": "가장 가까운",
+      "form": "최상급",
+      "synonyms": [
+        "closest"
+      ],
+      "ipa": "/ˈnɪrəst/"
+    },
+    "corners": {
+      "lemma": "corner",
+      "pos": "noun",
+      "ko": "길모퉁이",
+      "form": "복수형",
+      "ipa": "/ˈkɔːrnərz/"
+    },
+    "weep": {
+      "lemma": "weep",
+      "pos": "verb",
+      "ko": "울다",
+      "form": null,
+      "synonyms": [
+        "cry",
+        "sob",
+        "mourn"
+      ],
+      "ipa": "/wiːp/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "~을 두고, ~ 때문에",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "destruction": {
+      "lemma": "destruction",
+      "pos": "noun",
+      "ko": "파괴",
+      "form": null,
+      "synonyms": [
+        "demolition",
+        "ruin",
+        "wrecking"
+      ],
+      "ipa": "/dɪˈstrʌkʃən/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "소중한, 정든",
+      "form": null,
+      "synonyms": [
+        "beloved",
+        "cherished"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "landmark": {
+      "lemma": "landmark",
+      "pos": "noun",
+      "ko": "명소, 랜드마크",
+      "form": null,
+      "synonyms": [
+        "monument",
+        "famous site"
+      ],
+      "ipa": "/ˈlændˌmɑːrk/"
+    },
+    "civic": {
+      "lemma": "civic",
+      "pos": "adjective",
+      "ko": "시민의, 도시의",
+      "form": null,
+      "synonyms": [
+        "municipal",
+        "public",
+        "city"
+      ],
+      "ipa": "/ˈsɪvɪk/"
+    },
+    "pride": {
+      "lemma": "pride",
+      "pos": "noun",
+      "ko": "자부심",
+      "form": null,
+      "synonyms": [
+        "self-respect",
+        "honor"
+      ],
+      "ipa": "/praɪd/"
+    },
+    "strongest": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "ko": "가장 강한",
+      "form": "최상급",
+      "synonyms": [
+        "most intense"
+      ],
+      "ipa": "/ˈstrɔːŋɡəst/"
+    },
+    "bagdad": {
+      "lemma": "Bagdad",
+      "pos": "proper-noun",
+      "ko": "바그다드 (New Bagdad: O. 헨리가 뉴욕을 부르던 별명)",
+      "form": null,
+      "ipa": "/ˈbæɡdæd/"
+    },
+    "wettest": {
+      "lemma": "wet",
+      "pos": "adjective",
+      "ko": "가장 젖은 (가장 눈물 많은)",
+      "form": "최상급",
+      "synonyms": [
+        "tearful"
+      ],
+      "ipa": "/ˈwɛtəst/"
+    },
+    "weeper": {
+      "lemma": "weeper",
+      "pos": "noun",
+      "ko": "우는 사람",
+      "form": null,
+      "synonyms": [
+        "mourner",
+        "crier"
+      ],
+      "ipa": "/ˈwipər/"
+    },
+    "loudest": {
+      "lemma": "loud",
+      "pos": "adjective",
+      "ko": "가장 시끄러운",
+      "form": "최상급",
+      "synonyms": [
+        "noisiest"
+      ],
+      "ipa": "/ˈlaʊdəst/"
+    },
+    "howler": {
+      "lemma": "howler",
+      "pos": "noun",
+      "ko": "울부짖는 사람",
+      "form": null,
+      "synonyms": [
+        "wailer",
+        "shouter"
+      ],
+      "ipa": "/ˈhaʊlər/"
+    },
+    "against": {
+      "lemma": "against",
+      "pos": "preposition",
+      "ko": "~에 맞서, ~에 반대하여",
+      "form": null,
+      "ipa": "/əˈɡɛnst/"
+    },
+    "iconoclasts": {
+      "lemma": "iconoclast",
+      "pos": "noun",
+      "ko": "우상 파괴자; (여기서는) 옛 건물을 허무는 사람들",
+      "form": "복수형",
+      "synonyms": [
+        "destroyers",
+        "wreckers"
+      ],
+      "ipa": "/aɪˈkɑnəˌklæsts/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사내",
+      "form": null,
+      "synonyms": [
+        "fellow",
+        "guy"
+      ],
+      "ipa": "/mæn/"
+    },
+    "originally": {
+      "lemma": "originally",
+      "pos": "adverb",
+      "ko": "원래",
+      "form": null,
+      "synonyms": [
+        "initially",
+        "at first"
+      ],
+      "ipa": "/əˈrɪdʒənəli/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~ 출신의; ~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "terre": {
+      "lemma": "Terre Haute",
+      "pos": "proper-noun",
+      "ko": "(Terre Haute) 테러호트 (미국 인디애나주의 도시)",
+      "form": null,
+      "ipa": "/ˈtɛrə/"
+    },
+    "haute": {
+      "lemma": "Terre Haute",
+      "pos": "proper-noun",
+      "ko": "(Terre Haute) 테러호트 (미국 인디애나주의 도시)",
+      "form": null,
+      "ipa": "/hoʊt/"
+    },
+    "whose": {
+      "lemma": "whose",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그의 ~가",
+      "form": null,
+      "ipa": "/huːz/"
+    },
+    "fond": {
+      "lemma": "fond",
+      "pos": "adjective",
+      "ko": "애틋한, 다정한",
+      "form": null,
+      "synonyms": [
+        "affectionate",
+        "tender",
+        "warm"
+      ],
+      "ipa": "/fɑːnd/"
+    },
+    "memories": {
+      "lemma": "memory",
+      "pos": "noun",
+      "ko": "추억, 기억",
+      "form": "복수형",
+      "synonyms": [
+        "recollections",
+        "remembrances"
+      ],
+      "ipa": "/ˈmɛməriz/"
+    },
+    "limited": {
+      "lemma": "limit",
+      "pos": "verb",
+      "ko": "(be limited to) ~에 한정된",
+      "form": "과거분사",
+      "synonyms": [
+        "restricted",
+        "confined"
+      ],
+      "ipa": "/ˈlɪmətəd/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의 (동명사의 의미상 주어)",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "having": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(having been + p.p.) ~당했던 것",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈhævɪŋ/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(having been kicked) ~당했던",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "kicked": {
+      "lemma": "kick",
+      "pos": "verb",
+      "ko": "(kick out) 쫓겨난",
+      "form": "과거분사",
+      "synonyms": [
+        "thrown",
+        "booted",
+        "expelled"
+      ],
+      "ipa": "/kɪkt/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "free-lunch": {
+      "lemma": "free lunch",
+      "pos": "noun",
+      "ko": "공짜 점심 (술집에서 술 손님에게 내던 무료 음식)",
+      "form": null,
+      "ipa": "/friː-lʌntʃ/"
+    },
+    "counter": {
+      "lemma": "counter",
+      "pos": "noun",
+      "ko": "카운터, 계산대",
+      "form": null,
+      "synonyms": [
+        "bar",
+        "stand"
+      ],
+      "ipa": "/ˈkaʊntər/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "언제나, 늘",
+      "form": null,
+      "synonyms": [
+        "invariably",
+        "regularly"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "stopped": {
+      "lemma": "stop",
+      "pos": "verb",
+      "ko": "묵었다, 머물렀다",
+      "form": "과거형",
+      "synonyms": [
+        "stayed",
+        "lodged"
+      ],
+      "ipa": "/stɑːpt/"
+    },
+    "mrs": {
+      "lemma": "Mrs.",
+      "pos": "noun",
+      "ko": "~ 부인 (기혼 여성의 경칭)",
+      "form": "줄임말",
+      "ipa": "/ˈmɪsɪz/"
+    },
+    "maggie": {
+      "lemma": "Maggie",
+      "pos": "proper-noun",
+      "ko": "매기 (여자 이름)",
+      "form": null,
+      "ipa": "/ˈmæˌɡiː/"
+    },
+    "brown": {
+      "lemma": "Brown",
+      "pos": "proper-noun",
+      "ko": "브라운 (성씨)",
+      "form": null,
+      "ipa": "/braʊn/"
+    },
+    "bony": {
+      "lemma": "bony",
+      "pos": "adjective",
+      "ko": "뼈만 앙상한, 깡마른",
+      "form": null,
+      "synonyms": [
+        "skinny",
+        "thin",
+        "gaunt"
+      ],
+      "ipa": "/ˈboʊni/"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "ko": "여자",
+      "form": null,
+      "synonyms": [
+        "lady"
+      ],
+      "ipa": "/ˈwʊmən/"
+    },
+    "sixty": {
+      "lemma": "sixty",
+      "pos": "number",
+      "ko": "예순, 60",
+      "form": null,
+      "ipa": "/ˈsɪksti/"
+    },
+    "dressed": {
+      "lemma": "dress",
+      "pos": "verb",
+      "ko": "(옷을) 입은",
+      "form": "과거분사",
+      "synonyms": [
+        "clothed",
+        "clad"
+      ],
+      "ipa": "/drɛst/"
+    },
+    "rustiest": {
+      "lemma": "rusty",
+      "pos": "adjective",
+      "ko": "가장 (오래되어) 빛바랜, 녹슨 듯한",
+      "form": "최상급",
+      "synonyms": [
+        "shabbiest",
+        "most faded"
+      ],
+      "ipa": "/ˈrʌstiəst/"
+    },
+    "black": {
+      "lemma": "black",
+      "pos": "noun",
+      "ko": "검은 옷",
+      "form": null,
+      "synonyms": [
+        "dark clothing"
+      ],
+      "ipa": "/blæk/"
+    },
+    "carrying": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "들고 다니는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "holding",
+        "bearing"
+      ],
+      "ipa": "/ˈkæriɪŋ/"
+    },
+    "handbag": {
+      "lemma": "handbag",
+      "pos": "noun",
+      "ko": "손가방, 핸드백",
+      "form": null,
+      "synonyms": [
+        "purse",
+        "bag"
+      ],
+      "ipa": "/ˈhændˌbæɡ/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "만들어진",
+      "form": "과거분사",
+      "synonyms": [
+        "crafted",
+        "fashioned"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "apparently": {
+      "lemma": "apparently",
+      "pos": "adverb",
+      "ko": "보아하니",
+      "form": null,
+      "synonyms": [
+        "seemingly",
+        "evidently"
+      ],
+      "ipa": "/əˈpɛrəntli/"
+    },
+    "hide": {
+      "lemma": "hide",
+      "pos": "noun",
+      "ko": "(짐승의) 가죽",
+      "form": null,
+      "synonyms": [
+        "skin",
+        "pelt",
+        "leather"
+      ],
+      "ipa": "/haɪd/"
+    },
+    "original": {
+      "lemma": "original",
+      "pos": "adjective",
+      "ko": "최초의, 원래의",
+      "form": null,
+      "synonyms": [
+        "first",
+        "earliest"
+      ],
+      "ipa": "/əˈrɪdʒənəl/"
+    },
+    "animal": {
+      "lemma": "animal",
+      "pos": "noun",
+      "ko": "동물",
+      "form": null,
+      "synonyms": [
+        "creature",
+        "beast"
+      ],
+      "ipa": "/ˈænəməl/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~한",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "adam": {
+      "lemma": "Adam",
+      "pos": "proper-noun",
+      "ko": "아담 (성경 속 최초의 인간, 동물에게 이름을 붙였다)",
+      "form": null,
+      "ipa": "/ˈædəm/"
+    },
+    "decided": {
+      "lemma": "decide",
+      "pos": "verb",
+      "ko": "결정했다",
+      "form": "과거형",
+      "synonyms": [
+        "chose",
+        "resolved"
+      ],
+      "ipa": "/ˌdɪˈsaɪdɪd/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "~라고 부르다",
+      "form": null,
+      "synonyms": [
+        "name",
+        "term"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "alligator": {
+      "lemma": "alligator",
+      "pos": "noun",
+      "ko": "악어 (앨리게이터)",
+      "form": null,
+      "synonyms": [
+        "crocodile"
+      ],
+      "ipa": "/ˈæləˌɡeɪtər/"
+    }
+  }
+}
