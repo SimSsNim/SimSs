@@ -1,0 +1,1136 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-13-L1-2",
+  "date": "2026-12-13",
+  "level": 1,
+  "title": "The Bull and the Goat",
+  "titleKo": "황소와 염소",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮김. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_24_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_24_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Susan Morin",
+    "durationSec": 371,
+    "startSec": 184,
+    "endSec": 251,
+    "note": "LibriVox The Aesop for Children, 24번 트랙(우화 93~96번 묶음, 6:11, 세 번째 우화) 중 해당 우화. 시작·끝 초는 앞뒤 우화 위치와 단어 수로 어림한 추정값"
+  },
+  "wordCount": 120,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "황소 한 마리가 한때 동굴로 들어가 사자에게서 도망쳤는데, 그 동굴은 염소지기들이 비바람 치는 날씨와 밤에 가축 떼를 들여놓던 곳이었다. 마침 염소 한 마리가 뒤에 남겨져 있었는데, 황소가 안으로 들어가자마자 이 염소가 머리를 숙이고 그에게 달려들어 뿔로 들이받았다. 사자가 아직 동굴 입구 밖을 어슬렁거리고 있었기 때문에, 황소는 그 모욕을 참을 수밖에 없었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "\"내가 너를 무서워해서 너의 비겁한 짓을 참는다고 생각하지 마라.\" 하고 그가 말했다. \"저 사자가 떠나면, 네가 잊지 못할 교훈을 가르쳐 주마.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "남의 곤경을 이용하는 것은 못된 짓이다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Bull once escaped from a Lion by entering a cave which the Goatherds used to house their flocks in stormy weather and at night.",
+      "ko": "황소 한 마리가 한때 동굴로 들어가 사자에게서 도망쳤는데, 그 동굴은 염소지기들이 비바람 치는 날씨와 밤에 가축 떼를 들여놓던 곳이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "It happened that one of the Goats had been left behind, and the Bull had no sooner got inside than this Goat lowered his head and made a rush at him, butting him with his horns.",
+      "ko": "마침 염소 한 마리가 뒤에 남겨져 있었는데, 황소가 안으로 들어가자마자 이 염소가 머리를 숙이고 그에게 달려들어 뿔로 들이받았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "As the Lion was still prowling outside the entrance to the cave, the Bull had to submit to the insult.",
+      "ko": "사자가 아직 동굴 입구 밖을 어슬렁거리고 있었기 때문에, 황소는 그 모욕을 참을 수밖에 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"Do not think,\" he said, \"that I submit to your cowardly treatment because I am afraid of you.",
+      "ko": "\"내가 너를 무서워해서 너의 비겁한 짓을 참는다고 생각하지 마라.\" 하고 그가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "When that Lion leaves, I'll teach you a lesson you won't forget.\"",
+      "ko": "\"저 사자가 떠나면, 네가 잊지 못할 교훈을 가르쳐 주마.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "It is wicked to take advantage of another's distress.",
+      "ko": "남의 곤경을 이용하는 것은 못된 짓이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "escape",
+      "pos": "verb",
+      "meaningKo": "도망치다, 벗어나다",
+      "ipa": "/ɪˈskeɪp/",
+      "synonyms": [
+        "flee",
+        "get away",
+        "run away"
+      ],
+      "matchText": "escaped",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The bird escaped from its cage.",
+        "ko": "새가 새장에서 빠져나갔다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "no sooner ~ than …",
+      "pos": "phrase",
+      "meaningKo": "~하자마자 …하다",
+      "ipa": "/noʊ ˈsunər ðæn/",
+      "synonyms": [
+        "as soon as",
+        "the moment"
+      ],
+      "matchText": "no sooner",
+      "sentenceId": "s2",
+      "example": {
+        "en": "I had no sooner sat down than the phone rang.",
+        "ko": "내가 앉자마자 전화가 울렸다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "prowl",
+      "pos": "verb",
+      "meaningKo": "(먹이를 찾아) 어슬렁거리다",
+      "ipa": "/praʊl/",
+      "synonyms": [
+        "roam",
+        "lurk",
+        "sneak around"
+      ],
+      "matchText": "prowling",
+      "sentenceId": "s3",
+      "example": {
+        "en": "A cat was prowling around the garden at night.",
+        "ko": "고양이 한 마리가 밤에 정원을 어슬렁거리고 있었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "submit to",
+      "pos": "phrasal-verb",
+      "meaningKo": "~에 굴복하다, ~을 (어쩔 수 없이) 참다",
+      "ipa": "/səbˈmɪt tu/",
+      "synonyms": [
+        "give in to",
+        "yield to",
+        "put up with"
+      ],
+      "matchText": "submit to",
+      "sentenceId": "s3",
+      "example": {
+        "en": "He refused to submit to the bully.",
+        "ko": "그는 괴롭히는 아이에게 굴복하기를 거부했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "take advantage of",
+      "pos": "idiom",
+      "meaningKo": "(남의 약점 등을) 이용하다",
+      "ipa": "/teɪk ədˈvæntɪdʒ ʌv/",
+      "synonyms": [
+        "exploit",
+        "use",
+        "profit from"
+      ],
+      "matchText": "take advantage of",
+      "sentenceId": "s6",
+      "example": {
+        "en": "Don't take advantage of your friend's kindness.",
+        "ko": "친구의 친절을 이용하지 마라."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Bull",
+          "role": "S",
+          "sub": false,
+          "ko": "황소 한 마리가"
+        },
+        {
+          "text": "once",
+          "role": "M",
+          "sub": false,
+          "ko": "한때"
+        },
+        {
+          "text": "escaped",
+          "role": "V",
+          "sub": false,
+          "ko": "도망쳤다"
+        },
+        {
+          "text": "from a Lion",
+          "role": "M",
+          "sub": false,
+          "ko": "사자에게서"
+        },
+        {
+          "text": "by entering a cave",
+          "role": "M",
+          "sub": false,
+          "ko": "동굴로 들어감으로써"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 동굴은"
+        },
+        {
+          "text": "the Goatherds",
+          "role": "S",
+          "sub": true,
+          "ko": "염소지기들이"
+        },
+        {
+          "text": "used to house",
+          "role": "V",
+          "sub": true,
+          "ko": "들여놓곤 했다"
+        },
+        {
+          "text": "their flocks",
+          "role": "O",
+          "sub": true,
+          "ko": "자기들의 가축 떼를"
+        },
+        {
+          "text": "in stormy weather and at night.",
+          "role": "M",
+          "sub": true,
+          "ko": "비바람 치는 날씨와 밤에"
+        }
+      ],
+      "skeleton": "A Bull escaped",
+      "explanation": "뼈대는 \"A Bull escaped\"(황소가 도망쳤다)예요. by entering a cave는 '동굴로 들어가서'라는 방법이고, which 뒤는 그 동굴을 설명하는 관계대명사절이에요. 여기서 house는 '집'이 아니라 '(가축을) 들여놓다'라는 동사예요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "As",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~ 때문에"
+        },
+        {
+          "text": "the Lion",
+          "role": "S",
+          "sub": true,
+          "ko": "사자가"
+        },
+        {
+          "text": "was still prowling",
+          "role": "V",
+          "sub": true,
+          "ko": "아직 어슬렁거리고 있었다"
+        },
+        {
+          "text": "outside the entrance to the cave,",
+          "role": "M",
+          "sub": true,
+          "ko": "동굴 입구 밖에서"
+        },
+        {
+          "text": "the Bull",
+          "role": "S",
+          "sub": false,
+          "ko": "황소는"
+        },
+        {
+          "text": "had to submit to",
+          "role": "V",
+          "sub": false,
+          "ko": "참아야 했다"
+        },
+        {
+          "text": "the insult.",
+          "role": "O",
+          "sub": false,
+          "ko": "그 모욕을"
+        }
+      ],
+      "skeleton": "the Bull had to submit to the insult",
+      "explanation": "As는 여기서 '~ 때문에'라는 이유를 나타내는 접속사예요. 앞의 부사절은 \"the Lion was still prowling\"(사자가 아직 어슬렁거리고 있었다)이고, 주절의 뼈대는 \"the Bull had to submit to the insult\"(황소는 모욕을 참아야 했다)예요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하면"
+        },
+        {
+          "text": "that Lion",
+          "role": "S",
+          "sub": true,
+          "ko": "저 사자가"
+        },
+        {
+          "text": "leaves,",
+          "role": "V",
+          "sub": true,
+          "ko": "떠나다"
+        },
+        {
+          "text": "I'll",
+          "role": "S",
+          "sub": false,
+          "ko": "나는 ~할 것이다"
+        },
+        {
+          "text": "teach",
+          "role": "V",
+          "sub": false,
+          "ko": "가르치다"
+        },
+        {
+          "text": "you",
+          "role": "IO",
+          "sub": false,
+          "ko": "너에게"
+        },
+        {
+          "text": "a lesson",
+          "role": "O",
+          "sub": false,
+          "ko": "교훈을"
+        },
+        {
+          "text": "you won't forget.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "네가 잊지 못할"
+        }
+      ],
+      "skeleton": "I'll teach you a lesson",
+      "explanation": "뼈대는 \"I'll teach you a lesson\"(너에게 교훈을 가르쳐 주겠다)으로, teach + 사람 + 무엇의 4형식이에요. you won't forget은 lesson을 꾸며 주는 말(관계대명사 that이 생략됨)이에요. When절은 미래의 일이지만 현재형 leaves를 써요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "no sooner ~ than …: ~하자마자 …했다",
+      "tags": [
+        "접속사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "had no sooner got inside than"
+      ],
+      "explanation": "'had no sooner + 과거분사 + than + 과거'는 '~하자마자 곧 …했다'라는 뜻이에요. 황소가 동굴에 들어가자마자 염소가 달려들었다는 말이에요.",
+      "example": {
+        "en": "She had no sooner left than it began to rain.",
+        "ko": "그녀가 떠나자마자 비가 오기 시작했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "used to + 동사원형: ~하곤 했다",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "used to house"
+      ],
+      "explanation": "'used to + 동사원형'은 과거에 늘 하던 일을 나타내요. 염소지기들이 그 동굴에 가축을 들여놓곤 했다는 뜻이에요. 여기서 house는 동사예요.",
+      "example": {
+        "en": "My grandfather used to walk to school.",
+        "ko": "우리 할아버지는 걸어서 학교에 다니시곤 했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "가주어 It ~ to부정사",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "It is wicked to take advantage"
+      ],
+      "explanation": "It은 뜻이 없는 가짜 주어이고, 진짜 주어는 뒤의 to take advantage of ~(~을 이용하는 것)예요. 긴 주어를 뒤로 보내고 It을 앞에 써요.",
+      "example": {
+        "en": "It is fun to learn English.",
+        "ko": "영어를 배우는 것은 재미있다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "bull": {
+      "lemma": "bull",
+      "pos": "noun",
+      "ko": "황소",
+      "form": null,
+      "synonyms": [
+        "ox"
+      ],
+      "ipa": "/bʊl/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한때, 언젠가",
+      "form": null,
+      "synonyms": [
+        "formerly"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "escaped": {
+      "lemma": "escape",
+      "pos": "verb",
+      "ko": "도망치다",
+      "form": "과거형",
+      "synonyms": [
+        "flee",
+        "get away"
+      ],
+      "ipa": "/ɪˈskeɪpt/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에게서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "lion": {
+      "lemma": "lion",
+      "pos": "noun",
+      "ko": "사자",
+      "form": null,
+      "ipa": "/ˈlaɪən/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~함으로써 (방법)",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "entering": {
+      "lemma": "enter",
+      "pos": "verb",
+      "ko": "들어가다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "go into"
+      ],
+      "ipa": "/ˈɛntərɪŋ/"
+    },
+    "cave": {
+      "lemma": "cave",
+      "pos": "noun",
+      "ko": "동굴",
+      "form": null,
+      "synonyms": [
+        "cavern",
+        "den"
+      ],
+      "ipa": "/keɪv/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것은, ~하는",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "goatherds": {
+      "lemma": "goatherd",
+      "pos": "noun",
+      "ko": "염소지기",
+      "form": "복수형",
+      "synonyms": [
+        "herdsman",
+        "shepherd"
+      ],
+      "ipa": "/ˈɡoʊtˌhɝdz/"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "auxiliary",
+      "ko": "(used to) ~하곤 했다",
+      "form": "과거형",
+      "ipa": "/juːzd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하는 것, ~로 (to부정사·방향)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "verb",
+      "ko": "(가축을) 들여놓다, 머물게 하다",
+      "form": null,
+      "synonyms": [
+        "shelter",
+        "keep"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "their": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "flocks": {
+      "lemma": "flock",
+      "pos": "noun",
+      "ko": "가축 떼",
+      "form": "복수형",
+      "synonyms": [
+        "herd",
+        "group"
+      ],
+      "ipa": "/flɑːks/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 속에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "stormy": {
+      "lemma": "stormy",
+      "pos": "adjective",
+      "ko": "폭풍우 치는",
+      "form": null,
+      "synonyms": [
+        "rainy",
+        "wild"
+      ],
+      "ipa": "/ˈstɔːrmi/"
+    },
+    "weather": {
+      "lemma": "weather",
+      "pos": "noun",
+      "ko": "날씨",
+      "form": null,
+      "ipa": "/ˈwɛðər/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (시간·장소)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "ko": "밤",
+      "form": null,
+      "ipa": "/naɪt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "(It happened that ~) 막연한 주어, 가주어",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "happened": {
+      "lemma": "happen",
+      "pos": "verb",
+      "ko": "(마침) ~하게 되다",
+      "form": "과거형",
+      "synonyms": [
+        "chance",
+        "occur"
+      ],
+      "ipa": "/ˈhæpənd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것; 저 (that Lion)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나, 한 마리",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~ 중의, ~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "goats": {
+      "lemma": "goat",
+      "pos": "noun",
+      "ko": "염소",
+      "form": "복수형",
+      "ipa": "/ɡoʊts/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(수동태) ~되었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "남겨 두다",
+      "form": "과거분사",
+      "synonyms": [
+        "abandon"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "behind": {
+      "lemma": "behind",
+      "pos": "adverb",
+      "ko": "뒤에",
+      "form": null,
+      "ipa": "/bɪˈhaɪnd/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "adverb",
+      "ko": "(no sooner) ~하자마자",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "sooner": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "더 빨리 (no sooner ~ than)",
+      "form": "비교급",
+      "synonyms": [
+        "earlier"
+      ],
+      "ipa": "/ˈsuːnər/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "가다, 들어가다 (got inside)",
+      "form": "과거분사",
+      "synonyms": [
+        "went"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "inside": {
+      "lemma": "inside",
+      "pos": "adverb",
+      "ko": "안으로",
+      "form": null,
+      "synonyms": [
+        "in",
+        "within"
+      ],
+      "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "(no sooner ~ than) ~하자마자",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "goat": {
+      "lemma": "goat",
+      "pos": "noun",
+      "ko": "염소",
+      "form": null,
+      "ipa": "/ɡoʊt/"
+    },
+    "lowered": {
+      "lemma": "lower",
+      "pos": "verb",
+      "ko": "낮추다, 숙이다",
+      "form": "과거형",
+      "synonyms": [
+        "drop",
+        "bow"
+      ],
+      "ipa": "/ˈloʊərd/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리",
+      "form": null,
+      "ipa": "/hɛd/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "하다 (made a rush: 달려들었다)",
+      "form": "과거형",
+      "ipa": "/meɪd/"
+    },
+    "rush": {
+      "lemma": "rush",
+      "pos": "noun",
+      "ko": "돌진",
+      "form": null,
+      "synonyms": [
+        "charge",
+        "dash"
+      ],
+      "ipa": "/rʌʃ/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "butting": {
+      "lemma": "butt",
+      "pos": "verb",
+      "ko": "(머리·뿔로) 들이받다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "ram",
+        "hit"
+      ],
+      "ipa": "/ˈbʌtɪŋ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "horns": {
+      "lemma": "horn",
+      "pos": "noun",
+      "ko": "뿔",
+      "form": "복수형",
+      "ipa": "/hɔːrnz/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(과거진행) ~하고 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "아직, 여전히",
+      "form": null,
+      "synonyms": [
+        "yet"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "prowling": {
+      "lemma": "prowl",
+      "pos": "verb",
+      "ko": "어슬렁거리다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "roam",
+        "lurk"
+      ],
+      "ipa": "/ˈpraʊlɪŋ/"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "preposition",
+      "ko": "~ 밖에",
+      "form": null,
+      "ipa": "/ˈaʊtˈsaɪd/"
+    },
+    "entrance": {
+      "lemma": "entrance",
+      "pos": "noun",
+      "ko": "입구",
+      "form": null,
+      "synonyms": [
+        "doorway",
+        "opening"
+      ],
+      "ipa": "/ˈɛntrəns/"
+    },
+    "submit": {
+      "lemma": "submit",
+      "pos": "verb",
+      "ko": "굴복하다, 참다 (submit to)",
+      "form": null,
+      "synonyms": [
+        "yield",
+        "give in"
+      ],
+      "ipa": "/səbˈmɪt/"
+    },
+    "insult": {
+      "lemma": "insult",
+      "pos": "noun",
+      "ko": "모욕",
+      "form": null,
+      "synonyms": [
+        "offense",
+        "affront"
+      ],
+      "ipa": "/ˌɪnˈsʌlt/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정 명령문) Do not ~: ~하지 마라",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다 (부정)",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": null,
+      "synonyms": [
+        "believe",
+        "suppose"
+      ],
+      "ipa": "/θɪŋk/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "ipa": "/sɛd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "your": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "cowardly": {
+      "lemma": "cowardly",
+      "pos": "adjective",
+      "ko": "비겁한",
+      "form": null,
+      "synonyms": [
+        "spineless",
+        "mean"
+      ],
+      "ipa": "/ˈkaʊərdli/"
+    },
+    "treatment": {
+      "lemma": "treatment",
+      "pos": "noun",
+      "ko": "대우, 짓",
+      "form": null,
+      "synonyms": [
+        "handling",
+        "behavior"
+      ],
+      "ipa": "/ˈtriːtmənt/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재",
+      "ipa": "/æm/"
+    },
+    "afraid": {
+      "lemma": "afraid",
+      "pos": "adjective",
+      "ko": "두려워하는",
+      "form": null,
+      "synonyms": [
+        "scared",
+        "frightened"
+      ],
+      "ipa": "/əˈfreɪd/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너를",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때, ~하면",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "leaves": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "떠나다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "go away",
+        "depart"
+      ],
+      "ipa": "/liːvz/"
+    },
+    "i'll": {
+      "lemma": "I will",
+      "pos": "auxiliary",
+      "ko": "나는 ~할 것이다",
+      "form": "줄임말",
+      "ipa": "/aɪl/"
+    },
+    "teach": {
+      "lemma": "teach",
+      "pos": "verb",
+      "ko": "가르치다",
+      "form": null,
+      "synonyms": [
+        "show",
+        "instruct"
+      ],
+      "ipa": "/tiːtʃ/"
+    },
+    "lesson": {
+      "lemma": "lesson",
+      "pos": "noun",
+      "ko": "교훈",
+      "form": null,
+      "synonyms": [
+        "moral",
+        "warning"
+      ],
+      "ipa": "/ˈlɛsən/"
+    },
+    "won't": {
+      "lemma": "will not",
+      "pos": "auxiliary",
+      "ko": "~하지 않을 것이다",
+      "form": "줄임말",
+      "ipa": "/woʊnt/"
+    },
+    "forget": {
+      "lemma": "forget",
+      "pos": "verb",
+      "ko": "잊다",
+      "form": null,
+      "ipa": "/fərˈɡɛt/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수 현재",
+      "ipa": "/ɪz/"
+    },
+    "wicked": {
+      "lemma": "wicked",
+      "pos": "adjective",
+      "ko": "못된, 사악한",
+      "form": null,
+      "synonyms": [
+        "evil",
+        "wrong",
+        "cruel"
+      ],
+      "ipa": "/ˈwɪkəd/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take advantage of) 이용하다",
+      "form": null,
+      "ipa": "/teɪk/"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "ko": "이점 (take advantage of: 이용하다)",
+      "form": null,
+      "synonyms": [
+        "benefit"
+      ],
+      "ipa": "/ædˈvæntɪdʒ/"
+    },
+    "another's": {
+      "lemma": "another",
+      "pos": "pronoun",
+      "ko": "다른 이의",
+      "form": "소유격",
+      "ipa": "/əˈnʌðərz/"
+    },
+    "distress": {
+      "lemma": "distress",
+      "pos": "noun",
+      "ko": "곤경, 고통",
+      "form": null,
+      "synonyms": [
+        "trouble",
+        "misery"
+      ],
+      "ipa": "/dɪˈstrɛs/"
+    }
+  }
+}
