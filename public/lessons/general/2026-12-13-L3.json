@@ -1,0 +1,1642 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-13-L3",
+  "date": "2026-12-13",
+  "level": 3,
+  "title": "The Fox and the Horse",
+  "titleKo": "여우와 말",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy-tale",
+    "animals"
+  ],
+  "source": {
+    "work": "Grimms' Fairy Tales (The Fox and the Horse)",
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Edgar Taylor and Marian Edwardes",
+    "year": 1823,
+    "edition": "Project Gutenberg #2591",
+    "url": "https://www.gutenberg.org/ebooks/2591",
+    "license": "public-domain",
+    "excerptNote": "'The Fox and the Horse'(「여우와 말」, 원제 Der Fuchs und das Pferd) 첫 두 단락 전체와 셋째 단락의 첫 문장 (‘A farmer had a horse…’부터 ‘…and pretend to be dead.’까지, 220단어). 늙었다고 쫓겨난 말이 숲에서 여우를 만나 하소연하고, 여우가 '죽은 척하라'고 일러 주는 장면까지 (여우가 사자를 꾀러 가는 다음 문장부터는 뺌). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg2591.txt)에서 가져왔고 줄바꿈만 공백 하나로 이음. 작은따옴표(‘ ’), 쌍점·쌍반점, 소문자로 이어지는 ‘that? he knows’, woe-begone 표기는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/grimms_english_librivox/grimm_47_foxhorse.mp3",
+    "mp3Low": "https://www.archive.org/download/grimms_english_librivox/grimm_47_foxhorse_64kb.mp3",
+    "pageUrl": "https://librivox.org/fairy-tales-by-the-brothers-grimm/",
+    "reader": "Philip Kolterman",
+    "durationSec": 207,
+    "startSec": 12,
+    "endSec": 100,
+    "note": "LibriVox Grimms' Fairy Tales (Version 1, 낭독 대본 PG #2591), 트랙 47 'The Fox and the Horse'(전체 3:27, 낭독 Philip Kolterman). 지문은 이야기 앞부분으로, 안내 멘트·제목 뒤 약 0:12~1:40 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 220,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "한 농부에게 오랫동안 훌륭하고 충실하게 일해 온 말이 한 마리 있었다. 하지만 말이 이제 너무 늙어 일을 할 수 없게 되자, 농부는 더 이상 먹이를 주려 하지 않고 이렇게 말했다. ‘이제 네가 필요 없으니 내 마구간에서 나가거라. 네가 사자보다 힘이 세지기 전까지는 다시 받아 주지 않겠다.’ 그러고는 문을 열고 말을 내쫓아 버렸다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "불쌍한 말은 몹시 우울해서, 차가운 바람과 비를 피할 작은 쉼터라도 찾으며 숲속을 이리저리 헤맸다. 이윽고 여우 한 마리가 말을 만나 물었다. ‘친구, 무슨 일이야? 왜 그렇게 고개를 푹 숙이고 외롭고 처량한 얼굴을 하고 있니?’ ‘아!’ 말이 대답했다. ‘정의와 탐욕은 결코 한 집에 함께 살지 않는구나. 우리 주인은 내가 그 오랜 세월 동안 자기를 위해 해 준 일을 다 잊어버렸어. 내가 더는 일을 못 한다고 나를 내쫓고는, 내가 사자보다 힘이 세지지 않으면 다시 받아 주지 않겠대. 내가 그렇게 될 가망이 어디 있겠니? 주인도 내게 아무 가망이 없다는 걸 알아. 그렇지 않으면 그런 말을 하지 않았을 거야.’"
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "그러자 여우는 기운을 내라고 말하며 이렇게 일렀다. ‘내가 도와줄게. 저기 누워서 몸을 아주 뻣뻣하게 쭉 펴고 죽은 척하고 있어.’"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work; so the farmer would give him nothing more to eat, and said, ‘I want you no longer, so take yourself off out of my stable; I shall not take you back again until you are stronger than a lion.’",
+      "ko": "한 농부에게 오랫동안 훌륭하고 충실하게 일해 온 말이 한 마리 있었다. 하지만 말이 이제 너무 늙어 일을 할 수 없게 되자, 농부는 더 이상 먹이를 주려 하지 않고 이렇게 말했다. ‘이제 네가 필요 없으니 내 마구간에서 나가거라. 네가 사자보다 힘이 세지기 전까지는 다시 받아 주지 않겠다.’",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Then he opened the door and turned him adrift.",
+      "ko": "그러고는 문을 열고 말을 내쫓아 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "The poor horse was very melancholy, and wandered up and down in the wood, seeking some little shelter from the cold wind and rain.",
+      "ko": "불쌍한 말은 몹시 우울해서, 차가운 바람과 비를 피할 작은 쉼터라도 찾으며 숲속을 이리저리 헤맸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Presently a fox met him: ‘What’s the matter, my friend?’ said he, ‘why do you hang down your head and look so lonely and woe-begone?’",
+      "ko": "이윽고 여우 한 마리가 말을 만나 물었다. ‘친구, 무슨 일이야? 왜 그렇게 고개를 푹 숙이고 외롭고 처량한 얼굴을 하고 있니?’",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "‘Ah!’ replied the horse, ‘justice and avarice never dwell in one house; my master has forgotten all that I have done for him so many years, and because I can no longer work he has turned me adrift, and says unless I become stronger than a lion he will not take me back again; what chance can I have of that? he knows I have none, or he would not talk so.’",
+      "ko": "‘아!’ 말이 대답했다. ‘정의와 탐욕은 결코 한 집에 함께 살지 않는구나. 우리 주인은 내가 그 오랜 세월 동안 자기를 위해 해 준 일을 다 잊어버렸어. 내가 더는 일을 못 한다고 나를 내쫓고는, 내가 사자보다 힘이 세지지 않으면 다시 받아 주지 않겠대. 내가 그렇게 될 가망이 어디 있겠니? 주인도 내게 아무 가망이 없다는 걸 알아. 그렇지 않으면 그런 말을 하지 않았을 거야.’",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "However, the fox bid him be of good cheer, and said, ‘I will help you; lie down there, stretch yourself out quite stiff, and pretend to be dead.’",
+      "ko": "그러자 여우는 기운을 내라고 말하며 이렇게 일렀다. ‘내가 도와줄게. 저기 누워서 몸을 아주 뻣뻣하게 쭉 펴고 죽은 척하고 있어.’",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "faithful",
+      "pos": "adjective",
+      "meaningKo": "충실한, 성실한",
+      "ipa": "/ˈfeɪθfəl/",
+      "synonyms": [
+        "loyal",
+        "devoted",
+        "trusty"
+      ],
+      "matchText": "faithful",
+      "sentenceId": "s1",
+      "example": {
+        "en": "My grandfather had a faithful dog that followed him everywhere.",
+        "ko": "할아버지에게는 어디든 따라다니는 충실한 개가 있었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "turn adrift",
+      "pos": "phrase",
+      "meaningKo": "(돌봐 주지 않고) 내쫓다, 내버리다",
+      "ipa": "/tɜrn əˈdrɪft/",
+      "synonyms": [
+        "cast out",
+        "abandon",
+        "throw out"
+      ],
+      "matchText": "turned him adrift",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The old sailor was turned adrift when the company closed.",
+        "ko": "회사가 문을 닫자 늙은 선원은 거리로 내쫓겼다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "melancholy",
+      "pos": "adjective",
+      "meaningKo": "우울한, 서글픈",
+      "ipa": "/ˈmɛlənˌkɑli/",
+      "synonyms": [
+        "sad",
+        "gloomy",
+        "sorrowful"
+      ],
+      "matchText": "melancholy",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The rainy weather made her feel melancholy.",
+        "ko": "비 오는 날씨에 그녀는 우울해졌다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "hang down one's head",
+      "pos": "idiom",
+      "meaningKo": "(풀이 죽어) 고개를 숙이다",
+      "ipa": "/hæŋ daʊn wʌnz hɛd/",
+      "synonyms": [
+        "look down",
+        "droop"
+      ],
+      "matchText": "hang down your head",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Don't hang down your head; everyone makes mistakes.",
+        "ko": "고개 숙이지 마. 누구나 실수는 해."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "be of good cheer",
+      "pos": "idiom",
+      "meaningKo": "기운을 내다, 용기를 내다",
+      "ipa": "/bi əv ɡʊd tʃɪr/",
+      "synonyms": [
+        "cheer up",
+        "take heart",
+        "keep your spirits up"
+      ],
+      "matchText": "be of good cheer",
+      "sentenceId": "s6",
+      "example": {
+        "en": "Be of good cheer; the storm will soon pass.",
+        "ko": "기운 내. 폭풍은 곧 지나갈 거야."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "Then",
+          "role": "M",
+          "sub": false,
+          "ko": "그러고는"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "opened",
+          "role": "V",
+          "sub": false,
+          "ko": "열었다"
+        },
+        {
+          "text": "the door",
+          "role": "O",
+          "sub": false,
+          "ko": "문을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "turned",
+          "role": "V",
+          "sub": false,
+          "ko": "(내)몰았다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그를"
+        },
+        {
+          "text": "adrift.",
+          "role": "OC",
+          "sub": false,
+          "ko": "정처 없이 떠돌게"
+        }
+      ],
+      "skeleton": "he opened the door and turned him adrift",
+      "explanation": "주어 he 하나에 동사 두 개(opened, turned)가 and로 이어진 문장이다. turn him adrift는 'turn + 목적어 + 보어' 구조로 '그를 떠돌이 신세로 만들다', 즉 '내쫓다'라는 뜻이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "The poor horse",
+          "role": "S",
+          "sub": false,
+          "ko": "불쌍한 말은"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "very melancholy,",
+          "role": "C",
+          "sub": false,
+          "ko": "몹시 우울한"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "wandered",
+          "role": "V",
+          "sub": false,
+          "ko": "헤맸다"
+        },
+        {
+          "text": "up and down",
+          "role": "M",
+          "sub": false,
+          "ko": "이리저리"
+        },
+        {
+          "text": "in the wood,",
+          "role": "M",
+          "sub": false,
+          "ko": "숲속에서"
+        },
+        {
+          "text": "seeking some little shelter",
+          "role": "M",
+          "sub": false,
+          "ko": "작은 쉼터를 찾으면서"
+        },
+        {
+          "text": "from the cold wind and rain.",
+          "role": "M",
+          "sub": false,
+          "ko": "차가운 바람과 비를 피할"
+        }
+      ],
+      "skeleton": "The poor horse was melancholy and wandered",
+      "explanation": "앞부분은 '주어 + be동사 + 보어(melancholy)', 뒷부분은 '주어 + 동사(wandered)'다. seeking 이하는 '~을 찾으면서'라는 뜻의 분사구문으로, 헤매는 동안 동시에 하는 일을 덧붙인다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "However,",
+          "role": "M",
+          "sub": false,
+          "ko": "그러자(하지만)"
+        },
+        {
+          "text": "the fox",
+          "role": "S",
+          "sub": false,
+          "ko": "여우는"
+        },
+        {
+          "text": "bid",
+          "role": "V",
+          "sub": false,
+          "ko": "~하라고 말했다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그에게"
+        },
+        {
+          "text": "be of good cheer,",
+          "role": "OC",
+          "sub": false,
+          "ko": "기운을 내라고"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "said,",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "‘I will help you;",
+          "role": "O",
+          "sub": false,
+          "ko": "'내가 도와줄게"
+        },
+        {
+          "text": "lie down there,",
+          "role": "O",
+          "sub": false,
+          "ko": "저기 누워"
+        },
+        {
+          "text": "stretch yourself out quite stiff,",
+          "role": "O",
+          "sub": false,
+          "ko": "몸을 아주 뻣뻣하게 쭉 펴고"
+        },
+        {
+          "text": "and pretend to be dead.’",
+          "role": "O",
+          "sub": false,
+          "ko": "죽은 척해'"
+        }
+      ],
+      "skeleton": "the fox bid him be of good cheer, and said ‘…’",
+      "explanation": "bid는 'bid + 목적어 + 동사원형' 형태로 '~에게 …하라고 말하다(명령하다)'라는 뜻이다(옛 과거형 bid). 따옴표 안은 said의 목적어로, 명령문 세 개(lie, stretch, pretend)가 이어진다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "비교급 + than: stronger than a lion",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "stronger than a lion"
+      ],
+      "explanation": "'형용사-er + than'은 '~보다 더 …한'이라는 비교급 표현이다. strong → stronger. 농부가 말에게 '사자보다 힘이 세지면' 다시 받아 주겠다고 한 것은 절대 불가능한 조건을 단 것이다.",
+      "example": {
+        "en": "My brother is taller than my father.",
+        "ko": "우리 형은 아버지보다 키가 크다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "현재완료: has forgotten / has turned",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "has forgotten",
+        "has turned me adrift"
+      ],
+      "explanation": "'have/has + 과거분사'는 과거의 일이 지금까지 영향을 미칠 때 쓴다. has forgotten은 '(예전에 잊어서) 지금 기억하지 못한다', has turned me adrift는 '(나를 내쫓아서) 지금 나는 집이 없다'는 뜻을 담는다.",
+      "example": {
+        "en": "I have lost my key, so I can't open the door.",
+        "ko": "열쇠를 잃어버려서 문을 열 수가 없어."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "pretend to + 동사원형: ~하는 척하다",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "pretend to be dead"
+      ],
+      "explanation": "pretend 뒤에는 to부정사가 와서 '~하는 척하다'라는 뜻이 된다. pretend to be dead는 '죽은 척하다'. 앞의 lie, stretch와 함께 명령문으로 쓰였다.",
+      "example": {
+        "en": "He pretended to be asleep when his mother came in.",
+        "ko": "엄마가 들어오자 그는 자는 척했다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "farmer": {
+      "lemma": "farmer",
+      "pos": "noun",
+      "ko": "농부",
+      "form": null,
+      "synonyms": [
+        "grower",
+        "peasant"
+      ],
+      "ipa": "/ˈfɑːrmər/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다; (had been) ~였었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "horse": {
+      "lemma": "horse",
+      "pos": "noun",
+      "ko": "말",
+      "form": null,
+      "synonyms": [
+        "steed",
+        "mount"
+      ],
+      "ipa": "/hɔːrs/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~한; 그것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다 (had been: ~였었다)",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "한 (모음 앞 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "excellent": {
+      "lemma": "excellent",
+      "pos": "adjective",
+      "ko": "훌륭한, 뛰어난",
+      "form": null,
+      "synonyms": [
+        "outstanding",
+        "fine",
+        "superb"
+      ],
+      "ipa": "/ˈɛksələnt/"
+    },
+    "faithful": {
+      "lemma": "faithful",
+      "pos": "adjective",
+      "ko": "충실한, 성실한",
+      "form": null,
+      "synonyms": [
+        "loyal",
+        "devoted",
+        "trusty"
+      ],
+      "ipa": "/ˈfeɪθfəl/"
+    },
+    "servant": {
+      "lemma": "servant",
+      "pos": "noun",
+      "ko": "하인, 일꾼",
+      "form": null,
+      "synonyms": [
+        "helper",
+        "attendant"
+      ],
+      "ipa": "/ˈsɜːrvənt/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게; ~하기 위해 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만, 그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그, 그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다, ~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 지금",
+      "form": null,
+      "synonyms": [
+        "at present",
+        "by now"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "grown": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "(was grown: ~하게 되었다) 자라다, 되다",
+      "form": "과거분사",
+      "synonyms": [
+        "become",
+        "get"
+      ],
+      "ipa": "/ɡroʊn/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "너무 (too ~ to …: 너무 ~해서 …할 수 없는)",
+      "form": null,
+      "synonyms": [
+        "overly",
+        "excessively"
+      ],
+      "ipa": "/tuː/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은, 나이 든",
+      "form": null,
+      "synonyms": [
+        "aged",
+        "elderly"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "verb",
+      "ko": "일하다",
+      "form": null,
+      "synonyms": [
+        "labor",
+        "toil"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그래서; 그렇게",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~하려고 했다 (과거의 의지)",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다",
+      "form": null,
+      "synonyms": [
+        "provide",
+        "hand"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 (~않다)",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adjective",
+      "ko": "더 많은, 그 이상의",
+      "form": null,
+      "synonyms": [
+        "further",
+        "additional"
+      ],
+      "ipa": "/mɔːr/"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": null,
+      "synonyms": [
+        "feed",
+        "consume"
+      ],
+      "ipa": "/iːt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "stated"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나, 나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "want": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하다, 필요로 하다",
+      "form": null,
+      "synonyms": [
+        "need",
+        "wish for"
+      ],
+      "ipa": "/wɑːnt/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너를",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "adverb",
+      "ko": "(no longer) 더 이상 ~않다",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "longer": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "(no longer) 더 이상",
+      "form": "비교급",
+      "ipa": "/ˈlɔːŋɡər/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take oneself off) 떠나다; (take back) 다시 받아들이다",
+      "form": null,
+      "synonyms": [
+        "remove",
+        "accept"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "yourself": {
+      "lemma": "yourself",
+      "pos": "pronoun",
+      "ko": "너 자신",
+      "form": null,
+      "ipa": "/jərˈsɛlf/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "떠나서, 떨어져서",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의; (out of) ~에서 밖으로",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "stable": {
+      "lemma": "stable",
+      "pos": "noun",
+      "ko": "마구간",
+      "form": null,
+      "synonyms": [
+        "barn",
+        "stall"
+      ],
+      "ipa": "/ˈsteɪbəl/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (1인칭 미래)",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다, 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "다시, 되돌려",
+      "form": null,
+      "ipa": "/bæk/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "synonyms": [
+        "once more",
+        "anew"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "until": {
+      "lemma": "until",
+      "pos": "conjunction",
+      "ko": "~할 때까지",
+      "form": null,
+      "ipa": "/ənˈtɪl/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "현재형(2인칭)",
+      "ipa": "/ɑːr/"
+    },
+    "stronger": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "ko": "더 힘센, 더 강한",
+      "form": "비교급",
+      "synonyms": [
+        "mightier",
+        "more powerful"
+      ],
+      "ipa": "/ˈstrɔːŋər/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "lion": {
+      "lemma": "lion",
+      "pos": "noun",
+      "ko": "사자",
+      "form": null,
+      "synonyms": [
+        "big cat"
+      ],
+      "ipa": "/ˈlaɪən/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러고는, 그다음에",
+      "form": null,
+      "synonyms": [
+        "next",
+        "after that"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "opened": {
+      "lemma": "open",
+      "pos": "verb",
+      "ko": "열었다",
+      "form": "과거형",
+      "synonyms": [
+        "unlocked",
+        "unbarred"
+      ],
+      "ipa": "/ˈoʊpənd/"
+    },
+    "door": {
+      "lemma": "door",
+      "pos": "noun",
+      "ko": "문",
+      "form": null,
+      "synonyms": [
+        "gate",
+        "entrance"
+      ],
+      "ipa": "/dɔːr/"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "(turn adrift) 내쫓다, 내몰다",
+      "form": "과거형",
+      "synonyms": [
+        "drove",
+        "sent"
+      ],
+      "ipa": "/tɜːrnd/"
+    },
+    "adrift": {
+      "lemma": "adrift",
+      "pos": "adverb",
+      "ko": "정처 없이 떠돌게, 버려진 채로",
+      "form": null,
+      "synonyms": [
+        "astray",
+        "homeless",
+        "loose"
+      ],
+      "ipa": "/əˈdrɪft/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "불쌍한, 가엾은",
+      "form": null,
+      "synonyms": [
+        "pitiful",
+        "unfortunate",
+        "wretched"
+      ],
+      "ipa": "/puːr/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우, 몹시",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "melancholy": {
+      "lemma": "melancholy",
+      "pos": "adjective",
+      "ko": "우울한, 서글픈",
+      "form": null,
+      "synonyms": [
+        "sad",
+        "gloomy",
+        "sorrowful"
+      ],
+      "ipa": "/ˈmɛlənˌkɑːli/"
+    },
+    "wandered": {
+      "lemma": "wander",
+      "pos": "verb",
+      "ko": "헤맸다, 돌아다녔다",
+      "form": "과거형",
+      "synonyms": [
+        "roamed",
+        "strayed",
+        "drifted"
+      ],
+      "ipa": "/ˈwɑːndərd/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(up and down) 이리저리, 여기저기",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로; (up and down) 이리저리",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "forest",
+        "woodland"
+      ],
+      "ipa": "/wʊd/"
+    },
+    "seeking": {
+      "lemma": "seek",
+      "pos": "verb",
+      "ko": "찾으면서",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "looking for",
+        "searching for"
+      ],
+      "ipa": "/ˈsiːkɪŋ/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "어떤, 약간의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은, 조그만",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "shelter": {
+      "lemma": "shelter",
+      "pos": "noun",
+      "ko": "피난처, 쉼터",
+      "form": null,
+      "synonyms": [
+        "refuge",
+        "cover",
+        "protection"
+      ],
+      "ipa": "/ˈʃɛltər/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~으로부터 (피해서)",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "ko": "차가운, 추운",
+      "form": null,
+      "synonyms": [
+        "chilly",
+        "icy"
+      ],
+      "ipa": "/koʊld/"
+    },
+    "wind": {
+      "lemma": "wind",
+      "pos": "noun",
+      "ko": "바람",
+      "form": null,
+      "synonyms": [
+        "breeze",
+        "gale"
+      ],
+      "ipa": "/waɪnd/"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "noun",
+      "ko": "비",
+      "form": null,
+      "synonyms": [
+        "shower",
+        "downpour"
+      ],
+      "ipa": "/reɪn/"
+    },
+    "presently": {
+      "lemma": "presently",
+      "pos": "adverb",
+      "ko": "이윽고, 곧",
+      "form": null,
+      "synonyms": [
+        "soon",
+        "shortly",
+        "before long"
+      ],
+      "ipa": "/ˈprɛzəntli/"
+    },
+    "fox": {
+      "lemma": "fox",
+      "pos": "noun",
+      "ko": "여우",
+      "form": null,
+      "synonyms": [
+        "vixen"
+      ],
+      "ipa": "/fɑːks/"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만났다",
+      "form": "과거형",
+      "synonyms": [
+        "encountered",
+        "came across"
+      ],
+      "ipa": "/mɛt/"
+    },
+    "what's": {
+      "lemma": "what is",
+      "pos": "phrase",
+      "ko": "무엇이 ~인가 (what is의 줄임)",
+      "form": "줄임말",
+      "ipa": "/wʌts/"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "noun",
+      "ko": "(the matter) 문제, 곤란한 일",
+      "form": null,
+      "synonyms": [
+        "trouble",
+        "problem"
+      ],
+      "ipa": "/ˈmætər/"
+    },
+    "friend": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": null,
+      "synonyms": [
+        "pal",
+        "companion"
+      ],
+      "ipa": "/frɛnd/"
+    },
+    "why": {
+      "lemma": "why",
+      "pos": "adverb",
+      "ko": "왜",
+      "form": null,
+      "ipa": "/waɪ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(의문문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "hang": {
+      "lemma": "hang",
+      "pos": "verb",
+      "ko": "(hang down one's head) 고개를 떨구다",
+      "form": null,
+      "synonyms": [
+        "droop",
+        "lower"
+      ],
+      "ipa": "/hæŋ/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리, 고개",
+      "form": null,
+      "ipa": "/hɛd/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "~하게 보이다",
+      "form": null,
+      "synonyms": [
+        "appear",
+        "seem"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "lonely": {
+      "lemma": "lonely",
+      "pos": "adjective",
+      "ko": "외로운, 쓸쓸한",
+      "form": null,
+      "synonyms": [
+        "lonesome",
+        "forlorn",
+        "solitary"
+      ],
+      "ipa": "/ˈloʊnli/"
+    },
+    "woe-begone": {
+      "lemma": "woebegone",
+      "pos": "adjective",
+      "ko": "슬픔에 잠긴, 처량한",
+      "form": null,
+      "synonyms": [
+        "miserable",
+        "sorrowful",
+        "dejected"
+      ],
+      "ipa": "/ˈwoʊbɪˌɡɔn/"
+    },
+    "ah": {
+      "lemma": "ah",
+      "pos": "interjection",
+      "ko": "아! (탄식)",
+      "form": null,
+      "ipa": "/ɑː/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답했다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "justice": {
+      "lemma": "justice",
+      "pos": "noun",
+      "ko": "정의, 공정",
+      "form": null,
+      "synonyms": [
+        "fairness",
+        "righteousness"
+      ],
+      "ipa": "/ˈdʒʌstəs/"
+    },
+    "avarice": {
+      "lemma": "avarice",
+      "pos": "noun",
+      "ko": "탐욕, 욕심",
+      "form": null,
+      "synonyms": [
+        "greed",
+        "covetousness"
+      ],
+      "ipa": "/ˈævərəs/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "dwell": {
+      "lemma": "dwell",
+      "pos": "verb",
+      "ko": "살다, 거주하다",
+      "form": null,
+      "synonyms": [
+        "live",
+        "reside",
+        "abide"
+      ],
+      "ipa": "/dwɛl/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "하나의, 같은 (one house: 한 집)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "home",
+        "household"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "noun",
+      "ko": "주인",
+      "form": null,
+      "synonyms": [
+        "owner",
+        "boss"
+      ],
+      "ipa": "/ˈmæstər/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~해 버렸다",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "forgotten": {
+      "lemma": "forget",
+      "pos": "verb",
+      "ko": "잊었다",
+      "form": "과거분사",
+      "synonyms": [
+        "overlooked",
+        "neglected"
+      ],
+      "ipa": "/fərˈɡɑːtən/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "모든 것",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~해 왔다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "done": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "했다, 해 주었다",
+      "form": "과거분사",
+      "synonyms": [
+        "performed",
+        "accomplished"
+      ],
+      "ipa": "/dʌn/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해; ~ 동안",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "해, 년",
+      "form": "복수형",
+      "synonyms": [
+        "seasons"
+      ],
+      "ipa": "/jɪrz/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "says": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말한다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "tells",
+        "states"
+      ],
+      "ipa": "/sɛz/"
+    },
+    "unless": {
+      "lemma": "unless",
+      "pos": "conjunction",
+      "ko": "~하지 않으면",
+      "form": null,
+      "ipa": "/ənˈlɛs/"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "ko": "~이 되다",
+      "form": null,
+      "synonyms": [
+        "grow",
+        "turn"
+      ],
+      "ipa": "/bɪˈkʌm/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "determiner",
+      "ko": "무슨, 어떤",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "chance": {
+      "lemma": "chance",
+      "pos": "noun",
+      "ko": "가망, 가능성",
+      "form": null,
+      "synonyms": [
+        "hope",
+        "possibility",
+        "prospect"
+      ],
+      "ipa": "/tʃæns/"
+    },
+    "knows": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "안다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "understands",
+        "realizes"
+      ],
+      "ipa": "/noʊz/"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "ko": "아무것도 없음 (여기서는 '가망 없음')",
+      "form": null,
+      "ipa": "/nʌn/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "그렇지 않으면, 또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "talk": {
+      "lemma": "talk",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "speak",
+        "say"
+      ],
+      "ipa": "/tɔːk/"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "ko": "그러나, 그러자",
+      "form": null,
+      "synonyms": [
+        "nevertheless",
+        "still"
+      ],
+      "ipa": "/ˌhaʊˈɛvər/"
+    },
+    "bid": {
+      "lemma": "bid",
+      "pos": "verb",
+      "ko": "~하라고 말했다(명령했다)",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "ordered",
+        "urged"
+      ],
+      "ipa": "/bɪd/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다 (be of good cheer: 기운 내다)",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은 (good cheer: 기운, 쾌활함)",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "high"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "cheer": {
+      "lemma": "cheer",
+      "pos": "noun",
+      "ko": "기운, 쾌활함",
+      "form": null,
+      "synonyms": [
+        "spirits",
+        "courage",
+        "heart"
+      ],
+      "ipa": "/tʃɪr/"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "ko": "돕다",
+      "form": null,
+      "synonyms": [
+        "assist",
+        "aid"
+      ],
+      "ipa": "/hɛlp/"
+    },
+    "lie": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "눕다",
+      "form": null,
+      "synonyms": [
+        "recline",
+        "lay oneself down"
+      ],
+      "ipa": "/laɪ/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에, 저기에",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "stretch": {
+      "lemma": "stretch",
+      "pos": "verb",
+      "ko": "(몸을) 쭉 펴다",
+      "form": null,
+      "synonyms": [
+        "extend",
+        "straighten"
+      ],
+      "ipa": "/strɛtʃ/"
+    },
+    "quite": {
+      "lemma": "quite",
+      "pos": "adverb",
+      "ko": "아주, 완전히",
+      "form": null,
+      "synonyms": [
+        "completely",
+        "totally"
+      ],
+      "ipa": "/kwaɪt/"
+    },
+    "stiff": {
+      "lemma": "stiff",
+      "pos": "adjective",
+      "ko": "뻣뻣한, 굳은",
+      "form": null,
+      "synonyms": [
+        "rigid",
+        "stiffened",
+        "hard"
+      ],
+      "ipa": "/stɪf/"
+    },
+    "pretend": {
+      "lemma": "pretend",
+      "pos": "verb",
+      "ko": "~인 척하다",
+      "form": null,
+      "synonyms": [
+        "fake",
+        "feign",
+        "act"
+      ],
+      "ipa": "/priˈtɛnd/"
+    },
+    "dead": {
+      "lemma": "dead",
+      "pos": "adjective",
+      "ko": "죽은",
+      "form": null,
+      "synonyms": [
+        "lifeless",
+        "deceased"
+      ],
+      "ipa": "/dɛd/"
+    }
+  }
+}
