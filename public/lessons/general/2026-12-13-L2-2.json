@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-13-L2-2",
+  "date": "2026-12-13",
+  "level": 2,
+  "title": "The Swan",
+  "titleKo": "백조",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체(한 단락, 이 우화에는 따로 교훈 줄이 없음). Project Gutenberg 원문(pg11339.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표와 이중 하이픈(life--when)은 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesop_fables_volume_ten_librivox/fables_10_11_aesop.mp3",
+    "mp3Low": "https://www.archive.org/download/aesop_fables_volume_ten_librivox/fables_10_11_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-10-fables-226-250",
+    "reader": "JemmaBlythe",
+    "durationSec": 75,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 10, 11번 트랙(전체 236번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 147,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "백조는 평생에 단 한 번, 곧 죽게 될 것을 알 때 노래한다고 한다. 백조의 노래에 대해 들은 적이 있는 어떤 사람이 어느 날 시장에서 이 새 한 마리가 팔리는 것을 보고, 그것을 사서 집으로 데려갔다. 며칠 뒤 그는 친구 몇 명을 저녁 식사에 초대해 백조를 내놓고, 손님들을 즐겁게 해 주도록 노래하라고 시켰다. 하지만 백조는 아무 소리도 내지 않았다. 시간이 흘러 백조가 늙어 가자, 백조는 자기 끝이 다가오고 있음을 깨닫고 달콤하고도 슬픈 노래를 부르기 시작했다. 주인은 그 노래를 듣고 화가 나서 말했다. \"이 녀석이 죽을 때가 되어서야 노래한다면, 그날 노래를 듣고 싶어 했던 나는 얼마나 바보였단 말인가! 그냥 노래하라고 청할 게 아니라 목을 비틀어 버렸어야 했는데.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "The Swan is said to sing but once in its life--when it knows that it is about to die.",
+      "ko": "백조는 평생에 단 한 번, 곧 죽게 될 것을 알 때 노래한다고 한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "A certain man, who had heard of the song of the Swan, one day saw one of these birds for sale in the market, and bought it and took it home with him.",
+      "ko": "백조의 노래에 대해 들은 적이 있는 어떤 사람이 어느 날 시장에서 이 새 한 마리가 팔리는 것을 보고, 그것을 사서 집으로 데려갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "A few days later he had some friends to dinner, and produced the Swan, and bade it sing for their entertainment: but the Swan remained silent.",
+      "ko": "며칠 뒤 그는 친구 몇 명을 저녁 식사에 초대해 백조를 내놓고, 손님들을 즐겁게 해 주도록 노래하라고 시켰다. 하지만 백조는 아무 소리도 내지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "In course of time, when it was growing old, it became aware of its approaching end and broke into a sweet, sad song.",
+      "ko": "시간이 흘러 백조가 늙어 가자, 백조는 자기 끝이 다가오고 있음을 깨닫고 달콤하고도 슬픈 노래를 부르기 시작했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "When its owner heard it, he said angrily, \"If the creature only sings when it is about to die, what a fool I was that day I wanted to hear its song!",
+      "ko": "주인은 그 노래를 듣고 화가 나서 말했다. \"이 녀석이 죽을 때가 되어서야 노래한다면, 그날 노래를 듣고 싶어 했던 나는 얼마나 바보였단 말인가!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "I ought to have wrung its neck instead of merely inviting it to sing.\"",
+      "ko": "그냥 노래하라고 청할 게 아니라 목을 비틀어 버렸어야 했는데.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "be about to",
+      "pos": "phrase",
+      "meaningKo": "막 ~하려고 하다",
+      "ipa": "/bi əˈbaʊt tu/",
+      "synonyms": [
+        "be going to",
+        "be on the point of",
+        "be ready to"
+      ],
+      "matchText": "about to",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The movie is about to start.",
+        "ko": "영화가 막 시작하려고 한다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "bid",
+      "pos": "verb",
+      "meaningKo": "(~하라고) 명하다, 시키다 (과거형 bade)",
+      "ipa": "/bɪd/",
+      "synonyms": [
+        "tell",
+        "order",
+        "command"
+      ],
+      "matchText": "bade",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The king bade his servants bring wine.",
+        "ko": "왕은 하인들에게 포도주를 가져오라고 명했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "become aware of",
+      "pos": "phrase",
+      "meaningKo": "~을 알아차리다, 깨닫다",
+      "ipa": "/bɪˈkʌm əˈwɛr ʌv/",
+      "synonyms": [
+        "realize",
+        "notice",
+        "sense"
+      ],
+      "matchText": "became aware of",
+      "sentenceId": "s4",
+      "example": {
+        "en": "She became aware of someone watching her.",
+        "ko": "그녀는 누군가 자기를 지켜보고 있다는 것을 알아차렸다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "break into",
+      "pos": "phrasal-verb",
+      "meaningKo": "(노래·웃음 등을) 갑자기 터뜨리다",
+      "ipa": "/breɪk ˈɪntu/",
+      "synonyms": [
+        "burst into",
+        "start",
+        "begin"
+      ],
+      "matchText": "broke into",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The crowd broke into loud cheers.",
+        "ko": "관중이 갑자기 큰 환호성을 터뜨렸다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "wring",
+      "pos": "verb",
+      "meaningKo": "비틀다, 짜다 (과거·과거분사 wrung)",
+      "ipa": "/rɪŋ/",
+      "synonyms": [
+        "twist",
+        "squeeze"
+      ],
+      "matchText": "wrung",
+      "sentenceId": "s6",
+      "example": {
+        "en": "She wrung the water out of the wet towel.",
+        "ko": "그녀는 젖은 수건의 물을 짜냈다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "A certain man,",
+          "role": "S",
+          "sub": false,
+          "ko": "어떤 사람이"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "had heard of",
+          "role": "V",
+          "sub": true,
+          "ko": "들은 적이 있었다"
+        },
+        {
+          "text": "the song of the Swan,",
+          "role": "O",
+          "sub": true,
+          "ko": "백조의 노래에 대해"
+        },
+        {
+          "text": "one day",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 날"
+        },
+        {
+          "text": "saw",
+          "role": "V",
+          "sub": false,
+          "ko": "보았다"
+        },
+        {
+          "text": "one of these birds",
+          "role": "O",
+          "sub": false,
+          "ko": "이 새들 중 한 마리를"
+        },
+        {
+          "text": "for sale",
+          "role": "M",
+          "sub": false,
+          "ko": "팔려고 내놓은"
+        },
+        {
+          "text": "in the market,",
+          "role": "M",
+          "sub": false,
+          "ko": "시장에서"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "bought",
+          "role": "V",
+          "sub": false,
+          "ko": "샀다"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "took",
+          "role": "V",
+          "sub": false,
+          "ko": "데려갔다"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을"
+        },
+        {
+          "text": "home with him.",
+          "role": "M",
+          "sub": false,
+          "ko": "집으로 함께"
+        }
+      ],
+      "skeleton": "A certain man saw ~, and bought it and took it home",
+      "explanation": "주어는 A certain man 하나이고 동사 saw, bought, took 세 개가 and로 이어져요. 쉼표 사이의 who절은 그 사람을 설명해요(백조의 노래를 들어 본 적이 있는). had heard(과거완료)는 시장에서 본 일보다 먼저 들었다는 뜻이에요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "A few days later",
+          "role": "M",
+          "sub": false,
+          "ko": "며칠 뒤"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "초대했다"
+        },
+        {
+          "text": "some friends",
+          "role": "O",
+          "sub": false,
+          "ko": "친구 몇 명을"
+        },
+        {
+          "text": "to dinner,",
+          "role": "M",
+          "sub": false,
+          "ko": "저녁 식사에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "produced",
+          "role": "V",
+          "sub": false,
+          "ko": "내놓았다"
+        },
+        {
+          "text": "the Swan,",
+          "role": "O",
+          "sub": false,
+          "ko": "백조를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "bade",
+          "role": "V",
+          "sub": false,
+          "ko": "시켰다"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": false,
+          "ko": "그것에게"
+        },
+        {
+          "text": "sing",
+          "role": "OC",
+          "sub": false,
+          "ko": "노래하라고"
+        },
+        {
+          "text": "for their entertainment:",
+          "role": "M",
+          "sub": false,
+          "ko": "그들을 즐겁게 하도록"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "the Swan",
+          "role": "S",
+          "sub": false,
+          "ko": "백조는"
+        },
+        {
+          "text": "remained",
+          "role": "V",
+          "sub": false,
+          "ko": "~인 채로 있었다"
+        },
+        {
+          "text": "silent.",
+          "role": "C",
+          "sub": false,
+          "ko": "조용한"
+        }
+      ],
+      "skeleton": "he had friends ~, produced the Swan, and bade it sing: but the Swan remained silent",
+      "explanation": "앞부분은 he가 주어이고 동사 had, produced, bade가 이어져요. 'have + 사람 + to dinner'는 '~을 저녁 식사에 초대하다', 'bid + 목적어 + 동사원형'은 '~에게 …하라고 시키다'예요. 콜론(:) 뒤는 '하지만 백조는 조용히 있었다'로, remain + 형용사(~인 채로 있다)의 2형식이에요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "ought to have wrung",
+          "role": "V",
+          "sub": false,
+          "ko": "비틀었어야 했다"
+        },
+        {
+          "text": "its neck",
+          "role": "O",
+          "sub": false,
+          "ko": "그것의 목을"
+        },
+        {
+          "text": "instead of merely inviting it to sing.\"",
+          "role": "M",
+          "sub": false,
+          "ko": "그저 노래하라고 청하는 대신에"
+        }
+      ],
+      "skeleton": "I ought to have wrung its neck",
+      "explanation": "뼈대는 \"I ought to have wrung its neck\"(목을 비틀었어야 했다)예요. instead of 뒤에는 동명사 inviting이 와서 '그저 노래하라고 청하는 대신에'라는 뜻이에요. 'invite + 목적어 + to부정사'는 '~에게 …하라고 청하다'예요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "be said to + 동사원형: ~한다고 한다",
+      "tags": [
+        "수동태",
+        "to부정사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "is said to sing"
+      ],
+      "explanation": "'주어 + be said to + 동사원형'은 '사람들이 ~라고 말한다', 곧 '~한다고 한다'라는 뜻이에요. People say that the Swan sings ~와 같은 의미예요.",
+      "example": {
+        "en": "This old house is said to be haunted.",
+        "ko": "이 오래된 집에는 유령이 나온다고 한다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "bid + 목적어 + 동사원형: ~에게 …하라고 시키다",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "bade it sing"
+      ],
+      "explanation": "bid(과거형 bade)는 make, let처럼 목적어 뒤에 to 없는 동사원형이 와요. 'bade it sing'은 '백조에게 노래하라고 시켰다'예요. 요즘은 주로 tell/order + 목적어 + to부정사를 써요.",
+      "example": {
+        "en": "The teacher bade us sit down.",
+        "ko": "선생님이 우리에게 앉으라고 하셨다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "ought to have + 과거분사: ~했어야 했는데",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "ought to have wrung"
+      ],
+      "explanation": "'ought to have + 과거분사'는 과거에 하지 않은 일을 후회하거나 아쉬워할 때 써요. should have + 과거분사와 같은 뜻이에요.",
+      "example": {
+        "en": "I ought to have brought an umbrella.",
+        "ko": "우산을 가져왔어야 했는데."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "swan": {
+      "lemma": "swan",
+      "pos": "noun",
+      "ko": "백조",
+      "form": null,
+      "ipa": "/swɑːn/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다; (is said) ~라고 한다",
+      "form": "3인칭 단수 현재",
+      "ipa": "/ɪz/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다 (is said to: ~한다고 한다)",
+      "form": "과거분사",
+      "ipa": "/sɛd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하는 것, ~하도록 (to부정사); ~로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "sing": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래하다",
+      "form": null,
+      "synonyms": [
+        "chant"
+      ],
+      "ipa": "/sɪŋ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "adverb",
+      "ko": "단지 (but once: 단 한 번); 그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한 번",
+      "form": null,
+      "synonyms": [
+        "one time"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "its": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것의",
+      "form": "소유격",
+      "ipa": "/ɪts/"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "일생, 삶",
+      "form": null,
+      "synonyms": [
+        "lifetime"
+      ],
+      "ipa": "/laɪf/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "knows": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "realize"
+      ],
+      "ipa": "/noʊz/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것; 그 (that day)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adjective",
+      "ko": "(be about to) 막 ~하려는",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "die": {
+      "lemma": "die",
+      "pos": "verb",
+      "ko": "죽다",
+      "form": null,
+      "synonyms": [
+        "pass away",
+        "perish"
+      ],
+      "ipa": "/daɪ/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "adjective",
+      "ko": "어떤",
+      "form": null,
+      "synonyms": [
+        "particular"
+      ],
+      "ipa": "/ˈsɜːrtən/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "synonyms": [
+        "person"
+      ],
+      "ipa": "/mæn/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~한",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(과거완료) ~했었다; (have ~ to dinner) 초대하다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다 (heard of: ~에 대해 들었다)",
+      "form": "과거분사",
+      "synonyms": [
+        "learned"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~에 대해",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "song": {
+      "lemma": "song",
+      "pos": "noun",
+      "ko": "노래",
+      "form": null,
+      "synonyms": [
+        "tune",
+        "melody"
+      ],
+      "ipa": "/sɔːŋ/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나, 한 마리 (one day: 어느 날)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거형",
+      "synonyms": [
+        "spotted"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "these": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이 (복수)",
+      "form": "복수형",
+      "ipa": "/ðiːz/"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새",
+      "form": "복수형",
+      "ipa": "/bɜːrdz/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해; (for sale) 팔려고 내놓은",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "sale": {
+      "lemma": "sale",
+      "pos": "noun",
+      "ko": "판매 (for sale: 팔려고 내놓은)",
+      "form": null,
+      "synonyms": [
+        "selling"
+      ],
+      "ipa": "/seɪl/"
+    },
+    "market": {
+      "lemma": "market",
+      "pos": "noun",
+      "ko": "시장",
+      "form": null,
+      "synonyms": [
+        "marketplace",
+        "bazaar"
+      ],
+      "ipa": "/ˈmɑːrkət/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "bought": {
+      "lemma": "buy",
+      "pos": "verb",
+      "ko": "사다",
+      "form": "과거형",
+      "synonyms": [
+        "purchased"
+      ],
+      "ipa": "/bɑːt/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "데려가다",
+      "form": "과거형",
+      "synonyms": [
+        "carried",
+        "brought"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "ko": "집으로",
+      "form": null,
+      "ipa": "/hoʊm/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "few": {
+      "lemma": "few",
+      "pos": "determiner",
+      "ko": "(a few) 몇몇의",
+      "form": null,
+      "ipa": "/fjuː/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": "복수형",
+      "ipa": "/deɪz/"
+    },
+    "later": {
+      "lemma": "later",
+      "pos": "adverb",
+      "ko": "뒤에, 나중에",
+      "form": null,
+      "synonyms": [
+        "afterward"
+      ],
+      "ipa": "/ˈleɪtər/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "몇몇의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "friends": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": "복수형",
+      "synonyms": [
+        "companions",
+        "pals"
+      ],
+      "ipa": "/frɛndz/"
+    },
+    "dinner": {
+      "lemma": "dinner",
+      "pos": "noun",
+      "ko": "저녁 식사",
+      "form": null,
+      "synonyms": [
+        "supper",
+        "meal"
+      ],
+      "ipa": "/ˈdɪnər/"
+    },
+    "produced": {
+      "lemma": "produce",
+      "pos": "verb",
+      "ko": "(보여 주려고) 내놓다, 꺼내다",
+      "form": "과거형",
+      "synonyms": [
+        "presented",
+        "brought out"
+      ],
+      "ipa": "/prəˈduːst/"
+    },
+    "bade": {
+      "lemma": "bid",
+      "pos": "verb",
+      "ko": "명하다, 시키다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "ordered"
+      ],
+      "ipa": "/beɪd/"
+    },
+    "their": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "entertainment": {
+      "lemma": "entertainment",
+      "pos": "noun",
+      "ko": "즐거움, 여흥",
+      "form": null,
+      "synonyms": [
+        "amusement",
+        "enjoyment"
+      ],
+      "ipa": "/ˌɛntərˈteɪnmənt/"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "ko": "(~인 채로) 있다",
+      "form": "과거형",
+      "synonyms": [
+        "stayed",
+        "kept"
+      ],
+      "ipa": "/rɪˈmeɪnd/"
+    },
+    "silent": {
+      "lemma": "silent",
+      "pos": "adjective",
+      "ko": "조용한, 말없는",
+      "form": null,
+      "synonyms": [
+        "quiet",
+        "mute"
+      ],
+      "ipa": "/ˈsaɪlənt/"
+    },
+    "course": {
+      "lemma": "course",
+      "pos": "noun",
+      "ko": "진행, 흐름 (in course of time: 시간이 흘러)",
+      "form": null,
+      "synonyms": [
+        "passage"
+      ],
+      "ipa": "/kɔːrs/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간",
+      "form": null,
+      "ipa": "/taɪm/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(과거진행) ~하고 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "growing": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "(점점) ~해지다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "becoming",
+        "getting"
+      ],
+      "ipa": "/ˈɡroʊɪŋ/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은",
+      "form": null,
+      "synonyms": [
+        "aged",
+        "elderly"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "ko": "~이 되다 (became aware of: 알아차렸다)",
+      "form": "과거형",
+      "synonyms": [
+        "grew"
+      ],
+      "ipa": "/bɪˈkeɪm/"
+    },
+    "aware": {
+      "lemma": "aware",
+      "pos": "adjective",
+      "ko": "알고 있는, 깨달은",
+      "form": null,
+      "synonyms": [
+        "conscious",
+        "mindful"
+      ],
+      "ipa": "/əˈwɛr/"
+    },
+    "approaching": {
+      "lemma": "approach",
+      "pos": "verb",
+      "ko": "다가오는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "coming",
+        "nearing"
+      ],
+      "ipa": "/əˈproʊtʃɪŋ/"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "noun",
+      "ko": "끝, 죽음",
+      "form": null,
+      "synonyms": [
+        "death",
+        "finish"
+      ],
+      "ipa": "/ɛnd/"
+    },
+    "broke": {
+      "lemma": "break",
+      "pos": "verb",
+      "ko": "(broke into) 갑자기 ~하기 시작했다",
+      "form": "과거형",
+      "synonyms": [
+        "burst"
+      ],
+      "ipa": "/broʊk/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로 (break into: ~을 터뜨리다)",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "sweet": {
+      "lemma": "sweet",
+      "pos": "adjective",
+      "ko": "달콤한, 감미로운",
+      "form": null,
+      "synonyms": [
+        "lovely",
+        "melodious"
+      ],
+      "ipa": "/swiːt/"
+    },
+    "sad": {
+      "lemma": "sad",
+      "pos": "adjective",
+      "ko": "슬픈",
+      "form": null,
+      "synonyms": [
+        "sorrowful",
+        "mournful"
+      ],
+      "ipa": "/sæd/"
+    },
+    "owner": {
+      "lemma": "owner",
+      "pos": "noun",
+      "ko": "주인",
+      "form": null,
+      "synonyms": [
+        "master",
+        "keeper"
+      ],
+      "ipa": "/ˈoʊnər/"
+    },
+    "angrily": {
+      "lemma": "angrily",
+      "pos": "adverb",
+      "ko": "화가 나서",
+      "form": null,
+      "synonyms": [
+        "furiously",
+        "crossly"
+      ],
+      "ipa": "/ˈæŋɡrəli/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "creature": {
+      "lemma": "creature",
+      "pos": "noun",
+      "ko": "생물, 녀석",
+      "form": null,
+      "synonyms": [
+        "animal",
+        "beast"
+      ],
+      "ipa": "/ˈkriːtʃər/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, ~에야 비로소",
+      "form": null,
+      "synonyms": [
+        "just",
+        "solely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "sings": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래하다",
+      "form": "3인칭 단수",
+      "ipa": "/sɪŋz/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "determiner",
+      "ko": "얼마나 (what a fool: 얼마나 바보인가)",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "fool": {
+      "lemma": "fool",
+      "pos": "noun",
+      "ko": "바보",
+      "form": null,
+      "synonyms": [
+        "idiot",
+        "dunce"
+      ],
+      "ipa": "/fuːl/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "wanted": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하다",
+      "form": "과거형",
+      "synonyms": [
+        "wished",
+        "desired"
+      ],
+      "ipa": "/ˈwɔːntɪd/"
+    },
+    "hear": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다",
+      "form": null,
+      "synonyms": [
+        "listen to"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "ought": {
+      "lemma": "ought",
+      "pos": "auxiliary",
+      "ko": "(ought to) ~해야 한다",
+      "form": null,
+      "ipa": "/ɔːt/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(ought to have p.p.) ~했어야 했다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "wrung": {
+      "lemma": "wring",
+      "pos": "verb",
+      "ko": "비틀다",
+      "form": "과거분사",
+      "synonyms": [
+        "twisted"
+      ],
+      "ipa": "/rʌŋ/"
+    },
+    "neck": {
+      "lemma": "neck",
+      "pos": "noun",
+      "ko": "목",
+      "form": null,
+      "ipa": "/nɛk/"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "ko": "(instead of) ~ 대신에",
+      "form": null,
+      "synonyms": [
+        "rather"
+      ],
+      "ipa": "/ˌɪnˈstɛd/"
+    },
+    "merely": {
+      "lemma": "merely",
+      "pos": "adverb",
+      "ko": "그저, 단지",
+      "form": null,
+      "synonyms": [
+        "only",
+        "simply"
+      ],
+      "ipa": "/ˈmɪrli/"
+    },
+    "inviting": {
+      "lemma": "invite",
+      "pos": "verb",
+      "ko": "청하다, 요청하다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "asking",
+        "requesting"
+      ],
+      "ipa": "/ˌɪnˈvaɪtɪŋ/"
+    }
+  }
+}
