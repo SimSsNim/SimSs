@@ -1,0 +1,1118 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-13-L1-3",
+  "date": "2026-12-13",
+  "level": 1,
+  "title": "The Wolf and the Goat",
+  "titleKo": "늑대와 염소",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭 표시(_own_, 끝의 교훈 한 줄)는 표시(_) 없이 글자만 옮김. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_18_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_18_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "missfinn",
+    "durationSec": 314,
+    "startSec": 96,
+    "endSec": 172,
+    "note": "LibriVox The Aesop for Children, 18번 트랙(우화 69~72번 묶음, 5:14, 두 번째 우화) 중 해당 우화. 시작·끝 초는 앞뒤 우화 위치와 단어 수로 어림한 추정값"
+  },
+  "wordCount": 120,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "배고픈 늑대가 가파른 절벽 꼭대기에서 풀을 뜯고 있는 염소를 발견했는데, 그곳은 늑대가 도저히 염소에게 닿을 수 없는 곳이었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "\"거긴 너한테 아주 위험한 곳이야.\" 하고 늑대는 염소의 안전을 몹시 걱정하는 척하며 외쳤다. \"떨어지기라도 하면 어떡해! 제발 내 말 듣고 내려와! 여기서는 이 나라에서 가장 좋고 가장 연한 풀을 원하는 만큼 먹을 수 있어.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "염소는 절벽 끝 너머로 내려다보았다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "\"나를 정말, 정말 걱정해 주는구나.\" 하고 염소가 말했다. \"그리고 네 풀을 참 후하게도 나눠 주는구나! 하지만 난 너를 알아! 네가 생각하는 건 내 식욕이 아니라 바로 네 식욕이잖아!\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "이기심에서 나온 초대는 받아들이면 안 된다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A hungry Wolf spied a Goat browsing at the top of a steep cliff where he could not possibly get at her.",
+      "ko": "배고픈 늑대가 가파른 절벽 꼭대기에서 풀을 뜯고 있는 염소를 발견했는데, 그곳은 늑대가 도저히 염소에게 닿을 수 없는 곳이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "\"That is a very dangerous place for you,\" he called out, pretending to be very anxious about the Goat's safety.",
+      "ko": "\"거긴 너한테 아주 위험한 곳이야.\" 하고 늑대는 염소의 안전을 몹시 걱정하는 척하며 외쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"What if you should fall!",
+      "ko": "\"떨어지기라도 하면 어떡해!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Please listen to me and come down!",
+      "ko": "제발 내 말 듣고 내려와!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "Here you can get all you want of the finest, tenderest grass in the country.\"",
+      "ko": "여기서는 이 나라에서 가장 좋고 가장 연한 풀을 원하는 만큼 먹을 수 있어.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "The Goat looked over the edge of the cliff.",
+      "ko": "염소는 절벽 끝 너머로 내려다보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p4",
+      "en": "\"How very, very anxious you are about me,\" she said, \"and how generous you are with your grass!",
+      "ko": "\"나를 정말, 정말 걱정해 주는구나.\" 하고 염소가 말했다. \"그리고 네 풀을 참 후하게도 나눠 주는구나!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "But I know you!",
+      "ko": "하지만 난 너를 알아!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "It's your own appetite you are thinking of, not mine!\"",
+      "ko": "네가 생각하는 건 내 식욕이 아니라 바로 네 식욕이잖아!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p5",
+      "en": "An invitation prompted by selfishness is not to be accepted.",
+      "ko": "이기심에서 나온 초대는 받아들이면 안 된다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "spy",
+      "pos": "verb",
+      "meaningKo": "(갑자기) 발견하다, 알아채다",
+      "ipa": "/spaɪ/",
+      "synonyms": [
+        "spot",
+        "notice",
+        "catch sight of"
+      ],
+      "matchText": "spied",
+      "sentenceId": "s1",
+      "example": {
+        "en": "She spied a coin on the floor.",
+        "ko": "그녀는 바닥에 떨어진 동전을 발견했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "browse",
+      "pos": "verb",
+      "meaningKo": "(동물이) 풀을 뜯어 먹다",
+      "ipa": "/braʊz/",
+      "synonyms": [
+        "graze",
+        "feed",
+        "nibble"
+      ],
+      "matchText": "browsing",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Deer were browsing at the edge of the forest.",
+        "ko": "사슴들이 숲 가장자리에서 풀을 뜯고 있었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "get at",
+      "pos": "phrasal-verb",
+      "meaningKo": "~에 닿다, ~에 손이 미치다",
+      "ipa": "/ɡɛt æt/",
+      "synonyms": [
+        "reach",
+        "get to"
+      ],
+      "matchText": "get at",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Put the cookies where the kids can't get at them.",
+        "ko": "아이들 손이 닿지 않는 곳에 과자를 두어라."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "anxious",
+      "pos": "adjective",
+      "meaningKo": "걱정하는, 염려하는",
+      "ipa": "/ˈæŋkʃəs/",
+      "synonyms": [
+        "worried",
+        "concerned",
+        "nervous"
+      ],
+      "matchText": "anxious",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Mom was anxious about my test results.",
+        "ko": "엄마는 내 시험 결과를 걱정하셨다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "appetite",
+      "pos": "noun",
+      "meaningKo": "식욕",
+      "ipa": "/ˈæpəˌtaɪt/",
+      "synonyms": [
+        "hunger",
+        "desire for food"
+      ],
+      "matchText": "appetite",
+      "sentenceId": "s9",
+      "example": {
+        "en": "Running always gives me a big appetite.",
+        "ko": "달리기를 하면 나는 늘 식욕이 많이 생긴다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A hungry Wolf",
+          "role": "S",
+          "sub": false,
+          "ko": "배고픈 늑대가"
+        },
+        {
+          "text": "spied",
+          "role": "V",
+          "sub": false,
+          "ko": "발견했다"
+        },
+        {
+          "text": "a Goat",
+          "role": "O",
+          "sub": false,
+          "ko": "염소를"
+        },
+        {
+          "text": "browsing",
+          "role": "OC",
+          "sub": false,
+          "ko": "풀을 뜯고 있는"
+        },
+        {
+          "text": "at the top of a steep cliff",
+          "role": "M",
+          "sub": false,
+          "ko": "가파른 절벽 꼭대기에서"
+        },
+        {
+          "text": "where",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그곳에서는"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가(늑대가)"
+        },
+        {
+          "text": "could not possibly get at",
+          "role": "V",
+          "sub": true,
+          "ko": "도저히 닿을 수 없었다"
+        },
+        {
+          "text": "her.",
+          "role": "O",
+          "sub": true,
+          "ko": "그녀(염소)에게"
+        }
+      ],
+      "skeleton": "A hungry Wolf spied a Goat",
+      "explanation": "뼈대는 \"A hungry Wolf spied a Goat\"(배고픈 늑대가 염소를 발견했다)예요. browsing은 염소가 '풀을 뜯고 있는' 모습을 보여 줘요. where 뒤는 절벽 꼭대기를 설명하는 관계부사절이에요. possibly는 not과 함께 '도저히 ~ 않다'라는 뜻이에요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "\"That",
+          "role": "S",
+          "sub": false,
+          "ko": "그곳은"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "a very dangerous place",
+          "role": "C",
+          "sub": false,
+          "ko": "아주 위험한 곳"
+        },
+        {
+          "text": "for you,\"",
+          "role": "M",
+          "sub": false,
+          "ko": "너에게"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그가"
+        },
+        {
+          "text": "called out,",
+          "role": "V",
+          "sub": false,
+          "ko": "외쳤다"
+        },
+        {
+          "text": "pretending to be very anxious about the Goat's safety.",
+          "role": "M",
+          "sub": false,
+          "ko": "염소의 안전을 몹시 걱정하는 척하면서"
+        }
+      ],
+      "skeleton": "That is a very dangerous place / he called out",
+      "explanation": "따옴표 안은 \"That is a dangerous place\"(그곳은 위험한 곳이다)라는 2형식 문장이고, 바깥은 \"he called out\"(그가 외쳤다)이에요. pretending to be ~는 '~인 척하면서'라는 분사구문으로, 늑대가 진짜로 걱정하는 것이 아님을 알려 줘요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "An invitation",
+          "role": "S",
+          "sub": false,
+          "ko": "초대는"
+        },
+        {
+          "text": "prompted by selfishness",
+          "role": "M",
+          "sub": false,
+          "ko": "이기심에서 나온"
+        },
+        {
+          "text": "is not to be accepted.",
+          "role": "V",
+          "sub": false,
+          "ko": "받아들여지면 안 된다"
+        }
+      ],
+      "skeleton": "An invitation is not to be accepted",
+      "explanation": "뼈대는 \"An invitation is not to be accepted\"(초대는 받아들여지면 안 된다)예요. prompted by selfishness는 '이기심 때문에 생겨난'이라는 뜻으로 invitation을 뒤에서 꾸며요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "동사 + 목적어 + -ing: ~가 …하고 있는 것을 보다",
+      "tags": [
+        "분사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "spied a Goat browsing"
+      ],
+      "explanation": "spy(발견하다), see, watch 같은 '보다' 동사 뒤에 '목적어 + -ing'가 오면 '~가 …하고 있는 것을 보다'라는 뜻이에요. 늑대는 염소가 풀을 뜯고 있는 것을 보았어요.",
+      "example": {
+        "en": "I saw a boy running in the rain.",
+        "ko": "나는 한 소년이 빗속에서 달리고 있는 것을 보았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "감탄문: How + 형용사 + 주어 + 동사!",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "How very, very anxious you are",
+        "how generous you are"
+      ],
+      "explanation": "'How + 형용사 + 주어 + 동사'는 '정말 ~하구나!'라는 감탄문이에요. 염소는 늑대가 걱정해 주는 척하는 것을 비꼬아서 이렇게 말해요.",
+      "example": {
+        "en": "How kind you are!",
+        "ko": "너는 정말 친절하구나!"
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "be to 용법: ~해서는 안 된다",
+      "tags": [
+        "to부정사",
+        "수동태"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "is not to be accepted"
+      ],
+      "explanation": "'be + to부정사'는 '~해야 한다'라는 의무를 나타낼 수 있어요. 'is not to be accepted'는 수동형이 더해져 '받아들여져서는 안 된다'는 뜻이에요.",
+      "example": {
+        "en": "These books are not to be taken out of the library.",
+        "ko": "이 책들은 도서관 밖으로 가지고 나가면 안 된다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "hungry": {
+      "lemma": "hungry",
+      "pos": "adjective",
+      "ko": "배고픈",
+      "form": null,
+      "synonyms": [
+        "starving",
+        "famished"
+      ],
+      "ipa": "/ˈhʌŋɡri/"
+    },
+    "wolf": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대",
+      "form": null,
+      "ipa": "/wʊlf/"
+    },
+    "spied": {
+      "lemma": "spy",
+      "pos": "verb",
+      "ko": "발견하다",
+      "form": "과거형",
+      "synonyms": [
+        "spot",
+        "notice"
+      ],
+      "ipa": "/spaɪd/"
+    },
+    "goat": {
+      "lemma": "goat",
+      "pos": "noun",
+      "ko": "염소",
+      "form": null,
+      "ipa": "/ɡoʊt/"
+    },
+    "browsing": {
+      "lemma": "browse",
+      "pos": "verb",
+      "ko": "풀을 뜯어 먹다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "graze",
+        "feed"
+      ],
+      "ipa": "/ˈbraʊzɪŋ/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서; (get at) ~에 닿다",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "top": {
+      "lemma": "top",
+      "pos": "noun",
+      "ko": "꼭대기",
+      "form": null,
+      "synonyms": [
+        "peak",
+        "summit"
+      ],
+      "ipa": "/tɑːp/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "steep": {
+      "lemma": "steep",
+      "pos": "adjective",
+      "ko": "가파른",
+      "form": null,
+      "synonyms": [
+        "sheer",
+        "sharp"
+      ],
+      "ipa": "/stiːp/"
+    },
+    "cliff": {
+      "lemma": "cliff",
+      "pos": "noun",
+      "ko": "절벽",
+      "form": null,
+      "synonyms": [
+        "precipice",
+        "bluff"
+      ],
+      "ipa": "/klɪf/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "(관계부사) 그곳에서",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다 (부정)",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "possibly": {
+      "lemma": "possibly",
+      "pos": "adverb",
+      "ko": "(not과 함께) 도저히",
+      "form": null,
+      "synonyms": [
+        "at all",
+        "in any way"
+      ],
+      "ipa": "/ˈpɑːsəbli/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get at) ~에 닿다; 얻다, 먹다",
+      "form": null,
+      "synonyms": [
+        "reach",
+        "obtain"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀를",
+      "form": "목적격",
+      "ipa": "/hɜːr/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것, 그곳",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수 현재",
+      "ipa": "/ɪz/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "dangerous": {
+      "lemma": "dangerous",
+      "pos": "adjective",
+      "ko": "위험한",
+      "form": null,
+      "synonyms": [
+        "risky",
+        "unsafe"
+      ],
+      "ipa": "/ˈdeɪndʒərəs/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "ko": "곳, 장소",
+      "form": null,
+      "synonyms": [
+        "spot",
+        "location"
+      ],
+      "ipa": "/pleɪs/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~에게, ~에게는",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너를",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "외치다 (called out)",
+      "form": "과거형",
+      "synonyms": [
+        "shout",
+        "cry"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "크게 (called out: 외쳤다)",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "pretending": {
+      "lemma": "pretend",
+      "pos": "verb",
+      "ko": "~인 척하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "feign",
+        "fake"
+      ],
+      "ipa": "/priˈtɛndɪŋ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하는 것, ~에게 (to부정사·방향)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~하다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "anxious": {
+      "lemma": "anxious",
+      "pos": "adjective",
+      "ko": "걱정하는",
+      "form": null,
+      "synonyms": [
+        "worried",
+        "concerned"
+      ],
+      "ipa": "/ˈæŋkʃəs/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "goat's": {
+      "lemma": "goat",
+      "pos": "noun",
+      "ko": "염소의",
+      "form": "소유격",
+      "ipa": "/ɡoʊts/"
+    },
+    "safety": {
+      "lemma": "safety",
+      "pos": "noun",
+      "ko": "안전",
+      "form": null,
+      "synonyms": [
+        "security",
+        "well-being"
+      ],
+      "ipa": "/ˈseɪfti/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇 (What if ~: ~하면 어쩌지)",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~하면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "should": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "(만일) ~하게 되면",
+      "form": "과거형",
+      "ipa": "/ʃʊd/"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "떨어지다",
+      "form": null,
+      "synonyms": [
+        "drop",
+        "tumble"
+      ],
+      "ipa": "/fɔːl/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "제발",
+      "form": null,
+      "ipa": "/pliːz/"
+    },
+    "listen": {
+      "lemma": "listen",
+      "pos": "verb",
+      "ko": "듣다 (listen to: ~의 말을 듣다)",
+      "form": null,
+      "synonyms": [
+        "hear",
+        "heed"
+      ],
+      "ipa": "/ˈlɪsən/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다 (come down: 내려오다)",
+      "form": null,
+      "ipa": "/kʌm/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "here": {
+      "lemma": "here",
+      "pos": "adverb",
+      "ko": "여기서",
+      "form": null,
+      "ipa": "/hiːr/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "모든 것 (all you want: 원하는 만큼)",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "want": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하다",
+      "form": null,
+      "synonyms": [
+        "wish",
+        "desire"
+      ],
+      "ipa": "/wɑːnt/"
+    },
+    "finest": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "가장 좋은",
+      "form": "최상급",
+      "synonyms": [
+        "best",
+        "choicest"
+      ],
+      "ipa": "/ˈfaɪnəst/"
+    },
+    "tenderest": {
+      "lemma": "tender",
+      "pos": "adjective",
+      "ko": "가장 연한",
+      "form": "최상급",
+      "synonyms": [
+        "softest"
+      ],
+      "ipa": "/ˈtɛndərɪst/"
+    },
+    "grass": {
+      "lemma": "grass",
+      "pos": "noun",
+      "ko": "풀",
+      "form": null,
+      "ipa": "/ɡræs/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "ko": "나라, 지방",
+      "form": null,
+      "synonyms": [
+        "land",
+        "region"
+      ],
+      "ipa": "/ˈkʌntri/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "보다 (looked over: 너머로 보았다)",
+      "form": "과거형",
+      "synonyms": [
+        "peered",
+        "glanced"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "~ 너머로",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "edge": {
+      "lemma": "edge",
+      "pos": "noun",
+      "ko": "끝, 가장자리",
+      "form": null,
+      "synonyms": [
+        "brink",
+        "rim"
+      ],
+      "ipa": "/ɛdʒ/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "얼마나 (감탄문)",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "2인칭 현재",
+      "ipa": "/ɑːr/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "ipa": "/sɛd/"
+    },
+    "generous": {
+      "lemma": "generous",
+      "pos": "adjective",
+      "ko": "후한, 인심 좋은",
+      "form": null,
+      "synonyms": [
+        "giving",
+        "kind",
+        "free"
+      ],
+      "ipa": "/ˈdʒɛnərəs/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~에 대해 (generous with: ~을 아낌없이 주는)",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "your": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "it's": {
+      "lemma": "it is",
+      "pos": "verb",
+      "ko": "그것은 ~이다",
+      "form": "줄임말",
+      "ipa": "/ɪts/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "synonyms": [
+        "personal"
+      ],
+      "ipa": "/oʊn/"
+    },
+    "appetite": {
+      "lemma": "appetite",
+      "pos": "noun",
+      "ko": "식욕",
+      "form": null,
+      "synonyms": [
+        "hunger",
+        "craving"
+      ],
+      "ipa": "/ˈæpəˌtaɪt/"
+    },
+    "thinking": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다 (thinking of: ~을 생각하는)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "considering"
+      ],
+      "ipa": "/ˈθɪŋkɪŋ/"
+    },
+    "mine": {
+      "lemma": "mine",
+      "pos": "pronoun",
+      "ko": "나의 것",
+      "form": null,
+      "ipa": "/maɪn/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사, 모음 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "invitation": {
+      "lemma": "invitation",
+      "pos": "noun",
+      "ko": "초대",
+      "form": null,
+      "synonyms": [
+        "offer",
+        "request"
+      ],
+      "ipa": "/ˌɪnvɪˈteɪʃən/"
+    },
+    "prompted": {
+      "lemma": "prompt",
+      "pos": "verb",
+      "ko": "불러일으키다, ~하게 만들다",
+      "form": "과거분사",
+      "synonyms": [
+        "caused",
+        "driven"
+      ],
+      "ipa": "/ˈprɑːmptɪd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "selfishness": {
+      "lemma": "selfishness",
+      "pos": "noun",
+      "ko": "이기심",
+      "form": null,
+      "synonyms": [
+        "greed",
+        "self-interest"
+      ],
+      "ipa": "/ˈsɛlfɪʃnəs/"
+    },
+    "accepted": {
+      "lemma": "accept",
+      "pos": "verb",
+      "ko": "받아들이다",
+      "form": "과거분사",
+      "synonyms": [
+        "take",
+        "agree to"
+      ],
+      "ipa": "/ækˈsɛptɪd/"
+    }
+  }
+}
