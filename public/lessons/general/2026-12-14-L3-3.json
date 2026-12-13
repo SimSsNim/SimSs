@@ -1,0 +1,1802 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-14-L3-3",
+  "date": "2026-12-14",
+  "level": 3,
+  "title": "The Drop of Water",
+  "titleKo": "물 한 방울",
+  "genre": "fairy-tale",
+  "tags": [
+    "Andersen",
+    "fairy-tale",
+    "magic"
+  ],
+  "source": {
+    "work": "Fairy Tales of Hans Christian Andersen (The Drop of Water)",
+    "author": "Hans Christian Andersen",
+    "translator": null,
+    "year": 1848,
+    "edition": "Project Gutenberg #27200",
+    "url": "https://www.gutenberg.org/ebooks/27200",
+    "license": "public-domain",
+    "excerptNote": "'The Drop of Water'(「물 한 방울」, 1848년 발표, 원제 Vanddraaben) 첫 다섯 단락 전체 (‘Of course you know what is meant by a magnifying glass…’부터 ‘…and so he had recourse to magic.’까지, 256단어). 돋보기로 들여다본 물방울 속 작은 생물들이 서로 싸우는 모습을 보고, 크리블-크라블 노인이 마법을 쓰기로 마음먹는 대목까지 (마녀의 피를 떨어뜨려 생물들을 붉게 물들이는 여섯째 단락부터는 뺌). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg27200.txt, Gutenberg에 번역자 표기 없음)에서 가져왔고 줄바꿈만 공백 하나로 이음. 곧은 큰따옴표(\"), 이중 하이픈(glass--one), magnifying glass와 magnifying-glass가 섞인 표기, any one 띄어쓰기는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/andersenfairytales_vol3_1212_librivox/andersenfairytalesvol3_02_andersen.mp3",
+    "mp3Low": "https://www.archive.org/download/andersenfairytales_vol3_1212_librivox/andersenfairytalesvol3_02_andersen_64kb.mp3",
+    "pageUrl": "https://librivox.org/hans-christian-andersen-fairytales-and-short-stories-volume-3-1848-to-1853-by-hans-christian-andersen/",
+    "reader": "KerryNorman",
+    "durationSec": 228,
+    "startSec": 15,
+    "endSec": 120,
+    "note": "LibriVox 'Hans Christian Andersen: Fairytales and Short Stories Volume 3', 트랙 2 'The Drop of Water'(전체 3:48, 낭독 KerryNorman). LibriVox가 밝힌 낭독 대본은 hca.gilead.org.il(같은 영어 번역으로 보이나 글자 단위 대조는 못 함). 지문은 이야기 앞부분으로, 안내 멘트·제목 뒤 약 0:15~2:00 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox 페이지와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 256,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "돋보기가 뭔지는 물론 알겠지? 모든 것을 실제보다 백 배나 크게 보이게 하는 둥근 안경알 말이야. 누구든 그런 돋보기를 하나 들어 눈에 대고 저기 연못에서 떠 온 물 한 방울을 들여다보면, 평소에는 물속에서 전혀 보이지 않던 신기한 생물이 천 마리도 넘게 보인다. 하지만 녀석들은 분명 거기 있고, 착각이 아니다. 마치 거미가 한 접시 가득 떼 지어 뛰어다니는 것처럼 보일 정도다. 게다가 얼마나 사나운지! 녀석들은 서로의 다리와 팔과 몸통을 앞뒤 가리지 않고 뜯어내지만, 그래도 나름대로 즐겁고 신이 나 있다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s7",
+        "s8"
+      ],
+      "ko": "그런데 옛날에 사람들이 모두 크리블-크라블이라고 부르는 노인이 있었다. 그게 그의 이름이었으니까. 그는 늘 무엇이든 가장 좋은 것을 원했고, 다른 방법으로 안 되면 마법으로 해냈다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "ko": "어느 날 그는 거기 앉아 돋보기를 눈에 대고, 도랑 옆 웅덩이에서 떠 온 물 한 방울을 들여다보았다. 그런데 그 안은 얼마나 꿈틀꿈틀 바글바글하던지! 수천 마리의 작은 생물이 모두 깡충거리고 튀어 오르고 서로 잡아당기고, 서로를 잡아먹었다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s12",
+        "s13"
+      ],
+      "ko": "\"끔찍하군!\" 크리블-크라블 노인이 말했다. \"저것들이 저마다 제 일에만 신경 쓰면서 평화롭고 조용하게 살도록 설득할 수는 없을까?\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s14"
+      ],
+      "ko": "그는 곰곰이 생각하고 또 생각했지만 뾰족한 수가 없었다. 그래서 마법에 기대기로 했다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Of course you know what is meant by a magnifying glass--one of those round spectacle-glasses that make everything look a hundred times bigger than it is?",
+      "ko": "돋보기가 뭔지는 물론 알겠지? 모든 것을 실제보다 백 배나 크게 보이게 하는 둥근 안경알 말이야.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "When any one takes one of these and holds it to his eye, and looks at a drop of water from the pond yonder, he sees above a thousand wonderful creatures that are otherwise never discerned in the water.",
+      "ko": "누구든 그런 돋보기를 하나 들어 눈에 대고 저기 연못에서 떠 온 물 한 방울을 들여다보면, 평소에는 물속에서 전혀 보이지 않던 신기한 생물이 천 마리도 넘게 보인다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "But there they are, and it is no delusion.",
+      "ko": "하지만 녀석들은 분명 거기 있고, 착각이 아니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "It almost looks like a great plateful of spiders jumping about in a crowd.",
+      "ko": "마치 거미가 한 접시 가득 떼 지어 뛰어다니는 것처럼 보일 정도다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "And how fierce they are!",
+      "ko": "게다가 얼마나 사나운지!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "They tear off each other's legs and arms and bodies, before and behind; and yet they are merry and joyful in their way.",
+      "ko": "녀석들은 서로의 다리와 팔과 몸통을 앞뒤 가리지 않고 뜯어내지만, 그래도 나름대로 즐겁고 신이 나 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "Now, there once was an old man whom all the people called Kribble-Krabble, for that was his name.",
+      "ko": "그런데 옛날에 사람들이 모두 크리블-크라블이라고 부르는 노인이 있었다. 그게 그의 이름이었으니까.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "He always wanted the best of everything, and when he could not manage it otherwise, he did it by magic.",
+      "ko": "그는 늘 무엇이든 가장 좋은 것을 원했고, 다른 방법으로 안 되면 마법으로 해냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "There he sat one day, and held his magnifying-glass to his eye, and looked at a drop of water that had been taken out of a puddle by the ditch.",
+      "ko": "어느 날 그는 거기 앉아 돋보기를 눈에 대고, 도랑 옆 웅덩이에서 떠 온 물 한 방울을 들여다보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p3",
+      "en": "But what a kribbling and krabbling was there!",
+      "ko": "그런데 그 안은 얼마나 꿈틀꿈틀 바글바글하던지!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p3",
+      "en": "All the thousands of little creatures hopped and sprang and tugged at one another, and ate each other up.",
+      "ko": "수천 마리의 작은 생물이 모두 깡충거리고 튀어 오르고 서로 잡아당기고, 서로를 잡아먹었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p4",
+      "en": "\"That is horrible!\" said old Kribble-Krabble.",
+      "ko": "\"끔찍하군!\" 크리블-크라블 노인이 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p4",
+      "en": "\"Can one not persuade them to live in peace and quietness, so that each one may mind his own business?\"",
+      "ko": "\"저것들이 저마다 제 일에만 신경 쓰면서 평화롭고 조용하게 살도록 설득할 수는 없을까?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p5",
+      "en": "And he thought it over and over, but it would not do, and so he had recourse to magic.",
+      "ko": "그는 곰곰이 생각하고 또 생각했지만 뾰족한 수가 없었다. 그래서 마법에 기대기로 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "discern",
+      "pos": "verb",
+      "meaningKo": "알아보다, 분간하다",
+      "ipa": "/dɪˈsɝːn/",
+      "synonyms": [
+        "detect",
+        "perceive",
+        "make out"
+      ],
+      "matchText": "discerned",
+      "sentenceId": "s2",
+      "example": {
+        "en": "In the fog, we could barely discern the shape of the ship.",
+        "ko": "안개 속에서 우리는 배의 모양을 겨우 알아볼 수 있었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "delusion",
+      "pos": "noun",
+      "meaningKo": "착각, 망상",
+      "ipa": "/dɪˈluːʒən/",
+      "synonyms": [
+        "illusion",
+        "false belief",
+        "fantasy"
+      ],
+      "matchText": "delusion",
+      "sentenceId": "s3",
+      "example": {
+        "en": "He is under the delusion that everyone likes him.",
+        "ko": "그는 모두가 자기를 좋아한다는 착각에 빠져 있다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "fierce",
+      "pos": "adjective",
+      "meaningKo": "사나운, 맹렬한",
+      "ipa": "/fɪrs/",
+      "synonyms": [
+        "savage",
+        "violent",
+        "wild"
+      ],
+      "matchText": "fierce",
+      "sentenceId": "s5",
+      "example": {
+        "en": "A fierce dog barked at us behind the gate.",
+        "ko": "대문 뒤에서 사나운 개가 우리를 보고 짖었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "mind one's own business",
+      "pos": "idiom",
+      "meaningKo": "제 일에나 신경 쓰다, 남의 일에 참견하지 않다",
+      "ipa": "/maɪnd wʌnz oʊn ˈbɪznəs/",
+      "synonyms": [
+        "keep to oneself",
+        "not interfere"
+      ],
+      "matchText": "mind his own business",
+      "sentenceId": "s13",
+      "example": {
+        "en": "Please mind your own business and let me work.",
+        "ko": "제발 네 일이나 신경 쓰고 나 일하게 놔둬."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "have recourse to",
+      "pos": "phrase",
+      "meaningKo": "~에 의지하다, ~을 수단으로 쓰다",
+      "ipa": "/hæv ˈriːkɔːrs tuː/",
+      "synonyms": [
+        "resort to",
+        "turn to",
+        "fall back on"
+      ],
+      "matchText": "had recourse to",
+      "sentenceId": "s14",
+      "example": {
+        "en": "When talking failed, they had recourse to the law.",
+        "ko": "말로 해결되지 않자 그들은 법에 호소했다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "any one",
+          "role": "S",
+          "sub": true,
+          "ko": "누구든"
+        },
+        {
+          "text": "takes",
+          "role": "V",
+          "sub": true,
+          "ko": "집어"
+        },
+        {
+          "text": "one of these",
+          "role": "O",
+          "sub": true,
+          "ko": "이것들 중 하나를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "holds",
+          "role": "V",
+          "sub": true,
+          "ko": "대고"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": true,
+          "ko": "그것을"
+        },
+        {
+          "text": "to his eye,",
+          "role": "M",
+          "sub": true,
+          "ko": "자기 눈에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "looks at",
+          "role": "V",
+          "sub": true,
+          "ko": "들여다보면"
+        },
+        {
+          "text": "a drop of water",
+          "role": "O",
+          "sub": true,
+          "ko": "물 한 방울을"
+        },
+        {
+          "text": "from the pond yonder,",
+          "role": "M",
+          "sub": true,
+          "ko": "저기 연못에서 떠 온"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "sees",
+          "role": "V",
+          "sub": false,
+          "ko": "본다"
+        },
+        {
+          "text": "above a thousand wonderful creatures",
+          "role": "O",
+          "sub": false,
+          "ko": "천 마리가 넘는 신기한 생물들을"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그 생물들은)"
+        },
+        {
+          "text": "are otherwise never discerned",
+          "role": "V",
+          "sub": true,
+          "ko": "평소에는 전혀 보이지 않는"
+        },
+        {
+          "text": "in the water.",
+          "role": "M",
+          "sub": true,
+          "ko": "물속에서"
+        }
+      ],
+      "skeleton": "he sees above a thousand wonderful creatures",
+      "explanation": "When이 이끄는 긴 부사절 안에 동사 세 개(takes, holds, looks at)가 and로 이어진다. 주절의 뼈대는 he sees creatures이고, that 이하는 creatures를 꾸미는 관계절이다. are never discerned는 수동태로 '(사람 눈에) 전혀 분간되지 않는다'는 뜻이고, otherwise는 '(돋보기가 없으면) 다른 때에는'이라는 뜻이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s13",
+      "chunks": [
+        {
+          "text": "\"Can",
+          "role": "V",
+          "sub": false,
+          "ko": "~할 수 있을까"
+        },
+        {
+          "text": "one",
+          "role": "S",
+          "sub": false,
+          "ko": "사람이"
+        },
+        {
+          "text": "not persuade",
+          "role": "V",
+          "sub": false,
+          "ko": "설득하지 (못할까)"
+        },
+        {
+          "text": "them",
+          "role": "O",
+          "sub": false,
+          "ko": "그것들을"
+        },
+        {
+          "text": "to live",
+          "role": "OC",
+          "sub": false,
+          "ko": "살도록"
+        },
+        {
+          "text": "in peace and quietness,",
+          "role": "M",
+          "sub": false,
+          "ko": "평화롭고 조용하게"
+        },
+        {
+          "text": "so that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하도록"
+        },
+        {
+          "text": "each one",
+          "role": "S",
+          "sub": true,
+          "ko": "저마다"
+        },
+        {
+          "text": "may mind",
+          "role": "V",
+          "sub": true,
+          "ko": "신경 쓰도록"
+        },
+        {
+          "text": "his own business?\"",
+          "role": "O",
+          "sub": true,
+          "ko": "제 일에만"
+        }
+      ],
+      "skeleton": "Can one not persuade them to live …?",
+      "explanation": "조동사 Can이 맨 앞에 나온 의문문이다. one은 '사람, 누구든'이라는 일반 주어다. persuade + 목적어 + to부정사는 '…가 ~하도록 설득하다'라는 구조로, them이 살아야 할 주체다. so that each one may mind his own business는 '저마다 제 일에만 신경 쓰도록'이라는 목적의 부사절이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "감탄문: how + 형용사 + 주어 + 동사",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "how fierce they are"
+      ],
+      "explanation": "'How + 형용사 + 주어 + 동사!'는 '얼마나 ~한지!'라는 감탄문이다. 평서문 They are fierce의 fierce를 how와 함께 맨 앞으로 옮긴 꼴이다. s10의 what a kribbling and krabbling was there!는 'What + (a) + 명사' 형태의 감탄문이다.",
+      "example": {
+        "en": "How beautiful the sunset is!",
+        "ko": "노을이 얼마나 아름다운지!"
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "배수 비교: a hundred times bigger than",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "make everything look a hundred times bigger than it is"
+      ],
+      "explanation": "'숫자 + times + 비교급 + than'은 '~보다 몇 배 더 …한'이라는 뜻이다. 앞의 make everything look은 사역동사 make + 목적어 + 동사원형(…가 ~하게 하다) 구조로, '모든 것을 실제(than it is)보다 백 배 크게 보이게 한다'는 말이다.",
+      "example": {
+        "en": "The sun is many times bigger than the earth.",
+        "ko": "태양은 지구보다 몇 배나 크다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "관계대명사 + 과거완료 수동태: that had been taken",
+      "tags": [
+        "수동태",
+        "관계사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "that had been taken out of a puddle"
+      ],
+      "explanation": "that은 앞의 a drop of water를 꾸미는 관계대명사다. had been taken은 'had been + p.p.' 꼴의 과거완료 수동태로, 노인이 들여다보기 '그 전에 이미' 웅덩이에서 떠 와진 물이라는 뜻이다.",
+      "example": {
+        "en": "She found the letter that had been hidden in the drawer.",
+        "ko": "그녀는 서랍 속에 숨겨져 있던 편지를 찾았다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "course": {
+      "lemma": "course",
+      "pos": "noun",
+      "ko": "(of course) 물론",
+      "form": null,
+      "ipa": "/kɔːrs/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇, ~하는 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(is meant) 뜻해지다; ~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "meant": {
+      "lemma": "mean",
+      "pos": "verb",
+      "ko": "뜻하다, 의미하다",
+      "form": "과거분사",
+      "synonyms": [
+        "intended",
+        "signified"
+      ],
+      "ipa": "/mɛnt/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~으로, ~에 의해; ~ 옆에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "magnifying": {
+      "lemma": "magnify",
+      "pos": "adjective",
+      "ko": "확대하는 (magnifying glass: 돋보기)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "enlarging"
+      ],
+      "ipa": "/ˈmæɡnəˌfaɪɪŋ/"
+    },
+    "glass": {
+      "lemma": "glass",
+      "pos": "noun",
+      "ko": "유리, 렌즈",
+      "form": null,
+      "synonyms": [
+        "lens"
+      ],
+      "ipa": "/ɡlæs/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나; (any one) 누구든; (one day) 어느 날",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "those": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "그런, 그 (복수)",
+      "form": "복수형",
+      "ipa": "/ðoʊz/"
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "adjective",
+      "ko": "둥근",
+      "form": null,
+      "synonyms": [
+        "circular"
+      ],
+      "ipa": "/raʊnd/"
+    },
+    "spectacle-glasses": {
+      "lemma": "spectacle-glass",
+      "pos": "noun",
+      "ko": "안경알, 안경 렌즈",
+      "form": "복수형",
+      "synonyms": [
+        "lenses"
+      ],
+      "ipa": "/ˈspɛktəkəl-ˈɡlæsəz/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사); 그것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 하다 (사역)",
+      "form": null,
+      "synonyms": [
+        "cause",
+        "let"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "everything": {
+      "lemma": "everything",
+      "pos": "pronoun",
+      "ko": "모든 것",
+      "form": null,
+      "ipa": "/ˈɛvriˌθɪŋ/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "~하게 보이다",
+      "form": null,
+      "synonyms": [
+        "appear",
+        "seem"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "ko": "백, 100",
+      "form": null,
+      "ipa": "/ˈhʌndrəd/"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "배 (배수)",
+      "form": "복수형",
+      "ipa": "/taɪmz/"
+    },
+    "bigger": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "더 큰",
+      "form": "비교급",
+      "synonyms": [
+        "larger",
+        "greater"
+      ],
+      "ipa": "/ˈbɪɡər/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "누구든, 어떤 ~이든",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "takes": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "집다, 들다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "picks up",
+        "grabs"
+      ],
+      "ipa": "/teɪks/"
+    },
+    "these": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것들",
+      "form": "복수형",
+      "ipa": "/ðiːz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "holds": {
+      "lemma": "hold",
+      "pos": "verb",
+      "ko": "(어디에) 대다, 들고 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "keeps",
+        "puts"
+      ],
+      "ipa": "/hoʊldz/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에, ~로; (to + 동사) ~하도록",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "eye": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "looks": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(look at) 들여다보다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "gazes",
+        "peers"
+      ],
+      "ipa": "/lʊks/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~을 (보다)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "noun",
+      "ko": "방울",
+      "form": null,
+      "synonyms": [
+        "droplet",
+        "bead"
+      ],
+      "ipa": "/drɑːp/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물",
+      "form": null,
+      "ipa": "/ˈwɔːtər/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "pond": {
+      "lemma": "pond",
+      "pos": "noun",
+      "ko": "연못",
+      "form": null,
+      "synonyms": [
+        "pool",
+        "lake"
+      ],
+      "ipa": "/pɑːnd/"
+    },
+    "yonder": {
+      "lemma": "yonder",
+      "pos": "adverb",
+      "ko": "저기, 저쪽에 (옛 표현)",
+      "form": null,
+      "synonyms": [
+        "over there"
+      ],
+      "ipa": "/ˈjɑːndər/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "sees": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "spots",
+        "observes"
+      ],
+      "ipa": "/siːz/"
+    },
+    "above": {
+      "lemma": "above",
+      "pos": "preposition",
+      "ko": "~ 이상, ~ 넘게",
+      "form": null,
+      "synonyms": [
+        "over",
+        "more than"
+      ],
+      "ipa": "/əˈbʌv/"
+    },
+    "thousand": {
+      "lemma": "thousand",
+      "pos": "number",
+      "ko": "천, 1000",
+      "form": null,
+      "ipa": "/ˈθaʊzənd/"
+    },
+    "wonderful": {
+      "lemma": "wonderful",
+      "pos": "adjective",
+      "ko": "신기한, 놀라운",
+      "form": null,
+      "synonyms": [
+        "amazing",
+        "marvelous"
+      ],
+      "ipa": "/ˈwʌndərfəl/"
+    },
+    "creatures": {
+      "lemma": "creature",
+      "pos": "noun",
+      "ko": "생물, 동물",
+      "form": "복수형",
+      "synonyms": [
+        "beings",
+        "animals"
+      ],
+      "ipa": "/ˈkriːtʃərz/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(are discerned) ~되다; ~이다",
+      "form": null,
+      "ipa": "/ɑːr/"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "ko": "다른 때에는, 그렇지 않으면",
+      "form": null,
+      "synonyms": [
+        "else",
+        "normally"
+      ],
+      "ipa": "/ˈʌðərˌwaɪz/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "discerned": {
+      "lemma": "discern",
+      "pos": "verb",
+      "ko": "알아보다, 분간하다",
+      "form": "과거분사",
+      "synonyms": [
+        "detected",
+        "perceived"
+      ],
+      "ipa": "/dɪˈsɜːrnd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~ 속에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은, 그것들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 아닌",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "delusion": {
+      "lemma": "delusion",
+      "pos": "noun",
+      "ko": "착각, 망상",
+      "form": null,
+      "synonyms": [
+        "illusion",
+        "fantasy"
+      ],
+      "ipa": "/dɪˈluːʒən/"
+    },
+    "almost": {
+      "lemma": "almost",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "nearly"
+      ],
+      "ipa": "/ˈɔːlˌmoʊst/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~처럼, ~ 같은",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 커다란",
+      "form": null,
+      "synonyms": [
+        "large",
+        "huge"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "plateful": {
+      "lemma": "plateful",
+      "pos": "noun",
+      "ko": "한 접시 가득",
+      "form": null,
+      "synonyms": [
+        "dishful"
+      ],
+      "ipa": null
+    },
+    "spiders": {
+      "lemma": "spider",
+      "pos": "noun",
+      "ko": "거미",
+      "form": "복수형",
+      "ipa": "/ˈspaɪdərz/"
+    },
+    "jumping": {
+      "lemma": "jump",
+      "pos": "verb",
+      "ko": "뛰다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "leaping",
+        "hopping"
+      ],
+      "ipa": "/ˈdʒʌmpɪŋ/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "이리저리",
+      "form": null,
+      "synonyms": [
+        "around"
+      ],
+      "ipa": "/əˈbaʊt/"
+    },
+    "crowd": {
+      "lemma": "crowd",
+      "pos": "noun",
+      "ko": "무리, 떼",
+      "form": null,
+      "synonyms": [
+        "mass",
+        "swarm"
+      ],
+      "ipa": "/kraʊd/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "얼마나",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "fierce": {
+      "lemma": "fierce",
+      "pos": "adjective",
+      "ko": "사나운",
+      "form": null,
+      "synonyms": [
+        "savage",
+        "violent"
+      ],
+      "ipa": "/fɪrs/"
+    },
+    "tear": {
+      "lemma": "tear",
+      "pos": "verb",
+      "ko": "(tear off) 뜯어내다",
+      "form": null,
+      "synonyms": [
+        "rip",
+        "pull"
+      ],
+      "ipa": "/tɛr/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "떨어져, 떼어",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각 (each other: 서로)",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "other's": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "(each other's) 서로의",
+      "form": "소유격",
+      "ipa": "/ˈʌðərz/"
+    },
+    "legs": {
+      "lemma": "leg",
+      "pos": "noun",
+      "ko": "다리",
+      "form": "복수형",
+      "synonyms": [
+        "limbs"
+      ],
+      "ipa": "/lɛɡz/"
+    },
+    "arms": {
+      "lemma": "arm",
+      "pos": "noun",
+      "ko": "팔",
+      "form": "복수형",
+      "synonyms": [
+        "limbs"
+      ],
+      "ipa": "/ɑːrmz/"
+    },
+    "bodies": {
+      "lemma": "body",
+      "pos": "noun",
+      "ko": "몸, 몸통",
+      "form": "복수형",
+      "synonyms": [
+        "torsos"
+      ],
+      "ipa": "/ˈbɑːdiz/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "adverb",
+      "ko": "앞에서 (before and behind: 앞뒤로)",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "behind": {
+      "lemma": "behind",
+      "pos": "adverb",
+      "ko": "뒤에서",
+      "form": null,
+      "ipa": "/bɪˈhaɪnd/"
+    },
+    "yet": {
+      "lemma": "yet",
+      "pos": "adverb",
+      "ko": "그런데도",
+      "form": null,
+      "synonyms": [
+        "still",
+        "nevertheless"
+      ],
+      "ipa": "/jɛt/"
+    },
+    "merry": {
+      "lemma": "merry",
+      "pos": "adjective",
+      "ko": "즐거운",
+      "form": null,
+      "synonyms": [
+        "cheerful",
+        "jolly"
+      ],
+      "ipa": "/ˈmɛri/"
+    },
+    "joyful": {
+      "lemma": "joyful",
+      "pos": "adjective",
+      "ko": "기쁜, 신이 난",
+      "form": null,
+      "synonyms": [
+        "happy",
+        "glad"
+      ],
+      "ipa": "/ˈdʒɔɪfəl/"
+    },
+    "their": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "방식 (in their way: 나름대로)",
+      "form": null,
+      "synonyms": [
+        "manner",
+        "fashion"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "그런데, 자 (이야기를 시작할 때)",
+      "form": null,
+      "synonyms": [
+        "well"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "옛날에, 한때",
+      "form": null,
+      "synonyms": [
+        "formerly"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있었다, ~였다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "an": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한 (부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은",
+      "form": null,
+      "synonyms": [
+        "elderly",
+        "aged"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "synonyms": [
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "whom": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(그런데 그 사람을) (목적격 관계대명사)",
+      "form": "목적격",
+      "ipa": "/huːm/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": null,
+      "synonyms": [
+        "folk",
+        "everyone"
+      ],
+      "ipa": "/ˈpiːpəl/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "~라고 부르다",
+      "form": "과거형",
+      "synonyms": [
+        "named"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "kribble-krabble": {
+      "lemma": "Kribble-Krabble",
+      "pos": "proper-noun",
+      "ko": "크리블-크라블 (노인의 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "conjunction",
+      "ko": "왜냐하면",
+      "form": null,
+      "synonyms": [
+        "because",
+        "since"
+      ],
+      "ipa": "/fɔːr/"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "ko": "이름",
+      "form": null,
+      "ipa": "/neɪm/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "언제나",
+      "form": null,
+      "synonyms": [
+        "constantly"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "wanted": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하다",
+      "form": "과거형",
+      "synonyms": [
+        "desired",
+        "wished"
+      ],
+      "ipa": "/ˈwɔːntɪd/"
+    },
+    "best": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "가장 좋은",
+      "form": "최상급",
+      "synonyms": [
+        "finest",
+        "top"
+      ],
+      "ipa": "/bɛst/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "manage": {
+      "lemma": "manage",
+      "pos": "verb",
+      "ko": "해내다, 해결하다",
+      "form": null,
+      "synonyms": [
+        "handle",
+        "achieve"
+      ],
+      "ipa": "/ˈmænədʒ/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "했다, 해냈다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "magic": {
+      "lemma": "magic",
+      "pos": "noun",
+      "ko": "마법",
+      "form": null,
+      "synonyms": [
+        "sorcery",
+        "witchcraft"
+      ],
+      "ipa": "/ˈmædʒɪk/"
+    },
+    "sat": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉다",
+      "form": "과거형",
+      "synonyms": [
+        "perched"
+      ],
+      "ipa": "/sæt/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "ko": "(눈에) 대다, 들다",
+      "form": "과거형",
+      "synonyms": [
+        "raised",
+        "put"
+      ],
+      "ipa": "/hɛld/"
+    },
+    "magnifying-glass": {
+      "lemma": "magnifying-glass",
+      "pos": "noun",
+      "ko": "돋보기",
+      "form": null,
+      "synonyms": [
+        "magnifier",
+        "lens"
+      ],
+      "ipa": "/ˈmæɡnəˌfaɪɪŋ-ɡlæs/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(look at) 들여다보다",
+      "form": "과거형",
+      "synonyms": [
+        "gazed",
+        "peered"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had been + p.p.) ~되어 있었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(been + p.p.) ~되었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "taken": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "떠 오다, 가져가다",
+      "form": "과거분사",
+      "synonyms": [
+        "removed",
+        "drawn"
+      ],
+      "ipa": "/ˈteɪkən/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(out of) ~에서 밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "puddle": {
+      "lemma": "puddle",
+      "pos": "noun",
+      "ko": "웅덩이",
+      "form": null,
+      "synonyms": [
+        "pool"
+      ],
+      "ipa": "/ˈpʌdəl/"
+    },
+    "ditch": {
+      "lemma": "ditch",
+      "pos": "noun",
+      "ko": "도랑",
+      "form": null,
+      "synonyms": [
+        "trench",
+        "gutter"
+      ],
+      "ipa": "/dɪtʃ/"
+    },
+    "kribbling": {
+      "lemma": "kribbling",
+      "pos": "noun",
+      "ko": "꿈틀꿈틀 (노인 이름을 따서 만든 장난스러운 말)",
+      "form": null,
+      "synonyms": [
+        "wriggling",
+        "squirming"
+      ],
+      "ipa": null
+    },
+    "krabbling": {
+      "lemma": "krabbling",
+      "pos": "noun",
+      "ko": "바글바글 (노인 이름을 따서 만든 장난스러운 말)",
+      "form": null,
+      "synonyms": [
+        "scrambling",
+        "crawling"
+      ],
+      "ipa": null
+    },
+    "thousands": {
+      "lemma": "thousand",
+      "pos": "noun",
+      "ko": "수천",
+      "form": "복수형",
+      "ipa": "/ˈθaʊzəndz/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "tiny",
+        "small"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "hopped": {
+      "lemma": "hop",
+      "pos": "verb",
+      "ko": "깡충 뛰다",
+      "form": "과거형",
+      "synonyms": [
+        "jumped",
+        "skipped"
+      ],
+      "ipa": "/hɑːpt/"
+    },
+    "sprang": {
+      "lemma": "spring",
+      "pos": "verb",
+      "ko": "튀어 오르다",
+      "form": "과거형",
+      "synonyms": [
+        "leapt",
+        "bounded"
+      ],
+      "ipa": "/spræŋ/"
+    },
+    "tugged": {
+      "lemma": "tug",
+      "pos": "verb",
+      "ko": "잡아당기다",
+      "form": "과거형",
+      "synonyms": [
+        "pulled",
+        "yanked"
+      ],
+      "ipa": "/tʌɡd/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "pronoun",
+      "ko": "(one another) 서로",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "ate": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다 (ate up: 먹어 치웠다)",
+      "form": "과거형",
+      "synonyms": [
+        "devoured",
+        "consumed"
+      ],
+      "ipa": "/eɪt/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "(each other) 서로",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "완전히, 다",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "horrible": {
+      "lemma": "horrible",
+      "pos": "adjective",
+      "ko": "끔찍한",
+      "form": null,
+      "synonyms": [
+        "awful",
+        "dreadful"
+      ],
+      "ipa": "/ˈhɔːrəbəl/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "ipa": "/sɛd/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "persuade": {
+      "lemma": "persuade",
+      "pos": "verb",
+      "ko": "설득하다",
+      "form": null,
+      "synonyms": [
+        "convince",
+        "urge"
+      ],
+      "ipa": "/pərˈsweɪd/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": null,
+      "synonyms": [
+        "exist",
+        "dwell"
+      ],
+      "ipa": "/laɪv/"
+    },
+    "peace": {
+      "lemma": "peace",
+      "pos": "noun",
+      "ko": "평화",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "harmony"
+      ],
+      "ipa": "/piːs/"
+    },
+    "quietness": {
+      "lemma": "quietness",
+      "pos": "noun",
+      "ko": "조용함, 고요",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "stillness"
+      ],
+      "ipa": "/ˈkwaɪətnəs/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "(so that) ~하도록; (and so) 그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~하도록 (목적)",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "mind": {
+      "lemma": "mind",
+      "pos": "verb",
+      "ko": "신경 쓰다, 돌보다",
+      "form": null,
+      "synonyms": [
+        "attend to",
+        "look after"
+      ],
+      "ipa": "/maɪnd/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "synonyms": [
+        "personal"
+      ],
+      "ipa": "/oʊn/"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "ko": "일, 용무",
+      "form": null,
+      "synonyms": [
+        "affairs",
+        "concerns"
+      ],
+      "ipa": "/ˈbɪznəs/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다 (thought it over: 곰곰이 생각했다)",
+      "form": "과거형",
+      "synonyms": [
+        "pondered",
+        "considered"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "adverb",
+      "ko": "되풀이하여, 곰곰이",
+      "form": null,
+      "synonyms": [
+        "again"
+      ],
+      "ipa": "/ˈoʊvər/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "(would not do) 소용없었다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "(would not do) 쓸모 있다, 되다",
+      "form": null,
+      "synonyms": [
+        "work",
+        "serve"
+      ],
+      "ipa": "/duː/"
+    },
+    "recourse": {
+      "lemma": "recourse",
+      "pos": "noun",
+      "ko": "의지, 의지할 수단",
+      "form": null,
+      "synonyms": [
+        "resort",
+        "remedy"
+      ],
+      "ipa": "/ˈriːkɔrs/"
+    }
+  }
+}
