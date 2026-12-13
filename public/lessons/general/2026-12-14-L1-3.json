@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-14-L1-3",
+  "date": "2026-12-14",
+  "level": 1,
+  "title": "The Stag, the Sheep, and the Wolf",
+  "titleKo": "수사슴과 양과 늑대",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮김. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_31_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_31_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Claire Schreuder",
+    "durationSec": 340,
+    "startSec": 15,
+    "endSec": 62,
+    "note": "LibriVox The Aesop for Children, 31번 트랙(우화 121~124번 묶음, 5:40, 첫 번째 우화) 중 해당 우화. 앞부분에 LibriVox 안내 멘트가 있음. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 133,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "어느 날 수사슴 한 마리가 양에게 와서 밀 한 말을 빌려 달라고 부탁했다. 양은 그가 아주 빠른 달리기 선수라서, 마음만 먹으면 쉽게 손이 닿지 않는 곳으로 달아나 버릴 수 있다는 것을 알고 있었다. 그래서 양은 그에게 보증을 서 줄 누군가를 알고 있는지 물었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "\"그럼, 그럼.\" 수사슴이 자신 있게 대답했다. \"늑대가 내 보증인이 되어 주기로 약속했어.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "\"늑대라고!\" 양이 화를 내며 소리쳤다. \"그런 보증으로 내가 너를 믿을 거라고 생각하니? 나는 늑대를 잘 알아! 그는 원하는 것을 가져가서는 값도 치르지 않고 가지고 달아나 버리지. 그리고 너로 말하자면, 다리를 워낙 잘 쓰니까 빚을 받으려고 너를 쫓아가야 한다면 나는 빚을 받아 낼 가망이 거의 없을 거야!\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "검은 것 두 개를 합친다고 흰 것이 되지는 않는다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "One day a Stag came to a Sheep and asked her to lend him a measure of wheat.",
+      "ko": "어느 날 수사슴 한 마리가 양에게 와서 밀 한 말을 빌려 달라고 부탁했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The Sheep knew him for a very swift runner, who could easily take himself out of reach, were he so inclined.",
+      "ko": "양은 그가 아주 빠른 달리기 선수라서, 마음만 먹으면 쉽게 손이 닿지 않는 곳으로 달아나 버릴 수 있다는 것을 알고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "So she asked him if he knew someone who would answer for him.",
+      "ko": "그래서 양은 그에게 보증을 서 줄 누군가를 알고 있는지 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"Yes, yes,\" answered the Stag confidently, \"the Wolf has promised to be my surety.\"",
+      "ko": "\"그럼, 그럼.\" 수사슴이 자신 있게 대답했다. \"늑대가 내 보증인이 되어 주기로 약속했어.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "\"The Wolf!\" exclaimed the Sheep indignantly.",
+      "ko": "\"늑대라고!\" 양이 화를 내며 소리쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "\"Do you think I would trust you on such security?",
+      "ko": "\"그런 보증으로 내가 너를 믿을 거라고 생각하니?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "I know the Wolf!",
+      "ko": "나는 늑대를 잘 알아!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "He takes what he wants and runs off with it without paying.",
+      "ko": "그는 원하는 것을 가져가서는 값도 치르지 않고 가지고 달아나 버리지.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "As for you, you can use your legs so well that I should have little chance of collecting the debt if I had to catch you for it!\"",
+      "ko": "그리고 너로 말하자면, 다리를 워낙 잘 쓰니까 빚을 받으려고 너를 쫓아가야 한다면 나는 빚을 받아 낼 가망이 거의 없을 거야!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "Two blacks do not make a white.",
+      "ko": "검은 것 두 개를 합친다고 흰 것이 되지는 않는다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "swift",
+      "pos": "adjective",
+      "meaningKo": "빠른, 날랜",
+      "ipa": "/swɪft/",
+      "synonyms": [
+        "fast",
+        "quick",
+        "rapid"
+      ],
+      "matchText": "swift",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The swift horse won the race.",
+        "ko": "그 날랜 말이 경주에서 이겼다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "answer for",
+      "pos": "phrasal-verb",
+      "meaningKo": "~의 보증을 서다, ~을 책임지다",
+      "ipa": "/ˈænsər fɔr/",
+      "synonyms": [
+        "vouch for",
+        "guarantee",
+        "be responsible for"
+      ],
+      "matchText": "answer for",
+      "sentenceId": "s3",
+      "example": {
+        "en": "I can answer for my brother; he is honest.",
+        "ko": "내가 동생을 보증할 수 있어. 그 애는 정직해."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "surety",
+      "pos": "noun",
+      "meaningKo": "보증인, 보증",
+      "ipa": "/ˈʃʊrəti/",
+      "synonyms": [
+        "guarantor",
+        "sponsor",
+        "guarantee"
+      ],
+      "matchText": "surety",
+      "sentenceId": "s4",
+      "example": {
+        "en": "His uncle acted as his surety for the loan.",
+        "ko": "그의 삼촌이 그 대출의 보증인이 되어 주었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "indignantly",
+      "pos": "adverb",
+      "meaningKo": "분개하여, 화를 내며",
+      "ipa": "/ɪnˈdɪɡnəntli/",
+      "synonyms": [
+        "angrily",
+        "resentfully",
+        "crossly"
+      ],
+      "matchText": "indignantly",
+      "sentenceId": "s5",
+      "example": {
+        "en": "\"That's not fair!\" she said indignantly.",
+        "ko": "\"그건 불공평해!\" 그녀가 화를 내며 말했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "debt",
+      "pos": "noun",
+      "meaningKo": "빚",
+      "ipa": "/dɛt/",
+      "synonyms": [
+        "loan",
+        "money owed",
+        "dues"
+      ],
+      "matchText": "debt",
+      "sentenceId": "s9",
+      "example": {
+        "en": "He worked hard to pay off his debt.",
+        "ko": "그는 빚을 갚으려고 열심히 일했다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "The Sheep",
+          "role": "S",
+          "sub": false,
+          "ko": "양은"
+        },
+        {
+          "text": "knew",
+          "role": "V",
+          "sub": false,
+          "ko": "알고 있었다"
+        },
+        {
+          "text": "him",
+          "role": "O",
+          "sub": false,
+          "ko": "그를"
+        },
+        {
+          "text": "for a very swift runner,",
+          "role": "OC",
+          "sub": false,
+          "ko": "아주 빠른 달리기 선수로,"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그는)"
+        },
+        {
+          "text": "could easily take",
+          "role": "V",
+          "sub": true,
+          "ko": "쉽게 데려갈 수 있었다"
+        },
+        {
+          "text": "himself",
+          "role": "O",
+          "sub": true,
+          "ko": "자기 자신을"
+        },
+        {
+          "text": "out of reach,",
+          "role": "M",
+          "sub": true,
+          "ko": "손이 닿지 않는 곳으로,"
+        },
+        {
+          "text": "were he so inclined.",
+          "role": "M",
+          "sub": true,
+          "ko": "만약 그가 그럴 마음이 있다면."
+        }
+      ],
+      "skeleton": "The Sheep knew him (for a swift runner)",
+      "explanation": "'know A for B'는 'A가 B라는 것을 알다'라는 뜻이다. 쉼표 뒤 'who ~'는 a very swift runner를 덧붙여 설명한다. 맨 끝 'were he so inclined'는 'if he were so inclined(그가 그럴 마음이 있다면)'에서 if를 빼고 were와 he의 순서를 바꾼 가정법 표현이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "So",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "asked",
+          "role": "V",
+          "sub": false,
+          "ko": "물었다"
+        },
+        {
+          "text": "him",
+          "role": "IO",
+          "sub": false,
+          "ko": "그에게"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~인지"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "knew",
+          "role": "V",
+          "sub": true,
+          "ko": "알고 있는지"
+        },
+        {
+          "text": "someone",
+          "role": "O",
+          "sub": true,
+          "ko": "누군가를"
+        },
+        {
+          "text": "who would answer for him.",
+          "role": "M",
+          "sub": true,
+          "ko": "그의 보증을 서 줄."
+        }
+      ],
+      "skeleton": "she asked him if ~",
+      "explanation": "'ask + 사람 + if ~'는 '~에게 ~인지 묻다'라는 뜻이다. if절(그가 누군가를 아는지)이 asked의 직접목적어 역할을 하고, 'who would answer for him'은 someone을 꾸민다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "As for you,",
+          "role": "M",
+          "sub": false,
+          "ko": "너로 말하자면,"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": false,
+          "ko": "너는"
+        },
+        {
+          "text": "can use",
+          "role": "V",
+          "sub": false,
+          "ko": "쓸 수 있다"
+        },
+        {
+          "text": "your legs",
+          "role": "O",
+          "sub": false,
+          "ko": "네 다리를"
+        },
+        {
+          "text": "so well",
+          "role": "M",
+          "sub": false,
+          "ko": "아주 잘"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "나는"
+        },
+        {
+          "text": "should have",
+          "role": "V",
+          "sub": true,
+          "ko": "가질 것이다"
+        },
+        {
+          "text": "little chance",
+          "role": "O",
+          "sub": true,
+          "ko": "가망이 거의 없음을"
+        },
+        {
+          "text": "of collecting the debt",
+          "role": "M",
+          "sub": true,
+          "ko": "빚을 받아 낼"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "만약 ~라면"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "had to catch",
+          "role": "V",
+          "sub": true,
+          "ko": "잡아야 한다"
+        },
+        {
+          "text": "you",
+          "role": "O",
+          "sub": true,
+          "ko": "너를"
+        },
+        {
+          "text": "for it!\"",
+          "role": "M",
+          "sub": true,
+          "ko": "그것(빚) 때문에!\""
+        }
+      ],
+      "skeleton": "you can use your legs so well that ~",
+      "explanation": "'so + 부사 + that ~'은 '너무 ~해서 …하다'라는 결과를 나타낸다. that절 안에서 'little chance'는 '가망이 거의 없음'이라는 부정의 뜻이고, 'if I had to catch you'는 '(만약) 너를 쫓아가 잡아야 한다면'이라는 조건이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "if를 생략한 가정법: were he so inclined",
+      "tags": [
+        "가정법",
+        "도치"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "were he so inclined"
+      ],
+      "explanation": "'were he so inclined'는 'if he were so inclined(만약 그가 그럴 마음이 있다면)'와 같은 뜻이다. 가정법 문장에서 if를 빼면 동사 were와 주어 he의 순서를 바꾼다. 옛 글이나 격식 있는 글에서 볼 수 있다.",
+      "example": {
+        "en": "Were I rich, I would buy a big house.",
+        "ko": "내가 부자라면 큰 집을 살 텐데."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "ask + 사람 + if절 (~인지 묻다)",
+      "tags": [
+        "명사절",
+        "접속사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "asked him if he knew"
+      ],
+      "explanation": "이 if는 '만약 ~라면'이 아니라 '~인지 (아닌지)'라는 뜻으로, 묻는 내용을 담는 명사절을 이끈다. 직접 물은 말로 바꾸면: \"Do you know someone who will answer for you?\"",
+      "example": {
+        "en": "She asked me if I liked pizza.",
+        "ko": "그녀는 내가 피자를 좋아하는지 물었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "관계대명사 what (~하는 것)",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "what he wants"
+      ],
+      "explanation": "what은 '~하는 것'이라는 뜻으로, 앞에 꾸밀 명사가 없이 스스로 명사절을 만든다. 'what he wants'는 '그가 원하는 것'으로, takes의 목적어이다. (= the thing that he wants)",
+      "example": {
+        "en": "Tell me what you need.",
+        "ko": "네가 필요한 것을 말해 줘."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느, 한",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 하루",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "stag": {
+      "lemma": "stag",
+      "pos": "noun",
+      "ko": "수사슴",
+      "form": null,
+      "synonyms": [
+        "deer",
+        "buck"
+      ],
+      "ipa": "/stæɡ/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": "과거형",
+      "synonyms": [
+        "arrive",
+        "approach"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "sheep": {
+      "lemma": "sheep",
+      "pos": "noun",
+      "ko": "양",
+      "form": null,
+      "ipa": "/ʃiːp/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "부탁하다, 묻다",
+      "form": "과거형",
+      "synonyms": [
+        "request",
+        "inquire"
+      ],
+      "ipa": "/æskt/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "pronoun",
+      "ko": "그녀를, 그녀에게 (양)",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "lend": {
+      "lemma": "lend",
+      "pos": "verb",
+      "ko": "빌려주다",
+      "form": null,
+      "synonyms": [
+        "loan",
+        "advance"
+      ],
+      "ipa": "/lɛnd/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "measure": {
+      "lemma": "measure",
+      "pos": "noun",
+      "ko": "(곡식의) 한 말, 일정한 양",
+      "form": null,
+      "synonyms": [
+        "amount",
+        "quantity",
+        "portion"
+      ],
+      "ipa": "/ˈmɛʒər/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "wheat": {
+      "lemma": "wheat",
+      "pos": "noun",
+      "ko": "밀",
+      "form": null,
+      "synonyms": [
+        "grain",
+        "corn"
+      ],
+      "ipa": "/wiːt/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다; (know A for B) A가 B라는 걸 알다",
+      "form": "과거형",
+      "synonyms": [
+        "recognize",
+        "understand"
+      ],
+      "ipa": "/nuː/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~로서; ~ 때문에",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "swift": {
+      "lemma": "swift",
+      "pos": "adjective",
+      "ko": "빠른, 날랜",
+      "form": null,
+      "synonyms": [
+        "fast",
+        "quick",
+        "rapid"
+      ],
+      "ipa": "/swɪft/"
+    },
+    "runner": {
+      "lemma": "runner",
+      "pos": "noun",
+      "ko": "달리는 자, 달리기 선수",
+      "form": null,
+      "synonyms": [
+        "racer",
+        "sprinter"
+      ],
+      "ipa": "/ˈrʌnər/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "adverb",
+      "ko": "쉽게",
+      "form": null,
+      "synonyms": [
+        "readily",
+        "simply"
+      ],
+      "ipa": "/ˈiːzəli/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "데려가다, 옮기다",
+      "form": null,
+      "synonyms": [
+        "carry",
+        "move"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(out of) ~의 밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "noun",
+      "ko": "손이 닿는 범위",
+      "form": null,
+      "synonyms": [
+        "range",
+        "grasp"
+      ],
+      "ipa": "/riːtʃ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(가정법) ~라면",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게; 매우",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "inclined": {
+      "lemma": "inclined",
+      "pos": "adjective",
+      "ko": "~할 마음이 있는",
+      "form": null,
+      "synonyms": [
+        "willing",
+        "disposed",
+        "minded"
+      ],
+      "ipa": "/ˌɪnˈklaɪnd/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀 (양)",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "~인지; 만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "someone": {
+      "lemma": "someone",
+      "pos": "pronoun",
+      "ko": "누군가",
+      "form": null,
+      "ipa": "/ˈsʌmˌwʌn/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다, ~해 줄",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "answer": {
+      "lemma": "answer",
+      "pos": "verb",
+      "ko": "대답하다; (answer for) ~의 보증을 서다",
+      "form": null,
+      "synonyms": [
+        "reply",
+        "vouch for"
+      ],
+      "ipa": "/ˈænsər/"
+    },
+    "yes": {
+      "lemma": "yes",
+      "pos": "interjection",
+      "ko": "그래, 응",
+      "form": null,
+      "ipa": "/jɛs/"
+    },
+    "answered": {
+      "lemma": "answer",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "reply",
+        "respond"
+      ],
+      "ipa": "/ˈænsərd/"
+    },
+    "confidently": {
+      "lemma": "confidently",
+      "pos": "adverb",
+      "ko": "자신 있게",
+      "form": null,
+      "synonyms": [
+        "boldly",
+        "surely"
+      ],
+      "ipa": "/ˈkɑːnfədəntli/"
+    },
+    "wolf": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대",
+      "form": null,
+      "ipa": "/wʊlf/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~했다",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "promised": {
+      "lemma": "promise",
+      "pos": "verb",
+      "ko": "약속하다",
+      "form": "과거분사",
+      "synonyms": [
+        "pledge",
+        "vow"
+      ],
+      "ipa": "/ˈprɑːməst/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이 되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "surety": {
+      "lemma": "surety",
+      "pos": "noun",
+      "ko": "보증인, 보증",
+      "form": null,
+      "synonyms": [
+        "guarantor",
+        "sponsor"
+      ],
+      "ipa": "/ˈʃʊrəti/"
+    },
+    "exclaimed": {
+      "lemma": "exclaim",
+      "pos": "verb",
+      "ko": "외치다, 소리치다",
+      "form": "과거형",
+      "synonyms": [
+        "cry out",
+        "shout"
+      ],
+      "ipa": "/ɪksˈkleɪmd/"
+    },
+    "indignantly": {
+      "lemma": "indignantly",
+      "pos": "adverb",
+      "ko": "분개하여, 화를 내며",
+      "form": null,
+      "synonyms": [
+        "angrily",
+        "resentfully"
+      ],
+      "ipa": "/ˌɪnˈdɪɡnəntˌliː/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(의문문·부정문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": null,
+      "synonyms": [
+        "believe",
+        "suppose"
+      ],
+      "ipa": "/θɪŋk/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "trust": {
+      "lemma": "trust",
+      "pos": "verb",
+      "ko": "믿다, 신용하다",
+      "form": null,
+      "synonyms": [
+        "rely on",
+        "believe"
+      ],
+      "ipa": "/trʌst/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~을 근거로, ~에 기대어",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "그런, 그와 같은",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "security": {
+      "lemma": "security",
+      "pos": "noun",
+      "ko": "보증, 담보",
+      "form": null,
+      "synonyms": [
+        "guarantee",
+        "pledge",
+        "collateral"
+      ],
+      "ipa": "/sɪˈkjʊrəti/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "be familiar with"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "takes": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "가져가다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "grab",
+        "seize"
+      ],
+      "ipa": "/teɪks/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "wants": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "desire",
+        "wish for"
+      ],
+      "ipa": "/wɑːnts/"
+    },
+    "runs": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "(run off) 달아나다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "flee",
+        "escape"
+      ],
+      "ipa": "/rʌnz/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "(run off) 떠나서, 멀리",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (빚)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "without": {
+      "lemma": "without",
+      "pos": "preposition",
+      "ko": "~ 없이, ~하지 않고",
+      "form": null,
+      "ipa": "/wɪˈθaʊt/"
+    },
+    "paying": {
+      "lemma": "pay",
+      "pos": "verb",
+      "ko": "돈을 치르다, 갚다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "repay",
+        "settle"
+      ],
+      "ipa": "/ˈpeɪɪŋ/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "preposition",
+      "ko": "(as for) ~에 관해서는",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "쓰다, 사용하다",
+      "form": null,
+      "synonyms": [
+        "employ",
+        "make use of"
+      ],
+      "ipa": "/juːs/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "legs": {
+      "lemma": "leg",
+      "pos": "noun",
+      "ko": "다리",
+      "form": "복수형",
+      "synonyms": [
+        "limb"
+      ],
+      "ipa": "/lɛɡz/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "잘",
+      "form": null,
+      "synonyms": [
+        "skillfully",
+        "ably"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "(so ~ that) 그래서, ~할 만큼",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "should": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~일 것이다",
+      "form": "과거형",
+      "ipa": "/ʃʊd/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다",
+      "form": null,
+      "synonyms": [
+        "hold",
+        "possess"
+      ],
+      "ipa": "/hæv/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "determiner",
+      "ko": "거의 없는",
+      "form": null,
+      "ipa": "/ˈlɪtəl/"
+    },
+    "chance": {
+      "lemma": "chance",
+      "pos": "noun",
+      "ko": "가망, 가능성",
+      "form": null,
+      "synonyms": [
+        "hope",
+        "possibility",
+        "likelihood"
+      ],
+      "ipa": "/tʃæns/"
+    },
+    "collecting": {
+      "lemma": "collect",
+      "pos": "verb",
+      "ko": "(빚·돈을) 받아 내다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "recover",
+        "gather"
+      ],
+      "ipa": "/kəˈlɛktɪŋ/"
+    },
+    "debt": {
+      "lemma": "debt",
+      "pos": "noun",
+      "ko": "빚",
+      "form": null,
+      "synonyms": [
+        "loan",
+        "dues"
+      ],
+      "ipa": "/dɛt/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had to) ~해야 했다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "catch": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "붙잡다",
+      "form": null,
+      "synonyms": [
+        "capture",
+        "seize"
+      ],
+      "ipa": "/kætʃ/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 2",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "blacks": {
+      "lemma": "black",
+      "pos": "noun",
+      "ko": "검은 것",
+      "form": "복수형",
+      "ipa": "/blæks/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "만들다, ~이 되다",
+      "form": null,
+      "synonyms": [
+        "create",
+        "produce"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "noun",
+      "ko": "흰 것",
+      "form": null,
+      "ipa": "/waɪt/"
+    }
+  }
+}
