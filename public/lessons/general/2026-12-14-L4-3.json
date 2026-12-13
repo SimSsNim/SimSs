@@ -1,0 +1,2103 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-14-L4-3",
+  "date": "2026-12-14",
+  "level": 4,
+  "title": "Walden: Solitude",
+  "titleKo": "월든: 고독",
+  "genre": "essay",
+  "tags": [
+    "Thoreau",
+    "essay",
+    "nature"
+  ],
+  "source": {
+    "work": "Walden (Solitude)",
+    "author": "Henry David Thoreau",
+    "translator": null,
+    "year": 1854,
+    "edition": "Project Gutenberg #205",
+    "url": "https://www.gutenberg.org/ebooks/205",
+    "license": "public-domain",
+    "excerptNote": "『Walden』 5장 'Solitude'(「고독」) 첫 단락 전체와 둘째 단락의 앞 세 문장 (‘This is a delicious evening…’부터 ‘…and dropped it on my table.’까지, 293단어). 월든 호숫가의 저녁 풍경 속에서 자연과 하나가 되는 평온을 그리고, 집에 돌아와 방문객들이 남긴 꽃·나뭇잎·버들 고리 같은 '명함'을 발견하는 대목 (방문객의 흔적을 알아보는 넷째 문장부터는 뺌). 2026-11-14 L4-2(2장 발췌)와는 다른 장. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg205.txt)에서 가져왔고 줄바꿈만 공백 하나로 이음. 곡선 아포스트로피(Nature’s), 쉼표 뒤 줄표(watchmen,—links), 대문자 Nature 표기는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/walden_librivox/walden_c05.mp3",
+    "mp3Low": "https://www.archive.org/download/walden_librivox/walden_c05_64kb.mp3",
+    "pageUrl": "https://librivox.org/walden-by-henry-david-thoreau/",
+    "reader": "Gord Mackenzie",
+    "durationSec": 1918,
+    "startSec": 15,
+    "endSec": 135,
+    "note": "LibriVox Walden (낭독 대본 PG #205), 트랙 10 'Chapter 5'(Solitude, 전체 31:57, 낭독 Gord Mackenzie). 지문은 장 첫머리로, 안내 멘트·제목 뒤 약 0:15~2:15 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox 페이지와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 293,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "오늘은 온몸이 하나의 감각이 되어 모든 땀구멍으로 기쁨을 빨아들이는, 그런 감미로운 저녁이다. 나는 자연의 일부가 되어 묘한 자유로움 속에 자연을 오간다. 날이 서늘한 데다 흐리고 바람도 불며, 딱히 마음을 끄는 것도 보이지 않지만, 셔츠 바람으로 호숫가 돌밭을 따라 걷노라면 모든 자연의 요소가 유난히 내 마음에 맞는다. 황소개구리들이 나팔을 불어 밤을 맞아들이고, 쏙독새의 울음소리는 물 건너편에서 일렁이는 바람에 실려 온다. 바람에 나부끼는 오리나무와 포플러 잎에 마음이 이끌려 숨이 멎을 것만 같다. 그래도 호수처럼, 내 평온은 잔물결이 일 뿐 흐트러지지 않는다. 저녁 바람이 일으킨 이 작은 물결들은 매끄럽게 비추는 수면만큼이나 폭풍과는 거리가 멀다. 이제 날이 어두워졌지만 바람은 여전히 숲속에서 불며 울부짖고, 물결은 여전히 부딪치며, 어떤 생물들은 제 노랫소리로 다른 것들을 잠재운다. 고요는 결코 완전하지 않다. 가장 사나운 동물들은 쉬지 않고 이제 먹이를 찾아 나선다. 여우와 스컹크와 토끼가 이제 두려움 없이 들판과 숲을 누빈다. 그들은 자연의 야경꾼, 즉 생기 넘치는 낮과 낮을 이어 주는 고리다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s11",
+        "s12",
+        "s13"
+      ],
+      "ko": "집에 돌아와 보면 방문객들이 다녀가면서 명함을 남겨 놓았다. 꽃 한 다발이나 상록수 화환, 또는 노란 호두나무 잎이나 나무 조각에 연필로 쓴 이름 같은 것들이다. 숲에 어쩌다 오는 사람들은 오는 길에 만지작거릴 숲의 작은 조각을 손에 들고 오는데, 그것을 일부러 또는 무심코 두고 간다. 누군가는 버드나무 가지의 껍질을 벗겨 고리로 엮어서 내 탁자 위에 떨어뜨려 두었다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "This is a delicious evening, when the whole body is one sense, and imbibes delight through every pore.",
+      "ko": "오늘은 온몸이 하나의 감각이 되어 모든 땀구멍으로 기쁨을 빨아들이는, 그런 감미로운 저녁이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "I go and come with a strange liberty in Nature, a part of herself.",
+      "ko": "나는 자연의 일부가 되어 묘한 자유로움 속에 자연을 오간다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "As I walk along the stony shore of the pond in my shirt sleeves, though it is cool as well as cloudy and windy, and I see nothing special to attract me, all the elements are unusually congenial to me.",
+      "ko": "날이 서늘한 데다 흐리고 바람도 불며, 딱히 마음을 끄는 것도 보이지 않지만, 셔츠 바람으로 호숫가 돌밭을 따라 걷노라면 모든 자연의 요소가 유난히 내 마음에 맞는다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "The bullfrogs trump to usher in the night, and the note of the whippoorwill is borne on the rippling wind from over the water.",
+      "ko": "황소개구리들이 나팔을 불어 밤을 맞아들이고, 쏙독새의 울음소리는 물 건너편에서 일렁이는 바람에 실려 온다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "Sympathy with the fluttering alder and poplar leaves almost takes away my breath; yet, like the lake, my serenity is rippled but not ruffled.",
+      "ko": "바람에 나부끼는 오리나무와 포플러 잎에 마음이 이끌려 숨이 멎을 것만 같다. 그래도 호수처럼, 내 평온은 잔물결이 일 뿐 흐트러지지 않는다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "These small waves raised by the evening wind are as remote from storm as the smooth reflecting surface.",
+      "ko": "저녁 바람이 일으킨 이 작은 물결들은 매끄럽게 비추는 수면만큼이나 폭풍과는 거리가 멀다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p1",
+      "en": "Though it is now dark, the wind still blows and roars in the wood, the waves still dash, and some creatures lull the rest with their notes.",
+      "ko": "이제 날이 어두워졌지만 바람은 여전히 숲속에서 불며 울부짖고, 물결은 여전히 부딪치며, 어떤 생물들은 제 노랫소리로 다른 것들을 잠재운다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p1",
+      "en": "The repose is never complete.",
+      "ko": "고요는 결코 완전하지 않다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p1",
+      "en": "The wildest animals do not repose, but seek their prey now; the fox, and skunk, and rabbit, now roam the fields and woods without fear.",
+      "ko": "가장 사나운 동물들은 쉬지 않고 이제 먹이를 찾아 나선다. 여우와 스컹크와 토끼가 이제 두려움 없이 들판과 숲을 누빈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p1",
+      "en": "They are Nature’s watchmen,—links which connect the days of animated life.",
+      "ko": "그들은 자연의 야경꾼, 즉 생기 넘치는 낮과 낮을 이어 주는 고리다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p2",
+      "en": "When I return to my house I find that visitors have been there and left their cards, either a bunch of flowers, or a wreath of evergreen, or a name in pencil on a yellow walnut leaf or a chip.",
+      "ko": "집에 돌아와 보면 방문객들이 다녀가면서 명함을 남겨 놓았다. 꽃 한 다발이나 상록수 화환, 또는 노란 호두나무 잎이나 나무 조각에 연필로 쓴 이름 같은 것들이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p2",
+      "en": "They who come rarely to the woods take some little piece of the forest into their hands to play with by the way, which they leave, either intentionally or accidentally.",
+      "ko": "숲에 어쩌다 오는 사람들은 오는 길에 만지작거릴 숲의 작은 조각을 손에 들고 오는데, 그것을 일부러 또는 무심코 두고 간다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p2",
+      "en": "One has peeled a willow wand, woven it into a ring, and dropped it on my table.",
+      "ko": "누군가는 버드나무 가지의 껍질을 벗겨 고리로 엮어서 내 탁자 위에 떨어뜨려 두었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "imbibe",
+      "pos": "verb",
+      "meaningKo": "흡수하다, 빨아들이다",
+      "ipa": "/ɪmˈbaɪb/",
+      "synonyms": [
+        "absorb",
+        "soak up",
+        "take in"
+      ],
+      "matchText": "imbibes",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Children imbibe ideas from the people around them.",
+        "ko": "아이들은 주변 사람들에게서 생각을 흡수한다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "congenial",
+      "pos": "adjective",
+      "meaningKo": "마음에 맞는, 쾌적한",
+      "ipa": "/kənˈdʒiːniəl/",
+      "synonyms": [
+        "pleasant",
+        "agreeable",
+        "friendly"
+      ],
+      "matchText": "congenial",
+      "sentenceId": "s3",
+      "example": {
+        "en": "She found the quiet village a congenial place to write.",
+        "ko": "그녀는 그 조용한 마을이 글쓰기에 마음에 맞는 곳이라고 느꼈다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "usher in",
+      "pos": "phrasal-verb",
+      "meaningKo": "(새로운 것을) 맞아들이다, 시작을 알리다",
+      "ipa": "/ˈʌʃər ɪn/",
+      "synonyms": [
+        "herald",
+        "introduce",
+        "announce"
+      ],
+      "matchText": "usher in",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The fireworks ushered in the new year.",
+        "ko": "불꽃놀이가 새해를 알렸다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "serenity",
+      "pos": "noun",
+      "meaningKo": "평온, 고요함",
+      "ipa": "/səˈrɛnəti/",
+      "synonyms": [
+        "calm",
+        "peace",
+        "tranquility"
+      ],
+      "matchText": "serenity",
+      "sentenceId": "s5",
+      "example": {
+        "en": "She faced the bad news with surprising serenity.",
+        "ko": "그녀는 나쁜 소식을 놀랄 만큼 평온하게 받아들였다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "repose",
+      "pos": "noun",
+      "meaningKo": "휴식, 고요",
+      "ipa": "/rɪˈpoʊz/",
+      "synonyms": [
+        "rest",
+        "calm",
+        "stillness"
+      ],
+      "matchText": "repose",
+      "sentenceId": "s8",
+      "example": {
+        "en": "The cat lay in perfect repose by the fire.",
+        "ko": "고양이는 난롯가에서 아주 편안히 쉬고 있었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "As",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "walk",
+          "role": "V",
+          "sub": true,
+          "ko": "걸을"
+        },
+        {
+          "text": "along the stony shore of the pond",
+          "role": "M",
+          "sub": true,
+          "ko": "호수의 돌 많은 기슭을 따라"
+        },
+        {
+          "text": "in my shirt sleeves,",
+          "role": "M",
+          "sub": true,
+          "ko": "셔츠 바람으로"
+        },
+        {
+          "text": "though",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "비록 ~이지만"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "날씨가"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "cool as well as cloudy and windy,",
+          "role": "C",
+          "sub": true,
+          "ko": "흐리고 바람 불 뿐 아니라 서늘하기도 한"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "see",
+          "role": "V",
+          "sub": true,
+          "ko": "보다"
+        },
+        {
+          "text": "nothing special",
+          "role": "O",
+          "sub": true,
+          "ko": "특별한 것을 아무것도 (못)"
+        },
+        {
+          "text": "to attract me,",
+          "role": "M",
+          "sub": true,
+          "ko": "내 마음을 끌"
+        },
+        {
+          "text": "all the elements",
+          "role": "S",
+          "sub": false,
+          "ko": "모든 (자연의) 요소가"
+        },
+        {
+          "text": "are",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "unusually congenial",
+          "role": "C",
+          "sub": false,
+          "ko": "유난히 마음에 맞는"
+        },
+        {
+          "text": "to me.",
+          "role": "M",
+          "sub": false,
+          "ko": "나에게"
+        }
+      ],
+      "skeleton": "all the elements are unusually congenial to me",
+      "explanation": "주절 all the elements are congenial to me가 맨 끝에 오고, 앞에는 As(~할 때)절과 그 안에 들어간 though(~이지만)절이 길게 이어진다. though절 안에서 두 내용(날씨가 궂다, 특별히 볼 것도 없다)이 and로 묶여 '그런데도' 모든 것이 마음에 맞는다는 대조를 만든다. A as well as B는 'B뿐 아니라 A도'라는 뜻이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "Sympathy with the fluttering alder and poplar leaves",
+          "role": "S",
+          "sub": false,
+          "ko": "나부끼는 오리나무와 포플러 잎에 대한 공감이"
+        },
+        {
+          "text": "almost takes away",
+          "role": "V",
+          "sub": false,
+          "ko": "거의 앗아 간다"
+        },
+        {
+          "text": "my breath;",
+          "role": "O",
+          "sub": false,
+          "ko": "나의 숨을"
+        },
+        {
+          "text": "yet,",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "like the lake,",
+          "role": "M",
+          "sub": false,
+          "ko": "호수처럼"
+        },
+        {
+          "text": "my serenity",
+          "role": "S",
+          "sub": false,
+          "ko": "나의 평온은"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "rippled but not ruffled.",
+          "role": "C",
+          "sub": false,
+          "ko": "잔물결이 일 뿐 흐트러지지 않은"
+        }
+      ],
+      "skeleton": "Sympathy … takes away my breath; yet my serenity is rippled but not ruffled",
+      "explanation": "앞 절은 주어(Sympathy with …)가 길고, take away one's breath는 '숨이 멎을 만큼 감동시키다'라는 관용 표현이다. 뒤 절은 yet으로 대조를 이루며, 호수 수면처럼 마음에 '잔물결(rippled)'은 일어도 '휘저어지지는(ruffled) 않는다'고 비유한다. 비슷한 소리의 두 과거분사를 나란히 놓아 리듬을 살렸다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "원급 비교: as remote from storm as …",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "as remote from storm as the smooth reflecting surface"
+      ],
+      "explanation": "'as + 형용사 + as B'는 'B만큼 ~한'이라는 원급 비교다. 바람이 일으킨 작은 물결도 거울 같은 수면만큼이나 폭풍과는 거리가 멀다, 즉 조금 일렁여도 본질적으로 평온하다는 뜻이다. 주어 These small waves 뒤의 raised by the evening wind는 waves를 꾸미는 과거분사구다.",
+      "example": {
+        "en": "This bag is as light as a feather.",
+        "ko": "이 가방은 깃털만큼 가볍다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "수동태: is borne on the rippling wind",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "is borne on the rippling wind"
+      ],
+      "explanation": "'be + 과거분사'는 '~되다'라는 수동태다. borne은 bear(나르다)의 과거분사로, is borne on the wind는 '바람에 실려 온다'는 뜻이다. 앞 절의 to usher in the night(밤을 맞이하려고)는 목적을 나타내는 to부정사다.",
+      "example": {
+        "en": "The seeds are carried by the wind.",
+        "ko": "씨앗은 바람에 실려 옮겨진다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "현재완료: have been there and left",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "visitors have been there and left their cards"
+      ],
+      "explanation": "'have + 과거분사'는 과거에 일어난 일이 지금과 이어져 있음을 나타낸다. 방문객들이 '(내가 없는 사이) 다녀가서 명함을 남겨 두었고, 그 흔적이 지금 있다'는 뜻이다. have been there(다녀갔다)와 (have) left가 and로 이어지며 have를 한 번만 썼다.",
+      "example": {
+        "en": "Someone has been in my room and moved my books.",
+        "ko": "누군가 내 방에 들어와서 책을 옮겨 놓았다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것, 지금 (이 저녁)",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "delicious": {
+      "lemma": "delicious",
+      "pos": "adjective",
+      "ko": "감미로운, 기분 좋은",
+      "form": null,
+      "synonyms": [
+        "delightful",
+        "lovely"
+      ],
+      "ipa": "/dɪˈlɪʃəs/"
+    },
+    "evening": {
+      "lemma": "evening",
+      "pos": "noun",
+      "ko": "저녁",
+      "form": null,
+      "synonyms": [
+        "dusk",
+        "nightfall"
+      ],
+      "ipa": "/ˈiːvnɪŋ/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때; ~하는 (때)",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "ko": "전체의, 온",
+      "form": null,
+      "synonyms": [
+        "entire",
+        "complete"
+      ],
+      "ipa": "/hoʊl/"
+    },
+    "body": {
+      "lemma": "body",
+      "pos": "noun",
+      "ko": "몸",
+      "form": null,
+      "synonyms": [
+        "frame"
+      ],
+      "ipa": "/ˈbɑːdi/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나의; (대명사) 어떤 사람",
+      "form": null,
+      "synonyms": [
+        "single"
+      ],
+      "ipa": "/wʌn/"
+    },
+    "sense": {
+      "lemma": "sense",
+      "pos": "noun",
+      "ko": "감각",
+      "form": null,
+      "synonyms": [
+        "feeling",
+        "perception"
+      ],
+      "ipa": "/sɛns/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "imbibes": {
+      "lemma": "imbibe",
+      "pos": "verb",
+      "ko": "흡수하다, 빨아들이다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "absorbs",
+        "soaks up"
+      ],
+      "ipa": "/ɪmˈbaɪbz/"
+    },
+    "delight": {
+      "lemma": "delight",
+      "pos": "noun",
+      "ko": "기쁨",
+      "form": null,
+      "synonyms": [
+        "joy",
+        "pleasure"
+      ],
+      "ipa": "/dɪˈlaɪt/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 통해",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "synonyms": [
+        "each"
+      ],
+      "ipa": "/ˈɛvəri/"
+    },
+    "pore": {
+      "lemma": "pore",
+      "pos": "noun",
+      "ko": "땀구멍, 털구멍",
+      "form": null,
+      "ipa": "/pɔːr/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "ipa": "/ɡoʊ/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다; (come to) ~에 오다",
+      "form": null,
+      "ipa": "/kʌm/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 지닌, ~와 함께, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "strange": {
+      "lemma": "strange",
+      "pos": "adjective",
+      "ko": "묘한, 이상한",
+      "form": null,
+      "synonyms": [
+        "odd",
+        "curious"
+      ],
+      "ipa": "/streɪndʒ/"
+    },
+    "liberty": {
+      "lemma": "liberty",
+      "pos": "noun",
+      "ko": "자유",
+      "form": null,
+      "synonyms": [
+        "freedom"
+      ],
+      "ipa": "/ˈlɪbərˌtiː/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에서, ~ 속에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "nature": {
+      "lemma": "Nature",
+      "pos": "noun",
+      "ko": "자연 (대문자로 의인화)",
+      "form": null,
+      "ipa": "/ˈneɪtʃər/"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "ko": "일부",
+      "form": null,
+      "synonyms": [
+        "portion",
+        "piece"
+      ],
+      "ipa": "/pɑːrt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "herself": {
+      "lemma": "herself",
+      "pos": "pronoun",
+      "ko": "그녀 자신 (자연을 여성으로 의인화)",
+      "form": null,
+      "ipa": "/hərˈsɛlf/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때; (as well as) ~뿐 아니라; (as ~ as) ~만큼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "walk": {
+      "lemma": "walk",
+      "pos": "verb",
+      "ko": "걷다",
+      "form": null,
+      "synonyms": [
+        "stroll",
+        "wander"
+      ],
+      "ipa": "/wɔːk/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "preposition",
+      "ko": "~을 따라",
+      "form": null,
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "stony": {
+      "lemma": "stony",
+      "pos": "adjective",
+      "ko": "돌이 많은",
+      "form": null,
+      "synonyms": [
+        "rocky",
+        "pebbly"
+      ],
+      "ipa": "/ˈstoʊni/"
+    },
+    "shore": {
+      "lemma": "shore",
+      "pos": "noun",
+      "ko": "물가, 기슭",
+      "form": null,
+      "synonyms": [
+        "bank",
+        "beach"
+      ],
+      "ipa": "/ʃɔːr/"
+    },
+    "pond": {
+      "lemma": "pond",
+      "pos": "noun",
+      "ko": "호수, 연못 (월든 호수)",
+      "form": null,
+      "synonyms": [
+        "lake",
+        "pool"
+      ],
+      "ipa": "/pɑːnd/"
+    },
+    "my": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나의",
+      "form": "소유격",
+      "ipa": "/maɪ/"
+    },
+    "shirt": {
+      "lemma": "shirt",
+      "pos": "noun",
+      "ko": "셔츠",
+      "form": null,
+      "ipa": "/ʃɜːrt/"
+    },
+    "sleeves": {
+      "lemma": "sleeve",
+      "pos": "noun",
+      "ko": "소매 (in shirt sleeves: 웃옷 없이 셔츠 바람으로)",
+      "form": "복수형",
+      "ipa": "/sliːvz/"
+    },
+    "though": {
+      "lemma": "though",
+      "pos": "conjunction",
+      "ko": "비록 ~이지만",
+      "form": null,
+      "synonyms": [
+        "although",
+        "even though"
+      ],
+      "ipa": "/ðoʊ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "(날씨·시간을 나타내는 주어)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "cool": {
+      "lemma": "cool",
+      "pos": "adjective",
+      "ko": "서늘한",
+      "form": null,
+      "synonyms": [
+        "chilly",
+        "fresh"
+      ],
+      "ipa": "/kuːl/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "(as well as) ~뿐 아니라",
+      "form": null,
+      "ipa": "/wɛl/"
+    },
+    "cloudy": {
+      "lemma": "cloudy",
+      "pos": "adjective",
+      "ko": "흐린",
+      "form": null,
+      "synonyms": [
+        "overcast",
+        "gray"
+      ],
+      "ipa": "/ˈklaʊdi/"
+    },
+    "windy": {
+      "lemma": "windy",
+      "pos": "adjective",
+      "ko": "바람 부는",
+      "form": null,
+      "synonyms": [
+        "breezy",
+        "gusty"
+      ],
+      "ipa": "/ˈwɪndi/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": null,
+      "synonyms": [
+        "notice",
+        "observe"
+      ],
+      "ipa": "/siː/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "special": {
+      "lemma": "special",
+      "pos": "adjective",
+      "ko": "특별한",
+      "form": null,
+      "synonyms": [
+        "remarkable",
+        "unusual"
+      ],
+      "ipa": "/ˈspɛʃəl/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to + 동사) ~할; ~에게, ~로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "attract": {
+      "lemma": "attract",
+      "pos": "verb",
+      "ko": "(마음을) 끌다",
+      "form": null,
+      "synonyms": [
+        "draw",
+        "appeal to"
+      ],
+      "ipa": "/əˈtrækt/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "elements": {
+      "lemma": "element",
+      "pos": "noun",
+      "ko": "(자연의) 요소, 비바람",
+      "form": "복수형",
+      "synonyms": [
+        "forces",
+        "components"
+      ],
+      "ipa": "/ˈɛləmənts/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "ipa": "/ɑːr/"
+    },
+    "unusually": {
+      "lemma": "unusually",
+      "pos": "adverb",
+      "ko": "유난히, 평소와 달리",
+      "form": null,
+      "synonyms": [
+        "exceptionally",
+        "remarkably"
+      ],
+      "ipa": "/ənˈjuːˌʒuːəli/"
+    },
+    "congenial": {
+      "lemma": "congenial",
+      "pos": "adjective",
+      "ko": "마음에 맞는, 쾌적한",
+      "form": null,
+      "synonyms": [
+        "pleasant",
+        "agreeable"
+      ],
+      "ipa": "/kənˈdʒiːnjəl/"
+    },
+    "bullfrogs": {
+      "lemma": "bullfrog",
+      "pos": "noun",
+      "ko": "황소개구리",
+      "form": "복수형",
+      "synonyms": [
+        "frogs"
+      ],
+      "ipa": "/ˈbʊlˌfrɔːɡz/"
+    },
+    "trump": {
+      "lemma": "trump",
+      "pos": "verb",
+      "ko": "나팔을 불다",
+      "form": null,
+      "synonyms": [
+        "trumpet",
+        "blare"
+      ],
+      "ipa": "/trʌmp/"
+    },
+    "usher": {
+      "lemma": "usher",
+      "pos": "verb",
+      "ko": "(usher in) 맞아들이다, 시작을 알리다",
+      "form": null,
+      "synonyms": [
+        "herald",
+        "introduce"
+      ],
+      "ipa": "/ˈʌʃər/"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "ko": "밤",
+      "form": null,
+      "ipa": "/naɪt/"
+    },
+    "note": {
+      "lemma": "note",
+      "pos": "noun",
+      "ko": "(새의) 울음소리, 가락",
+      "form": null,
+      "synonyms": [
+        "call",
+        "song"
+      ],
+      "ipa": "/noʊt/"
+    },
+    "whippoorwill": {
+      "lemma": "whippoorwill",
+      "pos": "noun",
+      "ko": "쏙독새 (북미의 밤새)",
+      "form": null,
+      "ipa": "/ˈwɪpərwɪl/"
+    },
+    "borne": {
+      "lemma": "bear",
+      "pos": "verb",
+      "ko": "나르다, 실어 오다",
+      "form": "과거분사",
+      "synonyms": [
+        "carried",
+        "conveyed"
+      ],
+      "ipa": "/bɔːrn/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에 실려; (dropped on) ~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "rippling": {
+      "lemma": "ripple",
+      "pos": "adjective",
+      "ko": "잔물결 이는, 일렁이는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "rolling",
+        "undulating"
+      ],
+      "ipa": "/ˈrɪpəlɪŋ/"
+    },
+    "wind": {
+      "lemma": "wind",
+      "pos": "noun",
+      "ko": "바람",
+      "form": null,
+      "synonyms": [
+        "breeze"
+      ],
+      "ipa": "/waɪnd/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "~ 너머, ~ 건너편",
+      "form": null,
+      "synonyms": [
+        "across"
+      ],
+      "ipa": "/ˈoʊvər/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물",
+      "form": null,
+      "ipa": "/ˈwɔːtər/"
+    },
+    "sympathy": {
+      "lemma": "sympathy",
+      "pos": "noun",
+      "ko": "공감, 교감",
+      "form": null,
+      "synonyms": [
+        "affinity",
+        "empathy"
+      ],
+      "ipa": "/ˈsɪmpəθi/"
+    },
+    "fluttering": {
+      "lemma": "flutter",
+      "pos": "adjective",
+      "ko": "나부끼는, 팔랑이는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "waving",
+        "quivering"
+      ],
+      "ipa": "/ˈflʌtərɪŋ/"
+    },
+    "alder": {
+      "lemma": "alder",
+      "pos": "noun",
+      "ko": "오리나무",
+      "form": null,
+      "ipa": "/ˈɔːldər/"
+    },
+    "poplar": {
+      "lemma": "poplar",
+      "pos": "noun",
+      "ko": "포플러, 미루나무",
+      "form": null,
+      "ipa": "/ˈpɑːplər/"
+    },
+    "leaves": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "ko": "잎",
+      "form": "복수형",
+      "synonyms": [
+        "foliage"
+      ],
+      "ipa": "/liːvz/"
+    },
+    "almost": {
+      "lemma": "almost",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "nearly"
+      ],
+      "ipa": "/ˈɔːlˌmoʊst/"
+    },
+    "takes": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take away) 앗아 가다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "removes"
+      ],
+      "ipa": "/teɪks/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "멀리, 없어져",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "breath": {
+      "lemma": "breath",
+      "pos": "noun",
+      "ko": "숨",
+      "form": null,
+      "ipa": "/brɛθ/"
+    },
+    "yet": {
+      "lemma": "yet",
+      "pos": "conjunction",
+      "ko": "그러나, 그래도",
+      "form": null,
+      "synonyms": [
+        "but",
+        "still"
+      ],
+      "ipa": "/jɛt/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~처럼",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "lake": {
+      "lemma": "lake",
+      "pos": "noun",
+      "ko": "호수",
+      "form": null,
+      "synonyms": [
+        "pond"
+      ],
+      "ipa": "/leɪk/"
+    },
+    "serenity": {
+      "lemma": "serenity",
+      "pos": "noun",
+      "ko": "평온",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "tranquility"
+      ],
+      "ipa": "/səˈrɛnəti/"
+    },
+    "rippled": {
+      "lemma": "ripple",
+      "pos": "verb",
+      "ko": "잔물결이 인",
+      "form": "과거분사",
+      "synonyms": [
+        "stirred"
+      ],
+      "ipa": "/ˈrɪpəld/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, ~가 아니라",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "ruffled": {
+      "lemma": "ruffle",
+      "pos": "verb",
+      "ko": "흐트러진, 동요한",
+      "form": "과거분사",
+      "synonyms": [
+        "disturbed",
+        "agitated"
+      ],
+      "ipa": "/ˈrʌfəld/"
+    },
+    "these": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이 (복수)",
+      "form": "복수형",
+      "ipa": "/ðiːz/"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "little",
+        "slight"
+      ],
+      "ipa": "/smɔːl/"
+    },
+    "waves": {
+      "lemma": "wave",
+      "pos": "noun",
+      "ko": "물결",
+      "form": "복수형",
+      "synonyms": [
+        "ripples"
+      ],
+      "ipa": "/weɪvz/"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "ko": "일으키다",
+      "form": "과거분사",
+      "synonyms": [
+        "stirred",
+        "created"
+      ],
+      "ipa": "/reɪzd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해; ~에 (by the way: 길에서)",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "remote": {
+      "lemma": "remote",
+      "pos": "adjective",
+      "ko": "먼, 동떨어진",
+      "form": null,
+      "synonyms": [
+        "distant",
+        "far"
+      ],
+      "ipa": "/rɪˈmoʊt/"
+    },
+    "storm": {
+      "lemma": "storm",
+      "pos": "noun",
+      "ko": "폭풍",
+      "form": null,
+      "synonyms": [
+        "tempest",
+        "gale"
+      ],
+      "ipa": "/stɔːrm/"
+    },
+    "smooth": {
+      "lemma": "smooth",
+      "pos": "adjective",
+      "ko": "매끄러운, 잔잔한",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "glassy"
+      ],
+      "ipa": "/smuːð/"
+    },
+    "reflecting": {
+      "lemma": "reflect",
+      "pos": "adjective",
+      "ko": "(빛을) 비추는, 반사하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "mirroring"
+      ],
+      "ipa": "/rɪˈflɛktɪŋ/"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "ko": "수면, 표면",
+      "form": null,
+      "synonyms": [
+        "face",
+        "top"
+      ],
+      "ipa": "/ˈsɜːrfəs/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 지금",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "ko": "어두운",
+      "form": null,
+      "ipa": "/dɑːrk/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "여전히",
+      "form": null,
+      "synonyms": [
+        "yet",
+        "even now"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "blows": {
+      "lemma": "blow",
+      "pos": "verb",
+      "ko": "(바람이) 불다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "gusts"
+      ],
+      "ipa": "/bloʊz/"
+    },
+    "roars": {
+      "lemma": "roar",
+      "pos": "verb",
+      "ko": "울부짖다, 으르렁거리다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "howls",
+        "thunders"
+      ],
+      "ipa": "/rɔːrz/"
+    },
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "forest",
+        "woodland"
+      ],
+      "ipa": "/wʊd/"
+    },
+    "dash": {
+      "lemma": "dash",
+      "pos": "verb",
+      "ko": "(물결이) 부딪치다",
+      "form": null,
+      "synonyms": [
+        "crash",
+        "break"
+      ],
+      "ipa": "/dæʃ/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "어떤, 일부의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "creatures": {
+      "lemma": "creature",
+      "pos": "noun",
+      "ko": "생물",
+      "form": "복수형",
+      "synonyms": [
+        "beings",
+        "animals"
+      ],
+      "ipa": "/ˈkriːtʃərz/"
+    },
+    "lull": {
+      "lemma": "lull",
+      "pos": "verb",
+      "ko": "(달래어) 잠재우다",
+      "form": null,
+      "synonyms": [
+        "soothe",
+        "calm"
+      ],
+      "ipa": "/lʌl/"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "ko": "나머지 (the rest: 나머지 것들)",
+      "form": null,
+      "synonyms": [
+        "others",
+        "remainder"
+      ],
+      "ipa": "/rɛst/"
+    },
+    "their": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "notes": {
+      "lemma": "note",
+      "pos": "noun",
+      "ko": "(새·벌레의) 노랫소리",
+      "form": "복수형",
+      "synonyms": [
+        "songs",
+        "calls"
+      ],
+      "ipa": "/noʊts/"
+    },
+    "repose": {
+      "lemma": "repose",
+      "pos": "noun",
+      "ko": "휴식, 고요",
+      "form": null,
+      "synonyms": [
+        "rest",
+        "stillness"
+      ],
+      "ipa": "/riˈpoʊz/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "complete": {
+      "lemma": "complete",
+      "pos": "adjective",
+      "ko": "완전한",
+      "form": null,
+      "synonyms": [
+        "total",
+        "entire"
+      ],
+      "ipa": "/kəmˈpliːt/"
+    },
+    "wildest": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "ko": "가장 사나운, 가장 야생의",
+      "form": "최상급",
+      "synonyms": [
+        "fiercest",
+        "most savage"
+      ],
+      "ipa": "/ˈwaɪldɪst/"
+    },
+    "animals": {
+      "lemma": "animal",
+      "pos": "noun",
+      "ko": "동물",
+      "form": "복수형",
+      "synonyms": [
+        "beasts"
+      ],
+      "ipa": "/ˈænəməlz/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "seek": {
+      "lemma": "seek",
+      "pos": "verb",
+      "ko": "찾다",
+      "form": null,
+      "synonyms": [
+        "hunt",
+        "look for"
+      ],
+      "ipa": "/siːk/"
+    },
+    "prey": {
+      "lemma": "prey",
+      "pos": "noun",
+      "ko": "먹이, 사냥감",
+      "form": null,
+      "synonyms": [
+        "quarry",
+        "game"
+      ],
+      "ipa": "/preɪ/"
+    },
+    "fox": {
+      "lemma": "fox",
+      "pos": "noun",
+      "ko": "여우",
+      "form": null,
+      "ipa": "/fɑːks/"
+    },
+    "skunk": {
+      "lemma": "skunk",
+      "pos": "noun",
+      "ko": "스컹크",
+      "form": null,
+      "ipa": "/skʌŋk/"
+    },
+    "rabbit": {
+      "lemma": "rabbit",
+      "pos": "noun",
+      "ko": "토끼",
+      "form": null,
+      "synonyms": [
+        "hare"
+      ],
+      "ipa": "/ˈræbət/"
+    },
+    "roam": {
+      "lemma": "roam",
+      "pos": "verb",
+      "ko": "돌아다니다, 누비다",
+      "form": null,
+      "synonyms": [
+        "wander",
+        "range"
+      ],
+      "ipa": "/roʊm/"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "들판",
+      "form": "복수형",
+      "synonyms": [
+        "meadows"
+      ],
+      "ipa": "/fiːldz/"
+    },
+    "woods": {
+      "lemma": "wood",
+      "pos": "noun",
+      "ko": "숲",
+      "form": "복수형",
+      "synonyms": [
+        "forests"
+      ],
+      "ipa": "/wʊdz/"
+    },
+    "without": {
+      "lemma": "without",
+      "pos": "preposition",
+      "ko": "~ 없이",
+      "form": null,
+      "ipa": "/wɪˈθaʊt/"
+    },
+    "fear": {
+      "lemma": "fear",
+      "pos": "noun",
+      "ko": "두려움",
+      "form": null,
+      "synonyms": [
+        "dread",
+        "alarm"
+      ],
+      "ipa": "/fɪr/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "nature's": {
+      "lemma": "Nature",
+      "pos": "noun",
+      "ko": "자연의",
+      "form": "소유격",
+      "ipa": "/ˈneɪtʃərz/"
+    },
+    "watchmen": {
+      "lemma": "watchman",
+      "pos": "noun",
+      "ko": "야경꾼, 파수꾼",
+      "form": "복수형",
+      "synonyms": [
+        "guards",
+        "sentinels"
+      ],
+      "ipa": "/ˈwɑːtʃmɛn/"
+    },
+    "links": {
+      "lemma": "link",
+      "pos": "noun",
+      "ko": "고리, 연결 고리",
+      "form": "복수형",
+      "synonyms": [
+        "connections",
+        "bonds"
+      ],
+      "ipa": "/lɪŋks/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "connect": {
+      "lemma": "connect",
+      "pos": "verb",
+      "ko": "잇다, 연결하다",
+      "form": null,
+      "synonyms": [
+        "join",
+        "link"
+      ],
+      "ipa": "/kəˈnɛkt/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "낮, 날",
+      "form": "복수형",
+      "ipa": "/deɪz/"
+    },
+    "animated": {
+      "lemma": "animated",
+      "pos": "adjective",
+      "ko": "생기 넘치는, 활기찬",
+      "form": null,
+      "synonyms": [
+        "lively",
+        "active"
+      ],
+      "ipa": "/ˈænəˌmeɪtɪd/"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "생명, 삶",
+      "form": null,
+      "synonyms": [
+        "existence"
+      ],
+      "ipa": "/laɪf/"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "verb",
+      "ko": "돌아오다",
+      "form": null,
+      "synonyms": [
+        "come back"
+      ],
+      "ipa": "/rɪˈtɜːrn/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "home",
+        "cabin"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "발견하다, 알게 되다",
+      "form": null,
+      "synonyms": [
+        "discover"
+      ],
+      "ipa": "/faɪnd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것을",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "visitors": {
+      "lemma": "visitor",
+      "pos": "noun",
+      "ko": "방문객",
+      "form": "복수형",
+      "synonyms": [
+        "guests",
+        "callers"
+      ],
+      "ipa": "/ˈvɪzɪtərz/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(have + p.p.) ~했다 (현재완료)",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(have been) 다녀가다, 있었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "남기다, 두고 가다",
+      "form": "과거분사",
+      "synonyms": [
+        "deposited"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "cards": {
+      "lemma": "card",
+      "pos": "noun",
+      "ko": "명함",
+      "form": "복수형",
+      "synonyms": [
+        "calling cards"
+      ],
+      "ipa": "/kɑːrdz/"
+    },
+    "either": {
+      "lemma": "either",
+      "pos": "conjunction",
+      "ko": "(either A or B) A이든 B이든",
+      "form": null,
+      "ipa": "/ˈiːðər/"
+    },
+    "bunch": {
+      "lemma": "bunch",
+      "pos": "noun",
+      "ko": "다발, 묶음",
+      "form": null,
+      "synonyms": [
+        "bouquet",
+        "bundle"
+      ],
+      "ipa": "/bʌntʃ/"
+    },
+    "flowers": {
+      "lemma": "flower",
+      "pos": "noun",
+      "ko": "꽃",
+      "form": "복수형",
+      "synonyms": [
+        "blossoms"
+      ],
+      "ipa": "/ˈflaʊərz/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "wreath": {
+      "lemma": "wreath",
+      "pos": "noun",
+      "ko": "화환",
+      "form": null,
+      "synonyms": [
+        "garland",
+        "circlet"
+      ],
+      "ipa": "/riːθ/"
+    },
+    "evergreen": {
+      "lemma": "evergreen",
+      "pos": "noun",
+      "ko": "상록수",
+      "form": null,
+      "ipa": "/ˈɛvərˌɡriːn/"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "ko": "이름",
+      "form": null,
+      "ipa": "/neɪm/"
+    },
+    "pencil": {
+      "lemma": "pencil",
+      "pos": "noun",
+      "ko": "연필",
+      "form": null,
+      "ipa": "/ˈpɛnsəl/"
+    },
+    "yellow": {
+      "lemma": "yellow",
+      "pos": "adjective",
+      "ko": "노란",
+      "form": null,
+      "synonyms": [
+        "golden"
+      ],
+      "ipa": "/ˈjɛloʊ/"
+    },
+    "walnut": {
+      "lemma": "walnut",
+      "pos": "noun",
+      "ko": "호두나무",
+      "form": null,
+      "ipa": "/ˈwɔːlˌnʌt/"
+    },
+    "leaf": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "ko": "잎",
+      "form": null,
+      "ipa": "/liːf/"
+    },
+    "chip": {
+      "lemma": "chip",
+      "pos": "noun",
+      "ko": "(나무) 조각, 지저깨비",
+      "form": null,
+      "synonyms": [
+        "sliver",
+        "shaving"
+      ],
+      "ipa": "/tʃɪp/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람들) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "rarely": {
+      "lemma": "rarely",
+      "pos": "adverb",
+      "ko": "드물게, 어쩌다",
+      "form": null,
+      "synonyms": [
+        "seldom",
+        "infrequently"
+      ],
+      "ipa": "/ˈrɛrli/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "가져가다, 들다",
+      "form": null,
+      "synonyms": [
+        "carry",
+        "bring"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "piece": {
+      "lemma": "piece",
+      "pos": "noun",
+      "ko": "조각",
+      "form": null,
+      "synonyms": [
+        "bit",
+        "fragment"
+      ],
+      "ipa": "/piːs/"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "woods"
+      ],
+      "ipa": "/ˈfɔːrəst/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": "복수형",
+      "ipa": "/hændz/"
+    },
+    "play": {
+      "lemma": "play",
+      "pos": "verb",
+      "ko": "(play with) 가지고 놀다, 만지작거리다",
+      "form": null,
+      "synonyms": [
+        "fiddle",
+        "toy"
+      ],
+      "ipa": "/pleɪ/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길 (by the way: 오는 길에)",
+      "form": null,
+      "synonyms": [
+        "path",
+        "route"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "두고 가다, 남기다",
+      "form": null,
+      "synonyms": [
+        "abandon",
+        "drop"
+      ],
+      "ipa": "/liːv/"
+    },
+    "intentionally": {
+      "lemma": "intentionally",
+      "pos": "adverb",
+      "ko": "일부러",
+      "form": null,
+      "synonyms": [
+        "deliberately",
+        "on purpose"
+      ],
+      "ipa": "/ˌɪnˈtɛnʃənəli/"
+    },
+    "accidentally": {
+      "lemma": "accidentally",
+      "pos": "adverb",
+      "ko": "무심코, 우연히",
+      "form": null,
+      "synonyms": [
+        "unintentionally",
+        "by chance"
+      ],
+      "ipa": "/ˌæksəˈdɛntəli/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(has + p.p.) ~했다 (현재완료)",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "peeled": {
+      "lemma": "peel",
+      "pos": "verb",
+      "ko": "껍질을 벗기다",
+      "form": "과거분사",
+      "synonyms": [
+        "stripped",
+        "skinned"
+      ],
+      "ipa": "/piːld/"
+    },
+    "willow": {
+      "lemma": "willow",
+      "pos": "noun",
+      "ko": "버드나무",
+      "form": null,
+      "ipa": "/ˈwɪˌloʊ/"
+    },
+    "wand": {
+      "lemma": "wand",
+      "pos": "noun",
+      "ko": "가는 가지, 막대",
+      "form": null,
+      "synonyms": [
+        "twig",
+        "switch"
+      ],
+      "ipa": "/wɑːnd/"
+    },
+    "woven": {
+      "lemma": "weave",
+      "pos": "verb",
+      "ko": "엮다, 짜다",
+      "form": "과거분사",
+      "synonyms": [
+        "braided",
+        "twisted"
+      ],
+      "ipa": "/ˈwoʊvən/"
+    },
+    "ring": {
+      "lemma": "ring",
+      "pos": "noun",
+      "ko": "고리, 둥근 테",
+      "form": null,
+      "synonyms": [
+        "circle",
+        "loop"
+      ],
+      "ipa": "/rɪŋ/"
+    },
+    "dropped": {
+      "lemma": "drop",
+      "pos": "verb",
+      "ko": "떨어뜨리다, 두다",
+      "form": "과거분사",
+      "synonyms": [
+        "left",
+        "placed"
+      ],
+      "ipa": "/drɑːpt/"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "ko": "탁자",
+      "form": null,
+      "synonyms": [
+        "desk"
+      ],
+      "ipa": "/ˈteɪbəl/"
+    }
+  }
+}

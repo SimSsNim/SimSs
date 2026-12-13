@@ -17,11 +17,11 @@
     "work": "Sketches New and Old (The Story of the Good Little Boy)",
     "author": "Mark Twain",
     "translator": null,
-    "year": 1870,
+    "year": 1865,
     "edition": "Project Gutenberg #3189",
     "url": "https://www.gutenberg.org/ebooks/3189",
     "license": "public-domain",
-    "excerptNote": "'The Story of the Good Little Boy'(「착한 꼬마 이야기」, 1870년 발표, 단편집 『Sketches New and Old』 수록, Gutenberg판 제목 옆 표기는 'Written about 1865') 첫 단락 전체 (‘Once there was a good little boy by the name of Jacob Blivens.’부터 ‘…never allowed any harm to come to him.’까지, 210단어). 주일학교 책 속 '착한 아이'를 너무 믿는 제이콥이 얼마나 별나게 착한지 소개하는 대목 (그가 주일학교 책을 즐겨 읽는다는 둘째 단락부터는 뺌). 2026-12-13 L3-3 「The Story of the Bad Little Boy」의 짝이 되는 작품. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg3189.txt)에서 가져왔고 줄바꿈과 문장 사이 두 칸 띄어쓰기만 공백 하나로 바꿈. 곧은 아포스트로피(wouldn't, birds')와 곡선 큰따옴표(“afflicted,”), hookey 철자는 원문 그대로."
+    "excerptNote": "'The Story of the Good Little Boy'(「착한 꼬마 이야기」, 1865년경 씀, 단편집 『Sketches New and Old』 수록) 첫 단락 전체 (‘Once there was a good little boy by the name of Jacob Blivens.’부터 ‘…never allowed any harm to come to him.’까지, 210단어). 주일학교 책 속 '착한 아이'를 너무 믿는 제이콥이 얼마나 별나게 착한지 소개하는 대목 (그가 주일학교 책을 즐겨 읽는다는 둘째 단락부터는 뺌). 2026-12-13 L3-3 「The Story of the Bad Little Boy」의 짝이 되는 작품. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg3189.txt)에서 가져왔고 줄바꿈과 문장 사이 두 칸 띄어쓰기만 공백 하나로 바꿈. 곧은 아포스트로피(wouldn't, birds')와 곡선 큰따옴표(“afflicted,”), hookey 철자는 원문 그대로."
   },
   "audio": {
     "mp3": "https://www.archive.org/download/sketches_newandold_0912_librivox/sketches_06_twain.mp3",
@@ -641,7 +641,7 @@
       "pos": "proper-noun",
       "ko": "블리븐스 (성)",
       "form": null,
-      "ipa": null
+      "ipa": "/ˈblɪvənz/"
     },
     "he": {
       "lemma": "he",
@@ -844,7 +844,7 @@
       "synonyms": [
         "truancy"
       ],
-      "ipa": null
+      "ipa": "/ˈhʊki/"
     },
     "even": {
       "lemma": "even",
