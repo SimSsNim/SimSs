@@ -1,0 +1,1799 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-14-L3",
+  "date": "2026-12-14",
+  "level": 3,
+  "title": "The Straw, the Coal, and the Bean",
+  "titleKo": "짚과 숯과 콩",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy-tale",
+    "friendship"
+  ],
+  "source": {
+    "work": "Grimms' Fairy Tales (The Straw, the Coal, and the Bean)",
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Edgar Taylor and Marian Edwardes",
+    "year": 1823,
+    "edition": "Project Gutenberg #2591",
+    "url": "https://www.gutenberg.org/ebooks/2591",
+    "license": "public-domain",
+    "excerptNote": "'The Straw, the Coal, and the Bean'(「짚과 숯과 콩」, 원제 Strohhalm, Kohle und Bohne) 첫 세 단락 전체 (‘In a village dwelt a poor old woman…’부터 ‘…and repair to a foreign country.’까지, 253단어). 할머니의 부엌에서 간신히 살아남은 짚·숯·콩이 서로 신세를 이야기하고, 함께 낯선 나라로 떠나기로 하는 장면까지 (개울을 만나 짚이 다리가 되어 주는 넷째 단락부터는 뺌). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg2591.txt)에서 가져왔고 줄바꿈만 공백 하나로 이음. 작은따옴표(‘ ’), 이중 하이픈(certain,--I), burnt·leapt 같은 옛 표기는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/grimms_english_librivox/grimm_06_thestraw.mp3",
+    "mp3Low": "https://www.archive.org/download/grimms_english_librivox/grimm_06_thestraw_64kb.mp3",
+    "pageUrl": "https://librivox.org/fairy-tales-by-the-brothers-grimm/",
+    "reader": "wedschild",
+    "durationSec": 171,
+    "startSec": 12,
+    "endSec": 110,
+    "note": "LibriVox Grimms' Fairy Tales (Version 1, 낭독 대본 PG #2591), 트랙 6 'The Straw, the Coal, and the Bean'(전체 2:51, 낭독 wedschild). 지문은 이야기 앞부분 세 단락으로, 안내 멘트·제목 뒤 약 0:12~1:50 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox 페이지와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 253,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "어느 마을에 가난한 할머니가 살았는데, 할머니는 콩을 한 접시 모아 두었다가 요리하려고 했다. 그래서 화덕에 불을 피웠고, 불이 더 빨리 붙도록 짚 한 줌으로 불을 붙였다. 할머니가 콩을 냄비에 쏟는 동안 콩 하나가 할머니도 모르게 떨어져 짚 한 가닥 옆 바닥에 놓였고, 곧이어 불붙은 숯 하나가 불에서 둘 곁으로 튀어 내려왔다. 그러자 짚이 먼저 말을 꺼냈다. \"친구들, 너희는 어디서 여기로 왔니?\" 숯이 대답했다. \"나는 운 좋게 불 속에서 튀어나왔어. 있는 힘을 다해 빠져나오지 않았다면 나는 틀림없이 죽었을 거야. 타서 재가 됐겠지.\" 콩이 말했다. \"나도 몸 성히 빠져나왔어. 하지만 할머니가 나를 냄비에 넣었다면 나도 내 동료들처럼 가차 없이 수프가 됐을 거야.\" \"그럼 내 운명은 더 나았을 것 같니?\" 짚이 말했다. \"할머니는 내 형제들을 모두 불과 연기 속에 없애 버렸어. 한 번에 예순 가닥을 움켜쥐고 목숨을 앗아 갔지. 나는 운 좋게 할머니 손가락 사이로 빠져나왔고.\""
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "\"그런데 이제 우리는 어떻게 하지?\" 숯이 말했다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s11"
+      ],
+      "ko": "\"내 생각엔,\" 콩이 대답했다. \"우리가 이렇게 운 좋게 죽음을 피했으니, 좋은 길동무로 함께 붙어 다니는 게 좋겠어. 여기서 또 무슨 불운이 닥치지 않도록 같이 떠나서 낯선 나라로 가자.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "In a village dwelt a poor old woman, who had gathered together a dish of beans and wanted to cook them.",
+      "ko": "어느 마을에 가난한 할머니가 살았는데, 할머니는 콩을 한 접시 모아 두었다가 요리하려고 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "So she made a fire on her hearth, and that it might burn the quicker, she lighted it with a handful of straw.",
+      "ko": "그래서 화덕에 불을 피웠고, 불이 더 빨리 붙도록 짚 한 줌으로 불을 붙였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "When she was emptying the beans into the pan, one dropped without her observing it, and lay on the ground beside a straw, and soon afterwards a burning coal from the fire leapt down to the two.",
+      "ko": "할머니가 콩을 냄비에 쏟는 동안 콩 하나가 할머니도 모르게 떨어져 짚 한 가닥 옆 바닥에 놓였고, 곧이어 불붙은 숯 하나가 불에서 둘 곁으로 튀어 내려왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Then the straw began and said: ‘Dear friends, from whence do you come here?’",
+      "ko": "그러자 짚이 먼저 말을 꺼냈다. \"친구들, 너희는 어디서 여기로 왔니?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "The coal replied: ‘I fortunately sprang out of the fire, and if I had not escaped by sheer force, my death would have been certain,--I should have been burnt to ashes.’",
+      "ko": "숯이 대답했다. \"나는 운 좋게 불 속에서 튀어나왔어. 있는 힘을 다해 빠져나오지 않았다면 나는 틀림없이 죽었을 거야. 타서 재가 됐겠지.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "The bean said: ‘I too have escaped with a whole skin, but if the old woman had got me into the pan, I should have been made into broth without any mercy, like my comrades.’",
+      "ko": "콩이 말했다. \"나도 몸 성히 빠져나왔어. 하지만 할머니가 나를 냄비에 넣었다면 나도 내 동료들처럼 가차 없이 수프가 됐을 거야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p1",
+      "en": "‘And would a better fate have fallen to my lot?’ said the straw.",
+      "ko": "\"그럼 내 운명은 더 나았을 것 같니?\" 짚이 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p1",
+      "en": "‘The old woman has destroyed all my brethren in fire and smoke; she seized sixty of them at once, and took their lives.",
+      "ko": "\"할머니는 내 형제들을 모두 불과 연기 속에 없애 버렸어. 한 번에 예순 가닥을 움켜쥐고 목숨을 앗아 갔지.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p1",
+      "en": "I luckily slipped through her fingers.’",
+      "ko": "나는 운 좋게 할머니 손가락 사이로 빠져나왔고.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p2",
+      "en": "‘But what are we to do now?’ said the coal.",
+      "ko": "\"그런데 이제 우리는 어떻게 하지?\" 숯이 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p3",
+      "en": "‘I think,’ answered the bean, ‘that as we have so fortunately escaped death, we should keep together like good companions, and lest a new mischance should overtake us here, we should go away together, and repair to a foreign country.’",
+      "ko": "\"내 생각엔,\" 콩이 대답했다. \"우리가 이렇게 운 좋게 죽음을 피했으니, 좋은 길동무로 함께 붙어 다니는 게 좋겠어. 여기서 또 무슨 불운이 닥치지 않도록 같이 떠나서 낯선 나라로 가자.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "dwell",
+      "pos": "verb",
+      "meaningKo": "살다, 거주하다 (옛 표현)",
+      "ipa": "/dwɛl/",
+      "synonyms": [
+        "live",
+        "reside",
+        "inhabit"
+      ],
+      "matchText": "dwelt",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Long ago, a wise man dwelt in a cave on the mountain.",
+        "ko": "옛날에 한 현자가 산속 동굴에 살았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "hearth",
+      "pos": "noun",
+      "meaningKo": "화덕, 벽난로 바닥",
+      "ipa": "/hɑːrθ/",
+      "synonyms": [
+        "fireplace",
+        "fireside"
+      ],
+      "matchText": "hearth",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The family sat around the hearth on cold winter nights.",
+        "ko": "추운 겨울밤이면 가족은 화덕 둘레에 앉았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "by sheer force",
+      "pos": "phrase",
+      "meaningKo": "순전히 힘으로, 있는 힘을 다해",
+      "ipa": "/baɪ ˈʃɪr ˈfɔːrs/",
+      "synonyms": [
+        "by main force",
+        "with all one's strength"
+      ],
+      "matchText": "by sheer force",
+      "sentenceId": "s5",
+      "example": {
+        "en": "He opened the stuck door by sheer force.",
+        "ko": "그는 꽉 낀 문을 순전히 힘으로 열었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "comrade",
+      "pos": "noun",
+      "meaningKo": "동료, 친구",
+      "ipa": "/ˈkɑːmræd/",
+      "synonyms": [
+        "companion",
+        "friend",
+        "fellow"
+      ],
+      "matchText": "comrades",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The soldier never forgot his comrades from the war.",
+        "ko": "그 군인은 전쟁 때의 동료들을 결코 잊지 않았다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "mischance",
+      "pos": "noun",
+      "meaningKo": "불운, 불행한 일",
+      "ipa": "/mɪsˈtʃæns/",
+      "synonyms": [
+        "misfortune",
+        "bad luck",
+        "accident"
+      ],
+      "matchText": "mischance",
+      "sentenceId": "s11",
+      "example": {
+        "en": "By some mischance, the letter was sent to the wrong house.",
+        "ko": "어쩌다 운 나쁘게 편지가 엉뚱한 집으로 갔다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "So",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "made",
+          "role": "V",
+          "sub": false,
+          "ko": "피웠다"
+        },
+        {
+          "text": "a fire",
+          "role": "O",
+          "sub": false,
+          "ko": "불을"
+        },
+        {
+          "text": "on her hearth,",
+          "role": "M",
+          "sub": false,
+          "ko": "자기 화덕에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하도록"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "그것(불)이"
+        },
+        {
+          "text": "might burn",
+          "role": "V",
+          "sub": true,
+          "ko": "탈 수 있게"
+        },
+        {
+          "text": "the quicker,",
+          "role": "M",
+          "sub": true,
+          "ko": "그만큼 더 빨리"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "lighted",
+          "role": "V",
+          "sub": false,
+          "ko": "붙였다"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": false,
+          "ko": "그것(불)을"
+        },
+        {
+          "text": "with a handful of straw.",
+          "role": "M",
+          "sub": false,
+          "ko": "짚 한 줌으로"
+        }
+      ],
+      "skeleton": "she made a fire … she lighted it",
+      "explanation": "주어 she가 두 번 나오는 두 문장이 and로 이어져 있다. 두 번째 문장 앞에 끼어든 that it might burn the quicker는 '~하도록'이라는 목적을 나타내는 부사절이다(= so that). the quicker는 'the + 비교급'으로 '(짚을 쓰면) 그만큼 더 빨리'라는 뜻이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀가"
+        },
+        {
+          "text": "was emptying",
+          "role": "V",
+          "sub": true,
+          "ko": "쏟고 있었다"
+        },
+        {
+          "text": "the beans",
+          "role": "O",
+          "sub": true,
+          "ko": "콩을"
+        },
+        {
+          "text": "into the pan,",
+          "role": "M",
+          "sub": true,
+          "ko": "냄비 속으로"
+        },
+        {
+          "text": "one",
+          "role": "S",
+          "sub": false,
+          "ko": "하나(콩 한 알)가"
+        },
+        {
+          "text": "dropped",
+          "role": "V",
+          "sub": false,
+          "ko": "떨어졌다"
+        },
+        {
+          "text": "without her observing it,",
+          "role": "M",
+          "sub": false,
+          "ko": "그녀가 알아채지 못한 채"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "lay",
+          "role": "V",
+          "sub": false,
+          "ko": "놓였다"
+        },
+        {
+          "text": "on the ground",
+          "role": "M",
+          "sub": false,
+          "ko": "바닥에"
+        },
+        {
+          "text": "beside a straw,",
+          "role": "M",
+          "sub": false,
+          "ko": "짚 한 가닥 옆에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "soon afterwards",
+          "role": "M",
+          "sub": false,
+          "ko": "곧이어"
+        },
+        {
+          "text": "a burning coal",
+          "role": "S",
+          "sub": false,
+          "ko": "불타는 숯 하나가"
+        },
+        {
+          "text": "from the fire",
+          "role": "M",
+          "sub": false,
+          "ko": "불에서"
+        },
+        {
+          "text": "leapt",
+          "role": "V",
+          "sub": false,
+          "ko": "튀어 내려왔다"
+        },
+        {
+          "text": "down to the two.",
+          "role": "M",
+          "sub": false,
+          "ko": "그 둘에게로"
+        }
+      ],
+      "skeleton": "one dropped … and lay …, and a burning coal leapt",
+      "explanation": "When이 이끄는 시간 부사절 뒤에 주절이 온다. 주절은 one(콩 한 알)이 주어인 dropped와 lay, 그리고 a burning coal이 주어인 leapt로 이어진다. without her observing it은 '그녀가 그것을 알아채지 못한 채'라는 뜻으로, her는 동명사 observing의 의미상 주어다. lay는 lie(놓여 있다)의 과거형이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "가정법 과거완료: if I had not escaped … would have been",
+      "tags": [
+        "가정법"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "if I had not escaped",
+        "would have been certain"
+      ],
+      "explanation": "'If + 주어 + had p.p., 주어 + would have p.p.'는 과거에 실제와 반대되는 일을 가정한다. 숯은 실제로 빠져나왔으므로 '빠져나오지 않았다면 틀림없이 죽었을 것'이라고 말한다. 뒤의 I should have been burnt도 같은 뜻의 가정법(옛 영어에서는 I 뒤에 should를 자주 씀)이다.",
+      "example": {
+        "en": "If I had studied harder, I would have passed the test.",
+        "ko": "내가 더 열심히 공부했다면 시험에 합격했을 텐데."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "목적의 부사절: that it might burn",
+      "tags": [
+        "부사절"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "that it might burn the quicker"
+      ],
+      "explanation": "that + 주어 + may/might + 동사원형은 '~하도록, ~하기 위해'라는 목적을 나타낸다. 오늘날에는 보통 so that을 쓴다. the quicker의 the는 '그만큼'이라는 뜻으로, 짚을 쓰면 그만큼 더 빨리 탄다는 말이다.",
+      "example": {
+        "en": "She spoke slowly so that the children might understand her.",
+        "ko": "그녀는 아이들이 알아듣도록 천천히 말했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "lest ~ should: ~하지 않도록",
+      "tags": [
+        "접속사"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "lest a new mischance should overtake us"
+      ],
+      "explanation": "lest는 '~하지 않도록, ~할까 봐'라는 뜻의 접속사로, 뒤에 'should + 동사원형'이나 동사원형이 온다. lest 자체에 부정의 뜻이 있으므로 not을 또 쓰지 않는다.",
+      "example": {
+        "en": "Write it down lest you should forget.",
+        "ko": "잊어버리지 않도록 적어 두어라."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "ko": "마을",
+      "form": null,
+      "synonyms": [
+        "town",
+        "hamlet"
+      ],
+      "ipa": "/ˈvɪlədʒ/"
+    },
+    "dwelt": {
+      "lemma": "dwell",
+      "pos": "verb",
+      "ko": "살았다 (옛 표현)",
+      "form": "과거형",
+      "synonyms": [
+        "lived",
+        "resided"
+      ],
+      "ipa": "/dwɛlt/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "가난한",
+      "form": null,
+      "synonyms": [
+        "needy",
+        "penniless"
+      ],
+      "ipa": "/puːr/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은, 나이 든",
+      "form": null,
+      "synonyms": [
+        "elderly",
+        "aged"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "ko": "여자, 부인",
+      "form": null,
+      "synonyms": [
+        "lady"
+      ],
+      "ipa": "/ˈwʊmən/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "그런데 그 사람은 (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + p.p.) ~했었다; (had got) ~했다면",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "gathered": {
+      "lemma": "gather",
+      "pos": "verb",
+      "ko": "모으다",
+      "form": "과거분사",
+      "synonyms": [
+        "collected",
+        "assembled"
+      ],
+      "ipa": "/ˈɡæðərd/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께, 한데",
+      "form": null,
+      "synonyms": [
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "dish": {
+      "lemma": "dish",
+      "pos": "noun",
+      "ko": "접시, 접시에 담은 음식",
+      "form": null,
+      "synonyms": [
+        "plate",
+        "bowl"
+      ],
+      "ipa": "/dɪʃ/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~으로 된",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "beans": {
+      "lemma": "bean",
+      "pos": "noun",
+      "ko": "콩",
+      "form": "복수형",
+      "synonyms": [
+        "legume"
+      ],
+      "ipa": "/biːnz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "wanted": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하다, ~하고 싶어 하다",
+      "form": "과거형",
+      "synonyms": [
+        "wished",
+        "desired"
+      ],
+      "ipa": "/ˈwɔːntɪd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로; (to + 동사) ~하기 위해",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "cook": {
+      "lemma": "cook",
+      "pos": "verb",
+      "ko": "요리하다",
+      "form": null,
+      "synonyms": [
+        "prepare",
+        "boil"
+      ],
+      "ipa": "/kʊk/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그래서; 그렇게",
+      "form": null,
+      "synonyms": [
+        "therefore",
+        "thus"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(불을) 피우다, 만들다",
+      "form": "과거형",
+      "synonyms": [
+        "built",
+        "lit"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "fire": {
+      "lemma": "fire",
+      "pos": "noun",
+      "ko": "불",
+      "form": null,
+      "synonyms": [
+        "flame",
+        "blaze"
+      ],
+      "ipa": "/ˈfaɪər/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀의; 그녀를",
+      "form": "소유격·목적격",
+      "ipa": "/hɜːr/"
+    },
+    "hearth": {
+      "lemma": "hearth",
+      "pos": "noun",
+      "ko": "화덕, 벽난로 바닥",
+      "form": null,
+      "synonyms": [
+        "fireplace",
+        "fireside"
+      ],
+      "ipa": "/hɑːrθ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~하도록 (목적)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "might": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할 수 있도록 (목적)",
+      "form": "과거형",
+      "ipa": "/maɪt/"
+    },
+    "burn": {
+      "lemma": "burn",
+      "pos": "verb",
+      "ko": "타다",
+      "form": null,
+      "synonyms": [
+        "blaze",
+        "flame"
+      ],
+      "ipa": "/bɜːrn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사); (the + 비교급) 그만큼 더",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "quicker": {
+      "lemma": "quick",
+      "pos": "adverb",
+      "ko": "더 빨리",
+      "form": "비교급",
+      "synonyms": [
+        "faster",
+        "sooner"
+      ],
+      "ipa": "/ˈkwɪkər/"
+    },
+    "lighted": {
+      "lemma": "light",
+      "pos": "verb",
+      "ko": "불을 붙이다",
+      "form": "과거형",
+      "synonyms": [
+        "lit",
+        "kindled",
+        "ignited"
+      ],
+      "ipa": "/ˈlaɪtəd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "handful": {
+      "lemma": "handful",
+      "pos": "noun",
+      "ko": "한 줌",
+      "form": null,
+      "synonyms": [
+        "fistful",
+        "bunch"
+      ],
+      "ipa": "/ˈhændˌfʊl/"
+    },
+    "straw": {
+      "lemma": "straw",
+      "pos": "noun",
+      "ko": "짚, 지푸라기",
+      "form": null,
+      "synonyms": [
+        "hay",
+        "stalk"
+      ],
+      "ipa": "/strɔː/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(was + -ing) ~하고 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "emptying": {
+      "lemma": "empty",
+      "pos": "verb",
+      "ko": "비우다, 쏟다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "pouring",
+        "tipping"
+      ],
+      "ipa": "/ˈɛmptiɪŋ/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "pan": {
+      "lemma": "pan",
+      "pos": "noun",
+      "ko": "냄비, 팬",
+      "form": null,
+      "synonyms": [
+        "pot",
+        "saucepan"
+      ],
+      "ipa": "/pæn/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나 (여기서는 콩 한 알)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "dropped": {
+      "lemma": "drop",
+      "pos": "verb",
+      "ko": "떨어지다",
+      "form": "과거형",
+      "synonyms": [
+        "fell",
+        "tumbled"
+      ],
+      "ipa": "/drɑːpt/"
+    },
+    "without": {
+      "lemma": "without",
+      "pos": "preposition",
+      "ko": "~ 없이, ~하지 않고",
+      "form": null,
+      "ipa": "/wɪˈθaʊt/"
+    },
+    "observing": {
+      "lemma": "observe",
+      "pos": "verb",
+      "ko": "알아채다, 보다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "noticing",
+        "seeing"
+      ],
+      "ipa": "/əbˈzɜːrvɪŋ/"
+    },
+    "lay": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "놓여 있었다, 누워 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "rested"
+      ],
+      "ipa": "/leɪ/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅바닥, 바닥",
+      "form": null,
+      "synonyms": [
+        "floor",
+        "earth"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "beside": {
+      "lemma": "beside",
+      "pos": "preposition",
+      "ko": "~ 옆에",
+      "form": null,
+      "ipa": "/bɪˈsaɪd/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "synonyms": [
+        "shortly",
+        "quickly"
+      ],
+      "ipa": "/suːn/"
+    },
+    "afterwards": {
+      "lemma": "afterwards",
+      "pos": "adverb",
+      "ko": "그 뒤에",
+      "form": null,
+      "synonyms": [
+        "later",
+        "then"
+      ],
+      "ipa": "/ˈæftərwərdz/"
+    },
+    "burning": {
+      "lemma": "burn",
+      "pos": "adjective",
+      "ko": "불타는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "blazing",
+        "glowing"
+      ],
+      "ipa": "/ˈbɜːrnɪŋ/"
+    },
+    "coal": {
+      "lemma": "coal",
+      "pos": "noun",
+      "ko": "숯, 석탄 덩이",
+      "form": null,
+      "synonyms": [
+        "ember",
+        "cinder"
+      ],
+      "ipa": "/koʊl/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "leapt": {
+      "lemma": "leap",
+      "pos": "verb",
+      "ko": "뛰어오르다, 튀다",
+      "form": "과거형",
+      "synonyms": [
+        "jumped",
+        "sprang"
+      ],
+      "ipa": "/lɛpt/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "synonyms": [
+        "downward"
+      ],
+      "ipa": "/daʊn/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘 (여기서는 짚과 콩)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러자, 그때",
+      "form": null,
+      "synonyms": [
+        "next"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "(말을) 시작하다",
+      "form": "과거형",
+      "synonyms": [
+        "started"
+      ],
+      "ipa": "/bɪˈɡæn/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "친애하는, 소중한",
+      "form": null,
+      "synonyms": [
+        "beloved",
+        "darling"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "friends": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": "복수형",
+      "synonyms": [
+        "companion",
+        "pal"
+      ],
+      "ipa": "/frɛndz/"
+    },
+    "whence": {
+      "lemma": "whence",
+      "pos": "adverb",
+      "ko": "어디에서 (옛 표현)",
+      "form": null,
+      "synonyms": [
+        "from where"
+      ],
+      "ipa": "/wɛns/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(의문문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너희",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": null,
+      "synonyms": [
+        "arrive"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "here": {
+      "lemma": "here",
+      "pos": "adverb",
+      "ko": "여기에, 여기로",
+      "form": null,
+      "ipa": "/hiːr/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "fortunately": {
+      "lemma": "fortunately",
+      "pos": "adverb",
+      "ko": "운 좋게",
+      "form": null,
+      "synonyms": [
+        "luckily",
+        "happily"
+      ],
+      "ipa": "/ˈfɔːrtʃənətli/"
+    },
+    "sprang": {
+      "lemma": "spring",
+      "pos": "verb",
+      "ko": "튀어나오다, 뛰어오르다",
+      "form": "과거형",
+      "synonyms": [
+        "leapt",
+        "jumped"
+      ],
+      "ipa": "/spræŋ/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "escaped": {
+      "lemma": "escape",
+      "pos": "verb",
+      "ko": "빠져나오다, 탈출하다",
+      "form": "과거분사",
+      "synonyms": [
+        "fled",
+        "got away"
+      ],
+      "ipa": "/ɪˈskeɪpt/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해, ~으로",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "sheer": {
+      "lemma": "sheer",
+      "pos": "adjective",
+      "ko": "순전한, 완전한",
+      "form": null,
+      "synonyms": [
+        "pure",
+        "utter"
+      ],
+      "ipa": "/ʃɪr/"
+    },
+    "force": {
+      "lemma": "force",
+      "pos": "noun",
+      "ko": "힘",
+      "form": null,
+      "synonyms": [
+        "strength",
+        "might"
+      ],
+      "ipa": "/fɔːrs/"
+    },
+    "my": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나의",
+      "form": "소유격",
+      "ipa": "/maɪ/"
+    },
+    "death": {
+      "lemma": "death",
+      "pos": "noun",
+      "ko": "죽음",
+      "form": null,
+      "synonyms": [
+        "end",
+        "demise"
+      ],
+      "ipa": "/dɛθ/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~했을 것이다 (가정)",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(would have p.p.) ~했을 것이다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다; (been + p.p.) ~되었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "adjective",
+      "ko": "확실한",
+      "form": null,
+      "synonyms": [
+        "sure",
+        "definite"
+      ],
+      "ipa": "/ˈsɜːrtən/"
+    },
+    "should": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~했을 것이다 (가정, 옛 표현)",
+      "form": "과거형",
+      "ipa": "/ʃʊd/"
+    },
+    "burnt": {
+      "lemma": "burn",
+      "pos": "verb",
+      "ko": "타 버린",
+      "form": "과거분사",
+      "synonyms": [
+        "burned",
+        "scorched"
+      ],
+      "ipa": "/bɜːrnt/"
+    },
+    "ashes": {
+      "lemma": "ash",
+      "pos": "noun",
+      "ko": "재",
+      "form": "복수형",
+      "synonyms": [
+        "cinders",
+        "dust"
+      ],
+      "ipa": "/ˈæʃəz/"
+    },
+    "bean": {
+      "lemma": "bean",
+      "pos": "noun",
+      "ko": "콩",
+      "form": null,
+      "synonyms": [
+        "legume"
+      ],
+      "ipa": "/biːn/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "~도 또한",
+      "form": null,
+      "synonyms": [
+        "also",
+        "as well"
+      ],
+      "ipa": "/tuː/"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "ko": "온전한, 다친 데 없는",
+      "form": null,
+      "synonyms": [
+        "intact",
+        "unharmed"
+      ],
+      "ipa": "/hoʊl/"
+    },
+    "skin": {
+      "lemma": "skin",
+      "pos": "noun",
+      "ko": "피부, 껍질 (with a whole skin: 몸 성히)",
+      "form": null,
+      "synonyms": [
+        "hide"
+      ],
+      "ipa": "/skɪn/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(어디에) 넣다",
+      "form": "과거분사",
+      "synonyms": [
+        "put",
+        "placed"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "broth": {
+      "lemma": "broth",
+      "pos": "noun",
+      "ko": "수프, 묽은 국",
+      "form": null,
+      "synonyms": [
+        "soup",
+        "stock"
+      ],
+      "ipa": "/brɔːθ/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤, 조금의",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "mercy": {
+      "lemma": "mercy",
+      "pos": "noun",
+      "ko": "자비, 인정",
+      "form": null,
+      "synonyms": [
+        "pity",
+        "compassion"
+      ],
+      "ipa": "/ˈmɜːrsi/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~처럼",
+      "form": null,
+      "synonyms": [
+        "as"
+      ],
+      "ipa": "/laɪk/"
+    },
+    "comrades": {
+      "lemma": "comrade",
+      "pos": "noun",
+      "ko": "동료, 친구",
+      "form": "복수형",
+      "synonyms": [
+        "companions",
+        "fellows"
+      ],
+      "ipa": "/ˈkɑːmˌrædz/"
+    },
+    "better": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "더 나은",
+      "form": "비교급",
+      "synonyms": [
+        "finer",
+        "superior"
+      ],
+      "ipa": "/ˈbɛtər/"
+    },
+    "fate": {
+      "lemma": "fate",
+      "pos": "noun",
+      "ko": "운명",
+      "form": null,
+      "synonyms": [
+        "destiny",
+        "lot"
+      ],
+      "ipa": "/feɪt/"
+    },
+    "fallen": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "(운명이) 떨어지다, 닥치다",
+      "form": "과거분사",
+      "synonyms": [
+        "befallen",
+        "come"
+      ],
+      "ipa": "/ˈfɑːlən/"
+    },
+    "lot": {
+      "lemma": "lot",
+      "pos": "noun",
+      "ko": "운명, 몫",
+      "form": null,
+      "synonyms": [
+        "fate",
+        "fortune"
+      ],
+      "ipa": "/lɑːt/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(has + p.p.) ~해 버렸다",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "destroyed": {
+      "lemma": "destroy",
+      "pos": "verb",
+      "ko": "없애다, 파괴하다",
+      "form": "과거분사",
+      "synonyms": [
+        "ruined",
+        "wiped out"
+      ],
+      "ipa": "/dɪˈstrɔɪd/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "brethren": {
+      "lemma": "brother",
+      "pos": "noun",
+      "ko": "형제들, 동료들 (옛 표현)",
+      "form": "복수형",
+      "synonyms": [
+        "brothers",
+        "kin"
+      ],
+      "ipa": "/ˈbrɛðrən/"
+    },
+    "smoke": {
+      "lemma": "smoke",
+      "pos": "noun",
+      "ko": "연기",
+      "form": null,
+      "synonyms": [
+        "fumes"
+      ],
+      "ipa": "/smoʊk/"
+    },
+    "seized": {
+      "lemma": "seize",
+      "pos": "verb",
+      "ko": "움켜쥐다",
+      "form": "과거형",
+      "synonyms": [
+        "grabbed",
+        "grasped"
+      ],
+      "ipa": "/siːzd/"
+    },
+    "sixty": {
+      "lemma": "sixty",
+      "pos": "number",
+      "ko": "예순, 60",
+      "form": null,
+      "ipa": "/ˈsɪksti/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(at once) 한꺼번에",
+      "form": null,
+      "ipa": "/wʌns/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "빼앗다, 가져가다",
+      "form": "과거형",
+      "synonyms": [
+        "seized",
+        "stole"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "their": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "lives": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "목숨, 생명",
+      "form": "복수형",
+      "synonyms": [
+        "existences"
+      ],
+      "ipa": "/lɪvz/"
+    },
+    "luckily": {
+      "lemma": "luckily",
+      "pos": "adverb",
+      "ko": "운 좋게",
+      "form": null,
+      "synonyms": [
+        "fortunately"
+      ],
+      "ipa": "/ˈlʌkəli/"
+    },
+    "slipped": {
+      "lemma": "slip",
+      "pos": "verb",
+      "ko": "미끄러져 빠져나가다",
+      "form": "과거형",
+      "synonyms": [
+        "slid",
+        "escaped"
+      ],
+      "ipa": "/slɪpt/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~ 사이로, ~을 통해",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "fingers": {
+      "lemma": "finger",
+      "pos": "noun",
+      "ko": "손가락",
+      "form": "복수형",
+      "ipa": "/ˈfɪŋɡərz/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(be to + 동사) ~해야 하다",
+      "form": null,
+      "ipa": "/ɑːr/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 지금",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": null,
+      "synonyms": [
+        "believe",
+        "suppose"
+      ],
+      "ipa": "/θɪŋk/"
+    },
+    "answered": {
+      "lemma": "answer",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "replied",
+        "responded"
+      ],
+      "ipa": "/ˈænsərd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~이므로, ~하니까",
+      "form": null,
+      "synonyms": [
+        "since",
+        "because"
+      ],
+      "ipa": "/æz/"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "(keep together) 함께 붙어 있다",
+      "form": null,
+      "synonyms": [
+        "stay",
+        "remain"
+      ],
+      "ipa": "/kiːp/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "kind"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "companions": {
+      "lemma": "companion",
+      "pos": "noun",
+      "ko": "동료, 길동무",
+      "form": "복수형",
+      "synonyms": [
+        "comrades",
+        "partners"
+      ],
+      "ipa": "/kəmˈpænjənz/"
+    },
+    "lest": {
+      "lemma": "lest",
+      "pos": "conjunction",
+      "ko": "~하지 않도록",
+      "form": null,
+      "ipa": "/lɛst/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운, 또 다른",
+      "form": null,
+      "synonyms": [
+        "fresh",
+        "another"
+      ],
+      "ipa": "/nuː/"
+    },
+    "mischance": {
+      "lemma": "mischance",
+      "pos": "noun",
+      "ko": "불운, 불행한 일",
+      "form": null,
+      "synonyms": [
+        "misfortune",
+        "bad luck"
+      ],
+      "ipa": null
+    },
+    "overtake": {
+      "lemma": "overtake",
+      "pos": "verb",
+      "ko": "(불행이) 닥치다, 덮치다",
+      "form": null,
+      "synonyms": [
+        "befall",
+        "strike"
+      ],
+      "ipa": "/ˈoʊvərˌteɪk/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리를",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "synonyms": [
+        "leave"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "멀리, 떠나서",
+      "form": null,
+      "synonyms": [
+        "off"
+      ],
+      "ipa": "/əˈweɪ/"
+    },
+    "repair": {
+      "lemma": "repair",
+      "pos": "verb",
+      "ko": "(~로) 가다 (옛 표현)",
+      "form": null,
+      "synonyms": [
+        "go",
+        "head"
+      ],
+      "ipa": "/rɪˈpɛr/"
+    },
+    "foreign": {
+      "lemma": "foreign",
+      "pos": "adjective",
+      "ko": "외국의, 낯선",
+      "form": null,
+      "synonyms": [
+        "strange",
+        "distant"
+      ],
+      "ipa": "/ˈfɔːrən/"
+    },
+    "country": {
+      "lemma": "country",
+      "pos": "noun",
+      "ko": "나라",
+      "form": null,
+      "synonyms": [
+        "land",
+        "nation"
+      ],
+      "ipa": "/ˈkʌntri/"
+    }
+  }
+}
