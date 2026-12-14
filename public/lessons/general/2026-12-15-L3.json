@@ -1,0 +1,1656 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-15-L3",
+  "date": "2026-12-15",
+  "level": 3,
+  "title": "The Turnip",
+  "titleKo": "순무",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy-tale",
+    "luck"
+  ],
+  "source": {
+    "work": "Grimms' Fairy Tales (The Turnip)",
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Edgar Taylor and Marian Edwardes",
+    "year": 1823,
+    "edition": "Project Gutenberg #2591",
+    "url": "https://www.gutenberg.org/ebooks/2591",
+    "license": "public-domain",
+    "excerptNote": "'The Turnip'(「순무」, 원제 Die Rübe) 첫 두 단락 전체와 셋째 단락의 첫 문장 (‘There were two brothers who were both soldiers…’부터 ‘…and gave it to the king.’까지, 211단어). 가난한 군인이 정원사가 되어 엄청나게 큰 순무를 길러 왕에게 바치러 가는 대목까지 (왕이 놀라며 말을 거는 다음 문장부터는 뺌). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg2591.txt)에서 가져왔고 줄바꿈만 공백 하나로 이음. 작은따옴표(‘ ’)와 물음표 뒤 소문자로 이어지는 ‘if I sell it’은 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/grimms_english_librivox/grimm_41_turnip.mp3",
+    "mp3Low": "https://www.archive.org/download/grimms_english_librivox/grimm_41_turnip_64kb.mp3",
+    "pageUrl": "https://librivox.org/fairy-tales-by-the-brothers-grimm/",
+    "reader": "Philip Kolterman",
+    "durationSec": 454,
+    "startSec": 12,
+    "endSec": 100,
+    "note": "LibriVox Grimms' Fairy Tales (Version 1, 낭독 대본 PG #2591), 트랙 41 'The Turnip'(전체 7:34, 낭독 Philip Kolterman). 지문은 이야기 첫머리로, 안내 멘트·제목 뒤 약 0:12~1:40 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API와 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 211,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "군인인 두 형제가 있었는데, 한 사람은 부자였고 다른 한 사람은 가난했다. 가난한 사람은 형편을 좀 나아지게 해 보려고 마음먹었다. 그래서 빨간 군복을 벗어 던지고 정원사가 되어, 땅을 잘 갈고 순무 씨를 뿌렸다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "싹이 올라왔을 때, 다른 모든 것보다 큰 포기가 하나 있었다. 그것은 점점 더 커지기만 했고, 영영 자라기를 멈추지 않을 것처럼 보였다. 그래서 '순무의 왕자'라고 불러도 될 정도였는데, 그런 순무는 전에도 본 적이 없고 앞으로도 다시는 없을 것이기 때문이다. 마침내 그것은 너무 커져서 수레 하나를 가득 채웠고, 황소 두 마리가 겨우 끌 수 있을 정도였다. 정원사는 이것을 도대체 어떻게 해야 할지, 이것이 자기에게 축복이 될지 저주가 될지도 알 수 없었다. 어느 날 그는 혼잣말을 했다. ‘이걸 어떻게 하지? 팔아 봤자 다른 순무 하나 값밖에 안 나올 테고, 먹기로 치면 작은 순무가 이것보다 낫지. 제일 좋은 건 아마 이걸 가져가서 존경의 표시로 임금님께 바치는 거야.’"
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "그래서 그는 황소에 멍에를 씌우고 순무를 궁정으로 끌고 가서 임금님께 바쳤다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "There were two brothers who were both soldiers; the one was rich and the other poor.",
+      "ko": "군인인 두 형제가 있었는데, 한 사람은 부자였고 다른 한 사람은 가난했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The poor man thought he would try to better himself; so, pulling off his red coat, he became a gardener, and dug his ground well, and sowed turnips.",
+      "ko": "가난한 사람은 형편을 좀 나아지게 해 보려고 마음먹었다. 그래서 빨간 군복을 벗어 던지고 정원사가 되어, 땅을 잘 갈고 순무 씨를 뿌렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "When the seed came up, there was one plant bigger than all the rest; and it kept getting larger and larger, and seemed as if it would never cease growing; so that it might have been called the prince of turnips for there never was such a one seen before, and never will again.",
+      "ko": "싹이 올라왔을 때, 다른 모든 것보다 큰 포기가 하나 있었다. 그것은 점점 더 커지기만 했고, 영영 자라기를 멈추지 않을 것처럼 보였다. 그래서 '순무의 왕자'라고 불러도 될 정도였는데, 그런 순무는 전에도 본 적이 없고 앞으로도 다시는 없을 것이기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "At last it was so big that it filled a cart, and two oxen could hardly draw it; and the gardener knew not what in the world to do with it, nor whether it would be a blessing or a curse to him.",
+      "ko": "마침내 그것은 너무 커져서 수레 하나를 가득 채웠고, 황소 두 마리가 겨우 끌 수 있을 정도였다. 정원사는 이것을 도대체 어떻게 해야 할지, 이것이 자기에게 축복이 될지 저주가 될지도 알 수 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "One day he said to himself, ‘What shall I do with it?",
+      "ko": "어느 날 그는 혼잣말을 했다. ‘이걸 어떻게 하지?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "if I sell it, it will bring no more than another; and for eating, the little turnips are better than this; the best thing perhaps is to carry it and give it to the king as a mark of respect.’",
+      "ko": "팔아 봤자 다른 순무 하나 값밖에 안 나올 테고, 먹기로 치면 작은 순무가 이것보다 낫지. 제일 좋은 건 아마 이걸 가져가서 존경의 표시로 임금님께 바치는 거야.’",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "Then he yoked his oxen, and drew the turnip to the court, and gave it to the king.",
+      "ko": "그래서 그는 황소에 멍에를 씌우고 순무를 궁정으로 끌고 가서 임금님께 바쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "better oneself",
+      "pos": "phrase",
+      "meaningKo": "(지위·형편을) 나아지게 하다, 출세하다",
+      "ipa": "/ˈbɛtər wʌnˈsɛlf/",
+      "synonyms": [
+        "improve one's lot",
+        "get ahead",
+        "rise in the world"
+      ],
+      "matchText": "better himself",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She took night classes to better herself.",
+        "ko": "그녀는 자기 형편을 나아지게 하려고 야간 수업을 들었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "sow",
+      "pos": "verb",
+      "meaningKo": "(씨를) 뿌리다",
+      "ipa": "/soʊ/",
+      "synonyms": [
+        "plant",
+        "seed",
+        "scatter"
+      ],
+      "matchText": "sowed",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Farmers sow rice in the spring.",
+        "ko": "농부들은 봄에 볍씨를 뿌린다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "cease",
+      "pos": "verb",
+      "meaningKo": "멈추다, 그치다",
+      "ipa": "/siːs/",
+      "synonyms": [
+        "stop",
+        "end",
+        "halt"
+      ],
+      "matchText": "cease",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The rain finally ceased in the evening.",
+        "ko": "저녁이 되자 비가 마침내 그쳤다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "hardly",
+      "pos": "adverb",
+      "meaningKo": "거의 ~ 않다, 겨우",
+      "ipa": "/ˈhɑːrdli/",
+      "synonyms": [
+        "barely",
+        "scarcely",
+        "only just"
+      ],
+      "matchText": "hardly",
+      "sentenceId": "s4",
+      "example": {
+        "en": "I could hardly hear her voice in the noisy room.",
+        "ko": "시끄러운 방에서 그녀의 목소리가 거의 들리지 않았다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "a mark of respect",
+      "pos": "phrase",
+      "meaningKo": "존경의 표시",
+      "ipa": "/ə ˈmɑːrk əv rɪˈspɛkt/",
+      "synonyms": [
+        "a token of respect",
+        "a sign of honor"
+      ],
+      "matchText": "a mark of respect",
+      "sentenceId": "s6",
+      "example": {
+        "en": "Everyone stood up as a mark of respect.",
+        "ko": "모두 존경의 표시로 자리에서 일어섰다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "The poor man",
+          "role": "S",
+          "sub": false,
+          "ko": "그 가난한 사람은"
+        },
+        {
+          "text": "thought",
+          "role": "V",
+          "sub": false,
+          "ko": "생각했다"
+        },
+        {
+          "text": "he would try",
+          "role": "O",
+          "sub": false,
+          "ko": "(자기가) 해 보겠다고"
+        },
+        {
+          "text": "to better himself;",
+          "role": "O",
+          "sub": false,
+          "ko": "자기 형편을 나아지게 하는 것을"
+        },
+        {
+          "text": "so,",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "pulling off his red coat,",
+          "role": "M",
+          "sub": false,
+          "ko": "빨간 군복을 벗고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "became",
+          "role": "V",
+          "sub": false,
+          "ko": "되었다"
+        },
+        {
+          "text": "a gardener,",
+          "role": "C",
+          "sub": false,
+          "ko": "정원사가"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "dug",
+          "role": "V",
+          "sub": false,
+          "ko": "갈았다"
+        },
+        {
+          "text": "his ground",
+          "role": "O",
+          "sub": false,
+          "ko": "자기 땅을"
+        },
+        {
+          "text": "well,",
+          "role": "M",
+          "sub": false,
+          "ko": "잘"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "sowed",
+          "role": "V",
+          "sub": false,
+          "ko": "뿌렸다"
+        },
+        {
+          "text": "turnips.",
+          "role": "O",
+          "sub": false,
+          "ko": "순무 씨를"
+        }
+      ],
+      "skeleton": "The poor man thought ~; he became a gardener, and dug ~, and sowed ~",
+      "explanation": "세미콜론 앞은 thought 뒤에 접속사 that이 생략된 목적어 절(he would try to better himself)이다. 뒤쪽은 주어 he 하나에 동사 became·dug·sowed 세 개가 and로 이어진다. pulling off his red coat는 '군복을 벗으면서'라는 분사구문으로 he를 꾸민다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "At last",
+          "role": "M",
+          "sub": false,
+          "ko": "마침내"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "그것은"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "so big",
+          "role": "C",
+          "sub": false,
+          "ko": "너무 커서"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그 결과"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "그것이"
+        },
+        {
+          "text": "filled",
+          "role": "V",
+          "sub": true,
+          "ko": "가득 채웠다"
+        },
+        {
+          "text": "a cart,",
+          "role": "O",
+          "sub": true,
+          "ko": "수레 하나를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "two oxen",
+          "role": "S",
+          "sub": true,
+          "ko": "황소 두 마리가"
+        },
+        {
+          "text": "could hardly draw",
+          "role": "V",
+          "sub": true,
+          "ko": "겨우 끌 수 있었다"
+        },
+        {
+          "text": "it;",
+          "role": "O",
+          "sub": true,
+          "ko": "그것을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the gardener",
+          "role": "S",
+          "sub": false,
+          "ko": "정원사는"
+        },
+        {
+          "text": "knew not",
+          "role": "V",
+          "sub": false,
+          "ko": "알지 못했다"
+        },
+        {
+          "text": "what in the world to do with it,",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을 도대체 어떻게 할지"
+        },
+        {
+          "text": "nor",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~도 (알지 못했다)"
+        },
+        {
+          "text": "whether",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~인지 아닌지"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "그것이"
+        },
+        {
+          "text": "would be",
+          "role": "V",
+          "sub": true,
+          "ko": "~일지"
+        },
+        {
+          "text": "a blessing or a curse",
+          "role": "C",
+          "sub": true,
+          "ko": "축복 또는 저주"
+        },
+        {
+          "text": "to him.",
+          "role": "M",
+          "sub": true,
+          "ko": "자기에게"
+        }
+      ],
+      "skeleton": "it was so big that ~; the gardener knew not what to do ~, nor whether ~",
+      "explanation": "앞부분은 'so + 형용사 + that 절'(너무 ~해서 …하다) 구조다. 뒷부분의 knew not은 옛 영어로 오늘날의 did not know이고, 목적어가 'what to do with it'(의문사 + to부정사)과 'whether 절' 두 개이며 nor로 이어진다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "만약 ~하면"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "sell",
+          "role": "V",
+          "sub": true,
+          "ko": "판다"
+        },
+        {
+          "text": "it,",
+          "role": "O",
+          "sub": true,
+          "ko": "그것을"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "그것은"
+        },
+        {
+          "text": "will bring",
+          "role": "V",
+          "sub": false,
+          "ko": "가져다줄 것이다"
+        },
+        {
+          "text": "no more than another;",
+          "role": "O",
+          "sub": false,
+          "ko": "다른 것보다 더 많이는 (못)"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "for eating,",
+          "role": "M",
+          "sub": false,
+          "ko": "먹는 데는"
+        },
+        {
+          "text": "the little turnips",
+          "role": "S",
+          "sub": false,
+          "ko": "작은 순무들이"
+        },
+        {
+          "text": "are",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "better than this;",
+          "role": "C",
+          "sub": false,
+          "ko": "이것보다 더 나은"
+        },
+        {
+          "text": "the best thing",
+          "role": "S",
+          "sub": false,
+          "ko": "가장 좋은 것은"
+        },
+        {
+          "text": "perhaps",
+          "role": "M",
+          "sub": false,
+          "ko": "아마"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "to carry it and give it to the king",
+          "role": "C",
+          "sub": false,
+          "ko": "그것을 가져가 임금님께 드리는 것"
+        },
+        {
+          "text": "as a mark of respect.’",
+          "role": "M",
+          "sub": false,
+          "ko": "존경의 표시로"
+        }
+      ],
+      "skeleton": "it will bring no more; the little turnips are better; the best thing is to carry ~",
+      "explanation": "세미콜론으로 이어진 세 개의 생각이다. 첫째는 if 조건절 + 주절, 둘째는 비교(better than this), 셋째는 'The best thing is + to부정사'로, to부정사가 보어(C)로 쓰여 '가장 좋은 것은 ~하는 것이다'라는 뜻이 된다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "so + 형용사 + that: 너무 ~해서 …하다",
+      "tags": [
+        "접속사",
+        "부사절"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "so big that"
+      ],
+      "explanation": "'so + 형용사/부사 + that + 주어 + 동사'는 원인과 결과를 나타낸다. 순무가 '너무 커서(so big)' 그 결과 '수레를 가득 채웠다(that it filled a cart)'는 뜻이다.",
+      "example": {
+        "en": "The box was so heavy that I couldn't lift it.",
+        "ko": "상자가 너무 무거워서 나는 들 수가 없었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "비교급 and 비교급: 점점 더 ~한",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "larger and larger"
+      ],
+      "explanation": "같은 비교급을 and로 두 번 이으면 '점점 더 ~하다'라는 변화를 나타낸다. kept getting larger and larger는 '계속 점점 더 커졌다'는 뜻이다. 'keep + -ing'(계속 ~하다)도 함께 익혀 두자.",
+      "example": {
+        "en": "The days are getting longer and longer.",
+        "ko": "낮이 점점 더 길어지고 있다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "의문사 + to부정사: what to do",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "what in the world to do with it"
+      ],
+      "explanation": "'what/how/where + to부정사'는 '무엇을/어떻게/어디로 ~해야 할지'라는 명사 덩어리가 되어 동사의 목적어로 쓰인다. in the world는 의문사 뒤에서 '도대체'라고 강조하는 말이다.",
+      "example": {
+        "en": "I don't know what to say.",
+        "ko": "나는 무슨 말을 해야 할지 모르겠다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(There + be) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "brothers": {
+      "lemma": "brother",
+      "pos": "noun",
+      "ko": "형제",
+      "form": "복수형",
+      "synonyms": [
+        "siblings"
+      ],
+      "ipa": "/ˈbrʌðərz/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~인 (관계대명사, 사람)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "determiner",
+      "ko": "둘 다",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "soldiers": {
+      "lemma": "soldier",
+      "pos": "noun",
+      "ko": "군인",
+      "form": "복수형",
+      "synonyms": [
+        "troops",
+        "fighters"
+      ],
+      "ipa": "/ˈsoʊldʒərz/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "한 사람, 하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "rich": {
+      "lemma": "rich",
+      "pos": "adjective",
+      "ko": "부유한",
+      "form": "wealthy, well-off",
+      "ipa": "/rɪtʃ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른 (하나)",
+      "form": null,
+      "synonyms": [
+        "different"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "가난한",
+      "form": null,
+      "synonyms": [
+        "needy",
+        "penniless"
+      ],
+      "ipa": "/puːr/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "synonyms": [
+        "person",
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각했다",
+      "form": "과거형",
+      "synonyms": [
+        "believed",
+        "decided"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~하겠다, ~할 것이다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "try": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "해 보다, 시도하다",
+      "form": null,
+      "synonyms": [
+        "attempt"
+      ],
+      "ipa": "/traɪ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하는 것, ~에게 (to부정사·전치사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "better": {
+      "lemma": "better",
+      "pos": "verb",
+      "ko": "낫게 하다 (better oneself: 형편을 나아지게 하다)",
+      "form": null,
+      "synonyms": [
+        "improve"
+      ],
+      "ipa": "/ˈbɛtər/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그래서; 그렇게",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "pulling": {
+      "lemma": "pull",
+      "pos": "verb",
+      "ko": "벗기며, 잡아당기며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "tugging",
+        "taking off"
+      ],
+      "ipa": "/ˈpʊlɪŋ/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "벗어, 떨어져",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "red": {
+      "lemma": "red",
+      "pos": "adjective",
+      "ko": "빨간",
+      "form": null,
+      "synonyms": [
+        "scarlet"
+      ],
+      "ipa": "/rɛd/"
+    },
+    "coat": {
+      "lemma": "coat",
+      "pos": "noun",
+      "ko": "외투, (여기서는) 군복",
+      "form": null,
+      "synonyms": [
+        "jacket",
+        "uniform"
+      ],
+      "ipa": "/koʊt/"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "ko": "~이 되었다",
+      "form": "과거형",
+      "synonyms": [
+        "turned into"
+      ],
+      "ipa": "/bɪˈkeɪm/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "gardener": {
+      "lemma": "gardener",
+      "pos": "noun",
+      "ko": "정원사",
+      "form": null,
+      "synonyms": [
+        "grower"
+      ],
+      "ipa": "/ˈɡɑːrdənər/"
+    },
+    "dug": {
+      "lemma": "dig",
+      "pos": "verb",
+      "ko": "(땅을) 팠다, 갈았다",
+      "form": "과거형",
+      "synonyms": [
+        "tilled",
+        "turned"
+      ],
+      "ipa": "/dʌɡ/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅, 밭",
+      "form": null,
+      "synonyms": [
+        "land",
+        "soil"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "잘",
+      "form": null,
+      "synonyms": [
+        "thoroughly"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "sowed": {
+      "lemma": "sow",
+      "pos": "verb",
+      "ko": "(씨를) 뿌렸다",
+      "form": "과거형",
+      "synonyms": [
+        "planted",
+        "seeded"
+      ],
+      "ipa": "/saʊd/"
+    },
+    "turnips": {
+      "lemma": "turnip",
+      "pos": "noun",
+      "ko": "순무",
+      "form": "복수형",
+      "ipa": "/ˈtɜːrnəps/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "seed": {
+      "lemma": "seed",
+      "pos": "noun",
+      "ko": "씨앗",
+      "form": null,
+      "synonyms": [
+        "grain"
+      ],
+      "ipa": "/siːd/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다 (come up: 싹이 나다)",
+      "form": "과거형",
+      "ipa": "/keɪm/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로 (싹이 올라와)",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "plant": {
+      "lemma": "plant",
+      "pos": "noun",
+      "ko": "식물, 포기",
+      "form": null,
+      "ipa": "/plænt/"
+    },
+    "bigger": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "더 큰",
+      "form": "비교급",
+      "synonyms": [
+        "larger"
+      ],
+      "ipa": "/ˈbɪɡər/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "ko": "나머지",
+      "form": null,
+      "synonyms": [
+        "remainder",
+        "others"
+      ],
+      "ipa": "/rɛst/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "계속 ~했다 (keep -ing)",
+      "form": "과거형",
+      "synonyms": [
+        "continued"
+      ],
+      "ipa": "/kɛpt/"
+    },
+    "getting": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "~해지는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "becoming",
+        "growing"
+      ],
+      "ipa": "/ˈɡɛtɪŋ/"
+    },
+    "larger": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "더 큰",
+      "form": "비교급",
+      "synonyms": [
+        "bigger"
+      ],
+      "ipa": "/ˈlɑːrdʒər/"
+    },
+    "seemed": {
+      "lemma": "seem",
+      "pos": "verb",
+      "ko": "~처럼 보였다",
+      "form": "과거형",
+      "synonyms": [
+        "appeared"
+      ],
+      "ipa": "/siːmd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~처럼 (as if: 마치 ~인 것처럼)",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면; (as if) 마치 ~처럼",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "cease": {
+      "lemma": "cease",
+      "pos": "verb",
+      "ko": "멈추다, 그치다",
+      "form": null,
+      "synonyms": [
+        "stop",
+        "end"
+      ],
+      "ipa": "/siːs/"
+    },
+    "growing": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "자라는 것",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "developing",
+        "expanding"
+      ],
+      "ipa": "/ˈɡroʊɪŋ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "(so that) 그래서; ~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "might": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~일지도 모른다, ~해도 될 것이다",
+      "form": "과거형",
+      "ipa": "/maɪt/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(완료형) ~했다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(완료형·수동태) ~되었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "불린",
+      "form": "과거분사",
+      "synonyms": [
+        "named",
+        "termed"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "prince": {
+      "lemma": "prince",
+      "pos": "noun",
+      "ko": "왕자",
+      "form": null,
+      "ipa": "/prɪns/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "conjunction",
+      "ko": "왜냐하면 (접속사로)",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "그런, 그러한",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보인, 본",
+      "form": "과거분사",
+      "synonyms": [
+        "witnessed"
+      ],
+      "ipa": "/siːn/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "adverb",
+      "ko": "전에",
+      "form": null,
+      "synonyms": [
+        "previously"
+      ],
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "synonyms": [
+        "once more"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at last) 마침내",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "(at last) 마침내",
+      "form": null,
+      "ipa": "/læst/"
+    },
+    "big": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "large",
+        "huge"
+      ],
+      "ipa": "/bɪɡ/"
+    },
+    "filled": {
+      "lemma": "fill",
+      "pos": "verb",
+      "ko": "가득 채웠다",
+      "form": "과거형",
+      "synonyms": [
+        "packed",
+        "occupied"
+      ],
+      "ipa": "/fɪld/"
+    },
+    "cart": {
+      "lemma": "cart",
+      "pos": "noun",
+      "ko": "수레",
+      "form": null,
+      "synonyms": [
+        "wagon"
+      ],
+      "ipa": "/kɑːrt/"
+    },
+    "oxen": {
+      "lemma": "ox",
+      "pos": "noun",
+      "ko": "황소",
+      "form": "복수형",
+      "synonyms": [
+        "bullocks"
+      ],
+      "ipa": "/ˈɑːksən/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "hardly": {
+      "lemma": "hardly",
+      "pos": "adverb",
+      "ko": "거의 ~ 않다, 겨우",
+      "form": null,
+      "synonyms": [
+        "barely",
+        "scarcely"
+      ],
+      "ipa": "/ˈhɑːrdli/"
+    },
+    "draw": {
+      "lemma": "draw",
+      "pos": "verb",
+      "ko": "끌다",
+      "form": null,
+      "synonyms": [
+        "pull",
+        "haul"
+      ],
+      "ipa": "/drɔː/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알았다",
+      "form": "과거형",
+      "synonyms": [
+        "understood"
+      ],
+      "ipa": "/nuː/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에 (in the world: 도대체)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세상 (in the world: 도대체)",
+      "form": null,
+      "synonyms": [
+        "earth"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가지고, ~에 대해",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "nor": {
+      "lemma": "nor",
+      "pos": "conjunction",
+      "ko": "~도 아니다",
+      "form": null,
+      "ipa": "/nɔːr/"
+    },
+    "whether": {
+      "lemma": "whether",
+      "pos": "conjunction",
+      "ko": "~인지 아닌지",
+      "form": null,
+      "ipa": "/ˈwɛðər/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~이 되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "blessing": {
+      "lemma": "blessing",
+      "pos": "noun",
+      "ko": "축복, 고마운 것",
+      "form": null,
+      "synonyms": [
+        "boon",
+        "gift"
+      ],
+      "ipa": "/ˈblɛsɪŋ/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "curse": {
+      "lemma": "curse",
+      "pos": "noun",
+      "ko": "저주, 재앙",
+      "form": null,
+      "synonyms": [
+        "bane",
+        "misfortune"
+      ],
+      "ipa": "/kɜːrs/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날 (one day: 어느 날)",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할까 (의견을 물을 때)",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "sell": {
+      "lemma": "sell",
+      "pos": "verb",
+      "ko": "팔다",
+      "form": null,
+      "synonyms": [
+        "trade"
+      ],
+      "ipa": "/sɛl/"
+    },
+    "bring": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "(돈을) 가져오다, 벌어 주다",
+      "form": null,
+      "synonyms": [
+        "fetch",
+        "earn"
+      ],
+      "ipa": "/brɪŋ/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "(no more than) ~에 지나지 않는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더 (많이)",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "pronoun",
+      "ko": "다른 하나",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "eating": {
+      "lemma": "eat",
+      "pos": "noun",
+      "ko": "먹는 것",
+      "form": "동명사(-ing)",
+      "ipa": "/ˈiːtɪŋ/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "ipa": "/ɑːr/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "best": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "가장 좋은",
+      "form": "최상급",
+      "synonyms": [
+        "finest"
+      ],
+      "ipa": "/bɛst/"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "것, 일",
+      "form": null,
+      "ipa": "/θɪŋ/"
+    },
+    "perhaps": {
+      "lemma": "perhaps",
+      "pos": "adverb",
+      "ko": "아마",
+      "form": null,
+      "synonyms": [
+        "maybe",
+        "possibly"
+      ],
+      "ipa": "/pərˈhæps/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "나르다, 가져가다",
+      "form": null,
+      "synonyms": [
+        "take",
+        "transport"
+      ],
+      "ipa": "/ˈkæri/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다, 바치다",
+      "form": null,
+      "synonyms": [
+        "present",
+        "offer"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "king": {
+      "lemma": "king",
+      "pos": "noun",
+      "ko": "왕, 임금",
+      "form": null,
+      "synonyms": [
+        "monarch",
+        "ruler"
+      ],
+      "ipa": "/kɪŋ/"
+    },
+    "mark": {
+      "lemma": "mark",
+      "pos": "noun",
+      "ko": "표시",
+      "form": null,
+      "synonyms": [
+        "sign",
+        "token"
+      ],
+      "ipa": "/mɑːrk/"
+    },
+    "respect": {
+      "lemma": "respect",
+      "pos": "noun",
+      "ko": "존경",
+      "form": null,
+      "synonyms": [
+        "honor",
+        "esteem"
+      ],
+      "ipa": "/rɪˈspɛkt/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에, 그래서",
+      "form": null,
+      "synonyms": [
+        "next"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "yoked": {
+      "lemma": "yoke",
+      "pos": "verb",
+      "ko": "멍에를 씌웠다",
+      "form": "과거형",
+      "synonyms": [
+        "harnessed",
+        "hitched"
+      ],
+      "ipa": "/joʊkt/"
+    },
+    "drew": {
+      "lemma": "draw",
+      "pos": "verb",
+      "ko": "끌었다",
+      "form": "과거형",
+      "synonyms": [
+        "pulled",
+        "hauled"
+      ],
+      "ipa": "/druː/"
+    },
+    "turnip": {
+      "lemma": "turnip",
+      "pos": "noun",
+      "ko": "순무",
+      "form": null,
+      "ipa": "/ˈtɜːrnəp/"
+    },
+    "court": {
+      "lemma": "court",
+      "pos": "noun",
+      "ko": "궁정, 왕궁",
+      "form": null,
+      "synonyms": [
+        "palace"
+      ],
+      "ipa": "/kɔːrt/"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주었다, 바쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "presented",
+        "offered"
+      ],
+      "ipa": "/ɡeɪv/"
+    }
+  }
+}
