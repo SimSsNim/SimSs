@@ -1,0 +1,1115 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part7",
+  "id": "2026-12-15-L1-part7",
+  "date": "2026-12-15",
+  "level": 1,
+  "title": "Local Company to Sell Folding Bicycle",
+  "titleKo": "지역 회사의 접이식 자전거 출시 기사",
+  "genre": "article",
+  "tags": [
+    "TOEIC Part 7"
+  ],
+  "source": {
+    "work": "TOEIC-style practice set",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 107,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "Riverton의 작은 회사인 Greenpath Bikes가 다음 달부터 첫 접이식 자전거를 판매한다. 새 자전거의 이름은 Fold One이다. 무게는 9킬로그램밖에 되지 않고, 10초도 안 되어 접을 수 있다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "회사 대표 Maria Santos는 자전거로 출근하다가 기차나 버스를 갈아타는 사람들을 위해 이 자전거를 설계했다. 그녀는 많은 고객이 책상 밑에 둘 수 있을 만큼 작은 자전거를 원했다고 말했다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "Fold One의 가격은 450달러이다. 이 자전거는 Main Street에 있는 회사 매장과 회사 웹사이트에서 판매된다. 1월 10일 전에 주문하는 고객은 자전거 자물쇠를 무료로 받는다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Greenpath Bikes, a small company in Riverton, will start selling its first folding bicycle next month.",
+      "ko": "Riverton의 작은 회사인 Greenpath Bikes가 다음 달부터 첫 접이식 자전거를 판매한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The new bike is called the Fold One.",
+      "ko": "새 자전거의 이름은 Fold One이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "It weighs only nine kilograms, and it can be folded in less than ten seconds.",
+      "ko": "무게는 9킬로그램밖에 되지 않고, 10초도 안 되어 접을 수 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Company president Maria Santos designed the bike for people who ride to work and then take a train or bus.",
+      "ko": "회사 대표 Maria Santos는 자전거로 출근하다가 기차나 버스를 갈아타는 사람들을 위해 이 자전거를 설계했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "She said that many customers wanted a bike small enough to keep under a desk.",
+      "ko": "그녀는 많은 고객이 책상 밑에 둘 수 있을 만큼 작은 자전거를 원했다고 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "The Fold One will cost $450.",
+      "ko": "Fold One의 가격은 450달러이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "It will be sold at the company's store on Main Street and on its website.",
+      "ko": "이 자전거는 Main Street에 있는 회사 매장과 회사 웹사이트에서 판매된다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "Customers who order before January 10 will receive a free bike lock.",
+      "ko": "1월 10일 전에 주문하는 고객은 자전거 자물쇠를 무료로 받는다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "folding",
+      "pos": "adjective",
+      "meaningKo": "접을 수 있는, 접이식의",
+      "ipa": "/ˈfoʊldɪŋ/",
+      "synonyms": [
+        "foldable",
+        "collapsible"
+      ],
+      "matchText": "folding",
+      "sentenceId": "s1",
+      "example": {
+        "en": "I bought a folding chair for camping.",
+        "ko": "캠핑용 접이식 의자를 샀다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "weigh",
+      "pos": "verb",
+      "meaningKo": "무게가 ~이다",
+      "ipa": "/weɪ/",
+      "synonyms": [
+        "have a weight of",
+        "come to"
+      ],
+      "matchText": "weighs",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The box weighs about five kilograms.",
+        "ko": "그 상자는 무게가 약 5킬로그램이다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "design",
+      "pos": "verb",
+      "meaningKo": "설계하다, 디자인하다",
+      "ipa": "/dɪˈzaɪn/",
+      "synonyms": [
+        "create",
+        "plan"
+      ],
+      "matchText": "designed",
+      "sentenceId": "s4",
+      "example": {
+        "en": "This app was designed for students.",
+        "ko": "이 앱은 학생들을 위해 설계되었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "small enough to",
+      "pos": "phrase",
+      "meaningKo": "~할 수 있을 만큼 작은",
+      "ipa": "/smɔl ɪˈnʌf tu/",
+      "synonyms": [
+        "compact enough to",
+        "little enough to"
+      ],
+      "matchText": "small enough to",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The phone is small enough to fit in a pocket.",
+        "ko": "그 휴대폰은 주머니에 들어갈 만큼 작다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "receive",
+      "pos": "verb",
+      "meaningKo": "받다",
+      "ipa": "/rɪˈsiːv/",
+      "synonyms": [
+        "get",
+        "be given"
+      ],
+      "matchText": "receive",
+      "sentenceId": "s8",
+      "example": {
+        "en": "You will receive an e-mail tomorrow.",
+        "ko": "내일 이메일을 받으실 겁니다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "Company president Maria Santos",
+          "role": "S",
+          "ko": "회사 대표 Maria Santos는"
+        },
+        {
+          "text": "designed",
+          "role": "V",
+          "ko": "설계했다"
+        },
+        {
+          "text": "the bike",
+          "role": "O",
+          "ko": "그 자전거를"
+        },
+        {
+          "text": "for people",
+          "role": "M",
+          "ko": "사람들을 위해"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "ko": "(그 사람들은)",
+          "sub": true
+        },
+        {
+          "text": "ride",
+          "role": "V",
+          "ko": "(자전거를) 타다",
+          "sub": true
+        },
+        {
+          "text": "to work",
+          "role": "M",
+          "ko": "직장까지",
+          "sub": true
+        },
+        {
+          "text": "and then take",
+          "role": "V",
+          "ko": "그다음 타다",
+          "sub": true
+        },
+        {
+          "text": "a train or bus.",
+          "role": "O",
+          "ko": "기차나 버스를",
+          "sub": true
+        }
+      ],
+      "skeleton": "Maria Santos designed the bike for people.",
+      "explanation": "who는 앞의 people을 꾸미는 주격 관계대명사. who절 안에 동사 ride와 take가 and then으로 이어져 있다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "Customers",
+          "role": "S",
+          "ko": "고객은"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "ko": "(그 고객은)",
+          "sub": true
+        },
+        {
+          "text": "order",
+          "role": "V",
+          "ko": "주문하다",
+          "sub": true
+        },
+        {
+          "text": "before January 10",
+          "role": "M",
+          "ko": "1월 10일 전에",
+          "sub": true
+        },
+        {
+          "text": "will receive",
+          "role": "V",
+          "ko": "받을 것이다"
+        },
+        {
+          "text": "a free bike lock.",
+          "role": "O",
+          "ko": "무료 자전거 자물쇠를"
+        }
+      ],
+      "skeleton": "Customers will receive a free bike lock.",
+      "explanation": "주어 Customers 뒤에 who절이 붙어 길어진 문장. 진짜 동사는 will receive다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "조동사 + 수동태 can be p.p.",
+      "tags": [
+        "조동사",
+        "수동태"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "can be folded"
+      ],
+      "explanation": "자전거는 '접히는' 대상이므로 수동태 be folded를 쓰고, 앞에 can(~할 수 있다)이 붙는다.",
+      "example": {
+        "en": "This door can be opened from the inside.",
+        "ko": "이 문은 안쪽에서 열 수 있다."
+      },
+      "note": "조동사 + be + p.p. = ~될 수 있다/~되어야 한다."
+    },
+    {
+      "id": "g2",
+      "title": "형용사 + enough to",
+      "tags": [
+        "to부정사",
+        "어순"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "small enough to keep"
+      ],
+      "explanation": "'형용사 + enough + to 동사'는 '~할 만큼 충분히 …한'. enough는 형용사 뒤에 온다.",
+      "example": {
+        "en": "The room is big enough to hold fifty people.",
+        "ko": "그 방은 50명이 들어갈 만큼 크다."
+      },
+      "note": "enough는 형용사 뒤, 명사 앞(enough time)."
+    },
+    {
+      "id": "g3",
+      "title": "미래 수동태 will be p.p.",
+      "tags": [
+        "수동태",
+        "시제"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "will be sold"
+      ],
+      "explanation": "자전거는 '팔리는' 대상이고 앞으로의 일이므로 will be + 과거분사.",
+      "example": {
+        "en": "The results will be announced next week.",
+        "ko": "결과는 다음 주에 발표될 것이다."
+      },
+      "note": "사물 주어 + 미래 → will be p.p."
+    }
+  ],
+  "glossary": {
+    "greenpath": {
+      "lemma": "Greenpath",
+      "pos": "proper-noun",
+      "ko": "그린패스 (회사 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "bikes": {
+      "lemma": "bike",
+      "pos": "noun",
+      "ko": "자전거 (회사 이름의 일부)",
+      "form": "복수형",
+      "synonyms": [
+        "bicycles"
+      ],
+      "ipa": "/baɪks/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "little"
+      ],
+      "ipa": "/smɔːl/"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "ko": "회사",
+      "form": null,
+      "synonyms": [
+        "firm",
+        "business"
+      ],
+      "ipa": "/ˈkʌmpəˌniː/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "riverton": {
+      "lemma": "Riverton",
+      "pos": "proper-noun",
+      "ko": "리버턴 (도시 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "start": {
+      "lemma": "start",
+      "pos": "verb",
+      "ko": "시작하다",
+      "form": null,
+      "synonyms": [
+        "begin"
+      ],
+      "ipa": "/stɑːrt/"
+    },
+    "selling": {
+      "lemma": "sell",
+      "pos": "verb",
+      "ko": "팔다, 판매하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "offering"
+      ],
+      "ipa": "/ˈsɛlɪŋ/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adjective",
+      "ko": "첫 번째의",
+      "form": null,
+      "ipa": "/fɜːrst/"
+    },
+    "folding": {
+      "lemma": "folding",
+      "pos": "adjective",
+      "ko": "접이식의",
+      "form": null,
+      "synonyms": [
+        "foldable",
+        "collapsible"
+      ],
+      "ipa": "/ˈfoʊldɪŋ/"
+    },
+    "bicycle": {
+      "lemma": "bicycle",
+      "pos": "noun",
+      "ko": "자전거",
+      "form": null,
+      "synonyms": [
+        "bike"
+      ],
+      "ipa": "/ˈbaɪsɪkəl/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following",
+        "coming"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "month": {
+      "lemma": "month",
+      "pos": "noun",
+      "ko": "달, 월",
+      "form": null,
+      "ipa": "/mʌnθ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "latest",
+        "recent"
+      ],
+      "ipa": "/nuː/"
+    },
+    "bike": {
+      "lemma": "bike",
+      "pos": "noun",
+      "ko": "자전거",
+      "form": null,
+      "synonyms": [
+        "bicycle"
+      ],
+      "ipa": "/baɪk/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~에 있다",
+      "form": "3인칭 단수 현재",
+      "ipa": "/ɪz/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "~라고 부르다",
+      "form": "과거분사",
+      "synonyms": [
+        "named"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "fold": {
+      "lemma": "Fold One",
+      "pos": "proper-noun",
+      "ko": "폴드 원 (자전거 이름)",
+      "form": null,
+      "ipa": "/foʊld/"
+    },
+    "one": {
+      "lemma": "Fold One",
+      "pos": "proper-noun",
+      "ko": "폴드 원 (자전거 이름)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "weighs": {
+      "lemma": "weigh",
+      "pos": "verb",
+      "ko": "무게가 ~이다",
+      "form": "3인칭 단수",
+      "ipa": "/weɪz/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "겨우, ~밖에",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "nine": {
+      "lemma": "nine",
+      "pos": "number",
+      "ko": "9, 아홉",
+      "form": null,
+      "ipa": "/naɪn/"
+    },
+    "kilograms": {
+      "lemma": "kilogram",
+      "pos": "noun",
+      "ko": "킬로그램",
+      "form": "복수형",
+      "ipa": "/ˈkɪləˌɡræmz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "folded": {
+      "lemma": "fold",
+      "pos": "verb",
+      "ko": "접다",
+      "form": "과거분사",
+      "ipa": "/ˈfoʊldəd/"
+    },
+    "less": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "(less than) ~보다 적은",
+      "form": "비교급",
+      "synonyms": [
+        "fewer"
+      ],
+      "ipa": "/lɛs/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "ten": {
+      "lemma": "ten",
+      "pos": "number",
+      "ko": "10, 열",
+      "form": null,
+      "ipa": "/tɛn/"
+    },
+    "seconds": {
+      "lemma": "second",
+      "pos": "noun",
+      "ko": "초",
+      "form": "복수형",
+      "ipa": "/ˈsɛkəndz/"
+    },
+    "president": {
+      "lemma": "president",
+      "pos": "noun",
+      "ko": "사장, 대표",
+      "form": null,
+      "synonyms": [
+        "head",
+        "CEO"
+      ],
+      "ipa": "/ˈprɛzəˌdɛnt/"
+    },
+    "maria": {
+      "lemma": "Maria",
+      "pos": "proper-noun",
+      "ko": "마리아 (사람 이름)",
+      "form": null,
+      "ipa": "/məˈriːə/"
+    },
+    "santos": {
+      "lemma": "Santos",
+      "pos": "proper-noun",
+      "ko": "산토스 (사람 성)",
+      "form": null,
+      "ipa": "/ˈsæntoʊs/"
+    },
+    "designed": {
+      "lemma": "design",
+      "pos": "verb",
+      "ko": "설계하다",
+      "form": "과거형",
+      "synonyms": [
+        "created",
+        "planned"
+      ],
+      "ipa": "/dɪˈzaɪnd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~ 동안",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "people": {
+      "lemma": "person",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": "복수형",
+      "ipa": "/ˈpiːpəl/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 (사람)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "ride": {
+      "lemma": "ride",
+      "pos": "verb",
+      "ko": "(자전거를) 타고 가다",
+      "form": null,
+      "synonyms": [
+        "cycle",
+        "travel"
+      ],
+      "ipa": "/raɪd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~까지; (to부정사) ~할",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "ko": "직장, 일터",
+      "form": null,
+      "synonyms": [
+        "job",
+        "office"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterward"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(교통수단을) 타다",
+      "form": null,
+      "synonyms": [
+        "catch",
+        "use"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "train": {
+      "lemma": "train",
+      "pos": "noun",
+      "ko": "기차",
+      "form": null,
+      "ipa": "/treɪn/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "bus": {
+      "lemma": "bus",
+      "pos": "noun",
+      "ko": "버스",
+      "form": null,
+      "ipa": "/bʌs/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "explained"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라고 (명사절)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "customers": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "고객",
+      "form": "복수형",
+      "synonyms": [
+        "buyers",
+        "clients"
+      ],
+      "ipa": "/ˈkʌstəmərz/"
+    },
+    "wanted": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하다",
+      "form": "과거형",
+      "synonyms": [
+        "wished for"
+      ],
+      "ipa": "/ˈwɔːntɪd/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "ko": "(~할 만큼) 충분히",
+      "form": null,
+      "synonyms": [
+        "sufficiently"
+      ],
+      "ipa": "/ɪˈnʌf/"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "두다, 보관하다",
+      "form": null,
+      "synonyms": [
+        "store",
+        "put"
+      ],
+      "ipa": "/kiːp/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래에",
+      "form": null,
+      "synonyms": [
+        "below"
+      ],
+      "ipa": "/ˈʌndər/"
+    },
+    "desk": {
+      "lemma": "desk",
+      "pos": "noun",
+      "ko": "책상",
+      "form": null,
+      "ipa": "/dɛsk/"
+    },
+    "cost": {
+      "lemma": "cost",
+      "pos": "verb",
+      "ko": "(값이) ~이다",
+      "form": null,
+      "synonyms": [
+        "be priced at"
+      ],
+      "ipa": "/kɑːst/"
+    },
+    "sold": {
+      "lemma": "sell",
+      "pos": "verb",
+      "ko": "팔다",
+      "form": "과거분사",
+      "synonyms": [
+        "offered"
+      ],
+      "ipa": "/soʊld/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서, ~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "company's": {
+      "lemma": "company",
+      "pos": "noun",
+      "ko": "회사의",
+      "form": "소유격",
+      "synonyms": [
+        "firm's"
+      ],
+      "ipa": "/ˈkʌmpəniz/"
+    },
+    "store": {
+      "lemma": "store",
+      "pos": "noun",
+      "ko": "가게, 매장",
+      "form": null,
+      "synonyms": [
+        "shop"
+      ],
+      "ipa": "/stɔːr/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에, ~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "main": {
+      "lemma": "Main Street",
+      "pos": "proper-noun",
+      "ko": "메인 가 (거리 이름)",
+      "form": null,
+      "ipa": "/meɪn/"
+    },
+    "street": {
+      "lemma": "Main Street",
+      "pos": "proper-noun",
+      "ko": "메인 가 (거리 이름)",
+      "form": null,
+      "ipa": "/striːt/"
+    },
+    "website": {
+      "lemma": "website",
+      "pos": "noun",
+      "ko": "웹사이트",
+      "form": null,
+      "synonyms": [
+        "site"
+      ],
+      "ipa": "/ˈwɛbˌsaɪt/"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "verb",
+      "ko": "주문하다",
+      "form": null,
+      "synonyms": [
+        "buy",
+        "purchase"
+      ],
+      "ipa": "/ˈɔːrdər/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "preposition",
+      "ko": "~ 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "january": {
+      "lemma": "January",
+      "pos": "proper-noun",
+      "ko": "1월",
+      "form": null,
+      "ipa": "/ˈdʒænjuˌɛri/"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "ko": "받다",
+      "form": null,
+      "synonyms": [
+        "get"
+      ],
+      "ipa": "/rəˈsiːv/"
+    },
+    "free": {
+      "lemma": "free",
+      "pos": "adjective",
+      "ko": "무료의",
+      "form": null,
+      "synonyms": [
+        "complimentary"
+      ],
+      "ipa": "/friː/"
+    },
+    "lock": {
+      "lemma": "lock",
+      "pos": "noun",
+      "ko": "자물쇠",
+      "form": null,
+      "ipa": "/lɑːk/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part7-purpose",
+      "prompt": "What is the article mainly about?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A bicycle race in Riverton"
+        },
+        {
+          "key": "B",
+          "text": "A change in a company's leadership"
+        },
+        {
+          "key": "C",
+          "text": "A new product from a local business"
+        },
+        {
+          "key": "D",
+          "text": "The opening of a train station"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "Riverton의 작은 회사가 첫 접이식 자전거를 곧 판매한다는 기사. a small company in Riverton을 local business로, first folding bicycle을 new product로 바꿔 말한 C가 정답.",
+      "choiceNotesKo": {
+        "B": "Maria Santos는 회사 대표로 소개될 뿐, 대표가 바뀐다는 내용은 없다.",
+        "D": "train은 자전거를 타는 사람들의 이동 방법으로만 나온다."
+      },
+      "evidenceSentenceIds": [
+        "s1"
+      ],
+      "skill": "주제·목적"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part7-detail",
+      "prompt": "Who was the Fold One designed for?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Commuters who also use public transportation"
+        },
+        {
+          "key": "B",
+          "text": "Children who are learning to ride"
+        },
+        {
+          "key": "C",
+          "text": "Professional bicycle racers"
+        },
+        {
+          "key": "D",
+          "text": "Tourists visiting Riverton"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "'자전거로 출근하고 그다음 기차나 버스를 타는 사람들'을 위해 설계했다. ride to work → commuters(통근자), a train or bus → public transportation(대중교통)으로 바꿔 말한 A가 정답.",
+      "choiceNotesKo": {
+        "D": "Riverton은 회사가 있는 곳일 뿐 관광객 이야기는 없다."
+      },
+      "evidenceSentenceIds": [
+        "s4"
+      ],
+      "skill": "세부 사항(패러프레이징)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part7-not-true",
+      "prompt": "What is NOT mentioned about the Fold One?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It is light."
+        },
+        {
+          "key": "B",
+          "text": "It can be folded quickly."
+        },
+        {
+          "key": "C",
+          "text": "It can be bought online."
+        },
+        {
+          "key": "D",
+          "text": "It comes in several colors."
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "무게 9킬로그램(가볍다 → A), 10초 안에 접힌다(빨리 접힌다 → B), 웹사이트에서 판매(온라인 구매 → C)는 모두 나온다. 색상 이야기는 없으므로 D가 정답.",
+      "choiceNotesKo": {
+        "C": "on its website = online. 본문에 나온 내용이다."
+      },
+      "evidenceSentenceIds": [
+        "s3",
+        "s7"
+      ],
+      "skill": "사실이 아닌 것(NOT)"
+    }
+  ]
+}
