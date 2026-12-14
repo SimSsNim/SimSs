@@ -1,0 +1,1694 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-15-L3-2",
+  "date": "2026-12-15",
+  "level": 3,
+  "title": "The Flax",
+  "titleKo": "아마",
+  "genre": "fairy-tale",
+  "tags": [
+    "Andersen",
+    "fairy-tale",
+    "happiness"
+  ],
+  "source": {
+    "work": "Fairy Tales of Hans Christian Andersen (The Flax)",
+    "author": "Hans Christian Andersen",
+    "translator": null,
+    "year": 1849,
+    "edition": "Project Gutenberg #27200",
+    "url": "https://www.gutenberg.org/ebooks/27200",
+    "license": "public-domain",
+    "excerptNote": "'The Flax'(「아마」, 1849년 발표, 원제 Hørren) 첫 다섯 단락 전체 (‘The flax was in full bloom…’부터 ‘…I am the happiest of all creatures.’까지, 224단어). 꽃이 활짝 핀 아마가 자기는 세상에서 가장 행복하다고 자랑하고, 고사리가 쓸쓸한 노래로 대꾸하는 장면까지 (사람들이 아마를 뽑아 가는 여섯째 단락부터는 뺌). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg27200.txt, Gutenberg에 번역자 표기 없음)에서 가져왔고 줄바꿈만 공백 하나로 이음. 넷째 단락의 고사리 노래(세 줄짜리 시)도 줄바꿈을 공백으로 이어 한 문장으로 넣었고, 곧은 큰따옴표(\"), 이중 하이픈(mournfully--), To-morrow, sung 같은 옛 표기는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/andersenfairytales_vol3_1212_librivox/andersenfairytalesvol3_06_andersen.mp3",
+    "mp3Low": "https://www.archive.org/download/andersenfairytales_vol3_1212_librivox/andersenfairytalesvol3_06_andersen_64kb.mp3",
+    "pageUrl": "https://librivox.org/hans-christian-andersen-fairytales-and-short-stories-volume-3-1848-to-1853-by-hans-christian-andersen/",
+    "reader": "Samantha J Gubitz",
+    "durationSec": 634,
+    "startSec": 15,
+    "endSec": 105,
+    "note": "LibriVox 'Hans Christian Andersen: Fairytales and Short Stories Volume 3', 트랙 6 'The Flax'(전체 10:34, 낭독 Samantha J Gubitz). LibriVox가 밝힌 낭독 대본은 hca.gilead.org.il(같은 영어 번역으로 보이나 글자 단위 대조는 못 함). 지문은 이야기 첫머리로, 안내 멘트·제목 뒤 약 0:15~1:45 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 224,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "아마는 꽃이 활짝 피어 있었다. 나방의 날개만큼이나, 아니 그보다 더 여린 예쁘고 작은 파란 꽃들이 달려 있었다. 해가 비추고 소나기가 물을 주었다. 이것은 어린아이들이 씻겨지고 엄마에게 뽀뽀를 받는 것이 아이들에게 좋은 것만큼이나 아마에게도 좋았다. 아이들은 그러고 나면 훨씬 더 예뻐 보이는데, 아마도 그랬다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "\"사람들이 그러는데 내가 아주 보기 좋대.\" 아마가 말했다. \"그리고 내가 아주 가늘고 길어서 멋진 리넨 천 한 필이 될 거래. 나는 얼마나 운이 좋은지! 정말 행복해. 나로 무언가를 만들 수 있다는 걸 아는 건 정말 기분 좋은 일이야. 햇빛은 얼마나 나를 기운 나게 하고, 비는 얼마나 달콤하고 상쾌한지. 행복에 겨워 어쩔 줄 모르겠어. 세상 누구도 나보다 더 행복할 수는 없을 거야.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "\"아, 그래, 물론 그렇겠지.\" 고사리가 말했다. \"하지만 너는 아직 나만큼 세상을 모르잖아. 내 줄기는 마디투성이거든.\" 그러고는 아주 구슬프게 노래했다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "\"싹둑, 싹둑, 스누레, 바세 루레: 노래는 끝났네.\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13"
+      ],
+      "ko": "\"아니, 끝나지 않았어.\" 아마가 말했다. \"내일은 해가 비치거나 비가 내리겠지. 나는 내가 자라고 있다는 걸 느껴. 나는 내가 활짝 꽃피어 있다는 걸 느껴. 나는 모든 생물 중에서 가장 행복해.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "The flax was in full bloom; it had pretty little blue flowers as delicate as the wings of a moth, or even more so.",
+      "ko": "아마는 꽃이 활짝 피어 있었다. 나방의 날개만큼이나, 아니 그보다 더 여린 예쁘고 작은 파란 꽃들이 달려 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The sun shone, and the showers watered it; and this was just as good for the flax as it is for little children to be washed and then kissed by their mother.",
+      "ko": "해가 비추고 소나기가 물을 주었다. 이것은 어린아이들이 씻겨지고 엄마에게 뽀뽀를 받는 것이 아이들에게 좋은 것만큼이나 아마에게도 좋았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "They look much prettier for it, and so did the flax.",
+      "ko": "아이들은 그러고 나면 훨씬 더 예뻐 보이는데, 아마도 그랬다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"People say that I look exceedingly well,\" said the flax, \"and that I am so fine and long that I shall make a beautiful piece of linen.",
+      "ko": "\"사람들이 그러는데 내가 아주 보기 좋대.\" 아마가 말했다. \"그리고 내가 아주 가늘고 길어서 멋진 리넨 천 한 필이 될 거래.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "How fortunate I am; it makes me so happy, it is such a pleasant thing to know that something can be made of me.",
+      "ko": "나는 얼마나 운이 좋은지! 정말 행복해. 나로 무언가를 만들 수 있다는 걸 아는 건 정말 기분 좋은 일이야.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "How the sunshine cheers me, and how sweet and refreshing is the rain; my happiness overpowers me, no one in the world can feel happier than I am.\"",
+      "ko": "햇빛은 얼마나 나를 기운 나게 하고, 비는 얼마나 달콤하고 상쾌한지. 행복에 겨워 어쩔 줄 모르겠어. 세상 누구도 나보다 더 행복할 수는 없을 거야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "\"Ah, yes, no doubt,\" said the fern, \"but you do not know the world yet as well as I do, for my sticks are knotty;\" and then it sung quite mournfully--",
+      "ko": "\"아, 그래, 물론 그렇겠지.\" 고사리가 말했다. \"하지만 너는 아직 나만큼 세상을 모르잖아. 내 줄기는 마디투성이거든.\" 그러고는 아주 구슬프게 노래했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "\"Snip, snap, snurre, Basse lurre: The song is ended.\"",
+      "ko": "\"싹둑, 싹둑, 스누레, 바세 루레: 노래는 끝났네.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p5",
+      "en": "\"No, it is not ended,\" said the flax.",
+      "ko": "\"아니, 끝나지 않았어.\" 아마가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p5",
+      "en": "\"To-morrow the sun will shine, or the rain descend.",
+      "ko": "\"내일은 해가 비치거나 비가 내리겠지.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p5",
+      "en": "I feel that I am growing.",
+      "ko": "나는 내가 자라고 있다는 걸 느껴.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p5",
+      "en": "I feel that I am in full blossom.",
+      "ko": "나는 내가 활짝 꽃피어 있다는 걸 느껴.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p5",
+      "en": "I am the happiest of all creatures.\"",
+      "ko": "나는 모든 생물 중에서 가장 행복해.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "in full bloom",
+      "pos": "phrase",
+      "meaningKo": "꽃이 활짝 핀",
+      "ipa": "/ɪn ˈfʊl ˈbluːm/",
+      "synonyms": [
+        "in full blossom",
+        "flowering"
+      ],
+      "matchText": "in full bloom",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The cherry trees are in full bloom this week.",
+        "ko": "이번 주에 벚나무들이 꽃을 활짝 피웠다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "delicate",
+      "pos": "adjective",
+      "meaningKo": "여린, 섬세한",
+      "ipa": "/ˈdɛlɪkət/",
+      "synonyms": [
+        "fragile",
+        "fine",
+        "dainty"
+      ],
+      "matchText": "delicate",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Be careful with that delicate glass vase.",
+        "ko": "그 깨지기 쉬운 유리 꽃병을 조심해."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "exceedingly",
+      "pos": "adverb",
+      "meaningKo": "대단히, 매우",
+      "ipa": "/ɪkˈsiːdɪŋli/",
+      "synonyms": [
+        "extremely",
+        "very",
+        "remarkably"
+      ],
+      "matchText": "exceedingly",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The test was exceedingly difficult.",
+        "ko": "그 시험은 대단히 어려웠다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "overpower",
+      "pos": "verb",
+      "meaningKo": "압도하다, (감정이) 북받치게 하다",
+      "ipa": "/ˌoʊvərˈpaʊər/",
+      "synonyms": [
+        "overwhelm",
+        "overcome"
+      ],
+      "matchText": "overpowers",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The smell of the flowers overpowered the room.",
+        "ko": "꽃향기가 방 안을 가득 압도했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "mournfully",
+      "pos": "adverb",
+      "meaningKo": "구슬프게, 슬프게",
+      "ipa": "/ˈmɔːrnfəli/",
+      "synonyms": [
+        "sadly",
+        "sorrowfully",
+        "gloomily"
+      ],
+      "matchText": "mournfully",
+      "sentenceId": "s7",
+      "example": {
+        "en": "The dog howled mournfully at the moon.",
+        "ko": "개가 달을 보며 구슬프게 울부짖었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "The sun",
+          "role": "S",
+          "sub": false,
+          "ko": "해가"
+        },
+        {
+          "text": "shone,",
+          "role": "V",
+          "sub": false,
+          "ko": "비추었다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the showers",
+          "role": "S",
+          "sub": false,
+          "ko": "소나기가"
+        },
+        {
+          "text": "watered",
+          "role": "V",
+          "sub": false,
+          "ko": "물을 주었다"
+        },
+        {
+          "text": "it;",
+          "role": "O",
+          "sub": false,
+          "ko": "그것(아마)에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "this",
+          "role": "S",
+          "sub": false,
+          "ko": "이것은"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "just as good",
+          "role": "C",
+          "sub": false,
+          "ko": "꼭 그만큼 좋은"
+        },
+        {
+          "text": "for the flax",
+          "role": "M",
+          "sub": false,
+          "ko": "아마에게"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~만큼"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "(그것이)"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": true,
+          "ko": "좋다"
+        },
+        {
+          "text": "for little children",
+          "role": "M",
+          "sub": true,
+          "ko": "어린아이들에게"
+        },
+        {
+          "text": "to be washed and then kissed",
+          "role": "S",
+          "sub": true,
+          "ko": "씻겨지고 그다음 뽀뽀받는 것이"
+        },
+        {
+          "text": "by their mother.",
+          "role": "M",
+          "sub": true,
+          "ko": "엄마에게"
+        }
+      ],
+      "skeleton": "this was just as good for the flax as it is for children to be ~",
+      "explanation": "'as good ~ as …'는 '…만큼 좋은'이라는 동등 비교다. 뒤쪽 as 절에서 it은 가주어이고, 진짜 주어는 'to be washed and then kissed'(씻겨지고 뽀뽀받는 것)라는 수동형 to부정사다. for little children은 to부정사의 의미상 주어다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "\"People",
+          "role": "S",
+          "sub": false,
+          "ko": "사람들은"
+        },
+        {
+          "text": "say",
+          "role": "V",
+          "sub": false,
+          "ko": "말한다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~라고"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "look",
+          "role": "V",
+          "sub": true,
+          "ko": "보인다"
+        },
+        {
+          "text": "exceedingly well,\"",
+          "role": "C",
+          "sub": true,
+          "ko": "아주 좋아"
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "the flax,",
+          "role": "S",
+          "sub": false,
+          "ko": "아마가"
+        },
+        {
+          "text": "\"and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~라고"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "am",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "so fine and long",
+          "role": "C",
+          "sub": true,
+          "ko": "아주 가늘고 길어서"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 결과"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "shall make",
+          "role": "V",
+          "sub": true,
+          "ko": "될 것이다"
+        },
+        {
+          "text": "a beautiful piece of linen.",
+          "role": "O",
+          "sub": true,
+          "ko": "멋진 리넨 천 한 필이"
+        }
+      ],
+      "skeleton": "People say that ~, and that ~",
+      "explanation": "say의 목적어로 that 절이 두 개(that I look …, that I am …) 이어진다. 중간에 said the flax가 끼어든 것은 인용문 속 도치(동사 + 주어)다. 둘째 that 절 안에는 'so ~ that'(너무 ~해서 …하다) 구조가 들어 있다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "How",
+          "role": "M",
+          "sub": false,
+          "ko": "얼마나"
+        },
+        {
+          "text": "the sunshine",
+          "role": "S",
+          "sub": false,
+          "ko": "햇빛이"
+        },
+        {
+          "text": "cheers",
+          "role": "V",
+          "sub": false,
+          "ko": "기운 나게 하는지"
+        },
+        {
+          "text": "me,",
+          "role": "O",
+          "sub": false,
+          "ko": "나를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "how sweet and refreshing",
+          "role": "C",
+          "sub": false,
+          "ko": "얼마나 달콤하고 상쾌한지"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "the rain;",
+          "role": "S",
+          "sub": false,
+          "ko": "비는"
+        },
+        {
+          "text": "my happiness",
+          "role": "S",
+          "sub": false,
+          "ko": "나의 행복이"
+        },
+        {
+          "text": "overpowers",
+          "role": "V",
+          "sub": false,
+          "ko": "압도한다"
+        },
+        {
+          "text": "me,",
+          "role": "O",
+          "sub": false,
+          "ko": "나를"
+        },
+        {
+          "text": "no one in the world",
+          "role": "S",
+          "sub": false,
+          "ko": "세상 누구도"
+        },
+        {
+          "text": "can feel",
+          "role": "V",
+          "sub": false,
+          "ko": "느낄 수 없다"
+        },
+        {
+          "text": "happier",
+          "role": "C",
+          "sub": false,
+          "ko": "더 행복하게"
+        },
+        {
+          "text": "than I am.\"",
+          "role": "M",
+          "sub": false,
+          "ko": "나보다"
+        }
+      ],
+      "skeleton": "How the sunshine cheers me, and how sweet is the rain",
+      "explanation": "How로 시작하는 감탄문이다. 첫 부분은 '주어 + 동사' 순서(How the sunshine cheers me)지만, 둘째 부분은 문학적 표현으로 동사 is가 주어 the rain 앞에 나왔다(보통은 how sweet the rain is). 'no one ~ happier than I'는 '비교급 + than'으로 최상급 뜻(내가 가장 행복하다)을 낸다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "as + 원급 + as: ~만큼 …한",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "just as good for the flax as"
+      ],
+      "explanation": "'as + 형용사 + as'는 두 대상이 같은 정도임을 나타낸다. just를 붙이면 '꼭 그만큼'이라는 강조가 된다. 비와 햇볕이 아마에게 좋은 것이 씻고 뽀뽀받는 것이 아이들에게 좋은 것과 '꼭 같다'는 비유다.",
+      "example": {
+        "en": "My brother is just as tall as my father.",
+        "ko": "내 남동생은 아버지와 키가 꼭 같다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "부정 주어 + 비교급 = 최상급 의미",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "no one in the world can feel happier than I am"
+      ],
+      "explanation": "'No one + 비교급 + than A'는 'A보다 더 ~한 사람은 없다', 곧 'A가 가장 ~하다'라는 최상급 뜻이 된다. 마지막 문장 I am the happiest of all creatures(최상급)와 같은 뜻을 다르게 표현한 것이다.",
+      "example": {
+        "en": "No one in our class runs faster than Minho.",
+        "ko": "우리 반에서 민호보다 빨리 달리는 사람은 없다(민호가 가장 빠르다)."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "수동태 조동사: can be made",
+      "tags": [
+        "수동태",
+        "조동사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "can be made"
+      ],
+      "explanation": "'조동사 + be + 과거분사'는 조동사가 붙은 수동태다. something can be made of me는 '나로(나를 재료로) 무언가가 만들어질 수 있다'는 뜻이다. be made of는 '~로 만들어지다(재료)'라는 표현이다.",
+      "example": {
+        "en": "This table can be made of wood or metal.",
+        "ko": "이 탁자는 나무나 금속으로 만들 수 있다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "flax": {
+      "lemma": "flax",
+      "pos": "noun",
+      "ko": "아마 (줄기에서 리넨 실을 얻는 식물)",
+      "form": null,
+      "ipa": "/flæks/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~였다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에 (in full bloom: 꽃이 활짝 핀)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "ko": "가득한, 완전한",
+      "form": null,
+      "synonyms": [
+        "complete"
+      ],
+      "ipa": "/fʊl/"
+    },
+    "bloom": {
+      "lemma": "bloom",
+      "pos": "noun",
+      "ko": "꽃, 개화",
+      "form": null,
+      "synonyms": [
+        "blossom",
+        "flowering"
+      ],
+      "ipa": "/bluːm/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "pretty": {
+      "lemma": "pretty",
+      "pos": "adjective",
+      "ko": "예쁜",
+      "form": null,
+      "synonyms": [
+        "lovely",
+        "cute"
+      ],
+      "ipa": "/ˈprɪti/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "blue": {
+      "lemma": "blue",
+      "pos": "adjective",
+      "ko": "파란",
+      "form": null,
+      "ipa": "/bluː/"
+    },
+    "flowers": {
+      "lemma": "flower",
+      "pos": "noun",
+      "ko": "꽃",
+      "form": "복수형",
+      "synonyms": [
+        "blossoms"
+      ],
+      "ipa": "/ˈflaʊərz/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "~만큼 (as ~ as)",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "delicate": {
+      "lemma": "delicate",
+      "pos": "adjective",
+      "ko": "여린, 섬세한",
+      "form": null,
+      "synonyms": [
+        "fragile",
+        "dainty"
+      ],
+      "ipa": "/ˈdɛləkət/"
+    },
+    "wings": {
+      "lemma": "wing",
+      "pos": "noun",
+      "ko": "날개",
+      "form": "복수형",
+      "ipa": "/wɪŋz/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "moth": {
+      "lemma": "moth",
+      "pos": "noun",
+      "ko": "나방",
+      "form": null,
+      "ipa": "/mɔːθ/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는, 아니",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "even": {
+      "lemma": "even",
+      "pos": "adverb",
+      "ko": "훨씬, 심지어",
+      "form": null,
+      "synonyms": [
+        "still"
+      ],
+      "ipa": "/ˈiːvɪn/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게; (and so) ~도 그렇다",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "sun": {
+      "lemma": "sun",
+      "pos": "noun",
+      "ko": "해, 태양",
+      "form": null,
+      "ipa": "/sʌn/"
+    },
+    "shone": {
+      "lemma": "shine",
+      "pos": "verb",
+      "ko": "빛났다, 비추었다",
+      "form": "과거형",
+      "synonyms": [
+        "beamed",
+        "glowed"
+      ],
+      "ipa": "/ʃoʊn/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "showers": {
+      "lemma": "shower",
+      "pos": "noun",
+      "ko": "소나기",
+      "form": "복수형",
+      "synonyms": [
+        "rain",
+        "drizzle"
+      ],
+      "ipa": "/ˈʃaʊərz/"
+    },
+    "watered": {
+      "lemma": "water",
+      "pos": "verb",
+      "ko": "물을 주었다",
+      "form": "과거형",
+      "synonyms": [
+        "sprinkled",
+        "moistened"
+      ],
+      "ipa": "/ˈwɔːtərd/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "꼭, 바로",
+      "form": null,
+      "synonyms": [
+        "exactly"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은, 이로운",
+      "form": null,
+      "synonyms": [
+        "beneficial"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~에게, ~에",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이들",
+      "form": "복수형",
+      "synonyms": [
+        "kids"
+      ],
+      "ipa": "/ˈtʃɪldrən/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하는 것 (to부정사); ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~되다 (수동태)",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "washed": {
+      "lemma": "wash",
+      "pos": "verb",
+      "ko": "씻겨진",
+      "form": "과거분사",
+      "synonyms": [
+        "bathed",
+        "cleaned"
+      ],
+      "ipa": "/wɑːʃt/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에",
+      "form": null,
+      "synonyms": [
+        "afterwards"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "kissed": {
+      "lemma": "kiss",
+      "pos": "verb",
+      "ko": "뽀뽀받은",
+      "form": "과거분사",
+      "ipa": "/kɪst/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "mother": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "엄마, 어머니",
+      "form": null,
+      "synonyms": [
+        "mom"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "~해 보이다",
+      "form": null,
+      "synonyms": [
+        "appear",
+        "seem"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "훨씬 (비교급 강조)",
+      "form": null,
+      "synonyms": [
+        "far"
+      ],
+      "ipa": "/mʌtʃ/"
+    },
+    "prettier": {
+      "lemma": "pretty",
+      "pos": "adjective",
+      "ko": "더 예쁜",
+      "form": "비교급",
+      "synonyms": [
+        "lovelier"
+      ],
+      "ipa": "/ˈprɪtiər/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "(and so did ~) ~도 그랬다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": null,
+      "synonyms": [
+        "folks"
+      ],
+      "ipa": "/ˈpiːpəl/"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "claim",
+        "tell"
+      ],
+      "ipa": "/seɪ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라고, ~라는 것; (so ~ that) 그래서",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "exceedingly": {
+      "lemma": "exceedingly",
+      "pos": "adverb",
+      "ko": "대단히, 매우",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "very"
+      ],
+      "ipa": "/ɪkˈsiːdɪŋli/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adjective",
+      "ko": "좋은, 건강한 (look well: 보기 좋다)",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "healthy"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "ipa": "/æm/"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "가는, 섬세한",
+      "form": null,
+      "synonyms": [
+        "thin",
+        "slender"
+      ],
+      "ipa": "/faɪn/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴",
+      "form": null,
+      "synonyms": [
+        "tall"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (1인칭 미래)",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~이 되다, 만들다",
+      "form": null,
+      "synonyms": [
+        "become",
+        "form"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "beautiful": {
+      "lemma": "beautiful",
+      "pos": "adjective",
+      "ko": "아름다운, 멋진",
+      "form": null,
+      "synonyms": [
+        "lovely",
+        "gorgeous"
+      ],
+      "ipa": "/ˈbjuːtəfəl/"
+    },
+    "piece": {
+      "lemma": "piece",
+      "pos": "noun",
+      "ko": "한 필, 조각",
+      "form": null,
+      "synonyms": [
+        "length",
+        "bolt"
+      ],
+      "ipa": "/piːs/"
+    },
+    "linen": {
+      "lemma": "linen",
+      "pos": "noun",
+      "ko": "리넨, 아마 천",
+      "form": null,
+      "synonyms": [
+        "cloth"
+      ],
+      "ipa": "/ˈlɪnən/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "얼마나 (감탄)",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "fortunate": {
+      "lemma": "fortunate",
+      "pos": "adjective",
+      "ko": "운이 좋은",
+      "form": null,
+      "synonyms": [
+        "lucky",
+        "blessed"
+      ],
+      "ipa": "/ˈfɔːrtʃənət/"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만든다",
+      "form": "3인칭 단수",
+      "ipa": "/meɪks/"
+    },
+    "me": {
+      "lemma": "me",
+      "pos": "pronoun",
+      "ko": "나를",
+      "form": null,
+      "ipa": "/miː/"
+    },
+    "happy": {
+      "lemma": "happy",
+      "pos": "adjective",
+      "ko": "행복한",
+      "form": null,
+      "synonyms": [
+        "glad",
+        "joyful"
+      ],
+      "ipa": "/ˈhæpi/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "그토록, 정말 (such a ~)",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "pleasant": {
+      "lemma": "pleasant",
+      "pos": "adjective",
+      "ko": "기분 좋은, 즐거운",
+      "form": null,
+      "synonyms": [
+        "nice",
+        "delightful"
+      ],
+      "ipa": "/ˈplɛzənt/"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "일, 것",
+      "form": null,
+      "synonyms": [
+        "matter"
+      ],
+      "ipa": "/θɪŋ/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "realize",
+        "understand"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "ko": "무언가",
+      "form": null,
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "만들어진",
+      "form": "과거분사",
+      "synonyms": [
+        "produced",
+        "created"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "sunshine": {
+      "lemma": "sunshine",
+      "pos": "noun",
+      "ko": "햇빛",
+      "form": null,
+      "synonyms": [
+        "sunlight"
+      ],
+      "ipa": "/ˈsʌnˌʃaɪn/"
+    },
+    "cheers": {
+      "lemma": "cheer",
+      "pos": "verb",
+      "ko": "기운 나게 한다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "gladdens",
+        "brightens"
+      ],
+      "ipa": "/tʃɪrz/"
+    },
+    "sweet": {
+      "lemma": "sweet",
+      "pos": "adjective",
+      "ko": "달콤한, 기분 좋은",
+      "form": null,
+      "synonyms": [
+        "pleasant",
+        "lovely"
+      ],
+      "ipa": "/swiːt/"
+    },
+    "refreshing": {
+      "lemma": "refreshing",
+      "pos": "adjective",
+      "ko": "상쾌한",
+      "form": null,
+      "synonyms": [
+        "reviving",
+        "fresh"
+      ],
+      "ipa": "/rɪˈfrɛʃɪŋ/"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "noun",
+      "ko": "비",
+      "form": null,
+      "ipa": "/reɪn/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "happiness": {
+      "lemma": "happiness",
+      "pos": "noun",
+      "ko": "행복",
+      "form": null,
+      "synonyms": [
+        "joy",
+        "delight"
+      ],
+      "ipa": "/ˈhæpinəs/"
+    },
+    "overpowers": {
+      "lemma": "overpower",
+      "pos": "verb",
+      "ko": "압도한다, 벅차게 한다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "overwhelms",
+        "overcomes"
+      ],
+      "ipa": "/ˌoʊvərˈpaʊərz/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "아무 ~도 없는 (no one: 아무도)",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "사람, 하나 (no one: 아무도)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세상",
+      "form": null,
+      "synonyms": [
+        "earth"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "feel": {
+      "lemma": "feel",
+      "pos": "verb",
+      "ko": "느끼다",
+      "form": null,
+      "synonyms": [
+        "sense"
+      ],
+      "ipa": "/fiːl/"
+    },
+    "happier": {
+      "lemma": "happy",
+      "pos": "adjective",
+      "ko": "더 행복한",
+      "form": "비교급",
+      "synonyms": [
+        "gladder"
+      ],
+      "ipa": "/ˈhæpiər/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "ah": {
+      "lemma": "ah",
+      "pos": "interjection",
+      "ko": "아 (감탄)",
+      "form": null,
+      "ipa": "/ɑː/"
+    },
+    "yes": {
+      "lemma": "yes",
+      "pos": "adverb",
+      "ko": "그래, 응",
+      "form": null,
+      "ipa": "/jɛs/"
+    },
+    "doubt": {
+      "lemma": "doubt",
+      "pos": "noun",
+      "ko": "의심 (no doubt: 물론, 틀림없이)",
+      "form": null,
+      "synonyms": [
+        "question"
+      ],
+      "ipa": "/daʊt/"
+    },
+    "fern": {
+      "lemma": "fern",
+      "pos": "noun",
+      "ko": "고사리, 양치식물",
+      "form": null,
+      "ipa": "/fɜːrn/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너는",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "yet": {
+      "lemma": "yet",
+      "pos": "adverb",
+      "ko": "아직",
+      "form": null,
+      "synonyms": [
+        "still"
+      ],
+      "ipa": "/jɛt/"
+    },
+    "sticks": {
+      "lemma": "stick",
+      "pos": "noun",
+      "ko": "막대, (여기서는) 줄기",
+      "form": "복수형",
+      "synonyms": [
+        "stems",
+        "stalks"
+      ],
+      "ipa": "/stɪks/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "ipa": "/ɑːr/"
+    },
+    "knotty": {
+      "lemma": "knotty",
+      "pos": "adjective",
+      "ko": "마디가 많은, 울퉁불퉁한",
+      "form": null,
+      "synonyms": [
+        "gnarled",
+        "lumpy"
+      ],
+      "ipa": "/ˈnɑːti/"
+    },
+    "sung": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래했다 (옛 과거형, 오늘날은 sang)",
+      "form": "과거형",
+      "synonyms": [
+        "chanted"
+      ],
+      "ipa": "/sʌŋ/"
+    },
+    "quite": {
+      "lemma": "quite",
+      "pos": "adverb",
+      "ko": "아주, 꽤",
+      "form": null,
+      "synonyms": [
+        "very",
+        "rather"
+      ],
+      "ipa": "/kwaɪt/"
+    },
+    "mournfully": {
+      "lemma": "mournfully",
+      "pos": "adverb",
+      "ko": "구슬프게",
+      "form": null,
+      "synonyms": [
+        "sadly",
+        "sorrowfully"
+      ],
+      "ipa": "/ˈmɔːrnfəli/"
+    },
+    "snip": {
+      "lemma": "snip",
+      "pos": "interjection",
+      "ko": "싹둑 (가위질 소리)",
+      "form": null,
+      "ipa": "/snɪp/"
+    },
+    "snap": {
+      "lemma": "snap",
+      "pos": "interjection",
+      "ko": "딱, 싹둑 (끊기는 소리)",
+      "form": null,
+      "ipa": "/snæp/"
+    },
+    "snurre": {
+      "lemma": "snurre",
+      "pos": "interjection",
+      "ko": "스누레 (덴마크어 노래의 의미 없는 후렴)",
+      "form": null,
+      "ipa": null
+    },
+    "basse": {
+      "lemma": "Basse",
+      "pos": "interjection",
+      "ko": "바세 (노래의 의미 없는 후렴)",
+      "form": null,
+      "ipa": "/bæs/"
+    },
+    "lurre": {
+      "lemma": "lurre",
+      "pos": "interjection",
+      "ko": "루레 (노래의 의미 없는 후렴)",
+      "form": null,
+      "ipa": null
+    },
+    "song": {
+      "lemma": "song",
+      "pos": "noun",
+      "ko": "노래",
+      "form": null,
+      "synonyms": [
+        "tune"
+      ],
+      "ipa": "/sɔːŋ/"
+    },
+    "ended": {
+      "lemma": "end",
+      "pos": "verb",
+      "ko": "끝난",
+      "form": "과거분사",
+      "synonyms": [
+        "finished",
+        "over"
+      ],
+      "ipa": "/ˈɛndəd/"
+    },
+    "to-morrow": {
+      "lemma": "to-morrow",
+      "pos": "adverb",
+      "ko": "내일 (옛 표기 = tomorrow)",
+      "form": null,
+      "ipa": "/tuː-ˈmɑːroʊ/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "shine": {
+      "lemma": "shine",
+      "pos": "verb",
+      "ko": "빛나다, 비치다",
+      "form": null,
+      "synonyms": [
+        "beam",
+        "glow"
+      ],
+      "ipa": "/ʃaɪn/"
+    },
+    "descend": {
+      "lemma": "descend",
+      "pos": "verb",
+      "ko": "내리다, 내려오다",
+      "form": null,
+      "synonyms": [
+        "fall",
+        "come down"
+      ],
+      "ipa": "/dɪˈsɛnd/"
+    },
+    "growing": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "자라고 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "developing"
+      ],
+      "ipa": "/ˈɡroʊɪŋ/"
+    },
+    "blossom": {
+      "lemma": "blossom",
+      "pos": "noun",
+      "ko": "꽃, 개화 (in full blossom: 활짝 핀)",
+      "form": null,
+      "synonyms": [
+        "bloom",
+        "flower"
+      ],
+      "ipa": "/ˈblɑːsəm/"
+    },
+    "happiest": {
+      "lemma": "happy",
+      "pos": "adjective",
+      "ko": "가장 행복한",
+      "form": "최상급",
+      "synonyms": [
+        "gladdest"
+      ],
+      "ipa": "/ˈhæpiəst/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "creatures": {
+      "lemma": "creature",
+      "pos": "noun",
+      "ko": "생물, 피조물",
+      "form": "복수형",
+      "synonyms": [
+        "beings",
+        "living things"
+      ],
+      "ipa": "/ˈkriːtʃərz/"
+    }
+  }
+}
