@@ -1,0 +1,2157 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-15-L4",
+  "date": "2026-12-15",
+  "level": 4,
+  "title": "The Purloined Letter",
+  "titleKo": "도둑맞은 편지",
+  "genre": "short-story",
+  "tags": [
+    "Edgar Allan Poe",
+    "short-story",
+    "detective",
+    "Dupin"
+  ],
+  "source": {
+    "work": "The Works of Edgar Allan Poe, Raven Edition, Volume 2 (The Purloined Letter)",
+    "author": "Edgar Allan Poe",
+    "translator": null,
+    "year": 1844,
+    "edition": "Project Gutenberg #2148",
+    "url": "https://www.gutenberg.org/ebooks/2148",
+    "license": "public-domain",
+    "excerptNote": "'The Purloined Letter'(「도둑맞은 편지」, 1844년 발표, 뒤팽 탐정 시리즈 셋째 작품) 본문 첫 세 단락 전체 (‘At Paris, just after dark one gusty evening…’부터 ‘…we shall examine it to better purpose in the dark.’까지, 272단어). 화자와 뒤팽이 어두운 서재에서 담배를 피우며 앉아 있을 때 파리 경찰청장 G가 찾아오고, 뒤팽이 등불을 켜지 않은 채 이야기를 듣겠다고 말하는 장면까지 (앞머리 라틴어 인용구는 제외). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg2148.txt)에서 가져왔고 줄바꿈만 공백 하나로 이었으며, 이탤릭 표시 밑줄(_au troisième_, _Rue Dunôt, Faubourg St. Germain_)을 지움. 연도 표기 ‘18-’, 줄표 ‘G——’, 여는 작은따옴표로 찍힌 ‘G.‘s’는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/works_poe_raven_edition_vol2_0912/ravencollectedpoevol2_01_poe.mp3",
+    "mp3Low": "https://www.archive.org/download/works_poe_raven_edition_vol2_0912/ravencollectedpoevol2_01_poe_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-works-of-edgar-allan-poe-raven-edition-volume-2-by-edgar-allan-poe/",
+    "reader": "TriciaG",
+    "durationSec": 2856,
+    "startSec": 30,
+    "endSec": 140,
+    "note": "LibriVox The Works of Edgar Allan Poe, Raven Edition, Volume 2 (낭독 대본 PG #2148), 트랙 1 'Purloined Letter, The'(전체 47:36, 낭독 TriciaG). 지문은 안내 멘트·제목·라틴어 인용구 뒤 본문 첫머리로, 약 0:30~2:20 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 272,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "18○○년 가을, 바람이 거센 어느 저녁 해가 막 진 뒤, 나는 파리 포부르 생제르맹 뒤노 가 33번지 4층에 있는 내 친구 C. 오귀스트 뒤팽의 작은 뒷방 서재, 아니 책 골방에서 그와 함께 명상과 해포석 파이프라는 두 겹의 호사를 즐기고 있었다. 적어도 한 시간 동안 우리는 깊은 침묵을 지키고 있었다. 무심한 사람이 보았다면, 우리 둘 다 방 안 공기를 짓누르는 소용돌이치는 담배 연기에만 오롯이 정신이 팔린 것처럼 보였을 것이다. 하지만 나로 말하자면, 그날 저녁 더 이른 시간에 우리 둘이 나누었던 대화의 몇 가지 주제를 마음속으로 곱씹고 있었다. 모르그 가 사건과 마리 로제 살인을 둘러싼 수수께끼 말이다. 그러니 우리 아파트의 문이 활짝 열리며 오랜 지인인 파리 경찰청장 G—— 씨가 들어왔을 때, 나는 그것을 일종의 우연의 일치라고 여겼다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5",
+        "s6"
+      ],
+      "ko": "우리는 그를 따뜻하게 맞았다. 그 사람에게는 경멸스러운 면이 있는 만큼 거의 그 절반쯤은 재미있는 면도 있었고, 우리는 몇 해 동안 그를 보지 못했기 때문이다. 우리는 어둠 속에 앉아 있었는데, 뒤팽이 등불을 켜려고 일어섰다가, G가 상의할 일이 있어서, 아니 정확히는 큰 골칫거리가 된 공무에 관해 내 친구의 의견을 물으러 왔다고 하자, 불을 켜지 않고 다시 앉았다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "“생각을 해야 하는 문제라면,” 뒤팽이 심지에 불을 붙이지 않고 말했다. “어둠 속에서 살펴보는 편이 더 낫겠지요.”"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "At Paris, just after dark one gusty evening in the autumn of 18-, I was enjoying the twofold luxury of meditation and a meerschaum, in company with my friend C. Auguste Dupin, in his little back library, or book-closet, au troisième, No. 33, Rue Dunôt, Faubourg St. Germain.",
+      "ko": "18○○년 가을, 바람이 거센 어느 저녁 해가 막 진 뒤, 나는 파리 포부르 생제르맹 뒤노 가 33번지 4층에 있는 내 친구 C. 오귀스트 뒤팽의 작은 뒷방 서재, 아니 책 골방에서 그와 함께 명상과 해포석 파이프라는 두 겹의 호사를 즐기고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "For one hour at least we had maintained a profound silence; while each, to any casual observer, might have seemed intently and exclusively occupied with the curling eddies of smoke that oppressed the atmosphere of the chamber.",
+      "ko": "적어도 한 시간 동안 우리는 깊은 침묵을 지키고 있었다. 무심한 사람이 보았다면, 우리 둘 다 방 안 공기를 짓누르는 소용돌이치는 담배 연기에만 오롯이 정신이 팔린 것처럼 보였을 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "For myself, however, I was mentally discussing certain topics which had formed matter for conversation between us at an earlier period of the evening; I mean the affair of the Rue Morgue, and the mystery attending the murder of Marie Rogêt.",
+      "ko": "하지만 나로 말하자면, 그날 저녁 더 이른 시간에 우리 둘이 나누었던 대화의 몇 가지 주제를 마음속으로 곱씹고 있었다. 모르그 가 사건과 마리 로제 살인을 둘러싼 수수께끼 말이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "I looked upon it, therefore, as something of a coincidence, when the door of our apartment was thrown open and admitted our old acquaintance, Monsieur G——, the Prefect of the Parisian police.",
+      "ko": "그러니 우리 아파트의 문이 활짝 열리며 오랜 지인인 파리 경찰청장 G—— 씨가 들어왔을 때, 나는 그것을 일종의 우연의 일치라고 여겼다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "We gave him a hearty welcome; for there was nearly half as much of the entertaining as of the contemptible about the man, and we had not seen him for several years.",
+      "ko": "우리는 그를 따뜻하게 맞았다. 그 사람에게는 경멸스러운 면이 있는 만큼 거의 그 절반쯤은 재미있는 면도 있었고, 우리는 몇 해 동안 그를 보지 못했기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "We had been sitting in the dark, and Dupin now arose for the purpose of lighting a lamp, but sat down again, without doing so, upon G.‘s saying that he had called to consult us, or rather to ask the opinion of my friend, about some official business which had occasioned a great deal of trouble.",
+      "ko": "우리는 어둠 속에 앉아 있었는데, 뒤팽이 등불을 켜려고 일어섰다가, G가 상의할 일이 있어서, 아니 정확히는 큰 골칫거리가 된 공무에 관해 내 친구의 의견을 물으러 왔다고 하자, 불을 켜지 않고 다시 앉았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "“If it is any point requiring reflection,” observed Dupin, as he forebore to enkindle the wick, “we shall examine it to better purpose in the dark.”",
+      "ko": "“생각을 해야 하는 문제라면,” 뒤팽이 심지에 불을 붙이지 않고 말했다. “어둠 속에서 살펴보는 편이 더 낫겠지요.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "meditation",
+      "pos": "noun",
+      "meaningKo": "명상, 깊은 생각",
+      "ipa": "/ˌmɛdɪˈteɪʃən/",
+      "synonyms": [
+        "contemplation",
+        "reflection",
+        "musing"
+      ],
+      "matchText": "meditation",
+      "sentenceId": "s1",
+      "example": {
+        "en": "He spent the morning in quiet meditation.",
+        "ko": "그는 조용한 명상 속에서 아침을 보냈다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "profound",
+      "pos": "adjective",
+      "meaningKo": "깊은, 심오한",
+      "ipa": "/prəˈfaʊnd/",
+      "synonyms": [
+        "deep",
+        "intense",
+        "complete"
+      ],
+      "matchText": "profound",
+      "sentenceId": "s2",
+      "example": {
+        "en": "A profound silence fell over the hall.",
+        "ko": "강당에 깊은 침묵이 내려앉았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "coincidence",
+      "pos": "noun",
+      "meaningKo": "우연의 일치",
+      "ipa": "/koʊˈɪnsɪdəns/",
+      "synonyms": [
+        "chance",
+        "accident",
+        "fluke"
+      ],
+      "matchText": "coincidence",
+      "sentenceId": "s4",
+      "example": {
+        "en": "What a coincidence that we were born on the same day!",
+        "ko": "우리가 같은 날 태어났다니 정말 우연의 일치구나!"
+      }
+    },
+    {
+      "id": "v4",
+      "term": "contemptible",
+      "pos": "adjective",
+      "meaningKo": "경멸스러운, 비열한",
+      "ipa": "/kənˈtɛmptəbəl/",
+      "synonyms": [
+        "despicable",
+        "shameful",
+        "worthless"
+      ],
+      "matchText": "contemptible",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Lying to your friends is contemptible.",
+        "ko": "친구에게 거짓말하는 것은 경멸받을 일이다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "occasion",
+      "pos": "verb",
+      "meaningKo": "(일을) 일으키다, 야기하다",
+      "ipa": "/əˈkeɪʒən/",
+      "synonyms": [
+        "cause",
+        "bring about",
+        "produce"
+      ],
+      "matchText": "occasioned",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The new rule occasioned a lot of complaints.",
+        "ko": "새 규칙은 많은 불만을 불러일으켰다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "For one hour at least",
+          "role": "M",
+          "sub": false,
+          "ko": "적어도 한 시간 동안"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "had maintained",
+          "role": "V",
+          "sub": false,
+          "ko": "유지하고 있었다"
+        },
+        {
+          "text": "a profound silence;",
+          "role": "O",
+          "sub": false,
+          "ko": "깊은 침묵을"
+        },
+        {
+          "text": "while",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "한편"
+        },
+        {
+          "text": "each,",
+          "role": "S",
+          "sub": false,
+          "ko": "각자가"
+        },
+        {
+          "text": "to any casual observer,",
+          "role": "M",
+          "sub": false,
+          "ko": "무심한 관찰자에게는"
+        },
+        {
+          "text": "might have seemed",
+          "role": "V",
+          "sub": false,
+          "ko": "~처럼 보였을지도 모른다"
+        },
+        {
+          "text": "intently and exclusively",
+          "role": "M",
+          "sub": false,
+          "ko": "열중하여 오로지"
+        },
+        {
+          "text": "occupied",
+          "role": "C",
+          "sub": false,
+          "ko": "몰두한"
+        },
+        {
+          "text": "with the curling eddies of smoke",
+          "role": "M",
+          "sub": false,
+          "ko": "소용돌이치는 연기에"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그것이"
+        },
+        {
+          "text": "oppressed",
+          "role": "V",
+          "sub": true,
+          "ko": "짓눌렀다"
+        },
+        {
+          "text": "the atmosphere of the chamber.",
+          "role": "O",
+          "sub": true,
+          "ko": "방의 공기를"
+        }
+      ],
+      "skeleton": "we had maintained a profound silence; while each might have seemed occupied with ~",
+      "explanation": "앞 절은 과거완료(had maintained)로 '그때까지 한 시간 동안 침묵해 왔다'는 계속을 나타낸다. while 뒤 절은 'might have + 과거분사'로 '(보는 사람에게는) ~처럼 보였을 수도 있다'는 과거 추측이다. that 절은 smoke(연기)를 꾸미는 관계사절이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "looked upon",
+          "role": "V",
+          "sub": false,
+          "ko": "여겼다"
+        },
+        {
+          "text": "it,",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을"
+        },
+        {
+          "text": "therefore,",
+          "role": "M",
+          "sub": false,
+          "ko": "그러므로"
+        },
+        {
+          "text": "as something of a coincidence,",
+          "role": "C",
+          "sub": false,
+          "ko": "일종의 우연의 일치로"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "the door of our apartment",
+          "role": "S",
+          "sub": true,
+          "ko": "우리 아파트의 문이"
+        },
+        {
+          "text": "was thrown",
+          "role": "V",
+          "sub": true,
+          "ko": "내던져지듯"
+        },
+        {
+          "text": "open",
+          "role": "C",
+          "sub": true,
+          "ko": "열렸다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "admitted",
+          "role": "V",
+          "sub": true,
+          "ko": "들여보냈다"
+        },
+        {
+          "text": "our old acquaintance,",
+          "role": "O",
+          "sub": true,
+          "ko": "우리의 오랜 지인을"
+        },
+        {
+          "text": "Monsieur G——,",
+          "role": "O",
+          "sub": true,
+          "ko": "G—— 씨를"
+        },
+        {
+          "text": "the Prefect of the Parisian police.",
+          "role": "O",
+          "sub": true,
+          "ko": "파리 경찰청장인"
+        }
+      ],
+      "skeleton": "I looked upon it as something of a coincidence, when the door ~",
+      "explanation": "'look upon A as B'는 'A를 B로 여기다'라는 표현이다(regard A as B와 같음). it은 뒤의 when 절 내용(경찰청장이 들어온 일)을 가리킨다. when 절 안에서 동사 was thrown(수동태)과 admitted가 주어 the door를 공유한다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "We",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "had been sitting",
+          "role": "V",
+          "sub": false,
+          "ko": "앉아 있었다"
+        },
+        {
+          "text": "in the dark,",
+          "role": "M",
+          "sub": false,
+          "ko": "어둠 속에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "Dupin",
+          "role": "S",
+          "sub": false,
+          "ko": "뒤팽은"
+        },
+        {
+          "text": "now",
+          "role": "M",
+          "sub": false,
+          "ko": "이제"
+        },
+        {
+          "text": "arose",
+          "role": "V",
+          "sub": false,
+          "ko": "일어섰다"
+        },
+        {
+          "text": "for the purpose of lighting a lamp,",
+          "role": "M",
+          "sub": false,
+          "ko": "등불을 켜려고"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "sat down",
+          "role": "V",
+          "sub": false,
+          "ko": "다시 앉았다"
+        },
+        {
+          "text": "again,",
+          "role": "M",
+          "sub": false,
+          "ko": "다시"
+        },
+        {
+          "text": "without doing so,",
+          "role": "M",
+          "sub": false,
+          "ko": "그렇게 하지 않고"
+        },
+        {
+          "text": "upon G.‘s saying",
+          "role": "M",
+          "sub": false,
+          "ko": "G가 ~라고 말하자마자"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~라고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "had called",
+          "role": "V",
+          "sub": true,
+          "ko": "찾아왔다"
+        },
+        {
+          "text": "to consult us,",
+          "role": "M",
+          "sub": true,
+          "ko": "우리와 상의하러"
+        },
+        {
+          "text": "or rather",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "아니 정확히는"
+        },
+        {
+          "text": "to ask the opinion of my friend,",
+          "role": "M",
+          "sub": true,
+          "ko": "내 친구의 의견을 물으러"
+        },
+        {
+          "text": "about some official business",
+          "role": "M",
+          "sub": true,
+          "ko": "어떤 공무에 관해"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그것이"
+        },
+        {
+          "text": "had occasioned",
+          "role": "V",
+          "sub": true,
+          "ko": "일으켰다"
+        },
+        {
+          "text": "a great deal of trouble.",
+          "role": "O",
+          "sub": true,
+          "ko": "많은 골칫거리를"
+        }
+      ],
+      "skeleton": "We had been sitting ~, and Dupin arose ~, but sat down again ~ upon G.‘s saying that ~",
+      "explanation": "'upon + 동명사'는 '~하자마자, ~하자'라는 뜻이고, G.‘s는 동명사 saying의 의미상 주어(G가 말하는 것)다. saying 뒤 that 절은 과거완료(had called)로 G가 찾아온 목적을 전한다. 'for the purpose of -ing'는 '~할 목적으로'라는 딱딱한 표현이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거 추측: might have + 과거분사",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "might have seemed"
+      ],
+      "explanation": "'might have + 과거분사'는 '(과거에) ~였을지도 모른다, ~처럼 보였을 수도 있다'라는 과거에 대한 추측이다. 실제로는 화자가 딴생각을 하고 있었지만, 겉에서 보는 사람에게는 연기만 보고 있는 것처럼 '보였을 수도 있다'는 뜻이다.",
+      "example": {
+        "en": "She might have missed the bus.",
+        "ko": "그녀는 버스를 놓쳤을지도 모른다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "동명사의 의미상 주어: upon G.‘s saying",
+      "tags": [
+        "동명사",
+        "전치사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "upon G.‘s saying"
+      ],
+      "explanation": "동명사(-ing) 앞에 소유격(G’s, his, my)을 쓰면 그 동작을 하는 사람을 나타낸다. upon G’s saying은 'G가 말하자'라는 뜻이다. 'upon/on + -ing'는 '~하자마자'라는 시간 표현이다.",
+      "example": {
+        "en": "I was surprised at his coming so early.",
+        "ko": "나는 그가 그렇게 일찍 온 것에 놀랐다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "과거완료진행: had been sitting",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "had been sitting"
+      ],
+      "explanation": "'had been + -ing'는 과거의 어느 시점(경찰청장이 들어온 때)까지 어떤 동작이 계속되고 있었음을 나타낸다. 그들은 그때까지 줄곧 어둠 속에 앉아 있었던 것이다.",
+      "example": {
+        "en": "We had been waiting for an hour when the train finally came.",
+        "ko": "기차가 마침내 왔을 때 우리는 한 시간째 기다리고 있었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서, ~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "paris": {
+      "lemma": "Paris",
+      "pos": "proper-noun",
+      "ko": "파리 (프랑스의 수도)",
+      "form": null,
+      "ipa": "/ˈpɛrɪs/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "막, 바로",
+      "form": null,
+      "synonyms": [
+        "right"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~ 뒤에",
+      "form": null,
+      "synonyms": [
+        "following"
+      ],
+      "ipa": "/ˈæftər/"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "noun",
+      "ko": "어둠, 해 질 녘 (after dark: 어두워진 뒤)",
+      "form": null,
+      "synonyms": [
+        "darkness",
+        "nightfall"
+      ],
+      "ipa": "/dɑːrk/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느 (one evening: 어느 저녁)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "gusty": {
+      "lemma": "gusty",
+      "pos": "adjective",
+      "ko": "돌풍이 부는, 바람이 거센",
+      "form": null,
+      "synonyms": [
+        "windy",
+        "blustery"
+      ],
+      "ipa": "/ˈɡʌsti/"
+    },
+    "evening": {
+      "lemma": "evening",
+      "pos": "noun",
+      "ko": "저녁",
+      "form": null,
+      "ipa": "/ˈiːvnɪŋ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "autumn": {
+      "lemma": "autumn",
+      "pos": "noun",
+      "ko": "가을",
+      "form": null,
+      "synonyms": [
+        "fall"
+      ],
+      "ipa": "/ˈɔːtəm/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다; (진행형) ~하고 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "enjoying": {
+      "lemma": "enjoy",
+      "pos": "verb",
+      "ko": "즐기고 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "savoring",
+        "relishing"
+      ],
+      "ipa": "/ˌɛnˈdʒɔɪɪŋ/"
+    },
+    "twofold": {
+      "lemma": "twofold",
+      "pos": "adjective",
+      "ko": "두 겹의, 두 가지의",
+      "form": null,
+      "synonyms": [
+        "double",
+        "dual"
+      ],
+      "ipa": "/ˈtuːˈfoʊld/"
+    },
+    "luxury": {
+      "lemma": "luxury",
+      "pos": "noun",
+      "ko": "호사, 사치",
+      "form": null,
+      "synonyms": [
+        "indulgence",
+        "pleasure"
+      ],
+      "ipa": "/ˈlʌɡʒəri/"
+    },
+    "meditation": {
+      "lemma": "meditation",
+      "pos": "noun",
+      "ko": "명상, 깊은 생각",
+      "form": null,
+      "synonyms": [
+        "contemplation",
+        "reflection"
+      ],
+      "ipa": "/ˌmɛdəˈteɪʃən/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "meerschaum": {
+      "lemma": "meerschaum",
+      "pos": "noun",
+      "ko": "해포석 파이프 (담배 파이프의 한 종류)",
+      "form": null,
+      "synonyms": [
+        "pipe"
+      ],
+      "ipa": "/ˈmɪrʃəm/"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "ko": "함께 있음 (in company with: ~와 함께)",
+      "form": null,
+      "synonyms": [
+        "companionship"
+      ],
+      "ipa": "/ˈkʌmpəˌniː/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~에 (몰두한)",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "friend": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": null,
+      "synonyms": [
+        "companion"
+      ],
+      "ipa": "/frɛnd/"
+    },
+    "c": {
+      "lemma": "C.",
+      "pos": "proper-noun",
+      "ko": "C. (오귀스트 뒤팽 이름의 머리글자)",
+      "form": null,
+      "ipa": "/siː/"
+    },
+    "auguste": {
+      "lemma": "Auguste",
+      "pos": "proper-noun",
+      "ko": "오귀스트 (뒤팽의 이름)",
+      "form": null,
+      "ipa": "/ˈɔːɡəst/"
+    },
+    "dupin": {
+      "lemma": "Dupin",
+      "pos": "proper-noun",
+      "ko": "뒤팽 (포가 만든 명탐정)",
+      "form": null,
+      "ipa": "/dəˈpæn/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adjective",
+      "ko": "뒤쪽의",
+      "form": null,
+      "synonyms": [
+        "rear"
+      ],
+      "ipa": "/bæk/"
+    },
+    "library": {
+      "lemma": "library",
+      "pos": "noun",
+      "ko": "서재",
+      "form": null,
+      "synonyms": [
+        "study"
+      ],
+      "ipa": "/ˈlaɪbrɛˌriː/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는, 아니 (다시 말해)",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "book-closet": {
+      "lemma": "book-closet",
+      "pos": "noun",
+      "ko": "책 골방, 작은 서고",
+      "form": null,
+      "ipa": "/bʊk-ˈklɑːzət/"
+    },
+    "au": {
+      "lemma": "au",
+      "pos": "preposition",
+      "ko": "(프랑스어) ~에 (au troisième: 4층에)",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "troisi": {
+      "lemma": "troisième",
+      "pos": "adjective",
+      "ko": "(troisième의 앞부분) 프랑스어 '셋째' - au troisième: (프랑스식) 3층, 우리식 4층",
+      "form": null,
+      "ipa": null
+    },
+    "me": {
+      "lemma": "troisième",
+      "pos": "adjective",
+      "ko": "(troisième의 뒷부분) 프랑스어 '셋째'",
+      "form": null,
+      "ipa": null
+    },
+    "no": {
+      "lemma": "No.",
+      "pos": "noun",
+      "ko": "번지, ~번 (number의 줄임)",
+      "form": "줄임말",
+      "ipa": "/ˈnʌmbər/"
+    },
+    "rue": {
+      "lemma": "rue",
+      "pos": "noun",
+      "ko": "(프랑스어) 거리, ~가",
+      "form": null,
+      "synonyms": [
+        "street"
+      ],
+      "ipa": "/ruː/"
+    },
+    "dun": {
+      "lemma": "Dunôt",
+      "pos": "proper-noun",
+      "ko": "(Dunôt의 앞부분) 뒤노 (거리 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "t": {
+      "lemma": "Dunôt / Rogêt",
+      "pos": "proper-noun",
+      "ko": "(Dunôt·Rogêt의 끝 글자) 뒤노 거리, 로제 (이름)",
+      "form": null,
+      "ipa": null
+    },
+    "faubourg": {
+      "lemma": "faubourg",
+      "pos": "noun",
+      "ko": "(프랑스어) 변두리 구역, ~구",
+      "form": null,
+      "synonyms": [
+        "suburb",
+        "quarter"
+      ],
+      "ipa": "/ˈfoʊbʊr/"
+    },
+    "st": {
+      "lemma": "St.",
+      "pos": "proper-noun",
+      "ko": "생 (Saint의 줄임, 지명 앞)",
+      "form": "줄임말",
+      "ipa": "/seɪnt/"
+    },
+    "germain": {
+      "lemma": "Germain",
+      "pos": "proper-noun",
+      "ko": "제르맹 (Faubourg St. Germain: 파리의 생제르맹 구역)",
+      "form": null,
+      "ipa": "/dʒərˈmeɪn/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 동안; ~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "hour": {
+      "lemma": "hour",
+      "pos": "noun",
+      "ko": "시간 (60분)",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "least": {
+      "lemma": "least",
+      "pos": "adverb",
+      "ko": "(at least) 적어도",
+      "form": null,
+      "ipa": "/liːst/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "maintained": {
+      "lemma": "maintain",
+      "pos": "verb",
+      "ko": "유지한",
+      "form": "과거분사",
+      "synonyms": [
+        "kept",
+        "preserved"
+      ],
+      "ipa": "/meɪnˈteɪnd/"
+    },
+    "profound": {
+      "lemma": "profound",
+      "pos": "adjective",
+      "ko": "깊은",
+      "form": null,
+      "synonyms": [
+        "deep",
+        "intense"
+      ],
+      "ipa": "/proʊˈfaʊnd/"
+    },
+    "silence": {
+      "lemma": "silence",
+      "pos": "noun",
+      "ko": "침묵",
+      "form": null,
+      "synonyms": [
+        "quiet",
+        "stillness"
+      ],
+      "ipa": "/ˈsaɪləns/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "conjunction",
+      "ko": "한편, ~하는 동안",
+      "form": null,
+      "synonyms": [
+        "whereas"
+      ],
+      "ipa": "/waɪl/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "pronoun",
+      "ko": "각자",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게; ~하기 위해 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤 ~라도",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "casual": {
+      "lemma": "casual",
+      "pos": "adjective",
+      "ko": "무심한, 우연한",
+      "form": null,
+      "synonyms": [
+        "careless",
+        "passing"
+      ],
+      "ipa": "/ˈkæʒəwəl/"
+    },
+    "observer": {
+      "lemma": "observer",
+      "pos": "noun",
+      "ko": "관찰자, 보는 사람",
+      "form": null,
+      "synonyms": [
+        "onlooker",
+        "viewer"
+      ],
+      "ipa": "/əbˈzɜːrvər/"
+    },
+    "might": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~였을지도 모른다 (might have p.p.)",
+      "form": "과거형",
+      "ipa": "/maɪt/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(완료형) ~했다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "seemed": {
+      "lemma": "seem",
+      "pos": "verb",
+      "ko": "~처럼 보인",
+      "form": "과거분사",
+      "synonyms": [
+        "appeared",
+        "looked"
+      ],
+      "ipa": "/siːmd/"
+    },
+    "intently": {
+      "lemma": "intently",
+      "pos": "adverb",
+      "ko": "열중하여, 골똘히",
+      "form": null,
+      "synonyms": [
+        "closely",
+        "attentively"
+      ],
+      "ipa": "/ˌɪnˈtɛntli/"
+    },
+    "exclusively": {
+      "lemma": "exclusively",
+      "pos": "adverb",
+      "ko": "오로지, 전적으로",
+      "form": null,
+      "synonyms": [
+        "solely",
+        "only"
+      ],
+      "ipa": "/ɪksˈkluːsɪvli/"
+    },
+    "occupied": {
+      "lemma": "occupy",
+      "pos": "verb",
+      "ko": "몰두한, 바쁜",
+      "form": "과거분사",
+      "synonyms": [
+        "absorbed",
+        "engaged"
+      ],
+      "ipa": "/ˈɑːkjəˌpaɪd/"
+    },
+    "curling": {
+      "lemma": "curling",
+      "pos": "adjective",
+      "ko": "말려 올라가는, 소용돌이치는",
+      "form": null,
+      "synonyms": [
+        "twisting",
+        "swirling"
+      ],
+      "ipa": "/ˈkɜːrlɪŋ/"
+    },
+    "eddies": {
+      "lemma": "eddy",
+      "pos": "noun",
+      "ko": "소용돌이",
+      "form": "복수형",
+      "synonyms": [
+        "swirls",
+        "whirls"
+      ],
+      "ipa": "/ˈɛdiz/"
+    },
+    "smoke": {
+      "lemma": "smoke",
+      "pos": "noun",
+      "ko": "연기",
+      "form": null,
+      "synonyms": [
+        "fumes"
+      ],
+      "ipa": "/smoʊk/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사); ~라는 (접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "oppressed": {
+      "lemma": "oppress",
+      "pos": "verb",
+      "ko": "짓눌렀다, 답답하게 했다",
+      "form": "과거형",
+      "synonyms": [
+        "weighed on",
+        "burdened"
+      ],
+      "ipa": "/əˈprɛst/"
+    },
+    "atmosphere": {
+      "lemma": "atmosphere",
+      "pos": "noun",
+      "ko": "공기, 분위기",
+      "form": null,
+      "synonyms": [
+        "air"
+      ],
+      "ipa": "/ˈætməsˌfɪr/"
+    },
+    "chamber": {
+      "lemma": "chamber",
+      "pos": "noun",
+      "ko": "방",
+      "form": null,
+      "synonyms": [
+        "room"
+      ],
+      "ipa": "/ˈtʃeɪmbər/"
+    },
+    "myself": {
+      "lemma": "myself",
+      "pos": "pronoun",
+      "ko": "나 자신 (for myself: 나로 말하자면)",
+      "form": null,
+      "ipa": "/ˌmaɪˈsɛlf/"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "ko": "하지만",
+      "form": null,
+      "synonyms": [
+        "yet"
+      ],
+      "ipa": "/ˌhaʊˈɛvər/"
+    },
+    "mentally": {
+      "lemma": "mentally",
+      "pos": "adverb",
+      "ko": "마음속으로",
+      "form": null,
+      "synonyms": [
+        "inwardly"
+      ],
+      "ipa": "/ˈmɛntəli/"
+    },
+    "discussing": {
+      "lemma": "discuss",
+      "pos": "verb",
+      "ko": "논의하는, 곱씹는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "considering",
+        "debating"
+      ],
+      "ipa": "/dɪˈskʌsɪŋ/"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "determiner",
+      "ko": "어떤, 몇몇",
+      "form": null,
+      "synonyms": [
+        "particular"
+      ],
+      "ipa": "/ˈsɜːrtən/"
+    },
+    "topics": {
+      "lemma": "topic",
+      "pos": "noun",
+      "ko": "주제",
+      "form": "복수형",
+      "synonyms": [
+        "subjects",
+        "matters"
+      ],
+      "ipa": "/ˈtɑːpɪks/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "formed": {
+      "lemma": "form",
+      "pos": "verb",
+      "ko": "이룬, 형성한",
+      "form": "과거분사",
+      "synonyms": [
+        "made up",
+        "constituted"
+      ],
+      "ipa": "/fɔːrmd/"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "noun",
+      "ko": "재료, 거리",
+      "form": null,
+      "synonyms": [
+        "material",
+        "subject"
+      ],
+      "ipa": "/ˈmætər/"
+    },
+    "conversation": {
+      "lemma": "conversation",
+      "pos": "noun",
+      "ko": "대화",
+      "form": null,
+      "synonyms": [
+        "talk",
+        "discussion"
+      ],
+      "ipa": "/ˌkɑːnvərˈseɪʃən/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~ 사이에",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "us": {
+      "lemma": "us",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/ʌs/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "한 (모음 앞의 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "earlier": {
+      "lemma": "early",
+      "pos": "adjective",
+      "ko": "더 이른",
+      "form": "비교급",
+      "synonyms": [
+        "previous"
+      ],
+      "ipa": "/ˈɜːrliər/"
+    },
+    "period": {
+      "lemma": "period",
+      "pos": "noun",
+      "ko": "때, 시간",
+      "form": null,
+      "synonyms": [
+        "time"
+      ],
+      "ipa": "/ˈpɪriəd/"
+    },
+    "mean": {
+      "lemma": "mean",
+      "pos": "verb",
+      "ko": "뜻하다, 말하려 하다",
+      "form": null,
+      "synonyms": [
+        "intend",
+        "refer to"
+      ],
+      "ipa": "/miːn/"
+    },
+    "affair": {
+      "lemma": "affair",
+      "pos": "noun",
+      "ko": "사건",
+      "form": null,
+      "synonyms": [
+        "case",
+        "incident"
+      ],
+      "ipa": "/əˈfɛr/"
+    },
+    "morgue": {
+      "lemma": "Morgue",
+      "pos": "proper-noun",
+      "ko": "모르그 (Rue Morgue: 「모르그 가의 살인」 사건의 거리)",
+      "form": null,
+      "ipa": "/mɔːrɡ/"
+    },
+    "mystery": {
+      "lemma": "mystery",
+      "pos": "noun",
+      "ko": "수수께끼, 미스터리",
+      "form": null,
+      "synonyms": [
+        "puzzle",
+        "riddle"
+      ],
+      "ipa": "/ˈmɪstəri/"
+    },
+    "attending": {
+      "lemma": "attend",
+      "pos": "verb",
+      "ko": "~에 따르는, ~을 둘러싼",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "surrounding",
+        "accompanying"
+      ],
+      "ipa": "/əˈtɛndɪŋ/"
+    },
+    "murder": {
+      "lemma": "murder",
+      "pos": "noun",
+      "ko": "살인",
+      "form": null,
+      "synonyms": [
+        "killing"
+      ],
+      "ipa": "/ˈmɜːrdər/"
+    },
+    "marie": {
+      "lemma": "Marie",
+      "pos": "proper-noun",
+      "ko": "마리 (마리 로제, 앞선 작품의 피해자)",
+      "form": null,
+      "ipa": "/məˈriː/"
+    },
+    "rog": {
+      "lemma": "Rogêt",
+      "pos": "proper-noun",
+      "ko": "(Rogêt의 앞부분) 로제 (「마리 로제의 수수께끼」의 인물)",
+      "form": null,
+      "ipa": null
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(look upon A as B) A를 B로 여겼다",
+      "form": "과거형",
+      "synonyms": [
+        "regarded",
+        "viewed"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~을; (upon -ing) ~하자마자",
+      "form": null,
+      "synonyms": [
+        "on"
+      ],
+      "ipa": "/əˈpɑːn/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "ko": "그러므로",
+      "form": null,
+      "synonyms": [
+        "thus",
+        "so"
+      ],
+      "ipa": "/ˈðɛrˌfɔːr/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "preposition",
+      "ko": "~로서; ~만큼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "ko": "(something of a ~) 일종의 ~, 어느 정도 ~",
+      "form": null,
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "coincidence": {
+      "lemma": "coincidence",
+      "pos": "noun",
+      "ko": "우연의 일치",
+      "form": null,
+      "synonyms": [
+        "chance",
+        "fluke"
+      ],
+      "ipa": "/koʊˈɪnsɪdəns/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~했을 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "door": {
+      "lemma": "door",
+      "pos": "noun",
+      "ko": "문",
+      "form": null,
+      "ipa": "/dɔːr/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "apartment": {
+      "lemma": "apartment",
+      "pos": "noun",
+      "ko": "아파트, 거처",
+      "form": null,
+      "synonyms": [
+        "flat",
+        "rooms"
+      ],
+      "ipa": "/əˈpɑːrtmənt/"
+    },
+    "thrown": {
+      "lemma": "throw",
+      "pos": "verb",
+      "ko": "내던져진 (thrown open: 활짝 열린)",
+      "form": "과거분사",
+      "synonyms": [
+        "flung",
+        "tossed"
+      ],
+      "ipa": "/θroʊn/"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "ko": "열린",
+      "form": null,
+      "ipa": "/ˈoʊpən/"
+    },
+    "admitted": {
+      "lemma": "admit",
+      "pos": "verb",
+      "ko": "들여보냈다",
+      "form": "과거형",
+      "synonyms": [
+        "let in",
+        "received"
+      ],
+      "ipa": "/ədˈmɪtɪd/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "오랜",
+      "form": null,
+      "synonyms": [
+        "long-standing",
+        "former"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "acquaintance": {
+      "lemma": "acquaintance",
+      "pos": "noun",
+      "ko": "아는 사람, 지인",
+      "form": null,
+      "synonyms": [
+        "contact",
+        "associate"
+      ],
+      "ipa": "/əˈkweɪntəns/"
+    },
+    "monsieur": {
+      "lemma": "monsieur",
+      "pos": "noun",
+      "ko": "(프랑스어) ~씨, 선생",
+      "form": null,
+      "synonyms": [
+        "Mr.",
+        "sir"
+      ],
+      "ipa": "/məsˈjɜːr/"
+    },
+    "g": {
+      "lemma": "G.",
+      "pos": "proper-noun",
+      "ko": "G (경찰청장 이름의 머리글자)",
+      "form": null,
+      "ipa": "/dʒiː/"
+    },
+    "prefect": {
+      "lemma": "prefect",
+      "pos": "noun",
+      "ko": "(프랑스) 경찰청장, 장관",
+      "form": null,
+      "synonyms": [
+        "chief",
+        "commissioner"
+      ],
+      "ipa": "/ˈpriːˌfɛkt/"
+    },
+    "parisian": {
+      "lemma": "Parisian",
+      "pos": "adjective",
+      "ko": "파리의",
+      "form": null,
+      "ipa": "/pəˈrɪʒən/"
+    },
+    "police": {
+      "lemma": "police",
+      "pos": "noun",
+      "ko": "경찰",
+      "form": null,
+      "ipa": "/pəˈliːs/"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주었다",
+      "form": "과거형",
+      "synonyms": [
+        "offered"
+      ],
+      "ipa": "/ɡeɪv/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "hearty": {
+      "lemma": "hearty",
+      "pos": "adjective",
+      "ko": "따뜻한, 진심 어린",
+      "form": null,
+      "synonyms": [
+        "warm",
+        "cordial"
+      ],
+      "ipa": "/ˈhɑːrti/"
+    },
+    "welcome": {
+      "lemma": "welcome",
+      "pos": "noun",
+      "ko": "환영",
+      "form": null,
+      "synonyms": [
+        "greeting",
+        "reception"
+      ],
+      "ipa": "/ˈwɛlkəm/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there + be) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "almost"
+      ],
+      "ipa": "/ˈnɪrli/"
+    },
+    "half": {
+      "lemma": "half",
+      "pos": "noun",
+      "ko": "절반",
+      "form": null,
+      "ipa": "/hæf/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "pronoun",
+      "ko": "(as much ~ as) ~만큼의 양",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "entertaining": {
+      "lemma": "entertaining",
+      "pos": "noun",
+      "ko": "재미있는 면, 즐거운 것",
+      "form": null,
+      "synonyms": [
+        "amusing",
+        "fun"
+      ],
+      "ipa": "/ˌɛntərˈteɪnɪŋ/"
+    },
+    "contemptible": {
+      "lemma": "contemptible",
+      "pos": "noun",
+      "ko": "경멸스러운 면",
+      "form": null,
+      "synonyms": [
+        "despicable",
+        "shameful"
+      ],
+      "ipa": "/kənˈtɛmptəbəl/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에게 (있는); ~에 관해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람, 남자",
+      "form": null,
+      "synonyms": [
+        "person",
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "본, 만난",
+      "form": "과거분사",
+      "synonyms": [
+        "met"
+      ],
+      "ipa": "/siːn/"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "ko": "몇몇의",
+      "form": null,
+      "synonyms": [
+        "a few"
+      ],
+      "ipa": "/ˈsɛvrəl/"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "해, 년",
+      "form": "복수형",
+      "ipa": "/jɪrz/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(완료진행형) ~하고 있었던",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "sitting": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉아 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "seated"
+      ],
+      "ipa": "/ˈsɪtɪŋ/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 그때",
+      "form": null,
+      "synonyms": [
+        "then"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "arose": {
+      "lemma": "arise",
+      "pos": "verb",
+      "ko": "일어섰다",
+      "form": "과거형",
+      "synonyms": [
+        "rose",
+        "stood up"
+      ],
+      "ipa": "/əˈroʊz/"
+    },
+    "purpose": {
+      "lemma": "purpose",
+      "pos": "noun",
+      "ko": "목적",
+      "form": null,
+      "synonyms": [
+        "aim",
+        "intention"
+      ],
+      "ipa": "/ˈpɜːrpəs/"
+    },
+    "lighting": {
+      "lemma": "light",
+      "pos": "verb",
+      "ko": "불을 켜는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "kindling",
+        "igniting"
+      ],
+      "ipa": "/ˈlaɪtɪŋ/"
+    },
+    "lamp": {
+      "lemma": "lamp",
+      "pos": "noun",
+      "ko": "등불, 램프",
+      "form": null,
+      "synonyms": [
+        "light"
+      ],
+      "ipa": "/læmp/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "sat": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉았다 (sat down: 앉았다)",
+      "form": "과거형",
+      "ipa": "/sæt/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로 (sit down: 앉다)",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "synonyms": [
+        "once more"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "without": {
+      "lemma": "without",
+      "pos": "preposition",
+      "ko": "~ 없이, ~하지 않고",
+      "form": null,
+      "ipa": "/wɪˈθaʊt/"
+    },
+    "doing": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하는 것 (doing so: 그렇게 하는 것)",
+      "form": "동명사(-ing)",
+      "ipa": "/ˈduːɪŋ/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "s": {
+      "lemma": "'s",
+      "pos": "determiner",
+      "ko": "~의 (G.‘s: G의 — 소유격 표시)",
+      "form": null,
+      "ipa": null
+    },
+    "saying": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "stating",
+        "telling"
+      ],
+      "ipa": "/ˈseɪɪŋ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "방문한, 찾아온",
+      "form": "과거분사",
+      "synonyms": [
+        "visited",
+        "come by"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "consult": {
+      "lemma": "consult",
+      "pos": "verb",
+      "ko": "상의하다, 의견을 구하다",
+      "form": null,
+      "synonyms": [
+        "confer with",
+        "ask"
+      ],
+      "ipa": "/kənˈsʌlt/"
+    },
+    "rather": {
+      "lemma": "rather",
+      "pos": "adverb",
+      "ko": "(or rather) 아니 정확히는",
+      "form": null,
+      "synonyms": [
+        "more precisely"
+      ],
+      "ipa": "/ˈræðər/"
+    },
+    "ask": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "묻다, 구하다",
+      "form": null,
+      "synonyms": [
+        "request",
+        "seek"
+      ],
+      "ipa": "/æsk/"
+    },
+    "opinion": {
+      "lemma": "opinion",
+      "pos": "noun",
+      "ko": "의견",
+      "form": null,
+      "synonyms": [
+        "view",
+        "judgment"
+      ],
+      "ipa": "/əˈpɪnjən/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "어떤",
+      "form": null,
+      "synonyms": [
+        "certain"
+      ],
+      "ipa": "/sʌm/"
+    },
+    "official": {
+      "lemma": "official",
+      "pos": "adjective",
+      "ko": "공적인, 공무의",
+      "form": null,
+      "synonyms": [
+        "formal",
+        "public"
+      ],
+      "ipa": "/əˈfɪʃəl/"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "ko": "일, 용무",
+      "form": null,
+      "synonyms": [
+        "matter",
+        "affair"
+      ],
+      "ipa": "/ˈbɪznəs/"
+    },
+    "occasioned": {
+      "lemma": "occasion",
+      "pos": "verb",
+      "ko": "일으킨, 야기한",
+      "form": "과거분사",
+      "synonyms": [
+        "caused",
+        "brought about"
+      ],
+      "ipa": "/əˈkeɪʒənd/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 많은 (a great deal of: 많은)",
+      "form": null,
+      "synonyms": [
+        "large"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "noun",
+      "ko": "(a great deal of) 많은 양",
+      "form": null,
+      "synonyms": [
+        "amount",
+        "quantity"
+      ],
+      "ipa": "/diːl/"
+    },
+    "trouble": {
+      "lemma": "trouble",
+      "pos": "noun",
+      "ko": "골칫거리, 곤란",
+      "form": null,
+      "synonyms": [
+        "difficulty",
+        "bother"
+      ],
+      "ipa": "/ˈtrʌbəl/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "point": {
+      "lemma": "point",
+      "pos": "noun",
+      "ko": "문제, 사안",
+      "form": null,
+      "synonyms": [
+        "matter",
+        "question"
+      ],
+      "ipa": "/pɔɪnt/"
+    },
+    "requiring": {
+      "lemma": "require",
+      "pos": "verb",
+      "ko": "필요로 하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "needing",
+        "demanding"
+      ],
+      "ipa": "/riˈkwaɪərɪŋ/"
+    },
+    "reflection": {
+      "lemma": "reflection",
+      "pos": "noun",
+      "ko": "숙고, 깊은 생각",
+      "form": null,
+      "synonyms": [
+        "thought",
+        "consideration"
+      ],
+      "ipa": "/rɪˈflɛkʃən/"
+    },
+    "observed": {
+      "lemma": "observe",
+      "pos": "verb",
+      "ko": "말했다, 언급했다",
+      "form": "과거형",
+      "synonyms": [
+        "remarked",
+        "said"
+      ],
+      "ipa": "/əbˈzɜːrvd/"
+    },
+    "forebore": {
+      "lemma": "forbear",
+      "pos": "verb",
+      "ko": "삼갔다, 참았다",
+      "form": "과거형",
+      "synonyms": [
+        "refrained",
+        "held back"
+      ],
+      "ipa": "/fɔːrˈbɔːr/"
+    },
+    "enkindle": {
+      "lemma": "enkindle",
+      "pos": "verb",
+      "ko": "불을 붙이다",
+      "form": null,
+      "synonyms": [
+        "kindle",
+        "ignite"
+      ],
+      "ipa": "/ɛnˈkɪndəl/"
+    },
+    "wick": {
+      "lemma": "wick",
+      "pos": "noun",
+      "ko": "(등잔·초의) 심지",
+      "form": null,
+      "ipa": "/wɪk/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (1인칭 미래)",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "examine": {
+      "lemma": "examine",
+      "pos": "verb",
+      "ko": "살펴보다, 검토하다",
+      "form": null,
+      "synonyms": [
+        "inspect",
+        "study"
+      ],
+      "ipa": "/ɪɡˈzæmɪn/"
+    },
+    "better": {
+      "lemma": "better",
+      "pos": "adjective",
+      "ko": "더 나은 (to better purpose: 더 효과적으로)",
+      "form": "비교급",
+      "synonyms": [
+        "more effective"
+      ],
+      "ipa": "/ˈbɛtər/"
+    }
+  }
+}
