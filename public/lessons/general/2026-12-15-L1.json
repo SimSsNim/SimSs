@@ -1,0 +1,1227 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-15-L1",
+  "date": "2026-12-15",
+  "level": 1,
+  "title": "The Wolves and the Sheep",
+  "titleKo": "늑대들과 양들",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮김. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표는 원문 그대로. 따옴표 안 '?' 뒤에 소문자로 이어지는 곳(…us?\" they said.)은 한 문장으로 묶음"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_36_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_36_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Susan Morin",
+    "durationSec": 439,
+    "startSec": 115,
+    "endSec": 179,
+    "note": "LibriVox The Aesop for Children, 36번 트랙(우화 141~144번 묶음, 7:19, 두 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 114,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "늑대 한 무리가 양들의 목초지 근처에 몰래 숨어 있었다. 그러나 개들이 늑대들을 모두 함부로 다가오지 못하게 멀찍이 막아 두었고, 양들은 아주 안전하게 풀을 뜯었다. 그런데 이제 늑대들은 양들을 속일 꾀를 하나 생각해 냈다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "\"우리 사이에는 왜 늘 이렇게 미움이 있는 걸까?\" 늑대들이 말했다. \"늘 말썽을 일으키는 저 개들만 없다면, 우리는 분명 아주 사이좋게 지낼 텐데. 개들을 보내 버려. 그러면 우리가 얼마나 좋은 친구가 되는지 보게 될 거야.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7",
+        "s8"
+      ],
+      "ko": "양들은 쉽게 속아 넘어갔다. 양들은 개들을 설득해 떠나보냈고, 바로 그날 저녁 늑대들은 평생 가장 성대한 잔치를 벌였다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "적을 얻으려고 친구를 버리지 마라."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A pack of Wolves lurked near the Sheep pasture.",
+      "ko": "늑대 한 무리가 양들의 목초지 근처에 몰래 숨어 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "But the Dogs kept them all at a respectful distance, and the Sheep grazed in perfect safety.",
+      "ko": "그러나 개들이 늑대들을 모두 함부로 다가오지 못하게 멀찍이 막아 두었고, 양들은 아주 안전하게 풀을 뜯었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "But now the Wolves thought of a plan to trick the Sheep.",
+      "ko": "그런데 이제 늑대들은 양들을 속일 꾀를 하나 생각해 냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"Why is there always this hostility between us?\" they said.",
+      "ko": "\"우리 사이에는 왜 늘 이렇게 미움이 있는 걸까?\" 늑대들이 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "\"If it were not for those Dogs who are always stirring up trouble, I am sure we should get along beautifully.",
+      "ko": "\"늘 말썽을 일으키는 저 개들만 없다면, 우리는 분명 아주 사이좋게 지낼 텐데.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Send them away and you will see what good friends we shall become.\"",
+      "ko": "개들을 보내 버려. 그러면 우리가 얼마나 좋은 친구가 되는지 보게 될 거야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "The Sheep were easily fooled.",
+      "ko": "양들은 쉽게 속아 넘어갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "They persuaded the Dogs to go away, and that very evening the Wolves had the grandest feast of their lives.",
+      "ko": "양들은 개들을 설득해 떠나보냈고, 바로 그날 저녁 늑대들은 평생 가장 성대한 잔치를 벌였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "Do not give up friends for foes.",
+      "ko": "적을 얻으려고 친구를 버리지 마라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "lurk",
+      "pos": "verb",
+      "meaningKo": "(몰래) 숨어 있다, 잠복하다",
+      "ipa": "/lɝk/",
+      "synonyms": [
+        "hide",
+        "lie in wait",
+        "skulk"
+      ],
+      "matchText": "lurked",
+      "sentenceId": "s1",
+      "example": {
+        "en": "A cat lurked behind the door.",
+        "ko": "고양이 한 마리가 문 뒤에 숨어 있었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "hostility",
+      "pos": "noun",
+      "meaningKo": "적대감, 미움",
+      "ipa": "/hɑˈstɪləti/",
+      "synonyms": [
+        "hatred",
+        "unfriendliness",
+        "enmity"
+      ],
+      "matchText": "hostility",
+      "sentenceId": "s4",
+      "example": {
+        "en": "There was no hostility between the two teams.",
+        "ko": "두 팀 사이에는 적대감이 전혀 없었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "stir up",
+      "pos": "phrasal-verb",
+      "meaningKo": "(말썽·문제를) 일으키다",
+      "ipa": "/stɝ ʌp/",
+      "synonyms": [
+        "cause",
+        "start",
+        "provoke"
+      ],
+      "matchText": "stirring up",
+      "sentenceId": "s5",
+      "example": {
+        "en": "He always stirs up trouble in class.",
+        "ko": "그는 수업 시간에 늘 말썽을 일으킨다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "get along",
+      "pos": "phrasal-verb",
+      "meaningKo": "사이좋게 지내다",
+      "ipa": "/ɡɛt əˈlɔŋ/",
+      "synonyms": [
+        "get on",
+        "be friends",
+        "agree"
+      ],
+      "matchText": "get along",
+      "sentenceId": "s5",
+      "example": {
+        "en": "My sister and I get along well.",
+        "ko": "언니(누나)와 나는 사이좋게 지낸다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "persuade",
+      "pos": "verb",
+      "meaningKo": "설득하다",
+      "ipa": "/pɚˈsweɪd/",
+      "synonyms": [
+        "convince",
+        "talk into",
+        "coax"
+      ],
+      "matchText": "persuaded",
+      "sentenceId": "s8",
+      "example": {
+        "en": "She persuaded her dad to buy a puppy.",
+        "ko": "그녀는 아빠를 설득해 강아지를 사게 했다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "the Dogs",
+          "role": "S",
+          "sub": false,
+          "ko": "개들이"
+        },
+        {
+          "text": "kept",
+          "role": "V",
+          "sub": false,
+          "ko": "두었다"
+        },
+        {
+          "text": "them all",
+          "role": "O",
+          "sub": false,
+          "ko": "그들(늑대들) 모두를"
+        },
+        {
+          "text": "at a respectful distance,",
+          "role": "OC",
+          "sub": false,
+          "ko": "함부로 못 다가올 거리에,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the Sheep",
+          "role": "S",
+          "sub": false,
+          "ko": "양들은"
+        },
+        {
+          "text": "grazed",
+          "role": "V",
+          "sub": false,
+          "ko": "풀을 뜯었다"
+        },
+        {
+          "text": "in perfect safety.",
+          "role": "M",
+          "sub": false,
+          "ko": "아주 안전하게."
+        }
+      ],
+      "skeleton": "the Dogs kept them all at a distance / the Sheep grazed",
+      "explanation": "and로 이어진 두 문장이다. 앞 문장은 keep + 목적어 + 상태(~을 …한 상태로 두다) 구조로, 개들이 늑대들을 '멀리 떨어진 상태로' 두었다는 뜻이다. 뒤 문장은 S+V에 in perfect safety(아주 안전하게)라는 수식어가 붙었다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "\"If",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "\"만약"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "(가주어)"
+        },
+        {
+          "text": "were not",
+          "role": "V",
+          "sub": true,
+          "ko": "없다면"
+        },
+        {
+          "text": "for those Dogs",
+          "role": "M",
+          "sub": true,
+          "ko": "저 개들이"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그 개들은)"
+        },
+        {
+          "text": "are always stirring up",
+          "role": "V",
+          "sub": true,
+          "ko": "늘 일으키고 있는"
+        },
+        {
+          "text": "trouble,",
+          "role": "O",
+          "sub": true,
+          "ko": "말썽을,"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "am",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "sure",
+          "role": "C",
+          "sub": false,
+          "ko": "확신하는"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": true,
+          "ko": "우리가"
+        },
+        {
+          "text": "should get along",
+          "role": "V",
+          "sub": true,
+          "ko": "사이좋게 지낼 것이라고"
+        },
+        {
+          "text": "beautifully.",
+          "role": "M",
+          "sub": true,
+          "ko": "아주 잘."
+        }
+      ],
+      "skeleton": "I am sure (that) we should get along",
+      "explanation": "뼈대는 'I am sure(나는 확신한다)'이고, sure 뒤에 that이 생략된 명사절 'we should get along beautifully'가 확신하는 내용이다. 앞의 If 절은 '~이 없다면'이라는 조건을 나타내고, who 절은 those Dogs를 꾸민다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "They",
+          "role": "S",
+          "sub": false,
+          "ko": "그들(양들)은"
+        },
+        {
+          "text": "persuaded",
+          "role": "V",
+          "sub": false,
+          "ko": "설득했다"
+        },
+        {
+          "text": "the Dogs",
+          "role": "O",
+          "sub": false,
+          "ko": "개들을"
+        },
+        {
+          "text": "to go away,",
+          "role": "OC",
+          "sub": false,
+          "ko": "떠나도록,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "that very evening",
+          "role": "M",
+          "sub": false,
+          "ko": "바로 그날 저녁"
+        },
+        {
+          "text": "the Wolves",
+          "role": "S",
+          "sub": false,
+          "ko": "늑대들은"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "벌였다"
+        },
+        {
+          "text": "the grandest feast",
+          "role": "O",
+          "sub": false,
+          "ko": "가장 성대한 잔치를"
+        },
+        {
+          "text": "of their lives.",
+          "role": "M",
+          "sub": false,
+          "ko": "평생에서."
+        }
+      ],
+      "skeleton": "They persuaded the Dogs / the Wolves had the grandest feast",
+      "explanation": "persuade + 목적어 + to부정사는 '(목적어)를 설득해 ~하게 하다'. 뒤 문장의 that very evening은 '바로 그날 저녁'으로 때를 나타내는 수식어다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "If it were not for ~ (~이 없다면)",
+      "tags": [
+        "가정법"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "If it were not for"
+      ],
+      "explanation": "현재 사실과 반대되는 상황을 상상할 때 쓰는 가정법 과거 표현이다. 실제로는 개들이 있지만 '개들이 없다면' 하고 가정한다. 주어가 it이어도 were를 쓴다.",
+      "example": {
+        "en": "If it were not for water, nothing could live.",
+        "ko": "물이 없다면 아무것도 살 수 없을 것이다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "what + 형용사 + 명사 + 주어 + 동사 (얼마나 ~한지)",
+      "tags": [
+        "명사절"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "what good friends we shall become"
+      ],
+      "explanation": "what good friends we shall become은 '우리가 얼마나 좋은 친구가 될지'라는 뜻의 명사절로, see의 목적어 역할을 한다. 감탄문 What good friends we are!의 어순이 그대로 문장 안에 들어간 모양이다.",
+      "example": {
+        "en": "You will see what a nice place it is.",
+        "ko": "그곳이 얼마나 멋진 곳인지 보게 될 거야."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "the + 최상급 + of ~ (~ 중에서 가장 …한)",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "the grandest feast of their lives"
+      ],
+      "explanation": "grand(성대한)의 최상급 grandest 앞에 the를 붙이고, of their lives(평생 중에서)로 비교 범위를 나타냈다. '평생 가장 성대한 잔치'라는 뜻이다.",
+      "example": {
+        "en": "It was the happiest day of my life.",
+        "ko": "그날은 내 인생에서 가장 행복한 날이었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "pack": {
+      "lemma": "pack",
+      "pos": "noun",
+      "ko": "(늑대 등의) 무리, 떼",
+      "form": null,
+      "synonyms": [
+        "group",
+        "band",
+        "herd"
+      ],
+      "ipa": "/pæk/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "wolves": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대",
+      "form": "복수형",
+      "ipa": "/wʊlvz/"
+    },
+    "lurked": {
+      "lemma": "lurk",
+      "pos": "verb",
+      "ko": "(몰래) 숨어 있다, 잠복하다",
+      "form": "과거형",
+      "synonyms": [
+        "hid",
+        "skulked"
+      ],
+      "ipa": "/lɜːrkt/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "preposition",
+      "ko": "~ 가까이에",
+      "form": null,
+      "ipa": "/nɪr/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "sheep": {
+      "lemma": "sheep",
+      "pos": "noun",
+      "ko": "양",
+      "form": null,
+      "ipa": "/ʃiːp/"
+    },
+    "pasture": {
+      "lemma": "pasture",
+      "pos": "noun",
+      "ko": "목초지, 풀밭",
+      "form": null,
+      "synonyms": [
+        "meadow",
+        "field"
+      ],
+      "ipa": "/ˈpæstʃər/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "dogs": {
+      "lemma": "dog",
+      "pos": "noun",
+      "ko": "개",
+      "form": "복수형",
+      "synonyms": [
+        "hounds"
+      ],
+      "ipa": "/dɑːɡz/"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "(어떤 상태로) 두다, 유지하다",
+      "form": "과거형",
+      "synonyms": [
+        "held",
+        "maintained"
+      ],
+      "ipa": "/kɛpt/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "모두, 전부",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "respectful": {
+      "lemma": "respectful",
+      "pos": "adjective",
+      "ko": "(함부로 다가가지 못할 만큼) 정중한, 조심스러운",
+      "form": null,
+      "synonyms": [
+        "polite",
+        "careful",
+        "courteous"
+      ],
+      "ipa": "/rɪˈspɛktfəl/"
+    },
+    "distance": {
+      "lemma": "distance",
+      "pos": "noun",
+      "ko": "거리, 떨어진 곳",
+      "form": null,
+      "synonyms": [
+        "space",
+        "gap"
+      ],
+      "ipa": "/ˈdɪstəns/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "grazed": {
+      "lemma": "graze",
+      "pos": "verb",
+      "ko": "풀을 뜯다",
+      "form": "과거형",
+      "synonyms": [
+        "fed",
+        "browsed"
+      ],
+      "ipa": "/ɡreɪzd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "perfect": {
+      "lemma": "perfect",
+      "pos": "adjective",
+      "ko": "완전한, 순전한",
+      "form": null,
+      "synonyms": [
+        "complete",
+        "total",
+        "utter"
+      ],
+      "ipa": "/pərˈfɛkt/"
+    },
+    "safety": {
+      "lemma": "safety",
+      "pos": "noun",
+      "ko": "안전",
+      "form": null,
+      "synonyms": [
+        "security",
+        "protection"
+      ],
+      "ipa": "/ˈseɪfti/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "그런데 이제, 이번에는",
+      "form": null,
+      "synonyms": [
+        "then",
+        "at this point"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "(think of) 생각해 내다",
+      "form": "과거형",
+      "synonyms": [
+        "came up with",
+        "devised"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "plan": {
+      "lemma": "plan",
+      "pos": "noun",
+      "ko": "계획",
+      "form": null,
+      "synonyms": [
+        "scheme",
+        "strategy"
+      ],
+      "ipa": "/plæn/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~할, ~하는",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "trick": {
+      "lemma": "trick",
+      "pos": "verb",
+      "ko": "속이다",
+      "form": null,
+      "synonyms": [
+        "fool",
+        "deceive",
+        "cheat"
+      ],
+      "ipa": "/trɪk/"
+    },
+    "why": {
+      "lemma": "why",
+      "pos": "adverb",
+      "ko": "왜",
+      "form": null,
+      "ipa": "/waɪ/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there is) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "항상, 늘",
+      "form": null,
+      "synonyms": [
+        "constantly",
+        "forever"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "hostility": {
+      "lemma": "hostility",
+      "pos": "noun",
+      "ko": "적대감, 미움",
+      "form": null,
+      "synonyms": [
+        "hatred",
+        "enmity"
+      ],
+      "ipa": "/hɑˈstɪləti/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~ 사이에",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리를",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "(가주어, If it were not for 구문)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(가정법) ~이라면",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "(If it were not for) ~이 없다면",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "those": {
+      "lemma": "those",
+      "pos": "determiner",
+      "ko": "저, 그",
+      "form": null,
+      "ipa": "/ðoʊz/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "stirring": {
+      "lemma": "stir",
+      "pos": "verb",
+      "ko": "(stir up) 일으키다, 부추기다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "causing",
+        "provoking"
+      ],
+      "ipa": "/ˈstɜːrɪŋ/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(stir up, give up 등의 일부)",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "trouble": {
+      "lemma": "trouble",
+      "pos": "noun",
+      "ko": "말썽, 분란",
+      "form": null,
+      "synonyms": [
+        "mischief",
+        "problems"
+      ],
+      "ipa": "/ˈtrʌbəl/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재형",
+      "ipa": "/æm/"
+    },
+    "sure": {
+      "lemma": "sure",
+      "pos": "adjective",
+      "ko": "확신하는",
+      "form": null,
+      "synonyms": [
+        "certain",
+        "confident"
+      ],
+      "ipa": "/ʃʊr/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "(I am sure we should ~) ~할 텐데, ~할 것이다",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get along) 지내다",
+      "form": null,
+      "synonyms": [
+        "manage"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "adverb",
+      "ko": "(get along) 사이좋게",
+      "form": null,
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "beautifully": {
+      "lemma": "beautifully",
+      "pos": "adverb",
+      "ko": "아주 잘, 멋지게",
+      "form": null,
+      "synonyms": [
+        "wonderfully",
+        "very well"
+      ],
+      "ipa": "/ˈbjuːtəfli/"
+    },
+    "send": {
+      "lemma": "send",
+      "pos": "verb",
+      "ko": "보내다",
+      "form": null,
+      "ipa": "/sɛnd/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "멀리, 떠나서 (send away: 쫓아 보내다)",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": null,
+      "synonyms": [
+        "watch",
+        "witness"
+      ],
+      "ipa": "/siː/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "determiner",
+      "ko": "얼마나 ~한 (감탄)",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "nice"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "friends": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": "복수형",
+      "synonyms": [
+        "companions",
+        "pals"
+      ],
+      "ipa": "/frɛndz/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~하게 될 것이다",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "ko": "~이 되다",
+      "form": null,
+      "synonyms": [
+        "turn into",
+        "grow"
+      ],
+      "ipa": "/bɪˈkʌm/"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "adverb",
+      "ko": "쉽게",
+      "form": null,
+      "synonyms": [
+        "readily",
+        "simply"
+      ],
+      "ipa": "/ˈiːzəli/"
+    },
+    "fooled": {
+      "lemma": "fool",
+      "pos": "verb",
+      "ko": "속이다 (be fooled: 속다)",
+      "form": "과거분사",
+      "synonyms": [
+        "tricked",
+        "deceived"
+      ],
+      "ipa": "/fuːld/"
+    },
+    "persuaded": {
+      "lemma": "persuade",
+      "pos": "verb",
+      "ko": "설득하다",
+      "form": "과거형",
+      "synonyms": [
+        "convinced",
+        "talked into"
+      ],
+      "ipa": "/pərˈsweɪdɪd/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다 (go away: 떠나다)",
+      "form": null,
+      "synonyms": [
+        "leave"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "그, 저",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adjective",
+      "ko": "바로 그",
+      "form": null,
+      "synonyms": [
+        "exact",
+        "same"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "evening": {
+      "lemma": "evening",
+      "pos": "noun",
+      "ko": "저녁",
+      "form": null,
+      "synonyms": [
+        "dusk",
+        "nightfall"
+      ],
+      "ipa": "/ˈiːvnɪŋ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(잔치를) 벌이다, 먹다",
+      "form": "과거형",
+      "synonyms": [
+        "held",
+        "enjoyed"
+      ],
+      "ipa": "/hæd/"
+    },
+    "grandest": {
+      "lemma": "grand",
+      "pos": "adjective",
+      "ko": "성대한, 웅장한",
+      "form": "최상급",
+      "synonyms": [
+        "biggest",
+        "finest",
+        "most splendid"
+      ],
+      "ipa": "/ˈɡrændəst/"
+    },
+    "feast": {
+      "lemma": "feast",
+      "pos": "noun",
+      "ko": "잔치, 성찬",
+      "form": null,
+      "synonyms": [
+        "banquet",
+        "meal"
+      ],
+      "ipa": "/fiːst/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "lives": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "목숨",
+      "form": "복수형",
+      "ipa": "/lɪvz/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정 명령문 Do not ~) ~하지 마라",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "(give up) 버리다, 포기하다",
+      "form": null,
+      "synonyms": [
+        "abandon",
+        "drop"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "foes": {
+      "lemma": "foe",
+      "pos": "noun",
+      "ko": "적",
+      "form": "복수형",
+      "synonyms": [
+        "enemies",
+        "rivals"
+      ],
+      "ipa": "/foʊz/"
+    }
+  }
+}
