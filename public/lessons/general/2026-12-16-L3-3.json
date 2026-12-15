@@ -1,0 +1,1750 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-16-L3-3",
+  "date": "2026-12-16",
+  "level": 3,
+  "title": "Rikki-Tikki-Tavi",
+  "titleKo": "리키티키타비",
+  "genre": "short-story",
+  "tags": [
+    "Rudyard Kipling",
+    "The Jungle Book",
+    "animal story"
+  ],
+  "source": {
+    "work": "The Jungle Book (Rikki-Tikki-Tavi)",
+    "author": "Rudyard Kipling",
+    "translator": null,
+    "year": 1894,
+    "edition": "Project Gutenberg #236",
+    "url": "https://www.gutenberg.org/ebooks/236",
+    "license": "public-domain",
+    "excerptNote": "『The Jungle Book』(1894) 가운데 'Rikki-Tikki-Tavi'(「리키티키타비」) 본문 첫 세 단락 전체 (‘This is the story of the great war…’부터 ‘…Let’s have a funeral.”’까지, 220단어). 몽구스 리키티키가 홍수에 떠내려가 어느 집 정원에서 정신을 잃은 채 발견되는 데까지 (앞머리 시는 제외). gutenberg.org에서 curl로 받은 현재 판 텍스트(pg236.txt)에서 가져왔고 줄바꿈만 공백 하나로 이음. 둥근 따옴표·쌍점·하이픈 표기(bath-rooms, single-handed)는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/jungle_book_mh_0808_librivox/junglebook_kipling_09.mp3",
+    "mp3Low": "https://www.archive.org/download/jungle_book_mh_0808_librivox/junglebook_kipling_09_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-jungle-book-by-rudyard-kipling/",
+    "reader": "Meredith Hughes",
+    "durationSec": 2044,
+    "startSec": 50,
+    "endSec": 140,
+    "note": "LibriVox The Jungle Book (Version 1), 트랙 9 '\"Rikki-Tikki-Tavi\" + Darzee’s Chant'(전체 34:04, 낭독 Meredith Hughes). 지문은 안내 멘트·제목·앞머리 시 뒤 본문 첫머리로, 약 0:50~2:20 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 220,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "이것은 리키티키타비가 세고울리 주둔지의 큰 방갈로 욕실들을 누비며 혼자 힘으로 치른 큰 전쟁 이야기다. 재봉새 다지가 그를 도왔고, 방 한가운데로는 절대 나오지 않고 늘 벽을 따라 살금살금 기어 다니는 사향쥐 추춘드라가 조언을 해 주었지만, 진짜 싸움은 리키티키가 했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "그는 몽구스였다. 털과 꼬리는 작은 고양이와 꽤 닮았지만, 머리와 습성은 족제비와 아주 닮았다. 눈과 쉴 새 없이 움직이는 코끝은 분홍색이었다. 그는 앞다리든 뒷다리든 쓰고 싶은 다리로 원하는 곳 어디든 긁을 수 있었다. 그는 꼬리를 병 닦는 솔처럼 보일 때까지 부풀릴 수 있었고, 긴 풀숲을 재빠르게 달려 나갈 때 그의 함성은 이랬다. “릭-틱-티키-티키-치크!”"
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "어느 날, 한여름의 큰 홍수가 그가 엄마 아빠와 함께 살던 굴에서 그를 쓸어 내더니, 버둥거리고 꽥꽥대는 그를 길가 도랑으로 떠내려 보냈다. 그는 거기 떠 있는 작은 풀 한 줌을 발견하고, 정신을 잃을 때까지 거기에 매달렸다. 그가 정신을 차렸을 때, 그는 정원 길 한가운데 뜨거운 햇볕 아래 아주 흠뻑 젖어 엉망인 채로 누워 있었고, 한 꼬마가 말하고 있었다. “죽은 몽구스가 있어요. 장례식을 치러 줘요.”"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "This is the story of the great war that Rikki-tikki-tavi fought single-handed, through the bath-rooms of the big bungalow in Segowlee cantonment.",
+      "ko": "이것은 리키티키타비가 세고울리 주둔지의 큰 방갈로 욕실들을 누비며 혼자 힘으로 치른 큰 전쟁 이야기다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Darzee, the Tailorbird, helped him, and Chuchundra, the muskrat, who never comes out into the middle of the floor, but always creeps round by the wall, gave him advice, but Rikki-tikki did the real fighting.",
+      "ko": "재봉새 다지가 그를 도왔고, 방 한가운데로는 절대 나오지 않고 늘 벽을 따라 살금살금 기어 다니는 사향쥐 추춘드라가 조언을 해 주었지만, 진짜 싸움은 리키티키가 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "He was a mongoose, rather like a little cat in his fur and his tail, but quite like a weasel in his head and his habits.",
+      "ko": "그는 몽구스였다. 털과 꼬리는 작은 고양이와 꽤 닮았지만, 머리와 습성은 족제비와 아주 닮았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "His eyes and the end of his restless nose were pink.",
+      "ko": "눈과 쉴 새 없이 움직이는 코끝은 분홍색이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "He could scratch himself anywhere he pleased with any leg, front or back, that he chose to use.",
+      "ko": "그는 앞다리든 뒷다리든 쓰고 싶은 다리로 원하는 곳 어디든 긁을 수 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "He could fluff up his tail till it looked like a bottle brush, and his war cry as he scuttled through the long grass was: “Rikk-tikk-tikki-tikki-tchk!”",
+      "ko": "그는 꼬리를 병 닦는 솔처럼 보일 때까지 부풀릴 수 있었고, 긴 풀숲을 재빠르게 달려 나갈 때 그의 함성은 이랬다. “릭-틱-티키-티키-치크!”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "One day, a high summer flood washed him out of the burrow where he lived with his father and mother, and carried him, kicking and clucking, down a roadside ditch.",
+      "ko": "어느 날, 한여름의 큰 홍수가 그가 엄마 아빠와 함께 살던 굴에서 그를 쓸어 내더니, 버둥거리고 꽥꽥대는 그를 길가 도랑으로 떠내려 보냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "He found a little wisp of grass floating there, and clung to it till he lost his senses.",
+      "ko": "그는 거기 떠 있는 작은 풀 한 줌을 발견하고, 정신을 잃을 때까지 거기에 매달렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "When he revived, he was lying in the hot sun on the middle of a garden path, very draggled indeed, and a small boy was saying, “Here’s a dead mongoose.",
+      "ko": "그가 정신을 차렸을 때, 그는 정원 길 한가운데 뜨거운 햇볕 아래 아주 흠뻑 젖어 엉망인 채로 누워 있었고, 한 꼬마가 말하고 있었다. “죽은 몽구스가 있어요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p3",
+      "en": "Let’s have a funeral.”",
+      "ko": "장례식을 치러 줘요.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "single-handed",
+      "pos": "adverb",
+      "meaningKo": "혼자 힘으로, 단독으로",
+      "ipa": "/ˌsɪŋɡəlˈhændɪd/",
+      "synonyms": [
+        "alone",
+        "by oneself",
+        "unaided"
+      ],
+      "matchText": "single-handed",
+      "sentenceId": "s1",
+      "example": {
+        "en": "She built the boat single-handed.",
+        "ko": "그녀는 혼자 힘으로 그 배를 만들었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "creep",
+      "pos": "verb",
+      "meaningKo": "살금살금 기다, 몰래 움직이다",
+      "ipa": "/kriːp/",
+      "synonyms": [
+        "crawl",
+        "sneak",
+        "slink"
+      ],
+      "matchText": "creeps",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The cat crept toward the bird.",
+        "ko": "고양이가 새를 향해 살금살금 다가갔다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "restless",
+      "pos": "adjective",
+      "meaningKo": "가만히 있지 못하는, 쉴 새 없는",
+      "ipa": "/ˈrɛstləs/",
+      "synonyms": [
+        "fidgety",
+        "uneasy",
+        "active"
+      ],
+      "matchText": "restless",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The children grew restless during the long speech.",
+        "ko": "긴 연설 동안 아이들은 몸을 배배 꼬기 시작했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "scuttle",
+      "pos": "verb",
+      "meaningKo": "종종걸음으로 재빨리 달리다",
+      "ipa": "/ˈskʌtəl/",
+      "synonyms": [
+        "scurry",
+        "scamper",
+        "dash"
+      ],
+      "matchText": "scuttled",
+      "sentenceId": "s6",
+      "example": {
+        "en": "A crab scuttled across the sand.",
+        "ko": "게 한 마리가 모래 위를 재빠르게 지나갔다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "revive",
+      "pos": "verb",
+      "meaningKo": "의식을 되찾다, 되살아나다",
+      "ipa": "/rɪˈvaɪv/",
+      "synonyms": [
+        "come to",
+        "recover",
+        "wake up"
+      ],
+      "matchText": "revived",
+      "sentenceId": "s9",
+      "example": {
+        "en": "The fresh air helped him revive.",
+        "ko": "신선한 공기 덕분에 그는 정신을 차렸다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "This",
+          "role": "S",
+          "sub": false,
+          "ko": "이것은"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "the story",
+          "role": "C",
+          "sub": false,
+          "ko": "이야기"
+        },
+        {
+          "text": "of the great war",
+          "role": "M",
+          "sub": false,
+          "ko": "그 큰 전쟁의"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그 전쟁을)"
+        },
+        {
+          "text": "Rikki-tikki-tavi",
+          "role": "S",
+          "sub": true,
+          "ko": "리키티키타비가"
+        },
+        {
+          "text": "fought",
+          "role": "V",
+          "sub": true,
+          "ko": "싸웠다"
+        },
+        {
+          "text": "single-handed,",
+          "role": "M",
+          "sub": true,
+          "ko": "혼자 힘으로"
+        },
+        {
+          "text": "through the bath-rooms",
+          "role": "M",
+          "sub": true,
+          "ko": "욕실들을 누비며"
+        },
+        {
+          "text": "of the big bungalow",
+          "role": "M",
+          "sub": true,
+          "ko": "큰 방갈로의"
+        },
+        {
+          "text": "in Segowlee cantonment.",
+          "role": "M",
+          "sub": true,
+          "ko": "세고울리 주둔지에 있는"
+        }
+      ],
+      "skeleton": "This is the story",
+      "explanation": "This is the story의 2형식 문장이다. that 이하는 the great war를 꾸미는 관계사절로, that이 fought의 목적어 역할을 한다('리키티키타비가 싸운 그 전쟁')."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "Darzee,",
+          "role": "S",
+          "sub": false,
+          "ko": "다지가"
+        },
+        {
+          "text": "the Tailorbird,",
+          "role": "M",
+          "sub": false,
+          "ko": "재봉새인"
+        },
+        {
+          "text": "helped",
+          "role": "V",
+          "sub": false,
+          "ko": "도왔다"
+        },
+        {
+          "text": "him,",
+          "role": "O",
+          "sub": false,
+          "ko": "그를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "Chuchundra,",
+          "role": "S",
+          "sub": false,
+          "ko": "추춘드라가"
+        },
+        {
+          "text": "the muskrat,",
+          "role": "M",
+          "sub": false,
+          "ko": "사향쥐인"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그런데 그는"
+        },
+        {
+          "text": "never comes out",
+          "role": "V",
+          "sub": true,
+          "ko": "절대 나오지 않는다"
+        },
+        {
+          "text": "into the middle of the floor,",
+          "role": "M",
+          "sub": true,
+          "ko": "방바닥 한가운데로"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그러나"
+        },
+        {
+          "text": "always creeps round",
+          "role": "V",
+          "sub": true,
+          "ko": "늘 살금살금 돌아다닌다"
+        },
+        {
+          "text": "by the wall,",
+          "role": "M",
+          "sub": true,
+          "ko": "벽을 따라"
+        },
+        {
+          "text": "gave",
+          "role": "V",
+          "sub": false,
+          "ko": "주었다"
+        },
+        {
+          "text": "him",
+          "role": "IO",
+          "sub": false,
+          "ko": "그에게"
+        },
+        {
+          "text": "advice,",
+          "role": "O",
+          "sub": false,
+          "ko": "조언을"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "Rikki-tikki",
+          "role": "S",
+          "sub": false,
+          "ko": "리키티키가"
+        },
+        {
+          "text": "did",
+          "role": "V",
+          "sub": false,
+          "ko": "했다"
+        },
+        {
+          "text": "the real fighting.",
+          "role": "O",
+          "sub": false,
+          "ko": "진짜 싸움을"
+        }
+      ],
+      "skeleton": "Darzee helped him, and Chuchundra gave him advice, but Rikki-tikki did the real fighting",
+      "explanation": "세 개의 절이 and와 but으로 이어진다. 가운데 절은 주어 Chuchundra와 동사 gave 사이에 동격(the muskrat)과 관계사절(who ~ wall)이 길게 끼어 있어, 주어와 동사를 찾아 묶어 읽는 것이 핵심이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "He",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "found",
+          "role": "V",
+          "sub": false,
+          "ko": "발견했다"
+        },
+        {
+          "text": "a little wisp of grass",
+          "role": "O",
+          "sub": false,
+          "ko": "작은 풀 한 줌을"
+        },
+        {
+          "text": "floating there,",
+          "role": "OC",
+          "sub": false,
+          "ko": "거기 떠 있는"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "clung",
+          "role": "V",
+          "sub": false,
+          "ko": "매달렸다"
+        },
+        {
+          "text": "to it",
+          "role": "M",
+          "sub": false,
+          "ko": "그것에"
+        },
+        {
+          "text": "till",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~할 때까지"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "lost",
+          "role": "V",
+          "sub": true,
+          "ko": "잃었다"
+        },
+        {
+          "text": "his senses.",
+          "role": "O",
+          "sub": true,
+          "ko": "의식을"
+        }
+      ],
+      "skeleton": "He found a wisp floating, and clung to it",
+      "explanation": "found + 목적어 + -ing는 '~가 …하고 있는 것을 발견하다'의 5형식이다. 주어 He에 동사 found와 clung이 and로 이어지고, till절이 매달린 시간의 끝을 알려 준다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "관계부사 where: ~하는 곳",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "where he lived"
+      ],
+      "explanation": "where는 장소 명사(the burrow) 뒤에서 '그가 살던 (굴)'처럼 장소를 꾸민다. where 뒤에는 완전한 문장이 온다.",
+      "example": {
+        "en": "This is the house where I was born.",
+        "ko": "여기가 내가 태어난 집이다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "find + 목적어 + -ing: ~가 …하고 있는 것을 발견하다",
+      "tags": [
+        "분사"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "found a little wisp of grass floating"
+      ],
+      "explanation": "find 뒤에 목적어와 현재분사를 쓰면 '목적어가 ~하고 있는 것을 발견하다'라는 뜻이 된다. 풀 한 줌이 떠 있는 것을 발견한 것이다.",
+      "example": {
+        "en": "I found my brother sleeping on the sofa.",
+        "ko": "나는 동생이 소파에서 자고 있는 것을 발견했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "Let’s + 동사원형: ~하자",
+      "tags": [
+        "기타"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "Let’s have"
+      ],
+      "explanation": "Let’s(Let us의 줄임말) 뒤에 동사원형을 쓰면 '~하자'라는 제안이 된다.",
+      "example": {
+        "en": "Let’s go to the park after school.",
+        "ko": "방과 후에 공원에 가자."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이, 이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "ko": "이야기",
+      "form": null,
+      "synonyms": [
+        "tale"
+      ],
+      "ipa": "/ˈstɔːri/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 대단한",
+      "form": null,
+      "synonyms": [
+        "big",
+        "mighty"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "war": {
+      "lemma": "war",
+      "pos": "noun",
+      "ko": "전쟁",
+      "form": null,
+      "synonyms": [
+        "battle",
+        "fight"
+      ],
+      "ipa": "/wɔːr/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것; ~라는 것; ~하는 (관계사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "rikki-tikki-tavi": {
+      "lemma": "Rikki-tikki-tavi",
+      "pos": "proper-noun",
+      "ko": "리키티키타비 (주인공 몽구스 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "fought": {
+      "lemma": "fight",
+      "pos": "verb",
+      "ko": "싸웠다",
+      "form": "과거형",
+      "synonyms": [
+        "battled"
+      ],
+      "ipa": "/fɔːt/"
+    },
+    "single-handed": {
+      "lemma": "single-handed",
+      "pos": "adverb",
+      "ko": "혼자 힘으로",
+      "form": null,
+      "synonyms": [
+        "alone",
+        "unaided"
+      ],
+      "ipa": "/ˈsɪŋɡəl-ˈhændəd/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 통과하여, ~을 지나",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "bath-rooms": {
+      "lemma": "bathroom",
+      "pos": "noun",
+      "ko": "욕실",
+      "form": "복수형",
+      "synonyms": [
+        "washrooms"
+      ],
+      "ipa": "/bæθ-ruːmz/"
+    },
+    "big": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "large"
+      ],
+      "ipa": "/bɪɡ/"
+    },
+    "bungalow": {
+      "lemma": "bungalow",
+      "pos": "noun",
+      "ko": "방갈로 (단층 주택)",
+      "form": null,
+      "synonyms": [
+        "cottage",
+        "house"
+      ],
+      "ipa": "/ˈbʌŋɡəˌloʊ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "segowlee": {
+      "lemma": "Segowlee",
+      "pos": "proper-noun",
+      "ko": "세고울리 (인도의 지명)",
+      "form": null,
+      "ipa": null
+    },
+    "cantonment": {
+      "lemma": "cantonment",
+      "pos": "noun",
+      "ko": "(인도의 영국군) 주둔지",
+      "form": null,
+      "synonyms": [
+        "camp",
+        "garrison"
+      ],
+      "ipa": null
+    },
+    "darzee": {
+      "lemma": "Darzee",
+      "pos": "proper-noun",
+      "ko": "다지 (재봉새 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "tailorbird": {
+      "lemma": "tailorbird",
+      "pos": "noun",
+      "ko": "재봉새 (나뭇잎을 꿰매 둥지를 짓는 새)",
+      "form": null,
+      "ipa": null
+    },
+    "helped": {
+      "lemma": "help",
+      "pos": "verb",
+      "ko": "도왔다",
+      "form": "과거형",
+      "synonyms": [
+        "assisted",
+        "aided"
+      ],
+      "ipa": "/hɛlpt/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "chuchundra": {
+      "lemma": "Chuchundra",
+      "pos": "proper-noun",
+      "ko": "추춘드라 (사향쥐 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "muskrat": {
+      "lemma": "muskrat",
+      "pos": "noun",
+      "ko": "사향쥐",
+      "form": null,
+      "ipa": "/ˈmʌˌskræt/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "누구; ~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "comes": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다, 나오다",
+      "form": "3인칭 단수",
+      "ipa": "/kʌmz/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "noun",
+      "ko": "한가운데",
+      "form": null,
+      "synonyms": [
+        "center"
+      ],
+      "ipa": "/ˈmɪdəl/"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "ko": "바닥",
+      "form": null,
+      "synonyms": [
+        "ground"
+      ],
+      "ipa": "/flɔːr/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "항상",
+      "form": null,
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "creeps": {
+      "lemma": "creep",
+      "pos": "verb",
+      "ko": "살금살금 기다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "crawls",
+        "sneaks"
+      ],
+      "ipa": "/kriːps/"
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "adverb",
+      "ko": "이리저리, 빙 돌아",
+      "form": null,
+      "synonyms": [
+        "around"
+      ],
+      "ipa": "/raʊnd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해, ~함으로써, ~ 옆에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "wall": {
+      "lemma": "wall",
+      "pos": "noun",
+      "ko": "벽",
+      "form": null,
+      "ipa": "/wɔːl/"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주었다",
+      "form": "과거형",
+      "synonyms": [
+        "offered"
+      ],
+      "ipa": "/ɡeɪv/"
+    },
+    "advice": {
+      "lemma": "advice",
+      "pos": "noun",
+      "ko": "조언, 충고",
+      "form": null,
+      "synonyms": [
+        "counsel",
+        "tips"
+      ],
+      "ipa": "/ædˈvaɪs/"
+    },
+    "rikki-tikki": {
+      "lemma": "Rikki-tikki",
+      "pos": "proper-noun",
+      "ko": "리키티키 (리키티키타비의 줄임 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "했다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "real": {
+      "lemma": "real",
+      "pos": "adjective",
+      "ko": "진짜의",
+      "form": null,
+      "synonyms": [
+        "actual",
+        "true"
+      ],
+      "ipa": "/riːl/"
+    },
+    "fighting": {
+      "lemma": "fighting",
+      "pos": "noun",
+      "ko": "싸움",
+      "form": null,
+      "synonyms": [
+        "combat",
+        "battle"
+      ],
+      "ipa": "/ˈfaɪtɪŋ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "mongoose": {
+      "lemma": "mongoose",
+      "pos": "noun",
+      "ko": "몽구스 (뱀을 잡는 작은 동물)",
+      "form": null,
+      "ipa": "/ˈmɑːŋɡus/"
+    },
+    "rather": {
+      "lemma": "rather",
+      "pos": "adverb",
+      "ko": "약간, 꽤",
+      "form": null,
+      "synonyms": [
+        "somewhat",
+        "fairly"
+      ],
+      "ipa": "/ˈræðər/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~처럼, ~ 같은",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "cat": {
+      "lemma": "cat",
+      "pos": "noun",
+      "ko": "고양이",
+      "form": null,
+      "ipa": "/kæt/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "fur": {
+      "lemma": "fur",
+      "pos": "noun",
+      "ko": "털",
+      "form": null,
+      "synonyms": [
+        "coat",
+        "hair"
+      ],
+      "ipa": "/fɜːr/"
+    },
+    "tail": {
+      "lemma": "tail",
+      "pos": "noun",
+      "ko": "꼬리",
+      "form": null,
+      "ipa": "/teɪl/"
+    },
+    "quite": {
+      "lemma": "quite",
+      "pos": "adverb",
+      "ko": "아주, 꽤",
+      "form": null,
+      "synonyms": [
+        "very",
+        "fully"
+      ],
+      "ipa": "/kwaɪt/"
+    },
+    "weasel": {
+      "lemma": "weasel",
+      "pos": "noun",
+      "ko": "족제비",
+      "form": null,
+      "ipa": "/ˈwiːzəl/"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리",
+      "form": null,
+      "ipa": "/hɛd/"
+    },
+    "habits": {
+      "lemma": "habit",
+      "pos": "noun",
+      "ko": "습성, 버릇",
+      "form": "복수형",
+      "synonyms": [
+        "ways",
+        "behavior"
+      ],
+      "ipa": "/ˈhæbəts/"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈",
+      "form": "복수형",
+      "ipa": "/aɪz/"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "noun",
+      "ko": "끝",
+      "form": null,
+      "synonyms": [
+        "tip"
+      ],
+      "ipa": "/ɛnd/"
+    },
+    "restless": {
+      "lemma": "restless",
+      "pos": "adjective",
+      "ko": "쉴 새 없이 움직이는",
+      "form": null,
+      "synonyms": [
+        "fidgety",
+        "active"
+      ],
+      "ipa": "/ˈrɛstləs/"
+    },
+    "nose": {
+      "lemma": "nose",
+      "pos": "noun",
+      "ko": "코",
+      "form": null,
+      "synonyms": [
+        "snout"
+      ],
+      "ipa": "/noʊz/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "pink": {
+      "lemma": "pink",
+      "pos": "adjective",
+      "ko": "분홍색의",
+      "form": null,
+      "ipa": "/pɪŋk/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "scratch": {
+      "lemma": "scratch",
+      "pos": "verb",
+      "ko": "긁다",
+      "form": null,
+      "synonyms": [
+        "scrape"
+      ],
+      "ipa": "/skrætʃ/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": "재귀대명사",
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "anywhere": {
+      "lemma": "anywhere",
+      "pos": "adverb",
+      "ko": "어디든",
+      "form": null,
+      "ipa": "/ˈɛniˌwɛr/"
+    },
+    "pleased": {
+      "lemma": "please",
+      "pos": "verb",
+      "ko": "원했다, 마음에 들었다",
+      "form": "과거형",
+      "synonyms": [
+        "liked",
+        "wished"
+      ],
+      "ipa": "/pliːzd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤 ~이든, 아무",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "leg": {
+      "lemma": "leg",
+      "pos": "noun",
+      "ko": "다리",
+      "form": null,
+      "synonyms": [
+        "limb"
+      ],
+      "ipa": "/lɛɡ/"
+    },
+    "front": {
+      "lemma": "front",
+      "pos": "adjective",
+      "ko": "앞쪽의",
+      "form": null,
+      "synonyms": [
+        "fore"
+      ],
+      "ipa": "/frʌnt/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adjective",
+      "ko": "뒤쪽의",
+      "form": null,
+      "synonyms": [
+        "rear",
+        "hind"
+      ],
+      "ipa": "/bæk/"
+    },
+    "chose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "ko": "골랐다, 원했다",
+      "form": "과거형",
+      "synonyms": [
+        "picked",
+        "wanted"
+      ],
+      "ipa": "/tʃoʊz/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; (to부정사) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "쓰다, 사용하다",
+      "form": null,
+      "synonyms": [
+        "employ"
+      ],
+      "ipa": "/juːs/"
+    },
+    "fluff": {
+      "lemma": "fluff",
+      "pos": "verb",
+      "ko": "(fluff up) 부풀리다",
+      "form": null,
+      "synonyms": [
+        "puff up"
+      ],
+      "ipa": "/flʌf/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(fluff up) 부풀게",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "till": {
+      "lemma": "till",
+      "pos": "conjunction",
+      "ko": "~할 때까지",
+      "form": null,
+      "ipa": "/tɪl/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "~처럼 보였다",
+      "form": "과거형",
+      "synonyms": [
+        "seemed",
+        "appeared"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "bottle": {
+      "lemma": "bottle",
+      "pos": "noun",
+      "ko": "병",
+      "form": null,
+      "ipa": "/ˈbɑːtəl/"
+    },
+    "brush": {
+      "lemma": "brush",
+      "pos": "noun",
+      "ko": "솔, 브러시 (bottle brush: 병 닦는 솔)",
+      "form": null,
+      "ipa": "/brʌʃ/"
+    },
+    "cry": {
+      "lemma": "cry",
+      "pos": "noun",
+      "ko": "함성, 외침",
+      "form": null,
+      "synonyms": [
+        "shout",
+        "call"
+      ],
+      "ipa": "/kraɪ/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~처럼, ~로서, ~할 때",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "scuttled": {
+      "lemma": "scuttle",
+      "pos": "verb",
+      "ko": "재빨리 달렸다",
+      "form": "과거형",
+      "synonyms": [
+        "scurried",
+        "dashed"
+      ],
+      "ipa": "/ˈskʌtəld/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴",
+      "form": null,
+      "synonyms": [
+        "tall"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "grass": {
+      "lemma": "grass",
+      "pos": "noun",
+      "ko": "풀",
+      "form": null,
+      "ipa": "/ɡræs/"
+    },
+    "rikk-tikk-tikki-tikki-tchk": {
+      "lemma": "Rikk-tikk-tikki-tikki-tchk",
+      "pos": "interjection",
+      "ko": "릭-틱-티키-티키-치크 (리키티키의 함성 소리)",
+      "form": null,
+      "ipa": null
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나; (앞에 나온) 것, 사람",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "ko": "한창인 (high summer: 한여름)",
+      "form": null,
+      "synonyms": [
+        "peak"
+      ],
+      "ipa": "/haɪ/"
+    },
+    "summer": {
+      "lemma": "summer",
+      "pos": "noun",
+      "ko": "여름",
+      "form": null,
+      "ipa": "/ˈsʌmər/"
+    },
+    "flood": {
+      "lemma": "flood",
+      "pos": "noun",
+      "ko": "홍수",
+      "form": null,
+      "synonyms": [
+        "deluge",
+        "torrent"
+      ],
+      "ipa": "/flʌd/"
+    },
+    "washed": {
+      "lemma": "wash",
+      "pos": "verb",
+      "ko": "(물이) 쓸어 갔다",
+      "form": "과거형",
+      "synonyms": [
+        "swept",
+        "carried"
+      ],
+      "ipa": "/wɑːʃt/"
+    },
+    "burrow": {
+      "lemma": "burrow",
+      "pos": "noun",
+      "ko": "(동물의) 굴",
+      "form": null,
+      "synonyms": [
+        "hole",
+        "den"
+      ],
+      "ipa": "/ˈbɜːroʊ/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "~하는 곳(에서), 어디",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살았다",
+      "form": "과거형",
+      "synonyms": [
+        "dwelt"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "father": {
+      "lemma": "father",
+      "pos": "noun",
+      "ko": "아버지",
+      "form": null,
+      "synonyms": [
+        "dad"
+      ],
+      "ipa": "/ˈfɑːðər/"
+    },
+    "mother": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "어머니",
+      "form": null,
+      "synonyms": [
+        "mom"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "실어 날랐다",
+      "form": "과거형",
+      "synonyms": [
+        "swept",
+        "bore"
+      ],
+      "ipa": "/ˈkɛrid/"
+    },
+    "kicking": {
+      "lemma": "kick",
+      "pos": "verb",
+      "ko": "발버둥 치며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "struggling"
+      ],
+      "ipa": "/ˈkɪkɪŋ/"
+    },
+    "clucking": {
+      "lemma": "cluck",
+      "pos": "verb",
+      "ko": "꽥꽥 소리 내며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "squawking"
+      ],
+      "ipa": "/ˈklʌkɪŋ/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로; ~을 따라",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "roadside": {
+      "lemma": "roadside",
+      "pos": "adjective",
+      "ko": "길가의",
+      "form": null,
+      "synonyms": [
+        "wayside"
+      ],
+      "ipa": "/ˈroʊdˌsaɪd/"
+    },
+    "ditch": {
+      "lemma": "ditch",
+      "pos": "noun",
+      "ko": "도랑",
+      "form": null,
+      "synonyms": [
+        "trench",
+        "channel"
+      ],
+      "ipa": "/dɪtʃ/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "발견했다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "wisp": {
+      "lemma": "wisp",
+      "pos": "noun",
+      "ko": "(풀·머리카락 등의) 작은 묶음, 한 줌",
+      "form": null,
+      "synonyms": [
+        "tuft",
+        "bit"
+      ],
+      "ipa": "/wɪsp/"
+    },
+    "floating": {
+      "lemma": "float",
+      "pos": "verb",
+      "ko": "떠 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "drifting"
+      ],
+      "ipa": "/ˈfloʊtɪŋ/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에; (there + be) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "clung": {
+      "lemma": "cling",
+      "pos": "verb",
+      "ko": "매달렸다",
+      "form": "과거형",
+      "synonyms": [
+        "held on",
+        "grasped"
+      ],
+      "ipa": "/klʌŋ/"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "ko": "잃었다",
+      "form": "과거형",
+      "ipa": "/lɔːst/"
+    },
+    "senses": {
+      "lemma": "sense",
+      "pos": "noun",
+      "ko": "(lose one's senses) 의식, 제정신",
+      "form": "복수형",
+      "synonyms": [
+        "consciousness"
+      ],
+      "ipa": "/ˈsɛnsɪz/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "revived": {
+      "lemma": "revive",
+      "pos": "verb",
+      "ko": "정신을 차렸다",
+      "form": "과거형",
+      "synonyms": [
+        "came to",
+        "recovered"
+      ],
+      "ipa": "/rɪˈvaɪvd/"
+    },
+    "lying": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "누워 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "resting"
+      ],
+      "ipa": "/ˈlaɪɪŋ/"
+    },
+    "hot": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "ko": "뜨거운",
+      "form": null,
+      "synonyms": [
+        "burning"
+      ],
+      "ipa": "/hɑːt/"
+    },
+    "sun": {
+      "lemma": "sun",
+      "pos": "noun",
+      "ko": "햇볕, 태양",
+      "form": null,
+      "synonyms": [
+        "sunshine"
+      ],
+      "ipa": "/sʌn/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "garden": {
+      "lemma": "garden",
+      "pos": "noun",
+      "ko": "정원",
+      "form": null,
+      "synonyms": [
+        "yard"
+      ],
+      "ipa": "/ˈɡɑːrdən/"
+    },
+    "path": {
+      "lemma": "path",
+      "pos": "noun",
+      "ko": "길, 오솔길",
+      "form": null,
+      "synonyms": [
+        "walkway",
+        "track"
+      ],
+      "ipa": "/pæθ/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "draggled": {
+      "lemma": "draggled",
+      "pos": "adjective",
+      "ko": "흠뻑 젖고 더러워진",
+      "form": null,
+      "synonyms": [
+        "bedraggled",
+        "soaked"
+      ],
+      "ipa": null
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "ko": "정말로, 참으로",
+      "form": null,
+      "ipa": "/ˌɪnˈdiːd/"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "작은, 어린",
+      "form": null,
+      "synonyms": [
+        "little",
+        "young"
+      ],
+      "ipa": "/smɔːl/"
+    },
+    "boy": {
+      "lemma": "boy",
+      "pos": "noun",
+      "ko": "소년",
+      "form": null,
+      "synonyms": [
+        "lad",
+        "kid"
+      ],
+      "ipa": "/bɔɪ/"
+    },
+    "saying": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하는",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈseɪɪŋ/"
+    },
+    "here's": {
+      "lemma": "here is",
+      "pos": "adverb",
+      "ko": "여기 ~이 있다",
+      "form": "줄임말",
+      "ipa": "/hɪrz/"
+    },
+    "dead": {
+      "lemma": "dead",
+      "pos": "adjective",
+      "ko": "죽은",
+      "form": null,
+      "synonyms": [
+        "lifeless"
+      ],
+      "ipa": "/dɛd/"
+    },
+    "let's": {
+      "lemma": "let us",
+      "pos": "verb",
+      "ko": "~하자",
+      "form": "줄임말",
+      "ipa": "/lɛts/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다; (완료) ~했다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "funeral": {
+      "lemma": "funeral",
+      "pos": "noun",
+      "ko": "장례식",
+      "form": null,
+      "synonyms": [
+        "burial"
+      ],
+      "ipa": "/ˈfjuːnərəl/"
+    }
+  }
+}

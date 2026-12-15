@@ -1,0 +1,1569 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-16-L3",
+  "date": "2026-12-16",
+  "level": 3,
+  "title": "A Dog's Tale",
+  "titleKo": "어느 개 이야기",
+  "genre": "short-story",
+  "tags": [
+    "Mark Twain",
+    "short-story",
+    "humor",
+    "dog"
+  ],
+  "source": {
+    "work": "A Dog's Tale",
+    "author": "Mark Twain",
+    "translator": null,
+    "year": 1903,
+    "edition": "Project Gutenberg #3174",
+    "url": "https://www.gutenberg.org/ebooks/3174",
+    "license": "public-domain",
+    "excerptNote": "'A Dog's Tale'(「어느 개 이야기」, 1903년 발표) 1장 첫 단락의 앞 여덟 문장 (‘My father was a St. Bernard…’부터 ‘…whereas he had thought it was going to be she.’까지, 224단어). 개인 화자가 어려운 말을 주워듣고 뽐내던 어머니를 소개하는 대목으로, 원문 단락은 이 뒤로도 길게 이어지지만 레벨 3 분량에 맞춰 여기서 끊음. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg3174.txt)에서 가져왔고 줄바꿈만 공백 하나로 이었으며 문장 사이 두 칸 띄어쓰기는 한 칸으로 맞춤. 쌍점·세미콜론 등 구두점은 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/dogstale_2008-06-18_librivox/adogstale_01_twain.mp3",
+    "mp3Low": "https://www.archive.org/download/dogstale_2008-06-18_librivox/adogstale_01_twain_64kb.mp3",
+    "pageUrl": "https://librivox.org/a-dogs-tale-by-mark-twain/",
+    "reader": "Aaron Elliott",
+    "durationSec": 429,
+    "startSec": 20,
+    "endSec": 115,
+    "note": "LibriVox A Dog's Tale, 트랙 1 'Chapter 1'(전체 7:09, 낭독 Aaron Elliott). 지문은 안내 멘트·제목 뒤 1장 첫머리로, 약 0:20~1:55 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 224,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "우리 아버지는 세인트버나드였고 어머니는 콜리였지만, 나는 장로교도다. 이건 어머니가 내게 해 준 말이고, 나는 이런 미묘한 구별을 직접 알지는 못한다. 나에게 그것들은 그저 아무 뜻도 없는 멋지고 거창한 말일 뿐이다. 어머니는 그런 말을 좋아했다. 그런 말을 입에 올리고, 다른 개들이 어떻게 저렇게 많이 배웠을까 궁금해하듯 놀라고 부러워하는 모습을 보기를 좋아했다. 하지만 사실 그것은 진짜 교양이 아니라 그저 겉치레였다. 어머니는 손님이 왔을 때 식당과 응접실에서 귀 기울여 듣거나, 아이들을 따라 주일학교에 가서 거기서 들으며 그 말들을 얻었다. 그리고 거창한 말을 들을 때마다 혼자 여러 번 되뇌어서, 동네에 개들의 모임이 열릴 때까지 기억해 두었다가 그때 그 말을 써먹어, 작은 강아지부터 마스티프까지 모두를 놀라게 하고 쩔쩔매게 만들었다. 그것이 어머니가 들인 모든 수고에 대한 보상이었다. 낯선 개가 있으면 그는 거의 틀림없이 의심을 품었고, 한숨 돌리고 나면 어머니에게 그게 무슨 뜻이냐고 물었다. 그러면 어머니는 늘 그에게 뜻을 말해 주었다. 그는 그럴 거라고는 전혀 예상하지 못하고 어머니를 골탕 먹이려고 했던 것이라, 어머니가 뜻을 말해 주면 창피해지는 쪽은 그였다. 그는 그게 어머니일 거라고 생각했는데 말이다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "My father was a St. Bernard, my mother was a collie, but I am a Presbyterian.",
+      "ko": "우리 아버지는 세인트버나드였고 어머니는 콜리였지만, 나는 장로교도다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "This is what my mother told me, I do not know these nice distinctions myself.",
+      "ko": "이건 어머니가 내게 해 준 말이고, 나는 이런 미묘한 구별을 직접 알지는 못한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "To me they are only fine large words meaning nothing.",
+      "ko": "나에게 그것들은 그저 아무 뜻도 없는 멋지고 거창한 말일 뿐이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "My mother had a fondness for such; she liked to say them, and see other dogs look surprised and envious, as wondering how she got so much education.",
+      "ko": "어머니는 그런 말을 좋아했다. 그런 말을 입에 올리고, 다른 개들이 어떻게 저렇게 많이 배웠을까 궁금해하듯 놀라고 부러워하는 모습을 보기를 좋아했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "But, indeed, it was not real education; it was only show: she got the words by listening in the dining-room and drawing-room when there was company, and by going with the children to Sunday-school and listening there; and whenever she heard a large word she said it over to herself many times, and so was able to keep it until there was a dogmatic gathering in the neighborhood, then she would get it off, and surprise and distress them all, from pocket-pup to mastiff, which rewarded her for all her trouble.",
+      "ko": "하지만 사실 그것은 진짜 교양이 아니라 그저 겉치레였다. 어머니는 손님이 왔을 때 식당과 응접실에서 귀 기울여 듣거나, 아이들을 따라 주일학교에 가서 거기서 들으며 그 말들을 얻었다. 그리고 거창한 말을 들을 때마다 혼자 여러 번 되뇌어서, 동네에 개들의 모임이 열릴 때까지 기억해 두었다가 그때 그 말을 써먹어, 작은 강아지부터 마스티프까지 모두를 놀라게 하고 쩔쩔매게 만들었다. 그것이 어머니가 들인 모든 수고에 대한 보상이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "If there was a stranger he was nearly sure to be suspicious, and when he got his breath again he would ask her what it meant.",
+      "ko": "낯선 개가 있으면 그는 거의 틀림없이 의심을 품었고, 한숨 돌리고 나면 어머니에게 그게 무슨 뜻이냐고 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p1",
+      "en": "And she always told him.",
+      "ko": "그러면 어머니는 늘 그에게 뜻을 말해 주었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p1",
+      "en": "He was never expecting this but thought he would catch her; so when she told him, he was the one that looked ashamed, whereas he had thought it was going to be she.",
+      "ko": "그는 그럴 거라고는 전혀 예상하지 못하고 어머니를 골탕 먹이려고 했던 것이라, 어머니가 뜻을 말해 주면 창피해지는 쪽은 그였다. 그는 그게 어머니일 거라고 생각했는데 말이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "distinction",
+      "pos": "noun",
+      "meaningKo": "구별, 차이",
+      "ipa": "/dɪˈstɪŋkʃən/",
+      "synonyms": [
+        "difference",
+        "contrast"
+      ],
+      "matchText": "distinctions",
+      "sentenceId": "s2",
+      "example": {
+        "en": "There is a clear distinction between the two words.",
+        "ko": "두 단어 사이에는 분명한 차이가 있다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "fondness",
+      "pos": "noun",
+      "meaningKo": "좋아함, 애호",
+      "ipa": "/ˈfɑːndnəs/",
+      "synonyms": [
+        "liking",
+        "love",
+        "taste"
+      ],
+      "matchText": "fondness",
+      "sentenceId": "s4",
+      "example": {
+        "en": "He has a fondness for old movies.",
+        "ko": "그는 옛날 영화를 좋아한다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "envious",
+      "pos": "adjective",
+      "meaningKo": "부러워하는, 샘내는",
+      "ipa": "/ˈɛnviəs/",
+      "synonyms": [
+        "jealous",
+        "covetous"
+      ],
+      "matchText": "envious",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Everyone was envious of her new bike.",
+        "ko": "모두가 그녀의 새 자전거를 부러워했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "suspicious",
+      "pos": "adjective",
+      "meaningKo": "의심하는, 수상쩍게 여기는",
+      "ipa": "/səˈspɪʃəs/",
+      "synonyms": [
+        "doubtful",
+        "distrustful",
+        "wary"
+      ],
+      "matchText": "suspicious",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The guard was suspicious of the stranger.",
+        "ko": "경비원은 그 낯선 사람을 수상하게 여겼다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "ashamed",
+      "pos": "adjective",
+      "meaningKo": "부끄러운, 창피한",
+      "ipa": "/əˈʃeɪmd/",
+      "synonyms": [
+        "embarrassed",
+        "humiliated"
+      ],
+      "matchText": "ashamed",
+      "sentenceId": "s8",
+      "example": {
+        "en": "I felt ashamed of my rude words.",
+        "ko": "나는 내 무례한 말이 부끄러웠다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "To me",
+          "role": "M",
+          "sub": false,
+          "ko": "나에게"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그것들은"
+        },
+        {
+          "text": "are",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "only",
+          "role": "M",
+          "sub": false,
+          "ko": "그저"
+        },
+        {
+          "text": "fine large words",
+          "role": "C",
+          "sub": false,
+          "ko": "멋지고 거창한 말"
+        },
+        {
+          "text": "meaning nothing.",
+          "role": "M",
+          "sub": false,
+          "ko": "아무 뜻도 없는"
+        }
+      ],
+      "skeleton": "they are words",
+      "explanation": "they가 주어, are가 동사, words가 보어인 2형식 문장이다. meaning nothing은 현재분사구로 words를 뒤에서 꾸며 '아무것도 뜻하지 않는 말'이 된다. To me는 '내 입장에서는'이라는 수식어."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "If",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "만약"
+        },
+        {
+          "text": "there was",
+          "role": "V",
+          "sub": true,
+          "ko": "있으면"
+        },
+        {
+          "text": "a stranger",
+          "role": "S",
+          "sub": true,
+          "ko": "낯선 개가"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "nearly sure",
+          "role": "C",
+          "sub": false,
+          "ko": "거의 틀림없이"
+        },
+        {
+          "text": "to be suspicious,",
+          "role": "C",
+          "sub": false,
+          "ko": "의심하는 상태가 될 것이"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~할 때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "got",
+          "role": "V",
+          "sub": true,
+          "ko": "되찾다"
+        },
+        {
+          "text": "his breath",
+          "role": "O",
+          "sub": true,
+          "ko": "숨을"
+        },
+        {
+          "text": "again",
+          "role": "M",
+          "sub": true,
+          "ko": "다시"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "would ask",
+          "role": "V",
+          "sub": false,
+          "ko": "묻곤 했다"
+        },
+        {
+          "text": "her",
+          "role": "IO",
+          "sub": false,
+          "ko": "그녀에게"
+        },
+        {
+          "text": "what it meant.",
+          "role": "O",
+          "sub": false,
+          "ko": "그게 무슨 뜻인지"
+        }
+      ],
+      "skeleton": "he was sure to be ~, and he would ask her what ~",
+      "explanation": "If절과 when절은 각각 조건과 때를 나타내는 종속절이다. 주절 두 개가 and로 이어지는데, 뒤 주절은 ask + 사람(her) + 명사절(what it meant)의 4형식 구조다. would는 과거의 반복된 습관 '~하곤 했다'."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "He",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "was never expecting",
+          "role": "V",
+          "sub": false,
+          "ko": "전혀 예상하지 못하고 있었다"
+        },
+        {
+          "text": "this",
+          "role": "O",
+          "sub": false,
+          "ko": "이것을"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "thought",
+          "role": "V",
+          "sub": false,
+          "ko": "생각했다"
+        },
+        {
+          "text": "he would catch her;",
+          "role": "O",
+          "sub": false,
+          "ko": "그녀를 골탕 먹일 거라고"
+        },
+        {
+          "text": "so",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "when she told him,",
+          "role": "M",
+          "sub": false,
+          "ko": "그녀가 그에게 말해 주면"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "the one",
+          "role": "C",
+          "sub": false,
+          "ko": "그 사람"
+        },
+        {
+          "text": "that looked ashamed,",
+          "role": "M",
+          "sub": true,
+          "ko": "창피해 보이는"
+        },
+        {
+          "text": "whereas",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "반면에"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "had thought",
+          "role": "V",
+          "sub": true,
+          "ko": "생각했었다"
+        },
+        {
+          "text": "it was going to be she.",
+          "role": "O",
+          "sub": true,
+          "ko": "그게 그녀일 거라고"
+        }
+      ],
+      "skeleton": "He was never expecting this but thought ~; so he was the one",
+      "explanation": "세미콜론 앞은 주어 He에 동사 was expecting과 thought가 but으로 이어진다. 뒤쪽 핵심은 he was the one(그가 바로 그 사람이었다)이고, that looked ashamed가 the one을 꾸미는 관계사절이다. whereas는 '반면에'로 예상과 결과를 대비한다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "would: 과거의 습관 (~하곤 했다)",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "would ask"
+      ],
+      "explanation": "would는 과거에 되풀이해서 일어난 일을 나타낼 때 '~하곤 했다'라는 뜻이 된다. 낯선 개가 있을 때마다 늘 그렇게 물었다는 뜻이다.",
+      "example": {
+        "en": "When I was young, my grandfather would read me stories.",
+        "ko": "내가 어렸을 때 할아버지는 내게 이야기를 읽어 주시곤 했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "by + 동명사: ~함으로써",
+      "tags": [
+        "동명사",
+        "전치사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "by listening",
+        "by going"
+      ],
+      "explanation": "전치사 by 뒤에 동명사(-ing)를 쓰면 '~함으로써, ~해서'라는 수단·방법을 나타낸다. 어머니가 어려운 말을 얻은 방법이 듣기와 주일학교 가기였다는 뜻이다.",
+      "example": {
+        "en": "You can improve your English by reading every day.",
+        "ko": "매일 읽음으로써 영어 실력을 늘릴 수 있다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "be sure to + 동사원형: 틀림없이 ~하다",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "sure to be suspicious"
+      ],
+      "explanation": "be sure to do는 '틀림없이 ~할 것이다'라는 확신을 나타낸다. nearly가 붙어 '거의 틀림없이'가 되었다.",
+      "example": {
+        "en": "If you leave the door open, the cat is sure to run out.",
+        "ko": "문을 열어 두면 고양이가 틀림없이 뛰쳐나갈 것이다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "father": {
+      "lemma": "father",
+      "pos": "noun",
+      "ko": "아버지",
+      "form": null,
+      "synonyms": [
+        "dad"
+      ],
+      "ipa": "/ˈfɑːðər/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "st": {
+      "lemma": "St.",
+      "pos": "proper-noun",
+      "ko": "세인트 (St. Bernard의 일부)",
+      "form": "줄임말",
+      "ipa": "/striːt/"
+    },
+    "bernard": {
+      "lemma": "Bernard",
+      "pos": "proper-noun",
+      "ko": "버나드 (St. Bernard: 세인트버나드, 큰 구조견 품종)",
+      "form": null,
+      "ipa": "/bərˈnɑːrd/"
+    },
+    "mother": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "어머니",
+      "form": null,
+      "synonyms": [
+        "mom"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "collie": {
+      "lemma": "collie",
+      "pos": "noun",
+      "ko": "콜리 (양치기 개 품종)",
+      "form": null,
+      "synonyms": [
+        "sheepdog"
+      ],
+      "ipa": "/ˈkɑːli/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재형",
+      "ipa": "/æm/"
+    },
+    "presbyterian": {
+      "lemma": "Presbyterian",
+      "pos": "proper-noun",
+      "ko": "장로교도 (개 품종처럼 말한 농담)",
+      "form": null,
+      "ipa": "/ˌprɛsbɪˈtɪriən/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이, 이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇; ~하는 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말했다, 알려 주었다",
+      "form": "과거형",
+      "synonyms": [
+        "said",
+        "informed"
+      ],
+      "ipa": "/toʊld/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "these": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이것들, 이",
+      "form": "복수형",
+      "ipa": "/ðiːz/"
+    },
+    "nice": {
+      "lemma": "nice",
+      "pos": "adjective",
+      "ko": "미묘한, 세밀한",
+      "form": null,
+      "synonyms": [
+        "subtle",
+        "fine"
+      ],
+      "ipa": "/naɪs/"
+    },
+    "distinctions": {
+      "lemma": "distinction",
+      "pos": "noun",
+      "ko": "구별, 차이",
+      "form": "복수형",
+      "synonyms": [
+        "differences"
+      ],
+      "ipa": "/dɪˈstɪŋkʃənz/"
+    },
+    "myself": {
+      "lemma": "myself",
+      "pos": "pronoun",
+      "ko": "나 자신",
+      "form": "재귀대명사",
+      "ipa": "/ˌmaɪˈsɛlf/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; (to부정사) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은, 그것들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "단지, 오직",
+      "form": null,
+      "ipa": "/ˈoʊnli/"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "멋진, 훌륭한",
+      "form": null,
+      "synonyms": [
+        "splendid",
+        "grand"
+      ],
+      "ipa": "/faɪn/"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "(말이) 거창한, 큰",
+      "form": null,
+      "synonyms": [
+        "big",
+        "grand"
+      ],
+      "ipa": "/lɑːrdʒ/"
+    },
+    "words": {
+      "lemma": "word",
+      "pos": "noun",
+      "ko": "말, 단어",
+      "form": "복수형",
+      "synonyms": [
+        "terms"
+      ],
+      "ipa": "/wɜːrdz/"
+    },
+    "meaning": {
+      "lemma": "mean",
+      "pos": "verb",
+      "ko": "~을 뜻하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "signifying"
+      ],
+      "ipa": "/ˈmiːnɪŋ/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~ 아니다",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다; 가졌다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "fondness": {
+      "lemma": "fondness",
+      "pos": "noun",
+      "ko": "좋아함, 애호",
+      "form": null,
+      "synonyms": [
+        "liking",
+        "love"
+      ],
+      "ipa": "/ˈfɑːndnəs/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~에 대해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "pronoun",
+      "ko": "그런 것 (그런 말)",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "liked": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "좋아했다",
+      "form": "과거형",
+      "synonyms": [
+        "enjoyed",
+        "loved"
+      ],
+      "ipa": "/laɪkt/"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "speak",
+        "utter"
+      ],
+      "ipa": "/seɪ/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을, 그것들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": null,
+      "synonyms": [
+        "watch",
+        "notice"
+      ],
+      "ipa": "/siː/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른 (것)",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "dogs": {
+      "lemma": "dog",
+      "pos": "noun",
+      "ko": "개",
+      "form": "복수형",
+      "synonyms": [
+        "hounds"
+      ],
+      "ipa": "/dɑːɡz/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "~해 보이다",
+      "form": null,
+      "synonyms": [
+        "appear",
+        "seem"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "surprised": {
+      "lemma": "surprised",
+      "pos": "adjective",
+      "ko": "놀란",
+      "form": null,
+      "synonyms": [
+        "astonished",
+        "amazed"
+      ],
+      "ipa": "/sərˈpraɪzd/"
+    },
+    "envious": {
+      "lemma": "envious",
+      "pos": "adjective",
+      "ko": "부러워하는",
+      "form": null,
+      "synonyms": [
+        "jealous"
+      ],
+      "ipa": "/ˈɛnviəs/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~처럼, ~로서, ~할 때",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "wondering": {
+      "lemma": "wonder",
+      "pos": "verb",
+      "ko": "궁금해하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "asking oneself"
+      ],
+      "ipa": "/ˈwʌndərɪŋ/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "어떻게",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻었다, 갖게 되었다",
+      "form": "과거형",
+      "synonyms": [
+        "obtained",
+        "acquired"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그래서; 그렇게, 매우",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "많이, 훨씬; 많은",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "education": {
+      "lemma": "education",
+      "pos": "noun",
+      "ko": "교육, 교양",
+      "form": null,
+      "synonyms": [
+        "learning",
+        "schooling"
+      ],
+      "ipa": "/ˌɛdʒəˈkeɪʃən/"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "ko": "정말로, 참으로",
+      "form": null,
+      "ipa": "/ˌɪnˈdiːd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "real": {
+      "lemma": "real",
+      "pos": "adjective",
+      "ko": "진짜의",
+      "form": null,
+      "synonyms": [
+        "true",
+        "genuine"
+      ],
+      "ipa": "/riːl/"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "noun",
+      "ko": "겉치레, 과시",
+      "form": null,
+      "synonyms": [
+        "display",
+        "pretense"
+      ],
+      "ipa": "/ʃoʊ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해, ~함으로써, ~ 옆에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "listening": {
+      "lemma": "listen",
+      "pos": "verb",
+      "ko": "귀 기울여 듣기",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "hearing"
+      ],
+      "ipa": "/ˈlɪsənɪŋ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "dining-room": {
+      "lemma": "dining room",
+      "pos": "noun",
+      "ko": "식당 (식사하는 방)",
+      "form": null,
+      "ipa": "/ˈdaɪnɪŋ-ruːm/"
+    },
+    "drawing-room": {
+      "lemma": "drawing room",
+      "pos": "noun",
+      "ko": "응접실, 거실",
+      "form": null,
+      "synonyms": [
+        "parlor",
+        "sitting room"
+      ],
+      "ipa": "/ˈdrɔːɪŋ-ruːm/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에; (there + be) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "ko": "손님, 방문객",
+      "form": null,
+      "synonyms": [
+        "guests",
+        "visitors"
+      ],
+      "ipa": "/ˈkʌmpəˌniː/"
+    },
+    "going": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가기",
+      "form": "동명사(-ing)",
+      "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이들",
+      "form": "복수형",
+      "synonyms": [
+        "kids"
+      ],
+      "ipa": "/ˈtʃɪldrən/"
+    },
+    "sunday-school": {
+      "lemma": "Sunday school",
+      "pos": "noun",
+      "ko": "주일학교",
+      "form": null,
+      "ipa": "/ˈsʌnˌdeɪ-skuːl/"
+    },
+    "whenever": {
+      "lemma": "whenever",
+      "pos": "conjunction",
+      "ko": "~할 때마다",
+      "form": null,
+      "ipa": "/wɛˈnɛvər/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "들었다",
+      "form": "과거형",
+      "ipa": "/hɜːrd/"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "ko": "말, 단어",
+      "form": null,
+      "synonyms": [
+        "term"
+      ],
+      "ipa": "/wɜːrd/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "uttered"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "adverb",
+      "ko": "되풀이하여 (say over: 되뇌다)",
+      "form": null,
+      "synonyms": [
+        "again"
+      ],
+      "ipa": "/ˈoʊvər/"
+    },
+    "herself": {
+      "lemma": "herself",
+      "pos": "pronoun",
+      "ko": "그녀 자신",
+      "form": "재귀대명사",
+      "ipa": "/hərˈsɛlf/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "번, 회",
+      "form": "복수형",
+      "ipa": "/taɪmz/"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "ko": "(be able to) ~할 수 있는",
+      "form": null,
+      "synonyms": [
+        "capable"
+      ],
+      "ipa": "/ˈeɪbəl/"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "간직하다, 기억해 두다",
+      "form": null,
+      "synonyms": [
+        "retain",
+        "hold"
+      ],
+      "ipa": "/kiːp/"
+    },
+    "until": {
+      "lemma": "until",
+      "pos": "conjunction",
+      "ko": "~할 때까지",
+      "form": null,
+      "ipa": "/ənˈtɪl/"
+    },
+    "dogmatic": {
+      "lemma": "dogmatic",
+      "pos": "adjective",
+      "ko": "독단적인 (여기서는 dog과 엮은 말장난: 개들의)",
+      "form": null,
+      "ipa": "/dɑɡˈmætɪk/"
+    },
+    "gathering": {
+      "lemma": "gathering",
+      "pos": "noun",
+      "ko": "모임",
+      "form": null,
+      "synonyms": [
+        "meeting",
+        "assembly"
+      ],
+      "ipa": "/ˈɡæðərɪŋ/"
+    },
+    "neighborhood": {
+      "lemma": "neighborhood",
+      "pos": "noun",
+      "ko": "동네, 이웃",
+      "form": null,
+      "synonyms": [
+        "area",
+        "community"
+      ],
+      "ipa": "/ˈneɪbərˌhʊd/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그때, 그러면",
+      "form": null,
+      "ipa": "/ðɛn/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~하곤 했다, ~할 것이다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get off) 꺼내 놓다, 써먹다",
+      "form": null,
+      "ipa": "/ɡɛt/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "(get ~ off) 꺼내어, 내뱉어",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "surprise": {
+      "lemma": "surprise",
+      "pos": "verb",
+      "ko": "놀라게 하다",
+      "form": null,
+      "synonyms": [
+        "astonish",
+        "amaze"
+      ],
+      "ipa": "/sərˈpraɪz/"
+    },
+    "distress": {
+      "lemma": "distress",
+      "pos": "verb",
+      "ko": "괴롭히다, 당황하게 하다",
+      "form": null,
+      "synonyms": [
+        "upset",
+        "trouble"
+      ],
+      "ipa": "/dɪˈstrɛs/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든 (것), 모두",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~로부터, ~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "pocket-pup": {
+      "lemma": "pocket-pup",
+      "pos": "noun",
+      "ko": "주머니에 들어갈 만한 작은 강아지",
+      "form": null,
+      "synonyms": [
+        "puppy"
+      ],
+      "ipa": "/ˈpɑːkət-pʌp/"
+    },
+    "mastiff": {
+      "lemma": "mastiff",
+      "pos": "noun",
+      "ko": "마스티프 (몸집이 큰 개 품종)",
+      "form": null,
+      "ipa": "/ˈmæstəf/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사), 어느 것",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "rewarded": {
+      "lemma": "reward",
+      "pos": "verb",
+      "ko": "보상했다",
+      "form": "과거형",
+      "synonyms": [
+        "repaid",
+        "compensated"
+      ],
+      "ipa": "/rɪˈwɔːrdɪd/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "pronoun",
+      "ko": "그녀를; 그녀의",
+      "form": "목적격/소유격",
+      "ipa": "/hɜːr/"
+    },
+    "trouble": {
+      "lemma": "trouble",
+      "pos": "noun",
+      "ko": "수고, 애씀",
+      "form": null,
+      "synonyms": [
+        "effort",
+        "pains"
+      ],
+      "ipa": "/ˈtrʌbəl/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "stranger": {
+      "lemma": "stranger",
+      "pos": "noun",
+      "ko": "낯선 사람(개)",
+      "form": null,
+      "synonyms": [
+        "newcomer",
+        "outsider"
+      ],
+      "ipa": "/ˈstreɪndʒər/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "almost"
+      ],
+      "ipa": "/ˈnɪrli/"
+    },
+    "sure": {
+      "lemma": "sure",
+      "pos": "adjective",
+      "ko": "(be sure to) 틀림없이 ~하는",
+      "form": null,
+      "synonyms": [
+        "certain",
+        "bound"
+      ],
+      "ipa": "/ʃʊr/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "suspicious": {
+      "lemma": "suspicious",
+      "pos": "adjective",
+      "ko": "의심하는",
+      "form": null,
+      "synonyms": [
+        "doubtful",
+        "distrustful"
+      ],
+      "ipa": "/səˈspɪʃəs/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "breath": {
+      "lemma": "breath",
+      "pos": "noun",
+      "ko": "숨, 호흡 (get one's breath: 한숨 돌리다)",
+      "form": null,
+      "ipa": "/brɛθ/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "ipa": "/əˈɡɛn/"
+    },
+    "ask": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "묻다",
+      "form": null,
+      "synonyms": [
+        "inquire",
+        "question"
+      ],
+      "ipa": "/æsk/"
+    },
+    "meant": {
+      "lemma": "mean",
+      "pos": "verb",
+      "ko": "의미했다",
+      "form": "과거형",
+      "synonyms": [
+        "signified"
+      ],
+      "ipa": "/mɛnt/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "항상",
+      "form": null,
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "expecting": {
+      "lemma": "expect",
+      "pos": "verb",
+      "ko": "예상하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "anticipating"
+      ],
+      "ipa": "/ɪkˈspɛktɪŋ/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각했다",
+      "form": "과거형",
+      "synonyms": [
+        "believed",
+        "supposed"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "catch": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "(실수를) 잡아내다, 골탕 먹이다",
+      "form": null,
+      "synonyms": [
+        "trap",
+        "trick"
+      ],
+      "ipa": "/kætʃ/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나; (앞에 나온) 것, 사람",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것; ~라는 것; ~하는 (관계사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "~해 보였다",
+      "form": "과거형",
+      "synonyms": [
+        "appeared",
+        "seemed"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "ashamed": {
+      "lemma": "ashamed",
+      "pos": "adjective",
+      "ko": "부끄러운, 창피한",
+      "form": null,
+      "synonyms": [
+        "embarrassed"
+      ],
+      "ipa": "/əˈʃeɪmd/"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "ko": "반면에",
+      "form": null,
+      "ipa": "/wɛˈræz/"
+    }
+  }
+}

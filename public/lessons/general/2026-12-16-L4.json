@@ -1,0 +1,1954 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-16-L4",
+  "date": "2026-12-16",
+  "level": 4,
+  "title": "Araby",
+  "titleKo": "애러비",
+  "genre": "short-story",
+  "tags": [
+    "James Joyce",
+    "Dubliners",
+    "short-story",
+    "Dublin"
+  ],
+  "source": {
+    "work": "Dubliners (Araby)",
+    "author": "James Joyce",
+    "translator": null,
+    "year": 1914,
+    "edition": "Project Gutenberg #2814",
+    "url": "https://www.gutenberg.org/ebooks/2814",
+    "license": "public-domain",
+    "excerptNote": "단편집 『Dubliners』(1914) 가운데 'Araby'(「애러비」) 첫 두 단락 전체와 셋째 단락의 앞 다섯 문장 (‘North Richmond Street, being blind…’부터 ‘…Our shouts echoed in the silent street.’까지, 262단어). 막다른 거리와 죽은 신부가 남긴 낡은 집을 묘사한 뒤, 겨울 해 질 녘 아이들이 거리에서 노는 장면이 시작되는 데까지. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg2814.txt)에서 가져왔고 줄바꿈만 공백 하나로 이었으며, 책 제목(이탤릭)의 밑줄 표시를 지움. 영국식 철자(storeys, neighbours, colour, sombre)와 둥근 아포스트로피는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/dubliners_0906_librivox/dubliners_03_joyce.mp3",
+    "mp3Low": "https://www.archive.org/download/dubliners_0906_librivox/dubliners_03_joyce_64kb.mp3",
+    "pageUrl": "https://librivox.org/dubliners-by-james-joyce/",
+    "reader": "Julie VW",
+    "durationSec": 966,
+    "startSec": 15,
+    "endSec": 125,
+    "note": "LibriVox Dubliners (Version 1), 트랙 3 'Araby'(전체 16:06, 낭독 Julie VW). 지문은 안내 멘트·제목 뒤 이야기 첫머리로, 약 0:15~2:05 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 262,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "노스 리치먼드 가는 막다른 길이어서, 크리스천 브러더스 학교가 아이들을 풀어 주는 시간만 빼면 조용한 거리였다. 사람이 살지 않는 이층집 한 채가 막다른 끝에, 네모난 땅 위에 이웃집들과 떨어져 서 있었다. 거리의 다른 집들은 그 안에 점잖은 삶이 깃들어 있음을 의식하며, 무덤덤한 갈색 얼굴로 서로를 바라보고 있었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "우리 집의 전 세입자였던 한 신부는 뒤쪽 응접실에서 세상을 떠났다. 오랫동안 갇혀 있어 퀴퀴해진 공기가 모든 방에 감돌았고, 부엌 뒤 허드레 방에는 쓸모없는 낡은 종이들이 어지럽게 흩어져 있었다. 그 사이에서 나는 종이 표지 책 몇 권을 찾아냈는데, 책장은 말려 있고 눅눅했다. 월터 스콧의 『수도원장』, 『경건한 성찬자』, 그리고 『비도크 회고록』이었다. 나는 마지막 책이 가장 좋았는데, 책장이 누렇게 바랬기 때문이다. 집 뒤의 거친 정원에는 가운데에 사과나무 한 그루와 제멋대로 뻗은 덤불 몇 개가 있었는데, 그 덤불 하나 밑에서 나는 돌아가신 세입자의 녹슨 자전거 펌프를 찾았다. 그는 무척 자비로운 신부였다. 유언장에서 그는 돈은 전부 자선 단체에, 집의 가구는 누이에게 남겼다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14"
+      ],
+      "ko": "겨울의 짧은 낮이 오자, 우리가 저녁을 채 다 먹기도 전에 땅거미가 졌다. 우리가 거리에서 만날 무렵이면 집들은 이미 어두컴컴해져 있었다. 우리 머리 위 하늘은 시시각각 변하는 보랏빛이었고, 거리의 가로등들은 그 하늘을 향해 희미한 등불을 치켜들었다. 찬 공기가 살갗을 따끔하게 찔렀고, 우리는 몸이 후끈 달아오를 때까지 놀았다. 우리의 외침이 고요한 거리에 메아리쳤다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "North Richmond Street, being blind, was a quiet street except at the hour when the Christian Brothers’ School set the boys free.",
+      "ko": "노스 리치먼드 가는 막다른 길이어서, 크리스천 브러더스 학교가 아이들을 풀어 주는 시간만 빼면 조용한 거리였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "An uninhabited house of two storeys stood at the blind end, detached from its neighbours in a square ground.",
+      "ko": "사람이 살지 않는 이층집 한 채가 막다른 끝에, 네모난 땅 위에 이웃집들과 떨어져 서 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The other houses of the street, conscious of decent lives within them, gazed at one another with brown imperturbable faces.",
+      "ko": "거리의 다른 집들은 그 안에 점잖은 삶이 깃들어 있음을 의식하며, 무덤덤한 갈색 얼굴로 서로를 바라보고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "The former tenant of our house, a priest, had died in the back drawing-room.",
+      "ko": "우리 집의 전 세입자였던 한 신부는 뒤쪽 응접실에서 세상을 떠났다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "Air, musty from having been long enclosed, hung in all the rooms, and the waste room behind the kitchen was littered with old useless papers.",
+      "ko": "오랫동안 갇혀 있어 퀴퀴해진 공기가 모든 방에 감돌았고, 부엌 뒤 허드레 방에는 쓸모없는 낡은 종이들이 어지럽게 흩어져 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Among these I found a few paper-covered books, the pages of which were curled and damp: The Abbot, by Walter Scott, The Devout Communicant and The Memoirs of Vidocq.",
+      "ko": "그 사이에서 나는 종이 표지 책 몇 권을 찾아냈는데, 책장은 말려 있고 눅눅했다. 월터 스콧의 『수도원장』, 『경건한 성찬자』, 그리고 『비도크 회고록』이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "I liked the last best because its leaves were yellow.",
+      "ko": "나는 마지막 책이 가장 좋았는데, 책장이 누렇게 바랬기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "The wild garden behind the house contained a central apple-tree and a few straggling bushes under one of which I found the late tenant’s rusty bicycle-pump.",
+      "ko": "집 뒤의 거친 정원에는 가운데에 사과나무 한 그루와 제멋대로 뻗은 덤불 몇 개가 있었는데, 그 덤불 하나 밑에서 나는 돌아가신 세입자의 녹슨 자전거 펌프를 찾았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "He had been a very charitable priest; in his will he had left all his money to institutions and the furniture of his house to his sister.",
+      "ko": "그는 무척 자비로운 신부였다. 유언장에서 그는 돈은 전부 자선 단체에, 집의 가구는 누이에게 남겼다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p3",
+      "en": "When the short days of winter came dusk fell before we had well eaten our dinners.",
+      "ko": "겨울의 짧은 낮이 오자, 우리가 저녁을 채 다 먹기도 전에 땅거미가 졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p3",
+      "en": "When we met in the street the houses had grown sombre.",
+      "ko": "우리가 거리에서 만날 무렵이면 집들은 이미 어두컴컴해져 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p3",
+      "en": "The space of sky above us was the colour of ever-changing violet and towards it the lamps of the street lifted their feeble lanterns.",
+      "ko": "우리 머리 위 하늘은 시시각각 변하는 보랏빛이었고, 거리의 가로등들은 그 하늘을 향해 희미한 등불을 치켜들었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p3",
+      "en": "The cold air stung us and we played till our bodies glowed.",
+      "ko": "찬 공기가 살갗을 따끔하게 찔렀고, 우리는 몸이 후끈 달아오를 때까지 놀았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p3",
+      "en": "Our shouts echoed in the silent street.",
+      "ko": "우리의 외침이 고요한 거리에 메아리쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "uninhabited",
+      "pos": "adjective",
+      "meaningKo": "사람이 살지 않는",
+      "ipa": "/ˌʌnɪnˈhæbɪtɪd/",
+      "synonyms": [
+        "empty",
+        "vacant",
+        "deserted"
+      ],
+      "matchText": "uninhabited",
+      "sentenceId": "s2",
+      "example": {
+        "en": "They landed on an uninhabited island.",
+        "ko": "그들은 무인도에 상륙했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "imperturbable",
+      "pos": "adjective",
+      "meaningKo": "침착한, 동요하지 않는",
+      "ipa": "/ˌɪmpərˈtɜːrbəbəl/",
+      "synonyms": [
+        "calm",
+        "unflappable",
+        "composed"
+      ],
+      "matchText": "imperturbable",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The pilot remained imperturbable during the storm.",
+        "ko": "조종사는 폭풍 속에서도 침착함을 잃지 않았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "musty",
+      "pos": "adjective",
+      "meaningKo": "곰팡내 나는, 퀴퀴한",
+      "ipa": "/ˈmʌsti/",
+      "synonyms": [
+        "stale",
+        "moldy",
+        "damp"
+      ],
+      "matchText": "musty",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The old library had a musty smell.",
+        "ko": "그 오래된 도서관에서는 퀴퀴한 냄새가 났다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "be littered with",
+      "pos": "phrase",
+      "meaningKo": "~이 어지럽게 흩어져 있다",
+      "ipa": "/bi ˈlɪtərd wɪð/",
+      "synonyms": [
+        "be strewn with",
+        "be cluttered with"
+      ],
+      "matchText": "was littered with",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The floor was littered with toys.",
+        "ko": "바닥에 장난감이 어지럽게 널려 있었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "feeble",
+      "pos": "adjective",
+      "meaningKo": "약한, 희미한",
+      "ipa": "/ˈfiːbəl/",
+      "synonyms": [
+        "weak",
+        "faint",
+        "dim"
+      ],
+      "matchText": "feeble",
+      "sentenceId": "s12",
+      "example": {
+        "en": "A feeble light came from the window.",
+        "ko": "창문에서 희미한 불빛이 새어 나왔다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "North Richmond Street,",
+          "role": "S",
+          "sub": false,
+          "ko": "노스 리치먼드 가는"
+        },
+        {
+          "text": "being blind,",
+          "role": "M",
+          "sub": false,
+          "ko": "막다른 길이어서"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "a quiet street",
+          "role": "C",
+          "sub": false,
+          "ko": "조용한 거리"
+        },
+        {
+          "text": "except at the hour",
+          "role": "M",
+          "sub": false,
+          "ko": "그 시간을 빼고는"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는"
+        },
+        {
+          "text": "the Christian Brothers’ School",
+          "role": "S",
+          "sub": true,
+          "ko": "크리스천 브러더스 학교가"
+        },
+        {
+          "text": "set",
+          "role": "V",
+          "sub": true,
+          "ko": "만들었다"
+        },
+        {
+          "text": "the boys",
+          "role": "O",
+          "sub": true,
+          "ko": "아이들을"
+        },
+        {
+          "text": "free.",
+          "role": "OC",
+          "sub": true,
+          "ko": "자유롭게"
+        }
+      ],
+      "skeleton": "North Richmond Street was a quiet street",
+      "explanation": "주어와 동사 사이의 being blind는 이유를 나타내는 분사구문('막다른 길이어서')이다. when 이하는 the hour를 꾸미는 관계부사절이며, 그 안의 set the boys free는 set + 목적어 + 보어(아이들을 풀어 주다)의 5형식이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "Air,",
+          "role": "S",
+          "sub": false,
+          "ko": "공기가"
+        },
+        {
+          "text": "musty",
+          "role": "M",
+          "sub": false,
+          "ko": "퀴퀴해진"
+        },
+        {
+          "text": "from having been long enclosed,",
+          "role": "M",
+          "sub": false,
+          "ko": "오랫동안 갇혀 있었던 탓에"
+        },
+        {
+          "text": "hung",
+          "role": "V",
+          "sub": false,
+          "ko": "감돌았다"
+        },
+        {
+          "text": "in all the rooms,",
+          "role": "M",
+          "sub": false,
+          "ko": "모든 방에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the waste room",
+          "role": "S",
+          "sub": false,
+          "ko": "허드레 방은"
+        },
+        {
+          "text": "behind the kitchen",
+          "role": "M",
+          "sub": false,
+          "ko": "부엌 뒤의"
+        },
+        {
+          "text": "was littered",
+          "role": "V",
+          "sub": false,
+          "ko": "어지럽게 흩어져 있었다"
+        },
+        {
+          "text": "with old useless papers.",
+          "role": "M",
+          "sub": false,
+          "ko": "쓸모없는 낡은 종이들로"
+        }
+      ],
+      "skeleton": "Air hung ~, and the waste room was littered ~",
+      "explanation": "두 절이 and로 이어진다. 앞 절은 주어 Air를 형용사구(musty from ~)가 뒤에서 꾸미고, having been enclosed는 '갇혀 있었던 것'이라는 완료 수동 동명사다. 뒤 절은 be littered with(~로 어질러져 있다)의 수동태."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "The wild garden",
+          "role": "S",
+          "sub": false,
+          "ko": "거친 정원은"
+        },
+        {
+          "text": "behind the house",
+          "role": "M",
+          "sub": false,
+          "ko": "집 뒤의"
+        },
+        {
+          "text": "contained",
+          "role": "V",
+          "sub": false,
+          "ko": "품고 있었다"
+        },
+        {
+          "text": "a central apple-tree and a few straggling bushes",
+          "role": "O",
+          "sub": false,
+          "ko": "가운데 사과나무 한 그루와 제멋대로 자란 덤불 몇 개를"
+        },
+        {
+          "text": "under one of which",
+          "role": "M",
+          "sub": true,
+          "ko": "그 덤불 중 하나 밑에서"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "found",
+          "role": "V",
+          "sub": true,
+          "ko": "찾았다"
+        },
+        {
+          "text": "the late tenant’s rusty bicycle-pump.",
+          "role": "O",
+          "sub": true,
+          "ko": "돌아가신 세입자의 녹슨 자전거 펌프를"
+        }
+      ],
+      "skeleton": "The wild garden contained ~ bushes",
+      "explanation": "The wild garden contained ~의 3형식 문장이다. under one of which ~는 '전치사 + 관계대명사'로 시작하는 관계사절로 bushes를 꾸민다(= and under one of them I found ~)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "이유의 분사구문: being blind (~이어서)",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "being blind"
+      ],
+      "explanation": "주어 뒤 쉼표 사이의 being + 형용사는 '~이어서, ~이므로'라는 이유를 나타내는 분사구문이다. = because it was blind. blind는 여기서 '막다른'이라는 뜻.",
+      "example": {
+        "en": "Being tired, she went to bed early.",
+        "ko": "피곤해서 그녀는 일찍 잤다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "전치사 + 관계대명사: under one of which",
+      "tags": [
+        "관계사",
+        "전치사"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "under one of which"
+      ],
+      "explanation": "관계대명사 which 앞에 전치사구(under one of)가 함께 나와 관계사절을 이끈다. which는 앞의 bushes를 가리키며, '그 덤불들 중 하나 밑에서'라는 뜻이다. the pages of which(s6)도 같은 구조다.",
+      "example": {
+        "en": "He has three sons, all of whom are doctors.",
+        "ko": "그에게는 아들이 셋 있는데, 모두 의사다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "과거완료: had grown / had well eaten",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "had grown"
+      ],
+      "explanation": "우리가 거리에서 만난 시점(과거)보다 먼저 집들이 어두워진 상태였음을 had + 과거분사로 나타낸다. 과거의 기준 시점까지 이미 끝난 일을 표현한다.",
+      "example": {
+        "en": "By the time we got home, it had grown dark.",
+        "ko": "우리가 집에 왔을 때는 이미 어두워져 있었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "north": {
+      "lemma": "North",
+      "pos": "proper-noun",
+      "ko": "노스 (North Richmond Street의 일부)",
+      "form": null,
+      "ipa": "/nɔːrθ/"
+    },
+    "richmond": {
+      "lemma": "Richmond",
+      "pos": "proper-noun",
+      "ko": "리치먼드 (North Richmond Street: 더블린의 거리 이름)",
+      "form": null,
+      "ipa": "/ˈrɪtʃmənd/"
+    },
+    "street": {
+      "lemma": "street",
+      "pos": "noun",
+      "ko": "거리",
+      "form": null,
+      "synonyms": [
+        "road"
+      ],
+      "ipa": "/striːt/"
+    },
+    "being": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이어서, ~인 채로",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    "blind": {
+      "lemma": "blind",
+      "pos": "adjective",
+      "ko": "(길이) 막다른",
+      "form": null,
+      "synonyms": [
+        "dead-end",
+        "closed"
+      ],
+      "ipa": "/blaɪnd/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "quiet": {
+      "lemma": "quiet",
+      "pos": "adjective",
+      "ko": "조용한",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "peaceful"
+      ],
+      "ipa": "/ˈkwaɪət/"
+    },
+    "except": {
+      "lemma": "except",
+      "pos": "preposition",
+      "ko": "~을 제외하고",
+      "form": null,
+      "ipa": "/ɪkˈsɛpt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에(서)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "hour": {
+      "lemma": "hour",
+      "pos": "noun",
+      "ko": "시간, 때",
+      "form": null,
+      "synonyms": [
+        "time"
+      ],
+      "ipa": "/ˈaʊər/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "christian": {
+      "lemma": "Christian",
+      "pos": "proper-noun",
+      "ko": "크리스천 (Christian Brothers: 가톨릭 교육 수사회)",
+      "form": null,
+      "ipa": "/ˈkrɪstʃən/"
+    },
+    "brothers": {
+      "lemma": "Brother",
+      "pos": "proper-noun",
+      "ko": "브러더스 (Christian Brothers' School: 수사회가 운영하는 학교)",
+      "form": "복수형",
+      "ipa": "/ˈbrʌðərz/"
+    },
+    "school": {
+      "lemma": "school",
+      "pos": "noun",
+      "ko": "학교",
+      "form": null,
+      "ipa": "/skuːl/"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "(set ~ free) 풀어 주다",
+      "form": "과거형",
+      "synonyms": [
+        "released"
+      ],
+      "ipa": "/sɛt/"
+    },
+    "boys": {
+      "lemma": "boy",
+      "pos": "noun",
+      "ko": "소년들, 아이들",
+      "form": "복수형",
+      "synonyms": [
+        "lads"
+      ],
+      "ipa": "/bɔɪz/"
+    },
+    "free": {
+      "lemma": "free",
+      "pos": "adjective",
+      "ko": "자유로운, 풀려난",
+      "form": null,
+      "synonyms": [
+        "loose",
+        "released"
+      ],
+      "ipa": "/friː/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사, 모음 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "uninhabited": {
+      "lemma": "uninhabited",
+      "pos": "adjective",
+      "ko": "사람이 살지 않는",
+      "form": null,
+      "synonyms": [
+        "empty",
+        "vacant"
+      ],
+      "ipa": "/ˌʌnɪnˈhæbətɪd/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "home",
+        "dwelling"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "storeys": {
+      "lemma": "storey",
+      "pos": "noun",
+      "ko": "층 (영국식 철자)",
+      "form": "복수형",
+      "synonyms": [
+        "floors",
+        "stories"
+      ],
+      "ipa": null
+    },
+    "stood": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "서 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "stayed"
+      ],
+      "ipa": "/stʊd/"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "noun",
+      "ko": "끝",
+      "form": null,
+      "synonyms": [
+        "tip"
+      ],
+      "ipa": "/ɛnd/"
+    },
+    "detached": {
+      "lemma": "detached",
+      "pos": "adjective",
+      "ko": "떨어져 있는, 따로 선",
+      "form": null,
+      "synonyms": [
+        "separate",
+        "isolated"
+      ],
+      "ipa": "/dɪˈtætʃt/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~로부터, ~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "neighbours": {
+      "lemma": "neighbour",
+      "pos": "noun",
+      "ko": "이웃 (집) (영국식 철자)",
+      "form": "복수형",
+      "synonyms": [
+        "neighbors"
+      ],
+      "ipa": "/ˈneɪbərz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "square": {
+      "lemma": "square",
+      "pos": "adjective",
+      "ko": "네모난",
+      "form": null,
+      "ipa": "/skwɛr/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅, 부지",
+      "form": null,
+      "synonyms": [
+        "land",
+        "plot"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른 (것)",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "houses": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "집들",
+      "form": "복수형",
+      "synonyms": [
+        "homes"
+      ],
+      "ipa": "/ˈhaʊsəz/"
+    },
+    "conscious": {
+      "lemma": "conscious",
+      "pos": "adjective",
+      "ko": "의식하는, 알고 있는",
+      "form": null,
+      "synonyms": [
+        "aware",
+        "mindful"
+      ],
+      "ipa": "/ˈkɑːnʃəs/"
+    },
+    "decent": {
+      "lemma": "decent",
+      "pos": "adjective",
+      "ko": "점잖은, 품위 있는",
+      "form": null,
+      "synonyms": [
+        "respectable",
+        "proper"
+      ],
+      "ipa": "/ˈdiːsənt/"
+    },
+    "lives": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "삶, 생활",
+      "form": "복수형",
+      "ipa": "/lɪvz/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~ 안에",
+      "form": null,
+      "ipa": "/wɪˈðɪn/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을, 그것들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "gazed": {
+      "lemma": "gaze",
+      "pos": "verb",
+      "ko": "바라보았다",
+      "form": "과거형",
+      "synonyms": [
+        "stared",
+        "looked"
+      ],
+      "ipa": "/ɡeɪzd/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나; (앞에 나온) 것, 사람",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "determiner",
+      "ko": "또 하나의; (one another) 서로",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "brown": {
+      "lemma": "brown",
+      "pos": "adjective",
+      "ko": "갈색의",
+      "form": null,
+      "ipa": "/braʊn/"
+    },
+    "imperturbable": {
+      "lemma": "imperturbable",
+      "pos": "adjective",
+      "ko": "동요하지 않는, 무덤덤한",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "unmoved"
+      ],
+      "ipa": null
+    },
+    "faces": {
+      "lemma": "face",
+      "pos": "noun",
+      "ko": "얼굴",
+      "form": "복수형",
+      "ipa": "/ˈfeɪsəz/"
+    },
+    "former": {
+      "lemma": "former",
+      "pos": "adjective",
+      "ko": "이전의",
+      "form": null,
+      "synonyms": [
+        "previous",
+        "earlier"
+      ],
+      "ipa": "/ˈfɔːrmər/"
+    },
+    "tenant": {
+      "lemma": "tenant",
+      "pos": "noun",
+      "ko": "세입자",
+      "form": null,
+      "synonyms": [
+        "renter",
+        "occupant"
+      ],
+      "ipa": "/ˈtɛnənt/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "priest": {
+      "lemma": "priest",
+      "pos": "noun",
+      "ko": "신부, 사제",
+      "form": null,
+      "synonyms": [
+        "clergyman",
+        "father"
+      ],
+      "ipa": "/priːst/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다; 가졌다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "died": {
+      "lemma": "die",
+      "pos": "verb",
+      "ko": "죽었다",
+      "form": "과거형",
+      "synonyms": [
+        "passed away"
+      ],
+      "ipa": "/daɪd/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adjective",
+      "ko": "뒤쪽의",
+      "form": null,
+      "synonyms": [
+        "rear"
+      ],
+      "ipa": "/bæk/"
+    },
+    "drawing-room": {
+      "lemma": "drawing room",
+      "pos": "noun",
+      "ko": "응접실",
+      "form": null,
+      "synonyms": [
+        "parlor",
+        "sitting room"
+      ],
+      "ipa": "/ˈdrɔːɪŋ-ruːm/"
+    },
+    "air": {
+      "lemma": "air",
+      "pos": "noun",
+      "ko": "공기",
+      "form": null,
+      "ipa": "/ɛr/"
+    },
+    "musty": {
+      "lemma": "musty",
+      "pos": "adjective",
+      "ko": "퀴퀴한, 곰팡내 나는",
+      "form": null,
+      "synonyms": [
+        "stale",
+        "moldy"
+      ],
+      "ipa": "/ˈmʌsti/"
+    },
+    "having": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(having been) ~이었던 것",
+      "form": "동명사(-ing)",
+      "ipa": "/ˈhævɪŋ/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "오랫동안",
+      "form": null,
+      "ipa": "/lɔːŋ/"
+    },
+    "enclosed": {
+      "lemma": "enclose",
+      "pos": "verb",
+      "ko": "갇힌, 둘러싸인",
+      "form": "과거분사",
+      "synonyms": [
+        "shut in",
+        "sealed"
+      ],
+      "ipa": "/ɛnˈkloʊzd/"
+    },
+    "hung": {
+      "lemma": "hang",
+      "pos": "verb",
+      "ko": "(공기가) 감돌았다, 떠 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "lingered",
+        "hovered"
+      ],
+      "ipa": "/hʌŋ/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든 (것), 모두",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "rooms": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방들",
+      "form": "복수형",
+      "ipa": "/ruːmz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "waste": {
+      "lemma": "waste",
+      "pos": "adjective",
+      "ko": "쓰지 않는, 허드레의",
+      "form": null,
+      "synonyms": [
+        "unused",
+        "spare"
+      ],
+      "ipa": "/weɪst/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방",
+      "form": null,
+      "ipa": "/ruːm/"
+    },
+    "behind": {
+      "lemma": "behind",
+      "pos": "preposition",
+      "ko": "~ 뒤에",
+      "form": null,
+      "ipa": "/bɪˈhaɪnd/"
+    },
+    "kitchen": {
+      "lemma": "kitchen",
+      "pos": "noun",
+      "ko": "부엌",
+      "form": null,
+      "ipa": "/ˈkɪtʃən/"
+    },
+    "littered": {
+      "lemma": "litter",
+      "pos": "verb",
+      "ko": "어질러진",
+      "form": "과거분사",
+      "synonyms": [
+        "strewn",
+        "cluttered"
+      ],
+      "ipa": "/ˈlɪtərd/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "낡은, 오래된",
+      "form": null,
+      "synonyms": [
+        "aged",
+        "worn"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "useless": {
+      "lemma": "useless",
+      "pos": "adjective",
+      "ko": "쓸모없는",
+      "form": null,
+      "synonyms": [
+        "worthless"
+      ],
+      "ipa": "/ˈjuːsləs/"
+    },
+    "papers": {
+      "lemma": "paper",
+      "pos": "noun",
+      "ko": "종이, 서류",
+      "form": "복수형",
+      "synonyms": [
+        "documents"
+      ],
+      "ipa": "/ˈpeɪpərz/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "~ 가운데에서",
+      "form": null,
+      "ipa": "/əˈmʌŋ/"
+    },
+    "these": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이것들, 이",
+      "form": "복수형",
+      "ipa": "/ðiːz/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "찾았다, 발견했다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "few": {
+      "lemma": "few",
+      "pos": "determiner",
+      "ko": "(a few) 몇몇의",
+      "form": null,
+      "ipa": "/fjuː/"
+    },
+    "paper-covered": {
+      "lemma": "paper-covered",
+      "pos": "adjective",
+      "ko": "종이 표지의",
+      "form": null,
+      "synonyms": [
+        "paperback"
+      ],
+      "ipa": "/ˈpeɪpər-ˈkʌvərd/"
+    },
+    "books": {
+      "lemma": "book",
+      "pos": "noun",
+      "ko": "책",
+      "form": "복수형",
+      "synonyms": [
+        "volumes"
+      ],
+      "ipa": "/bʊks/"
+    },
+    "pages": {
+      "lemma": "page",
+      "pos": "noun",
+      "ko": "책장, 페이지",
+      "form": "복수형",
+      "synonyms": [
+        "leaves"
+      ],
+      "ipa": "/ˈpeɪdʒəz/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사), 어느 것",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "curled": {
+      "lemma": "curl",
+      "pos": "verb",
+      "ko": "말린, 둥글게 휜",
+      "form": "과거분사",
+      "synonyms": [
+        "rolled",
+        "curved"
+      ],
+      "ipa": "/kɜːrld/"
+    },
+    "damp": {
+      "lemma": "damp",
+      "pos": "adjective",
+      "ko": "눅눅한",
+      "form": null,
+      "synonyms": [
+        "moist",
+        "wet"
+      ],
+      "ipa": "/dæmp/"
+    },
+    "abbot": {
+      "lemma": "Abbot",
+      "pos": "proper-noun",
+      "ko": "『The Abbot』 (월터 스콧의 소설 『수도원장』)",
+      "form": null,
+      "ipa": "/ˈæbət/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해, ~함으로써, ~ 옆에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "walter": {
+      "lemma": "Walter",
+      "pos": "proper-noun",
+      "ko": "월터 (작가 월터 스콧의 이름)",
+      "form": null,
+      "ipa": "/ˈwɔːltər/"
+    },
+    "scott": {
+      "lemma": "Scott",
+      "pos": "proper-noun",
+      "ko": "스콧 (스코틀랜드 소설가 월터 스콧)",
+      "form": null,
+      "ipa": "/skɑːt/"
+    },
+    "devout": {
+      "lemma": "devout",
+      "pos": "adjective",
+      "ko": "독실한, 경건한 (책 제목의 일부)",
+      "form": null,
+      "synonyms": [
+        "pious",
+        "religious"
+      ],
+      "ipa": "/dɪˈvaʊt/"
+    },
+    "communicant": {
+      "lemma": "communicant",
+      "pos": "noun",
+      "ko": "성찬 받는 사람 (책 제목의 일부)",
+      "form": null,
+      "ipa": null
+    },
+    "memoirs": {
+      "lemma": "memoir",
+      "pos": "noun",
+      "ko": "회고록",
+      "form": "복수형",
+      "synonyms": [
+        "recollections",
+        "autobiography"
+      ],
+      "ipa": "/ˈmɛmˌwɑːrz/"
+    },
+    "vidocq": {
+      "lemma": "Vidocq",
+      "pos": "proper-noun",
+      "ko": "비도크 (프랑스의 범죄자 출신 탐정)",
+      "form": null,
+      "ipa": null
+    },
+    "liked": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "좋아했다",
+      "form": "과거형",
+      "synonyms": [
+        "enjoyed",
+        "preferred"
+      ],
+      "ipa": "/laɪkt/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "마지막 것",
+      "form": null,
+      "synonyms": [
+        "final one"
+      ],
+      "ipa": "/læst/"
+    },
+    "best": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "가장 (좋게)",
+      "form": "최상급",
+      "synonyms": [
+        "most"
+      ],
+      "ipa": "/bɛst/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "leaves": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "ko": "(책의) 낱장",
+      "form": "복수형",
+      "synonyms": [
+        "pages",
+        "sheets"
+      ],
+      "ipa": "/liːvz/"
+    },
+    "yellow": {
+      "lemma": "yellow",
+      "pos": "adjective",
+      "ko": "노랗게 바랜",
+      "form": null,
+      "synonyms": [
+        "yellowed"
+      ],
+      "ipa": "/ˈjɛloʊ/"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "ko": "(손질 안 해) 거친, 황폐한",
+      "form": null,
+      "synonyms": [
+        "overgrown",
+        "untamed"
+      ],
+      "ipa": "/waɪld/"
+    },
+    "garden": {
+      "lemma": "garden",
+      "pos": "noun",
+      "ko": "정원",
+      "form": null,
+      "synonyms": [
+        "yard"
+      ],
+      "ipa": "/ˈɡɑːrdən/"
+    },
+    "contained": {
+      "lemma": "contain",
+      "pos": "verb",
+      "ko": "품고 있었다, 포함했다",
+      "form": "과거형",
+      "synonyms": [
+        "held",
+        "had"
+      ],
+      "ipa": "/kənˈteɪnd/"
+    },
+    "central": {
+      "lemma": "central",
+      "pos": "adjective",
+      "ko": "가운데의",
+      "form": null,
+      "synonyms": [
+        "middle"
+      ],
+      "ipa": "/ˈsɛntrəl/"
+    },
+    "apple-tree": {
+      "lemma": "apple tree",
+      "pos": "noun",
+      "ko": "사과나무",
+      "form": null,
+      "ipa": "/ˈæpəl-triː/"
+    },
+    "straggling": {
+      "lemma": "straggling",
+      "pos": "adjective",
+      "ko": "제멋대로 뻗은",
+      "form": null,
+      "synonyms": [
+        "sprawling",
+        "untidy"
+      ],
+      "ipa": null
+    },
+    "bushes": {
+      "lemma": "bush",
+      "pos": "noun",
+      "ko": "덤불, 관목",
+      "form": "복수형",
+      "synonyms": [
+        "shrubs"
+      ],
+      "ipa": "/ˈbʊʃəz/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래에",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "late": {
+      "lemma": "late",
+      "pos": "adjective",
+      "ko": "고인이 된, 돌아가신",
+      "form": null,
+      "synonyms": [
+        "deceased",
+        "former"
+      ],
+      "ipa": "/leɪt/"
+    },
+    "tenant's": {
+      "lemma": "tenant",
+      "pos": "noun",
+      "ko": "세입자의",
+      "form": "소유격",
+      "ipa": "/ˈtɛnənts/"
+    },
+    "rusty": {
+      "lemma": "rusty",
+      "pos": "adjective",
+      "ko": "녹슨",
+      "form": null,
+      "synonyms": [
+        "corroded"
+      ],
+      "ipa": "/ˈrʌsti/"
+    },
+    "bicycle-pump": {
+      "lemma": "bicycle pump",
+      "pos": "noun",
+      "ko": "자전거 펌프",
+      "form": null,
+      "ipa": "/ˈbaɪsɪkəl-pʌmp/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "charitable": {
+      "lemma": "charitable",
+      "pos": "adjective",
+      "ko": "자비로운, 자선을 베푸는",
+      "form": null,
+      "synonyms": [
+        "generous",
+        "kind"
+      ],
+      "ipa": "/ˈtʃærətəbəl/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "noun",
+      "ko": "유언장",
+      "form": null,
+      "synonyms": [
+        "testament"
+      ],
+      "ipa": "/wɪl/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "(유산으로) 남겼다",
+      "form": "과거형",
+      "synonyms": [
+        "bequeathed",
+        "gave"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "money": {
+      "lemma": "money",
+      "pos": "noun",
+      "ko": "돈",
+      "form": null,
+      "synonyms": [
+        "funds"
+      ],
+      "ipa": "/ˈmʌni/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; (to부정사) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "institutions": {
+      "lemma": "institution",
+      "pos": "noun",
+      "ko": "(자선) 기관, 단체",
+      "form": "복수형",
+      "synonyms": [
+        "organizations",
+        "charities"
+      ],
+      "ipa": "/ˌɪnstɪˈtuːʃənz/"
+    },
+    "furniture": {
+      "lemma": "furniture",
+      "pos": "noun",
+      "ko": "가구",
+      "form": null,
+      "synonyms": [
+        "furnishings"
+      ],
+      "ipa": "/ˈfɜːrnɪtʃər/"
+    },
+    "sister": {
+      "lemma": "sister",
+      "pos": "noun",
+      "ko": "누이, 자매",
+      "form": null,
+      "ipa": "/ˈsɪstər/"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "ko": "짧은",
+      "form": null,
+      "synonyms": [
+        "brief"
+      ],
+      "ipa": "/ʃɔːrt/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "낮, 날",
+      "form": "복수형",
+      "ipa": "/deɪz/"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "ko": "겨울",
+      "form": null,
+      "ipa": "/ˈwɪntər/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "dusk": {
+      "lemma": "dusk",
+      "pos": "noun",
+      "ko": "땅거미, 해 질 녘",
+      "form": null,
+      "synonyms": [
+        "twilight",
+        "nightfall"
+      ],
+      "ipa": "/dʌsk/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "(어둠이) 내렸다",
+      "form": "과거형",
+      "synonyms": [
+        "came down",
+        "descended"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "preposition",
+      "ko": "~ 앞에, ~ 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "충분히, 완전히",
+      "form": null,
+      "synonyms": [
+        "fully",
+        "properly"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "eaten": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹은",
+      "form": "과거분사",
+      "synonyms": [
+        "finished"
+      ],
+      "ipa": "/ˈiːtən/"
+    },
+    "dinners": {
+      "lemma": "dinner",
+      "pos": "noun",
+      "ko": "저녁 식사",
+      "form": "복수형",
+      "synonyms": [
+        "suppers",
+        "meals"
+      ],
+      "ipa": "/ˈdɪnərz/"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만났다",
+      "form": "과거형",
+      "synonyms": [
+        "gathered"
+      ],
+      "ipa": "/mɛt/"
+    },
+    "grown": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "(~하게) 된",
+      "form": "과거분사",
+      "synonyms": [
+        "become"
+      ],
+      "ipa": "/ɡroʊn/"
+    },
+    "sombre": {
+      "lemma": "sombre",
+      "pos": "adjective",
+      "ko": "어두컴컴한, 침울한 (영국식 철자)",
+      "form": null,
+      "synonyms": [
+        "dark",
+        "gloomy"
+      ],
+      "ipa": null
+    },
+    "space": {
+      "lemma": "space",
+      "pos": "noun",
+      "ko": "공간",
+      "form": null,
+      "synonyms": [
+        "expanse",
+        "area"
+      ],
+      "ipa": "/speɪs/"
+    },
+    "sky": {
+      "lemma": "sky",
+      "pos": "noun",
+      "ko": "하늘",
+      "form": null,
+      "ipa": "/skaɪ/"
+    },
+    "above": {
+      "lemma": "above",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/əˈbʌv/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리를, 우리에게",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    },
+    "colour": {
+      "lemma": "colour",
+      "pos": "noun",
+      "ko": "색 (영국식 철자)",
+      "form": null,
+      "synonyms": [
+        "color",
+        "hue"
+      ],
+      "ipa": "/ˈkʌlər/"
+    },
+    "ever-changing": {
+      "lemma": "ever-changing",
+      "pos": "adjective",
+      "ko": "끊임없이 변하는",
+      "form": null,
+      "synonyms": [
+        "shifting",
+        "changing"
+      ],
+      "ipa": "/ˈɛvər-ˈtʃeɪndʒɪŋ/"
+    },
+    "violet": {
+      "lemma": "violet",
+      "pos": "noun",
+      "ko": "보라색",
+      "form": null,
+      "synonyms": [
+        "purple"
+      ],
+      "ipa": "/ˈvaɪəlɪt/"
+    },
+    "towards": {
+      "lemma": "towards",
+      "pos": "preposition",
+      "ko": "~ 쪽으로, ~을 향하여",
+      "form": null,
+      "ipa": "/təˈwɔːrdz/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "lamps": {
+      "lemma": "lamp",
+      "pos": "noun",
+      "ko": "(가로)등",
+      "form": "복수형",
+      "synonyms": [
+        "lights",
+        "streetlights"
+      ],
+      "ipa": "/læmps/"
+    },
+    "lifted": {
+      "lemma": "lift",
+      "pos": "verb",
+      "ko": "들어 올렸다",
+      "form": "과거형",
+      "synonyms": [
+        "raised",
+        "held up"
+      ],
+      "ipa": "/ˈlɪftəd/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "feeble": {
+      "lemma": "feeble",
+      "pos": "adjective",
+      "ko": "희미한, 약한",
+      "form": null,
+      "synonyms": [
+        "weak",
+        "faint"
+      ],
+      "ipa": "/ˈfiːbəl/"
+    },
+    "lanterns": {
+      "lemma": "lantern",
+      "pos": "noun",
+      "ko": "등불, 랜턴",
+      "form": "복수형",
+      "synonyms": [
+        "lights",
+        "lamps"
+      ],
+      "ipa": "/ˈlæntərnz/"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "ko": "차가운",
+      "form": null,
+      "synonyms": [
+        "chilly",
+        "icy"
+      ],
+      "ipa": "/koʊld/"
+    },
+    "stung": {
+      "lemma": "sting",
+      "pos": "verb",
+      "ko": "따끔하게 찔렀다",
+      "form": "과거형",
+      "synonyms": [
+        "pricked",
+        "bit"
+      ],
+      "ipa": "/stʌŋ/"
+    },
+    "played": {
+      "lemma": "play",
+      "pos": "verb",
+      "ko": "놀았다",
+      "form": "과거형",
+      "ipa": "/pleɪd/"
+    },
+    "till": {
+      "lemma": "till",
+      "pos": "conjunction",
+      "ko": "~할 때까지",
+      "form": null,
+      "ipa": "/tɪl/"
+    },
+    "bodies": {
+      "lemma": "body",
+      "pos": "noun",
+      "ko": "몸",
+      "form": "복수형",
+      "ipa": "/ˈbɑːdiz/"
+    },
+    "glowed": {
+      "lemma": "glow",
+      "pos": "verb",
+      "ko": "(몸이) 달아올랐다, 빛났다",
+      "form": "과거형",
+      "synonyms": [
+        "burned",
+        "warmed"
+      ],
+      "ipa": "/ɡloʊd/"
+    },
+    "shouts": {
+      "lemma": "shout",
+      "pos": "noun",
+      "ko": "외침, 고함",
+      "form": "복수형",
+      "synonyms": [
+        "cries",
+        "yells"
+      ],
+      "ipa": "/ʃaʊts/"
+    },
+    "echoed": {
+      "lemma": "echo",
+      "pos": "verb",
+      "ko": "메아리쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "resounded",
+        "rang"
+      ],
+      "ipa": "/ˈɛkoʊd/"
+    },
+    "silent": {
+      "lemma": "silent",
+      "pos": "adjective",
+      "ko": "고요한",
+      "form": null,
+      "synonyms": [
+        "quiet",
+        "still"
+      ],
+      "ipa": "/ˈsaɪlənt/"
+    }
+  }
+}
