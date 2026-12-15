@@ -1,0 +1,1282 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part6",
+  "id": "2026-12-16-L1-part6",
+  "date": "2026-12-16",
+  "level": 1,
+  "title": "Your Order Update",
+  "titleKo": "주문 배송 안내 이메일",
+  "genre": "email",
+  "tags": [
+    "TOEIC Part 6"
+  ],
+  "source": {
+    "work": "TOEIC-style practice set",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 104,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "받는 사람: Daniel Kim"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "보내는 사람: Brookside 생활용품"
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "제목: 주문 진행 상황 안내"
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "Kim 고객님께,"
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "최근 Brookside 생활용품에서 주문해 주셔서 감사합니다. 주문하신 새 책상 스탠드와 책장은 어제 발송되었습니다. 영업일 기준 3일 이내에 댁에 도착할 예정입니다. 운송장 번호는 58203입니다. 이 번호로 저희 웹사이트에서 소포의 위치를 확인하실 수 있습니다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "ko": "책장은 아주 큰 상자에 담겨 배송된다는 점을 참고해 주세요. 누군가 집에 있어야 받을 수 있습니다. 이것이 불편하시면 저희에게 전화하셔서 다른 배송 날짜를 정해 주세요."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s13"
+      ],
+      "ko": "감사합니다."
+    },
+    {
+      "id": "p8",
+      "sentenceIds": [
+        "s14"
+      ],
+      "ko": "Brookside 생활용품 고객 서비스팀"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "To: Daniel Kim",
+      "ko": "받는 사람: Daniel Kim",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "From: Brookside Home Goods",
+      "ko": "보내는 사람: Brookside 생활용품",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "Subject: Your Order Update",
+      "ko": "제목: 주문 진행 상황 안내",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p4",
+      "en": "Dear Mr. Kim,",
+      "ko": "Kim 고객님께,",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p5",
+      "en": "Thank you for your recent order from Brookside Home Goods.",
+      "ko": "최근 Brookside 생활용품에서 주문해 주셔서 감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p5",
+      "en": "Your new desk lamp and bookshelf were shipped yesterday.",
+      "ko": "주문하신 새 책상 스탠드와 책장은 어제 발송되었습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p5",
+      "en": "They should arrive at your home within three business days.",
+      "ko": "영업일 기준 3일 이내에 댁에 도착할 예정입니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p5",
+      "en": "Your tracking number is 58203.",
+      "ko": "운송장 번호는 58203입니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p5",
+      "en": "You can use this number to check the location of your package on our Web site.",
+      "ko": "이 번호로 저희 웹사이트에서 소포의 위치를 확인하실 수 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p6",
+      "en": "Please note that the bookshelf comes in a very large box.",
+      "ko": "책장은 아주 큰 상자에 담겨 배송된다는 점을 참고해 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p6",
+      "en": "Someone must be at home to receive it.",
+      "ko": "누군가 집에 있어야 받을 수 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p6",
+      "en": "If this is not convenient for you, please call us to choose another delivery date.",
+      "ko": "이것이 불편하시면 저희에게 전화하셔서 다른 배송 날짜를 정해 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p7",
+      "en": "Sincerely,",
+      "ko": "감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p8",
+      "en": "Brookside Home Goods Customer Service",
+      "ko": "Brookside 생활용품 고객 서비스팀",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "ship",
+      "pos": "verb",
+      "meaningKo": "(물건을) 발송하다, 배송하다",
+      "ipa": "/ʃɪp/",
+      "synonyms": [
+        "send",
+        "deliver"
+      ],
+      "matchText": "shipped",
+      "sentenceId": "s6",
+      "example": {
+        "en": "We will ship your order tomorrow.",
+        "ko": "내일 주문하신 물건을 발송하겠습니다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "business day",
+      "pos": "noun",
+      "meaningKo": "영업일(주말·공휴일 제외)",
+      "ipa": "/ˈbɪznəs deɪ/",
+      "synonyms": [
+        "working day",
+        "weekday"
+      ],
+      "matchText": "business days",
+      "sentenceId": "s7",
+      "example": {
+        "en": "Refunds take five business days.",
+        "ko": "환불은 영업일 기준 5일이 걸립니다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "tracking number",
+      "pos": "noun",
+      "meaningKo": "운송장 번호, 배송 조회 번호",
+      "ipa": "/ˈtrækɪŋ ˈnʌmbər/",
+      "synonyms": [
+        "shipment number",
+        "order code"
+      ],
+      "matchText": "tracking number",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Enter your tracking number on the Web site.",
+        "ko": "웹사이트에 운송장 번호를 입력하세요."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "package",
+      "pos": "noun",
+      "meaningKo": "소포, 꾸러미",
+      "ipa": "/ˈpækɪdʒ/",
+      "synonyms": [
+        "parcel",
+        "box"
+      ],
+      "matchText": "package",
+      "sentenceId": "s9",
+      "example": {
+        "en": "A package arrived for you this morning.",
+        "ko": "오늘 아침에 당신 앞으로 소포가 왔어요."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "convenient",
+      "pos": "adjective",
+      "meaningKo": "편리한, 형편이 좋은",
+      "ipa": "/kənˈviːniənt/",
+      "synonyms": [
+        "suitable",
+        "handy"
+      ],
+      "matchText": "convenient",
+      "sentenceId": "s12",
+      "example": {
+        "en": "Is Monday convenient for you?",
+        "ko": "월요일 괜찮으세요?"
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "You",
+          "role": "S",
+          "ko": "당신은"
+        },
+        {
+          "text": "can use",
+          "role": "V",
+          "ko": "사용할 수 있다"
+        },
+        {
+          "text": "this number",
+          "role": "O",
+          "ko": "이 번호를"
+        },
+        {
+          "text": "to check the location of your package",
+          "role": "M",
+          "ko": "소포의 위치를 확인하기 위해"
+        },
+        {
+          "text": "on our Web site.",
+          "role": "M",
+          "ko": "저희 웹사이트에서"
+        }
+      ],
+      "skeleton": "You can use this number.",
+      "explanation": "to check ~는 '~하기 위해'라는 목적을 나타내는 to부정사. 조동사 can 뒤에는 동사원형 use."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s12",
+      "chunks": [
+        {
+          "text": "If",
+          "role": "CONJ",
+          "ko": "만약 ~라면",
+          "sub": true
+        },
+        {
+          "text": "this",
+          "role": "S",
+          "ko": "이것이",
+          "sub": true
+        },
+        {
+          "text": "is not",
+          "role": "V",
+          "ko": "~가 아니다",
+          "sub": true
+        },
+        {
+          "text": "convenient for you,",
+          "role": "C",
+          "ko": "당신에게 편리한",
+          "sub": true
+        },
+        {
+          "text": "please call",
+          "role": "V",
+          "ko": "전화해 주세요"
+        },
+        {
+          "text": "us",
+          "role": "O",
+          "ko": "저희에게"
+        },
+        {
+          "text": "to choose another delivery date.",
+          "role": "M",
+          "ko": "다른 배송 날짜를 고르기 위해"
+        }
+      ],
+      "skeleton": "Please call us.",
+      "explanation": "If 조건절이 앞에 오고 콤마 뒤에 명령문이 이어진다. be동사 is 뒤 보어 자리에 형용사 convenient."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거 수동태 were shipped",
+      "tags": [
+        "수동태",
+        "시제"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "were shipped"
+      ],
+      "explanation": "책장과 스탠드는 '발송되는' 대상이므로 be + 과거분사. yesterday가 있으니 과거형 were를 쓴다.",
+      "example": {
+        "en": "The tickets were printed last night.",
+        "ko": "표는 어젯밤에 인쇄되었다."
+      },
+      "note": "물건이 주어 + 과거 시간 표현 → was/were + p.p."
+    },
+    {
+      "id": "g2",
+      "title": "기간 전치사 within",
+      "tags": [
+        "전치사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "within three business days"
+      ],
+      "explanation": "within + 기간은 '~이내에'라는 뜻으로, 그 기간 안 어느 때든 일이 일어난다는 의미다.",
+      "example": {
+        "en": "Please reply within two days.",
+        "ko": "이틀 이내에 답장해 주세요."
+      },
+      "note": "within + 기간(days, weeks) = ~ 이내에."
+    },
+    {
+      "id": "g3",
+      "title": "목적의 to부정사",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "to check"
+      ],
+      "explanation": "to + 동사원형이 문장 뒤에 붙어 '~하기 위해'라는 목적을 나타낸다.",
+      "example": {
+        "en": "She called the store to ask about the price.",
+        "ko": "그녀는 가격을 물어보려고 가게에 전화했다."
+      },
+      "note": "완전한 문장 뒤 to + 동사원형 → '~하기 위해'."
+    }
+  ],
+  "glossary": {
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~까지, ~에게; (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "daniel": {
+      "lemma": "Daniel",
+      "pos": "proper-noun",
+      "ko": "대니얼 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈdænjəl/"
+    },
+    "kim": {
+      "lemma": "Kim",
+      "pos": "proper-noun",
+      "ko": "김 (성)",
+      "form": null,
+      "ipa": "/kɪm/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~부터, ~에게서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "brookside": {
+      "lemma": "Brookside",
+      "pos": "proper-noun",
+      "ko": "브룩사이드 (상점 이름)",
+      "form": null,
+      "ipa": "/ˈbrʊkˌsaɪd/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집, 가정",
+      "form": null,
+      "synonyms": [
+        "house",
+        "residence"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "goods": {
+      "lemma": "goods",
+      "pos": "noun",
+      "ko": "상품, 물건",
+      "form": null,
+      "synonyms": [
+        "products",
+        "items"
+      ],
+      "ipa": "/ɡʊdz/"
+    },
+    "subject": {
+      "lemma": "subject",
+      "pos": "noun",
+      "ko": "제목, 주제",
+      "form": null,
+      "synonyms": [
+        "topic",
+        "title"
+      ],
+      "ipa": "/səbˈdʒɛkt/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "ko": "주문",
+      "form": null,
+      "synonyms": [
+        "purchase",
+        "request"
+      ],
+      "ipa": "/ˈɔːrdər/"
+    },
+    "update": {
+      "lemma": "update",
+      "pos": "noun",
+      "ko": "새 소식, 최신 정보",
+      "form": null,
+      "synonyms": [
+        "news",
+        "report"
+      ],
+      "ipa": "/əpˈdeɪt/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "~께 (편지 첫머리)",
+      "form": null,
+      "synonyms": [
+        "esteemed"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "mr": {
+      "lemma": "Mr.",
+      "pos": "noun",
+      "ko": "~씨, ~님 (남성 존칭)",
+      "form": "줄임말",
+      "synonyms": [
+        "sir"
+      ],
+      "ipa": "/ˈmɪstər/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "감사하다",
+      "form": null,
+      "synonyms": [
+        "appreciate"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신(들), 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~에 대해, ~동안",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "ko": "최근의",
+      "form": null,
+      "synonyms": [
+        "latest",
+        "new"
+      ],
+      "ipa": "/ˈriːsənt/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "latest",
+        "fresh"
+      ],
+      "ipa": "/nuː/"
+    },
+    "desk": {
+      "lemma": "desk",
+      "pos": "noun",
+      "ko": "데스크, 책상",
+      "form": null,
+      "synonyms": [
+        "counter",
+        "table"
+      ],
+      "ipa": "/dɛsk/"
+    },
+    "lamp": {
+      "lemma": "lamp",
+      "pos": "noun",
+      "ko": "램프, 스탠드",
+      "form": null,
+      "synonyms": [
+        "light"
+      ],
+      "ipa": "/læmp/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "bookshelf": {
+      "lemma": "bookshelf",
+      "pos": "noun",
+      "ko": "책장",
+      "form": null,
+      "synonyms": [
+        "bookcase",
+        "shelf"
+      ],
+      "ipa": "/ˈbʊkˌʃɛlf/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다 (수동태의 be)",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "shipped": {
+      "lemma": "ship",
+      "pos": "verb",
+      "ko": "발송하다",
+      "form": "과거분사",
+      "synonyms": [
+        "sent",
+        "delivered"
+      ],
+      "ipa": "/ʃɪpt/"
+    },
+    "yesterday": {
+      "lemma": "yesterday",
+      "pos": "adverb",
+      "ko": "어제",
+      "form": null,
+      "synonyms": [
+        "the day before"
+      ],
+      "ipa": "/ˈjɛstərˌdeɪ/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들, 그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "~할 것이다, ~해야 한다",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "arrive": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "ko": "도착하다",
+      "form": null,
+      "synonyms": [
+        "reach",
+        "come"
+      ],
+      "ipa": "/əˈraɪv/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에(서)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~이내에",
+      "form": null,
+      "ipa": "/wɪˈðɪn/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "3",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "ko": "영업, 사업 (business day 영업일)",
+      "form": null,
+      "synonyms": [
+        "work",
+        "trade"
+      ],
+      "ipa": "/ˈbɪznəs/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 일",
+      "form": "복수형",
+      "synonyms": [
+        "dates"
+      ],
+      "ipa": "/deɪz/"
+    },
+    "tracking": {
+      "lemma": "track",
+      "pos": "verb",
+      "ko": "추적 (tracking number 운송장 번호)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "tracing",
+        "following"
+      ],
+      "ipa": "/ˈtrækɪŋ/"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "ko": "번호",
+      "form": null,
+      "synonyms": [
+        "code",
+        "figure"
+      ],
+      "ipa": "/ˈnʌmbər/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~에 있다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "사용하다",
+      "form": null,
+      "synonyms": [
+        "utilize",
+        "employ"
+      ],
+      "ipa": "/juːs/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이, 이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "verb",
+      "ko": "확인하다",
+      "form": null,
+      "synonyms": [
+        "verify",
+        "confirm"
+      ],
+      "ipa": "/tʃɛk/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "location": {
+      "lemma": "location",
+      "pos": "noun",
+      "ko": "위치",
+      "form": null,
+      "synonyms": [
+        "position",
+        "place"
+      ],
+      "ipa": "/loʊˈkeɪʃən/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "package": {
+      "lemma": "package",
+      "pos": "noun",
+      "ko": "소포",
+      "form": null,
+      "synonyms": [
+        "parcel",
+        "box"
+      ],
+      "ipa": "/ˈpækədʒ/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~위에, ~에 (요일·날짜)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "web": {
+      "lemma": "Web",
+      "pos": "noun",
+      "ko": "웹 (Web site 웹사이트)",
+      "form": null,
+      "synonyms": [
+        "Internet"
+      ],
+      "ipa": "/wɛb/"
+    },
+    "site": {
+      "lemma": "site",
+      "pos": "noun",
+      "ko": "사이트",
+      "form": null,
+      "synonyms": [
+        "page",
+        "website"
+      ],
+      "ipa": "/saɪt/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "부디, ~해 주세요",
+      "form": null,
+      "synonyms": [
+        "kindly"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "note": {
+      "lemma": "note",
+      "pos": "verb",
+      "ko": "유의하다, 주목하다",
+      "form": null,
+      "synonyms": [
+        "notice",
+        "be aware"
+      ],
+      "ipa": "/noʊt/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (명사절 접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "comes": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(상품이) ~로 나오다, 오다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "arrives",
+        "is delivered"
+      ],
+      "ipa": "/kʌmz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에(서), ~안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "big",
+        "huge"
+      ],
+      "ipa": "/lɑːrdʒ/"
+    },
+    "box": {
+      "lemma": "box",
+      "pos": "noun",
+      "ko": "상자",
+      "form": null,
+      "synonyms": [
+        "carton",
+        "case"
+      ],
+      "ipa": "/bɑːks/"
+    },
+    "someone": {
+      "lemma": "someone",
+      "pos": "pronoun",
+      "ko": "누군가",
+      "form": null,
+      "ipa": "/ˈsʌmˌwʌn/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "~해야 한다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "ko": "받다",
+      "form": null,
+      "synonyms": [
+        "accept",
+        "get"
+      ],
+      "ipa": "/rəˈsiːv/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면; ~인지",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~아니다",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "convenient": {
+      "lemma": "convenient",
+      "pos": "adjective",
+      "ko": "편리한, 형편이 좋은",
+      "form": null,
+      "synonyms": [
+        "suitable",
+        "handy"
+      ],
+      "ipa": "/kənˈviːnjənt/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "전화하다",
+      "form": null,
+      "synonyms": [
+        "phone",
+        "contact"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리(에게)",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    },
+    "choose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "ko": "고르다, 정하다",
+      "form": null,
+      "synonyms": [
+        "select",
+        "pick"
+      ],
+      "ipa": "/tʃuːz/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "determiner",
+      "ko": "다른, 또 하나의",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "delivery": {
+      "lemma": "delivery",
+      "pos": "noun",
+      "ko": "배달, 배송",
+      "form": null,
+      "synonyms": [
+        "shipment",
+        "dispatch"
+      ],
+      "ipa": "/dɪˈlɪvəri/"
+    },
+    "date": {
+      "lemma": "date",
+      "pos": "noun",
+      "ko": "날짜",
+      "form": null,
+      "synonyms": [
+        "day",
+        "time"
+      ],
+      "ipa": "/deɪt/"
+    },
+    "sincerely": {
+      "lemma": "sincerely",
+      "pos": "adverb",
+      "ko": "진심으로 (편지 맺음말)",
+      "form": null,
+      "synonyms": [
+        "truly",
+        "faithfully"
+      ],
+      "ipa": "/sɪnˈsɪrli/"
+    },
+    "customer": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "고객",
+      "form": null,
+      "synonyms": [
+        "client",
+        "buyer"
+      ],
+      "ipa": "/ˈkʌstəmər/"
+    },
+    "service": {
+      "lemma": "service",
+      "pos": "noun",
+      "ko": "서비스",
+      "form": null,
+      "synonyms": [
+        "assistance",
+        "support"
+      ],
+      "ipa": "/ˈsɜːrvəs/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s6",
+        "answerText": "were shipped"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "will ship"
+        },
+        {
+          "key": "B",
+          "text": "are shipping"
+        },
+        {
+          "key": "C",
+          "text": "were shipped"
+        },
+        {
+          "key": "D",
+          "text": "ship"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "물건(스탠드와 책장)은 '발송되는' 대상이고 뒤에 yesterday가 있으므로 과거 수동태 were shipped가 정답.",
+      "choiceNotesKo": {
+        "A": "will ship은 미래라 yesterday와 맞지 않는다.",
+        "B": "are shipping은 현재진행이라 yesterday와 맞지 않는다."
+      },
+      "skill": "과거 수동태(yesterday 단서)"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s7",
+        "answerText": "within"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "within"
+        },
+        {
+          "key": "B",
+          "text": "among"
+        },
+        {
+          "key": "C",
+          "text": "between"
+        },
+        {
+          "key": "D",
+          "text": "onto"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "three business days라는 기간 앞에서 '~이내에'라는 뜻을 만드는 전치사 within이 정답.",
+      "choiceNotesKo": {
+        "B": "among(~사이에)은 셋 이상의 사람·물건 사이를 말할 때 쓴다.",
+        "C": "between은 보통 between A and B 형태로 쓴다."
+      },
+      "skill": "기간 전치사 within"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part6-sentence",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s8",
+        "answerText": "Your tracking number is 58203."
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "We also sell kitchen tables and chairs."
+        },
+        {
+          "key": "B",
+          "text": "Our store opened ten years ago."
+        },
+        {
+          "key": "C",
+          "text": "The lamp is available in three colors."
+        },
+        {
+          "key": "D",
+          "text": "Your tracking number is 58203."
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "바로 다음 문장이 'this number(이 번호)로 소포 위치를 확인할 수 있다'이므로, 앞에 어떤 번호인지 알려 주는 문장이 와야 한다. 운송장 번호를 알려 주는 D가 정답.",
+      "choiceNotesKo": {
+        "C": "램프 색상 이야기 뒤에는 this number가 가리킬 번호가 없다.",
+        "A": "다른 상품 광고는 배송 안내 흐름과 맞지 않는다."
+      },
+      "skill": "문장 넣기(this number 단서)"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s11",
+        "answerText": "receive"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "describe"
+        },
+        {
+          "key": "B",
+          "text": "receive"
+        },
+        {
+          "key": "C",
+          "text": "borrow"
+        },
+        {
+          "key": "D",
+          "text": "explain"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "큰 상자로 오니 '누군가 집에 있어야 그것을 받을 수 있다'는 흐름이므로 receive(받다)가 정답.",
+      "choiceNotesKo": {
+        "C": "borrow(빌리다)는 산 물건을 받는 상황과 맞지 않는다."
+      },
+      "skill": "동사 어휘(receive)"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s12",
+        "answerText": "convenient"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "conveniently"
+        },
+        {
+          "key": "B",
+          "text": "convenience"
+        },
+        {
+          "key": "C",
+          "text": "conveniences"
+        },
+        {
+          "key": "D",
+          "text": "convenient"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "be동사 is not 뒤에서 주어 this의 상태를 설명하는 보어 자리이므로 형용사 convenient(편리한)가 정답.",
+      "choiceNotesKo": {
+        "A": "conveniently는 부사라 보어 자리에 올 수 없다.",
+        "B": "convenience는 명사(편리함)라 '이것 = 편리함'이 되어 어색하다."
+      },
+      "skill": "형용사 자리(be동사 뒤 보어)"
+    }
+  ]
+}
