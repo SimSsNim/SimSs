@@ -1,0 +1,1583 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part7",
+  "id": "2026-12-16-L2-part7",
+  "date": "2026-12-16",
+  "level": 2,
+  "title": "Your March Bill",
+  "titleKo": "3월 요금 청구 오류 안내 이메일",
+  "genre": "email",
+  "tags": [
+    "TOEIC Part 7"
+  ],
+  "source": {
+    "work": "TOEIC-style practice set",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 160,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "받는 사람: Raj Patel"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "보내는 사람: Clara Mendes"
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "제목: 고객님의 3월 요금"
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "Patel 고객님께,"
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "3월 요금과 관련해 Lumen 인터넷에 연락해 주셔서 감사합니다. 고객님의 계정을 검토한 결과, 같은 월 서비스 요금이 두 번 청구된 것을 확인했습니다. 이 오류는 3월 초 저희 요금 청구 시스템이 업데이트될 때 발생했습니다. 이로 인해 불편을 드려 죄송합니다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s9",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "ko": "추가로 청구된 금액은 영업일 기준 5일 이내에 고객님의 신용카드로 환불됩니다. 또한 기다려 주신 데 대한 감사의 표시로 한 달 무료 서비스를 드리고자 합니다. 이 공제액은 4월 요금에 자동으로 반영되므로 따로 하실 일은 없습니다. 또한 같은 문제가 다른 고객님들께 영향을 주지 않았는지 확인하기 위해 그분들의 계정도 점검했습니다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s13"
+      ],
+      "ko": "다른 오류를 발견하시면 언제든 이 이메일에 회신하시거나 고객 지원팀으로 전화해 주세요."
+    },
+    {
+      "id": "p8",
+      "sentenceIds": [
+        "s14"
+      ],
+      "ko": "감사합니다."
+    },
+    {
+      "id": "p9",
+      "sentenceIds": [
+        "s15"
+      ],
+      "ko": "Clara Mendes"
+    },
+    {
+      "id": "p10",
+      "sentenceIds": [
+        "s16"
+      ],
+      "ko": "Lumen 인터넷 고객 지원팀"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "To: Raj Patel",
+      "ko": "받는 사람: Raj Patel",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "From: Clara Mendes",
+      "ko": "보내는 사람: Clara Mendes",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "Subject: Your March Bill",
+      "ko": "제목: 고객님의 3월 요금",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p4",
+      "en": "Dear Mr. Patel,",
+      "ko": "Patel 고객님께,",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p5",
+      "en": "Thank you for contacting Lumen Internet about your March bill.",
+      "ko": "3월 요금과 관련해 Lumen 인터넷에 연락해 주셔서 감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p5",
+      "en": "After reviewing your account, I found that you were charged twice for the same monthly service.",
+      "ko": "고객님의 계정을 검토한 결과, 같은 월 서비스 요금이 두 번 청구된 것을 확인했습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p5",
+      "en": "This error occurred when our billing system was updated in early March.",
+      "ko": "이 오류는 3월 초 저희 요금 청구 시스템이 업데이트될 때 발생했습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p5",
+      "en": "I am sorry for the trouble this has caused.",
+      "ko": "이로 인해 불편을 드려 죄송합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p6",
+      "en": "The extra charge will be returned to your credit card within five business days.",
+      "ko": "추가로 청구된 금액은 영업일 기준 5일 이내에 고객님의 신용카드로 환불됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p6",
+      "en": "In addition, we would like to offer you one month of free service as a way of saying thank you for your patience.",
+      "ko": "또한 기다려 주신 데 대한 감사의 표시로 한 달 무료 서비스를 드리고자 합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p6",
+      "en": "This credit will appear automatically on your April bill, so you do not need to do anything.",
+      "ko": "이 공제액은 4월 요금에 자동으로 반영되므로 따로 하실 일은 없습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p6",
+      "en": "We have also checked the accounts of other customers to make sure that the same problem has not affected them.",
+      "ko": "또한 같은 문제가 다른 고객님들께 영향을 주지 않았는지 확인하기 위해 그분들의 계정도 점검했습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p7",
+      "en": "If you notice any other errors, please reply to this e-mail or call our support team at any time.",
+      "ko": "다른 오류를 발견하시면 언제든 이 이메일에 회신하시거나 고객 지원팀으로 전화해 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p8",
+      "en": "Sincerely,",
+      "ko": "감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p9",
+      "en": "Clara Mendes",
+      "ko": "Clara Mendes",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s16",
+      "paragraphId": "p10",
+      "en": "Customer Support, Lumen Internet",
+      "ko": "Lumen 인터넷 고객 지원팀",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "charge",
+      "pos": "verb",
+      "meaningKo": "(요금을) 청구하다",
+      "ipa": "/tʃɑrdʒ/",
+      "synonyms": [
+        "bill",
+        "invoice"
+      ],
+      "matchText": "charged",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The hotel charged me for an extra night.",
+        "ko": "호텔이 하룻밤 요금을 더 청구했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "occur",
+      "pos": "verb",
+      "meaningKo": "발생하다, 일어나다",
+      "ipa": "/əˈkɜr/",
+      "synonyms": [
+        "happen",
+        "take place"
+      ],
+      "matchText": "occurred",
+      "sentenceId": "s7",
+      "example": {
+        "en": "The accident occurred on Main Street.",
+        "ko": "사고는 Main 가에서 일어났다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "patience",
+      "pos": "noun",
+      "meaningKo": "인내, 참을성",
+      "ipa": "/ˈpeɪʃəns/",
+      "synonyms": [
+        "understanding",
+        "tolerance"
+      ],
+      "matchText": "patience",
+      "sentenceId": "s10",
+      "example": {
+        "en": "Thank you for your patience during the repairs.",
+        "ko": "수리 기간 동안 기다려 주셔서 감사합니다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "automatically",
+      "pos": "adverb",
+      "meaningKo": "자동으로",
+      "ipa": "/ˌɔtəˈmætɪkli/",
+      "synonyms": [
+        "by itself",
+        "without action"
+      ],
+      "matchText": "automatically",
+      "sentenceId": "s11",
+      "example": {
+        "en": "The lights turn off automatically at ten.",
+        "ko": "전등은 10시에 자동으로 꺼진다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "affect",
+      "pos": "verb",
+      "meaningKo": "영향을 미치다",
+      "ipa": "/əˈfɛkt/",
+      "synonyms": [
+        "influence",
+        "impact"
+      ],
+      "matchText": "affected",
+      "sentenceId": "s12",
+      "example": {
+        "en": "The storm affected many flights.",
+        "ko": "폭풍이 많은 항공편에 영향을 주었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "After reviewing your account,",
+          "role": "M",
+          "ko": "계정을 검토한 후에"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "ko": "저는"
+        },
+        {
+          "text": "found",
+          "role": "V",
+          "ko": "발견했다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "ko": "~라는 것을",
+          "sub": true
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "ko": "고객님이",
+          "sub": true
+        },
+        {
+          "text": "were charged",
+          "role": "V",
+          "ko": "청구받았다",
+          "sub": true
+        },
+        {
+          "text": "twice for the same monthly service.",
+          "role": "M",
+          "ko": "같은 월 서비스에 대해 두 번",
+          "sub": true
+        }
+      ],
+      "skeleton": "I found that you were charged twice.",
+      "explanation": "After + 동명사(reviewing)로 시간을 나타내고, found의 목적어로 that절이 온다. that절 안은 수동태 were charged."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s11",
+      "chunks": [
+        {
+          "text": "This credit",
+          "role": "S",
+          "ko": "이 공제액은"
+        },
+        {
+          "text": "will appear",
+          "role": "V",
+          "ko": "나타날 것이다"
+        },
+        {
+          "text": "automatically",
+          "role": "M",
+          "ko": "자동으로"
+        },
+        {
+          "text": "on your April bill,",
+          "role": "M",
+          "ko": "4월 요금에"
+        },
+        {
+          "text": "so",
+          "role": "CONJ",
+          "ko": "그래서"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "ko": "고객님은"
+        },
+        {
+          "text": "do not need",
+          "role": "V",
+          "ko": "필요가 없다"
+        },
+        {
+          "text": "to do anything.",
+          "role": "O",
+          "ko": "아무것도 할"
+        }
+      ],
+      "skeleton": "This credit will appear, so you do not need to do anything.",
+      "explanation": "so가 앞 절(원인)과 뒤 절(결과)을 잇는다. need to do는 '~할 필요가 있다'."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거 수동태 were charged",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "were charged"
+      ],
+      "explanation": "charge A(사람) for B는 'A에게 B의 요금을 청구하다'. 사람이 주어가 되면 A is charged for B(요금을 청구받다)의 수동태가 된다.",
+      "example": {
+        "en": "We were charged for two bags.",
+        "ko": "우리는 가방 두 개 요금을 청구받았다."
+      },
+      "note": "사람 주어 + be charged for → 요금을 청구받다."
+    },
+    {
+      "id": "g2",
+      "title": "시간 접속사 when + 수동태",
+      "tags": [
+        "접속사",
+        "수동태"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "when our billing system was updated"
+      ],
+      "explanation": "when 뒤에는 주어 + 동사가 온다. 시스템은 '업데이트되는' 대상이므로 was updated(수동태)를 쓴다.",
+      "example": {
+        "en": "The road was closed when the bridge was repaired.",
+        "ko": "다리가 수리될 때 도로가 폐쇄되었다."
+      },
+      "note": "when + 사물 주어 + was p.p."
+    },
+    {
+      "id": "g3",
+      "title": "목적의 to부정사 to make sure that",
+      "tags": [
+        "to부정사",
+        "명사절"
+      ],
+      "sentenceId": "s12",
+      "highlight": [
+        "to make sure that"
+      ],
+      "explanation": "to make sure는 '확실히 하기 위해'라는 목적. 뒤에 that절이 와서 무엇을 확인하는지 말해 준다.",
+      "example": {
+        "en": "Please check the list to make sure that nothing is missing.",
+        "ko": "빠진 것이 없는지 확인하려면 목록을 점검하세요."
+      },
+      "note": "make sure (that) + 주어 + 동사 = ~을 확인하다."
+    }
+  ],
+  "glossary": {
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~까지, ~에게; (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "raj": {
+      "lemma": "Raj",
+      "pos": "proper-noun",
+      "ko": "라즈 (사람 이름)",
+      "form": null,
+      "ipa": "/rɑːʒ/"
+    },
+    "patel": {
+      "lemma": "Patel",
+      "pos": "proper-noun",
+      "ko": "파텔 (성)",
+      "form": null,
+      "ipa": "/pəˈtɛl/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~부터, ~에게서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "clara": {
+      "lemma": "Clara",
+      "pos": "proper-noun",
+      "ko": "클라라 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈklærə/"
+    },
+    "mendes": {
+      "lemma": "Mendes",
+      "pos": "proper-noun",
+      "ko": "멘데스 (성)",
+      "form": null,
+      "ipa": "/ˈmeɪndɛs/"
+    },
+    "subject": {
+      "lemma": "subject",
+      "pos": "noun",
+      "ko": "제목, 주제",
+      "form": null,
+      "synonyms": [
+        "topic",
+        "title"
+      ],
+      "ipa": "/səbˈdʒɛkt/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "march": {
+      "lemma": "March",
+      "pos": "proper-noun",
+      "ko": "3월",
+      "form": null,
+      "ipa": "/mɑːrtʃ/"
+    },
+    "bill": {
+      "lemma": "bill",
+      "pos": "noun",
+      "ko": "청구서, 요금",
+      "form": null,
+      "synonyms": [
+        "invoice",
+        "statement"
+      ],
+      "ipa": "/bɪl/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "~께 (편지 첫머리)",
+      "form": null,
+      "synonyms": [
+        "esteemed"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "mr": {
+      "lemma": "Mr.",
+      "pos": "noun",
+      "ko": "~씨, ~님 (남성 존칭)",
+      "form": "줄임말",
+      "synonyms": [
+        "sir"
+      ],
+      "ipa": "/ˈmɪstər/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "감사하다",
+      "form": null,
+      "synonyms": [
+        "appreciate"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신(들), 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~에 대해, ~동안",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "contacting": {
+      "lemma": "contact",
+      "pos": "verb",
+      "ko": "연락하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "reaching",
+        "calling"
+      ],
+      "ipa": "/ˈkɑːnˌtæktɪŋ/"
+    },
+    "lumen": {
+      "lemma": "Lumen",
+      "pos": "proper-noun",
+      "ko": "루멘 (회사 이름)",
+      "form": null,
+      "ipa": "/ˈluːmən/"
+    },
+    "internet": {
+      "lemma": "Internet",
+      "pos": "noun",
+      "ko": "인터넷",
+      "form": null,
+      "synonyms": [
+        "Web",
+        "online network"
+      ],
+      "ipa": "/ˈɪntərˌnɛt/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "약; ~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~후에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "reviewing": {
+      "lemma": "review",
+      "pos": "verb",
+      "ko": "검토하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "examining",
+        "checking"
+      ],
+      "ipa": "/riˈvjuːɪŋ/"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "ko": "계정, 계좌",
+      "form": null,
+      "synonyms": [
+        "file",
+        "record"
+      ],
+      "ipa": "/əˈkaʊnt/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나, 저",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "발견하다, 알게 되다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered",
+        "learned"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (명사절 접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다 (수동태의 be)",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "charged": {
+      "lemma": "charge",
+      "pos": "verb",
+      "ko": "(요금을) 청구하다",
+      "form": "과거분사",
+      "synonyms": [
+        "billed",
+        "invoiced"
+      ],
+      "ipa": "/tʃɑːrdʒd/"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "ko": "두 번",
+      "form": null,
+      "synonyms": [
+        "two times"
+      ],
+      "ipa": "/twaɪs/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "same": {
+      "lemma": "same",
+      "pos": "adjective",
+      "ko": "같은",
+      "form": null,
+      "synonyms": [
+        "identical",
+        "equal"
+      ],
+      "ipa": "/seɪm/"
+    },
+    "monthly": {
+      "lemma": "monthly",
+      "pos": "adjective",
+      "ko": "매월의, 월간의",
+      "form": null,
+      "synonyms": [
+        "every month",
+        "per month"
+      ],
+      "ipa": "/ˈmʌnθli/"
+    },
+    "service": {
+      "lemma": "service",
+      "pos": "noun",
+      "ko": "서비스",
+      "form": null,
+      "synonyms": [
+        "assistance",
+        "support"
+      ],
+      "ipa": "/ˈsɜːrvəs/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이, 이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "error": {
+      "lemma": "error",
+      "pos": "noun",
+      "ko": "오류",
+      "form": null,
+      "synonyms": [
+        "mistake",
+        "fault"
+      ],
+      "ipa": "/ˈɛrər/"
+    },
+    "occurred": {
+      "lemma": "occur",
+      "pos": "verb",
+      "ko": "발생하다",
+      "form": "과거형",
+      "synonyms": [
+        "happened",
+        "took place"
+      ],
+      "ipa": "/əˈkɜːrd/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "billing": {
+      "lemma": "billing",
+      "pos": "noun",
+      "ko": "요금 청구",
+      "form": null,
+      "synonyms": [
+        "invoicing",
+        "charging"
+      ],
+      "ipa": "/ˈbɪlɪŋ/"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "ko": "시스템, 체계",
+      "form": null,
+      "synonyms": [
+        "program",
+        "network"
+      ],
+      "ipa": "/ˈsɪstəm/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다 (수동태의 be)",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "updated": {
+      "lemma": "update",
+      "pos": "verb",
+      "ko": "업데이트하다, 갱신하다",
+      "form": "과거분사",
+      "synonyms": [
+        "upgraded",
+        "revised"
+      ],
+      "ipa": "/əpˈdeɪtɪd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에(서), ~안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "ko": "초의, 이른",
+      "form": null,
+      "synonyms": [
+        "beginning",
+        "start of"
+      ],
+      "ipa": "/ˈɜːrli/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재",
+      "ipa": "/æm/"
+    },
+    "sorry": {
+      "lemma": "sorry",
+      "pos": "adjective",
+      "ko": "미안한",
+      "form": null,
+      "synonyms": [
+        "apologetic",
+        "regretful"
+      ],
+      "ipa": "/ˈsɑːri/"
+    },
+    "trouble": {
+      "lemma": "trouble",
+      "pos": "noun",
+      "ko": "불편, 문제",
+      "form": null,
+      "synonyms": [
+        "inconvenience",
+        "difficulty"
+      ],
+      "ipa": "/ˈtrʌbəl/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "~해 왔다 (현재완료)",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "caused": {
+      "lemma": "cause",
+      "pos": "verb",
+      "ko": "일으키다, 초래하다",
+      "form": "과거분사",
+      "synonyms": [
+        "created",
+        "led to"
+      ],
+      "ipa": "/kɑːzd/"
+    },
+    "extra": {
+      "lemma": "extra",
+      "pos": "adjective",
+      "ko": "추가의",
+      "form": null,
+      "synonyms": [
+        "additional",
+        "excess"
+      ],
+      "ipa": "/ˈɛkstrə/"
+    },
+    "charge": {
+      "lemma": "charge",
+      "pos": "noun",
+      "ko": "요금, 청구 금액",
+      "form": null,
+      "synonyms": [
+        "fee",
+        "payment"
+      ],
+      "ipa": "/tʃɑːrdʒ/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "returned": {
+      "lemma": "return",
+      "pos": "verb",
+      "ko": "돌려주다, 환불하다",
+      "form": "과거분사",
+      "synonyms": [
+        "refunded",
+        "given back"
+      ],
+      "ipa": "/rɪˈtɜːrnd/"
+    },
+    "credit": {
+      "lemma": "credit",
+      "pos": "noun",
+      "ko": "신용; (요금) 공제액",
+      "form": null,
+      "synonyms": [
+        "refund",
+        "deduction"
+      ],
+      "ipa": "/ˈkrɛdət/"
+    },
+    "card": {
+      "lemma": "card",
+      "pos": "noun",
+      "ko": "카드",
+      "form": null,
+      "synonyms": [
+        "plastic"
+      ],
+      "ipa": "/kɑːrd/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~이내에",
+      "form": null,
+      "ipa": "/wɪˈðɪn/"
+    },
+    "five": {
+      "lemma": "five",
+      "pos": "number",
+      "ko": "5",
+      "form": null,
+      "ipa": "/faɪv/"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "ko": "영업, 사업 (business day 영업일)",
+      "form": null,
+      "synonyms": [
+        "work",
+        "trade"
+      ],
+      "ipa": "/ˈbɪznəs/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 일",
+      "form": "복수형",
+      "synonyms": [
+        "dates"
+      ],
+      "ipa": "/deɪz/"
+    },
+    "addition": {
+      "lemma": "addition",
+      "pos": "noun",
+      "ko": "추가 (In addition 게다가)",
+      "form": null,
+      "synonyms": [
+        "extra",
+        "plus"
+      ],
+      "ipa": "/əˈdɪʃən/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "would": {
+      "lemma": "would",
+      "pos": "auxiliary",
+      "ko": "~하고 싶다 (would like)",
+      "form": null,
+      "ipa": "/wʊd/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "좋아하다 (would like ~하고 싶다)",
+      "form": null,
+      "synonyms": [
+        "want",
+        "wish"
+      ],
+      "ipa": "/laɪk/"
+    },
+    "offer": {
+      "lemma": "offer",
+      "pos": "verb",
+      "ko": "제공하다",
+      "form": null,
+      "synonyms": [
+        "give",
+        "provide"
+      ],
+      "ipa": "/ˈɔːfər/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "number",
+      "ko": "하나의, 1",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "month": {
+      "lemma": "month",
+      "pos": "noun",
+      "ko": "달, 월",
+      "form": null,
+      "synonyms": [
+        "thirty days"
+      ],
+      "ipa": "/mʌnθ/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "free": {
+      "lemma": "free",
+      "pos": "adjective",
+      "ko": "무료의",
+      "form": null,
+      "synonyms": [
+        "complimentary",
+        "no-cost"
+      ],
+      "ipa": "/friː/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "preposition",
+      "ko": "~로서",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "방법, 방식",
+      "form": null,
+      "synonyms": [
+        "means",
+        "manner"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "saying": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "expressing",
+        "telling"
+      ],
+      "ipa": "/ˈseɪɪŋ/"
+    },
+    "patience": {
+      "lemma": "patience",
+      "pos": "noun",
+      "ko": "인내, 기다려 줌",
+      "form": null,
+      "synonyms": [
+        "understanding",
+        "tolerance"
+      ],
+      "ipa": "/ˈpeɪʃəns/"
+    },
+    "appear": {
+      "lemma": "appear",
+      "pos": "verb",
+      "ko": "나타나다",
+      "form": null,
+      "synonyms": [
+        "show up",
+        "be shown"
+      ],
+      "ipa": "/əˈpɪr/"
+    },
+    "automatically": {
+      "lemma": "automatically",
+      "pos": "adverb",
+      "ko": "자동으로",
+      "form": null,
+      "synonyms": [
+        "by itself",
+        "on its own"
+      ],
+      "ipa": "/ˌɔːtəˈmætɪkli/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~위에, ~에 (요일·날짜)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "april": {
+      "lemma": "April",
+      "pos": "proper-noun",
+      "ko": "4월",
+      "form": null,
+      "ipa": "/ˈeɪprəl/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다; (부정문의 조동사)",
+      "form": null,
+      "synonyms": [
+        "perform",
+        "handle"
+      ],
+      "ipa": "/duː/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~아니다",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "need": {
+      "lemma": "need",
+      "pos": "verb",
+      "ko": "~할 필요가 있다",
+      "form": null,
+      "synonyms": [
+        "have to",
+        "require"
+      ],
+      "ipa": "/niːd/"
+    },
+    "anything": {
+      "lemma": "anything",
+      "pos": "pronoun",
+      "ko": "아무것도, 무엇이든",
+      "form": null,
+      "ipa": "/ˈɛniˌθɪŋ/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "~했다 (현재완료)",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "also": {
+      "lemma": "also",
+      "pos": "adverb",
+      "ko": "또한",
+      "form": null,
+      "synonyms": [
+        "too",
+        "as well"
+      ],
+      "ipa": "/ˈɔːlsoʊ/"
+    },
+    "checked": {
+      "lemma": "check",
+      "pos": "verb",
+      "ko": "점검하다, 확인하다",
+      "form": "과거분사",
+      "synonyms": [
+        "examined",
+        "reviewed"
+      ],
+      "ipa": "/tʃɛkt/"
+    },
+    "accounts": {
+      "lemma": "account",
+      "pos": "noun",
+      "ko": "계정",
+      "form": "복수형",
+      "synonyms": [
+        "files",
+        "records"
+      ],
+      "ipa": "/əˈkaʊnts/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "different",
+        "additional"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "customers": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "고객",
+      "form": "복수형",
+      "synonyms": [
+        "clients",
+        "buyers"
+      ],
+      "ipa": "/ˈkʌstəmərz/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "만들다 (make sure 확인하다)",
+      "form": null,
+      "synonyms": [
+        "ensure",
+        "confirm"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "sure": {
+      "lemma": "sure",
+      "pos": "adjective",
+      "ko": "확실한",
+      "form": null,
+      "synonyms": [
+        "certain",
+        "confident"
+      ],
+      "ipa": "/ʃʊr/"
+    },
+    "problem": {
+      "lemma": "problem",
+      "pos": "noun",
+      "ko": "문제",
+      "form": null,
+      "synonyms": [
+        "issue",
+        "trouble"
+      ],
+      "ipa": "/ˈprɑːbləm/"
+    },
+    "affected": {
+      "lemma": "affect",
+      "pos": "verb",
+      "ko": "영향을 미치다",
+      "form": "과거분사",
+      "synonyms": [
+        "influenced",
+        "impacted"
+      ],
+      "ipa": "/əˈfɛktɪd/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들을, 그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면; ~인지",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "notice": {
+      "lemma": "notice",
+      "pos": "noun",
+      "ko": "공지, 안내문",
+      "form": null,
+      "synonyms": [
+        "announcement",
+        "bulletin"
+      ],
+      "ipa": "/ˈnoʊtəs/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤, 모든",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "errors": {
+      "lemma": "error",
+      "pos": "noun",
+      "ko": "오류",
+      "form": "복수형",
+      "synonyms": [
+        "mistakes",
+        "faults"
+      ],
+      "ipa": "/ˈɛrərz/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "부디, ~해 주세요",
+      "form": null,
+      "synonyms": [
+        "kindly"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "reply": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "답장하다",
+      "form": null,
+      "synonyms": [
+        "respond",
+        "answer"
+      ],
+      "ipa": "/rɪˈplaɪ/"
+    },
+    "e-mail": {
+      "lemma": "e-mail",
+      "pos": "noun",
+      "ko": "이메일",
+      "form": null,
+      "synonyms": [
+        "message",
+        "mail"
+      ],
+      "ipa": "/iː-meɪl/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "전화하다",
+      "form": null,
+      "synonyms": [
+        "phone",
+        "contact"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "support": {
+      "lemma": "support",
+      "pos": "noun",
+      "ko": "지원",
+      "form": null,
+      "synonyms": [
+        "help",
+        "assistance"
+      ],
+      "ipa": "/səˈpɔːrt/"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "ko": "팀",
+      "form": null,
+      "synonyms": [
+        "group",
+        "department"
+      ],
+      "ipa": "/tiːm/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에(서)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간, 때",
+      "form": null,
+      "synonyms": [
+        "moment",
+        "schedule"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "sincerely": {
+      "lemma": "sincerely",
+      "pos": "adverb",
+      "ko": "진심으로 (편지 맺음말)",
+      "form": null,
+      "synonyms": [
+        "truly",
+        "faithfully"
+      ],
+      "ipa": "/sɪnˈsɪrli/"
+    },
+    "customer": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "고객",
+      "form": null,
+      "synonyms": [
+        "client",
+        "buyer"
+      ],
+      "ipa": "/ˈkʌstəmər/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part7-purpose",
+      "prompt": "Why did Ms. Mendes write to Mr. Patel?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To ask him to update his payment information"
+        },
+        {
+          "key": "B",
+          "text": "To advertise a faster Internet service"
+        },
+        {
+          "key": "C",
+          "text": "To explain how a billing mistake will be corrected"
+        },
+        {
+          "key": "D",
+          "text": "To remind him that a payment is late"
+        }
+      ],
+      "answer": "C",
+      "evidenceSentenceIds": [
+        "s6",
+        "s9"
+      ],
+      "explanationKo": "두 번 청구된 오류를 확인했고(s6), 추가 금액을 카드로 돌려준다고(s9) 했다. 즉 요금 청구 실수를 어떻게 바로잡을지 설명하는 이메일이므로 C가 정답.",
+      "choiceNotesKo": {
+        "A": "고객에게 결제 정보를 바꾸라는 요청은 없다.",
+        "D": "연체 이야기가 아니라 오히려 돈을 더 낸 상황이다."
+      },
+      "skill": "글의 목적"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part7-detail",
+      "prompt": "What will Mr. Patel receive on his April bill?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "A discount equal to one month's fee"
+        },
+        {
+          "key": "B",
+          "text": "A new credit card"
+        },
+        {
+          "key": "C",
+          "text": "A list of updated prices"
+        },
+        {
+          "key": "D",
+          "text": "A gift from a partner company"
+        }
+      ],
+      "answer": "A",
+      "evidenceSentenceIds": [
+        "s10",
+        "s11"
+      ],
+      "explanationKo": "한 달 무료 서비스를 제공하며(s10) 그 금액이 4월 요금에 자동 반영된다고(s11) 했다. one month of free service를 '한 달 요금만큼의 할인'으로 바꿔 말한 A가 정답.",
+      "choiceNotesKo": {
+        "B": "신용카드는 환불이 들어가는 곳일 뿐 새 카드를 주지 않는다."
+      },
+      "skill": "세부 사항(패러프레이징)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part7-inference",
+      "prompt": "What is suggested about Lumen Internet?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It is raising its monthly fees."
+        },
+        {
+          "key": "B",
+          "text": "It has opened a new support center."
+        },
+        {
+          "key": "C",
+          "text": "It will contact Mr. Patel by phone."
+        },
+        {
+          "key": "D",
+          "text": "It recently made a change to a computer system."
+        }
+      ],
+      "answer": "D",
+      "evidenceSentenceIds": [
+        "s7"
+      ],
+      "explanationKo": "오류가 3월 초 요금 청구 시스템을 업데이트할 때 생겼다고(s7) 했으므로, 최근에 컴퓨터 시스템을 바꿨다는 것을 알 수 있다. billing system was updated → made a change to a computer system.",
+      "choiceNotesKo": {
+        "C": "전화하라는 것은 고객 쪽 선택일 뿐, 회사가 전화한다는 말은 없다.",
+        "A": "요금 인상 이야기는 없다."
+      },
+      "skill": "추론(패러프레이징)"
+    }
+  ]
+}
