@@ -1,0 +1,1034 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-16-L1-2",
+  "date": "2026-12-16",
+  "level": 1,
+  "title": "The Quack Toad",
+  "titleKo": "돌팔이 두꺼비",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮김. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표와 'Those who would mend others, should…'의 쉼표 등 구두점은 원문 그대로. 'Mr.'의 마침표에서는 문장을 나누지 않음"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_27_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_27_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Niki Kernow",
+    "durationSec": 327,
+    "startSec": 149,
+    "endSec": 195,
+    "note": "LibriVox The Aesop for Children, 27번 트랙(우화 105~108번 묶음, 5:26, 세 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 100,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "늙은 두꺼비 한 마리가 이웃들에게 자기가 학식 있는 의사라고 알렸다. 사실 그는 무엇이든 고칠 수 있다는 것이었다. 여우가 그 소식을 듣고 서둘러 두꺼비를 보러 갔다. 여우는 두꺼비를 아주 꼼꼼히 훑어보았다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "\"두꺼비 선생,\" 여우가 말했다. \"당신이 무엇이든 고친다고 들었소! 하지만 당신 자신을 한번 보고, 당신 약부터 좀 먹어 보시오. 그 얼룩덜룩한 피부와 류머티즘 걸린 듯한 걸음걸이를 스스로 고칠 수 있다면, 누군가는 당신을 믿을지도 모르지. 그렇지 않다면 다른 직업을 알아보라고 충고하고 싶구려.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "남을 고치려는 사람은 먼저 자기 자신부터 고쳐야 한다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "An old Toad once informed all his neighbors that he was a learned doctor.",
+      "ko": "늙은 두꺼비 한 마리가 이웃들에게 자기가 학식 있는 의사라고 알렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "In fact he could cure anything.",
+      "ko": "사실 그는 무엇이든 고칠 수 있다는 것이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The Fox heard the news and hurried to see the Toad.",
+      "ko": "여우가 그 소식을 듣고 서둘러 두꺼비를 보러 갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "He looked the Toad over very carefully.",
+      "ko": "여우는 두꺼비를 아주 꼼꼼히 훑어보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "\"Mr. Toad,\" he said, \"I've been told that you cure anything!",
+      "ko": "\"두꺼비 선생,\" 여우가 말했다. \"당신이 무엇이든 고친다고 들었소!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "But just take a look at yourself, and then try some of your own medicine.",
+      "ko": "하지만 당신 자신을 한번 보고, 당신 약부터 좀 먹어 보시오.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "If you can cure yourself of that blotchy skin and that rheumatic gait, someone might believe you.",
+      "ko": "그 얼룩덜룩한 피부와 류머티즘 걸린 듯한 걸음걸이를 스스로 고칠 수 있다면, 누군가는 당신을 믿을지도 모르지.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "Otherwise, I should advise you to try some other profession.\"",
+      "ko": "그렇지 않다면 다른 직업을 알아보라고 충고하고 싶구려.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "Those who would mend others, should first mend themselves.",
+      "ko": "남을 고치려는 사람은 먼저 자기 자신부터 고쳐야 한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "inform",
+      "pos": "verb",
+      "meaningKo": "알리다, 통보하다",
+      "ipa": "/ɪnˈfɔrm/",
+      "synonyms": [
+        "tell",
+        "notify",
+        "announce to"
+      ],
+      "matchText": "informed",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Please inform your teacher if you are sick.",
+        "ko": "아프면 선생님께 알려 주세요."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "learned",
+      "pos": "adjective",
+      "meaningKo": "학식 있는, 많이 배운",
+      "ipa": "/ˈlɝnɪd/",
+      "synonyms": [
+        "educated",
+        "wise",
+        "scholarly"
+      ],
+      "matchText": "learned",
+      "sentenceId": "s1",
+      "example": {
+        "en": "My grandfather was a learned man.",
+        "ko": "우리 할아버지는 학식이 깊은 분이셨다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "cure",
+      "pos": "verb",
+      "meaningKo": "(병을) 고치다, 치료하다",
+      "ipa": "/kjʊr/",
+      "synonyms": [
+        "heal",
+        "treat",
+        "fix"
+      ],
+      "matchText": "cure",
+      "sentenceId": "s2",
+      "example": {
+        "en": "This medicine can cure a cold.",
+        "ko": "이 약은 감기를 낫게 할 수 있다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "profession",
+      "pos": "noun",
+      "meaningKo": "직업 (전문직)",
+      "ipa": "/prəˈfɛʃən/",
+      "synonyms": [
+        "job",
+        "career",
+        "occupation"
+      ],
+      "matchText": "profession",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Teaching is a wonderful profession.",
+        "ko": "가르치는 일은 멋진 직업이다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "mend",
+      "pos": "verb",
+      "meaningKo": "고치다, 바로잡다",
+      "ipa": "/mɛnd/",
+      "synonyms": [
+        "fix",
+        "repair",
+        "correct"
+      ],
+      "matchText": "mend",
+      "sentenceId": "s9",
+      "example": {
+        "en": "Can you mend my torn shirt?",
+        "ko": "찢어진 내 셔츠 좀 고쳐 줄 수 있니?"
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "An old Toad",
+          "role": "S",
+          "sub": false,
+          "ko": "늙은 두꺼비 한 마리가"
+        },
+        {
+          "text": "once",
+          "role": "M",
+          "sub": false,
+          "ko": "한번은"
+        },
+        {
+          "text": "informed",
+          "role": "V",
+          "sub": false,
+          "ko": "알렸다"
+        },
+        {
+          "text": "all his neighbors",
+          "role": "IO",
+          "sub": false,
+          "ko": "그의 모든 이웃에게"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~라고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "a learned doctor.",
+          "role": "C",
+          "sub": true,
+          "ko": "학식 있는 의사"
+        }
+      ],
+      "skeleton": "An old Toad informed (his neighbors) that ~",
+      "explanation": "뼈대는 'An old Toad informed(두꺼비가 알렸다)'예요. inform은 'inform + 사람 + that절' 형태로 '~에게 …라고 알리다'라는 뜻이에요. that 뒤의 'he was a learned doctor'가 알린 내용(명사절)이에요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "If",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "만약"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "당신이"
+        },
+        {
+          "text": "can cure",
+          "role": "V",
+          "sub": true,
+          "ko": "고칠 수 있다면"
+        },
+        {
+          "text": "yourself",
+          "role": "O",
+          "sub": true,
+          "ko": "당신 자신을"
+        },
+        {
+          "text": "of that blotchy skin and that rheumatic gait,",
+          "role": "M",
+          "sub": true,
+          "ko": "그 얼룩덜룩한 피부와 류머티즘 걸린 듯한 걸음걸이로부터"
+        },
+        {
+          "text": "someone",
+          "role": "S",
+          "sub": false,
+          "ko": "누군가는"
+        },
+        {
+          "text": "might believe",
+          "role": "V",
+          "sub": false,
+          "ko": "믿을지도 모른다"
+        },
+        {
+          "text": "you.",
+          "role": "O",
+          "sub": false,
+          "ko": "당신을"
+        }
+      ],
+      "skeleton": "someone might believe you",
+      "explanation": "If ~ gait, 까지가 조건을 나타내는 부사절이고, 주절 뼈대는 'someone might believe you(누군가 당신을 믿을지도 모른다)'예요. 'cure A of B'는 'A의 B(병)를 고치다'라는 표현이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "현재완료 수동태 have been + p.p.",
+      "tags": [
+        "시제",
+        "수동태"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "I've been told"
+      ],
+      "explanation": "I've been told는 I have been told의 줄임말로 '나는 (지금까지) ~라는 말을 들었다'는 뜻이에요. tell(말하다)의 수동태 be told(말을 듣다)가 현재완료(have + p.p.)와 합쳐진 형태예요.",
+      "example": {
+        "en": "I've been told that the test is easy.",
+        "ko": "시험이 쉽다는 말을 들었어."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "재귀대명사 yourself / themselves",
+      "tags": [
+        "대명사"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "yourself"
+      ],
+      "explanation": "yourself는 '너 자신'이라는 뜻의 재귀대명사예요. 주어와 목적어가 같은 사람일 때 써요. 'take a look at yourself'는 '너 자신을 봐라'라는 뜻이에요. 마지막 교훈의 themselves(그들 자신)도 같은 종류예요.",
+      "example": {
+        "en": "Look at yourself in the mirror.",
+        "ko": "거울 속 너 자신을 봐."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "주어를 꾸미는 관계대명사 who",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "Those who would mend others"
+      ],
+      "explanation": "Those who ~는 '~하는 사람들'이라는 뜻이에요. who would mend others(남을 고치려는)가 앞의 Those(사람들)를 꾸며 줘요. 문장 뼈대는 'Those … should mend themselves(그들은 자신을 고쳐야 한다)'예요.",
+      "example": {
+        "en": "Those who study hard will pass the test.",
+        "ko": "열심히 공부하는 사람들은 시험에 합격할 것이다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사, 모음 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은, 나이 든",
+      "form": null,
+      "synonyms": [
+        "aged",
+        "elderly"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "toad": {
+      "lemma": "toad",
+      "pos": "noun",
+      "ko": "두꺼비",
+      "form": null,
+      "synonyms": [
+        "frog"
+      ],
+      "ipa": "/toʊd/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한번은, 옛날에",
+      "form": null,
+      "ipa": "/wʌns/"
+    },
+    "informed": {
+      "lemma": "inform",
+      "pos": "verb",
+      "ko": "알리다",
+      "form": "과거형",
+      "synonyms": [
+        "tell",
+        "notify"
+      ],
+      "ipa": "/ˌɪnˈfɔːrmd/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "neighbors": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "ko": "이웃",
+      "form": "복수형",
+      "synonyms": [
+        "neighbours",
+        "people nearby"
+      ],
+      "ipa": "/ˈneɪbərz/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라고 (명사절); (지시) 그",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (두꺼비, 여우)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "learned": {
+      "lemma": "learned",
+      "pos": "adjective",
+      "ko": "학식 있는",
+      "form": null,
+      "synonyms": [
+        "educated",
+        "scholarly"
+      ],
+      "ipa": "/lɜːrnd/"
+    },
+    "doctor": {
+      "lemma": "doctor",
+      "pos": "noun",
+      "ko": "의사",
+      "form": null,
+      "synonyms": [
+        "physician",
+        "healer"
+      ],
+      "ipa": "/ˈdɑːktər/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에 (in fact: 사실)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "fact": {
+      "lemma": "fact",
+      "pos": "noun",
+      "ko": "사실 (in fact: 사실은)",
+      "form": null,
+      "synonyms": [
+        "truth",
+        "reality"
+      ],
+      "ipa": "/fækt/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "cure": {
+      "lemma": "cure",
+      "pos": "verb",
+      "ko": "고치다, 치료하다",
+      "form": null,
+      "synonyms": [
+        "heal",
+        "treat"
+      ],
+      "ipa": "/kjʊr/"
+    },
+    "anything": {
+      "lemma": "anything",
+      "pos": "pronoun",
+      "ko": "무엇이든",
+      "form": null,
+      "ipa": "/ˈɛniˌθɪŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "fox": {
+      "lemma": "fox",
+      "pos": "noun",
+      "ko": "여우",
+      "form": null,
+      "ipa": "/fɑːks/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다",
+      "form": "과거형",
+      "synonyms": [
+        "learn",
+        "catch"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "news": {
+      "lemma": "news",
+      "pos": "noun",
+      "ko": "소식",
+      "form": null,
+      "synonyms": [
+        "report",
+        "word"
+      ],
+      "ipa": "/nuːz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "hurried": {
+      "lemma": "hurry",
+      "pos": "verb",
+      "ko": "서두르다, 급히 가다",
+      "form": "과거형",
+      "synonyms": [
+        "rush",
+        "hasten"
+      ],
+      "ipa": "/ˈhɜːrid/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to + 동사원형) ~하러, ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "만나러 가다, 보다",
+      "form": null,
+      "synonyms": [
+        "visit",
+        "meet"
+      ],
+      "ipa": "/siː/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "보다 (look over: 훑어보다)",
+      "form": "과거형",
+      "synonyms": [
+        "examine",
+        "inspect"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "adverb",
+      "ko": "죽, 전체를 (look over: 훑어보다)",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "carefully": {
+      "lemma": "carefully",
+      "pos": "adverb",
+      "ko": "꼼꼼히, 주의 깊게",
+      "form": null,
+      "synonyms": [
+        "closely",
+        "thoroughly"
+      ],
+      "ipa": "/ˈkɛrfəli/"
+    },
+    "mr": {
+      "lemma": "Mr.",
+      "pos": "noun",
+      "ko": "~씨, ~님 (남자 호칭)",
+      "form": null,
+      "ipa": "/ˈmɪstər/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "remark",
+        "reply"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "i've": {
+      "lemma": "I have",
+      "pos": "pronoun",
+      "ko": "나는 ~해 왔다 (I have의 줄임)",
+      "form": "줄임말",
+      "ipa": "/aɪv/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(been + p.p.) ~되었다 (수동)",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다 (be told: 말을 듣다)",
+      "form": "과거분사",
+      "synonyms": [
+        "inform",
+        "say to"
+      ],
+      "ipa": "/toʊld/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 너",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "그냥, 좀",
+      "form": null,
+      "ipa": "/dʒʌst/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take a look: 한번 보다)",
+      "form": null,
+      "synonyms": [
+        "have"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "noun",
+      "ko": "봄, 보기 (take a look: 보다)",
+      "form": null,
+      "synonyms": [
+        "glance",
+        "peek"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~을 (보다)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "yourself": {
+      "lemma": "yourself",
+      "pos": "pronoun",
+      "ko": "당신 자신",
+      "form": null,
+      "ipa": "/jərˈsɛlf/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러고 나서",
+      "form": null,
+      "ipa": "/ðɛn/"
+    },
+    "try": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "써 보다, 시도하다",
+      "form": null,
+      "synonyms": [
+        "test",
+        "sample",
+        "attempt"
+      ],
+      "ipa": "/traɪ/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "약간의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의; (cure A of B) A의 B를 (고치다)",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "ipa": "/oʊn/"
+    },
+    "medicine": {
+      "lemma": "medicine",
+      "pos": "noun",
+      "ko": "약",
+      "form": null,
+      "synonyms": [
+        "remedy",
+        "drug",
+        "cure"
+      ],
+      "ipa": "/ˈmɛdəsən/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "blotchy": {
+      "lemma": "blotchy",
+      "pos": "adjective",
+      "ko": "얼룩덜룩한, 반점투성이의",
+      "form": null,
+      "synonyms": [
+        "spotty",
+        "patchy",
+        "mottled"
+      ],
+      "ipa": "/ˈblɑːttʃi/"
+    },
+    "skin": {
+      "lemma": "skin",
+      "pos": "noun",
+      "ko": "피부",
+      "form": null,
+      "synonyms": [
+        "hide"
+      ],
+      "ipa": "/skɪn/"
+    },
+    "rheumatic": {
+      "lemma": "rheumatic",
+      "pos": "adjective",
+      "ko": "류머티즘의 (관절이 아픈)",
+      "form": null,
+      "synonyms": [
+        "stiff",
+        "arthritic",
+        "creaky"
+      ],
+      "ipa": "/ruˈmætɪk/"
+    },
+    "gait": {
+      "lemma": "gait",
+      "pos": "noun",
+      "ko": "걸음걸이",
+      "form": null,
+      "synonyms": [
+        "walk",
+        "step",
+        "stride"
+      ],
+      "ipa": "/ɡeɪt/"
+    },
+    "someone": {
+      "lemma": "someone",
+      "pos": "pronoun",
+      "ko": "누군가",
+      "form": null,
+      "ipa": "/ˈsʌmˌwʌn/"
+    },
+    "might": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할지도 모른다",
+      "form": "과거형",
+      "ipa": "/maɪt/"
+    },
+    "believe": {
+      "lemma": "believe",
+      "pos": "verb",
+      "ko": "믿다",
+      "form": null,
+      "synonyms": [
+        "trust",
+        "accept"
+      ],
+      "ipa": "/bɪˈliːv/"
+    },
+    "otherwise": {
+      "lemma": "otherwise",
+      "pos": "adverb",
+      "ko": "그렇지 않으면",
+      "form": null,
+      "synonyms": [
+        "or else",
+        "if not"
+      ],
+      "ipa": "/ˈʌðərˌwaɪz/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "~해야 한다; (I should) ~하고 싶다",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "advise": {
+      "lemma": "advise",
+      "pos": "verb",
+      "ko": "충고하다, 권하다",
+      "form": null,
+      "synonyms": [
+        "suggest",
+        "recommend",
+        "counsel"
+      ],
+      "ipa": "/ædˈvaɪz/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "different",
+        "another"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "profession": {
+      "lemma": "profession",
+      "pos": "noun",
+      "ko": "직업",
+      "form": null,
+      "synonyms": [
+        "job",
+        "career",
+        "occupation"
+      ],
+      "ipa": "/prəˈfɛʃən/"
+    },
+    "those": {
+      "lemma": "those",
+      "pos": "pronoun",
+      "ko": "(those who) ~하는 사람들",
+      "form": null,
+      "ipa": "/ðoʊz/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~하려고 하다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "mend": {
+      "lemma": "mend",
+      "pos": "verb",
+      "ko": "고치다, 바로잡다",
+      "form": null,
+      "synonyms": [
+        "fix",
+        "repair",
+        "correct"
+      ],
+      "ipa": "/mɛnd/"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 사람들",
+      "form": "복수형",
+      "ipa": "/ˈʌðərz/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adverb",
+      "ko": "먼저",
+      "form": null,
+      "synonyms": [
+        "beforehand",
+        "initially"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "themselves": {
+      "lemma": "themselves",
+      "pos": "pronoun",
+      "ko": "그들 자신",
+      "form": null,
+      "ipa": "/ðɛmˈsɛlvz/"
+    }
+  }
+}
