@@ -1,0 +1,1055 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-16-L1",
+  "date": "2026-12-16",
+  "level": 1,
+  "title": "The Wolf and the Sheep",
+  "titleKo": "늑대와 양",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음, 곧은 따옴표와 'so I can get me some solid food' 같은 원문 표현은 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_12_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_12_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Jill Engle",
+    "durationSec": 301,
+    "startSec": 116,
+    "endSec": 158,
+    "note": "LibriVox The Aesop for Children, 12번 트랙(우화 45~48번 묶음, 5:01, 두 번째 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 102,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "늑대 한 마리가 곰과 싸우다가 다쳤다. 늑대는 움직일 수가 없어서 배고픔도 목마름도 채울 수 없었다. 양 한 마리가 늑대가 숨어 있는 곳 가까이를 지나가자, 늑대가 양을 불렀다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "\"제발 물 한 모금만 갖다 주렴.\" 늑대가 애원했다. \"그러면 기운이 좀 나서 든든한 음식을 구할 수 있을 것 같아.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "\"든든한 음식이라고!\" 양이 말했다. \"그건 나를 말하는 거겠지. 내가 물을 갖다 주면, 그 물은 나를 네 목구멍으로 씻어 넘기는 데나 쓰일 뿐이야. 물 얘기는 꺼내지도 마!\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "악한 사람의 위선은 쉽게 들여다보인다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Wolf had been hurt in a fight with a Bear.",
+      "ko": "늑대 한 마리가 곰과 싸우다가 다쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "He was unable to move and could not satisfy his hunger and thirst.",
+      "ko": "늑대는 움직일 수가 없어서 배고픔도 목마름도 채울 수 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "A Sheep passed by near his hiding place, and the Wolf called to him.",
+      "ko": "양 한 마리가 늑대가 숨어 있는 곳 가까이를 지나가자, 늑대가 양을 불렀다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "\"Please fetch me a drink of water,\" he begged, \"that might give me strength enough so I can get me some solid food.\"",
+      "ko": "\"제발 물 한 모금만 갖다 주렴.\" 늑대가 애원했다. \"그러면 기운이 좀 나서 든든한 음식을 구할 수 있을 것 같아.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "\"Solid food!\" said the Sheep.",
+      "ko": "\"든든한 음식이라고!\" 양이 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "\"That means me, I suppose.",
+      "ko": "\"그건 나를 말하는 거겠지.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "If I should bring you a drink, it would only serve to wash me down your throat.",
+      "ko": "내가 물을 갖다 주면, 그 물은 나를 네 목구멍으로 씻어 넘기는 데나 쓰일 뿐이야.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "Don't talk to me about a drink!\"",
+      "ko": "물 얘기는 꺼내지도 마!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "A knave's hypocrisy is easily seen through.",
+      "ko": "악한 사람의 위선은 쉽게 들여다보인다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "satisfy",
+      "pos": "verb",
+      "meaningKo": "(배고픔·욕구를) 채우다, 만족시키다",
+      "ipa": "/ˈsætɪsˌfaɪ/",
+      "synonyms": [
+        "fill",
+        "meet",
+        "relieve"
+      ],
+      "matchText": "satisfy",
+      "sentenceId": "s2",
+      "example": {
+        "en": "A sandwich will satisfy your hunger.",
+        "ko": "샌드위치 하나면 배고픔이 채워질 거야."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "fetch",
+      "pos": "verb",
+      "meaningKo": "가서 가져오다",
+      "ipa": "/fɛtʃ/",
+      "synonyms": [
+        "bring",
+        "get",
+        "go for"
+      ],
+      "matchText": "fetch",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Can you fetch me a cup from the kitchen?",
+        "ko": "부엌에서 컵 하나 가져다줄래?"
+      }
+    },
+    {
+      "id": "v3",
+      "term": "beg",
+      "pos": "verb",
+      "meaningKo": "간청하다, 애원하다",
+      "ipa": "/bɛɡ/",
+      "synonyms": [
+        "plead",
+        "ask",
+        "implore"
+      ],
+      "matchText": "begged",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The boy begged his mom for one more cookie.",
+        "ko": "소년은 엄마에게 쿠키 하나만 더 달라고 졸랐다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "hypocrisy",
+      "pos": "noun",
+      "meaningKo": "위선 (겉과 속이 다름)",
+      "ipa": "/hɪˈpɑkrəsi/",
+      "synonyms": [
+        "insincerity",
+        "pretense",
+        "double-dealing"
+      ],
+      "matchText": "hypocrisy",
+      "sentenceId": "s9",
+      "example": {
+        "en": "His kind words were pure hypocrisy.",
+        "ko": "그의 친절한 말은 순전히 위선이었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "see through",
+      "pos": "phrasal-verb",
+      "meaningKo": "(속셈·거짓을) 꿰뚫어 보다",
+      "ipa": "/si θru/",
+      "synonyms": [
+        "detect",
+        "spot",
+        "not be fooled by"
+      ],
+      "matchText": "seen through",
+      "sentenceId": "s9",
+      "example": {
+        "en": "I could see through his lie easily.",
+        "ko": "나는 그의 거짓말을 쉽게 꿰뚫어 볼 수 있었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "A Sheep",
+          "role": "S",
+          "sub": false,
+          "ko": "양 한 마리가"
+        },
+        {
+          "text": "passed by",
+          "role": "V",
+          "sub": false,
+          "ko": "지나갔다"
+        },
+        {
+          "text": "near his hiding place,",
+          "role": "M",
+          "sub": false,
+          "ko": "그(늑대)의 숨은 곳 가까이를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the Wolf",
+          "role": "S",
+          "sub": false,
+          "ko": "늑대가"
+        },
+        {
+          "text": "called",
+          "role": "V",
+          "sub": false,
+          "ko": "불렀다"
+        },
+        {
+          "text": "to him.",
+          "role": "M",
+          "sub": false,
+          "ko": "그(양)에게"
+        }
+      ],
+      "skeleton": "A Sheep passed by + the Wolf called",
+      "explanation": "and로 두 문장(절)이 이어진 문장이에요. 앞 절의 뼈대는 'A Sheep passed by(양이 지나갔다)', 뒤 절은 'the Wolf called(늑대가 불렀다)'예요. near his hiding place는 '어디를' 지나갔는지, to him은 '누구에게' 불렀는지 알려 주는 수식어(M)예요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "If",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "만약"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "should bring",
+          "role": "V",
+          "sub": true,
+          "ko": "가져다준다면"
+        },
+        {
+          "text": "you",
+          "role": "IO",
+          "sub": true,
+          "ko": "너에게"
+        },
+        {
+          "text": "a drink,",
+          "role": "O",
+          "sub": true,
+          "ko": "마실 물을"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "그것은"
+        },
+        {
+          "text": "would only serve",
+          "role": "V",
+          "sub": false,
+          "ko": "~하는 데 쓰일 뿐일 것이다"
+        },
+        {
+          "text": "to wash me down your throat.",
+          "role": "M",
+          "sub": false,
+          "ko": "나를 네 목구멍으로 씻어 넘기는 데"
+        }
+      ],
+      "skeleton": "it would only serve (to wash me down)",
+      "explanation": "If ~ a drink, 까지가 '조건'을 나타내는 종속절이고, 주절의 뼈대는 'it would only serve(그것은 ~하는 데 쓰일 뿐이다)'예요. bring you a drink는 '~에게(IO) ~을(O) 가져다주다' 구조예요. to wash me down your throat는 무엇에 쓰이는지를 알려 주는 to부정사 수식어예요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거완료 수동태 had been + p.p.",
+      "tags": [
+        "시제",
+        "수동태"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "had been hurt"
+      ],
+      "explanation": "had been hurt는 '(그 이전에 이미) 다쳤다'는 뜻이에요. 이야기가 시작된 시점보다 더 앞서 일어난 일을 말할 때 had + p.p.(과거완료)를 쓰고, '다치게 된' 것이라 수동태(be + p.p.)가 함께 쓰였어요.",
+      "example": {
+        "en": "The window had been broken before we arrived.",
+        "ko": "우리가 도착하기 전에 창문은 이미 깨져 있었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "if + should: 혹시라도 ~한다면",
+      "tags": [
+        "가정법",
+        "조동사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "If I should bring"
+      ],
+      "explanation": "If I should bring은 '혹시라도 내가 가져다준다면'이라는 뜻으로, 일어날 가능성이 낮은 일을 가정할 때 if 뒤에 should를 써요. 결과 부분에는 would가 와서 '~일 것이다'를 나타내요.",
+      "example": {
+        "en": "If it should rain tomorrow, we would stay home.",
+        "ko": "혹시라도 내일 비가 오면 우리는 집에 있을 것이다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "명령문의 부정: Don't + 동사원형",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "Don't talk"
+      ],
+      "explanation": "Don't talk는 '말하지 마'라는 부정 명령문이에요. 명령문은 주어 없이 동사원형으로 시작하고, 하지 말라고 할 때는 앞에 Don't를 붙여요.",
+      "example": {
+        "en": "Don't run in the hallway.",
+        "ko": "복도에서 뛰지 마."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "wolf": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대",
+      "form": null,
+      "synonyms": [
+        "beast",
+        "predator"
+      ],
+      "ipa": "/wʊlf/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + p.p.) 이미 ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(been + p.p.) ~되었다 (수동)",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "hurt": {
+      "lemma": "hurt",
+      "pos": "verb",
+      "ko": "다치게 하다",
+      "form": "과거분사",
+      "synonyms": [
+        "injure",
+        "wound"
+      ],
+      "ipa": "/hɜːrt/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 중에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "fight": {
+      "lemma": "fight",
+      "pos": "noun",
+      "ko": "싸움",
+      "form": null,
+      "synonyms": [
+        "battle",
+        "struggle",
+        "brawl"
+      ],
+      "ipa": "/faɪt/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 (함께)",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "bear": {
+      "lemma": "bear",
+      "pos": "noun",
+      "ko": "곰",
+      "form": null,
+      "synonyms": [
+        "grizzly"
+      ],
+      "ipa": "/bɛr/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (늑대)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "unable": {
+      "lemma": "unable",
+      "pos": "adjective",
+      "ko": "~할 수 없는",
+      "form": null,
+      "synonyms": [
+        "not able",
+        "incapable",
+        "powerless"
+      ],
+      "ipa": "/əˈneɪbəl/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to + 동사원형) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "ko": "움직이다",
+      "form": null,
+      "synonyms": [
+        "stir",
+        "budge",
+        "shift"
+      ],
+      "ipa": "/muːv/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다 (부정)",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "satisfy": {
+      "lemma": "satisfy",
+      "pos": "verb",
+      "ko": "(배고픔·욕구를) 채우다",
+      "form": null,
+      "synonyms": [
+        "fill",
+        "meet",
+        "relieve"
+      ],
+      "ipa": "/ˈsætəsˌfaɪ/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "hunger": {
+      "lemma": "hunger",
+      "pos": "noun",
+      "ko": "배고픔",
+      "form": null,
+      "synonyms": [
+        "appetite",
+        "starvation"
+      ],
+      "ipa": "/ˈhʌŋɡər/"
+    },
+    "thirst": {
+      "lemma": "thirst",
+      "pos": "noun",
+      "ko": "목마름, 갈증",
+      "form": null,
+      "synonyms": [
+        "dryness"
+      ],
+      "ipa": "/θɜːrst/"
+    },
+    "sheep": {
+      "lemma": "sheep",
+      "pos": "noun",
+      "ko": "양",
+      "form": null,
+      "synonyms": [
+        "lamb",
+        "ewe"
+      ],
+      "ipa": "/ʃiːp/"
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "verb",
+      "ko": "지나가다 (pass by)",
+      "form": "과거형",
+      "synonyms": [
+        "go by",
+        "walk past"
+      ],
+      "ipa": "/pæst/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "adverb",
+      "ko": "옆을 지나서 (pass by)",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "preposition",
+      "ko": "~ 가까이에",
+      "form": null,
+      "ipa": "/nɪr/"
+    },
+    "hiding": {
+      "lemma": "hiding",
+      "pos": "noun",
+      "ko": "숨기 (hiding place: 숨은 곳)",
+      "form": null,
+      "synonyms": [
+        "concealment"
+      ],
+      "ipa": "/ˈhaɪdɪŋ/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "ko": "곳, 장소",
+      "form": null,
+      "synonyms": [
+        "spot",
+        "location"
+      ],
+      "ipa": "/pleɪs/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "부르다 (call to: ~에게 소리쳐 부르다)",
+      "form": "과거형",
+      "synonyms": [
+        "shout",
+        "cry out"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "제발, 부디",
+      "form": null,
+      "ipa": "/pliːz/"
+    },
+    "fetch": {
+      "lemma": "fetch",
+      "pos": "verb",
+      "ko": "가서 가져오다",
+      "form": null,
+      "synonyms": [
+        "bring",
+        "get"
+      ],
+      "ipa": "/fɛtʃ/"
+    },
+    "me": {
+      "lemma": "me",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": null,
+      "ipa": "/miː/"
+    },
+    "drink": {
+      "lemma": "drink",
+      "pos": "noun",
+      "ko": "마실 것, 한 모금",
+      "form": null,
+      "synonyms": [
+        "sip",
+        "beverage"
+      ],
+      "ipa": "/drɪŋk/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물",
+      "form": null,
+      "ipa": "/ˈwɔːtər/"
+    },
+    "begged": {
+      "lemma": "beg",
+      "pos": "verb",
+      "ko": "간청하다, 애원하다",
+      "form": "과거형",
+      "synonyms": [
+        "plead",
+        "implore"
+      ],
+      "ipa": "/bɛɡd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것 (앞의 일을 가리킴)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "might": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할지도 모른다",
+      "form": "과거형",
+      "ipa": "/maɪt/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다",
+      "form": null,
+      "synonyms": [
+        "provide",
+        "supply"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "strength": {
+      "lemma": "strength",
+      "pos": "noun",
+      "ko": "힘, 기운",
+      "form": null,
+      "synonyms": [
+        "energy",
+        "power",
+        "vigor"
+      ],
+      "ipa": "/strɛŋkθ/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "ko": "충분히",
+      "form": null,
+      "ipa": "/ɪˈnʌf/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서, ~하도록",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "구하다, 얻다",
+      "form": null,
+      "synonyms": [
+        "obtain",
+        "find",
+        "catch"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "약간의, 어떤",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "solid": {
+      "lemma": "solid",
+      "pos": "adjective",
+      "ko": "든든한, 고형의 (액체가 아닌)",
+      "form": null,
+      "synonyms": [
+        "hearty",
+        "substantial"
+      ],
+      "ipa": "/ˈsɑːləd/"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "ko": "음식",
+      "form": null,
+      "synonyms": [
+        "meal",
+        "meat"
+      ],
+      "ipa": "/fuːd/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "reply",
+        "answer"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "means": {
+      "lemma": "mean",
+      "pos": "verb",
+      "ko": "의미하다, 가리키다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "refer to",
+        "signify"
+      ],
+      "ipa": "/miːnz/"
+    },
+    "suppose": {
+      "lemma": "suppose",
+      "pos": "verb",
+      "ko": "생각하다, 추측하다",
+      "form": null,
+      "synonyms": [
+        "guess",
+        "think",
+        "imagine"
+      ],
+      "ipa": "/səˈpoʊz/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "(if ~ should) 혹시라도 ~한다면",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "bring": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "가져다주다",
+      "form": null,
+      "synonyms": [
+        "fetch",
+        "carry"
+      ],
+      "ipa": "/brɪŋ/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너에게",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~일 것이다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, ~할 뿐",
+      "form": null,
+      "ipa": "/ˈoʊnli/"
+    },
+    "serve": {
+      "lemma": "serve",
+      "pos": "verb",
+      "ko": "(~하는 데) 쓰이다, 도움이 되다",
+      "form": null,
+      "synonyms": [
+        "work",
+        "function",
+        "help"
+      ],
+      "ipa": "/sɜːrv/"
+    },
+    "wash": {
+      "lemma": "wash",
+      "pos": "verb",
+      "ko": "씻어 넘기다 (wash down)",
+      "form": null,
+      "synonyms": [
+        "flush",
+        "rinse"
+      ],
+      "ipa": "/wɑːʃ/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로 (wash down: 삼키게 하다)",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "throat": {
+      "lemma": "throat",
+      "pos": "noun",
+      "ko": "목구멍",
+      "form": null,
+      "synonyms": [
+        "gullet",
+        "neck"
+      ],
+      "ipa": "/θroʊt/"
+    },
+    "don't": {
+      "lemma": "do not",
+      "pos": "auxiliary",
+      "ko": "~하지 마라",
+      "form": "줄임말",
+      "ipa": "/doʊnt/"
+    },
+    "talk": {
+      "lemma": "talk",
+      "pos": "verb",
+      "ko": "말하다, 이야기하다",
+      "form": null,
+      "synonyms": [
+        "speak",
+        "chat"
+      ],
+      "ipa": "/tɔːk/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "knave's": {
+      "lemma": "knave",
+      "pos": "noun",
+      "ko": "악당, 사기꾼의",
+      "form": "소유격",
+      "synonyms": [
+        "rogue",
+        "scoundrel",
+        "villain"
+      ],
+      "ipa": "/neɪvz/"
+    },
+    "hypocrisy": {
+      "lemma": "hypocrisy",
+      "pos": "noun",
+      "ko": "위선",
+      "form": null,
+      "synonyms": [
+        "insincerity",
+        "pretense"
+      ],
+      "ipa": "/hɪˈpɑːkrəsi/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(is + p.p.) ~되다 (수동)",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "adverb",
+      "ko": "쉽게",
+      "form": null,
+      "synonyms": [
+        "readily",
+        "simply"
+      ],
+      "ipa": "/ˈiːzəli/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "(see through) 꿰뚫어 보다",
+      "form": "과거분사",
+      "synonyms": [
+        "detect",
+        "spot"
+      ],
+      "ipa": "/siːn/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "adverb",
+      "ko": "꿰뚫어 (see through)",
+      "form": null,
+      "ipa": "/θruː/"
+    }
+  }
+}
