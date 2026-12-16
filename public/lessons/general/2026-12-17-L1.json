@@ -1,0 +1,1215 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-17-L1",
+  "date": "2026-12-17",
+  "level": 1,
+  "title": "Venus and the Cat",
+  "titleKo": "비너스와 고양이",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "Venus"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": null
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_six_librivox/fables_06_22_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_six_librivox/fables_06_22_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-6-fables-126-150",
+    "reader": "Marian Brown",
+    "durationSec": 67,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 06, 22번 트랙(전체 147번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 123,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "고양이 한 마리가 잘생긴 젊은이와 사랑에 빠져서, 여신 비너스에게 자기를 여자로 바꿔 달라고 간청했다. 비너스는 그 부탁을 아주 너그럽게 들어주어 곧바로 고양이를 아름다운 처녀로 바꿔 주었고, 젊은이는 첫눈에 그녀에게 반해 얼마 뒤 결혼했다. 어느 날 비너스는 고양이가 겉모습뿐 아니라 습관까지 바뀌었는지 보고 싶어져서, 두 사람이 있는 방에 생쥐 한 마리를 풀어 놓았다. 모든 것을 잊은 젊은 아내는 생쥐를 보자마자 벌떡 뛰어올라 쏜살같이 쫓아갔고, 이를 본 여신은 몹시 언짢아져 그녀를 다시 고양이로 바꿔 버렸다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Cat fell in love with a handsome young man, and begged the goddess Venus to change her into a woman.",
+      "ko": "고양이 한 마리가 잘생긴 젊은이와 사랑에 빠져서, 여신 비너스에게 자기를 여자로 바꿔 달라고 간청했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Venus was very gracious about it, and changed her at once into a beautiful maiden, whom the young man fell in love with at first sight and shortly afterwards married.",
+      "ko": "비너스는 그 부탁을 아주 너그럽게 들어주어 곧바로 고양이를 아름다운 처녀로 바꿔 주었고, 젊은이는 첫눈에 그녀에게 반해 얼마 뒤 결혼했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "One day Venus thought she would like to see whether the Cat had changed her habits as well as her form; so she let a mouse run loose in the room where they were.",
+      "ko": "어느 날 비너스는 고양이가 겉모습뿐 아니라 습관까지 바뀌었는지 보고 싶어져서, 두 사람이 있는 방에 생쥐 한 마리를 풀어 놓았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Forgetting everything, the young woman had no sooner seen the mouse than up she jumped and was after it like a shot: at which the goddess was so disgusted that she changed her back again into a Cat.",
+      "ko": "모든 것을 잊은 젊은 아내는 생쥐를 보자마자 벌떡 뛰어올라 쏜살같이 쫓아갔고, 이를 본 여신은 몹시 언짢아져 그녀를 다시 고양이로 바꿔 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "fall in love with",
+      "pos": "idiom",
+      "meaningKo": "~와 사랑에 빠지다",
+      "ipa": "/fɔːl ɪn lʌv wɪð/",
+      "synonyms": [
+        "become fond of",
+        "be smitten with"
+      ],
+      "matchText": "fell in love with",
+      "sentenceId": "s1",
+      "example": {
+        "en": "She fell in love with the little puppy at the shop.",
+        "ko": "그녀는 가게에서 본 작은 강아지에게 반해 버렸다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "beg",
+      "pos": "verb",
+      "meaningKo": "간청하다, 애원하다",
+      "ipa": "/bɛɡ/",
+      "synonyms": [
+        "plead",
+        "ask",
+        "implore"
+      ],
+      "matchText": "begged",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The boy begged his mother to buy him a bike.",
+        "ko": "소년은 엄마에게 자전거를 사 달라고 졸랐다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "at first sight",
+      "pos": "idiom",
+      "meaningKo": "첫눈에",
+      "ipa": "/æt fɜːrst saɪt/",
+      "synonyms": [
+        "instantly",
+        "immediately"
+      ],
+      "matchText": "at first sight",
+      "sentenceId": "s2",
+      "example": {
+        "en": "I liked my new teacher at first sight.",
+        "ko": "나는 새 선생님이 첫눈에 마음에 들었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "habit",
+      "pos": "noun",
+      "meaningKo": "습관, 버릇",
+      "ipa": "/ˈhæbɪt/",
+      "synonyms": [
+        "custom",
+        "practice",
+        "routine"
+      ],
+      "matchText": "habits",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Reading before bed is a good habit.",
+        "ko": "자기 전에 책을 읽는 것은 좋은 습관이다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "disgusted",
+      "pos": "adjective",
+      "meaningKo": "몹시 언짢은, 넌더리 난",
+      "ipa": "/dɪsˈɡʌstɪd/",
+      "synonyms": [
+        "displeased",
+        "annoyed",
+        "repelled"
+      ],
+      "matchText": "disgusted",
+      "sentenceId": "s4",
+      "example": {
+        "en": "He was disgusted by the dirty kitchen.",
+        "ko": "그는 더러운 부엌을 보고 넌더리가 났다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Cat",
+          "role": "S",
+          "sub": false,
+          "ko": "고양이 한 마리가"
+        },
+        {
+          "text": "fell in love",
+          "role": "V",
+          "sub": false,
+          "ko": "사랑에 빠졌다"
+        },
+        {
+          "text": "with a handsome young man,",
+          "role": "M",
+          "sub": false,
+          "ko": "잘생긴 젊은이와"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "begged",
+          "role": "V",
+          "sub": false,
+          "ko": "간청했다"
+        },
+        {
+          "text": "the goddess Venus",
+          "role": "O",
+          "sub": false,
+          "ko": "여신 비너스에게"
+        },
+        {
+          "text": "to change her",
+          "role": "OC",
+          "sub": false,
+          "ko": "자기를 바꿔 달라고"
+        },
+        {
+          "text": "into a woman.",
+          "role": "M",
+          "sub": false,
+          "ko": "여자로"
+        }
+      ],
+      "skeleton": "A Cat fell in love and begged Venus to change her",
+      "explanation": "주어 A Cat 하나에 동사 두 개(fell, begged)가 and로 이어져 있어요. 'beg + 사람 + to 동사원형'은 '(사람)에게 ~해 달라고 간청하다'라는 뜻이에요. change A into B는 'A를 B로 바꾸다'예요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "One day",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 날"
+        },
+        {
+          "text": "Venus",
+          "role": "S",
+          "sub": false,
+          "ko": "비너스는"
+        },
+        {
+          "text": "thought",
+          "role": "V",
+          "sub": false,
+          "ko": "생각했다"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀가"
+        },
+        {
+          "text": "would like",
+          "role": "V",
+          "sub": true,
+          "ko": "~하고 싶다고"
+        },
+        {
+          "text": "to see",
+          "role": "O",
+          "sub": true,
+          "ko": "보는 것을"
+        },
+        {
+          "text": "whether",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~인지 아닌지"
+        },
+        {
+          "text": "the Cat",
+          "role": "S",
+          "sub": true,
+          "ko": "고양이가"
+        },
+        {
+          "text": "had changed",
+          "role": "V",
+          "sub": true,
+          "ko": "바뀌었는지"
+        },
+        {
+          "text": "her habits",
+          "role": "O",
+          "sub": true,
+          "ko": "자기 습관을"
+        },
+        {
+          "text": "as well as her form;",
+          "role": "M",
+          "sub": true,
+          "ko": "모습뿐 아니라"
+        },
+        {
+          "text": "so",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "let",
+          "role": "V",
+          "sub": false,
+          "ko": "~하게 했다"
+        },
+        {
+          "text": "a mouse",
+          "role": "O",
+          "sub": false,
+          "ko": "생쥐 한 마리가"
+        },
+        {
+          "text": "run loose",
+          "role": "OC",
+          "sub": false,
+          "ko": "마음대로 돌아다니게"
+        },
+        {
+          "text": "in the room",
+          "role": "M",
+          "sub": false,
+          "ko": "방 안에서"
+        },
+        {
+          "text": "where they were.",
+          "role": "M",
+          "sub": true,
+          "ko": "그들이 있던"
+        }
+      ],
+      "skeleton": "Venus thought ~; so she let a mouse run",
+      "explanation": "앞부분은 thought 뒤에 that이 생략된 명사절이 이어지고, 그 안에 whether(~인지)절이 또 들어 있어요. 세미콜론(;) 뒤 so가 결과를 이끌어요. 'let + 목적어 + 동사원형'은 '~가 …하게 두다'라는 뜻이에요. where they were는 the room을 꾸며요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "Forgetting everything,",
+          "role": "M",
+          "sub": false,
+          "ko": "모든 것을 잊고"
+        },
+        {
+          "text": "the young woman",
+          "role": "S",
+          "sub": false,
+          "ko": "젊은 여자는"
+        },
+        {
+          "text": "had no sooner seen",
+          "role": "V",
+          "sub": false,
+          "ko": "보자마자"
+        },
+        {
+          "text": "the mouse",
+          "role": "O",
+          "sub": false,
+          "ko": "생쥐를"
+        },
+        {
+          "text": "than",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하자"
+        },
+        {
+          "text": "up",
+          "role": "M",
+          "sub": true,
+          "ko": "위로"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀는"
+        },
+        {
+          "text": "jumped",
+          "role": "V",
+          "sub": true,
+          "ko": "뛰어올랐다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "after it",
+          "role": "C",
+          "sub": true,
+          "ko": "그것을 쫓는 중"
+        },
+        {
+          "text": "like a shot:",
+          "role": "M",
+          "sub": true,
+          "ko": "쏜살같이"
+        },
+        {
+          "text": "at which",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러자 그것을 보고"
+        },
+        {
+          "text": "the goddess",
+          "role": "S",
+          "sub": true,
+          "ko": "여신은"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~했다"
+        },
+        {
+          "text": "so disgusted",
+          "role": "C",
+          "sub": true,
+          "ko": "너무 언짢아서"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 결과"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀는"
+        },
+        {
+          "text": "changed",
+          "role": "V",
+          "sub": true,
+          "ko": "바꿨다"
+        },
+        {
+          "text": "her",
+          "role": "O",
+          "sub": true,
+          "ko": "그녀를"
+        },
+        {
+          "text": "back again into a Cat.",
+          "role": "M",
+          "sub": true,
+          "ko": "다시 고양이로"
+        }
+      ],
+      "skeleton": "the young woman had no sooner seen the mouse than she jumped",
+      "explanation": "'no sooner A than B'는 'A하자마자 B했다'예요. up she jumped는 she jumped up에서 up을 앞으로 내 생동감을 준 표현이에요. at which는 '그 일에 대해'라는 뜻으로 앞 내용을 받고, so ~ that …은 '너무 ~해서 …하다'예요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "no sooner A than B (~하자마자)",
+      "tags": [
+        "접속사",
+        "시제"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "had no sooner seen the mouse than"
+      ],
+      "explanation": "no sooner A than B는 'A하자마자 곧 B했다'는 뜻이에요. 먼저 일어난 일(생쥐를 본 것)은 과거완료 had seen으로, 뒤이어 일어난 일(뛰어오른 것)은 과거 jumped로 써서 순서를 보여 줘요.",
+      "example": {
+        "en": "He had no sooner sat down than the phone rang.",
+        "ko": "그가 앉자마자 전화가 울렸다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "so + 형용사 + that (너무 ~해서 …하다)",
+      "tags": [
+        "접속사",
+        "부사절"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "so disgusted that"
+      ],
+      "explanation": "so 뒤에 형용사(disgusted)를 쓰고 that 뒤에 결과를 써요. '여신이 너무 언짢아서 → 그녀를 다시 고양이로 바꿨다'처럼 원인과 결과를 한 문장에 담아요.",
+      "example": {
+        "en": "The soup was so hot that I could not eat it.",
+        "ko": "수프가 너무 뜨거워서 나는 먹을 수가 없었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "let + 목적어 + 동사원형",
+      "tags": [
+        "어순",
+        "to부정사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "let a mouse run"
+      ],
+      "explanation": "let은 '~가 …하게 두다/하게 하다'라는 뜻의 사역동사예요. 뒤에 오는 동사는 to 없이 원형(run)을 써요.",
+      "example": {
+        "en": "My dad let me ride his bike.",
+        "ko": "아빠는 내가 아빠 자전거를 타게 해 주셨다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "cat": {
+      "lemma": "cat",
+      "pos": "noun",
+      "ko": "고양이",
+      "form": null,
+      "synonyms": [
+        "kitty",
+        "feline"
+      ],
+      "ipa": "/kæt/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "(사랑에) 빠지다",
+      "form": "과거형",
+      "synonyms": [
+        "dropped",
+        "tumbled"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에 (fall in love: 사랑에 빠지다)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "love": {
+      "lemma": "love",
+      "pos": "noun",
+      "ko": "사랑",
+      "form": null,
+      "synonyms": [
+        "affection",
+        "fondness"
+      ],
+      "ipa": "/lʌv/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 (함께)",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "handsome": {
+      "lemma": "handsome",
+      "pos": "adjective",
+      "ko": "잘생긴",
+      "form": null,
+      "synonyms": [
+        "good-looking",
+        "attractive"
+      ],
+      "ipa": "/ˈhænsəm/"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "젊은",
+      "form": null,
+      "synonyms": [
+        "youthful"
+      ],
+      "ipa": "/jʌŋ/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사내",
+      "form": null,
+      "synonyms": [
+        "fellow",
+        "gentleman"
+      ],
+      "ipa": "/mæn/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "begged": {
+      "lemma": "beg",
+      "pos": "verb",
+      "ko": "간청하다, 애원하다",
+      "form": "과거형",
+      "synonyms": [
+        "pleaded",
+        "implored"
+      ],
+      "ipa": "/bɛɡd/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "goddess": {
+      "lemma": "goddess",
+      "pos": "noun",
+      "ko": "여신",
+      "form": null,
+      "synonyms": [
+        "deity"
+      ],
+      "ipa": "/ˈɡɑːdəs/"
+    },
+    "venus": {
+      "lemma": "Venus",
+      "pos": "proper-noun",
+      "ko": "비너스 (로마 신화의 사랑과 아름다움의 여신)",
+      "form": null,
+      "ipa": "/ˈviːnəs/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하도록 (to부정사); ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "verb",
+      "ko": "바꾸다, 변하게 하다",
+      "form": null,
+      "synonyms": [
+        "turn",
+        "transform"
+      ],
+      "ipa": "/tʃeɪndʒ/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀를; 그녀의",
+      "form": "목적격·소유격",
+      "ipa": "/hɜːr/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~으로 (변화)",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "ko": "여자",
+      "form": null,
+      "synonyms": [
+        "lady"
+      ],
+      "ipa": "/ˈwʊmən/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다; (상태에) 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "seemed",
+        "remained"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우, 아주",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "gracious": {
+      "lemma": "gracious",
+      "pos": "adjective",
+      "ko": "너그러운, 친절한",
+      "form": null,
+      "synonyms": [
+        "kind",
+        "generous"
+      ],
+      "ipa": "/ˈɡreɪʃəs/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "ko": "바꾸다; 바뀌다",
+      "form": "과거형/과거분사",
+      "synonyms": [
+        "turned",
+        "altered"
+      ],
+      "ipa": "/tʃeɪndʒd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (at once: 즉시, at first sight: 첫눈에, at which: 그러자)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(at once) 즉시, 곧바로",
+      "form": null,
+      "synonyms": [
+        "immediately"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "beautiful": {
+      "lemma": "beautiful",
+      "pos": "adjective",
+      "ko": "아름다운",
+      "form": null,
+      "synonyms": [
+        "lovely",
+        "pretty"
+      ],
+      "ipa": "/ˈbjuːtəfəl/"
+    },
+    "maiden": {
+      "lemma": "maiden",
+      "pos": "noun",
+      "ko": "처녀, 아가씨",
+      "form": null,
+      "synonyms": [
+        "girl",
+        "young woman"
+      ],
+      "ipa": "/ˈmeɪdən/"
+    },
+    "whom": {
+      "lemma": "whom",
+      "pos": "pronoun",
+      "ko": "그 사람을 (관계대명사, 목적격)",
+      "form": null,
+      "ipa": "/huːm/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adjective",
+      "ko": "첫, 처음의 (at first sight: 첫눈에)",
+      "form": null,
+      "synonyms": [
+        "initial"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "sight": {
+      "lemma": "sight",
+      "pos": "noun",
+      "ko": "봄, 보는 것",
+      "form": null,
+      "synonyms": [
+        "look",
+        "glance"
+      ],
+      "ipa": "/saɪt/"
+    },
+    "shortly": {
+      "lemma": "shortly",
+      "pos": "adverb",
+      "ko": "곧, 얼마 안 있어",
+      "form": null,
+      "synonyms": [
+        "soon"
+      ],
+      "ipa": "/ˈʃɔːrtli/"
+    },
+    "afterwards": {
+      "lemma": "afterwards",
+      "pos": "adverb",
+      "ko": "그 뒤에",
+      "form": null,
+      "synonyms": [
+        "later",
+        "afterward"
+      ],
+      "ipa": "/ˈæftərwərdz/"
+    },
+    "married": {
+      "lemma": "marry",
+      "pos": "verb",
+      "ko": "~와 결혼하다",
+      "form": "과거형",
+      "synonyms": [
+        "wed"
+      ],
+      "ipa": "/ˈmɛrid/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느 (one day: 어느 날)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 하루",
+      "form": null,
+      "synonyms": [
+        "time"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": "과거형",
+      "synonyms": [
+        "believed",
+        "considered"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "(would like) ~하고 싶다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "(would like) ~하고 싶다; (like a shot) ~처럼",
+      "form": null,
+      "synonyms": [
+        "want",
+        "wish"
+      ],
+      "ipa": "/laɪk/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다, 알아보다",
+      "form": null,
+      "synonyms": [
+        "find out",
+        "check"
+      ],
+      "ipa": "/siː/"
+    },
+    "whether": {
+      "lemma": "whether",
+      "pos": "conjunction",
+      "ko": "~인지 (아닌지)",
+      "form": null,
+      "ipa": "/ˈwɛðər/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had + 과거분사) ~했었다 (과거완료)",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "habits": {
+      "lemma": "habit",
+      "pos": "noun",
+      "ko": "습관, 버릇",
+      "form": "복수형",
+      "synonyms": [
+        "customs",
+        "ways"
+      ],
+      "ipa": "/ˈhæbəts/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "(as well as) ~뿐만 아니라",
+      "form": null,
+      "synonyms": [
+        "equally"
+      ],
+      "ipa": "/æz/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "(as well as) ~뿐만 아니라",
+      "form": null,
+      "synonyms": [
+        "also"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "ko": "모습, 형태",
+      "form": null,
+      "synonyms": [
+        "shape",
+        "appearance"
+      ],
+      "ipa": "/fɔːrm/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그래서; 너무 (so ~ that)",
+      "form": null,
+      "synonyms": [
+        "therefore",
+        "very"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 두다",
+      "form": "과거형",
+      "synonyms": [
+        "allowed",
+        "permitted"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "mouse": {
+      "lemma": "mouse",
+      "pos": "noun",
+      "ko": "생쥐",
+      "form": null,
+      "synonyms": [
+        "rodent"
+      ],
+      "ipa": "/maʊs/"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달리다, 돌아다니다",
+      "form": null,
+      "synonyms": [
+        "scurry",
+        "dash"
+      ],
+      "ipa": "/rʌn/"
+    },
+    "loose": {
+      "lemma": "loose",
+      "pos": "adjective",
+      "ko": "풀려난, 자유로운 (run loose: 마음대로 돌아다니다)",
+      "form": null,
+      "synonyms": [
+        "free",
+        "unrestrained"
+      ],
+      "ipa": "/luːs/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방",
+      "form": null,
+      "synonyms": [
+        "chamber"
+      ],
+      "ipa": "/ruːm/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "~하는 (곳) (관계부사)",
+      "form": null,
+      "synonyms": [
+        "in which"
+      ],
+      "ipa": "/wɛr/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(~에) 있었다",
+      "form": "과거형 (복수)",
+      "synonyms": [
+        "stayed"
+      ],
+      "ipa": "/wɜːr/"
+    },
+    "forgetting": {
+      "lemma": "forget",
+      "pos": "verb",
+      "ko": "잊다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "neglecting",
+        "overlooking"
+      ],
+      "ipa": "/fərˈɡɛtɪŋ/"
+    },
+    "everything": {
+      "lemma": "everything",
+      "pos": "pronoun",
+      "ko": "모든 것",
+      "form": null,
+      "ipa": "/ˈɛvriˌθɪŋ/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "adverb",
+      "ko": "(no sooner ~ than) ~하자마자",
+      "form": null,
+      "synonyms": [
+        "not at all"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "sooner": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "(no sooner ~ than) ~하자마자",
+      "form": "비교급",
+      "synonyms": [
+        "earlier"
+      ],
+      "ipa": "/ˈsuːnər/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거분사",
+      "synonyms": [
+        "spotted",
+        "noticed"
+      ],
+      "ipa": "/siːn/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "(no sooner ~ than) ~하자 곧",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로",
+      "form": null,
+      "synonyms": [
+        "upward"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "jumped": {
+      "lemma": "jump",
+      "pos": "verb",
+      "ko": "뛰어오르다",
+      "form": "과거형",
+      "synonyms": [
+        "leaped",
+        "sprang"
+      ],
+      "ipa": "/dʒʌmpt/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~을 쫓아 (be after: ~을 쫓다)",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "shot": {
+      "lemma": "shot",
+      "pos": "noun",
+      "ko": "(like a shot) 총알처럼, 쏜살같이",
+      "form": null,
+      "synonyms": [
+        "bullet",
+        "flash"
+      ],
+      "ipa": "/ʃɑːt/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(at which) 그것에 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "disgusted": {
+      "lemma": "disgusted",
+      "pos": "adjective",
+      "ko": "몹시 언짢은, 넌더리 난",
+      "form": null,
+      "synonyms": [
+        "displeased",
+        "annoyed"
+      ],
+      "ipa": "/dɪsˈɡʌstəd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "(so ~ that) 그래서 …하다",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "원래대로, 다시",
+      "form": null,
+      "synonyms": [
+        "again"
+      ],
+      "ipa": "/bæk/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "synonyms": [
+        "once more"
+      ],
+      "ipa": "/əˈɡɛn/"
+    }
+  }
+}
