@@ -1,0 +1,1695 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-17-L2",
+  "date": "2026-12-17",
+  "level": 2,
+  "title": "The Peacock",
+  "titleKo": "공작",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "The Aesop for Children",
+    "Juno"
+  ],
+  "source": {
+    "work": "The Aesop for Children",
+    "author": "Aesop",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #19994",
+    "url": "https://www.gutenberg.org/ebooks/19994",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. 이탤릭으로 된 끝의 교훈 한 줄은 표시(_) 없이 글자만 옮기고, [Illustration] 표시는 뺌. Project Gutenberg 원문(pg19994.txt)에서 줄바꿈만 공백 하나로 이음. (공작이 목소리를 탓하는 'The Peacock and Juno'와는 다른 이야기)"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_13_aesop_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_13_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-aesop-for-children-by-aesop/",
+    "reader": "Lee Smalley",
+    "durationSec": 218,
+    "startSec": 150,
+    "endSec": 218,
+    "note": "LibriVox The Aesop for Children, 13번 트랙(우화 49~52번 묶음, 3:38, 네 번째(마지막) 우화) 중 해당 우화. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 182,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "사람들 말로는, 공작이 지금 그토록 자랑스러워하는 아름다운 깃털을 처음부터 가지고 있었던 것은 아니라고 한다. 이 깃털은 공작을 아끼던 유노 여신이 내려 준 것인데, 어느 날 공작이 다른 새들과 구별되게 긴 꼬리 깃털을 달라고 졸랐을 때였다. 그 뒤로 공작은 에메랄드빛, 금빛, 자줏빛, 하늘빛으로 반짝이는 화려한 옷차림을 하고 새들 사이를 뽐내며 걸어 다녔다. 모두가 그를 부러운 눈으로 바라보았다. 가장 아름다운 꿩조차 공작의 아름다움이 자기보다 뛰어나다는 것을 알 수 있었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "얼마 뒤 공작은 독수리가 푸른 하늘 높이 날아오르는 것을 보고, 예전에 늘 그랬듯이 날고 싶은 마음이 들었다. 공작은 날개를 들어 올려 땅에서 날아오르려 했다. 하지만 화려한 꼬리 깃털의 무게 때문에 몸이 떠오르지 않았다. 아침 해의 첫 햇살을 맞으러 날아오르거나 해 질 녘 떠다니는 구름 사이에서 장밋빛 노을을 받는 대신, 공작은 어떤 평범한 닭보다도 더 무겁고 답답한 몸으로 땅 위를 걸어 다녀야 했다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "겉치레와 허세를 위해 자유를 희생하지 마라."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "The Peacock, they say, did not at first have the beautiful feathers in which he now takes so much pride.",
+      "ko": "사람들 말로는, 공작이 지금 그토록 자랑스러워하는 아름다운 깃털을 처음부터 가지고 있었던 것은 아니라고 한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "These, Juno, whose favorite he was, granted to him one day when he begged her for a train of feathers to distinguish him from the other birds.",
+      "ko": "이 깃털은 공작을 아끼던 유노 여신이 내려 준 것인데, 어느 날 공작이 다른 새들과 구별되게 긴 꼬리 깃털을 달라고 졸랐을 때였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Then, decked in his finery, gleaming with emerald, gold, purple, and azure, he strutted proudly among the birds.",
+      "ko": "그 뒤로 공작은 에메랄드빛, 금빛, 자줏빛, 하늘빛으로 반짝이는 화려한 옷차림을 하고 새들 사이를 뽐내며 걸어 다녔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "All regarded him with envy.",
+      "ko": "모두가 그를 부러운 눈으로 바라보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "Even the most beautiful pheasant could see that his beauty was surpassed.",
+      "ko": "가장 아름다운 꿩조차 공작의 아름다움이 자기보다 뛰어나다는 것을 알 수 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Presently the Peacock saw an Eagle soaring high up in the blue sky and felt a desire to fly, as he had been accustomed to do.",
+      "ko": "얼마 뒤 공작은 독수리가 푸른 하늘 높이 날아오르는 것을 보고, 예전에 늘 그랬듯이 날고 싶은 마음이 들었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "Lifting his wings he tried to rise from the ground.",
+      "ko": "공작은 날개를 들어 올려 땅에서 날아오르려 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "But the weight of his magnificent train held him down.",
+      "ko": "하지만 화려한 꼬리 깃털의 무게 때문에 몸이 떠오르지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "Instead of flying up to greet the first rays of the morning sun or to bathe in the rosy light among the floating clouds at sunset, he would have to walk the ground more encumbered and oppressed than any common barnyard fowl.",
+      "ko": "아침 해의 첫 햇살을 맞으러 날아오르거나 해 질 녘 떠다니는 구름 사이에서 장밋빛 노을을 받는 대신, 공작은 어떤 평범한 닭보다도 더 무겁고 답답한 몸으로 땅 위를 걸어 다녀야 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p3",
+      "en": "Do not sacrifice your freedom for the sake of pomp and show.",
+      "ko": "겉치레와 허세를 위해 자유를 희생하지 마라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "take pride in",
+      "pos": "idiom",
+      "meaningKo": "~을 자랑스러워하다",
+      "ipa": "/teɪk praɪd ɪn/",
+      "synonyms": [
+        "be proud of",
+        "boast about"
+      ],
+      "matchText": "takes so much pride",
+      "sentenceId": "s1",
+      "example": {
+        "en": "She takes pride in her clean room.",
+        "ko": "그녀는 깨끗한 자기 방을 자랑스러워한다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "distinguish",
+      "pos": "verb",
+      "meaningKo": "구별하다, 돋보이게 하다",
+      "ipa": "/dɪˈstɪŋɡwɪʃ/",
+      "synonyms": [
+        "set apart",
+        "differentiate",
+        "tell apart"
+      ],
+      "matchText": "distinguish",
+      "sentenceId": "s2",
+      "example": {
+        "en": "His red hat distinguished him from the crowd.",
+        "ko": "빨간 모자 덕분에 그는 사람들 사이에서 눈에 띄었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "strut",
+      "pos": "verb",
+      "meaningKo": "뽐내며 걷다",
+      "ipa": "/strʌt/",
+      "synonyms": [
+        "swagger",
+        "parade",
+        "show off"
+      ],
+      "matchText": "strutted",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The winner strutted around the stage.",
+        "ko": "우승자는 무대 위를 으스대며 걸어 다녔다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "be accustomed to",
+      "pos": "phrase",
+      "meaningKo": "~에 익숙하다, ~하곤 하다",
+      "ipa": "/bi əˈkʌstəmd tuː/",
+      "synonyms": [
+        "be used to",
+        "be in the habit of"
+      ],
+      "matchText": "had been accustomed to",
+      "sentenceId": "s6",
+      "example": {
+        "en": "I am accustomed to getting up early.",
+        "ko": "나는 일찍 일어나는 데 익숙하다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "sacrifice",
+      "pos": "verb",
+      "meaningKo": "희생하다, 버리다",
+      "ipa": "/ˈsækrɪfaɪs/",
+      "synonyms": [
+        "give up",
+        "surrender",
+        "forgo"
+      ],
+      "matchText": "sacrifice",
+      "sentenceId": "s10",
+      "example": {
+        "en": "She sacrificed her free time to help her friend.",
+        "ko": "그녀는 친구를 돕느라 자유 시간을 포기했다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "These,",
+          "role": "O",
+          "sub": false,
+          "ko": "이것들(깃털)을"
+        },
+        {
+          "text": "Juno,",
+          "role": "S",
+          "sub": false,
+          "ko": "유노가"
+        },
+        {
+          "text": "whose favorite he was,",
+          "role": "M",
+          "sub": true,
+          "ko": "그가 아끼는 대상이었던"
+        },
+        {
+          "text": "granted",
+          "role": "V",
+          "sub": false,
+          "ko": "내려 주었다"
+        },
+        {
+          "text": "to him",
+          "role": "M",
+          "sub": false,
+          "ko": "그에게"
+        },
+        {
+          "text": "one day",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 날"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "begged",
+          "role": "V",
+          "sub": true,
+          "ko": "졸랐다"
+        },
+        {
+          "text": "her",
+          "role": "O",
+          "sub": true,
+          "ko": "그녀에게"
+        },
+        {
+          "text": "for a train of feathers",
+          "role": "M",
+          "sub": true,
+          "ko": "긴 꼬리 깃털을 달라고"
+        },
+        {
+          "text": "to distinguish him",
+          "role": "M",
+          "sub": true,
+          "ko": "자기를 구별해 주도록"
+        },
+        {
+          "text": "from the other birds.",
+          "role": "M",
+          "sub": true,
+          "ko": "다른 새들과"
+        }
+      ],
+      "skeleton": "Juno granted these to him",
+      "explanation": "원래 순서는 'Juno granted these to him'인데, 목적어 These(앞 문장의 깃털)를 강조하려고 맨 앞으로 보냈어요. whose favorite he was는 Juno를 설명하는 관계절로 '공작이 그녀가 가장 아끼는 새였다'는 뜻이에요. to distinguish는 '구별하기 위해'라는 목적을 나타내요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "Presently",
+          "role": "M",
+          "sub": false,
+          "ko": "얼마 뒤"
+        },
+        {
+          "text": "the Peacock",
+          "role": "S",
+          "sub": false,
+          "ko": "공작은"
+        },
+        {
+          "text": "saw",
+          "role": "V",
+          "sub": false,
+          "ko": "보았다"
+        },
+        {
+          "text": "an Eagle",
+          "role": "O",
+          "sub": false,
+          "ko": "독수리가"
+        },
+        {
+          "text": "soaring high up in the blue sky",
+          "role": "OC",
+          "sub": false,
+          "ko": "푸른 하늘 높이 날아오르는 것을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "felt",
+          "role": "V",
+          "sub": false,
+          "ko": "느꼈다"
+        },
+        {
+          "text": "a desire to fly,",
+          "role": "O",
+          "sub": false,
+          "ko": "날고 싶은 마음을"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~했던 것처럼"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "had been accustomed",
+          "role": "V",
+          "sub": true,
+          "ko": "익숙했었다"
+        },
+        {
+          "text": "to do.",
+          "role": "M",
+          "sub": true,
+          "ko": "(그렇게) 하는 데"
+        }
+      ],
+      "skeleton": "the Peacock saw an Eagle soaring and felt a desire",
+      "explanation": "'see + 목적어 + -ing'는 '~가 …하고 있는 것을 보다'예요(지각동사). 동사 saw와 felt가 and로 이어져 있어요. as 이하는 '예전에 늘 그랬듯이'라는 뜻이고, 과거보다 더 이전부터의 일이라 과거완료(had been)를 썼어요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "Instead of flying up",
+          "role": "M",
+          "sub": false,
+          "ko": "날아오르는 대신"
+        },
+        {
+          "text": "to greet the first rays of the morning sun",
+          "role": "M",
+          "sub": false,
+          "ko": "아침 해의 첫 햇살을 맞이하러"
+        },
+        {
+          "text": "or",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "또는"
+        },
+        {
+          "text": "to bathe in the rosy light",
+          "role": "M",
+          "sub": false,
+          "ko": "장밋빛 햇살을 받으러"
+        },
+        {
+          "text": "among the floating clouds at sunset,",
+          "role": "M",
+          "sub": false,
+          "ko": "해 질 녘 떠다니는 구름 사이에서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "would have to walk",
+          "role": "V",
+          "sub": false,
+          "ko": "걸어야 했다"
+        },
+        {
+          "text": "the ground",
+          "role": "O",
+          "sub": false,
+          "ko": "땅 위를"
+        },
+        {
+          "text": "more encumbered and oppressed",
+          "role": "M",
+          "sub": false,
+          "ko": "더 무겁고 답답하게"
+        },
+        {
+          "text": "than any common barnyard fowl.",
+          "role": "M",
+          "sub": false,
+          "ko": "어떤 평범한 닭보다도"
+        }
+      ],
+      "skeleton": "he would have to walk the ground",
+      "explanation": "긴 문장이지만 뼈대는 'he would have to walk the ground(그는 땅을 걸어야 했다)'뿐이에요. 앞의 Instead of + -ing(~하는 대신)가 하고 싶었던 일을, to greet / to bathe가 날아오르는 목적을 보여 줘요. more ~ than any …는 '어떤 …보다도 더 ~한'이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "지각동사 + 목적어 + -ing",
+      "tags": [
+        "분사",
+        "어순"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "saw an Eagle soaring"
+      ],
+      "explanation": "see, hear, watch 같은 지각동사 뒤에 '목적어 + -ing'를 쓰면 '~가 …하고 있는 것을 보다/듣다'라는 뜻이에요. 독수리가 '날아오르고 있는' 장면을 본 것이에요.",
+      "example": {
+        "en": "I saw my brother playing in the park.",
+        "ko": "나는 남동생이 공원에서 놀고 있는 것을 보았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "instead of + -ing (~하는 대신)",
+      "tags": [
+        "동명사",
+        "전치사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "Instead of flying"
+      ],
+      "explanation": "instead of는 전치사라서 뒤에 동사가 올 때는 -ing(동명사)를 써요. '하늘을 나는 대신 땅을 걸어야 했다'처럼 원래 하고 싶던 일과 실제 일을 대조해요.",
+      "example": {
+        "en": "Instead of watching TV, I read a book.",
+        "ko": "TV를 보는 대신 나는 책을 읽었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "비교급 + than any + 단수 명사 (어떤 ~보다도 더)",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "more encumbered and oppressed than any common barnyard fowl"
+      ],
+      "explanation": "'비교급 + than any + 단수 명사'는 '다른 어떤 ~보다도 더 …한', 즉 최상급과 비슷한 뜻이에요. 공작이 평범한 닭보다도 더 거추장스럽게 걸었다는 강조예요.",
+      "example": {
+        "en": "Mina runs faster than any other girl in her class.",
+        "ko": "미나는 반에서 다른 어떤 여자아이보다도 빨리 달린다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "peacock": {
+      "lemma": "peacock",
+      "pos": "noun",
+      "ko": "공작 (수컷)",
+      "form": null,
+      "synonyms": [
+        "peafowl"
+      ],
+      "ipa": "/ˈpiːˌkɑːk/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "사람들 (they say: ~라고들 한다)",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다 (they say: ~라고들 한다)",
+      "form": null,
+      "synonyms": [
+        "tell",
+        "claim"
+      ],
+      "ipa": "/seɪ/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(did not) ~하지 않았다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~이 아니다",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (at first: 처음에는, at sunset: 해 질 녘에)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adverb",
+      "ko": "(at first) 처음에는",
+      "form": null,
+      "synonyms": [
+        "initially",
+        "originally"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다",
+      "form": null,
+      "synonyms": [
+        "own",
+        "possess"
+      ],
+      "ipa": "/hæv/"
+    },
+    "beautiful": {
+      "lemma": "beautiful",
+      "pos": "adjective",
+      "ko": "아름다운",
+      "form": null,
+      "synonyms": [
+        "lovely",
+        "gorgeous"
+      ],
+      "ipa": "/ˈbjuːtəfəl/"
+    },
+    "feathers": {
+      "lemma": "feather",
+      "pos": "noun",
+      "ko": "깃털",
+      "form": "복수형",
+      "synonyms": [
+        "plumes",
+        "plumage"
+      ],
+      "ipa": "/ˈfɛðərz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에 (take pride in: ~을 자랑스러워하다); ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "그것 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (공작)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "지금",
+      "form": null,
+      "synonyms": [
+        "currently",
+        "today"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "takes": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take pride in) ~을 자랑스러워하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "feels",
+        "has"
+      ],
+      "ipa": "/teɪks/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게, 아주",
+      "form": null,
+      "synonyms": [
+        "very",
+        "such"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "pride": {
+      "lemma": "pride",
+      "pos": "noun",
+      "ko": "자랑, 자부심",
+      "form": null,
+      "synonyms": [
+        "satisfaction",
+        "vanity"
+      ],
+      "ipa": "/praɪd/"
+    },
+    "these": {
+      "lemma": "these",
+      "pos": "pronoun",
+      "ko": "이것들 (깃털)",
+      "form": null,
+      "ipa": "/ðiːz/"
+    },
+    "juno": {
+      "lemma": "Juno",
+      "pos": "proper-noun",
+      "ko": "유노 (로마 신화에서 신들의 여왕, 공작을 아끼는 여신)",
+      "form": null,
+      "ipa": "/ˈdʒuːnoʊ/"
+    },
+    "whose": {
+      "lemma": "whose",
+      "pos": "pronoun",
+      "ko": "그녀의 (소유격 관계대명사)",
+      "form": null,
+      "ipa": "/huːz/"
+    },
+    "favorite": {
+      "lemma": "favorite",
+      "pos": "noun",
+      "ko": "가장 아끼는 것, 총애하는 대상",
+      "form": null,
+      "synonyms": [
+        "darling",
+        "pet"
+      ],
+      "ipa": "/ˈfeɪvərɪt/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "synonyms": [
+        "seemed"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "granted": {
+      "lemma": "grant",
+      "pos": "verb",
+      "ko": "주다, 내려 주다",
+      "form": "과거형",
+      "synonyms": [
+        "gave",
+        "bestowed"
+      ],
+      "ipa": "/ˈɡræntəd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게; ~하기 위해 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그에게, 그를",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느 (one day: 어느 날)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "synonyms": [
+        "time"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "begged": {
+      "lemma": "beg",
+      "pos": "verb",
+      "ko": "조르다, 간청하다",
+      "form": "과거형",
+      "synonyms": [
+        "pleaded",
+        "asked"
+      ],
+      "ipa": "/bɛɡd/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀에게",
+      "form": "목적격",
+      "ipa": "/hɜːr/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 (달라고); (for the sake of) ~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "train": {
+      "lemma": "train",
+      "pos": "noun",
+      "ko": "(새의) 긴 꼬리 깃털, 끌리는 자락",
+      "form": null,
+      "synonyms": [
+        "tail",
+        "trail"
+      ],
+      "ipa": "/treɪn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~로 된",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "distinguish": {
+      "lemma": "distinguish",
+      "pos": "verb",
+      "ko": "구별하다, 돋보이게 하다",
+      "form": null,
+      "synonyms": [
+        "set apart",
+        "differentiate"
+      ],
+      "ipa": "/dɪˈstɪŋɡwɪʃ/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~와 (구별해); ~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "remaining",
+        "different"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새",
+      "form": "복수형",
+      "synonyms": [
+        "fowl"
+      ],
+      "ipa": "/bɜːrdz/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러고 나서, 그때",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterward"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "decked": {
+      "lemma": "deck",
+      "pos": "verb",
+      "ko": "꾸미다, 차려입히다",
+      "form": "과거분사",
+      "synonyms": [
+        "adorned",
+        "dressed"
+      ],
+      "ipa": "/dɛkt/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "finery": {
+      "lemma": "finery",
+      "pos": "noun",
+      "ko": "화려한 옷차림",
+      "form": null,
+      "synonyms": [
+        "splendor",
+        "best clothes"
+      ],
+      "ipa": "/ˈfaɪnəri/"
+    },
+    "gleaming": {
+      "lemma": "gleam",
+      "pos": "verb",
+      "ko": "반짝이다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "shining",
+        "glittering"
+      ],
+      "ipa": "/ˈɡliːmɪŋ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "emerald": {
+      "lemma": "emerald",
+      "pos": "noun",
+      "ko": "에메랄드(빛)",
+      "form": null,
+      "synonyms": [
+        "green"
+      ],
+      "ipa": "/ˈɛmrəld/"
+    },
+    "gold": {
+      "lemma": "gold",
+      "pos": "noun",
+      "ko": "금(빛)",
+      "form": null,
+      "synonyms": [
+        "golden"
+      ],
+      "ipa": "/ɡoʊld/"
+    },
+    "purple": {
+      "lemma": "purple",
+      "pos": "noun",
+      "ko": "자주(색)",
+      "form": null,
+      "synonyms": [
+        "violet"
+      ],
+      "ipa": "/ˈpɜːrpəl/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "azure": {
+      "lemma": "azure",
+      "pos": "noun",
+      "ko": "하늘색, 담청색",
+      "form": null,
+      "synonyms": [
+        "sky blue"
+      ],
+      "ipa": "/ˈæʒər/"
+    },
+    "strutted": {
+      "lemma": "strut",
+      "pos": "verb",
+      "ko": "뽐내며 걷다",
+      "form": "과거형",
+      "synonyms": [
+        "swaggered",
+        "paraded"
+      ],
+      "ipa": "/ˈstrʌtɪd/"
+    },
+    "proudly": {
+      "lemma": "proudly",
+      "pos": "adverb",
+      "ko": "자랑스럽게, 우쭐하여",
+      "form": null,
+      "synonyms": [
+        "boastfully",
+        "arrogantly"
+      ],
+      "ipa": "/ˈpraʊdli/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "~ 사이에서",
+      "form": null,
+      "ipa": "/əˈmʌŋ/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "모두",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "regarded": {
+      "lemma": "regard",
+      "pos": "verb",
+      "ko": "바라보다, 여기다",
+      "form": "과거형",
+      "synonyms": [
+        "viewed",
+        "looked at"
+      ],
+      "ipa": "/rɪˈɡɑːrdɪd/"
+    },
+    "envy": {
+      "lemma": "envy",
+      "pos": "noun",
+      "ko": "부러움, 시기",
+      "form": null,
+      "synonyms": [
+        "jealousy",
+        "covetousness"
+      ],
+      "ipa": "/ˈɛnvi/"
+    },
+    "even": {
+      "lemma": "even",
+      "pos": "adverb",
+      "ko": "~조차",
+      "form": null,
+      "synonyms": [
+        "still"
+      ],
+      "ipa": "/ˈiːvɪn/"
+    },
+    "most": {
+      "lemma": "most",
+      "pos": "adverb",
+      "ko": "가장 (최상급)",
+      "form": null,
+      "synonyms": [
+        "extremely"
+      ],
+      "ipa": "/moʊst/"
+    },
+    "pheasant": {
+      "lemma": "pheasant",
+      "pos": "noun",
+      "ko": "꿩",
+      "form": null,
+      "synonyms": [
+        "game bird"
+      ],
+      "ipa": "/ˈfɛzənt/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "알다, 깨닫다",
+      "form": null,
+      "synonyms": [
+        "realize",
+        "notice"
+      ],
+      "ipa": "/siː/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "beauty": {
+      "lemma": "beauty",
+      "pos": "noun",
+      "ko": "아름다움",
+      "form": null,
+      "synonyms": [
+        "loveliness",
+        "charm"
+      ],
+      "ipa": "/ˈbjuːti/"
+    },
+    "surpassed": {
+      "lemma": "surpass",
+      "pos": "verb",
+      "ko": "능가하다, 뛰어넘다",
+      "form": "과거분사",
+      "synonyms": [
+        "exceeded",
+        "outdone"
+      ],
+      "ipa": "/sərˈpæst/"
+    },
+    "presently": {
+      "lemma": "presently",
+      "pos": "adverb",
+      "ko": "곧, 이윽고",
+      "form": null,
+      "synonyms": [
+        "soon",
+        "shortly"
+      ],
+      "ipa": "/ˈprɛzəntli/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거형",
+      "synonyms": [
+        "noticed",
+        "spotted"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사, 모음 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "eagle": {
+      "lemma": "eagle",
+      "pos": "noun",
+      "ko": "독수리",
+      "form": null,
+      "synonyms": [
+        "bird of prey"
+      ],
+      "ipa": "/ˈiːɡəl/"
+    },
+    "soaring": {
+      "lemma": "soar",
+      "pos": "verb",
+      "ko": "높이 날아오르다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "flying",
+        "gliding"
+      ],
+      "ipa": "/ˈsɔːrɪŋ/"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adverb",
+      "ko": "높이",
+      "form": null,
+      "synonyms": [
+        "aloft"
+      ],
+      "ipa": "/haɪ/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로, 위에",
+      "form": null,
+      "synonyms": [
+        "upward",
+        "above"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "blue": {
+      "lemma": "blue",
+      "pos": "adjective",
+      "ko": "푸른",
+      "form": null,
+      "synonyms": [
+        "azure"
+      ],
+      "ipa": "/bluː/"
+    },
+    "sky": {
+      "lemma": "sky",
+      "pos": "noun",
+      "ko": "하늘",
+      "form": null,
+      "synonyms": [
+        "heavens",
+        "air"
+      ],
+      "ipa": "/skaɪ/"
+    },
+    "felt": {
+      "lemma": "feel",
+      "pos": "verb",
+      "ko": "느끼다",
+      "form": "과거형",
+      "synonyms": [
+        "sensed",
+        "had"
+      ],
+      "ipa": "/fɛlt/"
+    },
+    "desire": {
+      "lemma": "desire",
+      "pos": "noun",
+      "ko": "바람, 욕구",
+      "form": null,
+      "synonyms": [
+        "wish",
+        "longing"
+      ],
+      "ipa": "/dɪˈzaɪər/"
+    },
+    "fly": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "날다",
+      "form": null,
+      "synonyms": [
+        "soar",
+        "glide"
+      ],
+      "ipa": "/flaɪ/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~하듯이, ~처럼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had been) 과거완료를 만듦",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다 (과거분사)",
+      "form": "과거분사",
+      "synonyms": [
+        "remained"
+      ],
+      "ipa": "/bɪn/"
+    },
+    "accustomed": {
+      "lemma": "accustomed",
+      "pos": "adjective",
+      "ko": "익숙한 (be accustomed to: ~하곤 하다)",
+      "form": null,
+      "synonyms": [
+        "used",
+        "familiar"
+      ],
+      "ipa": "/əˈkʌstəmd/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "synonyms": [
+        "act",
+        "perform"
+      ],
+      "ipa": "/duː/"
+    },
+    "lifting": {
+      "lemma": "lift",
+      "pos": "verb",
+      "ko": "들어 올리다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "raising",
+        "hoisting"
+      ],
+      "ipa": "/ˈlɪftɪŋ/"
+    },
+    "wings": {
+      "lemma": "wing",
+      "pos": "noun",
+      "ko": "날개",
+      "form": "복수형",
+      "synonyms": [
+        "pinions"
+      ],
+      "ipa": "/wɪŋz/"
+    },
+    "tried": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "애쓰다, 해 보다",
+      "form": "과거형",
+      "synonyms": [
+        "attempted",
+        "strove"
+      ],
+      "ipa": "/traɪd/"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "verb",
+      "ko": "오르다, 떠오르다",
+      "form": null,
+      "synonyms": [
+        "ascend",
+        "lift off"
+      ],
+      "ipa": "/raɪz/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅",
+      "form": null,
+      "synonyms": [
+        "earth",
+        "soil"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "weight": {
+      "lemma": "weight",
+      "pos": "noun",
+      "ko": "무게",
+      "form": null,
+      "synonyms": [
+        "heaviness",
+        "load"
+      ],
+      "ipa": "/weɪt/"
+    },
+    "magnificent": {
+      "lemma": "magnificent",
+      "pos": "adjective",
+      "ko": "화려한, 웅장한",
+      "form": null,
+      "synonyms": [
+        "splendid",
+        "grand"
+      ],
+      "ipa": "/mæɡˈnɪfəsənt/"
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "ko": "(hold down) 붙잡아 두다, 누르다",
+      "form": "과거형",
+      "synonyms": [
+        "kept",
+        "pinned"
+      ],
+      "ipa": "/hɛld/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "synonyms": [
+        "below"
+      ],
+      "ipa": "/daʊn/"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "ko": "(instead of) ~ 대신에",
+      "form": null,
+      "synonyms": [
+        "rather"
+      ],
+      "ipa": "/ˌɪnˈstɛd/"
+    },
+    "flying": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "날기, 나는 것",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "soaring"
+      ],
+      "ipa": "/ˈflaɪɪŋ/"
+    },
+    "greet": {
+      "lemma": "greet",
+      "pos": "verb",
+      "ko": "맞이하다",
+      "form": null,
+      "synonyms": [
+        "welcome",
+        "meet"
+      ],
+      "ipa": "/ɡriːt/"
+    },
+    "rays": {
+      "lemma": "ray",
+      "pos": "noun",
+      "ko": "광선, 햇살",
+      "form": "복수형",
+      "synonyms": [
+        "beams",
+        "shafts"
+      ],
+      "ipa": "/reɪz/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "synonyms": [
+        "dawn",
+        "sunrise"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "sun": {
+      "lemma": "sun",
+      "pos": "noun",
+      "ko": "해, 태양",
+      "form": null,
+      "synonyms": [
+        "sunshine"
+      ],
+      "ipa": "/sʌn/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "bathe": {
+      "lemma": "bathe",
+      "pos": "verb",
+      "ko": "(빛 등에) 흠뻑 젖다, 목욕하다",
+      "form": null,
+      "synonyms": [
+        "bask",
+        "soak"
+      ],
+      "ipa": "/beɪð/"
+    },
+    "rosy": {
+      "lemma": "rosy",
+      "pos": "adjective",
+      "ko": "장밋빛의",
+      "form": null,
+      "synonyms": [
+        "pink",
+        "glowing"
+      ],
+      "ipa": "/ˈroʊzi/"
+    },
+    "light": {
+      "lemma": "light",
+      "pos": "noun",
+      "ko": "빛",
+      "form": null,
+      "synonyms": [
+        "glow",
+        "radiance"
+      ],
+      "ipa": "/laɪt/"
+    },
+    "floating": {
+      "lemma": "float",
+      "pos": "verb",
+      "ko": "떠다니다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "drifting",
+        "hovering"
+      ],
+      "ipa": "/ˈfloʊtɪŋ/"
+    },
+    "clouds": {
+      "lemma": "cloud",
+      "pos": "noun",
+      "ko": "구름",
+      "form": "복수형",
+      "synonyms": [
+        "mists"
+      ],
+      "ipa": "/klaʊdz/"
+    },
+    "sunset": {
+      "lemma": "sunset",
+      "pos": "noun",
+      "ko": "해 질 녘",
+      "form": null,
+      "synonyms": [
+        "dusk",
+        "sundown"
+      ],
+      "ipa": "/ˈsʌnˌsɛt/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "(would have to) ~해야 했다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "walk": {
+      "lemma": "walk",
+      "pos": "verb",
+      "ko": "걷다",
+      "form": null,
+      "synonyms": [
+        "tread",
+        "stroll"
+      ],
+      "ipa": "/wɔːk/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더 (비교급)",
+      "form": null,
+      "synonyms": [
+        "further"
+      ],
+      "ipa": "/mɔːr/"
+    },
+    "encumbered": {
+      "lemma": "encumber",
+      "pos": "verb",
+      "ko": "거추장스럽게 하다, 짐을 지우다",
+      "form": "과거분사",
+      "synonyms": [
+        "burdened",
+        "weighed down"
+      ],
+      "ipa": "/ɛnˈkʌmbərd/"
+    },
+    "oppressed": {
+      "lemma": "oppress",
+      "pos": "verb",
+      "ko": "억누르다, 답답하게 하다",
+      "form": "과거분사",
+      "synonyms": [
+        "weighed down",
+        "burdened"
+      ],
+      "ipa": "/əˈprɛst/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤 ~라도",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "ko": "평범한, 흔한",
+      "form": null,
+      "synonyms": [
+        "ordinary",
+        "plain"
+      ],
+      "ipa": "/ˈkɑːmən/"
+    },
+    "barnyard": {
+      "lemma": "barnyard",
+      "pos": "noun",
+      "ko": "헛간 앞마당 (barnyard fowl: 닭 같은 가금)",
+      "form": null,
+      "synonyms": [
+        "farmyard"
+      ],
+      "ipa": "/ˈbɑːrnˌjɑːrd/"
+    },
+    "fowl": {
+      "lemma": "fowl",
+      "pos": "noun",
+      "ko": "닭, 가금",
+      "form": null,
+      "synonyms": [
+        "chicken",
+        "poultry"
+      ],
+      "ipa": "/faʊl/"
+    },
+    "sacrifice": {
+      "lemma": "sacrifice",
+      "pos": "verb",
+      "ko": "희생하다",
+      "form": null,
+      "synonyms": [
+        "give up",
+        "surrender"
+      ],
+      "ipa": "/ˈsækrəˌfaɪs/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "freedom": {
+      "lemma": "freedom",
+      "pos": "noun",
+      "ko": "자유",
+      "form": null,
+      "synonyms": [
+        "liberty",
+        "independence"
+      ],
+      "ipa": "/ˈfriːdəm/"
+    },
+    "sake": {
+      "lemma": "sake",
+      "pos": "noun",
+      "ko": "(for the sake of) ~을 위하여",
+      "form": null,
+      "synonyms": [
+        "benefit",
+        "purpose"
+      ],
+      "ipa": "/seɪk/"
+    },
+    "pomp": {
+      "lemma": "pomp",
+      "pos": "noun",
+      "ko": "화려함, 겉치레",
+      "form": null,
+      "synonyms": [
+        "splendor",
+        "display"
+      ],
+      "ipa": "/pɑːmp/"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "noun",
+      "ko": "과시, 허세",
+      "form": null,
+      "synonyms": [
+        "display",
+        "showiness"
+      ],
+      "ipa": "/ʃoʊ/"
+    }
+  }
+}
