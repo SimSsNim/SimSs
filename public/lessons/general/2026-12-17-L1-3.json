@@ -1,0 +1,1441 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-17-L1-3",
+  "date": "2026-12-17",
+  "level": 1,
+  "title": "The Flea and the Ox",
+  "titleKo": "벼룩과 황소",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": null
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_seven_librivox/fables_07_17_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_seven_librivox/fables_07_17_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-7-fables-151-175",
+    "reader": "fenchurch",
+    "durationSec": 54,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 07, 17번 트랙(전체 167번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 127,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "벼룩이 어느 날 황소에게 말했다. \"너처럼 크고 힘센 녀석이 어떻게 사람들을 섬기며 그들의 힘든 일을 다 해 주는 데 만족하는 거니? 보다시피 나는 너보다 훨씬 작은데도 사람 몸에 붙어살며 그 피를 실컷 빨아 먹고, 그 대가로 손가락 하나 까딱하지 않는데 말이야.\" 그러자 황소가 대답했다. \"사람들은 나에게 아주 잘해 줘서 나는 그들에게 고마워. 사람들은 나를 잘 먹이고 잘 재워 주고, 가끔씩 내 머리와 목을 쓰다듬으며 아껴 주거든.\" \"그야 나도 쓰다듬어 주겠지,\" 벼룩이 말했다. \"내가 가만히 있으면 말이야. 하지만 나는 그렇게 되지 않도록 아주 조심해. 그랬다간 내 몸이 남아나지 않을 테니까.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Flea once said to an Ox, \"How comes it that a big strong fellow like you is content to serve mankind, and do all their hard work for them, while I, who am no bigger than you see, live on their bodies and drink my fill of their blood, and never do a stroke for it all?\"",
+      "ko": "벼룩이 어느 날 황소에게 말했다. \"너처럼 크고 힘센 녀석이 어떻게 사람들을 섬기며 그들의 힘든 일을 다 해 주는 데 만족하는 거니? 보다시피 나는 너보다 훨씬 작은데도 사람 몸에 붙어살며 그 피를 실컷 빨아 먹고, 그 대가로 손가락 하나 까딱하지 않는데 말이야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "To which the Ox replied, \"Men are very kind to me, and so I am grateful to them: they feed and house me well, and every now and then they show their fondness for me by patting me on the head and neck.\"",
+      "ko": "그러자 황소가 대답했다. \"사람들은 나에게 아주 잘해 줘서 나는 그들에게 고마워. 사람들은 나를 잘 먹이고 잘 재워 주고, 가끔씩 내 머리와 목을 쓰다듬으며 아껴 주거든.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "\"They'd pat me, too,\" said the Flea, \"if I let them: but I take good care they don't, or there would be nothing left of me.\"",
+      "ko": "\"그야 나도 쓰다듬어 주겠지,\" 벼룩이 말했다. \"내가 가만히 있으면 말이야. 하지만 나는 그렇게 되지 않도록 아주 조심해. 그랬다간 내 몸이 남아나지 않을 테니까.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "content",
+      "pos": "adjective",
+      "meaningKo": "만족하는 (be content to: 기꺼이 ~하다)",
+      "ipa": "/kənˈtɛnt/",
+      "synonyms": [
+        "satisfied",
+        "happy",
+        "pleased"
+      ],
+      "matchText": "content",
+      "sentenceId": "s1",
+      "example": {
+        "en": "He is content to stay at home on weekends.",
+        "ko": "그는 주말에 집에 있는 것에 만족한다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "mankind",
+      "pos": "noun",
+      "meaningKo": "인류, 사람들",
+      "ipa": "/mænˈkaɪnd/",
+      "synonyms": [
+        "humanity",
+        "people",
+        "humankind"
+      ],
+      "matchText": "mankind",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Fire was a great gift to mankind.",
+        "ko": "불은 인류에게 큰 선물이었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "grateful",
+      "pos": "adjective",
+      "meaningKo": "고마워하는, 감사하는",
+      "ipa": "/ˈɡreɪtfəl/",
+      "synonyms": [
+        "thankful",
+        "appreciative"
+      ],
+      "matchText": "grateful",
+      "sentenceId": "s2",
+      "example": {
+        "en": "I am grateful to you for your help.",
+        "ko": "도와주셔서 고맙습니다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "every now and then",
+      "pos": "idiom",
+      "meaningKo": "가끔, 때때로",
+      "ipa": "/ˈɛvri naʊ ənd ðɛn/",
+      "synonyms": [
+        "sometimes",
+        "occasionally",
+        "from time to time"
+      ],
+      "matchText": "every now and then",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Every now and then, we eat out at a restaurant.",
+        "ko": "우리는 가끔 식당에서 외식을 한다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "take care",
+      "pos": "phrase",
+      "meaningKo": "조심하다, 신경 쓰다",
+      "ipa": "/teɪk kɛr/",
+      "synonyms": [
+        "be careful",
+        "make sure",
+        "see to it"
+      ],
+      "matchText": "take good care",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Take care that you do not lose your key.",
+        "ko": "열쇠를 잃어버리지 않도록 조심해."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Flea",
+          "role": "S",
+          "sub": false,
+          "ko": "벼룩이"
+        },
+        {
+          "text": "once",
+          "role": "M",
+          "sub": false,
+          "ko": "한번은"
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "to an Ox,",
+          "role": "M",
+          "sub": false,
+          "ko": "황소에게"
+        },
+        {
+          "text": "\"How comes it",
+          "role": "O",
+          "sub": false,
+          "ko": "\"어째서 ~인 거니"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~라는 것이"
+        },
+        {
+          "text": "a big strong fellow like you",
+          "role": "S",
+          "sub": true,
+          "ko": "너처럼 크고 힘센 녀석이"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "content",
+          "role": "C",
+          "sub": true,
+          "ko": "만족하는"
+        },
+        {
+          "text": "to serve mankind,",
+          "role": "M",
+          "sub": true,
+          "ko": "사람들을 섬기는 것에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "do all their hard work for them,",
+          "role": "M",
+          "sub": true,
+          "ko": "그들의 힘든 일을 다 해 주는 것에"
+        },
+        {
+          "text": "while",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "반면에"
+        },
+        {
+          "text": "I,",
+          "role": "S",
+          "sub": true,
+          "ko": "나는"
+        },
+        {
+          "text": "who am no bigger than you see,",
+          "role": "M",
+          "sub": true,
+          "ko": "보다시피 조금도 크지 않은"
+        },
+        {
+          "text": "live",
+          "role": "V",
+          "sub": true,
+          "ko": "산다"
+        },
+        {
+          "text": "on their bodies",
+          "role": "M",
+          "sub": true,
+          "ko": "그들의 몸에 붙어"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "drink",
+          "role": "V",
+          "sub": true,
+          "ko": "마신다"
+        },
+        {
+          "text": "my fill of their blood,",
+          "role": "O",
+          "sub": true,
+          "ko": "그들의 피를 실컷"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "never do",
+          "role": "V",
+          "sub": true,
+          "ko": "전혀 하지 않는다"
+        },
+        {
+          "text": "a stroke",
+          "role": "O",
+          "sub": true,
+          "ko": "일 하나도"
+        },
+        {
+          "text": "for it all?\"",
+          "role": "M",
+          "sub": true,
+          "ko": "그 모든 것의 대가로?\""
+        }
+      ],
+      "skeleton": "A Flea said to an Ox, \"How comes it that ~?\"",
+      "explanation": "바깥 뼈대는 'A Flea said(벼룩이 말했다)'이고 따옴표 안이 말한 내용이에요. How comes it that ~?은 '어째서 ~인 거니?'라는 옛 표현이에요. while 앞은 황소, while 뒤는 벼룩 자신을 대조해요. who am no bigger than you see는 I를 설명하는 삽입절이에요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "To which",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그 말에"
+        },
+        {
+          "text": "the Ox",
+          "role": "S",
+          "sub": false,
+          "ko": "황소가"
+        },
+        {
+          "text": "replied,",
+          "role": "V",
+          "sub": false,
+          "ko": "대답했다"
+        },
+        {
+          "text": "\"Men",
+          "role": "S",
+          "sub": false,
+          "ko": "\"사람들은"
+        },
+        {
+          "text": "are",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "very kind",
+          "role": "C",
+          "sub": false,
+          "ko": "아주 친절한"
+        },
+        {
+          "text": "to me,",
+          "role": "M",
+          "sub": false,
+          "ko": "나에게"
+        },
+        {
+          "text": "and so",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "am",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "grateful",
+          "role": "C",
+          "sub": false,
+          "ko": "고마워하는"
+        },
+        {
+          "text": "to them:",
+          "role": "M",
+          "sub": false,
+          "ko": "그들에게"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "feed and house",
+          "role": "V",
+          "sub": false,
+          "ko": "먹이고 재워 준다"
+        },
+        {
+          "text": "me",
+          "role": "O",
+          "sub": false,
+          "ko": "나를"
+        },
+        {
+          "text": "well,",
+          "role": "M",
+          "sub": false,
+          "ko": "잘"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "every now and then",
+          "role": "M",
+          "sub": false,
+          "ko": "가끔씩"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "show",
+          "role": "V",
+          "sub": false,
+          "ko": "보여 준다"
+        },
+        {
+          "text": "their fondness",
+          "role": "O",
+          "sub": false,
+          "ko": "애정을"
+        },
+        {
+          "text": "for me",
+          "role": "M",
+          "sub": false,
+          "ko": "나에 대한"
+        },
+        {
+          "text": "by patting me on the head and neck.\"",
+          "role": "M",
+          "sub": false,
+          "ko": "내 머리와 목을 쓰다듬어서\""
+        }
+      ],
+      "skeleton": "Men are very kind to me, and so I am grateful",
+      "explanation": "'Men are very kind'와 'I am grateful'은 둘 다 2형식(S+V+C)이에요. 쌍점(:) 뒤는 왜 고마운지 설명해요. feed와 house(재워 주다)가 목적어 me를 함께 받아요. by + -ing는 '~함으로써'라는 방법을 나타내요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "\"They'd",
+          "role": "S",
+          "sub": false,
+          "ko": "\"그들은 ~할 것이다"
+        },
+        {
+          "text": "pat",
+          "role": "V",
+          "sub": false,
+          "ko": "쓰다듬다"
+        },
+        {
+          "text": "me, too,\"",
+          "role": "O",
+          "sub": false,
+          "ko": "나도\""
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "the Flea,",
+          "role": "S",
+          "sub": false,
+          "ko": "벼룩이"
+        },
+        {
+          "text": "\"if",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "\"만약 ~라면"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "let",
+          "role": "V",
+          "sub": true,
+          "ko": "내버려 두다"
+        },
+        {
+          "text": "them:",
+          "role": "O",
+          "sub": true,
+          "ko": "그들을"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "take",
+          "role": "V",
+          "sub": false,
+          "ko": "한다"
+        },
+        {
+          "text": "good care",
+          "role": "O",
+          "sub": false,
+          "ko": "단단히 조심을"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "don't,",
+          "role": "V",
+          "sub": true,
+          "ko": "그러지 않도록"
+        },
+        {
+          "text": "or",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그렇지 않으면"
+        },
+        {
+          "text": "there would be",
+          "role": "V",
+          "sub": false,
+          "ko": "~일 것이다"
+        },
+        {
+          "text": "nothing",
+          "role": "S",
+          "sub": false,
+          "ko": "아무것도 없는"
+        },
+        {
+          "text": "left of me.\"",
+          "role": "M",
+          "sub": false,
+          "ko": "나에게서 남은 것이\""
+        }
+      ],
+      "skeleton": "They'd pat me, if I let them",
+      "explanation": "They'd는 They would의 줄임말이에요. 'They'd pat me ... if I let them'은 '내가 가만히 두면 그들이 나도 쓰다듬겠지'라는 가정법이에요. 사실 '쓰다듬다(pat)'는 벼룩을 때려 잡는다는 농담이에요. take good care (that) they don't에서 that이 생략됐어요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "비교급 부정: no + 비교급 + than",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "no bigger than"
+      ],
+      "explanation": "no bigger than은 '~보다 조금도 크지 않은', 즉 '그 정도로 작은'이라는 뜻이에요. 비교급 앞에 no를 붙이면 '전혀 ~하지 않은'이라는 강한 부정이 돼요.",
+      "example": {
+        "en": "My room is no bigger than a closet.",
+        "ko": "내 방은 벽장만큼이나 작다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "by + -ing (~함으로써)",
+      "tags": [
+        "동명사",
+        "전치사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "by patting"
+      ],
+      "explanation": "전치사 by 뒤에 동명사(-ing)를 쓰면 '~함으로써, ~해서'라는 방법을 나타내요. 사람들이 애정을 '머리를 쓰다듬어서' 보여 준다는 뜻이에요.",
+      "example": {
+        "en": "She learned English by watching movies.",
+        "ko": "그녀는 영화를 보면서 영어를 배웠다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "would + 동사원형 ~ if + 과거 (가정법 과거)",
+      "tags": [
+        "가정법",
+        "조동사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "They'd pat",
+        "if I let them"
+      ],
+      "explanation": "'if + 과거형, would + 동사원형'은 지금 사실과 다른 일을 상상할 때 써요. 벼룩은 사실 가만히 있지 않으니, '내가 가만히 있다면 쓰다듬겠지'라는 상상이에요. let은 현재형과 과거형이 같은 모양이에요.",
+      "example": {
+        "en": "If I had wings, I would fly to you.",
+        "ko": "나에게 날개가 있다면 너에게 날아갈 텐데."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "flea": {
+      "lemma": "flea",
+      "pos": "noun",
+      "ko": "벼룩",
+      "form": null,
+      "synonyms": [
+        "insect",
+        "pest"
+      ],
+      "ipa": "/fliː/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한번은, 어느 날",
+      "form": null,
+      "synonyms": [
+        "one day",
+        "formerly"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게; ~하는 것 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사, 모음 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "ox": {
+      "lemma": "ox",
+      "pos": "noun",
+      "ko": "황소, 소",
+      "form": null,
+      "synonyms": [
+        "bull",
+        "bullock"
+      ],
+      "ipa": "/ɑːks/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "어떻게 (How comes it ~?: 어째서 ~인가?)",
+      "form": null,
+      "synonyms": [
+        "why"
+      ],
+      "ipa": "/haʊ/"
+    },
+    "comes": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(How comes it ~?) 어째서 ~하게 되는가",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "happens",
+        "occurs"
+      ],
+      "ipa": "/kʌmz/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (뒤의 that절을 가리킴)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "big": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "large",
+        "huge"
+      ],
+      "ipa": "/bɪɡ/"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "ko": "힘센",
+      "form": null,
+      "synonyms": [
+        "powerful",
+        "mighty"
+      ],
+      "ipa": "/strɔːŋ/"
+    },
+    "fellow": {
+      "lemma": "fellow",
+      "pos": "noun",
+      "ko": "녀석, 친구",
+      "form": null,
+      "synonyms": [
+        "guy",
+        "chap"
+      ],
+      "ipa": "/ˈfɛloʊ/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~처럼, ~ 같은",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수 현재",
+      "synonyms": [
+        "seems",
+        "remains"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "content": {
+      "lemma": "content",
+      "pos": "adjective",
+      "ko": "만족하는",
+      "form": null,
+      "synonyms": [
+        "satisfied",
+        "pleased"
+      ],
+      "ipa": "/ˈkɑːntɛnt/"
+    },
+    "serve": {
+      "lemma": "serve",
+      "pos": "verb",
+      "ko": "섬기다, 시중들다",
+      "form": null,
+      "synonyms": [
+        "work for",
+        "help"
+      ],
+      "ipa": "/sɜːrv/"
+    },
+    "mankind": {
+      "lemma": "mankind",
+      "pos": "noun",
+      "ko": "인류, 사람들",
+      "form": null,
+      "synonyms": [
+        "humanity",
+        "people"
+      ],
+      "ipa": "/ˈmænˈkaɪnd/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "synonyms": [
+        "perform",
+        "carry out"
+      ],
+      "ipa": "/duː/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든; 전부 (for it all: 그 모든 것에 대해)",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "ko": "힘든, 고된",
+      "form": null,
+      "synonyms": [
+        "tough",
+        "heavy",
+        "difficult"
+      ],
+      "ipa": "/hɑːrd/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "ko": "일",
+      "form": null,
+      "synonyms": [
+        "labor",
+        "task"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해; ~의 대가로",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을, 그들에게",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "conjunction",
+      "ko": "~인 반면에",
+      "form": null,
+      "ipa": "/waɪl/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~인 (사람) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재",
+      "synonyms": [
+        "feel",
+        "remain"
+      ],
+      "ipa": "/æm/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "adverb",
+      "ko": "(비교급 앞) 조금도 ~않은",
+      "form": null,
+      "synonyms": [
+        "not at all"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "bigger": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "더 큰",
+      "form": "비교급",
+      "synonyms": [
+        "larger"
+      ],
+      "ipa": "/ˈbɪɡər/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다 (than you see: 보다시피)",
+      "form": null,
+      "synonyms": [
+        "notice",
+        "observe"
+      ],
+      "ipa": "/siː/"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다 (live on: ~에 붙어살다, ~을 먹고 살다)",
+      "form": null,
+      "synonyms": [
+        "dwell",
+        "survive"
+      ],
+      "ipa": "/laɪv/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에; ~에 붙어서",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "bodies": {
+      "lemma": "body",
+      "pos": "noun",
+      "ko": "몸",
+      "form": "복수형",
+      "synonyms": [
+        "flesh",
+        "frames"
+      ],
+      "ipa": "/ˈbɑːdiz/"
+    },
+    "drink": {
+      "lemma": "drink",
+      "pos": "verb",
+      "ko": "마시다",
+      "form": null,
+      "synonyms": [
+        "sip",
+        "suck"
+      ],
+      "ipa": "/drɪŋk/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "fill": {
+      "lemma": "fill",
+      "pos": "noun",
+      "ko": "실컷, 배부를 만큼 (drink one's fill: 실컷 마시다)",
+      "form": null,
+      "synonyms": [
+        "plenty",
+        "enough"
+      ],
+      "ipa": "/fɪl/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의; ~에서",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "blood": {
+      "lemma": "blood",
+      "pos": "noun",
+      "ko": "피",
+      "form": null,
+      "synonyms": [
+        "gore"
+      ],
+      "ipa": "/blʌd/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~않다",
+      "form": null,
+      "synonyms": [
+        "not ever"
+      ],
+      "ipa": "/ˈnɛvər/"
+    },
+    "stroke": {
+      "lemma": "stroke",
+      "pos": "noun",
+      "ko": "한 번의 동작 (not do a stroke: 손 하나 까딱하지 않다)",
+      "form": null,
+      "synonyms": [
+        "bit",
+        "touch",
+        "effort"
+      ],
+      "ipa": "/stroʊk/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(To which) 그 말에 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": "복수형",
+      "synonyms": [
+        "people",
+        "humans"
+      ],
+      "ipa": "/mɛn/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "복수 현재",
+      "synonyms": [
+        "seem"
+      ],
+      "ipa": "/ɑːr/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "adjective",
+      "ko": "친절한",
+      "form": null,
+      "synonyms": [
+        "nice",
+        "good",
+        "gentle"
+      ],
+      "ipa": "/kaɪnd/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그래서",
+      "form": null,
+      "synonyms": [
+        "therefore"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "grateful": {
+      "lemma": "grateful",
+      "pos": "adjective",
+      "ko": "고마워하는",
+      "form": null,
+      "synonyms": [
+        "thankful"
+      ],
+      "ipa": "/ˈɡreɪtfəl/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "feed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "ko": "먹이를 주다",
+      "form": null,
+      "synonyms": [
+        "nourish"
+      ],
+      "ipa": "/fiːd/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "verb",
+      "ko": "재워 주다, 살 곳을 주다",
+      "form": null,
+      "synonyms": [
+        "shelter",
+        "lodge"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "잘",
+      "form": null,
+      "synonyms": [
+        "nicely",
+        "properly"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든, ~마다 (every now and then: 가끔)",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "(every now and then) 가끔",
+      "form": null,
+      "synonyms": [
+        "occasionally"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "(every now and then) 가끔",
+      "form": null,
+      "synonyms": [
+        "sometimes"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "ko": "보여 주다",
+      "form": null,
+      "synonyms": [
+        "display",
+        "express"
+      ],
+      "ipa": "/ʃoʊ/"
+    },
+    "fondness": {
+      "lemma": "fondness",
+      "pos": "noun",
+      "ko": "좋아함, 애정",
+      "form": null,
+      "synonyms": [
+        "affection",
+        "love",
+        "liking"
+      ],
+      "ipa": "/ˈfɑːndnəs/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~함으로써",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "patting": {
+      "lemma": "pat",
+      "pos": "verb",
+      "ko": "가볍게 두드리다, 쓰다듬다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "tapping",
+        "stroking"
+      ],
+      "ipa": "/ˈpætɪŋ/"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리",
+      "form": null,
+      "synonyms": [
+        "skull"
+      ],
+      "ipa": "/hɛd/"
+    },
+    "neck": {
+      "lemma": "neck",
+      "pos": "noun",
+      "ko": "목",
+      "form": null,
+      "synonyms": [
+        "throat",
+        "nape"
+      ],
+      "ipa": "/nɛk/"
+    },
+    "they'd": {
+      "lemma": "they would",
+      "pos": "pronoun",
+      "ko": "그들은 ~할 것이다",
+      "form": "줄임말 (they would)",
+      "ipa": "/ðeɪd/"
+    },
+    "pat": {
+      "lemma": "pat",
+      "pos": "verb",
+      "ko": "가볍게 두드리다, 쓰다듬다",
+      "form": null,
+      "synonyms": [
+        "tap",
+        "stroke"
+      ],
+      "ipa": "/pæt/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "~도 또한",
+      "form": null,
+      "synonyms": [
+        "also",
+        "as well"
+      ],
+      "ipa": "/tuː/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 내버려 두다",
+      "form": null,
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take care) 조심하다",
+      "form": null,
+      "synonyms": [
+        "make",
+        "exercise"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "충분한, 단단한",
+      "form": null,
+      "synonyms": [
+        "great",
+        "proper"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "care": {
+      "lemma": "care",
+      "pos": "noun",
+      "ko": "조심, 주의",
+      "form": null,
+      "synonyms": [
+        "caution",
+        "attention"
+      ],
+      "ipa": "/kɛr/"
+    },
+    "don't": {
+      "lemma": "do not",
+      "pos": "auxiliary",
+      "ko": "~하지 않다",
+      "form": "줄임말 (do not)",
+      "ipa": "/doʊnt/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "그렇지 않으면",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there would be) ~이 있을 것이다",
+      "form": null,
+      "synonyms": [
+        "in existence"
+      ],
+      "ipa": "/ðɛr/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~일 것이다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있다, 존재하다",
+      "form": null,
+      "synonyms": [
+        "exist",
+        "remain"
+      ],
+      "ipa": "/biː/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 없음",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "남다 (be left: 남아 있다)",
+      "form": "과거분사",
+      "synonyms": [
+        "remaining",
+        "spared"
+      ],
+      "ipa": "/lɛft/"
+    }
+  }
+}
