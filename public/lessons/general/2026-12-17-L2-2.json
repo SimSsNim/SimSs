@@ -1,0 +1,1353 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-17-L2-2",
+  "date": "2026-12-17",
+  "level": 2,
+  "title": "The Peasant and the Cucumbers",
+  "titleKo": "농부와 오이",
+  "genre": "short-story",
+  "tags": [
+    "Tolstoy",
+    "Leo Wiener",
+    "Russia",
+    "Stories for Children"
+  ],
+  "source": {
+    "work": "Stories for Children (The Peasant and the Cucumbers)",
+    "author": "Leo Tolstoy",
+    "translator": "Leo Wiener",
+    "year": 1904,
+    "edition": "Project Gutenberg #38025",
+    "url": "https://www.gutenberg.org/ebooks/38025",
+    "license": "public-domain",
+    "excerptNote": "The Complete Works of Count Tolstóy, Vol. XII의 'Stories for Children' 가운데 'The Peasant and the Cucumbers' 전문(3단락). Project Gutenberg 원문(pg38025.txt)에서 줄바꿈만 공백 하나로 이음, 'thought:'의 쌍점, 세미콜론, 곧은 따옴표, 'buy me a young sow' 같은 원문 표현은 그대로"
+  },
+  "audio": null,
+  "wordCount": 180,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "한 농부가 오이를 훔치려고 채소밭 주인네로 갔다. 그는 오이 쪽으로 살금살금 다가가며 생각했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "\"오이를 한 자루 가져가서 팔아야지. 그 돈으로 암탉을 한 마리 사는 거야. 암탉은 알을 낳고, 알을 까서 병아리를 잔뜩 키우겠지. 병아리를 길러서 팔고, 그다음엔 어린 암퇘지를 사야지. 그러면 암퇘지가 새끼를 잔뜩 낳을 거야. 새끼 돼지들을 팔아서 암말을 사야지. 암말은 망아지를 낳아 줄 테고. 망아지들을 키워서 팔 거야. 그 돈으로 집을 사고 밭을 일궈야지. 밭에는 오이를 심고, 아무도 훔쳐 가지 못하게 눈을 부릅뜨고 지킬 거야. 파수꾼들을 고용해서 오이밭에 세워 두고, 나는 몰래 그들에게 다가가서 이렇게 외치는 거야. '이봐, 정신 바짝 차리고 지켜!'\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s11",
+        "s12"
+      ],
+      "ko": "그러고는 이 말을 있는 힘껏 소리쳐 버렸다. 파수꾼들이 그 소리를 듣고 뛰쳐나와 농부를 두들겨 팼다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A peasant once went to the gardener's, to steal cucumbers.",
+      "ko": "한 농부가 오이를 훔치려고 채소밭 주인네로 갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "He crept up to the cucumbers, and thought:",
+      "ko": "그는 오이 쪽으로 살금살금 다가가며 생각했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"I will carry off a bag of cucumbers, which I will sell; with the money I will buy a hen.",
+      "ko": "\"오이를 한 자루 가져가서 팔아야지. 그 돈으로 암탉을 한 마리 사는 거야.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "The hen will lay eggs, hatch them, and raise a lot of chicks.",
+      "ko": "암탉은 알을 낳고, 알을 까서 병아리를 잔뜩 키우겠지.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "I will feed the chicks and sell them; then I will buy me a young sow, and she will bear a lot of pigs.",
+      "ko": "병아리를 길러서 팔고, 그다음엔 어린 암퇘지를 사야지. 그러면 암퇘지가 새끼를 잔뜩 낳을 거야.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "I will sell the pigs, and buy me a mare; the mare will foal me some colts.",
+      "ko": "새끼 돼지들을 팔아서 암말을 사야지. 암말은 망아지를 낳아 줄 테고.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "I will raise the colts, and sell them.",
+      "ko": "망아지들을 키워서 팔 거야.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "I will buy me a house, and start a garden.",
+      "ko": "그 돈으로 집을 사고 밭을 일궈야지.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "In the garden I will sow cucumbers, and will not let them be stolen, but will keep a sharp watch on them.",
+      "ko": "밭에는 오이를 심고, 아무도 훔쳐 가지 못하게 눈을 부릅뜨고 지킬 거야.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p2",
+      "en": "I will hire watchmen, and put them in the cucumber patch, while I myself will come on them, unawares, and shout: 'Oh, there, keep a sharp lookout!'\"",
+      "ko": "파수꾼들을 고용해서 오이밭에 세워 두고, 나는 몰래 그들에게 다가가서 이렇게 외치는 거야. '이봐, 정신 바짝 차리고 지켜!'\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p3",
+      "en": "And this he shouted as loud as he could.",
+      "ko": "그러고는 이 말을 있는 힘껏 소리쳐 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p3",
+      "en": "The watchmen heard it, and they rushed out and beat the peasant.",
+      "ko": "파수꾼들이 그 소리를 듣고 뛰쳐나와 농부를 두들겨 팼다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "creep up",
+      "pos": "phrasal-verb",
+      "meaningKo": "살금살금 다가가다",
+      "ipa": "/kriːp ʌp/",
+      "synonyms": [
+        "sneak up",
+        "tiptoe",
+        "steal up"
+      ],
+      "matchText": "crept up",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The cat crept up to the bird.",
+        "ko": "고양이가 새에게 살금살금 다가갔다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "carry off",
+      "pos": "phrasal-verb",
+      "meaningKo": "가지고 가 버리다, 훔쳐 가다",
+      "ipa": "/ˈkæri ɔːf/",
+      "synonyms": [
+        "take away",
+        "steal",
+        "make off with"
+      ],
+      "matchText": "carry off",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The thief carried off all the jewels.",
+        "ko": "도둑은 보석을 모두 가지고 달아났다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "keep a sharp watch",
+      "pos": "idiom",
+      "meaningKo": "눈을 부릅뜨고 지키다",
+      "ipa": "/kiːp ə ʃɑːrp wɑːtʃ/",
+      "synonyms": [
+        "keep an eye on",
+        "guard closely"
+      ],
+      "matchText": "keep a sharp watch",
+      "sentenceId": "s9",
+      "example": {
+        "en": "Keep a sharp watch on your bag at the station.",
+        "ko": "역에서는 가방을 잘 지켜보세요."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "unawares",
+      "pos": "adverb",
+      "meaningKo": "몰래, 불시에",
+      "ipa": "/ˌʌnəˈwɛrz/",
+      "synonyms": [
+        "by surprise",
+        "unexpectedly",
+        "suddenly"
+      ],
+      "matchText": "unawares",
+      "sentenceId": "s10",
+      "example": {
+        "en": "The rain caught us unawares.",
+        "ko": "비가 갑자기 쏟아져 우리는 꼼짝없이 당했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "rush out",
+      "pos": "phrasal-verb",
+      "meaningKo": "뛰쳐나오다",
+      "ipa": "/rʌʃ aʊt/",
+      "synonyms": [
+        "dash out",
+        "run out",
+        "hurry out"
+      ],
+      "matchText": "rushed out",
+      "sentenceId": "s12",
+      "example": {
+        "en": "When the bell rang, the kids rushed out of the classroom.",
+        "ko": "종이 울리자 아이들이 교실 밖으로 뛰쳐나갔다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "\"I",
+          "role": "S",
+          "sub": false,
+          "ko": "\"나는"
+        },
+        {
+          "text": "will carry off",
+          "role": "V",
+          "sub": false,
+          "ko": "가져갈 것이다"
+        },
+        {
+          "text": "a bag of cucumbers,",
+          "role": "O",
+          "sub": false,
+          "ko": "오이 한 자루를"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고 그것을"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "나는"
+        },
+        {
+          "text": "will sell;",
+          "role": "V",
+          "sub": true,
+          "ko": "팔 것이다"
+        },
+        {
+          "text": "with the money",
+          "role": "M",
+          "sub": false,
+          "ko": "그 돈으로"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "will buy",
+          "role": "V",
+          "sub": false,
+          "ko": "살 것이다"
+        },
+        {
+          "text": "a hen.",
+          "role": "O",
+          "sub": false,
+          "ko": "암탉 한 마리를"
+        }
+      ],
+      "skeleton": "I will carry off a bag; I will buy a hen",
+      "explanation": "will + 동사원형으로 앞으로 할 일을 계속 늘어놓아요. ', which I will sell'은 콤마 뒤에 오는 관계대명사(계속적 용법)라서 '그리고 그것을 팔 것이다'로 앞에서부터 이어 읽어요. 세미콜론(;)은 두 문장을 이어 줘요."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "In the garden",
+          "role": "M",
+          "sub": false,
+          "ko": "밭에"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "will sow",
+          "role": "V",
+          "sub": false,
+          "ko": "심을 것이다"
+        },
+        {
+          "text": "cucumbers,",
+          "role": "O",
+          "sub": false,
+          "ko": "오이를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "will not let",
+          "role": "V",
+          "sub": false,
+          "ko": "~하게 두지 않을 것이다"
+        },
+        {
+          "text": "them",
+          "role": "O",
+          "sub": false,
+          "ko": "그것들이"
+        },
+        {
+          "text": "be stolen,",
+          "role": "OC",
+          "sub": false,
+          "ko": "도둑맞게"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "오히려"
+        },
+        {
+          "text": "will keep",
+          "role": "V",
+          "sub": false,
+          "ko": "유지할 것이다"
+        },
+        {
+          "text": "a sharp watch",
+          "role": "O",
+          "sub": false,
+          "ko": "날카로운 감시를"
+        },
+        {
+          "text": "on them.",
+          "role": "M",
+          "sub": false,
+          "ko": "그것들에 대해"
+        }
+      ],
+      "skeleton": "I will sow cucumbers, and will not let them be stolen",
+      "explanation": "주어 I 하나에 동사 세 개(will sow / will not let / will keep)가 이어져요. 'let + 목적어 + be p.p.'는 '~가 …당하게 두다'예요. 오이가 '도둑맞는' 쪽이라 be stolen(수동)을 썼어요."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "will hire",
+          "role": "V",
+          "sub": false,
+          "ko": "고용할 것이다"
+        },
+        {
+          "text": "watchmen,",
+          "role": "O",
+          "sub": false,
+          "ko": "파수꾼들을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "put",
+          "role": "V",
+          "sub": false,
+          "ko": "둘 것이다"
+        },
+        {
+          "text": "them",
+          "role": "O",
+          "sub": false,
+          "ko": "그들을"
+        },
+        {
+          "text": "in the cucumber patch,",
+          "role": "M",
+          "sub": false,
+          "ko": "오이밭에"
+        },
+        {
+          "text": "while",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러는 동안"
+        },
+        {
+          "text": "I myself",
+          "role": "S",
+          "sub": true,
+          "ko": "나 자신은"
+        },
+        {
+          "text": "will come",
+          "role": "V",
+          "sub": true,
+          "ko": "갈 것이다"
+        },
+        {
+          "text": "on them,",
+          "role": "M",
+          "sub": true,
+          "ko": "그들에게"
+        },
+        {
+          "text": "unawares,",
+          "role": "M",
+          "sub": true,
+          "ko": "몰래"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "shout:",
+          "role": "V",
+          "sub": true,
+          "ko": "외칠 것이다"
+        },
+        {
+          "text": "'Oh, there, keep a sharp lookout!'\"",
+          "role": "O",
+          "sub": true,
+          "ko": "'이봐, 정신 바짝 차리고 지켜!'\""
+        }
+      ],
+      "skeleton": "I will hire watchmen, and put them in the patch",
+      "explanation": "앞부분은 will hire와 (will) put이 and로 이어져요. while 이하는 '그러는 동안 나는'이라는 뜻으로, myself는 I를 강조해요. come on them unawares는 '그들에게 불시에 들이닥치다'예요. 작은따옴표 안은 상상 속 외침이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "will + 동사원형 (미래의 계획)",
+      "tags": [
+        "시제",
+        "조동사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "will carry off",
+        "will sell",
+        "will buy"
+      ],
+      "explanation": "will 뒤에 동사원형을 쓰면 '~할 것이다'라는 미래의 일이나 마음먹은 계획을 나타내요. 농부는 아직 아무것도 하지 않았는데 will을 계속 쓰며 머릿속으로 계획만 부풀리고 있어요.",
+      "example": {
+        "en": "I will save money and buy a new phone.",
+        "ko": "나는 돈을 모아서 새 휴대폰을 살 거야."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "계속적 용법의 관계대명사 , which",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        ", which I will sell"
+      ],
+      "explanation": "관계대명사 앞에 콤마가 있으면 앞 명사에 대해 덧붙여 설명하는 '계속적 용법'이에요. 'a bag of cucumbers, which I will sell'은 '오이 한 자루를 가져가서, 그것을 팔 것이다'처럼 앞에서부터 이어 해석해요.",
+      "example": {
+        "en": "I have a dog, which I walk every morning.",
+        "ko": "나는 개를 한 마리 키우는데, 매일 아침 산책을 시킨다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "as + 부사 + as one could (할 수 있는 한 ~하게)",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "as loud as he could"
+      ],
+      "explanation": "'as ~ as + 주어 + can/could'는 '할 수 있는 한 ~하게'라는 뜻이에요. 과거 이야기라서 could를 썼어요. 상상하다가 너무 신이 나서 실제로 '있는 힘껏' 소리친 거예요.",
+      "example": {
+        "en": "She ran as fast as she could.",
+        "ko": "그녀는 할 수 있는 한 빨리 달렸다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사); (a lot of) 많은",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "peasant": {
+      "lemma": "peasant",
+      "pos": "noun",
+      "ko": "농부, 소작농",
+      "form": null,
+      "synonyms": [
+        "farmer",
+        "villager"
+      ],
+      "ipa": "/ˈpɛzənt/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한번은, 옛날에",
+      "form": null,
+      "synonyms": [
+        "one day",
+        "formerly"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": "과거형",
+      "synonyms": [
+        "traveled",
+        "headed"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로; ~하려고 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "gardener's": {
+      "lemma": "gardener",
+      "pos": "noun",
+      "ko": "채소밭 주인의 (집·밭)",
+      "form": "소유격",
+      "synonyms": [
+        "grower",
+        "farmer"
+      ],
+      "ipa": "/ˈɡɑːrdənərz/"
+    },
+    "steal": {
+      "lemma": "steal",
+      "pos": "verb",
+      "ko": "훔치다",
+      "form": null,
+      "synonyms": [
+        "take",
+        "pinch"
+      ],
+      "ipa": "/stiːl/"
+    },
+    "cucumbers": {
+      "lemma": "cucumber",
+      "pos": "noun",
+      "ko": "오이",
+      "form": "복수형",
+      "synonyms": [
+        "vegetables"
+      ],
+      "ipa": "/ˈkjuːkəmbərz/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "crept": {
+      "lemma": "creep",
+      "pos": "verb",
+      "ko": "살금살금 움직이다 (creep up: 몰래 다가가다)",
+      "form": "과거형",
+      "synonyms": [
+        "sneaked",
+        "tiptoed"
+      ],
+      "ipa": "/krɛpt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "가까이, 다가가 (creep up)",
+      "form": null,
+      "synonyms": [
+        "near",
+        "close"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": "과거형",
+      "synonyms": [
+        "considered",
+        "imagined"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "(carry off) 가지고 가 버리다",
+      "form": null,
+      "synonyms": [
+        "take",
+        "bear"
+      ],
+      "ipa": "/ˈkæri/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "떨어져, 가 버려 (carry off)",
+      "form": null,
+      "synonyms": [
+        "away"
+      ],
+      "ipa": "/ɔːf/"
+    },
+    "bag": {
+      "lemma": "bag",
+      "pos": "noun",
+      "ko": "자루, 가방",
+      "form": null,
+      "synonyms": [
+        "sack",
+        "pouch"
+      ],
+      "ipa": "/bæɡ/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~로 가득 찬",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "그것 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "sell": {
+      "lemma": "sell",
+      "pos": "verb",
+      "ko": "팔다",
+      "form": null,
+      "synonyms": [
+        "trade",
+        "market"
+      ],
+      "ipa": "/sɛl/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가지고, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "money": {
+      "lemma": "money",
+      "pos": "noun",
+      "ko": "돈",
+      "form": null,
+      "synonyms": [
+        "cash",
+        "funds"
+      ],
+      "ipa": "/ˈmʌni/"
+    },
+    "buy": {
+      "lemma": "buy",
+      "pos": "verb",
+      "ko": "사다",
+      "form": null,
+      "synonyms": [
+        "purchase",
+        "get"
+      ],
+      "ipa": "/baɪ/"
+    },
+    "hen": {
+      "lemma": "hen",
+      "pos": "noun",
+      "ko": "암탉",
+      "form": null,
+      "synonyms": [
+        "chicken",
+        "fowl"
+      ],
+      "ipa": "/hɛn/"
+    },
+    "lay": {
+      "lemma": "lay",
+      "pos": "verb",
+      "ko": "(알을) 낳다",
+      "form": null,
+      "synonyms": [
+        "produce",
+        "deposit"
+      ],
+      "ipa": "/leɪ/"
+    },
+    "eggs": {
+      "lemma": "egg",
+      "pos": "noun",
+      "ko": "알, 달걀",
+      "form": "복수형",
+      "synonyms": [
+        "ova"
+      ],
+      "ipa": "/ɛɡz/"
+    },
+    "hatch": {
+      "lemma": "hatch",
+      "pos": "verb",
+      "ko": "(알을) 까다, 부화시키다",
+      "form": null,
+      "synonyms": [
+        "incubate",
+        "brood"
+      ],
+      "ipa": "/hætʃ/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들을, 그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "raise": {
+      "lemma": "raise",
+      "pos": "verb",
+      "ko": "기르다, 키우다",
+      "form": null,
+      "synonyms": [
+        "rear",
+        "bring up"
+      ],
+      "ipa": "/reɪz/"
+    },
+    "lot": {
+      "lemma": "lot",
+      "pos": "noun",
+      "ko": "(a lot of) 많음",
+      "form": null,
+      "synonyms": [
+        "great deal",
+        "plenty"
+      ],
+      "ipa": "/lɑːt/"
+    },
+    "chicks": {
+      "lemma": "chick",
+      "pos": "noun",
+      "ko": "병아리",
+      "form": "복수형",
+      "synonyms": [
+        "baby birds",
+        "chickens"
+      ],
+      "ipa": "/tʃɪks/"
+    },
+    "feed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "ko": "먹이다, 기르다",
+      "form": null,
+      "synonyms": [
+        "nourish",
+        "rear"
+      ],
+      "ipa": "/fiːd/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterward"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "(buy me) 나에게, 나를 위해",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "어린",
+      "form": null,
+      "synonyms": [
+        "little",
+        "youthful"
+      ],
+      "ipa": "/jʌŋ/"
+    },
+    "sow": {
+      "lemma": "sow",
+      "pos": "noun",
+      "ko": "암퇘지; (동사) 씨를 뿌리다·심다",
+      "form": null,
+      "synonyms": [
+        "female pig",
+        "plant"
+      ],
+      "ipa": "/saʊ/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀 (암퇘지)",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "bear": {
+      "lemma": "bear",
+      "pos": "verb",
+      "ko": "(새끼를) 낳다",
+      "form": null,
+      "synonyms": [
+        "give birth to",
+        "produce"
+      ],
+      "ipa": "/bɛr/"
+    },
+    "pigs": {
+      "lemma": "pig",
+      "pos": "noun",
+      "ko": "돼지",
+      "form": "복수형",
+      "synonyms": [
+        "hogs",
+        "piglets"
+      ],
+      "ipa": "/pɪɡz/"
+    },
+    "mare": {
+      "lemma": "mare",
+      "pos": "noun",
+      "ko": "암말",
+      "form": null,
+      "synonyms": [
+        "female horse"
+      ],
+      "ipa": "/mɛr/"
+    },
+    "foal": {
+      "lemma": "foal",
+      "pos": "verb",
+      "ko": "(말이 새끼를) 낳다",
+      "form": null,
+      "synonyms": [
+        "give birth to",
+        "bear"
+      ],
+      "ipa": "/foʊl/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "약간의, 몇몇의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "colts": {
+      "lemma": "colt",
+      "pos": "noun",
+      "ko": "망아지 (수컷)",
+      "form": "복수형",
+      "synonyms": [
+        "foals",
+        "young horses"
+      ],
+      "ipa": "/koʊlts/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "home",
+        "dwelling"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "start": {
+      "lemma": "start",
+      "pos": "verb",
+      "ko": "시작하다, 새로 만들다",
+      "form": null,
+      "synonyms": [
+        "begin",
+        "set up"
+      ],
+      "ipa": "/stɑːrt/"
+    },
+    "garden": {
+      "lemma": "garden",
+      "pos": "noun",
+      "ko": "밭, 텃밭",
+      "form": null,
+      "synonyms": [
+        "vegetable patch",
+        "yard"
+      ],
+      "ipa": "/ˈɡɑːrdən/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~하지 않다",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 두다",
+      "form": null,
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "(be + 과거분사) ~당하다",
+      "form": null,
+      "synonyms": [
+        "get"
+      ],
+      "ipa": "/biː/"
+    },
+    "stolen": {
+      "lemma": "steal",
+      "pos": "verb",
+      "ko": "훔치다 (be stolen: 도둑맞다)",
+      "form": "과거분사",
+      "synonyms": [
+        "taken",
+        "pinched"
+      ],
+      "ipa": "/ˈstoʊlən/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "오히려, 그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "keep": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "유지하다 (keep a watch: 지켜보다)",
+      "form": null,
+      "synonyms": [
+        "maintain",
+        "hold"
+      ],
+      "ipa": "/kiːp/"
+    },
+    "sharp": {
+      "lemma": "sharp",
+      "pos": "adjective",
+      "ko": "날카로운, 빈틈없는",
+      "form": null,
+      "synonyms": [
+        "keen",
+        "alert",
+        "close"
+      ],
+      "ipa": "/ʃɑːrp/"
+    },
+    "watch": {
+      "lemma": "watch",
+      "pos": "noun",
+      "ko": "감시, 망보기",
+      "form": null,
+      "synonyms": [
+        "guard",
+        "lookout"
+      ],
+      "ipa": "/wɑːtʃ/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에 대해; (come on) ~에게 들이닥치다",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "hire": {
+      "lemma": "hire",
+      "pos": "verb",
+      "ko": "고용하다",
+      "form": null,
+      "synonyms": [
+        "employ",
+        "engage"
+      ],
+      "ipa": "/ˈhaɪər/"
+    },
+    "watchmen": {
+      "lemma": "watchman",
+      "pos": "noun",
+      "ko": "파수꾼, 경비원",
+      "form": "복수형",
+      "synonyms": [
+        "guards",
+        "sentries"
+      ],
+      "ipa": "/ˈwɑːtʃmɛn/"
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "두다, 배치하다",
+      "form": null,
+      "synonyms": [
+        "place",
+        "station"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "cucumber": {
+      "lemma": "cucumber",
+      "pos": "noun",
+      "ko": "오이 (cucumber patch: 오이밭)",
+      "form": null,
+      "synonyms": [
+        "vegetable"
+      ],
+      "ipa": "/ˈkjuːkəmbər/"
+    },
+    "patch": {
+      "lemma": "patch",
+      "pos": "noun",
+      "ko": "작은 밭",
+      "form": null,
+      "synonyms": [
+        "plot",
+        "bed"
+      ],
+      "ipa": "/pætʃ/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "conjunction",
+      "ko": "~하는 동안, 한편",
+      "form": null,
+      "ipa": "/waɪl/"
+    },
+    "myself": {
+      "lemma": "myself",
+      "pos": "pronoun",
+      "ko": "나 자신 (강조)",
+      "form": null,
+      "ipa": "/ˌmaɪˈsɛlf/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(come on) ~에게 들이닥치다, 다가가다",
+      "form": null,
+      "synonyms": [
+        "approach",
+        "arrive"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "unawares": {
+      "lemma": "unawares",
+      "pos": "adverb",
+      "ko": "몰래, 불시에",
+      "form": null,
+      "synonyms": [
+        "by surprise",
+        "unexpectedly"
+      ],
+      "ipa": "/ˌʌnəˈwɛrz/"
+    },
+    "shout": {
+      "lemma": "shout",
+      "pos": "verb",
+      "ko": "외치다",
+      "form": null,
+      "synonyms": [
+        "yell",
+        "cry"
+      ],
+      "ipa": "/ʃaʊt/"
+    },
+    "oh": {
+      "lemma": "oh",
+      "pos": "interjection",
+      "ko": "오, 이봐",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(Oh, there!) 이봐, 거기 (부르는 말)",
+      "form": null,
+      "synonyms": [
+        "you there"
+      ],
+      "ipa": "/ðɛr/"
+    },
+    "lookout": {
+      "lemma": "lookout",
+      "pos": "noun",
+      "ko": "망보기, 경계 (keep a lookout: 경계하다)",
+      "form": null,
+      "synonyms": [
+        "watch",
+        "guard"
+      ],
+      "ipa": "/ˈlʊˌkaʊt/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것, 이 말",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "shouted": {
+      "lemma": "shout",
+      "pos": "verb",
+      "ko": "외치다",
+      "form": "과거형",
+      "synonyms": [
+        "yelled",
+        "cried"
+      ],
+      "ipa": "/ˈʃaʊtɪd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "(as ~ as) ~만큼",
+      "form": null,
+      "synonyms": [
+        "equally"
+      ],
+      "ipa": "/æz/"
+    },
+    "loud": {
+      "lemma": "loud",
+      "pos": "adverb",
+      "ko": "큰 소리로",
+      "form": null,
+      "synonyms": [
+        "loudly",
+        "noisily"
+      ],
+      "ipa": "/laʊd/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다",
+      "form": "과거형",
+      "synonyms": [
+        "caught",
+        "noticed"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (그 외침)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "rushed": {
+      "lemma": "rush",
+      "pos": "verb",
+      "ko": "서두르다, 뛰어가다 (rush out: 뛰쳐나오다)",
+      "form": "과거형",
+      "synonyms": [
+        "dashed",
+        "ran"
+      ],
+      "ipa": "/rʌʃt/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "synonyms": [
+        "outside",
+        "forth"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "beat": {
+      "lemma": "beat",
+      "pos": "verb",
+      "ko": "때리다, 두들겨 패다",
+      "form": "과거형",
+      "synonyms": [
+        "hit",
+        "thrashed"
+      ],
+      "ipa": "/biːt/"
+    }
+  }
+}
