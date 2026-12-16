@@ -1,0 +1,1866 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part6",
+  "id": "2026-12-17-L4-part6",
+  "date": "2026-12-17",
+  "level": 4,
+  "title": "Expense Reporting Procedure Memo",
+  "titleKo": "경비 보고 절차 변경 메모",
+  "genre": "memo",
+  "tags": [
+    "TOEIC Part 6",
+    "memo",
+    "예산·회계"
+  ],
+  "source": {
+    "work": "TOEIC-style practice set",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 166,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "수신: 전 부서장"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "발신: 그레고리 램, 최고재무책임자"
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "제목: 새 경비 보고 절차"
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "11월 1일부터 모든 경비 보고서는 종이 양식 대신 새 온라인 포털을 통해 제출해야 합니다. 이번 변경은 처리 기간을 줄이기 위한 것으로, 현재 처리 기간은 평균 3주 가까이 걸립니다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "새 시스템에서는 직원들이 영수증을 스캔해 휴대전화에서 바로 업로드하게 됩니다. 그러면 관리자는 각 청구를 승인하거나 반려해 달라는 자동 알림을 받게 됩니다. 영업일 5일 이내에 검토되지 않은 청구는 결정을 위해 재무부로 넘어갑니다. 따라서 적어도 일주일에 두 번은 알림을 확인해 주시기 바랍니다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s10",
+        "s11"
+      ],
+      "ko": "모두가 적응할 수 있도록 재무팀이 다음 주 화요일에 교육을 두 차례 진행합니다. 두 교육 중 어느 것에도 참석할 수 없는 분은 사내 인트라넷에서 녹화본을 보시면 됩니다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s12",
+        "s13"
+      ],
+      "ko": "포털에 관해 궁금한 점이 있으면 회계팀의 해나 레예스에게 언제든지 연락해 주세요. 협조해 주셔서 감사합니다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "To: All Department Heads",
+      "ko": "수신: 전 부서장",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "From: Gregory Lam, Chief Financial Officer",
+      "ko": "발신: 그레고리 램, 최고재무책임자",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "Subject: New Expense Reporting Procedure",
+      "ko": "제목: 새 경비 보고 절차",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p4",
+      "en": "Starting November 1, all expense reports must be submitted through our new online portal instead of on paper forms.",
+      "ko": "11월 1일부터 모든 경비 보고서는 종이 양식 대신 새 온라인 포털을 통해 제출해야 합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p4",
+      "en": "This change is intended to shorten processing times, which currently average nearly three weeks.",
+      "ko": "이번 변경은 처리 기간을 줄이기 위한 것으로, 현재 처리 기간은 평균 3주 가까이 걸립니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p5",
+      "en": "Under the new system, employees will scan their receipts and upload them directly from their mobile phones.",
+      "ko": "새 시스템에서는 직원들이 영수증을 스캔해 휴대전화에서 바로 업로드하게 됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p5",
+      "en": "Managers will then receive an automatic notification asking them to approve or reject each claim.",
+      "ko": "그러면 관리자는 각 청구를 승인하거나 반려해 달라는 자동 알림을 받게 됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p5",
+      "en": "Claims that are not reviewed within five business days will be forwarded to the finance department for a decision.",
+      "ko": "영업일 5일 이내에 검토되지 않은 청구는 결정을 위해 재무부로 넘어갑니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p5",
+      "en": "We therefore ask that you check your notifications at least twice a week.",
+      "ko": "따라서 적어도 일주일에 두 번은 알림을 확인해 주시기 바랍니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p6",
+      "en": "To help everyone adjust, the finance team will hold two training sessions next Tuesday.",
+      "ko": "모두가 적응할 수 있도록 재무팀이 다음 주 화요일에 교육을 두 차례 진행합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p6",
+      "en": "Those unable to attend either session may watch a recorded version on the company intranet.",
+      "ko": "두 교육 중 어느 것에도 참석할 수 없는 분은 사내 인트라넷에서 녹화본을 보시면 됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p7",
+      "en": "If you have any questions about the portal, please do not hesitate to contact Hannah Reyes in the accounting office.",
+      "ko": "포털에 관해 궁금한 점이 있으면 회계팀의 해나 레예스에게 언제든지 연락해 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p7",
+      "en": "Thank you for your cooperation.",
+      "ko": "협조해 주셔서 감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "procedure",
+      "pos": "noun",
+      "meaningKo": "절차, 방식",
+      "ipa": "/prəˈsiːdʒər/",
+      "synonyms": [
+        "process",
+        "method",
+        "system"
+      ],
+      "matchText": "Procedure",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Please follow the safety procedure at all times.",
+        "ko": "항상 안전 절차를 따라 주세요."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "be intended to",
+      "pos": "phrase",
+      "meaningKo": "~하기 위한 것이다, ~하려는 의도이다",
+      "ipa": "/bi ɪnˈtendɪd tuː/",
+      "synonyms": [
+        "be meant to",
+        "be designed to"
+      ],
+      "matchText": "is intended to",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The workshop is intended to improve teamwork.",
+        "ko": "그 워크숍은 팀워크 향상을 위한 것이다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "notification",
+      "pos": "noun",
+      "meaningKo": "알림, 통지",
+      "ipa": "/ˌnoʊtɪfɪˈkeɪʃn/",
+      "synonyms": [
+        "alert",
+        "notice",
+        "message"
+      ],
+      "matchText": "notification",
+      "sentenceId": "s7",
+      "example": {
+        "en": "You will get a notification when your package arrives.",
+        "ko": "소포가 도착하면 알림을 받게 됩니다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "forward",
+      "pos": "verb",
+      "meaningKo": "(다른 곳으로) 보내다, 전달하다",
+      "ipa": "/ˈfɔːrwərd/",
+      "synonyms": [
+        "send on",
+        "pass on",
+        "refer"
+      ],
+      "matchText": "forwarded",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Please forward this e-mail to your team.",
+        "ko": "이 이메일을 팀원들에게 전달해 주세요."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "do not hesitate to",
+      "pos": "phrase",
+      "meaningKo": "주저하지 말고 ~하다, 언제든 ~하다",
+      "ipa": "/duː nɑːt ˈhezɪteɪt tuː/",
+      "synonyms": [
+        "feel free to",
+        "be sure to"
+      ],
+      "matchText": "do not hesitate to",
+      "sentenceId": "s12",
+      "example": {
+        "en": "Please do not hesitate to call if you need help.",
+        "ko": "도움이 필요하면 언제든 전화하세요."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "This change",
+          "role": "S",
+          "ko": "이번 변경은"
+        },
+        {
+          "text": "is intended",
+          "role": "V",
+          "ko": "의도되어 있다"
+        },
+        {
+          "text": "to shorten processing times,",
+          "role": "M",
+          "ko": "처리 기간을 줄이기 위해"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "ko": "그리고 그것은"
+        },
+        {
+          "text": "currently average",
+          "role": "V",
+          "ko": "현재 평균 ~이다",
+          "sub": true
+        },
+        {
+          "text": "nearly three weeks.",
+          "role": "O",
+          "ko": "거의 3주를",
+          "sub": true
+        }
+      ],
+      "skeleton": "S be intended to-V O, which V O",
+      "explanation": "쉼표 뒤 which는 계속적 용법으로 processing times를 보충 설명합니다. 여기서 average는 '평균 ~이 되다'라는 동사입니다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "Claims",
+          "role": "S",
+          "ko": "청구들은"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "ko": "~하는",
+          "sub": true
+        },
+        {
+          "text": "are not reviewed",
+          "role": "V",
+          "ko": "검토되지 않다",
+          "sub": true
+        },
+        {
+          "text": "within five business days",
+          "role": "M",
+          "ko": "영업일 5일 이내에",
+          "sub": true
+        },
+        {
+          "text": "will be forwarded",
+          "role": "V",
+          "ko": "보내질 것이다"
+        },
+        {
+          "text": "to the finance department",
+          "role": "M",
+          "ko": "재무부로"
+        },
+        {
+          "text": "for a decision.",
+          "role": "M",
+          "ko": "결정을 위해"
+        }
+      ],
+      "skeleton": "S [that be p.p. ~] will be p.p. M",
+      "explanation": "주어 Claims를 관계대명사절 that are not reviewed ~가 꾸며서 주어가 길어졌습니다. 진짜 동사는 will be forwarded입니다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s11",
+      "chunks": [
+        {
+          "text": "Those",
+          "role": "S",
+          "ko": "~한 사람들은"
+        },
+        {
+          "text": "unable to attend either session",
+          "role": "M",
+          "ko": "어느 교육에도 참석할 수 없는"
+        },
+        {
+          "text": "may watch",
+          "role": "V",
+          "ko": "볼 수 있다"
+        },
+        {
+          "text": "a recorded version",
+          "role": "O",
+          "ko": "녹화본을"
+        },
+        {
+          "text": "on the company intranet.",
+          "role": "M",
+          "ko": "사내 인트라넷에서"
+        }
+      ],
+      "skeleton": "Those (형용사구) V O",
+      "explanation": "Those는 '~한 사람들'을 뜻하고, 뒤의 unable to ~가 꾸밉니다. Those (who are) unable to ~에서 who are가 생략된 형태입니다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "계속적 용법의 which",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        ", which currently average"
+      ],
+      "explanation": "쉼표 + which는 앞 명사(processing times)를 보충 설명합니다. 쉼표 뒤에 대명사 they를 쓰면 접속사 없이 두 절이 이어져 틀린 문장이 됩니다.",
+      "example": {
+        "en": "The report includes sales data, which was collected in May.",
+        "ko": "보고서에는 판매 데이터가 들어 있는데, 이는 5월에 수집되었다."
+      },
+      "note": "쉼표 뒤 빈칸에 동사가 바로 이어지면 which/who를, they/it은 오답!"
+    },
+    {
+      "id": "g2",
+      "title": "Those + 형용사구 (who are 생략)",
+      "tags": [
+        "대명사",
+        "생략"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "Those unable to attend"
+      ],
+      "explanation": "those는 '~한 사람들'이라는 뜻으로 뒤에서 형용사구·관계사절·분사의 꾸밈을 받습니다. Those (who are) unable to ~처럼 who are가 생략되기도 합니다.",
+      "example": {
+        "en": "Those interested in the position should apply by Friday.",
+        "ko": "그 자리에 관심 있는 분은 금요일까지 지원하세요."
+      },
+      "note": "Those interested / Those wishing to / Those who ~는 토익 공지문 단골 표현입니다."
+    },
+    {
+      "id": "g3",
+      "title": "관계대명사절이 꾸미는 긴 주어",
+      "tags": [
+        "관계사",
+        "일치"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "Claims that are not reviewed"
+      ],
+      "explanation": "주어 Claims 뒤에 관계대명사절이 붙어 주어가 길어져도 문장의 진짜 동사는 will be forwarded입니다. 관계절 동사 are는 선행사 Claims(복수)에 맞춥니다.",
+      "example": {
+        "en": "Applications that are received late will not be considered.",
+        "ko": "늦게 접수된 지원서는 심사되지 않는다."
+      },
+      "note": "긴 주어 문장에서는 관계절을 괄호로 묶고 진짜 동사를 찾으세요."
+    }
+  ],
+  "glossary": {
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기 위해 (to부정사), ~에",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든, 전부의",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "department": {
+      "lemma": "department",
+      "pos": "noun",
+      "ko": "부서",
+      "form": null,
+      "synonyms": [
+        "division",
+        "section",
+        "unit"
+      ],
+      "ipa": "/dɪˈpɑːrtmənt/"
+    },
+    "heads": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "책임자, 장",
+      "form": "복수형",
+      "synonyms": [
+        "chiefs",
+        "leaders",
+        "managers"
+      ],
+      "ipa": "/hɛdz/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에게서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "gregory": {
+      "lemma": "Gregory",
+      "pos": "proper-noun",
+      "ko": "그레고리 (남자 이름)",
+      "form": null,
+      "ipa": "/ˈɡrɛɡəri/"
+    },
+    "lam": {
+      "lemma": "Lam",
+      "pos": "proper-noun",
+      "ko": "램 (사람 성)",
+      "form": null,
+      "ipa": "/læm/"
+    },
+    "chief": {
+      "lemma": "chief",
+      "pos": "adjective",
+      "ko": "최고의, 주된",
+      "form": null,
+      "synonyms": [
+        "head",
+        "top"
+      ],
+      "ipa": "/tʃiːf/"
+    },
+    "financial": {
+      "lemma": "financial",
+      "pos": "adjective",
+      "ko": "금융의, 재정의",
+      "form": null,
+      "synonyms": [
+        "monetary",
+        "economic",
+        "fiscal"
+      ],
+      "ipa": "/fəˈnænʃəl/"
+    },
+    "officer": {
+      "lemma": "officer",
+      "pos": "noun",
+      "ko": "임원, 책임자",
+      "form": null,
+      "synonyms": [
+        "executive",
+        "official"
+      ],
+      "ipa": "/ˈɔːfəsər/"
+    },
+    "subject": {
+      "lemma": "subject",
+      "pos": "noun",
+      "ko": "(메모·이메일의) 제목",
+      "form": null,
+      "synonyms": [
+        "topic",
+        "heading"
+      ],
+      "ipa": "/səbˈdʒɛkt/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "fresh",
+        "recent",
+        "modern"
+      ],
+      "ipa": "/nuː/"
+    },
+    "expense": {
+      "lemma": "expense",
+      "pos": "noun",
+      "ko": "비용, 경비",
+      "form": null,
+      "synonyms": [
+        "cost",
+        "spending"
+      ],
+      "ipa": "/ɪkˈspɛns/"
+    },
+    "reporting": {
+      "lemma": "reporting",
+      "pos": "noun",
+      "ko": "보고",
+      "form": null,
+      "ipa": "/riˈpɔːrtɪŋ/"
+    },
+    "procedure": {
+      "lemma": "procedure",
+      "pos": "noun",
+      "ko": "절차",
+      "form": null,
+      "synonyms": [
+        "process",
+        "method"
+      ],
+      "ipa": "/prəˈsiːdʒər/"
+    },
+    "starting": {
+      "lemma": "starting",
+      "pos": "preposition",
+      "ko": "~부터",
+      "form": null,
+      "ipa": "/ˈstɑːrtɪŋ/"
+    },
+    "november": {
+      "lemma": "November",
+      "pos": "proper-noun",
+      "ko": "11월",
+      "form": null,
+      "ipa": "/noʊˈvɛmbər/"
+    },
+    "reports": {
+      "lemma": "report",
+      "pos": "noun",
+      "ko": "보고서",
+      "form": "복수형",
+      "synonyms": [
+        "documents",
+        "statements"
+      ],
+      "ipa": "/rɪˈpɔːrts/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "~임이 틀림없다; ~해야 한다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~이 되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "submitted": {
+      "lemma": "submit",
+      "pos": "verb",
+      "ko": "제출하다",
+      "form": "과거분사",
+      "synonyms": [
+        "hand in",
+        "send"
+      ],
+      "ipa": "/səbˈmɪtɪd/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~ 동안 내내, ~을 거쳐",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": "we의 소유격",
+      "ipa": "/ˈaʊər/"
+    },
+    "online": {
+      "lemma": "online",
+      "pos": "adjective",
+      "ko": "온라인의",
+      "form": null,
+      "synonyms": [
+        "web-based",
+        "digital"
+      ],
+      "ipa": "/ˈɔːnˌlaɪn/"
+    },
+    "portal": {
+      "lemma": "portal",
+      "pos": "noun",
+      "ko": "포털, (웹) 사이트",
+      "form": null,
+      "synonyms": [
+        "website",
+        "platform"
+      ],
+      "ipa": "/ˈpɔːrtəl/"
+    },
+    "instead": {
+      "lemma": "instead",
+      "pos": "adverb",
+      "ko": "대신에",
+      "form": null,
+      "synonyms": [
+        "rather",
+        "alternatively"
+      ],
+      "ipa": "/ˌɪnˈstɛd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "paper": {
+      "lemma": "paper",
+      "pos": "noun",
+      "ko": "종이",
+      "form": null,
+      "synonyms": [
+        "sheets"
+      ],
+      "ipa": "/ˈpeɪpər/"
+    },
+    "forms": {
+      "lemma": "form",
+      "pos": "noun",
+      "ko": "양식",
+      "form": "복수형",
+      "synonyms": [
+        "documents",
+        "sheets"
+      ],
+      "ipa": "/fɔːrmz/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것, 이 말",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "noun",
+      "ko": "변경 (사항)",
+      "form": null,
+      "synonyms": [
+        "modification",
+        "adjustment",
+        "alteration"
+      ],
+      "ipa": "/tʃeɪndʒ/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~하다",
+      "form": "3인칭 단수 현재",
+      "ipa": "/ɪz/"
+    },
+    "intended": {
+      "lemma": "intend",
+      "pos": "verb",
+      "ko": "(be intended to) ~하기 위한 것이다",
+      "form": "과거분사",
+      "synonyms": [
+        "mean",
+        "design"
+      ],
+      "ipa": "/ˌɪnˈtɛndɪd/"
+    },
+    "shorten": {
+      "lemma": "shorten",
+      "pos": "verb",
+      "ko": "줄이다, 단축하다",
+      "form": null,
+      "synonyms": [
+        "reduce",
+        "cut"
+      ],
+      "ipa": "/ˈʃɔːrtən/"
+    },
+    "processing": {
+      "lemma": "processing",
+      "pos": "noun",
+      "ko": "처리",
+      "form": null,
+      "synonyms": [
+        "handling"
+      ],
+      "ipa": "/ˈprɑːsɛsɪŋ/"
+    },
+    "times": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "(처리) 기간, 시간",
+      "form": "복수형",
+      "synonyms": [
+        "duration",
+        "period"
+      ],
+      "ipa": "/taɪmz/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "어느 쪽",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "currently": {
+      "lemma": "currently",
+      "pos": "adverb",
+      "ko": "현재",
+      "form": null,
+      "synonyms": [
+        "now",
+        "at the moment"
+      ],
+      "ipa": "/ˈkɜːrəntli/"
+    },
+    "average": {
+      "lemma": "average",
+      "pos": "verb",
+      "ko": "평균 ~이 되다",
+      "form": null,
+      "synonyms": [
+        "come to"
+      ],
+      "ipa": "/ˈævərɪdʒ/"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "almost",
+        "close to"
+      ],
+      "ipa": "/ˈnɪrli/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "3",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "weeks": {
+      "lemma": "week",
+      "pos": "noun",
+      "ko": "주",
+      "form": "복수형",
+      "ipa": "/wiːks/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래에",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "ko": "시스템, 체계",
+      "form": null,
+      "synonyms": [
+        "program",
+        "platform",
+        "software"
+      ],
+      "ipa": "/ˈsɪstəm/"
+    },
+    "employees": {
+      "lemma": "employee",
+      "pos": "noun",
+      "ko": "직원",
+      "form": "복수형",
+      "synonyms": [
+        "workers",
+        "staff"
+      ],
+      "ipa": "/ɛmˈplɔɪiz/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (미래)",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "scan": {
+      "lemma": "scan",
+      "pos": "verb",
+      "ko": "스캔하다, 읽히다",
+      "form": null,
+      "synonyms": [
+        "swipe",
+        "read"
+      ],
+      "ipa": "/skæn/"
+    },
+    "their": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "receipts": {
+      "lemma": "receipt",
+      "pos": "noun",
+      "ko": "영수증",
+      "form": "복수형",
+      "synonyms": [
+        "proof of purchase",
+        "sales slip"
+      ],
+      "ipa": "/rɪˈsiːts/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "upload": {
+      "lemma": "upload",
+      "pos": "verb",
+      "ko": "올리다, 업로드하다",
+      "form": null,
+      "synonyms": [
+        "post",
+        "send"
+      ],
+      "ipa": "/ˈʌˌploʊd/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들을, 그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "directly": {
+      "lemma": "directly",
+      "pos": "adverb",
+      "ko": "직접",
+      "form": null,
+      "synonyms": [
+        "personally",
+        "in person"
+      ],
+      "ipa": "/dəˈrɛktli/"
+    },
+    "mobile": {
+      "lemma": "mobile",
+      "pos": "adjective",
+      "ko": "이동식의, 휴대용의",
+      "form": null,
+      "synonyms": [
+        "portable"
+      ],
+      "ipa": "/ˈmoʊbəl/"
+    },
+    "phones": {
+      "lemma": "phone",
+      "pos": "noun",
+      "ko": "전화기",
+      "form": "복수형",
+      "synonyms": [
+        "telephone",
+        "handset"
+      ],
+      "ipa": "/foʊnz/"
+    },
+    "managers": {
+      "lemma": "manager",
+      "pos": "noun",
+      "ko": "관리자, 매니저",
+      "form": "복수형",
+      "synonyms": [
+        "supervisor",
+        "head",
+        "director"
+      ],
+      "ipa": "/ˈmænədʒərz/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterward"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "receive": {
+      "lemma": "receive",
+      "pos": "verb",
+      "ko": "받다",
+      "form": null,
+      "synonyms": [
+        "get",
+        "obtain",
+        "be given"
+      ],
+      "ipa": "/rəˈsiːv/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (모음 앞 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "automatic": {
+      "lemma": "automatic",
+      "pos": "adjective",
+      "ko": "자동의",
+      "form": null,
+      "synonyms": [
+        "automated"
+      ],
+      "ipa": "/ˌɔːtəˈmætɪk/"
+    },
+    "notification": {
+      "lemma": "notification",
+      "pos": "noun",
+      "ko": "알림, 통지",
+      "form": null,
+      "synonyms": [
+        "alert",
+        "notice"
+      ],
+      "ipa": "/ˌnoʊtəfəˈkeɪʃən/"
+    },
+    "asking": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "요청하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "request",
+        "invite"
+      ],
+      "ipa": "/ˈæskɪŋ/"
+    },
+    "approve": {
+      "lemma": "approve",
+      "pos": "verb",
+      "ko": "승인하다",
+      "form": null,
+      "synonyms": [
+        "authorize",
+        "sanction"
+      ],
+      "ipa": "/əˈpruːv/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는, 혹은",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "reject": {
+      "lemma": "reject",
+      "pos": "verb",
+      "ko": "거절하다, 반려하다",
+      "form": null,
+      "synonyms": [
+        "decline",
+        "refuse",
+        "turn down"
+      ],
+      "ipa": "/rɪˈdʒɛkt/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "pronoun",
+      "ko": "각자, 저마다",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "claim": {
+      "lemma": "claim",
+      "pos": "noun",
+      "ko": "(환급) 청구",
+      "form": null,
+      "synonyms": [
+        "request",
+        "application"
+      ],
+      "ipa": "/kleɪm/"
+    },
+    "claims": {
+      "lemma": "claim",
+      "pos": "noun",
+      "ko": "(비용) 청구",
+      "form": "복수형",
+      "synonyms": [
+        "request",
+        "application"
+      ],
+      "ipa": "/kleɪmz/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (명사절 접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~하다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다, ~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "reviewed": {
+      "lemma": "review",
+      "pos": "verb",
+      "ko": "검토하다",
+      "form": "과거분사",
+      "synonyms": [
+        "examined",
+        "checked"
+      ],
+      "ipa": "/riˈvjuːd/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~ 안에서, ~ 내에",
+      "form": null,
+      "ipa": "/wɪˈðɪn/"
+    },
+    "five": {
+      "lemma": "five",
+      "pos": "number",
+      "ko": "5",
+      "form": null,
+      "ipa": "/faɪv/"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "ko": "영업, 사업 (business day 영업일)",
+      "form": null,
+      "synonyms": [
+        "work",
+        "trade"
+      ],
+      "ipa": "/ˈbɪznəs/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 일(日)",
+      "form": "복수형",
+      "synonyms": [
+        "dates"
+      ],
+      "ipa": "/deɪz/"
+    },
+    "forwarded": {
+      "lemma": "forward",
+      "pos": "verb",
+      "ko": "전달하다",
+      "form": "과거분사",
+      "synonyms": [
+        "send on",
+        "pass on"
+      ],
+      "ipa": "/ˈfɔːrwərdɪd/"
+    },
+    "finance": {
+      "lemma": "finance",
+      "pos": "noun",
+      "ko": "재무, 재정",
+      "form": null,
+      "synonyms": [
+        "accounting"
+      ],
+      "ipa": "/fəˈnæns/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "decision": {
+      "lemma": "decision",
+      "pos": "noun",
+      "ko": "결정",
+      "form": null,
+      "synonyms": [
+        "choice",
+        "conclusion"
+      ],
+      "ipa": "/dɪˈsɪʒən/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리, 우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "therefore": {
+      "lemma": "therefore",
+      "pos": "adverb",
+      "ko": "그래서, 그러므로",
+      "form": null,
+      "synonyms": [
+        "so",
+        "thus"
+      ],
+      "ipa": "/ˈðɛrˌfɔːr/"
+    },
+    "ask": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "요청하다, 부탁하다",
+      "form": null,
+      "synonyms": [
+        "request"
+      ],
+      "ipa": "/æsk/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 너",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "verb",
+      "ko": "확인하다",
+      "form": null,
+      "synonyms": [
+        "verify",
+        "confirm"
+      ],
+      "ipa": "/tʃɛk/"
+    },
+    "your": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너의, 당신의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "notifications": {
+      "lemma": "notification",
+      "pos": "noun",
+      "ko": "알림",
+      "form": "복수형",
+      "synonyms": [
+        "alert",
+        "notice"
+      ],
+      "ipa": "/ˌnoʊtəfəˈkeɪʃənz/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (at last: 마침내)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "least": {
+      "lemma": "least",
+      "pos": "adverb",
+      "ko": "(at least) 적어도",
+      "form": "최상급",
+      "ipa": "/liːst/"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "ko": "두 번",
+      "form": null,
+      "synonyms": [
+        "two times"
+      ],
+      "ipa": "/twaɪs/"
+    },
+    "week": {
+      "lemma": "week",
+      "pos": "noun",
+      "ko": "주, 일주일",
+      "form": null,
+      "synonyms": [
+        "seven days"
+      ],
+      "ipa": "/wiːk/"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "ko": "돕다",
+      "form": null,
+      "synonyms": [
+        "assist",
+        "aid"
+      ],
+      "ipa": "/hɛlp/"
+    },
+    "everyone": {
+      "lemma": "everyone",
+      "pos": "pronoun",
+      "ko": "모든 사람",
+      "form": null,
+      "ipa": "/ˈɛvriˌwʌn/"
+    },
+    "adjust": {
+      "lemma": "adjust",
+      "pos": "verb",
+      "ko": "조정하다",
+      "form": null,
+      "synonyms": [
+        "modify",
+        "alter"
+      ],
+      "ipa": "/əˈdʒʌst/"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "ko": "팀",
+      "form": null,
+      "synonyms": [
+        "crew",
+        "group",
+        "unit"
+      ],
+      "ipa": "/tiːm/"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "ko": "(행사를) 열다, 개최하다",
+      "form": null,
+      "synonyms": [
+        "host",
+        "conduct"
+      ],
+      "ipa": "/hoʊld/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두 개의",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "training": {
+      "lemma": "training",
+      "pos": "noun",
+      "ko": "교육, 연수",
+      "form": null,
+      "synonyms": [
+        "instruction",
+        "coaching"
+      ],
+      "ipa": "/ˈtreɪnɪŋ/"
+    },
+    "sessions": {
+      "lemma": "session",
+      "pos": "noun",
+      "ko": "(교육) 시간, 회차",
+      "form": "복수형",
+      "synonyms": [
+        "classes",
+        "meetings"
+      ],
+      "ipa": "/ˈsɛʃənz/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following",
+        "coming",
+        "subsequent"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "tuesday": {
+      "lemma": "Tuesday",
+      "pos": "proper-noun",
+      "ko": "화요일",
+      "form": null,
+      "ipa": "/ˈtuːzdi/"
+    },
+    "those": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "~하는 사람들 (those who)",
+      "form": "복수형",
+      "ipa": "/ðoʊz/"
+    },
+    "unable": {
+      "lemma": "unable",
+      "pos": "adjective",
+      "ko": "~할 수 없는",
+      "form": null,
+      "synonyms": [
+        "not able"
+      ],
+      "ipa": "/əˈneɪbəl/"
+    },
+    "attend": {
+      "lemma": "attend",
+      "pos": "verb",
+      "ko": "참석하다",
+      "form": null,
+      "synonyms": [
+        "go to",
+        "participate in",
+        "join"
+      ],
+      "ipa": "/əˈtɛnd/"
+    },
+    "either": {
+      "lemma": "either",
+      "pos": "determiner",
+      "ko": "(둘 중) 어느 쪽의",
+      "form": null,
+      "ipa": "/ˈiːðər/"
+    },
+    "session": {
+      "lemma": "session",
+      "pos": "noun",
+      "ko": "(교육) 시간, 세션",
+      "form": null,
+      "synonyms": [
+        "class",
+        "meeting",
+        "period"
+      ],
+      "ipa": "/ˈsɛʃən/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~해도 된다; ~일지도 모른다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "watch": {
+      "lemma": "watch",
+      "pos": "verb",
+      "ko": "보다, 시청하다",
+      "form": null,
+      "synonyms": [
+        "view",
+        "see"
+      ],
+      "ipa": "/wɑːtʃ/"
+    },
+    "recorded": {
+      "lemma": "recorded",
+      "pos": "adjective",
+      "ko": "녹화된",
+      "form": null,
+      "synonyms": [
+        "taped",
+        "filmed"
+      ],
+      "ipa": "/rəˈkɔːrdɪd/"
+    },
+    "version": {
+      "lemma": "version",
+      "pos": "noun",
+      "ko": "버전, 판",
+      "form": null,
+      "synonyms": [
+        "edition",
+        "model"
+      ],
+      "ipa": "/ˈvɜːrʒən/"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "ko": "회사",
+      "form": null,
+      "synonyms": [
+        "firm",
+        "business",
+        "manufacturer"
+      ],
+      "ipa": "/ˈkʌmpəˌniː/"
+    },
+    "intranet": {
+      "lemma": "intranet",
+      "pos": "noun",
+      "ko": "인트라넷 (사내 전산망)",
+      "form": null,
+      "synonyms": [
+        "internal network"
+      ],
+      "ipa": "/ˈɪntrəˌnɛt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면 (if only: ~하기만 하면)",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다, 있다",
+      "form": null,
+      "synonyms": [
+        "possess"
+      ],
+      "ipa": "/hæv/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤 ~이든",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "questions": {
+      "lemma": "question",
+      "pos": "noun",
+      "ko": "질문들, 문제들",
+      "form": "복수형",
+      "synonyms": [
+        "queries",
+        "problems"
+      ],
+      "ipa": "/ˈkwɛstʃənz/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~ 주위에, ~ 언저리에",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "(부탁할 때) 부디, ~해 주세요",
+      "form": null,
+      "synonyms": [
+        "kindly"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "hesitate": {
+      "lemma": "hesitate",
+      "pos": "verb",
+      "ko": "주저하다, 망설이다",
+      "form": null,
+      "synonyms": [
+        "hold back",
+        "delay"
+      ],
+      "ipa": "/ˈhɛzəˌteɪt/"
+    },
+    "contact": {
+      "lemma": "contact",
+      "pos": "verb",
+      "ko": "연락하다",
+      "form": null,
+      "synonyms": [
+        "reach",
+        "call",
+        "get in touch with"
+      ],
+      "ipa": "/ˈkɑːnˌtækt/"
+    },
+    "hannah": {
+      "lemma": "Hannah",
+      "pos": "proper-noun",
+      "ko": "해나 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈhænə/"
+    },
+    "reyes": {
+      "lemma": "Reyes",
+      "pos": "proper-noun",
+      "ko": "레예스(성)",
+      "form": null,
+      "ipa": "/ˈreɪɪs/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "accounting": {
+      "lemma": "accounting",
+      "pos": "noun",
+      "ko": "회계",
+      "form": null,
+      "synonyms": [
+        "bookkeeping",
+        "finance"
+      ],
+      "ipa": "/əˈkaʊntɪŋ/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실",
+      "form": null,
+      "synonyms": [
+        "workplace",
+        "premises"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "감사하다 (Thank you: 고마워요)",
+      "form": null,
+      "synonyms": [
+        "appreciate"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "cooperation": {
+      "lemma": "cooperation",
+      "pos": "noun",
+      "ko": "협조, 협력",
+      "form": null,
+      "synonyms": [
+        "collaboration",
+        "help",
+        "assistance"
+      ],
+      "ipa": "/koʊˌɑːpəˈreɪʃən/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s5",
+        "answerText": "which"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "what"
+        },
+        {
+          "key": "B",
+          "text": "they"
+        },
+        {
+          "key": "C",
+          "text": "which"
+        },
+        {
+          "key": "D",
+          "text": "whom"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "쉼표 뒤에서 앞 명사 processing times를 보충 설명하고, 바로 동사 average가 이어지므로 주격 관계대명사 which가 정답입니다.",
+      "choiceNotesKo": {
+        "B": "they를 쓰면 접속사 없이 두 문장이 이어져 틀려요.",
+        "D": "whom은 사람을 받는 목적격이에요."
+      },
+      "skill": "계속적 용법 관계대명사"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s8",
+        "answerText": "forwarded"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "forwarded"
+        },
+        {
+          "key": "B",
+          "text": "postponed"
+        },
+        {
+          "key": "C",
+          "text": "declined"
+        },
+        {
+          "key": "D",
+          "text": "retained"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "검토되지 않은 청구가 결정을 위해 재무부로 '넘겨진다'는 뜻이므로 be forwarded to가 알맞습니다.",
+      "choiceNotesKo": {
+        "B": "postpone(연기하다)은 to + 부서와 어울리지 않아요.",
+        "D": "retain(보유하다)은 '재무부로'와 맞지 않아요."
+      },
+      "skill": "어휘(be forwarded to)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part6-sentence",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s9",
+        "answerText": "We therefore ask that you check your notifications at least twice a week."
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "The finance department moved to the third floor last month."
+        },
+        {
+          "key": "B",
+          "text": "Paper forms can still be ordered from the supply room."
+        },
+        {
+          "key": "C",
+          "text": "Our annual budget meeting has been rescheduled."
+        },
+        {
+          "key": "D",
+          "text": "We therefore ask that you check your notifications at least twice a week."
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "앞 문장에서 5일 안에 검토하지 않으면 청구가 재무부로 넘어간다고 했습니다. 그래서(therefore) 알림을 자주 확인해 달라는 D가 자연스럽습니다.",
+      "choiceNotesKo": {
+        "B": "종이 양식 대신 포털을 쓰라는 내용과 어긋나요.",
+        "C": "예산 회의 일정은 흐름과 관계없어요."
+      },
+      "skill": "문장 넣기(therefore 단서)"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s11",
+        "answerText": "Those"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "Them"
+        },
+        {
+          "key": "B",
+          "text": "Those"
+        },
+        {
+          "key": "C",
+          "text": "Whoever"
+        },
+        {
+          "key": "D",
+          "text": "These ones"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "'~한 사람들'을 뜻하며 형용사구 unable to ~의 꾸밈을 받을 수 있는 Those가 정답입니다.",
+      "choiceNotesKo": {
+        "A": "목적격 Them은 주어 자리에 올 수 없어요.",
+        "C": "Whoever 뒤에는 동사가 필요해요(Whoever is unable ~)."
+      },
+      "skill": "대명사 those + 수식어"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s12",
+        "answerText": "hesitate"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "delay"
+        },
+        {
+          "key": "B",
+          "text": "avoid"
+        },
+        {
+          "key": "C",
+          "text": "refrain"
+        },
+        {
+          "key": "D",
+          "text": "hesitate"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "do not hesitate to V는 '주저하지 말고 ~하세요'라는 관용 표현입니다.",
+      "choiceNotesKo": {
+        "B": "avoid 뒤에는 동명사(-ing)가 와요.",
+        "C": "refrain은 refrain from -ing 형태로 써요."
+      },
+      "skill": "어휘(do not hesitate to)"
+    }
+  ]
+}
