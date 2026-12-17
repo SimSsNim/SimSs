@@ -1,0 +1,1999 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-18-L4",
+  "date": "2026-12-18",
+  "level": 4,
+  "title": "The Voyage",
+  "titleKo": "항해",
+  "genre": "essay",
+  "tags": [
+    "Washington Irving",
+    "The Sketch Book",
+    "essay",
+    "travel"
+  ],
+  "source": {
+    "work": "The Sketch Book of Geoffrey Crayon, Gent. (The Voyage)",
+    "author": "Washington Irving",
+    "translator": null,
+    "year": 1820,
+    "edition": "Project Gutenberg #2048",
+    "url": "https://www.gutenberg.org/ebooks/2048",
+    "license": "public-domain",
+    "excerptNote": "『스케치북』의 에세이 'The Voyage'(「항해」)에서 머리글 시와 첫 단락 다음의 둘째·셋째 단락 전체 (‘In travelling by land there is a continuity of scene…’부터 ‘…to revisit the scenes of his childhood?’까지, 256단어). 육로 여행은 고향과 이어진 사슬이 끊기지 않지만, 넓은 바다 항해는 단번에 고향과 우리를 갈라놓는다고 말하며, 고국의 해안선이 사라지는 순간의 감회를 적은 부분. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg2048.txt)에서 가져왔고 줄바꿈만 공백 하나로 이었다. 영국식 철자(travelling), 줄표(--), 둥근 따옴표는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/sketchbook_geoffreycrayon_1203_librivox/geoffreycrayon_02_irving.mp3",
+    "mp3Low": "https://www.archive.org/download/sketchbook_geoffreycrayon_1203_librivox/geoffreycrayon_02_irving_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-sketch-book-of-geoffrey-crayon-gent-by-washington-irving/",
+    "reader": "Delmar H Dolbier",
+    "durationSec": 968,
+    "startSec": 90,
+    "endSec": 200,
+    "note": "LibriVox 'The Sketch Book of Geoffrey Crayon, Gent.' 트랙 2 'The Voyage'(전체 16:08, 낭독 Delmar H Dolbier, PG #2048 판). 지문은 약 1:30~3:20 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 256,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "육로로 여행할 때는 풍경이 끊이지 않고 이어지며, 사람과 사건이 차례로 이어져 삶의 이야기를 계속 끌고 가기 때문에, 떠나 있음과 헤어짐의 아픔이 덜하다. 솔직히 말해 우리는 순례길을 한 걸음 옮길 때마다 '길어지는 사슬'을 끌고 가지만, 그 사슬은 끊기지 않는다. 우리는 그것을 한 고리씩 거슬러 따라갈 수 있고, 마지막 고리가 여전히 우리를 고향에 붙잡아 매고 있음을 느낀다. 그러나 넓은 바다를 건너는 항해는 우리를 단번에 끊어 놓는다. 항해는 우리가 안정된 삶이라는 안전한 정박지에서 풀려나, 불확실한 세상 위로 떠내려 보내졌음을 깨닫게 한다. 항해는 우리와 고향 사이에 상상만이 아닌 실제의 깊은 골을 끼워 넣는다. 그것은 폭풍과 두려움과 불확실함에 휘둘리는 골로, 거리를 손에 잡힐 듯 실감 나게 하고 돌아가는 길을 위태롭게 만든다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "적어도 내 경우에는 그랬다. 고국 땅의 마지막 푸른 선이 지평선 속 구름처럼 사라져 가는 것을 보았을 때, 나는 세상과 그 근심거리를 담은 책 한 권을 덮고, 다른 책을 펼치기 전에 생각에 잠길 시간을 얻은 것만 같았다. 게다가 지금 내 눈앞에서 사라져 가는 저 땅에는 내 삶에서 가장 소중한 모든 것이 담겨 있었다. 내가 다시 그곳을 찾기 전에, 그곳에는 어떤 흥망성쇠가 일어나고, 내게는 또 어떤 변화가 생길 것인가! 방랑길에 나설 때, 자신이 삶의 불확실한 물결에 떠밀려 어디로 가게 될지, 언제 돌아오게 될지, 혹은 어린 시절의 풍경을 다시 찾을 운명이 과연 있기는 할지, 누가 알 수 있겠는가?"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "In travelling by land there is a continuity of scene, and a connected succession of persons and incidents, that carry on the story of life, and lessen the effect of absence and separation.",
+      "ko": "육로로 여행할 때는 풍경이 끊이지 않고 이어지며, 사람과 사건이 차례로 이어져 삶의 이야기를 계속 끌고 가기 때문에, 떠나 있음과 헤어짐의 아픔이 덜하다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "We drag, it is true, “a lengthening chain” at each remove of our pilgrimage; but the chain is unbroken; we can trace it back link by link; and we feel that the last still grapples us to home.",
+      "ko": "솔직히 말해 우리는 순례길을 한 걸음 옮길 때마다 '길어지는 사슬'을 끌고 가지만, 그 사슬은 끊기지 않는다. 우리는 그것을 한 고리씩 거슬러 따라갈 수 있고, 마지막 고리가 여전히 우리를 고향에 붙잡아 매고 있음을 느낀다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "But a wide sea voyage severs us at once.",
+      "ko": "그러나 넓은 바다를 건너는 항해는 우리를 단번에 끊어 놓는다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "It makes us conscious of being cast loose from the secure anchorage of settled life, and sent adrift upon a doubtful world.",
+      "ko": "항해는 우리가 안정된 삶이라는 안전한 정박지에서 풀려나, 불확실한 세상 위로 떠내려 보내졌음을 깨닫게 한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "It interposes a gulf, not merely imaginary, but real, between us and our homes--a gulf, subject to tempest, and fear, and uncertainty, rendering distance palpable, and return precarious.",
+      "ko": "항해는 우리와 고향 사이에 상상만이 아닌 실제의 깊은 골을 끼워 넣는다. 그것은 폭풍과 두려움과 불확실함에 휘둘리는 골로, 거리를 손에 잡힐 듯 실감 나게 하고 돌아가는 길을 위태롭게 만든다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Such, at least, was the case with myself.",
+      "ko": "적어도 내 경우에는 그랬다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "As I saw the last blue lines of my native land fade away like a cloud in the horizon, it seemed as if I had closed one volume of the world and its concerns, and had time for meditation, before I opened another.",
+      "ko": "고국 땅의 마지막 푸른 선이 지평선 속 구름처럼 사라져 가는 것을 보았을 때, 나는 세상과 그 근심거리를 담은 책 한 권을 덮고, 다른 책을 펼치기 전에 생각에 잠길 시간을 얻은 것만 같았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "That land, too, now vanishing from my view, which contained all most dear to me in life; what vicissitudes might occur in it--what changes might take place in me, before I should visit it again!",
+      "ko": "게다가 지금 내 눈앞에서 사라져 가는 저 땅에는 내 삶에서 가장 소중한 모든 것이 담겨 있었다. 내가 다시 그곳을 찾기 전에, 그곳에는 어떤 흥망성쇠가 일어나고, 내게는 또 어떤 변화가 생길 것인가!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "Who can tell, when he sets forth to wander, whither he may be driven by the uncertain currents of existence; or when he may return; or whether it may be ever his lot to revisit the scenes of his childhood?",
+      "ko": "방랑길에 나설 때, 자신이 삶의 불확실한 물결에 떠밀려 어디로 가게 될지, 언제 돌아오게 될지, 혹은 어린 시절의 풍경을 다시 찾을 운명이 과연 있기는 할지, 누가 알 수 있겠는가?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "sever",
+      "pos": "verb",
+      "meaningKo": "끊다, 단절시키다",
+      "ipa": "/ˈsɛvər/",
+      "synonyms": [
+        "cut off",
+        "separate",
+        "break"
+      ],
+      "matchText": "severs",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The storm severed the town’s power lines.",
+        "ko": "폭풍이 그 마을의 전선을 끊어 놓았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "adrift",
+      "pos": "adjective",
+      "meaningKo": "(배가) 표류하는, 정처 없이 떠도는",
+      "ipa": "/əˈdrɪft/",
+      "synonyms": [
+        "drifting",
+        "afloat",
+        "lost"
+      ],
+      "matchText": "adrift",
+      "sentenceId": "s4",
+      "example": {
+        "en": "After the engine failed, the boat was adrift for two days.",
+        "ko": "엔진이 고장 난 뒤 배는 이틀 동안 표류했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "precarious",
+      "pos": "adjective",
+      "meaningKo": "불안정한, 위태로운",
+      "ipa": "/prɪˈkɛriəs/",
+      "synonyms": [
+        "uncertain",
+        "risky",
+        "unstable"
+      ],
+      "matchText": "precarious",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The climbers were in a precarious position on the cliff.",
+        "ko": "등반가들은 절벽 위에서 위태로운 처지에 있었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "vicissitude",
+      "pos": "noun",
+      "meaningKo": "(삶·운명의) 변화, 흥망성쇠",
+      "ipa": "/vɪˈsɪsɪˌtuːd/",
+      "synonyms": [
+        "change",
+        "ups and downs",
+        "fluctuation"
+      ],
+      "matchText": "vicissitudes",
+      "sentenceId": "s8",
+      "example": {
+        "en": "The old man had seen the vicissitudes of a long life.",
+        "ko": "그 노인은 긴 삶의 온갖 흥망성쇠를 겪었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "set forth",
+      "pos": "phrasal-verb",
+      "meaningKo": "(여행 등을) 출발하다, 길을 나서다",
+      "ipa": "/sɛt fɔːrθ/",
+      "synonyms": [
+        "set out",
+        "depart",
+        "embark"
+      ],
+      "matchText": "sets forth",
+      "sentenceId": "s9",
+      "example": {
+        "en": "The explorers set forth at dawn.",
+        "ko": "탐험가들은 새벽에 길을 나섰다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "In travelling by land",
+          "role": "M",
+          "sub": false,
+          "ko": "육로로 여행할 때는"
+        },
+        {
+          "text": "there",
+          "role": "M",
+          "sub": false,
+          "ko": "(유도부사)"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "있다"
+        },
+        {
+          "text": "a continuity of scene,",
+          "role": "S",
+          "sub": false,
+          "ko": "풍경의 연속성이"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "a connected succession of persons and incidents,",
+          "role": "S",
+          "sub": false,
+          "ko": "사람과 사건의 이어진 연속이"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그것들은)"
+        },
+        {
+          "text": "carry on",
+          "role": "V",
+          "sub": true,
+          "ko": "계속 이어 간다"
+        },
+        {
+          "text": "the story of life,",
+          "role": "O",
+          "sub": true,
+          "ko": "삶의 이야기를"
+        },
+        {
+          "text": "and lessen",
+          "role": "V",
+          "sub": true,
+          "ko": "그리고 줄여 준다"
+        },
+        {
+          "text": "the effect of absence and separation.",
+          "role": "O",
+          "sub": true,
+          "ko": "떠나 있음과 헤어짐의 영향을"
+        }
+      ],
+      "skeleton": "there is a continuity … and a connected succession …",
+      "explanation": "There is 구문으로 두 개의 주어(a continuity, a connected succession)를 소개하고, that 관계절이 그 둘을 꾸민다. 관계절 안의 동사 carry on과 lessen은 and로 이어져 있다. 주어가 둘이라 관계절 동사는 복수형(carry, lessen)이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "It",
+          "role": "S",
+          "sub": false,
+          "ko": "그것(항해)은"
+        },
+        {
+          "text": "makes",
+          "role": "V",
+          "sub": false,
+          "ko": "만든다"
+        },
+        {
+          "text": "us",
+          "role": "O",
+          "sub": false,
+          "ko": "우리를"
+        },
+        {
+          "text": "conscious",
+          "role": "OC",
+          "sub": false,
+          "ko": "의식하게"
+        },
+        {
+          "text": "of being cast loose",
+          "role": "M",
+          "sub": false,
+          "ko": "풀려났다는 것을"
+        },
+        {
+          "text": "from the secure anchorage of settled life,",
+          "role": "M",
+          "sub": false,
+          "ko": "안정된 삶이라는 안전한 정박지로부터"
+        },
+        {
+          "text": "and sent adrift",
+          "role": "M",
+          "sub": false,
+          "ko": "그리고 떠내려 보내졌다는 것을"
+        },
+        {
+          "text": "upon a doubtful world.",
+          "role": "M",
+          "sub": false,
+          "ko": "불확실한 세상 위로"
+        }
+      ],
+      "skeleton": "It makes us conscious (of being cast … and sent …)",
+      "explanation": "make + 목적어 + 형용사 = '~을 …하게 만들다'. be conscious of는 '~을 의식하다'이고, of 뒤에 동명사 수동형 being cast loose와 (being) sent adrift가 and로 이어진다. 정박지(anchorage)와 표류(adrift)라는 바다 비유로 고향을 떠난 마음을 그린다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "As",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "saw",
+          "role": "V",
+          "sub": true,
+          "ko": "보았다"
+        },
+        {
+          "text": "the last blue lines of my native land",
+          "role": "O",
+          "sub": true,
+          "ko": "고국 땅의 마지막 푸른 선이"
+        },
+        {
+          "text": "fade away",
+          "role": "OC",
+          "sub": true,
+          "ko": "사라져 가는 것을"
+        },
+        {
+          "text": "like a cloud in the horizon,",
+          "role": "M",
+          "sub": true,
+          "ko": "지평선 속 구름처럼"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "(상황은)"
+        },
+        {
+          "text": "seemed",
+          "role": "V",
+          "sub": false,
+          "ko": "~인 것 같았다"
+        },
+        {
+          "text": "as if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "마치 ~처럼"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "had closed",
+          "role": "V",
+          "sub": true,
+          "ko": "덮었다"
+        },
+        {
+          "text": "one volume of the world and its concerns,",
+          "role": "O",
+          "sub": true,
+          "ko": "세상과 그 근심을 담은 책 한 권을"
+        },
+        {
+          "text": "and had",
+          "role": "V",
+          "sub": true,
+          "ko": "그리고 가졌다"
+        },
+        {
+          "text": "time for meditation,",
+          "role": "O",
+          "sub": true,
+          "ko": "생각에 잠길 시간을"
+        },
+        {
+          "text": "before",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하기 전에"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "opened",
+          "role": "V",
+          "sub": true,
+          "ko": "펼치다"
+        },
+        {
+          "text": "another.",
+          "role": "O",
+          "sub": true,
+          "ko": "다른 한 권을"
+        }
+      ],
+      "skeleton": "it seemed as if I had closed one volume … and had time",
+      "explanation": "지각동사 saw + 목적어 + 동사원형(fade away) = '~이 사라져 가는 것을 보다'. it seemed as if + 과거완료(had closed)는 '마치 ~한 것 같았다'는 가정의 느낌을 준다. 인생을 책에 비유해, 한 권을 덮고 다른 권을 펼치기 전의 쉼이라고 표현했다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "지각동사 + 목적어 + 동사원형",
+      "tags": [
+        "어순",
+        "기타"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "saw the last blue lines of my native land fade away"
+      ],
+      "explanation": "see, watch, hear, feel 같은 지각동사는 '목적어가 ~하는 것을 보다/듣다'라고 할 때 목적어 뒤에 동사원형(또는 -ing)을 쓴다. 여기서는 to fade가 아니라 fade away가 왔다.",
+      "example": {
+        "en": "I watched the sun go down behind the hills.",
+        "ko": "나는 해가 언덕 너머로 지는 것을 지켜보았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "as if + 과거완료: 마치 ~했던 것처럼",
+      "tags": [
+        "가정법",
+        "접속사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "it seemed as if I had closed one volume"
+      ],
+      "explanation": "as if 뒤에 과거완료(had + p.p.)를 쓰면 주절 시점보다 앞선 일을 '마치 ~했던 것처럼' 상상해서 말한다. 실제로 책을 덮은 것이 아니라 그런 느낌이 들었다는 뜻이다.",
+      "example": {
+        "en": "He talked as if he had seen a ghost.",
+        "ko": "그는 마치 유령이라도 본 것처럼 말했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "의문사 whither / whether로 이어지는 명사절",
+      "tags": [
+        "명사절",
+        "접속사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "whither he may be driven",
+        "whether it may be ever his lot"
+      ],
+      "explanation": "Who can tell …?(누가 알겠는가?)의 목적어로 세 개의 명사절이 or로 이어진다: whither(= where to, 어디로) he may be driven, when he may return, whether(~인지 아닌지) it may be his lot …. 답을 기대하지 않는 수사의문문으로 '아무도 알 수 없다'는 뜻을 강하게 나타낸다.",
+      "example": {
+        "en": "No one knows whether it will rain tomorrow.",
+        "ko": "내일 비가 올지 아무도 모른다."
+      },
+      "note": "whither는 옛말로, 지금은 where (to)를 쓴다."
+    }
+  ],
+  "glossary": {
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~할 때, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "travelling": {
+      "lemma": "travel",
+      "pos": "noun",
+      "ko": "여행 (영국식 철자)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "journeying",
+        "touring"
+      ],
+      "ipa": "/ˈtrævəlɪŋ/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~으로 (수단)",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "land": {
+      "lemma": "land",
+      "pos": "noun",
+      "ko": "육지, 땅 / 나라",
+      "form": null,
+      "synonyms": [
+        "ground",
+        "country"
+      ],
+      "ipa": "/lænd/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(There is) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이 있다, ~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "continuity": {
+      "lemma": "continuity",
+      "pos": "noun",
+      "ko": "연속성, 끊이지 않음",
+      "form": null,
+      "synonyms": [
+        "continuousness",
+        "unbroken flow"
+      ],
+      "ipa": "/ˌkɑːntəˈnuːəti/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "scene": {
+      "lemma": "scene",
+      "pos": "noun",
+      "ko": "풍경, 장면",
+      "form": null,
+      "synonyms": [
+        "view",
+        "scenery"
+      ],
+      "ipa": "/siːn/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "connected": {
+      "lemma": "connected",
+      "pos": "adjective",
+      "ko": "이어진, 연결된",
+      "form": null,
+      "synonyms": [
+        "linked",
+        "joined"
+      ],
+      "ipa": "/kəˈnɛktɪd/"
+    },
+    "succession": {
+      "lemma": "succession",
+      "pos": "noun",
+      "ko": "연속, 잇따름",
+      "form": null,
+      "synonyms": [
+        "sequence",
+        "series"
+      ],
+      "ipa": "/səkˈsɛʃən/"
+    },
+    "persons": {
+      "lemma": "person",
+      "pos": "noun",
+      "ko": "사람",
+      "form": "복수형",
+      "synonyms": [
+        "people",
+        "individuals"
+      ],
+      "ipa": "/ˈpɜːrsənz/"
+    },
+    "incidents": {
+      "lemma": "incident",
+      "pos": "noun",
+      "ko": "사건, 일",
+      "form": "복수형",
+      "synonyms": [
+        "events",
+        "happenings"
+      ],
+      "ipa": "/ˈɪnsədənts/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 / 저, 그",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "(carry on) 계속하다, 이어 가다",
+      "form": null,
+      "synonyms": [
+        "continue"
+      ],
+      "ipa": "/ˈkæri/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "adverb",
+      "ko": "(carry on) 계속",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "ko": "이야기",
+      "form": null,
+      "synonyms": [
+        "tale",
+        "narrative"
+      ],
+      "ipa": "/ˈstɔːri/"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "삶, 인생",
+      "form": null,
+      "synonyms": [
+        "existence"
+      ],
+      "ipa": "/laɪf/"
+    },
+    "lessen": {
+      "lemma": "lessen",
+      "pos": "verb",
+      "ko": "줄이다, 덜하게 하다",
+      "form": null,
+      "synonyms": [
+        "reduce",
+        "lighten"
+      ],
+      "ipa": "/ˈlɛsən/"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "ko": "영향, 효과",
+      "form": null,
+      "synonyms": [
+        "impact",
+        "influence"
+      ],
+      "ipa": "/ɪˈfɛkt/"
+    },
+    "absence": {
+      "lemma": "absence",
+      "pos": "noun",
+      "ko": "떠나 있음, 부재",
+      "form": null,
+      "synonyms": [
+        "being away"
+      ],
+      "ipa": "/ˈæbsəns/"
+    },
+    "separation": {
+      "lemma": "separation",
+      "pos": "noun",
+      "ko": "헤어짐, 이별",
+      "form": null,
+      "synonyms": [
+        "parting",
+        "division"
+      ],
+      "ipa": "/ˌsɛpəˈreɪʃən/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "drag": {
+      "lemma": "drag",
+      "pos": "verb",
+      "ko": "끌다",
+      "form": null,
+      "synonyms": [
+        "pull",
+        "haul"
+      ],
+      "ipa": "/dræɡ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (항해/사슬) / (가주어)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "true": {
+      "lemma": "true",
+      "pos": "adjective",
+      "ko": "사실인 (it is true: 사실은)",
+      "form": null,
+      "synonyms": [
+        "correct",
+        "real"
+      ],
+      "ipa": "/truː/"
+    },
+    "lengthening": {
+      "lemma": "lengthen",
+      "pos": "adjective",
+      "ko": "길어지는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "growing",
+        "extending"
+      ],
+      "ipa": "/ˈlɛŋθənɪŋ/"
+    },
+    "chain": {
+      "lemma": "chain",
+      "pos": "noun",
+      "ko": "사슬",
+      "form": null,
+      "synonyms": [
+        "link",
+        "bond"
+      ],
+      "ipa": "/tʃeɪn/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~마다 (at once: 단번에)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각의, ~마다",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "remove": {
+      "lemma": "remove",
+      "pos": "noun",
+      "ko": "한 단계, 이동 (옛 용법)",
+      "form": null,
+      "synonyms": [
+        "step",
+        "move"
+      ],
+      "ipa": "/riˈmuːv/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "pilgrimage": {
+      "lemma": "pilgrimage",
+      "pos": "noun",
+      "ko": "순례 (인생 여정)",
+      "form": null,
+      "synonyms": [
+        "journey",
+        "trek"
+      ],
+      "ipa": "/ˈpɪlɡrəmədʒ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나 / (not merely ~ but) ~뿐 아니라",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "unbroken": {
+      "lemma": "unbroken",
+      "pos": "adjective",
+      "ko": "끊기지 않은",
+      "form": null,
+      "synonyms": [
+        "intact",
+        "continuous"
+      ],
+      "ipa": "/ənˈbroʊkən/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "trace": {
+      "lemma": "trace",
+      "pos": "verb",
+      "ko": "(trace back) 거슬러 따라가다",
+      "form": null,
+      "synonyms": [
+        "track",
+        "follow"
+      ],
+      "ipa": "/treɪs/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "거꾸로, 되돌아",
+      "form": null,
+      "ipa": "/bæk/"
+    },
+    "link": {
+      "lemma": "link",
+      "pos": "noun",
+      "ko": "(사슬의) 고리",
+      "form": null,
+      "synonyms": [
+        "ring",
+        "loop"
+      ],
+      "ipa": "/lɪŋk/"
+    },
+    "feel": {
+      "lemma": "feel",
+      "pos": "verb",
+      "ko": "느끼다",
+      "form": null,
+      "synonyms": [
+        "sense",
+        "perceive"
+      ],
+      "ipa": "/fiːl/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "adjective",
+      "ko": "마지막의 / (the last) 마지막 것",
+      "form": null,
+      "synonyms": [
+        "final"
+      ],
+      "ipa": "/læst/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "여전히",
+      "form": null,
+      "synonyms": [
+        "yet",
+        "even now"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "grapples": {
+      "lemma": "grapple",
+      "pos": "verb",
+      "ko": "붙잡다, 꽉 잡아매다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "grips",
+        "holds"
+      ],
+      "ipa": "/ˈɡræpəlz/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리를",
+      "form": null,
+      "ipa": "/ʌs/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에, ~로 / ~하는 것 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "고향, 집",
+      "form": null,
+      "synonyms": [
+        "homeland"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "wide": {
+      "lemma": "wide",
+      "pos": "adjective",
+      "ko": "넓은",
+      "form": null,
+      "synonyms": [
+        "broad",
+        "vast"
+      ],
+      "ipa": "/waɪd/"
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "ko": "바다",
+      "form": null,
+      "synonyms": [
+        "ocean"
+      ],
+      "ipa": "/siː/"
+    },
+    "voyage": {
+      "lemma": "voyage",
+      "pos": "noun",
+      "ko": "항해, 배 여행",
+      "form": null,
+      "synonyms": [
+        "sea journey",
+        "crossing"
+      ],
+      "ipa": "/ˈvɔɪədʒ/"
+    },
+    "severs": {
+      "lemma": "sever",
+      "pos": "verb",
+      "ko": "끊다, 단절시키다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "cuts off",
+        "separates"
+      ],
+      "ipa": "/ˈsɛvərz/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(at once) 단번에, 즉시",
+      "form": null,
+      "ipa": "/wʌns/"
+    },
+    "makes": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "causes"
+      ],
+      "ipa": "/meɪks/"
+    },
+    "conscious": {
+      "lemma": "conscious",
+      "pos": "adjective",
+      "ko": "의식하는, 깨닫는",
+      "form": null,
+      "synonyms": [
+        "aware",
+        "mindful"
+      ],
+      "ipa": "/ˈkɑːnʃəs/"
+    },
+    "being": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(수동) ~되는 것",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    "cast": {
+      "lemma": "cast",
+      "pos": "verb",
+      "ko": "(cast loose) 풀어 놓다",
+      "form": "과거분사",
+      "synonyms": [
+        "set free",
+        "released"
+      ],
+      "ipa": "/kæst/"
+    },
+    "loose": {
+      "lemma": "loose",
+      "pos": "adjective",
+      "ko": "풀린, 매이지 않은",
+      "form": null,
+      "synonyms": [
+        "free",
+        "unattached"
+      ],
+      "ipa": "/luːs/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "secure": {
+      "lemma": "secure",
+      "pos": "adjective",
+      "ko": "안전한, 든든한",
+      "form": null,
+      "synonyms": [
+        "safe",
+        "stable"
+      ],
+      "ipa": "/sɪˈkjʊr/"
+    },
+    "anchorage": {
+      "lemma": "anchorage",
+      "pos": "noun",
+      "ko": "정박지, 닻 내리는 곳",
+      "form": null,
+      "synonyms": [
+        "harbor",
+        "mooring"
+      ],
+      "ipa": "/ˈæŋkərədʒ/"
+    },
+    "settled": {
+      "lemma": "settled",
+      "pos": "adjective",
+      "ko": "안정된, 자리 잡은",
+      "form": null,
+      "synonyms": [
+        "stable",
+        "established"
+      ],
+      "ipa": "/ˈsɛtəld/"
+    },
+    "sent": {
+      "lemma": "send",
+      "pos": "verb",
+      "ko": "보내다",
+      "form": "과거분사",
+      "synonyms": [
+        "dispatched"
+      ],
+      "ipa": "/sɛnt/"
+    },
+    "adrift": {
+      "lemma": "adrift",
+      "pos": "adjective",
+      "ko": "표류하는",
+      "form": null,
+      "synonyms": [
+        "drifting",
+        "afloat"
+      ],
+      "ipa": "/əˈdrɪft/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~ 위로, ~에",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "doubtful": {
+      "lemma": "doubtful",
+      "pos": "adjective",
+      "ko": "불확실한, 미심쩍은",
+      "form": null,
+      "synonyms": [
+        "uncertain",
+        "unsure"
+      ],
+      "ipa": "/ˈdaʊtfəl/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세상",
+      "form": null,
+      "synonyms": [
+        "earth"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "interposes": {
+      "lemma": "interpose",
+      "pos": "verb",
+      "ko": "사이에 끼워 넣다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "inserts",
+        "places between"
+      ],
+      "ipa": "/ˌɪntərˈpoʊzɪz/"
+    },
+    "gulf": {
+      "lemma": "gulf",
+      "pos": "noun",
+      "ko": "깊은 골, 큰 간격",
+      "form": null,
+      "synonyms": [
+        "chasm",
+        "gap"
+      ],
+      "ipa": "/ɡʌlf/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "merely": {
+      "lemma": "merely",
+      "pos": "adverb",
+      "ko": "단지, 그저",
+      "form": null,
+      "synonyms": [
+        "only",
+        "simply"
+      ],
+      "ipa": "/ˈmɪrli/"
+    },
+    "imaginary": {
+      "lemma": "imaginary",
+      "pos": "adjective",
+      "ko": "상상의",
+      "form": null,
+      "synonyms": [
+        "unreal",
+        "imagined"
+      ],
+      "ipa": "/ˌɪˈmædʒəˌnɛri/"
+    },
+    "real": {
+      "lemma": "real",
+      "pos": "adjective",
+      "ko": "실제의",
+      "form": null,
+      "synonyms": [
+        "actual",
+        "true"
+      ],
+      "ipa": "/riːl/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~ 사이에",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "homes": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "고향, 집",
+      "form": "복수형",
+      "synonyms": [
+        "houses"
+      ],
+      "ipa": "/hoʊmz/"
+    },
+    "subject": {
+      "lemma": "subject",
+      "pos": "adjective",
+      "ko": "(subject to) ~을 당하기 쉬운",
+      "form": null,
+      "synonyms": [
+        "exposed",
+        "liable"
+      ],
+      "ipa": "/səbˈdʒɛkt/"
+    },
+    "tempest": {
+      "lemma": "tempest",
+      "pos": "noun",
+      "ko": "폭풍",
+      "form": null,
+      "synonyms": [
+        "storm",
+        "gale"
+      ],
+      "ipa": "/ˈtɛmpəst/"
+    },
+    "fear": {
+      "lemma": "fear",
+      "pos": "noun",
+      "ko": "두려움",
+      "form": null,
+      "synonyms": [
+        "dread",
+        "terror"
+      ],
+      "ipa": "/fɪr/"
+    },
+    "uncertainty": {
+      "lemma": "uncertainty",
+      "pos": "noun",
+      "ko": "불확실함",
+      "form": null,
+      "synonyms": [
+        "doubt",
+        "unpredictability"
+      ],
+      "ipa": "/ənˈsɜːrtənti/"
+    },
+    "rendering": {
+      "lemma": "render",
+      "pos": "verb",
+      "ko": "~하게 만들다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "making"
+      ],
+      "ipa": "/ˈrɛndərɪŋ/"
+    },
+    "distance": {
+      "lemma": "distance",
+      "pos": "noun",
+      "ko": "거리",
+      "form": null,
+      "synonyms": [
+        "remoteness",
+        "space"
+      ],
+      "ipa": "/ˈdɪstəns/"
+    },
+    "palpable": {
+      "lemma": "palpable",
+      "pos": "adjective",
+      "ko": "손에 잡힐 듯한, 뚜렷한",
+      "form": null,
+      "synonyms": [
+        "tangible",
+        "obvious"
+      ],
+      "ipa": "/ˈpælpəbəl/"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "noun",
+      "ko": "귀환, 돌아감",
+      "form": null,
+      "synonyms": [
+        "homecoming"
+      ],
+      "ipa": "/rɪˈtɜːrn/"
+    },
+    "precarious": {
+      "lemma": "precarious",
+      "pos": "adjective",
+      "ko": "위태로운, 불안정한",
+      "form": null,
+      "synonyms": [
+        "uncertain",
+        "risky"
+      ],
+      "ipa": "/priˈkɛriəs/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "pronoun",
+      "ko": "그러한 것",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "least": {
+      "lemma": "least",
+      "pos": "adverb",
+      "ko": "(at least) 적어도",
+      "form": null,
+      "ipa": "/liːst/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "ko": "경우, 사정",
+      "form": null,
+      "synonyms": [
+        "situation",
+        "instance"
+      ],
+      "ipa": "/keɪs/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~에게, ~의 경우",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "myself": {
+      "lemma": "myself",
+      "pos": "pronoun",
+      "ko": "나 자신",
+      "form": null,
+      "ipa": "/ˌmaɪˈsɛlf/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보았다",
+      "form": "과거형",
+      "synonyms": [
+        "watched",
+        "observed"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "blue": {
+      "lemma": "blue",
+      "pos": "adjective",
+      "ko": "푸른, 파란",
+      "form": null,
+      "ipa": "/bluː/"
+    },
+    "lines": {
+      "lemma": "line",
+      "pos": "noun",
+      "ko": "선, 윤곽",
+      "form": "복수형",
+      "synonyms": [
+        "outlines",
+        "contours"
+      ],
+      "ipa": "/laɪnz/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "native": {
+      "lemma": "native",
+      "pos": "adjective",
+      "ko": "태어난 곳의, 고국의",
+      "form": null,
+      "synonyms": [
+        "home",
+        "mother"
+      ],
+      "ipa": "/ˈneɪtɪv/"
+    },
+    "fade": {
+      "lemma": "fade",
+      "pos": "verb",
+      "ko": "(fade away) 희미해지다, 사라지다",
+      "form": null,
+      "synonyms": [
+        "vanish",
+        "dim"
+      ],
+      "ipa": "/feɪd/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "(fade away) 사라져",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~처럼",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "cloud": {
+      "lemma": "cloud",
+      "pos": "noun",
+      "ko": "구름",
+      "form": null,
+      "ipa": "/klaʊd/"
+    },
+    "horizon": {
+      "lemma": "horizon",
+      "pos": "noun",
+      "ko": "지평선, 수평선",
+      "form": null,
+      "synonyms": [
+        "skyline"
+      ],
+      "ipa": "/həˈraɪzən/"
+    },
+    "seemed": {
+      "lemma": "seem",
+      "pos": "verb",
+      "ko": "~인 것 같았다",
+      "form": "과거형",
+      "synonyms": [
+        "appeared",
+        "looked"
+      ],
+      "ipa": "/siːmd/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "(as if) 마치 ~처럼",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "closed": {
+      "lemma": "close",
+      "pos": "verb",
+      "ko": "덮다, 닫다",
+      "form": "과거분사",
+      "synonyms": [
+        "shut"
+      ],
+      "ipa": "/kloʊzd/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "한, 하나의",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "volume": {
+      "lemma": "volume",
+      "pos": "noun",
+      "ko": "(책의) 권, 책",
+      "form": null,
+      "synonyms": [
+        "book",
+        "tome"
+      ],
+      "ipa": "/ˈvɑːljum/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "concerns": {
+      "lemma": "concern",
+      "pos": "noun",
+      "ko": "걱정거리, 관심사",
+      "form": "복수형",
+      "synonyms": [
+        "worries",
+        "affairs"
+      ],
+      "ipa": "/kənˈsɜːrnz/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간",
+      "form": null,
+      "synonyms": [
+        "leisure"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위한",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "meditation": {
+      "lemma": "meditation",
+      "pos": "noun",
+      "ko": "명상, 깊은 생각",
+      "form": null,
+      "synonyms": [
+        "reflection",
+        "contemplation"
+      ],
+      "ipa": "/ˌmɛdəˈteɪʃən/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "opened": {
+      "lemma": "open",
+      "pos": "verb",
+      "ko": "펼쳤다, 열었다",
+      "form": "과거형",
+      "synonyms": [
+        "unfolded"
+      ],
+      "ipa": "/ˈoʊpənd/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "pronoun",
+      "ko": "또 다른 것 (한 권)",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "또한, 게다가",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "지금",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "vanishing": {
+      "lemma": "vanish",
+      "pos": "verb",
+      "ko": "사라지다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "disappearing",
+        "fading"
+      ],
+      "ipa": "/ˈvænɪʃɪŋ/"
+    },
+    "view": {
+      "lemma": "view",
+      "pos": "noun",
+      "ko": "시야, 시계",
+      "form": null,
+      "synonyms": [
+        "sight",
+        "vision"
+      ],
+      "ipa": "/vjuː/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 (것)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "contained": {
+      "lemma": "contain",
+      "pos": "verb",
+      "ko": "담고 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "held",
+        "included"
+      ],
+      "ipa": "/kənˈteɪnd/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "모든 것",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "most": {
+      "lemma": "most",
+      "pos": "adverb",
+      "ko": "가장",
+      "form": null,
+      "ipa": "/moʊst/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "소중한",
+      "form": null,
+      "synonyms": [
+        "precious",
+        "beloved"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나에게",
+      "form": null,
+      "ipa": "/miː/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "determiner",
+      "ko": "어떤, 무슨",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "vicissitudes": {
+      "lemma": "vicissitude",
+      "pos": "noun",
+      "ko": "변화, 흥망성쇠",
+      "form": "복수형",
+      "synonyms": [
+        "changes",
+        "ups and downs"
+      ],
+      "ipa": "/vɪˈsɪsɪtudz/"
+    },
+    "might": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할지도 모른다",
+      "form": "과거형",
+      "ipa": "/maɪt/"
+    },
+    "occur": {
+      "lemma": "occur",
+      "pos": "verb",
+      "ko": "일어나다, 생기다",
+      "form": null,
+      "synonyms": [
+        "happen",
+        "take place"
+      ],
+      "ipa": "/əˈkɜːr/"
+    },
+    "changes": {
+      "lemma": "change",
+      "pos": "noun",
+      "ko": "변화",
+      "form": "복수형",
+      "synonyms": [
+        "alterations",
+        "shifts"
+      ],
+      "ipa": "/ˈtʃeɪndʒəz/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take place) 일어나다",
+      "form": null,
+      "synonyms": [
+        "occur"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "ko": "(take place) 일어남",
+      "form": null,
+      "ipa": "/pleɪs/"
+    },
+    "should": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "(before ~ should) ~하게 되다",
+      "form": "과거형",
+      "ipa": "/ʃʊd/"
+    },
+    "visit": {
+      "lemma": "visit",
+      "pos": "verb",
+      "ko": "방문하다, 찾다",
+      "form": null,
+      "synonyms": [
+        "go to",
+        "call on"
+      ],
+      "ipa": "/ˈvɪzɪt/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "ipa": "/əˈɡɛn/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "누가",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "알다, 판단하다",
+      "form": null,
+      "synonyms": [
+        "know",
+        "say"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때 / 언제",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (사람)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "sets": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "(set forth) 출발하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "starts"
+      ],
+      "ipa": "/sɛts/"
+    },
+    "forth": {
+      "lemma": "forth",
+      "pos": "adverb",
+      "ko": "(set forth) 앞으로, 밖으로",
+      "form": null,
+      "ipa": "/fɔːrθ/"
+    },
+    "wander": {
+      "lemma": "wander",
+      "pos": "verb",
+      "ko": "방랑하다, 떠돌다",
+      "form": null,
+      "synonyms": [
+        "roam",
+        "travel"
+      ],
+      "ipa": "/ˈwɑːndər/"
+    },
+    "whither": {
+      "lemma": "whither",
+      "pos": "adverb",
+      "ko": "어디로 (옛말)",
+      "form": null,
+      "synonyms": [
+        "where"
+      ],
+      "ipa": "/ˈwɪðər/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~할지도 모른다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(수동) ~되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "driven": {
+      "lemma": "drive",
+      "pos": "verb",
+      "ko": "떠밀리다, 몰리다",
+      "form": "과거분사",
+      "synonyms": [
+        "pushed",
+        "carried"
+      ],
+      "ipa": "/ˈdrɪvən/"
+    },
+    "uncertain": {
+      "lemma": "uncertain",
+      "pos": "adjective",
+      "ko": "불확실한",
+      "form": null,
+      "synonyms": [
+        "unpredictable",
+        "doubtful"
+      ],
+      "ipa": "/ənˈsɜːrtən/"
+    },
+    "currents": {
+      "lemma": "current",
+      "pos": "noun",
+      "ko": "물결, 흐름",
+      "form": "복수형",
+      "synonyms": [
+        "streams",
+        "tides"
+      ],
+      "ipa": "/ˈkɜːrənts/"
+    },
+    "existence": {
+      "lemma": "existence",
+      "pos": "noun",
+      "ko": "삶, 존재",
+      "form": null,
+      "synonyms": [
+        "life",
+        "being"
+      ],
+      "ipa": "/ɛɡˈzɪstəns/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "whether": {
+      "lemma": "whether",
+      "pos": "conjunction",
+      "ko": "~인지 아닌지",
+      "form": null,
+      "ipa": "/ˈwɛðər/"
+    },
+    "ever": {
+      "lemma": "ever",
+      "pos": "adverb",
+      "ko": "언젠가, 과연",
+      "form": null,
+      "ipa": "/ˈɛvər/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "lot": {
+      "lemma": "lot",
+      "pos": "noun",
+      "ko": "운명, 팔자",
+      "form": null,
+      "synonyms": [
+        "fate",
+        "destiny"
+      ],
+      "ipa": "/lɑːt/"
+    },
+    "revisit": {
+      "lemma": "revisit",
+      "pos": "verb",
+      "ko": "다시 찾다",
+      "form": null,
+      "synonyms": [
+        "return to",
+        "go back to"
+      ],
+      "ipa": "/riˈvɪzɪt/"
+    },
+    "scenes": {
+      "lemma": "scene",
+      "pos": "noun",
+      "ko": "풍경, 장소",
+      "form": "복수형",
+      "synonyms": [
+        "places",
+        "sights"
+      ],
+      "ipa": "/siːnz/"
+    },
+    "childhood": {
+      "lemma": "childhood",
+      "pos": "noun",
+      "ko": "어린 시절",
+      "form": null,
+      "synonyms": [
+        "youth",
+        "boyhood"
+      ],
+      "ipa": "/ˈtʃaɪldˌhʊd/"
+    }
+  }
+}
