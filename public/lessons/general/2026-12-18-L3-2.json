@@ -1,0 +1,1840 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-18-L3-2",
+  "date": "2026-12-18",
+  "level": 3,
+  "title": "The Roads We Take",
+  "titleKo": "우리가 택하는 길",
+  "genre": "short-story",
+  "tags": [
+    "O. Henry",
+    "short-story",
+    "train robbery",
+    "Wild West"
+  ],
+  "source": {
+    "work": "Whirligigs (The Roads We Take)",
+    "author": "O. Henry",
+    "translator": null,
+    "year": 1910,
+    "edition": "Project Gutenberg #1595",
+    "url": "https://www.gutenberg.org/ebooks/1595",
+    "license": "public-domain",
+    "excerptNote": "'The Roads We Take'(「우리가 택하는 길」) 첫머리 1~4단락 (‘Twenty miles west of Tucson…’부터 ‘…dosing the express-car safe with dynamite.’까지, 235단어). 투손 서쪽 급수탑에 선 '선셋 특급' 열차를 밥 티드볼, '샤크' 다드슨, 존 빅 도그 세 강도가 습격해, 기관사를 총으로 위협하고 기관차를 떼어 낸 뒤 화물칸 금고를 다이너마이트로 터뜨리려는 장면. 'Indian' 같은 1900년대 초의 표현도 원문 그대로 두었다. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg1595.txt)에서 가져왔고 줄바꿈만 공백 하나로 이었다. 둥근 따옴표와 다섯째 문장의 쉼표 누락(‘attacking force the engineer’)도 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/whirligigs_1405_librivox/whirligigs_14_henry.mp3",
+    "mp3Low": "https://www.archive.org/download/whirligigs_1405_librivox/whirligigs_14_henry_64kb.mp3",
+    "pageUrl": "https://librivox.org/whirligigs-by-o-henry/",
+    "reader": "Richard Kilmer (1942-2022)",
+    "durationSec": 660,
+    "startSec": 15,
+    "endSec": 110,
+    "note": "LibriVox 'Whirligigs' 트랙 14 'The Roads We Take'(전체 11:00, 낭독 Richard Kilmer). 지문은 이야기 첫머리로 약 0:15~1:50 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 235,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "투손에서 서쪽으로 20마일 떨어진 곳에서 '선셋 특급'이 물을 싣기 위해 급수탑에 멈춰 섰다. 그 유명한 급행열차의 기관차는 물을 보충한 것 말고도, 자기에게 좋지 않은 몇 가지를 더 얻게 되었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4"
+      ],
+      "ko": "화부가 급수 호스를 내리고 있는 동안, 밥 티드볼과 '샤크' 다드슨, 그리고 존 빅 도그라 불리는 크리크족 혼혈 인디언이 기관차에 올라타, 들고 있던 총의 동그란 총구 세 개를 기관사에게 들이밀었다. 그 총구들이 일으킬 수 있는 일이 기관사에게 너무나 깊은 인상을 남겨서, 그는 '설마요!'라고 외칠 때 하는 몸짓처럼 두 손을 번쩍 들었다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s5",
+        "s6"
+      ],
+      "ko": "습격대의 우두머리인 샤크 다드슨의 짧고 단호한 명령에 따라 기관사는 땅으로 내려와 기관차와 탄수차를 열차에서 떼어 냈다. 그러자 석탄 위에 걸터앉은 존 빅 도그가 장난치듯 기관사와 화부에게 총 두 자루를 겨누고는, 기관차를 50야드 떨어진 곳으로 몰고 가서 거기서 다음 명령을 기다리라고 일렀다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "샤크 다드슨과 밥 티드볼은 승객 같은 질 낮은 광석은 굳이 방앗간에 넣어 빻을 가치도 없다고 여기고, 노다지 광맥 같은 화물칸으로 향했다. 그들이 보니 화물 담당 직원은 '선셋 특급'이 맑은 물보다 더 자극적이거나 위험한 것은 싣고 있지 않다고 믿으며 태평하게 있었다. 밥이 육연발 권총 손잡이로 그의 머리에서 그런 생각을 두들겨 내쫓는 동안, 샤크 다드슨은 벌써 화물칸 금고에 다이너마이트를 먹이고 있었다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Twenty miles west of Tucson, the “Sunset Express” stopped at a tank to take on water.",
+      "ko": "투손에서 서쪽으로 20마일 떨어진 곳에서 '선셋 특급'이 물을 싣기 위해 급수탑에 멈춰 섰다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Besides the aqueous addition the engine of that famous flyer acquired some other things that were not good for it.",
+      "ko": "그 유명한 급행열차의 기관차는 물을 보충한 것 말고도, 자기에게 좋지 않은 몇 가지를 더 얻게 되었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "While the fireman was lowering the feeding hose, Bob Tidball, “Shark” Dodson and a quarter-bred Creek Indian called John Big Dog climbed on the engine and showed the engineer three round orifices in pieces of ordnance that they carried.",
+      "ko": "화부가 급수 호스를 내리고 있는 동안, 밥 티드볼과 '샤크' 다드슨, 그리고 존 빅 도그라 불리는 크리크족 혼혈 인디언이 기관차에 올라타, 들고 있던 총의 동그란 총구 세 개를 기관사에게 들이밀었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "These orifices so impressed the engineer with their possibilities that he raised both hands in a gesture such as accompanies the ejaculation “Do tell!”",
+      "ko": "그 총구들이 일으킬 수 있는 일이 기관사에게 너무나 깊은 인상을 남겨서, 그는 '설마요!'라고 외칠 때 하는 몸짓처럼 두 손을 번쩍 들었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "At the crisp command of Shark Dodson, who was leader of the attacking force the engineer descended to the ground and uncoupled the engine and tender.",
+      "ko": "습격대의 우두머리인 샤크 다드슨의 짧고 단호한 명령에 따라 기관사는 땅으로 내려와 기관차와 탄수차를 열차에서 떼어 냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "Then John Big Dog, perched upon the coal, sportively held two guns upon the engine driver and the fireman, and suggested that they run the engine fifty yards away and there await further orders.",
+      "ko": "그러자 석탄 위에 걸터앉은 존 빅 도그가 장난치듯 기관사와 화부에게 총 두 자루를 겨누고는, 기관차를 50야드 떨어진 곳으로 몰고 가서 거기서 다음 명령을 기다리라고 일렀다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p4",
+      "en": "Shark Dodson and Bob Tidball, scorning to put such low-grade ore as the passengers through the mill, struck out for the rich pocket of the express car.",
+      "ko": "샤크 다드슨과 밥 티드볼은 승객 같은 질 낮은 광석은 굳이 방앗간에 넣어 빻을 가치도 없다고 여기고, 노다지 광맥 같은 화물칸으로 향했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "They found the messenger serene in the belief that the “Sunset Express” was taking on nothing more stimulating and dangerous than aqua pura.",
+      "ko": "그들이 보니 화물 담당 직원은 '선셋 특급'이 맑은 물보다 더 자극적이거나 위험한 것은 싣고 있지 않다고 믿으며 태평하게 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "While Bob was knocking this idea out of his head with the butt-end of his six-shooter Shark Dodson was already dosing the express-car safe with dynamite.",
+      "ko": "밥이 육연발 권총 손잡이로 그의 머리에서 그런 생각을 두들겨 내쫓는 동안, 샤크 다드슨은 벌써 화물칸 금고에 다이너마이트를 먹이고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "acquire",
+      "pos": "verb",
+      "meaningKo": "얻다, 손에 넣다",
+      "ipa": "/əˈkwaɪər/",
+      "synonyms": [
+        "gain",
+        "obtain",
+        "pick up"
+      ],
+      "matchText": "acquired",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She acquired a lot of experience at her first job.",
+        "ko": "그녀는 첫 직장에서 많은 경험을 얻었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "impress",
+      "pos": "verb",
+      "meaningKo": "깊은 인상을 주다, 감명을 주다",
+      "ipa": "/ɪmˈprɛs/",
+      "synonyms": [
+        "strike",
+        "affect",
+        "move"
+      ],
+      "matchText": "impressed",
+      "sentenceId": "s4",
+      "example": {
+        "en": "His honesty impressed everyone in the room.",
+        "ko": "그의 정직함은 방 안의 모든 사람에게 깊은 인상을 주었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "descend",
+      "pos": "verb",
+      "meaningKo": "내려오다, 내려가다",
+      "ipa": "/dɪˈsɛnd/",
+      "synonyms": [
+        "go down",
+        "climb down",
+        "get off"
+      ],
+      "matchText": "descended",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The pilot slowly descended to the runway.",
+        "ko": "조종사는 천천히 활주로로 내려왔다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "scorn",
+      "pos": "verb",
+      "meaningKo": "경멸하다, (하찮게 여겨) 거들떠보지 않다",
+      "ipa": "/skɔːrn/",
+      "synonyms": [
+        "despise",
+        "look down on",
+        "disdain"
+      ],
+      "matchText": "scorning",
+      "sentenceId": "s7",
+      "example": {
+        "en": "He scorned the easy job and wanted a real challenge.",
+        "ko": "그는 쉬운 일은 하찮게 여기고 진짜 도전을 원했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "serene",
+      "pos": "adjective",
+      "meaningKo": "평온한, 태평한",
+      "ipa": "/səˈriːn/",
+      "synonyms": [
+        "calm",
+        "peaceful",
+        "untroubled"
+      ],
+      "matchText": "serene",
+      "sentenceId": "s8",
+      "example": {
+        "en": "The lake looked serene in the morning light.",
+        "ko": "호수는 아침 햇살 속에서 평온해 보였다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "These orifices",
+          "role": "S",
+          "sub": false,
+          "ko": "이 총구들은"
+        },
+        {
+          "text": "so impressed",
+          "role": "V",
+          "sub": false,
+          "ko": "너무나 깊은 인상을 주었다"
+        },
+        {
+          "text": "the engineer",
+          "role": "O",
+          "sub": false,
+          "ko": "기관사에게"
+        },
+        {
+          "text": "with their possibilities",
+          "role": "M",
+          "sub": false,
+          "ko": "그것들이 일으킬 수 있는 일로"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그래서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "raised",
+          "role": "V",
+          "sub": true,
+          "ko": "들었다"
+        },
+        {
+          "text": "both hands",
+          "role": "O",
+          "sub": true,
+          "ko": "두 손을"
+        },
+        {
+          "text": "in a gesture",
+          "role": "M",
+          "sub": true,
+          "ko": "몸짓으로"
+        },
+        {
+          "text": "such as",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~와 같은"
+        },
+        {
+          "text": "accompanies",
+          "role": "V",
+          "sub": true,
+          "ko": "동반하는"
+        },
+        {
+          "text": "the ejaculation “Do tell!”",
+          "role": "S",
+          "sub": true,
+          "ko": "“설마요!”라는 외침이"
+        }
+      ],
+      "skeleton": "These orifices so impressed the engineer that he raised both hands",
+      "explanation": "so … that 구문: '너무 ~해서 …하다'. so가 impressed를 꾸미고, that 뒤에 그 결과(두 손을 들었다)가 온다. such as accompanies the ejaculation은 '그런 외침에 따라붙는 (몸짓)'이라는 뜻으로, 여기서 such as는 관계대명사처럼 쓰여 a gesture를 꾸민다. 총구를 '가능성'이라고 점잖게 표현한 것이 오 헨리식 유머다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "Then",
+          "role": "M",
+          "sub": false,
+          "ko": "그러자"
+        },
+        {
+          "text": "John Big Dog,",
+          "role": "S",
+          "sub": false,
+          "ko": "존 빅 도그는"
+        },
+        {
+          "text": "perched upon the coal,",
+          "role": "M",
+          "sub": false,
+          "ko": "석탄 위에 걸터앉아"
+        },
+        {
+          "text": "sportively",
+          "role": "M",
+          "sub": false,
+          "ko": "장난스럽게"
+        },
+        {
+          "text": "held",
+          "role": "V",
+          "sub": false,
+          "ko": "겨누었다"
+        },
+        {
+          "text": "two guns",
+          "role": "O",
+          "sub": false,
+          "ko": "총 두 자루를"
+        },
+        {
+          "text": "upon the engine driver and the fireman,",
+          "role": "M",
+          "sub": false,
+          "ko": "기관사와 화부에게"
+        },
+        {
+          "text": "and suggested",
+          "role": "V",
+          "sub": false,
+          "ko": "그리고 제안했다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~라고"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "run",
+          "role": "V",
+          "sub": true,
+          "ko": "몰고 가라"
+        },
+        {
+          "text": "the engine",
+          "role": "O",
+          "sub": true,
+          "ko": "기관차를"
+        },
+        {
+          "text": "fifty yards away",
+          "role": "M",
+          "sub": true,
+          "ko": "50야드 떨어진 곳으로"
+        },
+        {
+          "text": "and there await",
+          "role": "V",
+          "sub": true,
+          "ko": "그리고 거기서 기다리라"
+        },
+        {
+          "text": "further orders.",
+          "role": "O",
+          "sub": true,
+          "ko": "다음 명령을"
+        }
+      ],
+      "skeleton": "John Big Dog held two guns … and suggested that they run …",
+      "explanation": "동사 held와 suggested가 and로 이어진다. perched upon the coal은 주어를 설명하는 분사구('걸터앉은 채'). suggest that 뒤에는 '~해야 한다'는 뜻이 담겨 동사원형 run, await를 쓴다(should 생략). 총을 겨누면서 '제안'했다고 말하는 것도 반어적 유머다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "While",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는 동안"
+        },
+        {
+          "text": "Bob",
+          "role": "S",
+          "sub": true,
+          "ko": "밥이"
+        },
+        {
+          "text": "was knocking",
+          "role": "V",
+          "sub": true,
+          "ko": "두들겨 내쫓고 있었다"
+        },
+        {
+          "text": "this idea",
+          "role": "O",
+          "sub": true,
+          "ko": "이 생각을"
+        },
+        {
+          "text": "out of his head",
+          "role": "M",
+          "sub": true,
+          "ko": "그의 머리에서"
+        },
+        {
+          "text": "with the butt-end of his six-shooter",
+          "role": "M",
+          "sub": true,
+          "ko": "육연발 권총 손잡이로"
+        },
+        {
+          "text": "Shark Dodson",
+          "role": "S",
+          "sub": false,
+          "ko": "샤크 다드슨은"
+        },
+        {
+          "text": "was already dosing",
+          "role": "V",
+          "sub": false,
+          "ko": "벌써 먹이고 있었다"
+        },
+        {
+          "text": "the express-car safe",
+          "role": "O",
+          "sub": false,
+          "ko": "화물칸 금고에"
+        },
+        {
+          "text": "with dynamite.",
+          "role": "M",
+          "sub": false,
+          "ko": "다이너마이트를"
+        }
+      ],
+      "skeleton": "While Bob was knocking …, Shark Dodson was already dosing the safe",
+      "explanation": "While이 이끄는 부사절과 주절 모두 과거진행형(was -ing)이라 두 행동이 동시에 벌어지고 있음을 보여 준다. 원문에는 부사절 끝(six-shooter 뒤)에 쉼표가 없다. knock an idea out of one's head는 '생각을 머리에서 쫓아내다', dose A with B는 'A에 B를 (약처럼) 먹이다'."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "so + 동사/형용사 + that: 너무 ~해서 …하다",
+      "tags": [
+        "부사절",
+        "접속사"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "so impressed",
+        "that he raised both hands"
+      ],
+      "explanation": "so 뒤에 정도를 나타내는 말(여기서는 동사 impressed)을 두고, that 뒤에 그 결과를 쓴다. '총구가 기관사에게 너무 인상을 줘서 → 그가 두 손을 들었다'. 보통은 so + 형용사/부사 + that 형태가 많다.",
+      "example": {
+        "en": "The box was so heavy that I couldn’t lift it.",
+        "ko": "상자가 너무 무거워서 나는 들 수 없었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "과거진행형으로 동시 동작 나타내기",
+      "tags": [
+        "시제",
+        "접속사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "While Bob was knocking",
+        "was already dosing"
+      ],
+      "explanation": "was/were + -ing는 과거 어느 순간에 진행 중이던 일을 나타낸다. while(~하는 동안)과 함께 두 진행형을 나란히 쓰면 두 행동이 동시에 벌어졌다는 뜻이 된다. s3의 While the fireman was lowering도 같은 형태다.",
+      "example": {
+        "en": "While I was cooking, my sister was setting the table.",
+        "ko": "내가 요리하는 동안 언니는 상을 차리고 있었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "suggest that + 주어 + 동사원형",
+      "tags": [
+        "조동사",
+        "명사절"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "suggested that they run the engine"
+      ],
+      "explanation": "suggest(제안하다), insist, demand처럼 '~해야 한다'는 요구를 나타내는 동사 뒤 that절에서는 (should) + 동사원형을 쓴다. 그래서 과거 문장인데도 ran이 아니라 run, awaited가 아니라 await가 쓰였다.",
+      "example": {
+        "en": "The teacher suggested that we read one book a month.",
+        "ko": "선생님은 우리에게 한 달에 책 한 권을 읽으라고 제안하셨다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "twenty": {
+      "lemma": "twenty",
+      "pos": "number",
+      "ko": "20, 스물",
+      "form": null,
+      "ipa": "/ˈtwɛnti/"
+    },
+    "miles": {
+      "lemma": "mile",
+      "pos": "noun",
+      "ko": "마일 (약 1.6km)",
+      "form": "복수형",
+      "ipa": "/maɪlz/"
+    },
+    "west": {
+      "lemma": "west",
+      "pos": "adverb",
+      "ko": "서쪽으로",
+      "form": null,
+      "synonyms": [
+        "westward"
+      ],
+      "ipa": "/wɛst/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~에서",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "tucson": {
+      "lemma": "Tucson",
+      "pos": "proper-noun",
+      "ko": "투손 (미국 애리조나주의 도시)",
+      "form": null,
+      "ipa": "/ˈtuːˌsɑːn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "sunset": {
+      "lemma": "sunset",
+      "pos": "noun",
+      "ko": "해 질 녘 (열차 이름 '선셋 특급')",
+      "form": null,
+      "synonyms": [
+        "dusk"
+      ],
+      "ipa": "/ˈsʌnˌsɛt/"
+    },
+    "express": {
+      "lemma": "express",
+      "pos": "noun",
+      "ko": "급행열차 / (express car) 화물칸",
+      "form": null,
+      "synonyms": [
+        "fast train"
+      ],
+      "ipa": "/ɪkˈsprɛs/"
+    },
+    "stopped": {
+      "lemma": "stop",
+      "pos": "verb",
+      "ko": "멈췄다",
+      "form": "과거형",
+      "synonyms": [
+        "halted",
+        "paused"
+      ],
+      "ipa": "/stɑːpt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "tank": {
+      "lemma": "tank",
+      "pos": "noun",
+      "ko": "급수탑, 물탱크",
+      "form": null,
+      "synonyms": [
+        "water tower",
+        "reservoir"
+      ],
+      "ipa": "/tæŋk/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기 위해 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take on) 싣다, 받아들이다",
+      "form": null,
+      "synonyms": [
+        "load",
+        "receive"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "adverb",
+      "ko": "(take on) 실어",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물",
+      "form": null,
+      "ipa": "/ˈwɔːtər/"
+    },
+    "besides": {
+      "lemma": "besides",
+      "pos": "preposition",
+      "ko": "~ 말고도, ~ 외에",
+      "form": null,
+      "ipa": "/bɪˈsaɪdz/"
+    },
+    "aqueous": {
+      "lemma": "aqueous",
+      "pos": "adjective",
+      "ko": "물의, 물로 된",
+      "form": null,
+      "synonyms": [
+        "watery"
+      ],
+      "ipa": "/ˈeɪkwiəs/"
+    },
+    "addition": {
+      "lemma": "addition",
+      "pos": "noun",
+      "ko": "보충, 추가",
+      "form": null,
+      "synonyms": [
+        "supplement",
+        "increase"
+      ],
+      "ipa": "/əˈdɪʃən/"
+    },
+    "engine": {
+      "lemma": "engine",
+      "pos": "noun",
+      "ko": "기관차",
+      "form": null,
+      "synonyms": [
+        "locomotive"
+      ],
+      "ipa": "/ˈɛndʒən/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "그 / (관계대명사) ~하는",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "famous": {
+      "lemma": "famous",
+      "pos": "adjective",
+      "ko": "유명한",
+      "form": null,
+      "synonyms": [
+        "well-known",
+        "celebrated"
+      ],
+      "ipa": "/ˈfeɪməs/"
+    },
+    "flyer": {
+      "lemma": "flyer",
+      "pos": "noun",
+      "ko": "급행열차 (빠른 것)",
+      "form": null,
+      "synonyms": [
+        "express",
+        "speedster"
+      ],
+      "ipa": "/ˈflaɪər/"
+    },
+    "acquired": {
+      "lemma": "acquire",
+      "pos": "verb",
+      "ko": "얻었다",
+      "form": "과거형",
+      "synonyms": [
+        "gained",
+        "obtained"
+      ],
+      "ipa": "/əˈkwaɪərd/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "몇몇의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "things": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "것, 물건",
+      "form": "복수형",
+      "synonyms": [
+        "items",
+        "objects"
+      ],
+      "ipa": "/θɪŋz/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은, 이로운",
+      "form": null,
+      "synonyms": [
+        "beneficial",
+        "healthy"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~에게, ~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (기관차)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "conjunction",
+      "ko": "~하는 동안",
+      "form": null,
+      "ipa": "/waɪl/"
+    },
+    "fireman": {
+      "lemma": "fireman",
+      "pos": "noun",
+      "ko": "(기관차의) 화부",
+      "form": null,
+      "synonyms": [
+        "stoker"
+      ],
+      "ipa": "/ˈfaɪrmən/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(진행형) ~하고 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "lowering": {
+      "lemma": "lower",
+      "pos": "verb",
+      "ko": "내리다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "let down",
+        "drop"
+      ],
+      "ipa": "/ˈloʊərɪŋ/"
+    },
+    "feeding": {
+      "lemma": "feeding",
+      "pos": "adjective",
+      "ko": "공급하는, 급수용의",
+      "form": null,
+      "synonyms": [
+        "supply"
+      ],
+      "ipa": "/ˈfiːdɪŋ/"
+    },
+    "hose": {
+      "lemma": "hose",
+      "pos": "noun",
+      "ko": "호스",
+      "form": null,
+      "synonyms": [
+        "tube",
+        "pipe"
+      ],
+      "ipa": "/hoʊz/"
+    },
+    "bob": {
+      "lemma": "Bob",
+      "pos": "proper-noun",
+      "ko": "밥 (남자 이름)",
+      "form": null,
+      "ipa": "/bɑːb/"
+    },
+    "tidball": {
+      "lemma": "Tidball",
+      "pos": "proper-noun",
+      "ko": "티드볼 (성)",
+      "form": null,
+      "ipa": "/ˈtɪdˌbɔːl/"
+    },
+    "shark": {
+      "lemma": "Shark",
+      "pos": "proper-noun",
+      "ko": "샤크 (별명, '상어'라는 뜻)",
+      "form": null,
+      "ipa": "/ʃɑːrk/"
+    },
+    "dodson": {
+      "lemma": "Dodson",
+      "pos": "proper-noun",
+      "ko": "다드슨 (성)",
+      "form": null,
+      "ipa": "/ˈdɑːdsən/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "quarter-bred": {
+      "lemma": "quarter-bred",
+      "pos": "adjective",
+      "ko": "4분의 1 혈통의, 혼혈의",
+      "form": null,
+      "synonyms": [
+        "mixed-blood"
+      ],
+      "ipa": "/ˈkwɔːrtər-brɛd/"
+    },
+    "creek": {
+      "lemma": "Creek",
+      "pos": "proper-noun",
+      "ko": "크리크족 (미국 남동부 원주민)",
+      "form": null,
+      "ipa": "/kriːk/"
+    },
+    "indian": {
+      "lemma": "Indian",
+      "pos": "proper-noun",
+      "ko": "(아메리카) 인디언, 원주민",
+      "form": null,
+      "ipa": "/ˈɪndiən/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "~라고 불리는",
+      "form": "과거분사",
+      "synonyms": [
+        "named"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "john": {
+      "lemma": "John",
+      "pos": "proper-noun",
+      "ko": "존 (남자 이름)",
+      "form": null,
+      "ipa": "/dʒɑːn/"
+    },
+    "big": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "큰 (이름 '빅 도그'의 일부)",
+      "form": null,
+      "synonyms": [
+        "large"
+      ],
+      "ipa": "/bɪɡ/"
+    },
+    "dog": {
+      "lemma": "dog",
+      "pos": "noun",
+      "ko": "개 (이름 '빅 도그'의 일부)",
+      "form": null,
+      "ipa": "/dɔːɡ/"
+    },
+    "climbed": {
+      "lemma": "climb",
+      "pos": "verb",
+      "ko": "올라갔다",
+      "form": "과거형",
+      "synonyms": [
+        "mounted",
+        "scrambled"
+      ],
+      "ipa": "/klaɪmd/"
+    },
+    "showed": {
+      "lemma": "show",
+      "pos": "verb",
+      "ko": "보여 주었다",
+      "form": "과거형",
+      "synonyms": [
+        "displayed",
+        "presented"
+      ],
+      "ipa": "/ʃoʊd/"
+    },
+    "engineer": {
+      "lemma": "engineer",
+      "pos": "noun",
+      "ko": "기관사",
+      "form": null,
+      "synonyms": [
+        "engine driver"
+      ],
+      "ipa": "/ˈɛndʒəˈnɪr/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "3, 셋",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "adjective",
+      "ko": "둥근",
+      "form": null,
+      "synonyms": [
+        "circular"
+      ],
+      "ipa": "/raʊnd/"
+    },
+    "orifices": {
+      "lemma": "orifice",
+      "pos": "noun",
+      "ko": "구멍 (여기서는 총구)",
+      "form": "복수형",
+      "synonyms": [
+        "openings",
+        "holes"
+      ],
+      "ipa": "/ˈɔːrəfəsəz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에 있는, ~ 안의",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "ko": "(무기) 한 자루",
+      "form": "복수형",
+      "synonyms": [
+        "weapons"
+      ],
+      "ipa": "/ˈpiːsəz/"
+    },
+    "ordnance": {
+      "lemma": "ordnance",
+      "pos": "noun",
+      "ko": "무기, 화기",
+      "form": null,
+      "synonyms": [
+        "weapons",
+        "arms"
+      ],
+      "ipa": "/ˈɔːrdnəns/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "가지고 다녔다",
+      "form": "과거형",
+      "synonyms": [
+        "held",
+        "bore"
+      ],
+      "ipa": "/ˈkɛrid/"
+    },
+    "these": {
+      "lemma": "these",
+      "pos": "determiner",
+      "ko": "이것들의, 이",
+      "form": null,
+      "ipa": "/ðiːz/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "너무나, 그렇게",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "impressed": {
+      "lemma": "impress",
+      "pos": "verb",
+      "ko": "깊은 인상을 주었다",
+      "form": "과거형",
+      "synonyms": [
+        "struck",
+        "affected"
+      ],
+      "ipa": "/ˌɪmˈprɛst/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그것들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "possibilities": {
+      "lemma": "possibility",
+      "pos": "noun",
+      "ko": "가능성, 일어날 수 있는 일",
+      "form": "복수형",
+      "synonyms": [
+        "potential",
+        "prospects"
+      ],
+      "ipa": "/ˌpɑːsəˈbɪlətiz/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "ko": "들어 올렸다",
+      "form": "과거형",
+      "synonyms": [
+        "lifted",
+        "put up"
+      ],
+      "ipa": "/reɪzd/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "determiner",
+      "ko": "둘 다의",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": "복수형",
+      "ipa": "/hændz/"
+    },
+    "gesture": {
+      "lemma": "gesture",
+      "pos": "noun",
+      "ko": "몸짓",
+      "form": null,
+      "synonyms": [
+        "motion",
+        "signal"
+      ],
+      "ipa": "/ˈdʒɛstʃər/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "(such as) ~와 같은 / 그런",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "pronoun",
+      "ko": "(such as) ~하는 (것)",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "accompanies": {
+      "lemma": "accompany",
+      "pos": "verb",
+      "ko": "동반하다, 따라붙다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "go with",
+        "attend"
+      ],
+      "ipa": "/əˈkʌmpəniz/"
+    },
+    "ejaculation": {
+      "lemma": "ejaculation",
+      "pos": "noun",
+      "ko": "외침, 감탄의 말",
+      "form": null,
+      "synonyms": [
+        "exclamation",
+        "outcry"
+      ],
+      "ipa": "/iˌdʒækjuˈleɪʃən/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(Do tell!) 설마, 정말? (놀람)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "(Do tell!) 설마, 정말?",
+      "form": null,
+      "ipa": "/tɛl/"
+    },
+    "crisp": {
+      "lemma": "crisp",
+      "pos": "adjective",
+      "ko": "짧고 단호한",
+      "form": null,
+      "synonyms": [
+        "brisk",
+        "curt"
+      ],
+      "ipa": "/krɪsp/"
+    },
+    "command": {
+      "lemma": "command",
+      "pos": "noun",
+      "ko": "명령",
+      "form": null,
+      "synonyms": [
+        "order",
+        "instruction"
+      ],
+      "ipa": "/kəˈmænd/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~인 사람",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "leader": {
+      "lemma": "leader",
+      "pos": "noun",
+      "ko": "우두머리, 지도자",
+      "form": null,
+      "synonyms": [
+        "chief",
+        "head"
+      ],
+      "ipa": "/ˈliːdər/"
+    },
+    "attacking": {
+      "lemma": "attack",
+      "pos": "adjective",
+      "ko": "습격하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "assaulting"
+      ],
+      "ipa": "/əˈtækɪŋ/"
+    },
+    "force": {
+      "lemma": "force",
+      "pos": "noun",
+      "ko": "무리, 부대",
+      "form": null,
+      "synonyms": [
+        "band",
+        "group"
+      ],
+      "ipa": "/fɔːrs/"
+    },
+    "descended": {
+      "lemma": "descend",
+      "pos": "verb",
+      "ko": "내려왔다",
+      "form": "과거형",
+      "synonyms": [
+        "climbed down",
+        "got down"
+      ],
+      "ipa": "/dɪˈsɛndəd/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅, 지면",
+      "form": null,
+      "synonyms": [
+        "earth",
+        "land"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "uncoupled": {
+      "lemma": "uncouple",
+      "pos": "verb",
+      "ko": "(연결을) 떼어 냈다",
+      "form": "과거형",
+      "synonyms": [
+        "detached",
+        "unhooked"
+      ],
+      "ipa": null
+    },
+    "tender": {
+      "lemma": "tender",
+      "pos": "noun",
+      "ko": "탄수차 (기관차 뒤의 석탄·물 칸)",
+      "form": null,
+      "synonyms": [
+        "coal car"
+      ],
+      "ipa": "/ˈtɛndər/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러자, 그다음",
+      "form": null,
+      "ipa": "/ðɛn/"
+    },
+    "perched": {
+      "lemma": "perch",
+      "pos": "verb",
+      "ko": "걸터앉은",
+      "form": "과거분사",
+      "synonyms": [
+        "sat",
+        "roosted"
+      ],
+      "ipa": "/pɜːrtʃt/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에게",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "coal": {
+      "lemma": "coal",
+      "pos": "noun",
+      "ko": "석탄",
+      "form": null,
+      "ipa": "/koʊl/"
+    },
+    "sportively": {
+      "lemma": "sportively",
+      "pos": "adverb",
+      "ko": "장난스럽게",
+      "form": null,
+      "synonyms": [
+        "playfully",
+        "jokingly"
+      ],
+      "ipa": null
+    },
+    "held": {
+      "lemma": "hold",
+      "pos": "verb",
+      "ko": "(총을) 겨누었다",
+      "form": "과거형",
+      "synonyms": [
+        "pointed",
+        "aimed"
+      ],
+      "ipa": "/hɛld/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "2, 둘",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "guns": {
+      "lemma": "gun",
+      "pos": "noun",
+      "ko": "총",
+      "form": "복수형",
+      "synonyms": [
+        "pistols",
+        "firearms"
+      ],
+      "ipa": "/ɡʌnz/"
+    },
+    "driver": {
+      "lemma": "driver",
+      "pos": "noun",
+      "ko": "운전사 (engine driver: 기관사)",
+      "form": null,
+      "synonyms": [
+        "operator"
+      ],
+      "ipa": "/ˈdraɪvər/"
+    },
+    "suggested": {
+      "lemma": "suggest",
+      "pos": "verb",
+      "ko": "제안했다, 일렀다",
+      "form": "과거형",
+      "synonyms": [
+        "proposed",
+        "advised"
+      ],
+      "ipa": "/səˈdʒɛstɪd/"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "(기계를) 몰다, 운전하다",
+      "form": null,
+      "synonyms": [
+        "drive",
+        "operate"
+      ],
+      "ipa": "/rʌn/"
+    },
+    "fifty": {
+      "lemma": "fifty",
+      "pos": "number",
+      "ko": "50, 쉰",
+      "form": null,
+      "ipa": "/ˈfɪfti/"
+    },
+    "yards": {
+      "lemma": "yard",
+      "pos": "noun",
+      "ko": "야드 (약 0.9m)",
+      "form": "복수형",
+      "ipa": "/jɑːrdz/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "떨어져",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기서",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "await": {
+      "lemma": "await",
+      "pos": "verb",
+      "ko": "기다리다",
+      "form": null,
+      "synonyms": [
+        "wait for",
+        "expect"
+      ],
+      "ipa": "/əˈweɪt/"
+    },
+    "further": {
+      "lemma": "further",
+      "pos": "adjective",
+      "ko": "추가의, 다음의",
+      "form": null,
+      "synonyms": [
+        "more",
+        "additional"
+      ],
+      "ipa": "/ˈfɜːrðər/"
+    },
+    "orders": {
+      "lemma": "order",
+      "pos": "noun",
+      "ko": "명령",
+      "form": "복수형",
+      "synonyms": [
+        "instructions",
+        "commands"
+      ],
+      "ipa": "/ˈɔːrdərz/"
+    },
+    "scorning": {
+      "lemma": "scorn",
+      "pos": "verb",
+      "ko": "하찮게 여기다, 경멸하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "despising",
+        "disdaining"
+      ],
+      "ipa": null
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "(put ~ through the mill) 방앗간에 넣어 빻다",
+      "form": null,
+      "synonyms": [
+        "place"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "low-grade": {
+      "lemma": "low-grade",
+      "pos": "adjective",
+      "ko": "질 낮은, 저품위의",
+      "form": null,
+      "synonyms": [
+        "inferior",
+        "poor-quality"
+      ],
+      "ipa": "/loʊ-ɡreɪd/"
+    },
+    "ore": {
+      "lemma": "ore",
+      "pos": "noun",
+      "ko": "광석",
+      "form": null,
+      "synonyms": [
+        "mineral",
+        "rock"
+      ],
+      "ipa": "/ɔːr/"
+    },
+    "passengers": {
+      "lemma": "passenger",
+      "pos": "noun",
+      "ko": "승객",
+      "form": "복수형",
+      "synonyms": [
+        "travelers",
+        "riders"
+      ],
+      "ipa": "/ˈpæsəndʒərz/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 통과하여",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "mill": {
+      "lemma": "mill",
+      "pos": "noun",
+      "ko": "(광석을 빻는) 방앗간, 제분소",
+      "form": null,
+      "synonyms": [
+        "grinder",
+        "factory"
+      ],
+      "ipa": "/mɪl/"
+    },
+    "struck": {
+      "lemma": "strike",
+      "pos": "verb",
+      "ko": "(strike out for) ~을 향해 나아갔다",
+      "form": "과거형",
+      "synonyms": [
+        "headed"
+      ],
+      "ipa": "/strʌk/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(strike out) 힘차게 나서",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "rich": {
+      "lemma": "rich",
+      "pos": "adjective",
+      "ko": "풍부한, 값진",
+      "form": null,
+      "synonyms": [
+        "abundant",
+        "valuable"
+      ],
+      "ipa": "/rɪtʃ/"
+    },
+    "pocket": {
+      "lemma": "pocket",
+      "pos": "noun",
+      "ko": "(광물이 몰려 있는) 광맥, 노다지",
+      "form": null,
+      "synonyms": [
+        "deposit",
+        "lode"
+      ],
+      "ipa": "/ˈpɑːkət/"
+    },
+    "car": {
+      "lemma": "car",
+      "pos": "noun",
+      "ko": "(열차의) 칸, 차량",
+      "form": null,
+      "synonyms": [
+        "carriage",
+        "wagon"
+      ],
+      "ipa": "/kɑːr/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "알게 되었다, 발견했다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "messenger": {
+      "lemma": "messenger",
+      "pos": "noun",
+      "ko": "(화물칸) 수송 담당 직원",
+      "form": null,
+      "synonyms": [
+        "courier",
+        "guard"
+      ],
+      "ipa": "/ˈmɛsəndʒər/"
+    },
+    "serene": {
+      "lemma": "serene",
+      "pos": "adjective",
+      "ko": "평온한, 태평한",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "untroubled"
+      ],
+      "ipa": "/səˈriːn/"
+    },
+    "belief": {
+      "lemma": "belief",
+      "pos": "noun",
+      "ko": "믿음",
+      "form": null,
+      "synonyms": [
+        "conviction",
+        "faith"
+      ],
+      "ipa": "/bɪˈliːf/"
+    },
+    "taking": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "싣고 있다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "loading"
+      ],
+      "ipa": "/ˈteɪkɪŋ/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "stimulating": {
+      "lemma": "stimulating",
+      "pos": "adjective",
+      "ko": "자극적인",
+      "form": null,
+      "synonyms": [
+        "exciting",
+        "thrilling"
+      ],
+      "ipa": "/ˈstɪmjəˌleɪtɪŋ/"
+    },
+    "dangerous": {
+      "lemma": "dangerous",
+      "pos": "adjective",
+      "ko": "위험한",
+      "form": null,
+      "synonyms": [
+        "risky",
+        "hazardous"
+      ],
+      "ipa": "/ˈdeɪndʒərəs/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "aqua": {
+      "lemma": "aqua",
+      "pos": "noun",
+      "ko": "(라틴어 aqua pura) 물",
+      "form": null,
+      "ipa": "/ˈækwə/"
+    },
+    "pura": {
+      "lemma": "pura",
+      "pos": "adjective",
+      "ko": "(라틴어 aqua pura) 맑은, 깨끗한",
+      "form": null,
+      "ipa": "/ˈpʊrə/"
+    },
+    "knocking": {
+      "lemma": "knock",
+      "pos": "verb",
+      "ko": "두들겨 내쫓다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "beating",
+        "hitting"
+      ],
+      "ipa": "/ˈnɑːkɪŋ/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "idea": {
+      "lemma": "idea",
+      "pos": "noun",
+      "ko": "생각",
+      "form": null,
+      "synonyms": [
+        "notion",
+        "thought"
+      ],
+      "ipa": "/aɪˈdiːə/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리",
+      "form": null,
+      "synonyms": [
+        "skull"
+      ],
+      "ipa": "/hɛd/"
+    },
+    "butt-end": {
+      "lemma": "butt-end",
+      "pos": "noun",
+      "ko": "(총의) 개머리, 손잡이 끝",
+      "form": null,
+      "synonyms": [
+        "handle",
+        "grip"
+      ],
+      "ipa": "/bʌt-ɛnd/"
+    },
+    "six-shooter": {
+      "lemma": "six-shooter",
+      "pos": "noun",
+      "ko": "육연발 권총",
+      "form": null,
+      "synonyms": [
+        "revolver",
+        "pistol"
+      ],
+      "ipa": "/sɪks-ˈʃuːtər/"
+    },
+    "already": {
+      "lemma": "already",
+      "pos": "adverb",
+      "ko": "벌써, 이미",
+      "form": null,
+      "synonyms": [
+        "by then"
+      ],
+      "ipa": "/ɔlˈrɛdi/"
+    },
+    "dosing": {
+      "lemma": "dose",
+      "pos": "verb",
+      "ko": "(약처럼) 먹이다, 넣다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "treating",
+        "feeding"
+      ],
+      "ipa": "/ˈdoʊsɪŋ/"
+    },
+    "express-car": {
+      "lemma": "express car",
+      "pos": "noun",
+      "ko": "(열차의) 화물칸, 귀중품 수송칸",
+      "form": null,
+      "synonyms": [
+        "freight car"
+      ],
+      "ipa": "/ɪkˈsprɛs-kɑːr/"
+    },
+    "safe": {
+      "lemma": "safe",
+      "pos": "noun",
+      "ko": "금고",
+      "form": null,
+      "synonyms": [
+        "vault",
+        "strongbox"
+      ],
+      "ipa": "/seɪf/"
+    },
+    "dynamite": {
+      "lemma": "dynamite",
+      "pos": "noun",
+      "ko": "다이너마이트",
+      "form": null,
+      "synonyms": [
+        "explosive"
+      ],
+      "ipa": "/ˈdaɪnəˌmaɪt/"
+    }
+  }
+}
