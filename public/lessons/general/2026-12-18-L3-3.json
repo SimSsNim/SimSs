@@ -1,0 +1,1961 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-18-L3-3",
+  "date": "2026-12-18",
+  "level": 3,
+  "title": "Mowgli’s Brothers",
+  "titleKo": "모글리의 형제들",
+  "genre": "short-story",
+  "tags": [
+    "Kipling",
+    "The Jungle Book",
+    "short-story",
+    "animals"
+  ],
+  "source": {
+    "work": "The Jungle Book (Mowgli’s Brothers)",
+    "author": "Rudyard Kipling",
+    "translator": null,
+    "year": 1894,
+    "edition": "Project Gutenberg #236",
+    "url": "https://www.gutenberg.org/ebooks/236",
+    "license": "public-domain",
+    "excerptNote": "『정글북』 첫 이야기 'Mowgli’s Brothers'(「모글리의 형제들」)에서 머리글 시(詩)를 뺀 본문 첫 두 단락 (‘It was seven o’clock of a very warm evening…’부터 ‘…the madness--and run.’까지, 243단어). 시오니 언덕의 늑대 굴에서 아버지 늑대가 사냥하러 나서려는데, 남의 비위를 맞추며 말썽을 일으키는 자칼 타바키가 찾아오는 장면. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg236.txt)에서 가져왔고 줄바꿈만 공백 하나로 이었다. 줄표(--)와 둥근 따옴표는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/jungle_book_mh_0808_librivox/junglebook_kipling_01.mp3",
+    "mp3Low": "https://www.archive.org/download/jungle_book_mh_0808_librivox/junglebook_kipling_01_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-jungle-book-by-rudyard-kipling/",
+    "reader": "Meredith Hughes",
+    "durationSec": 1206,
+    "startSec": 40,
+    "endSec": 145,
+    "note": "LibriVox 'The Jungle Book' (Version 1) 트랙 1 'Mowgli’s Brothers (part 1)'(전체 20:06, 낭독 Meredith Hughes, PG #236 판). 머리글 시 다음, 약 0:40~2:25 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 243,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "시오니 언덕의 무척 따뜻한 저녁 일곱 시, 아버지 늑대는 낮잠에서 깨어나 몸을 긁고 하품을 한 뒤, 발끝에 남은 졸음을 떨쳐 내려고 앞발을 하나씩 쭉 폈다. 어머니 늑대는 뒹굴며 낑낑대는 새끼 네 마리 위에 커다란 회색 코를 걸치고 누워 있었고, 달빛이 그들 모두가 사는 굴 입구로 비쳐 들었다. “어흐!” 아버지 늑대가 말했다. “다시 사냥할 시간이군.” 그가 언덕 아래로 막 뛰어내리려던 참에, 꼬리가 덥수룩한 작은 그림자 하나가 문턱을 넘어와 낑낑거리며 말했다. “행운이 함께하기를, 오, 늑대의 우두머리시여. 그리고 고귀한 자제분들에게도 행운과 튼튼하고 하얀 이빨이 함께하기를. 그래서 이 세상의 굶주린 자들을 결코 잊지 않으시기를.”"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "그것은 자칼, 곧 '접시 핥는 놈' 타바키였다. 인도의 늑대들은 타바키를 경멸하는데, 그가 여기저기 돌아다니며 말썽을 일으키고, 고자질을 하고, 마을 쓰레기 더미에서 넝마와 가죽 조각을 주워 먹기 때문이다. 하지만 늑대들은 그를 두려워하기도 한다. 타바키는 정글의 누구보다도 미치기 쉬운데, 그렇게 되면 자기가 누군가를 두려워했다는 사실조차 잊고 숲을 내달리며 앞길에 있는 것은 무엇이든 물어뜯기 때문이다. 꼬마 타바키가 미치면 호랑이조차 달아나 숨는다. 광기는 야생 동물에게 닥칠 수 있는 가장 수치스러운 일이기 때문이다. 우리는 그것을 공수병이라고 부르지만, 그들은 '데와니', 즉 '광기'라고 부르며 달아난다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "It was seven o’clock of a very warm evening in the Seeonee hills when Father Wolf woke up from his day’s rest, scratched himself, yawned, and spread out his paws one after the other to get rid of the sleepy feeling in their tips.",
+      "ko": "시오니 언덕의 무척 따뜻한 저녁 일곱 시, 아버지 늑대는 낮잠에서 깨어나 몸을 긁고 하품을 한 뒤, 발끝에 남은 졸음을 떨쳐 내려고 앞발을 하나씩 쭉 폈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Mother Wolf lay with her big gray nose dropped across her four tumbling, squealing cubs, and the moon shone into the mouth of the cave where they all lived.",
+      "ko": "어머니 늑대는 뒹굴며 낑낑대는 새끼 네 마리 위에 커다란 회색 코를 걸치고 누워 있었고, 달빛이 그들 모두가 사는 굴 입구로 비쳐 들었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "“Augrh!” said Father Wolf.",
+      "ko": "“어흐!” 아버지 늑대가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "“It is time to hunt again.”",
+      "ko": "“다시 사냥할 시간이군.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "He was going to spring down hill when a little shadow with a bushy tail crossed the threshold and whined: “Good luck go with you, O Chief of the Wolves.",
+      "ko": "그가 언덕 아래로 막 뛰어내리려던 참에, 꼬리가 덥수룩한 작은 그림자 하나가 문턱을 넘어와 낑낑거리며 말했다. “행운이 함께하기를, 오, 늑대의 우두머리시여.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "And good luck and strong white teeth go with noble children that they may never forget the hungry in this world.”",
+      "ko": "그리고 고귀한 자제분들에게도 행운과 튼튼하고 하얀 이빨이 함께하기를. 그래서 이 세상의 굶주린 자들을 결코 잊지 않으시기를.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "It was the jackal--Tabaqui, the Dish-licker--and the wolves of India despise Tabaqui because he runs about making mischief, and telling tales, and eating rags and pieces of leather from the village rubbish-heaps.",
+      "ko": "그것은 자칼, 곧 '접시 핥는 놈' 타바키였다. 인도의 늑대들은 타바키를 경멸하는데, 그가 여기저기 돌아다니며 말썽을 일으키고, 고자질을 하고, 마을 쓰레기 더미에서 넝마와 가죽 조각을 주워 먹기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "But they are afraid of him too, because Tabaqui, more than anyone else in the jungle, is apt to go mad, and then he forgets that he was ever afraid of anyone, and runs through the forest biting everything in his way.",
+      "ko": "하지만 늑대들은 그를 두려워하기도 한다. 타바키는 정글의 누구보다도 미치기 쉬운데, 그렇게 되면 자기가 누군가를 두려워했다는 사실조차 잊고 숲을 내달리며 앞길에 있는 것은 무엇이든 물어뜯기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "Even the tiger runs and hides when little Tabaqui goes mad, for madness is the most disgraceful thing that can overtake a wild creature.",
+      "ko": "꼬마 타바키가 미치면 호랑이조차 달아나 숨는다. 광기는 야생 동물에게 닥칠 수 있는 가장 수치스러운 일이기 때문이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p2",
+      "en": "We call it hydrophobia, but they call it dewanee--the madness--and run.",
+      "ko": "우리는 그것을 공수병이라고 부르지만, 그들은 '데와니', 즉 '광기'라고 부르며 달아난다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "get rid of",
+      "pos": "phrasal-verb",
+      "meaningKo": "~을 없애다, 떨쳐 버리다",
+      "ipa": "/ɡɛt rɪd ʌv/",
+      "synonyms": [
+        "remove",
+        "shake off",
+        "eliminate"
+      ],
+      "matchText": "get rid of",
+      "sentenceId": "s1",
+      "example": {
+        "en": "I drank some coffee to get rid of my sleepiness.",
+        "ko": "나는 졸음을 쫓으려고 커피를 마셨다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "threshold",
+      "pos": "noun",
+      "meaningKo": "문지방, 문턱",
+      "ipa": "/ˈθrɛʃhoʊld/",
+      "synonyms": [
+        "doorway",
+        "entrance",
+        "doorstep"
+      ],
+      "matchText": "threshold",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The cat stopped at the threshold and looked inside.",
+        "ko": "고양이는 문턱에서 멈춰 안을 들여다보았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "despise",
+      "pos": "verb",
+      "meaningKo": "경멸하다, 몹시 싫어하다",
+      "ipa": "/dɪˈspaɪz/",
+      "synonyms": [
+        "look down on",
+        "scorn",
+        "hate"
+      ],
+      "matchText": "despise",
+      "sentenceId": "s7",
+      "example": {
+        "en": "She despises people who lie to their friends.",
+        "ko": "그녀는 친구에게 거짓말하는 사람을 경멸한다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "make mischief",
+      "pos": "phrase",
+      "meaningKo": "말썽을 일으키다, 이간질하다",
+      "ipa": "/meɪk ˈmɪstʃɪf/",
+      "synonyms": [
+        "cause trouble",
+        "stir up trouble"
+      ],
+      "matchText": "making mischief",
+      "sentenceId": "s7",
+      "example": {
+        "en": "The twins love making mischief when their parents are out.",
+        "ko": "쌍둥이는 부모님이 외출하면 말썽 부리는 것을 좋아한다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "be apt to",
+      "pos": "phrase",
+      "meaningKo": "~하기 쉽다, ~하는 경향이 있다",
+      "ipa": "/bi æpt tuː/",
+      "synonyms": [
+        "be likely to",
+        "tend to",
+        "be prone to"
+      ],
+      "matchText": "is apt to",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Young children are apt to catch colds in winter.",
+        "ko": "어린아이들은 겨울에 감기에 걸리기 쉽다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "It",
+          "role": "S",
+          "sub": false,
+          "ko": "(때를 나타내는) 그것은"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~이었다"
+        },
+        {
+          "text": "seven o’clock of a very warm evening",
+          "role": "C",
+          "sub": false,
+          "ko": "무척 따뜻한 저녁 일곱 시"
+        },
+        {
+          "text": "in the Seeonee hills",
+          "role": "M",
+          "sub": false,
+          "ko": "시오니 언덕에서"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "Father Wolf",
+          "role": "S",
+          "sub": true,
+          "ko": "아버지 늑대가"
+        },
+        {
+          "text": "woke up",
+          "role": "V",
+          "sub": true,
+          "ko": "깨어났다"
+        },
+        {
+          "text": "from his day’s rest,",
+          "role": "M",
+          "sub": true,
+          "ko": "낮잠에서"
+        },
+        {
+          "text": "scratched",
+          "role": "V",
+          "sub": true,
+          "ko": "긁었다"
+        },
+        {
+          "text": "himself,",
+          "role": "O",
+          "sub": true,
+          "ko": "자기 몸을"
+        },
+        {
+          "text": "yawned,",
+          "role": "V",
+          "sub": true,
+          "ko": "하품했다"
+        },
+        {
+          "text": "and spread out",
+          "role": "V",
+          "sub": true,
+          "ko": "그리고 쭉 폈다"
+        },
+        {
+          "text": "his paws",
+          "role": "O",
+          "sub": true,
+          "ko": "앞발을"
+        },
+        {
+          "text": "one after the other",
+          "role": "M",
+          "sub": true,
+          "ko": "하나씩 차례로"
+        },
+        {
+          "text": "to get rid of the sleepy feeling in their tips.",
+          "role": "M",
+          "sub": true,
+          "ko": "발끝의 졸린 느낌을 떨쳐 내려고"
+        }
+      ],
+      "skeleton": "It was seven o’clock … when Father Wolf woke up, scratched, yawned, and spread out",
+      "explanation": "It was + 시각 + when …은 '~시였는데, 그때 …했다'라는 이야기의 첫머리 공식이다. when절 안에서 woke up, scratched, yawned, spread out 네 동사가 나란히 이어져 잠에서 깨는 늑대의 동작을 차례로 보여 준다. 끝의 to get rid of …는 목적('~하려고')을 나타내는 to부정사."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "He",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "was going to spring",
+          "role": "V",
+          "sub": false,
+          "ko": "막 뛰어내리려던 참이었다"
+        },
+        {
+          "text": "down hill",
+          "role": "M",
+          "sub": false,
+          "ko": "언덕 아래로"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그때"
+        },
+        {
+          "text": "a little shadow",
+          "role": "S",
+          "sub": true,
+          "ko": "작은 그림자 하나가"
+        },
+        {
+          "text": "with a bushy tail",
+          "role": "M",
+          "sub": true,
+          "ko": "덥수룩한 꼬리를 가진"
+        },
+        {
+          "text": "crossed",
+          "role": "V",
+          "sub": true,
+          "ko": "넘었다"
+        },
+        {
+          "text": "the threshold",
+          "role": "O",
+          "sub": true,
+          "ko": "문턱을"
+        },
+        {
+          "text": "and whined:",
+          "role": "V",
+          "sub": true,
+          "ko": "그리고 낑낑대며 말했다"
+        },
+        {
+          "text": "“Good luck",
+          "role": "S",
+          "sub": false,
+          "ko": "행운이"
+        },
+        {
+          "text": "go",
+          "role": "V",
+          "sub": false,
+          "ko": "함께하기를"
+        },
+        {
+          "text": "with you,",
+          "role": "M",
+          "sub": false,
+          "ko": "당신과"
+        },
+        {
+          "text": "O Chief of the Wolves.",
+          "role": "M",
+          "sub": false,
+          "ko": "오, 늑대의 우두머리시여"
+        }
+      ],
+      "skeleton": "He was going to spring … when a little shadow crossed … and whined",
+      "explanation": "was going to + 동사원형 + when …은 '막 ~하려던 참에 …했다'는 뜻. 갑작스러운 등장을 강조한다. Good luck go with you는 '행운이 함께하기를'이라는 기원문으로, 동사 go가 원형인 것은 May good luck go with you에서 may가 빠진 형태이기 때문이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "Even the tiger",
+          "role": "S",
+          "sub": false,
+          "ko": "호랑이조차"
+        },
+        {
+          "text": "runs and hides",
+          "role": "V",
+          "sub": false,
+          "ko": "달아나 숨는다"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "little Tabaqui",
+          "role": "S",
+          "sub": true,
+          "ko": "꼬마 타바키가"
+        },
+        {
+          "text": "goes",
+          "role": "V",
+          "sub": true,
+          "ko": "되다"
+        },
+        {
+          "text": "mad,",
+          "role": "C",
+          "sub": true,
+          "ko": "미친"
+        },
+        {
+          "text": "for",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "madness",
+          "role": "S",
+          "sub": false,
+          "ko": "광기는"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "이다"
+        },
+        {
+          "text": "the most disgraceful thing",
+          "role": "C",
+          "sub": false,
+          "ko": "가장 수치스러운 일"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는"
+        },
+        {
+          "text": "can overtake",
+          "role": "V",
+          "sub": true,
+          "ko": "닥칠 수 있는"
+        },
+        {
+          "text": "a wild creature.",
+          "role": "O",
+          "sub": true,
+          "ko": "야생 동물에게"
+        }
+      ],
+      "skeleton": "Even the tiger runs and hides …, for madness is the most disgraceful thing",
+      "explanation": "for가 문장 중간에서 접속사로 쓰이면 '왜냐하면 ~이니까'라는 뜻으로 앞 내용의 이유를 덧붙인다. go mad는 '미치다'(go + 형용사 = ~한 상태가 되다). that can overtake a wild creature가 thing을 꾸미는 관계절이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "was going to + 동사원형 ~ when …: 막 ~하려던 참에",
+      "tags": [
+        "시제",
+        "접속사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "was going to spring",
+        "when a little shadow"
+      ],
+      "explanation": "was going to는 과거에 '~하려고 했다'는 계획이나 직전 상황을 나타낸다. 뒤에 when절을 붙이면 '막 ~하려는데 그때 …가 일어났다'라는 뜻이 되어, 예상치 못한 사건이 끼어드는 장면을 만든다.",
+      "example": {
+        "en": "I was going to leave when the phone rang.",
+        "ko": "막 나가려는데 전화가 울렸다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "기원문: (May) + 주어 + 동사원형",
+      "tags": [
+        "조동사",
+        "어순"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "good luck and strong white teeth go with noble children",
+        "that they may never forget"
+      ],
+      "explanation": "Good luck go with you처럼 동사원형이 오는 것은 '~하기를 빈다'는 기원문이기 때문이다(May가 생략됨). 뒤의 that they may never forget은 '~하도록'이라는 목적의 that절로, may와 함께 바라는 결과를 나타낸다.",
+      "example": {
+        "en": "God bless you.",
+        "ko": "신의 축복이 있기를."
+      },
+      "note": "s5의 “Good luck go with you”도 같은 형태다."
+    },
+    {
+      "id": "g3",
+      "title": "최상급 + that 관계절",
+      "tags": [
+        "비교",
+        "관계사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "the most disgraceful thing that can overtake a wild creature"
+      ],
+      "explanation": "the most + 형용사(최상급) 뒤에 오는 명사를 꾸밀 때는 관계대명사로 which보다 that을 주로 쓴다. '야생 동물에게 닥칠 수 있는 (모든 일 중) 가장 수치스러운 일'이라는 뜻.",
+      "example": {
+        "en": "This is the best movie that I have ever seen.",
+        "ko": "이것은 내가 지금까지 본 영화 중 최고다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "(시간·상황을 나타내는) 그것 / 그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "seven": {
+      "lemma": "seven",
+      "pos": "number",
+      "ko": "7, 일곱",
+      "form": null,
+      "ipa": "/ˈsɛvən/"
+    },
+    "o'clock": {
+      "lemma": "o'clock",
+      "pos": "adverb",
+      "ko": "~시 (정각)",
+      "form": null,
+      "ipa": "/əˈklɑːk/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "ko": "따뜻한",
+      "form": null,
+      "synonyms": [
+        "mild",
+        "balmy"
+      ],
+      "ipa": "/wɔːrm/"
+    },
+    "evening": {
+      "lemma": "evening",
+      "pos": "noun",
+      "ko": "저녁",
+      "form": null,
+      "synonyms": [
+        "dusk",
+        "nightfall"
+      ],
+      "ipa": "/ˈiːvnɪŋ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "seeonee": {
+      "lemma": "Seeonee",
+      "pos": "proper-noun",
+      "ko": "시오니 (인도의 언덕 지명)",
+      "form": null,
+      "ipa": "/siˈoʊni/"
+    },
+    "hills": {
+      "lemma": "hill",
+      "pos": "noun",
+      "ko": "언덕",
+      "form": "복수형",
+      "synonyms": [
+        "slopes",
+        "heights"
+      ],
+      "ipa": "/hɪlz/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "father": {
+      "lemma": "father",
+      "pos": "noun",
+      "ko": "아버지 (Father Wolf: 아버지 늑대)",
+      "form": null,
+      "synonyms": [
+        "dad"
+      ],
+      "ipa": "/ˈfɑːðər/"
+    },
+    "wolf": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대",
+      "form": null,
+      "ipa": "/wʊlf/"
+    },
+    "woke": {
+      "lemma": "wake",
+      "pos": "verb",
+      "ko": "(wake up) 깨어났다",
+      "form": "과거형",
+      "synonyms": [
+        "awoke",
+        "stirred"
+      ],
+      "ipa": "/woʊk/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(wake up) 깨어",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "day's": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "낮의, 하루의",
+      "form": "소유격",
+      "synonyms": [
+        "daytime"
+      ],
+      "ipa": "/deɪz/"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "noun",
+      "ko": "휴식, 잠",
+      "form": null,
+      "synonyms": [
+        "sleep",
+        "nap"
+      ],
+      "ipa": "/rɛst/"
+    },
+    "scratched": {
+      "lemma": "scratch",
+      "pos": "verb",
+      "ko": "긁었다",
+      "form": "과거형",
+      "synonyms": [
+        "rubbed",
+        "scraped"
+      ],
+      "ipa": "/skrætʃt/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "yawned": {
+      "lemma": "yawn",
+      "pos": "verb",
+      "ko": "하품했다",
+      "form": "과거형",
+      "synonyms": [
+        "gaped"
+      ],
+      "ipa": "/jɔːnd/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "ko": "(spread out) 쭉 폈다",
+      "form": "과거형",
+      "synonyms": [
+        "stretched",
+        "extended"
+      ],
+      "ipa": "/sprɛd/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(spread out) 펼쳐",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "paws": {
+      "lemma": "paw",
+      "pos": "noun",
+      "ko": "(동물의) 발",
+      "form": "복수형",
+      "synonyms": [
+        "feet",
+        "claws"
+      ],
+      "ipa": "/pɔːz/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나 (one after the other: 차례로)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~ 다음에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 하나",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하려고 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get rid of) 없애다",
+      "form": null,
+      "synonyms": [
+        "become"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "rid": {
+      "lemma": "rid",
+      "pos": "adjective",
+      "ko": "(get rid of) ~을 없앤",
+      "form": null,
+      "synonyms": [
+        "free"
+      ],
+      "ipa": "/rɪd/"
+    },
+    "sleepy": {
+      "lemma": "sleepy",
+      "pos": "adjective",
+      "ko": "졸린",
+      "form": null,
+      "synonyms": [
+        "drowsy",
+        "tired"
+      ],
+      "ipa": "/ˈsliːpi/"
+    },
+    "feeling": {
+      "lemma": "feeling",
+      "pos": "noun",
+      "ko": "느낌",
+      "form": null,
+      "synonyms": [
+        "sensation",
+        "sense"
+      ],
+      "ipa": "/ˈfiːlɪŋ/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그것들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "tips": {
+      "lemma": "tip",
+      "pos": "noun",
+      "ko": "끝, 끝부분",
+      "form": "복수형",
+      "synonyms": [
+        "ends",
+        "points"
+      ],
+      "ipa": "/tɪps/"
+    },
+    "mother": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "어머니 (Mother Wolf: 어머니 늑대)",
+      "form": null,
+      "synonyms": [
+        "mom"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "lay": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "누워 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "rested",
+        "reclined"
+      ],
+      "ipa": "/leɪ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~한 채로 / ~을 가진 / ~과 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "big": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "large"
+      ],
+      "ipa": "/bɪɡ/"
+    },
+    "gray": {
+      "lemma": "gray",
+      "pos": "adjective",
+      "ko": "회색의",
+      "form": null,
+      "synonyms": [
+        "grey"
+      ],
+      "ipa": "/ɡreɪ/"
+    },
+    "nose": {
+      "lemma": "nose",
+      "pos": "noun",
+      "ko": "코",
+      "form": null,
+      "synonyms": [
+        "snout",
+        "muzzle"
+      ],
+      "ipa": "/noʊz/"
+    },
+    "dropped": {
+      "lemma": "drop",
+      "pos": "verb",
+      "ko": "떨군, 내려놓은",
+      "form": "과거분사",
+      "synonyms": [
+        "lowered",
+        "laid"
+      ],
+      "ipa": "/drɑːpt/"
+    },
+    "across": {
+      "lemma": "across",
+      "pos": "preposition",
+      "ko": "~을 가로질러",
+      "form": null,
+      "ipa": "/əˈkrɔːs/"
+    },
+    "four": {
+      "lemma": "four",
+      "pos": "number",
+      "ko": "4, 넷",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "tumbling": {
+      "lemma": "tumble",
+      "pos": "adjective",
+      "ko": "뒹구는, 구르는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "rolling",
+        "romping"
+      ],
+      "ipa": "/ˈtʌmbəlɪŋ/"
+    },
+    "squealing": {
+      "lemma": "squeal",
+      "pos": "adjective",
+      "ko": "낑낑대는, 꽥꽥거리는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "squeaking",
+        "whimpering"
+      ],
+      "ipa": "/ˈskwiːlɪŋ/"
+    },
+    "cubs": {
+      "lemma": "cub",
+      "pos": "noun",
+      "ko": "(늑대·곰 등의) 새끼",
+      "form": "복수형",
+      "synonyms": [
+        "pups",
+        "young"
+      ],
+      "ipa": "/kʌbz/"
+    },
+    "moon": {
+      "lemma": "moon",
+      "pos": "noun",
+      "ko": "달",
+      "form": null,
+      "ipa": "/muːn/"
+    },
+    "shone": {
+      "lemma": "shine",
+      "pos": "verb",
+      "ko": "비쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "gleamed",
+        "glowed"
+      ],
+      "ipa": "/ʃoʊn/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "mouth": {
+      "lemma": "mouth",
+      "pos": "noun",
+      "ko": "(굴의) 입구",
+      "form": null,
+      "synonyms": [
+        "entrance",
+        "opening"
+      ],
+      "ipa": "/maʊθ/"
+    },
+    "cave": {
+      "lemma": "cave",
+      "pos": "noun",
+      "ko": "동굴",
+      "form": null,
+      "synonyms": [
+        "den",
+        "cavern"
+      ],
+      "ipa": "/keɪv/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "(관계부사) ~하는 곳",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "모두",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살았다",
+      "form": "과거형",
+      "synonyms": [
+        "dwelt",
+        "resided"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "augrh": {
+      "lemma": "augrh",
+      "pos": "interjection",
+      "ko": "어흐 (늑대의 하품 소리)",
+      "form": null,
+      "ipa": null
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시간",
+      "form": null,
+      "synonyms": [
+        "moment"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "hunt": {
+      "lemma": "hunt",
+      "pos": "verb",
+      "ko": "사냥하다",
+      "form": null,
+      "synonyms": [
+        "prey",
+        "chase"
+      ],
+      "ipa": "/hʌnt/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "synonyms": [
+        "once more"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "going": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(be going to) ~하려고 하다",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "spring": {
+      "lemma": "spring",
+      "pos": "verb",
+      "ko": "뛰어오르다, 뛰어내리다",
+      "form": null,
+      "synonyms": [
+        "leap",
+        "jump"
+      ],
+      "ipa": "/sprɪŋ/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "hill": {
+      "lemma": "hill",
+      "pos": "noun",
+      "ko": "언덕",
+      "form": null,
+      "synonyms": [
+        "slope"
+      ],
+      "ipa": "/hɪl/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "shadow": {
+      "lemma": "shadow",
+      "pos": "noun",
+      "ko": "그림자",
+      "form": null,
+      "synonyms": [
+        "shade",
+        "silhouette"
+      ],
+      "ipa": "/ˈʃæˌdoʊ/"
+    },
+    "bushy": {
+      "lemma": "bushy",
+      "pos": "adjective",
+      "ko": "(털이) 덥수룩한",
+      "form": null,
+      "synonyms": [
+        "fluffy",
+        "shaggy"
+      ],
+      "ipa": "/ˈbʊʃi/"
+    },
+    "tail": {
+      "lemma": "tail",
+      "pos": "noun",
+      "ko": "꼬리",
+      "form": null,
+      "ipa": "/teɪl/"
+    },
+    "crossed": {
+      "lemma": "cross",
+      "pos": "verb",
+      "ko": "넘었다, 건넜다",
+      "form": "과거형",
+      "synonyms": [
+        "passed over",
+        "stepped over"
+      ],
+      "ipa": "/krɔːst/"
+    },
+    "threshold": {
+      "lemma": "threshold",
+      "pos": "noun",
+      "ko": "문턱, 문지방",
+      "form": null,
+      "synonyms": [
+        "doorway",
+        "entrance"
+      ],
+      "ipa": "/ˈθrɛˌʃoʊld/"
+    },
+    "whined": {
+      "lemma": "whine",
+      "pos": "verb",
+      "ko": "낑낑거리며 말했다",
+      "form": "과거형",
+      "synonyms": [
+        "whimpered",
+        "moaned"
+      ],
+      "ipa": "/waɪnd/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은",
+      "form": null,
+      "synonyms": [
+        "fine"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "luck": {
+      "lemma": "luck",
+      "pos": "noun",
+      "ko": "운, 행운",
+      "form": null,
+      "synonyms": [
+        "fortune",
+        "chance"
+      ],
+      "ipa": "/lʌk/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(~와) 함께하다 / 가다",
+      "form": null,
+      "synonyms": [
+        "accompany"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "o": {
+      "lemma": "O",
+      "pos": "interjection",
+      "ko": "오 (부르는 말)",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "chief": {
+      "lemma": "chief",
+      "pos": "noun",
+      "ko": "우두머리",
+      "form": null,
+      "synonyms": [
+        "leader",
+        "head"
+      ],
+      "ipa": "/tʃiːf/"
+    },
+    "wolves": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대",
+      "form": "복수형",
+      "ipa": "/wʊlvz/"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "ko": "튼튼한, 강한",
+      "form": null,
+      "synonyms": [
+        "sturdy",
+        "powerful"
+      ],
+      "ipa": "/strɔːŋ/"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "ko": "하얀",
+      "form": null,
+      "ipa": "/waɪt/"
+    },
+    "teeth": {
+      "lemma": "tooth",
+      "pos": "noun",
+      "ko": "이, 이빨",
+      "form": "복수형",
+      "synonyms": [
+        "fangs"
+      ],
+      "ipa": "/tiːθ/"
+    },
+    "noble": {
+      "lemma": "noble",
+      "pos": "adjective",
+      "ko": "고귀한, 귀한",
+      "form": null,
+      "synonyms": [
+        "honorable",
+        "grand"
+      ],
+      "ipa": "/ˈnoʊbəl/"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이들, 자녀",
+      "form": "복수형",
+      "synonyms": [
+        "offspring",
+        "young"
+      ],
+      "ipa": "/ˈtʃɪldrən/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~하도록 / (관계대명사) ~하는 / ~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~하기를, ~할 수 있도록",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "forget": {
+      "lemma": "forget",
+      "pos": "verb",
+      "ko": "잊다",
+      "form": null,
+      "synonyms": [
+        "overlook",
+        "neglect"
+      ],
+      "ipa": "/fərˈɡɛt/"
+    },
+    "hungry": {
+      "lemma": "hungry",
+      "pos": "adjective",
+      "ko": "(the hungry) 굶주린 자들",
+      "form": null,
+      "synonyms": [
+        "starving",
+        "famished"
+      ],
+      "ipa": "/ˈhʌŋɡri/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세상",
+      "form": null,
+      "synonyms": [
+        "earth"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "jackal": {
+      "lemma": "jackal",
+      "pos": "noun",
+      "ko": "자칼 (들개 비슷한 동물)",
+      "form": null,
+      "ipa": "/ˈdʒækəl/"
+    },
+    "tabaqui": {
+      "lemma": "Tabaqui",
+      "pos": "proper-noun",
+      "ko": "타바키 (자칼의 이름)",
+      "form": null,
+      "ipa": "/təˈbɑːki/"
+    },
+    "dish-licker": {
+      "lemma": "dish-licker",
+      "pos": "noun",
+      "ko": "접시 핥는 놈 (타바키의 별명)",
+      "form": null,
+      "synonyms": [
+        "scavenger"
+      ],
+      "ipa": "/dɪʃ-ˈlɪkər/"
+    },
+    "india": {
+      "lemma": "India",
+      "pos": "proper-noun",
+      "ko": "인도 (나라 이름)",
+      "form": null,
+      "ipa": "/ˈɪndiə/"
+    },
+    "despise": {
+      "lemma": "despise",
+      "pos": "verb",
+      "ko": "경멸하다",
+      "form": null,
+      "synonyms": [
+        "scorn",
+        "look down on"
+      ],
+      "ipa": "/dɪˈspaɪz/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "runs": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달리다, 돌아다니다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "dashes",
+        "rushes"
+      ],
+      "ipa": "/rʌnz/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "여기저기",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make mischief) 말썽을 일으키다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "causing",
+        "creating"
+      ],
+      "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "mischief": {
+      "lemma": "mischief",
+      "pos": "noun",
+      "ko": "말썽, 장난",
+      "form": null,
+      "synonyms": [
+        "trouble",
+        "naughtiness"
+      ],
+      "ipa": "/ˈmɪstʃəf/"
+    },
+    "telling": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "(tell tales) 고자질하다, 소문내다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "spreading"
+      ],
+      "ipa": "/ˈtɛlɪŋ/"
+    },
+    "tales": {
+      "lemma": "tale",
+      "pos": "noun",
+      "ko": "(tell tales) 고자질, 험담",
+      "form": "복수형",
+      "synonyms": [
+        "gossip",
+        "rumors"
+      ],
+      "ipa": "/teɪlz/"
+    },
+    "eating": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "devouring",
+        "consuming"
+      ],
+      "ipa": "/ˈiːtɪŋ/"
+    },
+    "rags": {
+      "lemma": "rag",
+      "pos": "noun",
+      "ko": "넝마, 헌 옷 조각",
+      "form": "복수형",
+      "synonyms": [
+        "scraps",
+        "tatters"
+      ],
+      "ipa": "/ræɡz/"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "ko": "조각",
+      "form": "복수형",
+      "synonyms": [
+        "bits",
+        "scraps"
+      ],
+      "ipa": "/ˈpiːsəz/"
+    },
+    "leather": {
+      "lemma": "leather",
+      "pos": "noun",
+      "ko": "가죽",
+      "form": null,
+      "synonyms": [
+        "hide",
+        "skin"
+      ],
+      "ipa": "/ˈlɛðər/"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "ko": "마을",
+      "form": null,
+      "synonyms": [
+        "hamlet",
+        "settlement"
+      ],
+      "ipa": "/ˈvɪlədʒ/"
+    },
+    "rubbish-heaps": {
+      "lemma": "rubbish heap",
+      "pos": "noun",
+      "ko": "쓰레기 더미",
+      "form": "복수형",
+      "synonyms": [
+        "garbage piles",
+        "dumps"
+      ],
+      "ipa": "/ˈrʌbɪʃ-hiːps/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "ipa": "/ɑːr/"
+    },
+    "afraid": {
+      "lemma": "afraid",
+      "pos": "adjective",
+      "ko": "두려워하는",
+      "form": null,
+      "synonyms": [
+        "scared",
+        "fearful"
+      ],
+      "ipa": "/əˈfreɪd/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "또한, ~도",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "anyone": {
+      "lemma": "anyone",
+      "pos": "pronoun",
+      "ko": "누구 / 누구든",
+      "form": null,
+      "ipa": "/ˈɛniˌwʌn/"
+    },
+    "else": {
+      "lemma": "else",
+      "pos": "adverb",
+      "ko": "그 밖의, 다른",
+      "form": null,
+      "ipa": "/ɛls/"
+    },
+    "jungle": {
+      "lemma": "jungle",
+      "pos": "noun",
+      "ko": "정글, 밀림",
+      "form": null,
+      "synonyms": [
+        "forest",
+        "wilderness"
+      ],
+      "ipa": "/ˈdʒʌŋɡəl/"
+    },
+    "apt": {
+      "lemma": "apt",
+      "pos": "adjective",
+      "ko": "(be apt to) ~하기 쉬운",
+      "form": null,
+      "synonyms": [
+        "likely",
+        "prone"
+      ],
+      "ipa": "/æpt/"
+    },
+    "mad": {
+      "lemma": "mad",
+      "pos": "adjective",
+      "ko": "미친",
+      "form": null,
+      "synonyms": [
+        "crazy",
+        "insane"
+      ],
+      "ipa": "/mæd/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러면, 그때",
+      "form": null,
+      "ipa": "/ðɛn/"
+    },
+    "forgets": {
+      "lemma": "forget",
+      "pos": "verb",
+      "ko": "잊다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "overlooks"
+      ],
+      "ipa": "/fərˈɡɛts/"
+    },
+    "ever": {
+      "lemma": "ever",
+      "pos": "adverb",
+      "ko": "언젠가, 한 번이라도",
+      "form": null,
+      "ipa": "/ˈɛvər/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 지나, ~을 뚫고",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "woods",
+        "woodland"
+      ],
+      "ipa": "/ˈfɔːrəst/"
+    },
+    "biting": {
+      "lemma": "bite",
+      "pos": "verb",
+      "ko": "물다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "snapping at",
+        "chewing"
+      ],
+      "ipa": "/ˈbaɪtɪŋ/"
+    },
+    "everything": {
+      "lemma": "everything",
+      "pos": "pronoun",
+      "ko": "모든 것",
+      "form": null,
+      "ipa": "/ˈɛvriˌθɪŋ/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길, 앞길",
+      "form": null,
+      "synonyms": [
+        "path",
+        "route"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "even": {
+      "lemma": "even",
+      "pos": "adverb",
+      "ko": "~조차",
+      "form": null,
+      "ipa": "/ˈiːvɪn/"
+    },
+    "tiger": {
+      "lemma": "tiger",
+      "pos": "noun",
+      "ko": "호랑이",
+      "form": null,
+      "ipa": "/ˈtaɪɡər/"
+    },
+    "hides": {
+      "lemma": "hide",
+      "pos": "verb",
+      "ko": "숨다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "conceals oneself",
+        "takes cover"
+      ],
+      "ipa": "/haɪdz/"
+    },
+    "goes": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(go mad) ~하게 되다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "becomes",
+        "turns"
+      ],
+      "ipa": "/ɡoʊz/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "conjunction",
+      "ko": "왜냐하면 ~이니까",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "madness": {
+      "lemma": "madness",
+      "pos": "noun",
+      "ko": "광기, 미침",
+      "form": null,
+      "synonyms": [
+        "insanity",
+        "lunacy"
+      ],
+      "ipa": "/ˈmædnəs/"
+    },
+    "most": {
+      "lemma": "most",
+      "pos": "adverb",
+      "ko": "가장",
+      "form": null,
+      "ipa": "/moʊst/"
+    },
+    "disgraceful": {
+      "lemma": "disgraceful",
+      "pos": "adjective",
+      "ko": "수치스러운, 불명예스러운",
+      "form": null,
+      "synonyms": [
+        "shameful",
+        "dishonorable"
+      ],
+      "ipa": "/dɪsˈɡreɪsfəl/"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "일, 것",
+      "form": null,
+      "synonyms": [
+        "matter",
+        "affair"
+      ],
+      "ipa": "/θɪŋ/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "overtake": {
+      "lemma": "overtake",
+      "pos": "verb",
+      "ko": "(불행이) 갑자기 닥치다",
+      "form": null,
+      "synonyms": [
+        "befall",
+        "strike"
+      ],
+      "ipa": "/ˈoʊvərˌteɪk/"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "ko": "야생의",
+      "form": null,
+      "synonyms": [
+        "untamed",
+        "savage"
+      ],
+      "ipa": "/waɪld/"
+    },
+    "creature": {
+      "lemma": "creature",
+      "pos": "noun",
+      "ko": "생물, 동물",
+      "form": null,
+      "synonyms": [
+        "animal",
+        "beast"
+      ],
+      "ipa": "/ˈkriːtʃər/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "부르다",
+      "form": null,
+      "synonyms": [
+        "name",
+        "term"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "hydrophobia": {
+      "lemma": "hydrophobia",
+      "pos": "noun",
+      "ko": "공수병 (광견병)",
+      "form": null,
+      "synonyms": [
+        "rabies"
+      ],
+      "ipa": "/ˌhaɪdrəˈfoʊbiə/"
+    },
+    "dewanee": {
+      "lemma": "dewanee",
+      "pos": "noun",
+      "ko": "데와니 (힌디어로 '광기')",
+      "form": null,
+      "ipa": "/dɪˈwɑːni/"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달아나다",
+      "form": null,
+      "synonyms": [
+        "flee",
+        "escape"
+      ],
+      "ipa": "/rʌn/"
+    }
+  }
+}
