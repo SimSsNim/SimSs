@@ -1,0 +1,1518 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-18-L2-3",
+  "date": "2026-12-18",
+  "level": 2,
+  "title": "The Oak and the Hazelbush",
+  "titleKo": "참나무와 개암나무",
+  "genre": "fable",
+  "tags": [
+    "Tolstoy",
+    "fable",
+    "trees"
+  ],
+  "source": {
+    "work": "Fables for Children (The Oak and the Hazelbush)",
+    "author": "Leo Tolstoy",
+    "translator": "Leo Wiener",
+    "year": 1904,
+    "edition": "Project Gutenberg #38025",
+    "url": "https://www.gutenberg.org/ebooks/38025",
+    "license": "public-domain",
+    "excerptNote": "The Complete Works of Count Tolstóy, Vol. XII의 'Fables for Children' 가운데 'The Oak and the Hazelbush' 전문(7단락). Project Gutenberg 원문(pg38025.txt)에서 줄바꿈만 공백 하나로 이음, 'said:'의 쌍점, 곧은 따옴표, 대문자 'Oakling'은 원문 그대로"
+  },
+  "audio": null,
+  "wordCount": 190,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "늙은 참나무가 개암나무 밑에 도토리 하나를 떨어뜨렸다. 개암나무가 참나무에게 말했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "\"네 가지 밑에도 자리가 넉넉하지 않니? 도토리는 탁 트인 곳에 떨어뜨려. 여기는 나 자신도 내 새순들 때문에 비좁아서, 나는 내 열매를 땅에 떨어뜨리지 않고 사람들에게 준단 말이야.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "\"나는 이백 년을 살았다.\" 참나무가 말했다. \"그리고 저 도토리에서 돋아날 어린 참나무도 꼭 그만큼 오래 살 것이다.\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "그러자 개암나무는 몹시 화가 나서 말했다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "\"그렇다면 내가 네 어린 참나무를 숨 막히게 해서, 사흘도 못 살게 하겠어.\""
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s9",
+        "s10"
+      ],
+      "ko": "참나무는 아무 대꾸도 하지 않고, 아들에게 그 도토리에서 싹을 틔우라고 일렀다. 도토리는 물기를 머금어 터지더니, 구부러진 잔뿌리로 땅을 붙잡고 싹을 올려 보냈다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s11",
+        "s12",
+        "s13",
+        "s14"
+      ],
+      "ko": "개암나무는 그를 숨 막히게 하려고 햇빛을 가렸다. 그러나 어린 참나무는 위로 뻗어 나가며 개암나무 그늘 속에서 더 튼튼하게 자랐다. 백 년이 흘렀다. 개암나무는 오래전에 말라 죽었지만, 그 도토리에서 난 참나무는 하늘 높이 솟아 사방으로 천막 같은 가지를 펼쳤다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "An old Oak dropped an acorn under a Hazelbush.",
+      "ko": "늙은 참나무가 개암나무 밑에 도토리 하나를 떨어뜨렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The Hazelbush said to the Oak:",
+      "ko": "개암나무가 참나무에게 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"Have you not enough space under your own branches?",
+      "ko": "\"네 가지 밑에도 자리가 넉넉하지 않니?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Drop your acorns in an open space.",
+      "ko": "도토리는 탁 트인 곳에 떨어뜨려.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "Here I am myself crowded by my shoots, and I do not drop my nuts to the ground, but give them to men.\"",
+      "ko": "여기는 나 자신도 내 새순들 때문에 비좁아서, 나는 내 열매를 땅에 떨어뜨리지 않고 사람들에게 준단 말이야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "\"I have lived for two hundred years,\" said the Oak, \"and the Oakling which will sprout from that acorn will live just as long.\"",
+      "ko": "\"나는 이백 년을 살았다.\" 참나무가 말했다. \"그리고 저 도토리에서 돋아날 어린 참나무도 꼭 그만큼 오래 살 것이다.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p4",
+      "en": "Then the Hazelbush flew into a rage, and said:",
+      "ko": "그러자 개암나무는 몹시 화가 나서 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p5",
+      "en": "\"If so, I will choke your Oakling, and he will not live for three days.\"",
+      "ko": "\"그렇다면 내가 네 어린 참나무를 숨 막히게 해서, 사흘도 못 살게 하겠어.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p6",
+      "en": "The Oak made no reply, but told his son to sprout out of that acorn.",
+      "ko": "참나무는 아무 대꾸도 하지 않고, 아들에게 그 도토리에서 싹을 틔우라고 일렀다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p6",
+      "en": "The acorn got wet and burst, and clung to the ground with his crooked rootlet, and sent up a sprout.",
+      "ko": "도토리는 물기를 머금어 터지더니, 구부러진 잔뿌리로 땅을 붙잡고 싹을 올려 보냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p7",
+      "en": "The Hazelbush tried to choke him, and gave him no sun.",
+      "ko": "개암나무는 그를 숨 막히게 하려고 햇빛을 가렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p7",
+      "en": "But the Oakling spread upwards and grew stronger in the shade of the Hazelbush.",
+      "ko": "그러나 어린 참나무는 위로 뻗어 나가며 개암나무 그늘 속에서 더 튼튼하게 자랐다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p7",
+      "en": "A hundred years passed.",
+      "ko": "백 년이 흘렀다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p7",
+      "en": "The Hazelbush had long ago dried up, but the Oak from that acorn towered to the sky and spread his tent in all directions.",
+      "ko": "개암나무는 오래전에 말라 죽었지만, 그 도토리에서 난 참나무는 하늘 높이 솟아 사방으로 천막 같은 가지를 펼쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "acorn",
+      "pos": "noun",
+      "meaningKo": "도토리",
+      "ipa": "/ˈeɪkɔrn/",
+      "synonyms": [
+        "oak nut",
+        "seed"
+      ],
+      "matchText": "acorn",
+      "sentenceId": "s1",
+      "example": {
+        "en": "A squirrel buried an acorn in the yard.",
+        "ko": "다람쥐가 마당에 도토리를 묻었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "crowded",
+      "pos": "adjective",
+      "meaningKo": "붐비는, 비좁은",
+      "ipa": "/ˈkraʊdɪd/",
+      "synonyms": [
+        "packed",
+        "cramped",
+        "squeezed"
+      ],
+      "matchText": "crowded",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The bus was so crowded that I had to stand.",
+        "ko": "버스가 너무 붐벼서 나는 서 있어야 했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "fly into a rage",
+      "pos": "idiom",
+      "meaningKo": "벌컥 화를 내다",
+      "ipa": "/flaɪ ˈɪntu ə reɪdʒ/",
+      "synonyms": [
+        "lose one's temper",
+        "explode with anger",
+        "get furious"
+      ],
+      "matchText": "flew into a rage",
+      "sentenceId": "s7",
+      "example": {
+        "en": "He flew into a rage when he heard the news.",
+        "ko": "그는 그 소식을 듣고 벌컥 화를 냈다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "choke",
+      "pos": "verb",
+      "meaningKo": "숨 막히게 하다, (식물을) 자라지 못하게 하다",
+      "ipa": "/tʃoʊk/",
+      "synonyms": [
+        "smother",
+        "strangle",
+        "stifle"
+      ],
+      "matchText": "choke",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Weeds can choke young plants.",
+        "ko": "잡초는 어린 식물이 자라지 못하게 할 수 있다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "tower",
+      "pos": "verb",
+      "meaningKo": "우뚝 솟다",
+      "ipa": "/ˈtaʊɚ/",
+      "synonyms": [
+        "rise",
+        "soar",
+        "loom"
+      ],
+      "matchText": "towered",
+      "sentenceId": "s14",
+      "example": {
+        "en": "The new building towers over the town.",
+        "ko": "새 건물이 마을 위로 우뚝 솟아 있다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "Here",
+          "role": "M",
+          "sub": false,
+          "ko": "여기서"
+        },
+        {
+          "text": "I am",
+          "role": "S",
+          "sub": false,
+          "ko": "나는 ~이다"
+        },
+        {
+          "text": "myself",
+          "role": "M",
+          "sub": false,
+          "ko": "나 자신도"
+        },
+        {
+          "text": "crowded",
+          "role": "C",
+          "sub": false,
+          "ko": "비좁은"
+        },
+        {
+          "text": "by my shoots,",
+          "role": "M",
+          "sub": false,
+          "ko": "내 새순들 때문에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "do not drop",
+          "role": "V",
+          "sub": false,
+          "ko": "떨어뜨리지 않는다"
+        },
+        {
+          "text": "my nuts",
+          "role": "O",
+          "sub": false,
+          "ko": "내 열매를"
+        },
+        {
+          "text": "to the ground,",
+          "role": "M",
+          "sub": false,
+          "ko": "땅에"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~가 아니라"
+        },
+        {
+          "text": "give",
+          "role": "V",
+          "sub": false,
+          "ko": "준다"
+        },
+        {
+          "text": "them",
+          "role": "O",
+          "sub": false,
+          "ko": "그것들을"
+        },
+        {
+          "text": "to men.\"",
+          "role": "M",
+          "sub": false,
+          "ko": "사람들에게\""
+        }
+      ],
+      "skeleton": "I am crowded, and I do not drop my nuts but give them (나는 비좁고, 열매를 떨어뜨리지 않고 준다)",
+      "explanation": "앞 절은 I am crowded(나는 비좁다)라는 2형식에 myself(나 자신도)가 강조로 들어갔다. 뒤 절은 not A but B(A가 아니라 B) 구조로, do not drop ~ but give ~가 '떨어뜨리지 않고 대신 준다'는 뜻이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "\"I",
+          "role": "S",
+          "sub": false,
+          "ko": "\"나는"
+        },
+        {
+          "text": "have lived",
+          "role": "V",
+          "sub": false,
+          "ko": "살아왔다"
+        },
+        {
+          "text": "for two hundred years,\"",
+          "role": "M",
+          "sub": false,
+          "ko": "이백 년 동안\""
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "the Oak,",
+          "role": "S",
+          "sub": false,
+          "ko": "참나무가"
+        },
+        {
+          "text": "\"and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "\"그리고"
+        },
+        {
+          "text": "the Oakling",
+          "role": "S",
+          "sub": false,
+          "ko": "어린 참나무는"
+        },
+        {
+          "text": "which will sprout from that acorn",
+          "role": "M",
+          "sub": true,
+          "ko": "저 도토리에서 돋아날"
+        },
+        {
+          "text": "will live",
+          "role": "V",
+          "sub": false,
+          "ko": "살 것이다"
+        },
+        {
+          "text": "just as long.\"",
+          "role": "M",
+          "sub": false,
+          "ko": "꼭 그만큼 오래\""
+        }
+      ],
+      "skeleton": "I have lived ~, and the Oakling will live just as long",
+      "explanation": "have lived는 현재완료로 '(지금까지) 살아왔다'는 계속을 나타낸다. said the Oak는 주어와 동사가 바뀐 도치 형태다. which will sprout from that acorn은 the Oakling을 꾸미는 관계사절이고, just as long은 just as long (as I have lived)를 줄인 것이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s14",
+      "chunks": [
+        {
+          "text": "The Hazelbush",
+          "role": "S",
+          "sub": false,
+          "ko": "개암나무는"
+        },
+        {
+          "text": "had long ago dried up,",
+          "role": "V",
+          "sub": false,
+          "ko": "오래전에 말라 버렸다"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "the Oak",
+          "role": "S",
+          "sub": false,
+          "ko": "참나무는"
+        },
+        {
+          "text": "from that acorn",
+          "role": "M",
+          "sub": false,
+          "ko": "그 도토리에서 난"
+        },
+        {
+          "text": "towered",
+          "role": "V",
+          "sub": false,
+          "ko": "우뚝 솟았다"
+        },
+        {
+          "text": "to the sky",
+          "role": "M",
+          "sub": false,
+          "ko": "하늘까지"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "spread",
+          "role": "V",
+          "sub": false,
+          "ko": "펼쳤다"
+        },
+        {
+          "text": "his tent",
+          "role": "O",
+          "sub": false,
+          "ko": "그의 천막(가지)을"
+        },
+        {
+          "text": "in all directions.",
+          "role": "M",
+          "sub": false,
+          "ko": "사방으로"
+        }
+      ],
+      "skeleton": "The Hazelbush had dried up, but the Oak towered and spread (개암나무는 말랐지만 참나무는 솟아 펼쳤다)",
+      "explanation": "had dried up은 과거완료로, 참나무가 하늘 높이 자란 시점보다 개암나무가 마른 일이 더 먼저임을 보여 준다. but 뒤의 주어 the Oak는 towered와 spread 두 동사를 거느린다. his tent는 넓게 펼쳐진 가지를 천막에 빗댄 표현이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "현재완료 have + 과거분사 (계속)",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "I have lived for two hundred years"
+      ],
+      "explanation": "현재완료(have + p.p.)는 과거부터 지금까지 이어지는 일을 말할 때 쓴다. for + 기간(two hundred years)과 함께 쓰여 '이백 년 동안 살아왔다'는 계속의 뜻이 된다.",
+      "example": {
+        "en": "I have lived in Seoul for ten years.",
+        "ko": "나는 10년 동안 서울에 살아왔다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "tell + 목적어 + to부정사",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "told his son to sprout"
+      ],
+      "explanation": "tell + 사람 + to부정사는 '(사람)에게 ~하라고 말하다/시키다'라는 뜻이다. ask, want, advise 같은 동사도 같은 구조를 쓴다.",
+      "example": {
+        "en": "My teacher told me to read this book.",
+        "ko": "선생님은 나에게 이 책을 읽으라고 말씀하셨다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "not A but B : A가 아니라 B",
+      "tags": [
+        "접속사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "do not drop my nuts to the ground, but give them to men"
+      ],
+      "explanation": "not A but B는 'A가 아니라 B'라는 뜻으로, A를 부정하고 B를 강조한다. 여기서는 '열매를 땅에 떨어뜨리는 것이 아니라 사람들에게 준다'는 뜻이다.",
+      "example": {
+        "en": "He is not my brother but my cousin.",
+        "ko": "그는 내 형이 아니라 사촌이다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "한 (모음 앞 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은, 오래된",
+      "form": null,
+      "synonyms": [
+        "aged",
+        "ancient"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "oak": {
+      "lemma": "oak",
+      "pos": "noun",
+      "ko": "참나무, 떡갈나무",
+      "form": null,
+      "synonyms": [
+        "oak tree"
+      ],
+      "ipa": "/oʊk/"
+    },
+    "dropped": {
+      "lemma": "drop",
+      "pos": "verb",
+      "ko": "떨어뜨리다",
+      "form": "과거형",
+      "synonyms": [
+        "let fall",
+        "shed"
+      ],
+      "ipa": "/drɑːpt/"
+    },
+    "acorn": {
+      "lemma": "acorn",
+      "pos": "noun",
+      "ko": "도토리",
+      "form": null,
+      "synonyms": [
+        "oak nut",
+        "seed"
+      ],
+      "ipa": "/ˈeɪkɔrn/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래에",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "hazelbush": {
+      "lemma": "hazelbush",
+      "pos": "noun",
+      "ko": "개암나무 덤불",
+      "form": null,
+      "synonyms": [
+        "hazel",
+        "shrub"
+      ],
+      "ipa": "/ˈheɪzəlˌbʊʃ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "replied"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; (to부정사) ~하라고",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(의문문·현재완료) ~하다, ~해 왔다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "determiner",
+      "ko": "충분한",
+      "form": null,
+      "ipa": "/ɪˈnʌf/"
+    },
+    "space": {
+      "lemma": "space",
+      "pos": "noun",
+      "ko": "공간, 자리",
+      "form": null,
+      "synonyms": [
+        "room",
+        "area"
+      ],
+      "ipa": "/speɪs/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "synonyms": [
+        "personal",
+        "individual"
+      ],
+      "ipa": "/oʊn/"
+    },
+    "branches": {
+      "lemma": "branch",
+      "pos": "noun",
+      "ko": "가지",
+      "form": "복수형",
+      "synonyms": [
+        "boughs",
+        "limbs"
+      ],
+      "ipa": "/ˈbræntʃəz/"
+    },
+    "drop": {
+      "lemma": "drop",
+      "pos": "verb",
+      "ko": "떨어뜨리다",
+      "form": null,
+      "synonyms": [
+        "let fall",
+        "shed"
+      ],
+      "ipa": "/drɑːp/"
+    },
+    "acorns": {
+      "lemma": "acorn",
+      "pos": "noun",
+      "ko": "도토리",
+      "form": "복수형",
+      "synonyms": [
+        "oak nuts",
+        "seeds"
+      ],
+      "ipa": "/ˈeɪkɔrnz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "ko": "탁 트인, 열린",
+      "form": null,
+      "synonyms": [
+        "clear",
+        "wide"
+      ],
+      "ipa": "/ˈoʊpən/"
+    },
+    "here": {
+      "lemma": "here",
+      "pos": "adverb",
+      "ko": "여기서",
+      "form": null,
+      "synonyms": [
+        "in this place"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 현재",
+      "synonyms": [
+        "feel",
+        "remain"
+      ],
+      "ipa": "/æm/"
+    },
+    "myself": {
+      "lemma": "myself",
+      "pos": "pronoun",
+      "ko": "나 자신 (강조)",
+      "form": null,
+      "ipa": "/ˌmaɪˈsɛlf/"
+    },
+    "crowded": {
+      "lemma": "crowded",
+      "pos": "adjective",
+      "ko": "비좁은",
+      "form": null,
+      "synonyms": [
+        "cramped",
+        "packed"
+      ],
+      "ipa": "/ˈkraʊdəd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해, ~ 때문에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "shoots": {
+      "lemma": "shoot",
+      "pos": "noun",
+      "ko": "새순, 어린 가지",
+      "form": "복수형",
+      "synonyms": [
+        "sprouts",
+        "buds"
+      ],
+      "ipa": "/ʃuːts/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문) ~하지 않다",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "nuts": {
+      "lemma": "nut",
+      "pos": "noun",
+      "ko": "견과, 열매",
+      "form": "복수형",
+      "synonyms": [
+        "seeds",
+        "kernels"
+      ],
+      "ipa": "/nʌts/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅",
+      "form": null,
+      "synonyms": [
+        "soil",
+        "earth"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "~가 아니라; 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다",
+      "form": null,
+      "synonyms": [
+        "hand",
+        "offer"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "them": {
+      "lemma": "them",
+      "pos": "pronoun",
+      "ko": "그것들을",
+      "form": null,
+      "ipa": "/ðɛm/"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": "복수형",
+      "synonyms": [
+        "people",
+        "humans"
+      ],
+      "ipa": "/mɛn/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": "과거분사",
+      "synonyms": [
+        "existed",
+        "survived"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 동안",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "hundred": {
+      "lemma": "hundred",
+      "pos": "number",
+      "ko": "백",
+      "form": null,
+      "ipa": "/ˈhʌndrəd/"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "해, 년",
+      "form": "복수형",
+      "synonyms": [
+        "seasons"
+      ],
+      "ipa": "/jɪrz/"
+    },
+    "oakling": {
+      "lemma": "oakling",
+      "pos": "noun",
+      "ko": "어린 참나무",
+      "form": null,
+      "synonyms": [
+        "sapling",
+        "young oak"
+      ],
+      "ipa": "/ˈoʊklɪŋ/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "sprout": {
+      "lemma": "sprout",
+      "pos": "verb",
+      "ko": "싹이 트다, 돋아나다",
+      "form": null,
+      "synonyms": [
+        "bud",
+        "shoot up"
+      ],
+      "ipa": "/spraʊt/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "저, 그",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": null,
+      "synonyms": [
+        "survive",
+        "exist"
+      ],
+      "ipa": "/laɪv/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "꼭, 바로",
+      "form": null,
+      "synonyms": [
+        "exactly",
+        "quite"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "(as long) 그만큼",
+      "form": null,
+      "synonyms": [
+        "equally",
+        "so"
+      ],
+      "ipa": "/æz/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "오래",
+      "form": null,
+      "synonyms": [
+        "lengthily"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러자",
+      "form": null,
+      "synonyms": [
+        "next",
+        "at that"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "flew": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "(fly into a rage) 벌컥 화내다",
+      "form": "과거형",
+      "synonyms": [
+        "burst",
+        "went"
+      ],
+      "ipa": "/fluː/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로, ~ 상태로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "rage": {
+      "lemma": "rage",
+      "pos": "noun",
+      "ko": "격노, 분노",
+      "form": null,
+      "synonyms": [
+        "fury",
+        "anger"
+      ],
+      "ipa": "/reɪdʒ/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게, 그러하다면",
+      "form": null,
+      "synonyms": [
+        "thus"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "choke": {
+      "lemma": "choke",
+      "pos": "verb",
+      "ko": "숨 막히게 하다",
+      "form": null,
+      "synonyms": [
+        "smother",
+        "strangle"
+      ],
+      "ipa": "/tʃoʊk/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (어린 참나무)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "셋, 세",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 일",
+      "form": "복수형",
+      "synonyms": [
+        "24 hours"
+      ],
+      "ipa": "/deɪz/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make a reply) 대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "gave",
+        "offered"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "아무 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "reply": {
+      "lemma": "reply",
+      "pos": "noun",
+      "ko": "대답",
+      "form": null,
+      "synonyms": [
+        "answer",
+        "response"
+      ],
+      "ipa": "/rɪˈplaɪ/"
+    },
+    "told": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "(tell ~ to …) ~에게 …하라고 말하다",
+      "form": "과거형",
+      "synonyms": [
+        "ordered",
+        "instructed"
+      ],
+      "ipa": "/toʊld/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "son": {
+      "lemma": "son",
+      "pos": "noun",
+      "ko": "아들",
+      "form": null,
+      "synonyms": [
+        "child",
+        "offspring"
+      ],
+      "ipa": "/sʌn/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "synonyms": [
+        "outward",
+        "forth"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~에서, ~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "~하게 되다",
+      "form": "과거형",
+      "synonyms": [
+        "became",
+        "turned"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "wet": {
+      "lemma": "wet",
+      "pos": "adjective",
+      "ko": "젖은",
+      "form": null,
+      "synonyms": [
+        "damp",
+        "moist"
+      ],
+      "ipa": "/wɛt/"
+    },
+    "burst": {
+      "lemma": "burst",
+      "pos": "verb",
+      "ko": "터지다",
+      "form": "과거형",
+      "synonyms": [
+        "split",
+        "broke open"
+      ],
+      "ipa": "/bɜːrst/"
+    },
+    "clung": {
+      "lemma": "cling",
+      "pos": "verb",
+      "ko": "달라붙다, 꼭 붙잡다",
+      "form": "과거형",
+      "synonyms": [
+        "held on",
+        "gripped"
+      ],
+      "ipa": "/klʌŋ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "crooked": {
+      "lemma": "crooked",
+      "pos": "adjective",
+      "ko": "구부러진",
+      "form": null,
+      "synonyms": [
+        "bent",
+        "twisted"
+      ],
+      "ipa": "/ˈkrʊkəd/"
+    },
+    "rootlet": {
+      "lemma": "rootlet",
+      "pos": "noun",
+      "ko": "잔뿌리",
+      "form": null,
+      "synonyms": [
+        "small root",
+        "root hair"
+      ],
+      "ipa": "/ˈrutlɪt/"
+    },
+    "sent": {
+      "lemma": "send",
+      "pos": "verb",
+      "ko": "(send up) 올려 보내다",
+      "form": "과거형",
+      "synonyms": [
+        "pushed",
+        "put"
+      ],
+      "ipa": "/sɛnt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로",
+      "form": null,
+      "synonyms": [
+        "upward"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "tried": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "애쓰다, 해 보다",
+      "form": "과거형",
+      "synonyms": [
+        "attempted",
+        "sought"
+      ],
+      "ipa": "/traɪd/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를 (어린 참나무)",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다",
+      "form": "과거형",
+      "synonyms": [
+        "allowed",
+        "granted"
+      ],
+      "ipa": "/ɡeɪv/"
+    },
+    "sun": {
+      "lemma": "sun",
+      "pos": "noun",
+      "ko": "햇빛, 해",
+      "form": null,
+      "synonyms": [
+        "sunlight",
+        "sunshine"
+      ],
+      "ipa": "/sʌn/"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "ko": "뻗다, 펼치다",
+      "form": "과거형",
+      "synonyms": [
+        "stretched",
+        "extended"
+      ],
+      "ipa": "/sprɛd/"
+    },
+    "upwards": {
+      "lemma": "upwards",
+      "pos": "adverb",
+      "ko": "위쪽으로",
+      "form": null,
+      "synonyms": [
+        "upward",
+        "skyward"
+      ],
+      "ipa": "/ˈʌpwərdz/"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "자라다; ~하게 되다",
+      "form": "과거형",
+      "synonyms": [
+        "became",
+        "developed"
+      ],
+      "ipa": "/ɡruː/"
+    },
+    "stronger": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "ko": "튼튼한, 강한",
+      "form": "비교급",
+      "synonyms": [
+        "sturdier",
+        "tougher"
+      ],
+      "ipa": "/ˈstrɔːŋər/"
+    },
+    "shade": {
+      "lemma": "shade",
+      "pos": "noun",
+      "ko": "그늘",
+      "form": null,
+      "synonyms": [
+        "shadow",
+        "shelter"
+      ],
+      "ipa": "/ʃeɪd/"
+    },
+    "passed": {
+      "lemma": "pass",
+      "pos": "verb",
+      "ko": "(시간이) 지나다",
+      "form": "과거형",
+      "synonyms": [
+        "went by",
+        "elapsed"
+      ],
+      "ipa": "/pæst/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "ago": {
+      "lemma": "ago",
+      "pos": "adverb",
+      "ko": "(long ago) 오래전에",
+      "form": null,
+      "synonyms": [
+        "before",
+        "back"
+      ],
+      "ipa": "/əˈɡoʊ/"
+    },
+    "dried": {
+      "lemma": "dry",
+      "pos": "verb",
+      "ko": "(dry up) 말라 버리다",
+      "form": "과거분사",
+      "synonyms": [
+        "withered",
+        "shriveled"
+      ],
+      "ipa": "/draɪd/"
+    },
+    "towered": {
+      "lemma": "tower",
+      "pos": "verb",
+      "ko": "우뚝 솟다",
+      "form": "과거형",
+      "synonyms": [
+        "rose",
+        "soared"
+      ],
+      "ipa": "/ˈtaʊərd/"
+    },
+    "sky": {
+      "lemma": "sky",
+      "pos": "noun",
+      "ko": "하늘",
+      "form": null,
+      "synonyms": [
+        "heavens",
+        "air"
+      ],
+      "ipa": "/skaɪ/"
+    },
+    "tent": {
+      "lemma": "tent",
+      "pos": "noun",
+      "ko": "천막 (여기선 넓게 펼친 가지)",
+      "form": null,
+      "synonyms": [
+        "canopy",
+        "cover"
+      ],
+      "ipa": "/tɛnt/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "directions": {
+      "lemma": "direction",
+      "pos": "noun",
+      "ko": "방향",
+      "form": "복수형",
+      "synonyms": [
+        "ways",
+        "sides"
+      ],
+      "ipa": "/dəˈrɛkʃənz/"
+    }
+  }
+}
