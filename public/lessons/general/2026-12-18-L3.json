@@ -1,0 +1,1878 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-18-L3",
+  "date": "2026-12-18",
+  "level": 3,
+  "title": "The Bet",
+  "titleKo": "내기",
+  "genre": "short-story",
+  "tags": [
+    "Chekhov",
+    "short-story",
+    "freedom",
+    "bet"
+  ],
+  "source": {
+    "work": "The Bet, and Other Stories (The Bet)",
+    "author": "Anton Chekhov",
+    "translator": "S. S. Koteliansky and John Middleton Murry",
+    "year": 1915,
+    "edition": "Project Gutenberg #55283",
+    "url": "https://www.gutenberg.org/ebooks/55283",
+    "license": "public-domain",
+    "excerptNote": "'The Bet'(「내기」) 제1장 셋째 단락부터 열한째 단락까지 (‘“They’re both equally immoral,” remarked one of the guests…’부터 ‘…During supper he said to the lawyer jokingly:’까지, 216단어). 15년 전 파티에서 사형과 종신형 중 무엇이 더 도덕적인지 논쟁하다가, 젊은 변호사가 '살지 않는 것보다 어떻게든 사는 편이 낫다'고 말하자 은행가가 화가 나 200만 루블을 걸고 '독방 15년' 내기가 성사되는 장면. gutenberg.org에서 curl로 받은 현재 판 텍스트(pg55283.txt)에서 가져왔고 줄바꿈만 공백 하나로 이었다. 둥근 따옴표는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/thebet_1708_librivox/thebet_01_chekhov.mp3",
+    "mp3Low": "https://www.archive.org/download/thebet_1708_librivox/thebet_01_chekhov_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-bet-by-anton-chekhov/",
+    "reader": "David Wales",
+    "durationSec": 1041,
+    "startSec": 80,
+    "endSec": 175,
+    "note": "LibriVox 'The Bet and Other Stories' 트랙 1 'The Bet'(전체 17:21, 낭독 David Wales, Koteliansky·Murry 번역 PG #55283 판). 지문은 약 1:20~2:55 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 216,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "“둘 다 똑같이 비도덕적입니다.” 손님 중 한 사람이 말했다. “목적이 같으니까요. 생명을 빼앗는 것이지요. 국가는 신이 아닙니다. 국가에는 되돌려 주고 싶어도 되돌려 줄 수 없는 것을 빼앗을 권리가 없습니다.”"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "그 자리에는 스물다섯 살쯤 된 젊은 변호사가 있었다. 의견을 묻자 그는 이렇게 말했다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6",
+        "s7"
+      ],
+      "ko": "“사형과 종신형은 똑같이 비도덕적입니다. 하지만 둘 중 하나를 고르라고 한다면, 저는 틀림없이 두 번째를 고르겠습니다. 전혀 살지 않는 것보다는 어떻게든 사는 편이 낫으니까요.”"
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8",
+        "s9"
+      ],
+      "ko": "활발한 논쟁이 벌어졌다. 그때는 더 젊고 더 신경질적이었던 은행가가 갑자기 화를 내며 주먹으로 탁자를 쾅 치고, 젊은 변호사 쪽으로 돌아서서 소리쳤다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s10",
+        "s11"
+      ],
+      "ko": "“거짓말이오. 당신은 독방에서 5년도 못 버틸 거라는 데 200만을 걸겠소.”"
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s12"
+      ],
+      "ko": "“진심이시라면,” 변호사가 대답했다. “저는 5년이 아니라 15년을 버티겠다는 데 걸겠습니다.”"
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "ko": "“15년! 좋소!” 은행가가 외쳤다. “여러분, 나는 200만을 걸겠습니다.”"
+    },
+    {
+      "id": "p8",
+      "sentenceIds": [
+        "s16",
+        "s17"
+      ],
+      "ko": "“좋습니다. 당신은 200만을 걸고, 저는 제 자유를 걸지요.” 변호사가 말했다."
+    },
+    {
+      "id": "p9",
+      "sentenceIds": [
+        "s18",
+        "s19",
+        "s20"
+      ],
+      "ko": "이렇게 해서 이 터무니없고 어리석은 내기가 이루어졌다. 그 무렵 셀 수 없을 만큼 돈이 많았고, 버릇없고 변덕스러웠던 은행가는 기뻐서 어쩔 줄 몰랐다. 저녁 식사 중에 그는 변호사에게 농담조로 말했다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "“They’re both equally immoral,” remarked one of the guests, “because their purpose is the same, to take away life.",
+      "ko": "“둘 다 똑같이 비도덕적입니다.” 손님 중 한 사람이 말했다. “목적이 같으니까요. 생명을 빼앗는 것이지요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The State is not God.",
+      "ko": "국가는 신이 아닙니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "It has no right to take away that which it cannot give back, if it should so desire.”",
+      "ko": "국가에는 되돌려 주고 싶어도 되돌려 줄 수 없는 것을 빼앗을 권리가 없습니다.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Among the company was a lawyer, a young man of about twenty-five.",
+      "ko": "그 자리에는 스물다섯 살쯤 된 젊은 변호사가 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "On being asked his opinion, he said:",
+      "ko": "의견을 묻자 그는 이렇게 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "“Capital punishment and life-imprisonment are equally immoral; but if I were offered the choice between them, I would certainly choose the second.",
+      "ko": "“사형과 종신형은 똑같이 비도덕적입니다. 하지만 둘 중 하나를 고르라고 한다면, 저는 틀림없이 두 번째를 고르겠습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "It’s better to live somehow than not to live at all.”",
+      "ko": "전혀 살지 않는 것보다는 어떻게든 사는 편이 낫으니까요.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "There ensued a lively discussion.",
+      "ko": "활발한 논쟁이 벌어졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "The banker who was then younger and more nervous suddenly lost his temper, banged his fist on the table, and turning to the young lawyer, cried out:",
+      "ko": "그때는 더 젊고 더 신경질적이었던 은행가가 갑자기 화를 내며 주먹으로 탁자를 쾅 치고, 젊은 변호사 쪽으로 돌아서서 소리쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p5",
+      "en": "“It’s a lie.",
+      "ko": "“거짓말이오.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p5",
+      "en": "I bet you two millions you wouldn’t stick in a cell even for five years.”",
+      "ko": "당신은 독방에서 5년도 못 버틸 거라는 데 200만을 걸겠소.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p6",
+      "en": "“If that’s serious,” replied the lawyer, “then I bet I’ll stay not five but fifteen.”",
+      "ko": "“진심이시라면,” 변호사가 대답했다. “저는 5년이 아니라 15년을 버티겠다는 데 걸겠습니다.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p7",
+      "en": "“Fifteen!",
+      "ko": "“15년!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p7",
+      "en": "Done!” cried the banker.",
+      "ko": "좋소!” 은행가가 외쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p7",
+      "en": "“Gentlemen, I stake two millions.”",
+      "ko": "“여러분, 나는 200만을 걸겠습니다.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s16",
+      "paragraphId": "p8",
+      "en": "“Agreed.",
+      "ko": "“좋습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s17",
+      "paragraphId": "p8",
+      "en": "You stake two millions, I my freedom,” said the lawyer.",
+      "ko": "당신은 200만을 걸고, 저는 제 자유를 걸지요.” 변호사가 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s18",
+      "paragraphId": "p9",
+      "en": "So this wild, ridiculous bet came to pass.",
+      "ko": "이렇게 해서 이 터무니없고 어리석은 내기가 이루어졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s19",
+      "paragraphId": "p9",
+      "en": "The banker, who at that time had too many millions to count, spoiled and capricious, was beside himself with rapture.",
+      "ko": "그 무렵 셀 수 없을 만큼 돈이 많았고, 버릇없고 변덕스러웠던 은행가는 기뻐서 어쩔 줄 몰랐다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s20",
+      "paragraphId": "p9",
+      "en": "During supper he said to the lawyer jokingly:",
+      "ko": "저녁 식사 중에 그는 변호사에게 농담조로 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "immoral",
+      "pos": "adjective",
+      "meaningKo": "비도덕적인, 부도덕한",
+      "ipa": "/ɪˈmɔːrəl/",
+      "synonyms": [
+        "unethical",
+        "wrong",
+        "wicked"
+      ],
+      "matchText": "immoral",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Many people think lying to a friend is immoral.",
+        "ko": "많은 사람이 친구에게 거짓말하는 것은 비도덕적이라고 생각한다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "capital punishment",
+      "pos": "phrase",
+      "meaningKo": "사형(제도)",
+      "ipa": "/ˈkæpɪtəl ˈpʌnɪʃmənt/",
+      "synonyms": [
+        "the death penalty",
+        "execution"
+      ],
+      "matchText": "Capital punishment",
+      "sentenceId": "s6",
+      "example": {
+        "en": "Some countries have abolished capital punishment.",
+        "ko": "몇몇 나라는 사형 제도를 폐지했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "lose one’s temper",
+      "pos": "idiom",
+      "meaningKo": "화를 내다, 욱하다",
+      "ipa": "/luːz wʌnz ˈtɛmpər/",
+      "synonyms": [
+        "get angry",
+        "blow up",
+        "fly into a rage"
+      ],
+      "matchText": "lost his temper",
+      "sentenceId": "s9",
+      "example": {
+        "en": "He lost his temper when his brother broke his phone.",
+        "ko": "그는 동생이 휴대전화를 망가뜨리자 화를 냈다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "stake",
+      "pos": "verb",
+      "meaningKo": "(돈 등을) 걸다",
+      "ipa": "/steɪk/",
+      "synonyms": [
+        "bet",
+        "wager",
+        "risk"
+      ],
+      "matchText": "stake",
+      "sentenceId": "s15",
+      "example": {
+        "en": "She staked all her savings on the new business.",
+        "ko": "그녀는 모아 둔 돈을 모두 새 사업에 걸었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "beside oneself with",
+      "pos": "idiom",
+      "meaningKo": "(기쁨·분노 등으로) 제정신이 아닌, 어쩔 줄 모르는",
+      "ipa": "/bɪˈsaɪd wʌnˈsɛlf wɪð/",
+      "synonyms": [
+        "overcome with",
+        "carried away by"
+      ],
+      "matchText": "beside himself with rapture",
+      "sentenceId": "s19",
+      "example": {
+        "en": "The fans were beside themselves with joy after the win.",
+        "ko": "팬들은 승리 후 기뻐서 어쩔 줄 몰랐다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "It",
+          "role": "S",
+          "sub": false,
+          "ko": "국가는"
+        },
+        {
+          "text": "has",
+          "role": "V",
+          "sub": false,
+          "ko": "가지고 있지 않다"
+        },
+        {
+          "text": "no right",
+          "role": "O",
+          "sub": false,
+          "ko": "권리를"
+        },
+        {
+          "text": "to take away",
+          "role": "M",
+          "sub": false,
+          "ko": "빼앗을"
+        },
+        {
+          "text": "that",
+          "role": "O",
+          "sub": false,
+          "ko": "것을"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그것을)"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "국가가"
+        },
+        {
+          "text": "cannot give back,",
+          "role": "V",
+          "sub": true,
+          "ko": "돌려줄 수 없는"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "만약"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "국가가"
+        },
+        {
+          "text": "should so desire.”",
+          "role": "V",
+          "sub": true,
+          "ko": "그렇게 바라더라도"
+        }
+      ],
+      "skeleton": "It has no right (to take away that)",
+      "explanation": "to take away가 no right를 꾸며 '빼앗을 권리'가 된다. that which는 '~하는 것'(= what)이고, which it cannot give back이 that을 꾸민다. 끝의 if it should so desire는 '혹시 그렇게 바란다 하더라도'라는 뜻의 조건절로, should가 가능성이 낮은 가정을 나타낸다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "“Capital punishment and life-imprisonment",
+          "role": "S",
+          "sub": false,
+          "ko": "사형과 종신형은"
+        },
+        {
+          "text": "are",
+          "role": "V",
+          "sub": false,
+          "ko": "이다"
+        },
+        {
+          "text": "equally immoral;",
+          "role": "C",
+          "sub": false,
+          "ko": "똑같이 비도덕적인"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "만약"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "내가"
+        },
+        {
+          "text": "were offered",
+          "role": "V",
+          "sub": true,
+          "ko": "제안받는다면"
+        },
+        {
+          "text": "the choice between them,",
+          "role": "O",
+          "sub": true,
+          "ko": "그 둘 사이의 선택권을"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "would certainly choose",
+          "role": "V",
+          "sub": false,
+          "ko": "틀림없이 고를 것이다"
+        },
+        {
+          "text": "the second.",
+          "role": "O",
+          "sub": false,
+          "ko": "두 번째를"
+        }
+      ],
+      "skeleton": "A and B are immoral; but (if…) I would choose the second",
+      "explanation": "세미콜론 뒤 but으로 두 생각을 잇는다. if I were offered … I would choose는 현재 사실과 반대이거나 실제로 일어나지 않을 일을 가정하는 가정법 과거다. were offered는 수동태('제안받다')로, 선택권(the choice)이 목적어로 남아 있다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "The banker",
+          "role": "S",
+          "sub": false,
+          "ko": "은행가는"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그는)"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~이었다"
+        },
+        {
+          "text": "then",
+          "role": "M",
+          "sub": true,
+          "ko": "그때"
+        },
+        {
+          "text": "younger and more nervous",
+          "role": "C",
+          "sub": true,
+          "ko": "더 젊고 더 신경질적인"
+        },
+        {
+          "text": "suddenly",
+          "role": "M",
+          "sub": false,
+          "ko": "갑자기"
+        },
+        {
+          "text": "lost",
+          "role": "V",
+          "sub": false,
+          "ko": "잃었다"
+        },
+        {
+          "text": "his temper,",
+          "role": "O",
+          "sub": false,
+          "ko": "평정을 (→ 화를 냈다)"
+        },
+        {
+          "text": "banged",
+          "role": "V",
+          "sub": false,
+          "ko": "쾅 쳤다"
+        },
+        {
+          "text": "his fist",
+          "role": "O",
+          "sub": false,
+          "ko": "주먹을"
+        },
+        {
+          "text": "on the table,",
+          "role": "M",
+          "sub": false,
+          "ko": "탁자 위에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "turning to the young lawyer,",
+          "role": "M",
+          "sub": false,
+          "ko": "젊은 변호사 쪽으로 돌아서며"
+        },
+        {
+          "text": "cried out:",
+          "role": "V",
+          "sub": false,
+          "ko": "소리쳤다"
+        }
+      ],
+      "skeleton": "The banker lost / banged / cried out",
+      "explanation": "주어 The banker에 동사 lost, banged, cried out 세 개가 이어진다. who was then younger and more nervous는 은행가를 설명하는 관계절이고, turning to the young lawyer는 '돌아서면서'라는 분사구문이다. 짧은 순간에 일어난 동작을 한 문장에 몰아서 은행가의 흥분을 보여 준다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "가정법 과거: if + 과거, would + 동사원형",
+      "tags": [
+        "가정법"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "if I were offered",
+        "I would certainly choose"
+      ],
+      "explanation": "실제로 그런 상황이 아니지만 '만약 ~라면 …할 텐데'라고 상상할 때 if절에 과거형(be동사는 주로 were), 주절에 would + 동사원형을 쓴다. 변호사는 실제로 선택을 강요받은 것이 아니라 가정해서 말하고 있다.",
+      "example": {
+        "en": "If I were rich, I would travel around the world.",
+        "ko": "내가 부자라면 세계 일주를 할 텐데."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "비교: better to A than (to) B",
+      "tags": [
+        "비교",
+        "to부정사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "better to live somehow than not to live at all"
+      ],
+      "explanation": "It’s better to A than to B는 'B하는 것보다 A하는 것이 낫다'는 뜻이다. It은 가주어, to live somehow가 진주어다. not to live는 to부정사의 부정형으로, not을 to 앞에 둔다. at all은 부정을 강조해 '전혀'라는 뜻.",
+      "example": {
+        "en": "It’s better to ask than to stay confused.",
+        "ko": "헷갈린 채로 있는 것보다 물어보는 게 낫다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "There + 동사 + 주어 (도치)",
+      "tags": [
+        "도치",
+        "어순"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "There ensued a lively discussion"
+      ],
+      "explanation": "There is/are처럼, There 뒤에 ensue(뒤이어 일어나다), come, appear 같은 동사가 오면 주어가 동사 뒤로 간다. 진짜 주어는 a lively discussion이다. 이야기 글에서 새로운 사건이 '일어났다'고 소개할 때 자주 쓴다.",
+      "example": {
+        "en": "There came a knock at the door.",
+        "ko": "문을 두드리는 소리가 들려왔다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "they're": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들은 ~이다",
+      "form": "줄임말 (they are)",
+      "ipa": "/ðɛr/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "determiner",
+      "ko": "둘 다",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "equally": {
+      "lemma": "equally",
+      "pos": "adverb",
+      "ko": "똑같이, 동등하게",
+      "form": null,
+      "synonyms": [
+        "evenly",
+        "just as"
+      ],
+      "ipa": "/ˈiːkwəli/"
+    },
+    "immoral": {
+      "lemma": "immoral",
+      "pos": "adjective",
+      "ko": "비도덕적인",
+      "form": null,
+      "synonyms": [
+        "unethical",
+        "wrong"
+      ],
+      "ipa": "/ˌɪˈmɔːrəl/"
+    },
+    "remarked": {
+      "lemma": "remark",
+      "pos": "verb",
+      "ko": "말했다, 한마디 했다",
+      "form": "과거형",
+      "synonyms": [
+        "said",
+        "commented"
+      ],
+      "ipa": "/rɪˈmɑːrkt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "한 사람",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~ 중의, ~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "guests": {
+      "lemma": "guest",
+      "pos": "noun",
+      "ko": "손님",
+      "form": "복수형",
+      "synonyms": [
+        "visitor",
+        "invitee"
+      ],
+      "ipa": "/ɡɛsts/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그것들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "purpose": {
+      "lemma": "purpose",
+      "pos": "noun",
+      "ko": "목적",
+      "form": null,
+      "synonyms": [
+        "aim",
+        "goal"
+      ],
+      "ipa": "/ˈpɜːrpəs/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "same": {
+      "lemma": "same",
+      "pos": "adjective",
+      "ko": "같은",
+      "form": null,
+      "synonyms": [
+        "identical",
+        "alike"
+      ],
+      "ipa": "/seɪm/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하는 것 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take away) 빼앗다",
+      "form": null,
+      "synonyms": [
+        "remove",
+        "seize"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "(take away) 없애, 떼어",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "생명, 목숨",
+      "form": null,
+      "synonyms": [
+        "existence"
+      ],
+      "ipa": "/laɪf/"
+    },
+    "state": {
+      "lemma": "state",
+      "pos": "noun",
+      "ko": "국가",
+      "form": null,
+      "synonyms": [
+        "nation",
+        "government"
+      ],
+      "ipa": "/steɪt/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "god": {
+      "lemma": "God",
+      "pos": "proper-noun",
+      "ko": "신, 하느님",
+      "form": null,
+      "ipa": "/ɡɑːd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (국가)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "noun",
+      "ko": "권리",
+      "form": null,
+      "synonyms": [
+        "entitlement",
+        "authority"
+      ],
+      "ipa": "/raɪt/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(that which) ~하는 것 / 그것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "cannot": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 없다",
+      "form": "부정형 (can not)",
+      "ipa": "/ˈkænɑt/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "(give back) 돌려주다",
+      "form": null,
+      "synonyms": [
+        "return",
+        "hand back"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "되돌려",
+      "form": null,
+      "ipa": "/bæk/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "(if ~ should) 혹시 ~한다면",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "desire": {
+      "lemma": "desire",
+      "pos": "verb",
+      "ko": "바라다, 원하다",
+      "form": null,
+      "synonyms": [
+        "wish",
+        "want"
+      ],
+      "ipa": "/dɪˈzaɪər/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "~ 가운데, ~ 사이에",
+      "form": null,
+      "ipa": "/əˈmʌŋ/"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "ko": "(모인) 일행, 손님들",
+      "form": null,
+      "synonyms": [
+        "gathering",
+        "party"
+      ],
+      "ipa": "/ˈkʌmpəˌniː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "lawyer": {
+      "lemma": "lawyer",
+      "pos": "noun",
+      "ko": "변호사",
+      "form": null,
+      "synonyms": [
+        "attorney",
+        "advocate"
+      ],
+      "ipa": "/ˈlɔːjər/"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "젊은",
+      "form": null,
+      "synonyms": [
+        "youthful"
+      ],
+      "ipa": "/jʌŋ/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자",
+      "form": null,
+      "synonyms": [
+        "fellow",
+        "gentleman"
+      ],
+      "ipa": "/mæn/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "약, 쯤",
+      "form": null,
+      "synonyms": [
+        "around",
+        "roughly"
+      ],
+      "ipa": "/əˈbaʊt/"
+    },
+    "twenty-five": {
+      "lemma": "twenty-five",
+      "pos": "number",
+      "ko": "25, 스물다섯",
+      "form": null,
+      "ipa": "/ˈtwɛnti-faɪv/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "(on -ing) ~하자마자, ~할 때",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "being": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(수동) ~되는",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "묻다",
+      "form": "과거분사",
+      "synonyms": [
+        "question",
+        "inquire"
+      ],
+      "ipa": "/æskt/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "opinion": {
+      "lemma": "opinion",
+      "pos": "noun",
+      "ko": "의견",
+      "form": null,
+      "synonyms": [
+        "view",
+        "judgment"
+      ],
+      "ipa": "/əˈpɪnjən/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "capital": {
+      "lemma": "capital",
+      "pos": "adjective",
+      "ko": "(capital punishment) 사형의",
+      "form": null,
+      "synonyms": [
+        "deadly"
+      ],
+      "ipa": "/ˈkæpətəl/"
+    },
+    "punishment": {
+      "lemma": "punishment",
+      "pos": "noun",
+      "ko": "처벌, 형벌",
+      "form": null,
+      "synonyms": [
+        "penalty",
+        "sentence"
+      ],
+      "ipa": "/ˈpʌnɪʃmənt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "life-imprisonment": {
+      "lemma": "life imprisonment",
+      "pos": "noun",
+      "ko": "종신형",
+      "form": null,
+      "synonyms": [
+        "life sentence"
+      ],
+      "ipa": "/laɪf-ˌɪmˈprɪzənmənt/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "ipa": "/ɑːr/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(가정법) ~라면",
+      "form": "과거형 (가정법)",
+      "ipa": "/wɜːr/"
+    },
+    "offered": {
+      "lemma": "offer",
+      "pos": "verb",
+      "ko": "제안하다, 주다",
+      "form": "과거분사",
+      "synonyms": [
+        "give",
+        "present"
+      ],
+      "ipa": "/ˈɔːfərd/"
+    },
+    "choice": {
+      "lemma": "choice",
+      "pos": "noun",
+      "ko": "선택(권)",
+      "form": null,
+      "synonyms": [
+        "option",
+        "selection"
+      ],
+      "ipa": "/tʃɔɪs/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~ 사이에서",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들",
+      "form": null,
+      "ipa": "/ðɛm/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 텐데",
+      "form": "과거형 (가정)",
+      "ipa": "/wʊd/"
+    },
+    "certainly": {
+      "lemma": "certainly",
+      "pos": "adverb",
+      "ko": "틀림없이, 분명히",
+      "form": null,
+      "synonyms": [
+        "surely",
+        "definitely"
+      ],
+      "ipa": "/ˈsɜːrtənli/"
+    },
+    "choose": {
+      "lemma": "choose",
+      "pos": "verb",
+      "ko": "고르다, 선택하다",
+      "form": null,
+      "synonyms": [
+        "pick",
+        "select"
+      ],
+      "ipa": "/tʃuːz/"
+    },
+    "second": {
+      "lemma": "second",
+      "pos": "noun",
+      "ko": "두 번째 것",
+      "form": null,
+      "synonyms": [
+        "latter"
+      ],
+      "ipa": "/ˈsɛkənd/"
+    },
+    "it's": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것은 ~이다",
+      "form": "줄임말 (it is)",
+      "ipa": "/ɪts/"
+    },
+    "better": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "더 나은",
+      "form": "비교급",
+      "synonyms": [
+        "preferable",
+        "superior"
+      ],
+      "ipa": "/ˈbɛtər/"
+    },
+    "live": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살다",
+      "form": null,
+      "synonyms": [
+        "exist",
+        "survive"
+      ],
+      "ipa": "/laɪv/"
+    },
+    "somehow": {
+      "lemma": "somehow",
+      "pos": "adverb",
+      "ko": "어떻게든",
+      "form": null,
+      "synonyms": [
+        "anyhow",
+        "one way or another"
+      ],
+      "ipa": "/ˈsʌmˌhaʊ/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at all) 전혀",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "noun",
+      "ko": "(at all) 전혀, 조금도",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(There + 동사) ~이 있다/일어나다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "ensued": {
+      "lemma": "ensue",
+      "pos": "verb",
+      "ko": "뒤이어 일어났다",
+      "form": "과거형",
+      "synonyms": [
+        "follow",
+        "result"
+      ],
+      "ipa": "/ɪnˈsuːd/"
+    },
+    "lively": {
+      "lemma": "lively",
+      "pos": "adjective",
+      "ko": "활발한, 열띤",
+      "form": null,
+      "synonyms": [
+        "animated",
+        "spirited"
+      ],
+      "ipa": "/ˈlaɪvli/"
+    },
+    "discussion": {
+      "lemma": "discussion",
+      "pos": "noun",
+      "ko": "논의, 토론",
+      "form": null,
+      "synonyms": [
+        "debate",
+        "argument"
+      ],
+      "ipa": "/dɪˈskʌʃən/"
+    },
+    "banker": {
+      "lemma": "banker",
+      "pos": "noun",
+      "ko": "은행가",
+      "form": null,
+      "synonyms": [
+        "financier"
+      ],
+      "ipa": "/ˈbæŋkər/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~한 사람",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그때, 그 당시",
+      "form": null,
+      "synonyms": [
+        "at that time"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "younger": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "더 젊은",
+      "form": "비교급",
+      "synonyms": [
+        "more youthful"
+      ],
+      "ipa": "/ˈjʌŋɡər/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "nervous": {
+      "lemma": "nervous",
+      "pos": "adjective",
+      "ko": "신경질적인, 예민한",
+      "form": null,
+      "synonyms": [
+        "tense",
+        "irritable"
+      ],
+      "ipa": "/ˈnɜːrvəs/"
+    },
+    "suddenly": {
+      "lemma": "suddenly",
+      "pos": "adverb",
+      "ko": "갑자기",
+      "form": null,
+      "synonyms": [
+        "abruptly",
+        "all at once"
+      ],
+      "ipa": "/ˈsʌdənli/"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "verb",
+      "ko": "(lose one's temper) 화를 내다",
+      "form": "과거형",
+      "synonyms": [
+        "misplace"
+      ],
+      "ipa": "/lɔːst/"
+    },
+    "temper": {
+      "lemma": "temper",
+      "pos": "noun",
+      "ko": "평정, 침착함",
+      "form": null,
+      "synonyms": [
+        "composure",
+        "calm"
+      ],
+      "ipa": "/ˈtɛmpər/"
+    },
+    "banged": {
+      "lemma": "bang",
+      "pos": "verb",
+      "ko": "쾅 쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "hit",
+        "pound",
+        "slam"
+      ],
+      "ipa": "/bæŋd/"
+    },
+    "fist": {
+      "lemma": "fist",
+      "pos": "noun",
+      "ko": "주먹",
+      "form": null,
+      "synonyms": [
+        "hand"
+      ],
+      "ipa": "/fɪst/"
+    },
+    "table": {
+      "lemma": "table",
+      "pos": "noun",
+      "ko": "탁자",
+      "form": null,
+      "synonyms": [
+        "desk"
+      ],
+      "ipa": "/ˈteɪbəl/"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "돌아서다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "face",
+        "swing round"
+      ],
+      "ipa": "/ˈtɜːrnɪŋ/"
+    },
+    "cried": {
+      "lemma": "cry",
+      "pos": "verb",
+      "ko": "소리쳤다, 외쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "shout",
+        "exclaim"
+      ],
+      "ipa": "/kraɪd/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(cry out) 큰 소리로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "lie": {
+      "lemma": "lie",
+      "pos": "noun",
+      "ko": "거짓말",
+      "form": null,
+      "synonyms": [
+        "falsehood",
+        "untruth"
+      ],
+      "ipa": "/laɪ/"
+    },
+    "bet": {
+      "lemma": "bet",
+      "pos": "verb",
+      "ko": "(돈을) 걸다, 내기하다",
+      "form": null,
+      "synonyms": [
+        "wager",
+        "gamble"
+      ],
+      "ipa": "/bɛt/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "2, 둘",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "millions": {
+      "lemma": "million",
+      "pos": "noun",
+      "ko": "백만 (여기서는 200만 루블)",
+      "form": "복수형",
+      "synonyms": [
+        "fortune"
+      ],
+      "ipa": "/ˈmɪljənz/"
+    },
+    "wouldn't": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~하지 못할 것이다",
+      "form": "줄임말 (would not)",
+      "ipa": "/ˈwʊdənt/"
+    },
+    "stick": {
+      "lemma": "stick",
+      "pos": "verb",
+      "ko": "(어려운 곳에) 버티다, 머물다",
+      "form": null,
+      "synonyms": [
+        "stay",
+        "endure"
+      ],
+      "ipa": "/stɪk/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "cell": {
+      "lemma": "cell",
+      "pos": "noun",
+      "ko": "감방, 독방",
+      "form": null,
+      "synonyms": [
+        "prison room",
+        "chamber"
+      ],
+      "ipa": "/sɛl/"
+    },
+    "even": {
+      "lemma": "even",
+      "pos": "adverb",
+      "ko": "~조차",
+      "form": null,
+      "ipa": "/ˈiːvɪn/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 동안",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "five": {
+      "lemma": "five",
+      "pos": "number",
+      "ko": "5, 다섯",
+      "form": null,
+      "ipa": "/faɪv/"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "해, 년",
+      "form": "복수형",
+      "ipa": "/jɪrz/"
+    },
+    "that's": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것은 ~이다",
+      "form": "줄임말 (that is)",
+      "ipa": "/ðæts/"
+    },
+    "serious": {
+      "lemma": "serious",
+      "pos": "adjective",
+      "ko": "진지한, 진심인",
+      "form": null,
+      "synonyms": [
+        "sincere",
+        "earnest"
+      ],
+      "ipa": "/ˈsɪriəs/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답했다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "i'll": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는 ~할 것이다",
+      "form": "줄임말 (I will)",
+      "ipa": "/aɪl/"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "ko": "머물다, 버티다",
+      "form": null,
+      "synonyms": [
+        "remain",
+        "last"
+      ],
+      "ipa": "/steɪ/"
+    },
+    "fifteen": {
+      "lemma": "fifteen",
+      "pos": "number",
+      "ko": "15, 열다섯",
+      "form": null,
+      "ipa": "/fɪfˈtiːn/"
+    },
+    "done": {
+      "lemma": "done",
+      "pos": "interjection",
+      "ko": "좋다! (내기·거래 성립)",
+      "form": null,
+      "ipa": "/dʌn/"
+    },
+    "gentlemen": {
+      "lemma": "gentleman",
+      "pos": "noun",
+      "ko": "신사 여러분",
+      "form": "복수형",
+      "synonyms": [
+        "sirs"
+      ],
+      "ipa": "/ˈdʒɛntəlmɪn/"
+    },
+    "stake": {
+      "lemma": "stake",
+      "pos": "verb",
+      "ko": "(돈을) 걸다",
+      "form": null,
+      "synonyms": [
+        "bet",
+        "wager"
+      ],
+      "ipa": "/steɪk/"
+    },
+    "agreed": {
+      "lemma": "agree",
+      "pos": "verb",
+      "ko": "좋습니다, 동의합니다",
+      "form": "과거분사",
+      "synonyms": [
+        "accepted"
+      ],
+      "ipa": "/əˈɡriːd/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "freedom": {
+      "lemma": "freedom",
+      "pos": "noun",
+      "ko": "자유",
+      "form": null,
+      "synonyms": [
+        "liberty",
+        "independence"
+      ],
+      "ipa": "/ˈfriːdəm/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "ko": "터무니없는, 무모한",
+      "form": null,
+      "synonyms": [
+        "crazy",
+        "reckless"
+      ],
+      "ipa": "/waɪld/"
+    },
+    "ridiculous": {
+      "lemma": "ridiculous",
+      "pos": "adjective",
+      "ko": "어리석은, 우스꽝스러운",
+      "form": null,
+      "synonyms": [
+        "absurd",
+        "foolish"
+      ],
+      "ipa": "/rɪˈdɪkjələs/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(come to pass) 일어나다",
+      "form": "과거형",
+      "synonyms": [
+        "happen"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "pass": {
+      "lemma": "pass",
+      "pos": "noun",
+      "ko": "(come to pass) 실현, 일어남",
+      "form": null,
+      "ipa": "/pæs/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시기",
+      "form": null,
+      "synonyms": [
+        "period",
+        "moment"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "owned",
+        "possessed"
+      ],
+      "ipa": "/hæd/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "너무",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "count": {
+      "lemma": "count",
+      "pos": "verb",
+      "ko": "세다",
+      "form": null,
+      "synonyms": [
+        "number",
+        "tally"
+      ],
+      "ipa": "/kaʊnt/"
+    },
+    "spoiled": {
+      "lemma": "spoil",
+      "pos": "adjective",
+      "ko": "버릇없는, 응석받이의",
+      "form": "과거분사형 형용사",
+      "synonyms": [
+        "pampered",
+        "indulged"
+      ],
+      "ipa": "/spɔɪld/"
+    },
+    "capricious": {
+      "lemma": "capricious",
+      "pos": "adjective",
+      "ko": "변덕스러운",
+      "form": null,
+      "synonyms": [
+        "fickle",
+        "whimsical"
+      ],
+      "ipa": "/kəˈprɪʃəs/"
+    },
+    "beside": {
+      "lemma": "beside",
+      "pos": "preposition",
+      "ko": "(beside oneself) 제정신이 아닌",
+      "form": null,
+      "ipa": "/bɪˈsaɪd/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로 (원인)",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "rapture": {
+      "lemma": "rapture",
+      "pos": "noun",
+      "ko": "황홀감, 큰 기쁨",
+      "form": null,
+      "synonyms": [
+        "delight",
+        "ecstasy"
+      ],
+      "ipa": "/ˈræptʃər/"
+    },
+    "during": {
+      "lemma": "during",
+      "pos": "preposition",
+      "ko": "~ 동안",
+      "form": null,
+      "ipa": "/ˈdʊrɪŋ/"
+    },
+    "supper": {
+      "lemma": "supper",
+      "pos": "noun",
+      "ko": "저녁 식사",
+      "form": null,
+      "synonyms": [
+        "dinner"
+      ],
+      "ipa": "/ˈsʌpər/"
+    },
+    "jokingly": {
+      "lemma": "jokingly",
+      "pos": "adverb",
+      "ko": "농담조로",
+      "form": null,
+      "synonyms": [
+        "playfully",
+        "in jest"
+      ],
+      "ipa": "/ˈdʒoʊkɪŋli/"
+    }
+  }
+}
