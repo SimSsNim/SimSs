@@ -1,0 +1,1204 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-19-L1",
+  "date": "2026-12-19",
+  "level": 1,
+  "title": "The Fowler and the Lark",
+  "titleKo": "새 사냥꾼과 종달새",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "birds"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": null
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_nine_librivox/fables_09_24_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_nine_librivox/fables_09_24_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-9-fables-201-225",
+    "reader": "Aaron Hochwimmer",
+    "durationSec": 58,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 09, 24번 트랙(전체 224번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 116,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "새 사냥꾼이 작은 새들을 잡으려고 그물을 치고 있는데, 종달새 한 마리가 다가와 무엇을 하고 있느냐고 물었다. \"나는 도시를 세우는 일을 하고 있단다.\" 그는 이렇게 말하고는 조금 떨어진 곳으로 물러나 몸을 숨겼다. 종달새는 아주 궁금해하며 그물을 살펴보다가, 곧 미끼를 발견하고는 그것을 차지하려고 그물 위로 깡충 뛰어올랐고, 그만 그물코에 걸려 버렸다. 그러자 새 사냥꾼이 재빨리 달려와 종달새를 붙잡았다. \"나는 정말 바보였어!\" 종달새가 말했다. \"하지만 어쨌든, 당신이 세우는 도시가 그런 거라면, 그곳을 채울 만큼 많은 바보를 찾기까지는 오랜 시간이 걸릴 거예요.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Fowler was setting his nets for little birds when a Lark came up to him and asked him what he was doing.",
+      "ko": "새 사냥꾼이 작은 새들을 잡으려고 그물을 치고 있는데, 종달새 한 마리가 다가와 무엇을 하고 있느냐고 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "\"I am engaged in founding a city,\" said he, and with that he withdrew to a short distance and concealed himself.",
+      "ko": "\"나는 도시를 세우는 일을 하고 있단다.\" 그는 이렇게 말하고는 조금 떨어진 곳으로 물러나 몸을 숨겼다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The Lark examined the nets with great curiosity, and presently, catching sight of the bait, hopped on to them in order to secure it, and became entangled in the meshes.",
+      "ko": "종달새는 아주 궁금해하며 그물을 살펴보다가, 곧 미끼를 발견하고는 그것을 차지하려고 그물 위로 깡충 뛰어올랐고, 그만 그물코에 걸려 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "The Fowler then ran up quickly and captured her.",
+      "ko": "그러자 새 사냥꾼이 재빨리 달려와 종달새를 붙잡았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "\"What a fool I was!\"",
+      "ko": "\"나는 정말 바보였어!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "said she: \"but at any rate, if that's the kind of city you are founding, it'll be a long time before you find fools enough to fill it.\"",
+      "ko": "종달새가 말했다. \"하지만 어쨌든, 당신이 세우는 도시가 그런 거라면, 그곳을 채울 만큼 많은 바보를 찾기까지는 오랜 시간이 걸릴 거예요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "be engaged in",
+      "pos": "phrase",
+      "meaningKo": "~에 종사하다, ~을 하고 있다",
+      "ipa": "/bi ɪnˈɡeɪdʒd ɪn/",
+      "synonyms": [
+        "be busy with",
+        "be occupied with"
+      ],
+      "matchText": "am engaged in",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She is engaged in writing a new book.",
+        "ko": "그녀는 새 책을 쓰는 일을 하고 있다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "withdraw",
+      "pos": "verb",
+      "meaningKo": "물러나다, 뒤로 빠지다",
+      "ipa": "/wɪðˈdrɔ/",
+      "synonyms": [
+        "retreat",
+        "move back",
+        "step back"
+      ],
+      "matchText": "withdrew",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The soldiers withdrew from the hill.",
+        "ko": "군인들은 언덕에서 물러났다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "conceal",
+      "pos": "verb",
+      "meaningKo": "숨기다, 감추다",
+      "ipa": "/kənˈsil/",
+      "synonyms": [
+        "hide",
+        "cover"
+      ],
+      "matchText": "concealed",
+      "sentenceId": "s2",
+      "example": {
+        "en": "He concealed the letter in a book.",
+        "ko": "그는 편지를 책 속에 숨겼다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "catch sight of",
+      "pos": "phrase",
+      "meaningKo": "~을 언뜻 보다, 발견하다",
+      "ipa": "/kætʃ saɪt ʌv/",
+      "synonyms": [
+        "notice",
+        "spot",
+        "see"
+      ],
+      "matchText": "catching sight of",
+      "sentenceId": "s3",
+      "example": {
+        "en": "I caught sight of my friend in the crowd.",
+        "ko": "나는 사람들 속에서 친구를 언뜻 보았다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "entangled",
+      "pos": "adjective",
+      "meaningKo": "(그물 등에) 얽힌, 걸린",
+      "ipa": "/ɪnˈtæŋɡəld/",
+      "synonyms": [
+        "caught",
+        "tangled",
+        "trapped"
+      ],
+      "matchText": "entangled",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The fish became entangled in the net.",
+        "ko": "물고기가 그물에 걸렸다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Fowler",
+          "role": "S",
+          "sub": false,
+          "ko": "새 사냥꾼이"
+        },
+        {
+          "text": "was setting",
+          "role": "V",
+          "sub": false,
+          "ko": "치고 있었다"
+        },
+        {
+          "text": "his nets",
+          "role": "O",
+          "sub": false,
+          "ko": "그의 그물을"
+        },
+        {
+          "text": "for little birds",
+          "role": "M",
+          "sub": false,
+          "ko": "작은 새들을 잡으려고"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그때"
+        },
+        {
+          "text": "a Lark",
+          "role": "S",
+          "sub": true,
+          "ko": "종달새 한 마리가"
+        },
+        {
+          "text": "came up",
+          "role": "V",
+          "sub": true,
+          "ko": "다가왔다"
+        },
+        {
+          "text": "to him",
+          "role": "M",
+          "sub": true,
+          "ko": "그에게"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "asked",
+          "role": "V",
+          "sub": true,
+          "ko": "물었다"
+        },
+        {
+          "text": "him",
+          "role": "IO",
+          "sub": true,
+          "ko": "그에게"
+        },
+        {
+          "text": "what he was doing.",
+          "role": "O",
+          "sub": true,
+          "ko": "그가 무엇을 하고 있는지를"
+        }
+      ],
+      "skeleton": "A Fowler was setting his nets (새 사냥꾼이 그물을 치고 있었다)",
+      "explanation": "주절은 '새 사냥꾼이 그물을 치고 있었다'이고, when 이하가 '그때 종달새가 다가와 물었다'는 일을 덧붙인다. asked him what he was doing은 '물었다 + 그에게(him) + 무엇을 하는지를(what 절)' 순서로, what 절 전체가 목적어 역할을 한다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "The Lark",
+          "role": "S",
+          "sub": false,
+          "ko": "종달새는"
+        },
+        {
+          "text": "examined",
+          "role": "V",
+          "sub": false,
+          "ko": "살펴보았다"
+        },
+        {
+          "text": "the nets",
+          "role": "O",
+          "sub": false,
+          "ko": "그물을"
+        },
+        {
+          "text": "with great curiosity,",
+          "role": "M",
+          "sub": false,
+          "ko": "아주 궁금해하며"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "presently,",
+          "role": "M",
+          "sub": false,
+          "ko": "곧"
+        },
+        {
+          "text": "catching sight of the bait,",
+          "role": "M",
+          "sub": false,
+          "ko": "미끼를 발견하고"
+        },
+        {
+          "text": "hopped",
+          "role": "V",
+          "sub": false,
+          "ko": "깡충 뛰었다"
+        },
+        {
+          "text": "on to them",
+          "role": "M",
+          "sub": false,
+          "ko": "그 위로"
+        },
+        {
+          "text": "in order to secure it,",
+          "role": "M",
+          "sub": false,
+          "ko": "그것을 차지하려고"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "became",
+          "role": "V",
+          "sub": false,
+          "ko": "되었다"
+        },
+        {
+          "text": "entangled",
+          "role": "C",
+          "sub": false,
+          "ko": "걸린 상태가"
+        },
+        {
+          "text": "in the meshes.",
+          "role": "M",
+          "sub": false,
+          "ko": "그물코에"
+        }
+      ],
+      "skeleton": "The Lark examined ..., hopped ..., and became entangled (종달새는 살펴보고, 뛰어오르고, 걸렸다)",
+      "explanation": "주어 The Lark 하나에 동사 examined, hopped, became 세 개가 and로 이어져 일이 일어난 순서를 보여 준다. catching sight of the bait는 '미끼를 보고서'라는 분사구문, in order to secure it은 '그것을 얻기 위해'라는 목적을 나타낸다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "she:",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀(종달새)가"
+        },
+        {
+          "text": "\"but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "at any rate,",
+          "role": "M",
+          "sub": false,
+          "ko": "어쨌든"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "만약"
+        },
+        {
+          "text": "that's",
+          "role": "S",
+          "sub": true,
+          "ko": "그것이 ~라면"
+        },
+        {
+          "text": "the kind of city",
+          "role": "C",
+          "sub": true,
+          "ko": "그런 종류의 도시"
+        },
+        {
+          "text": "you are founding,",
+          "role": "M",
+          "sub": true,
+          "ko": "당신이 세우고 있는"
+        },
+        {
+          "text": "it'll be",
+          "role": "V",
+          "sub": false,
+          "ko": "~일 것이다"
+        },
+        {
+          "text": "a long time",
+          "role": "C",
+          "sub": false,
+          "ko": "오랜 시간"
+        },
+        {
+          "text": "before",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하기 전까지"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "당신이"
+        },
+        {
+          "text": "find",
+          "role": "V",
+          "sub": true,
+          "ko": "찾다"
+        },
+        {
+          "text": "fools enough",
+          "role": "O",
+          "sub": true,
+          "ko": "충분한 바보를"
+        },
+        {
+          "text": "to fill it.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "그곳을 채울 만큼"
+        }
+      ],
+      "skeleton": "it'll be a long time (오랜 시간이 걸릴 것이다)",
+      "explanation": "said she는 said와 she의 순서가 바뀐 형태(도치)로 '그녀가 말했다'는 뜻이다. it'll be a long time before ~는 '~하기까지 오랜 시간이 걸릴 것이다'라는 표현이다. if 절 안의 that's는 that is의 줄임말이고, you are founding은 앞의 the kind of city를 꾸민다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거진행형 was/were + -ing",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "was setting",
+        "was doing"
+      ],
+      "explanation": "was setting은 '치고 있던 중이었다'처럼 과거의 어느 순간에 계속되던 동작을 나타낸다. 그물을 치고 있던 중에(was setting) 종달새가 다가왔다(came up)처럼, 진행 중인 일과 그 사이에 일어난 짧은 일을 함께 쓸 때가 많다.",
+      "example": {
+        "en": "I was reading a book when my mom called me.",
+        "ko": "엄마가 나를 불렀을 때 나는 책을 읽고 있었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "in order to + 동사원형 (~하기 위해)",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "in order to secure it"
+      ],
+      "explanation": "in order to + 동사원형은 '~하기 위해서'라는 목적을 분명하게 나타낸다. 그냥 to secure it이라고 해도 같은 뜻이지만, in order to를 쓰면 목적이라는 점이 더 뚜렷해진다.",
+      "example": {
+        "en": "She got up early in order to catch the first bus.",
+        "ko": "그녀는 첫 버스를 타기 위해 일찍 일어났다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "감탄문 What a + 명사 + 주어 + 동사!",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "What a fool I was!"
+      ],
+      "explanation": "What a + (형용사) + 명사 + 주어 + 동사!는 '정말 ~구나!'라는 감탄문이다. What a fool I was!는 '나는 정말 바보였구나!'라는 뜻이다.",
+      "example": {
+        "en": "What a nice day it is!",
+        "ko": "정말 좋은 날이구나!"
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "fowler": {
+      "lemma": "fowler",
+      "pos": "noun",
+      "ko": "새 사냥꾼",
+      "form": null,
+      "synonyms": [
+        "bird catcher",
+        "hunter"
+      ],
+      "ipa": "/ˈfaʊlər/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~하고 있었다 (진행형); ~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "setting": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "(그물·덫을) 치다, 놓다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "laying",
+        "placing"
+      ],
+      "ipa": "/ˈsɛtɪŋ/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "nets": {
+      "lemma": "net",
+      "pos": "noun",
+      "ko": "그물",
+      "form": "복수형",
+      "synonyms": [
+        "traps",
+        "snares"
+      ],
+      "ipa": "/nɛts/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 (잡기) 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새",
+      "form": "복수형",
+      "ipa": "/bɜːrdz/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때, 그때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "lark": {
+      "lemma": "lark",
+      "pos": "noun",
+      "ko": "종달새",
+      "form": null,
+      "ipa": "/lɑːrk/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다; (come up) 다가오다",
+      "form": "과거형",
+      "synonyms": [
+        "approached"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "가까이, 다가; (hop up) 위로",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "묻다",
+      "form": "과거형",
+      "synonyms": [
+        "questioned",
+        "inquired"
+      ],
+      "ipa": "/æskt/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇; (감탄문) 정말 ~한",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "doing": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈduːɪŋ/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~이다 (be동사)",
+      "form": "1인칭 단수 현재형",
+      "ipa": "/æm/"
+    },
+    "engaged": {
+      "lemma": "engage",
+      "pos": "verb",
+      "ko": "(be engaged in) ~에 종사하다, ~을 하고 있다",
+      "form": "과거분사",
+      "synonyms": [
+        "occupied",
+        "busy"
+      ],
+      "ipa": "/ɛnˈɡeɪdʒd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에; (in order to) ~하기 위해",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "founding": {
+      "lemma": "found",
+      "pos": "verb",
+      "ko": "(도시 등을) 세우다, 건설하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "building",
+        "establishing"
+      ],
+      "ipa": "/ˈfaʊndɪŋ/"
+    },
+    "city": {
+      "lemma": "city",
+      "pos": "noun",
+      "ko": "도시",
+      "form": null,
+      "synonyms": [
+        "town"
+      ],
+      "ipa": "/ˈsɪti/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "replied"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께; (with that) 그렇게 말하고는; ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것, 그 말",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "withdrew": {
+      "lemma": "withdraw",
+      "pos": "verb",
+      "ko": "물러나다",
+      "form": "과거형",
+      "synonyms": [
+        "retreated",
+        "moved back"
+      ],
+      "ipa": "/wɪθˈdruː/"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "ko": "짧은, 가까운",
+      "form": null,
+      "synonyms": [
+        "small",
+        "little"
+      ],
+      "ipa": "/ʃɔːrt/"
+    },
+    "distance": {
+      "lemma": "distance",
+      "pos": "noun",
+      "ko": "거리",
+      "form": null,
+      "synonyms": [
+        "space",
+        "way"
+      ],
+      "ipa": "/ˈdɪstəns/"
+    },
+    "concealed": {
+      "lemma": "conceal",
+      "pos": "verb",
+      "ko": "숨기다",
+      "form": "과거형",
+      "synonyms": [
+        "hid",
+        "covered"
+      ],
+      "ipa": "/kənˈsiːld/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신(을)",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "examined": {
+      "lemma": "examine",
+      "pos": "verb",
+      "ko": "살펴보다, 조사하다",
+      "form": "과거형",
+      "synonyms": [
+        "inspected",
+        "studied",
+        "looked at"
+      ],
+      "ipa": "/ɪɡˈzæmənd/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 대단한",
+      "form": null,
+      "synonyms": [
+        "much",
+        "strong"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "curiosity": {
+      "lemma": "curiosity",
+      "pos": "noun",
+      "ko": "호기심",
+      "form": null,
+      "synonyms": [
+        "interest",
+        "inquisitiveness"
+      ],
+      "ipa": "/ˌkjʊriˈɑːsəti/"
+    },
+    "presently": {
+      "lemma": "presently",
+      "pos": "adverb",
+      "ko": "곧, 이윽고",
+      "form": null,
+      "synonyms": [
+        "soon",
+        "shortly"
+      ],
+      "ipa": "/ˈprɛzəntli/"
+    },
+    "catching": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "(catch sight of) ~을 발견하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "getting",
+        "seeing"
+      ],
+      "ipa": "/ˈkætʃɪŋ/"
+    },
+    "sight": {
+      "lemma": "sight",
+      "pos": "noun",
+      "ko": "봄, 눈에 띔",
+      "form": null,
+      "synonyms": [
+        "view",
+        "glimpse"
+      ],
+      "ipa": "/saɪt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~을",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "bait": {
+      "lemma": "bait",
+      "pos": "noun",
+      "ko": "미끼",
+      "form": null,
+      "synonyms": [
+        "lure"
+      ],
+      "ipa": "/beɪt/"
+    },
+    "hopped": {
+      "lemma": "hop",
+      "pos": "verb",
+      "ko": "깡충 뛰다",
+      "form": "과거형",
+      "synonyms": [
+        "jumped",
+        "leaped"
+      ],
+      "ipa": "/hɑːpt/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "(on to) ~ 위로",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "them": {
+      "lemma": "them",
+      "pos": "pronoun",
+      "ko": "그것들을, 그것들 (그물)",
+      "form": null,
+      "ipa": "/ðɛm/"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "ko": "(in order to) ~하기 위해",
+      "form": null,
+      "ipa": "/ˈɔːrdər/"
+    },
+    "secure": {
+      "lemma": "secure",
+      "pos": "verb",
+      "ko": "얻다, 손에 넣다",
+      "form": null,
+      "synonyms": [
+        "get",
+        "obtain",
+        "grab"
+      ],
+      "ipa": "/sɪˈkjʊr/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것; (it'll be ~ before) 시간을 나타내는 주어",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "ko": "~이 되다",
+      "form": "과거형",
+      "synonyms": [
+        "got",
+        "grew"
+      ],
+      "ipa": "/bɪˈkeɪm/"
+    },
+    "entangled": {
+      "lemma": "entangled",
+      "pos": "adjective",
+      "ko": "얽힌, 걸린",
+      "form": null,
+      "synonyms": [
+        "caught",
+        "tangled",
+        "trapped"
+      ],
+      "ipa": "/ɛnˈtæŋɡəld/"
+    },
+    "meshes": {
+      "lemma": "mesh",
+      "pos": "noun",
+      "ko": "그물코, 그물망",
+      "form": "복수형",
+      "synonyms": [
+        "net",
+        "netting"
+      ],
+      "ipa": "/ˈmɛʃɪz/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러자, 그때",
+      "form": null,
+      "synonyms": [
+        "next",
+        "after that"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달리다; (run up) 달려오다",
+      "form": "과거형",
+      "synonyms": [
+        "rushed",
+        "dashed"
+      ],
+      "ipa": "/ræn/"
+    },
+    "quickly": {
+      "lemma": "quickly",
+      "pos": "adverb",
+      "ko": "빠르게, 재빨리",
+      "form": null,
+      "synonyms": [
+        "fast",
+        "swiftly"
+      ],
+      "ipa": "/ˈkwɪkli/"
+    },
+    "captured": {
+      "lemma": "capture",
+      "pos": "verb",
+      "ko": "붙잡다, 사로잡다",
+      "form": "과거형",
+      "synonyms": [
+        "caught",
+        "seized",
+        "trapped"
+      ],
+      "ipa": "/ˈkæptʃərd/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "pronoun",
+      "ko": "그녀를 (종달새)",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "fool": {
+      "lemma": "fool",
+      "pos": "noun",
+      "ko": "바보",
+      "form": null,
+      "synonyms": [
+        "idiot",
+        "dummy"
+      ],
+      "ipa": "/fuːl/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀가 (종달새)",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at any rate) 어쨌든",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤; (at any rate) 어쨌든",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "rate": {
+      "lemma": "rate",
+      "pos": "noun",
+      "ko": "(at any rate) 어쨌든, 아무튼",
+      "form": null,
+      "ipa": "/reɪt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "that's": {
+      "lemma": "that is",
+      "pos": "phrase",
+      "ko": "그것은 ~이다",
+      "form": "줄임말 (that is)",
+      "ipa": "/ðæts/"
+    },
+    "kind": {
+      "lemma": "kind",
+      "pos": "noun",
+      "ko": "종류",
+      "form": null,
+      "synonyms": [
+        "sort",
+        "type"
+      ],
+      "ipa": "/kaɪnd/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 너",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~하고 있다 (진행형)",
+      "form": "2인칭 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "it'll": {
+      "lemma": "it will",
+      "pos": "phrase",
+      "ko": "그것은 ~일 것이다",
+      "form": "줄임말 (it will)",
+      "ipa": "/ˈɪtəl/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, (시간이) 걸리다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴, 오랜",
+      "form": null,
+      "synonyms": [
+        "lengthy"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간",
+      "form": null,
+      "synonyms": [
+        "while",
+        "period"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에, ~하기까지",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "찾다, 발견하다",
+      "form": null,
+      "synonyms": [
+        "discover",
+        "get"
+      ],
+      "ipa": "/faɪnd/"
+    },
+    "fools": {
+      "lemma": "fool",
+      "pos": "noun",
+      "ko": "바보",
+      "form": "복수형",
+      "synonyms": [
+        "idiots"
+      ],
+      "ipa": "/fuːlz/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "adverb",
+      "ko": "충분히, 넉넉히",
+      "form": null,
+      "ipa": "/ɪˈnʌf/"
+    },
+    "fill": {
+      "lemma": "fill",
+      "pos": "verb",
+      "ko": "채우다",
+      "form": null,
+      "synonyms": [
+        "populate",
+        "pack"
+      ],
+      "ipa": "/fɪl/"
+    }
+  }
+}
