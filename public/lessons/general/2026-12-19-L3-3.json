@@ -1,0 +1,1685 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-19-L3-3",
+  "date": "2026-12-19",
+  "level": 3,
+  "title": "The Image of the Lost Soul",
+  "titleKo": "길 잃은 영혼의 석상",
+  "genre": "short-story",
+  "tags": [
+    "Saki",
+    "The Toys of Peace",
+    "short-story",
+    "birds"
+  ],
+  "source": {
+    "work": "The Toys of Peace, and Other Papers (The Image of the Lost Soul)",
+    "author": "Saki (H. H. Munro)",
+    "translator": null,
+    "year": 1919,
+    "edition": "Project Gutenberg #1477",
+    "url": "https://www.gutenberg.org/ebooks/1477",
+    "license": "public-domain",
+    "excerptNote": "짧은 우화풍 단편 'The Image of the Lost Soul'(「길 잃은 영혼의 석상」)의 첫 두 단락 전체 (‘There were a number of carved stone figures…’부터 ‘…the wanderer had to move on.’까지, 208단어). 오래된 대성당 난간의 석상들 가운데 '길 잃은 영혼'이라 불리는 찌푸린 석상이 있고, 가을날 날아든 작은 새가 비둘기와 참새들에게 쫓겨 다니는 데까지 (새가 그 석상 품에 깃드는 셋째 단락부터는 넣지 않음). gutenberg.org에서 curl로 받은 텍스트(pg1477.txt)에서 가져왔고 줄바꿈과 문장 뒤 이중 공백만 공백 하나로 바꿨다. 원문의 ‘neither crown, mitre, not nimbus’(nor 자리에 not)와 영국식 철자는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/toysofpeace_1204_librivox/toysofpeace_30_saki.mp3",
+    "mp3Low": "https://www.archive.org/download/toysofpeace_1204_librivox/toysofpeace_30_saki_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-toys-of-peace-by-saki/",
+    "reader": "NoelBadrian",
+    "durationSec": 385,
+    "startSec": 15,
+    "endSec": 115,
+    "note": "LibriVox 'The Toys of Peace' 트랙 30 'The Image of the Lost Soul'(전체 6:25, 낭독 NoelBadrian). 지문은 이야기 첫머리부터 약 0:15~1:55 (단어 수로 어림한 추정). 트랙·낭독자·길이는 LibriVox API로 확인함."
+  },
+  "wordCount": 208,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "오래된 대성당의 난간을 따라 일정한 간격으로 돌을 깎아 만든 조각상이 여럿 놓여 있었다. 어떤 것은 천사를, 어떤 것은 왕과 주교를 나타냈고, 거의 모두가 경건하게 고양되고 평온한 자세였다. 그러나 건물의 차가운 북쪽 낮은 곳에 있는 한 조각상은 왕관도, 주교관도, 후광도 없었고, 얼굴은 딱딱하고 씁쓸하며 풀이 죽어 있었다. 난간 턱에 하루 종일 앉아 쉬며 볕을 쬐던 통통한 파란 비둘기들은 그것이 악마임이 틀림없다고 단언했다. 하지만 교회 건축의 권위자인 종탑의 늙은 갈까마귀는 그것이 길 잃은 영혼이라고 말했다. 그리고 문제는 그렇게 정리되었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "어느 가을날, 헐벗은 들판과 듬성듬성해지는 산울타리를 떠나 겨울을 날 잠자리를 찾아 헤매던, 몸이 가늘고 목소리가 고운 새 한 마리가 대성당 지붕 위로 날개를 퍼덕이며 날아들었다. 새는 커다란 천사 날개 그늘 아래에서 지친 발을 쉬거나 왕의 옷자락 조각 주름 속에 몸을 파묻으려 했지만, 어디에 앉든 통통한 비둘기들이 밀쳐 냈고 시끄러운 참새 무리가 난간 턱에서 쫓아냈다. 점잖은 새라면 그렇게 감정을 실어 노래하지 않는다고 그들은 서로 짹짹거렸고, 떠돌이 새는 다른 곳으로 옮겨 가야 했다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "There were a number of carved stone figures placed at intervals along the parapets of the old Cathedral; some of them represented angels, others kings and bishops, and nearly all were in attitudes of pious exaltation and composure.",
+      "ko": "오래된 대성당의 난간을 따라 일정한 간격으로 돌을 깎아 만든 조각상이 여럿 놓여 있었다. 어떤 것은 천사를, 어떤 것은 왕과 주교를 나타냈고, 거의 모두가 경건하게 고양되고 평온한 자세였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "But one figure, low down on the cold north side of the building, had neither crown, mitre, not nimbus, and its face was hard and bitter and downcast; it must be a demon, declared the fat blue pigeons that roosted and sunned themselves all day on the ledges of the parapet; but the old belfry jackdaw, who was an authority on ecclesiastical architecture, said it was a lost soul.",
+      "ko": "그러나 건물의 차가운 북쪽 낮은 곳에 있는 한 조각상은 왕관도, 주교관도, 후광도 없었고, 얼굴은 딱딱하고 씁쓸하며 풀이 죽어 있었다. 난간 턱에 하루 종일 앉아 쉬며 볕을 쬐던 통통한 파란 비둘기들은 그것이 악마임이 틀림없다고 단언했다. 하지만 교회 건축의 권위자인 종탑의 늙은 갈까마귀는 그것이 길 잃은 영혼이라고 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "And there the matter rested.",
+      "ko": "그리고 문제는 그렇게 정리되었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "One autumn day there fluttered on to the Cathedral roof a slender, sweet-voiced bird that had wandered away from the bare fields and thinning hedgerows in search of a winter roosting-place.",
+      "ko": "어느 가을날, 헐벗은 들판과 듬성듬성해지는 산울타리를 떠나 겨울을 날 잠자리를 찾아 헤매던, 몸이 가늘고 목소리가 고운 새 한 마리가 대성당 지붕 위로 날개를 퍼덕이며 날아들었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "It tried to rest its tired feet under the shade of a great angel-wing or to nestle in the sculptured folds of a kingly robe, but the fat pigeons hustled it away from wherever it settled, and the noisy sparrow-folk drove it off the ledges.",
+      "ko": "새는 커다란 천사 날개 그늘 아래에서 지친 발을 쉬거나 왕의 옷자락 조각 주름 속에 몸을 파묻으려 했지만, 어디에 앉든 통통한 비둘기들이 밀쳐 냈고 시끄러운 참새 무리가 난간 턱에서 쫓아냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "No respectable bird sang with so much feeling, they cheeped one to another, and the wanderer had to move on.",
+      "ko": "점잖은 새라면 그렇게 감정을 실어 노래하지 않는다고 그들은 서로 짹짹거렸고, 떠돌이 새는 다른 곳으로 옮겨 가야 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "pious",
+      "pos": "adjective",
+      "meaningKo": "경건한, 독실한",
+      "ipa": "/ˈpaɪəs/",
+      "synonyms": [
+        "devout",
+        "holy",
+        "religious"
+      ],
+      "matchText": "pious",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The pious old woman prayed every morning.",
+        "ko": "그 독실한 할머니는 매일 아침 기도했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "downcast",
+      "pos": "adjective",
+      "meaningKo": "풀이 죽은, 기가 꺾인; (눈이) 아래를 향한",
+      "ipa": "/ˈdaʊnˌkæst/",
+      "synonyms": [
+        "dejected",
+        "gloomy",
+        "sad"
+      ],
+      "matchText": "downcast",
+      "sentenceId": "s2",
+      "example": {
+        "en": "He looked downcast after losing the game.",
+        "ko": "경기에 진 뒤 그는 풀이 죽어 보였다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "authority",
+      "pos": "noun",
+      "meaningKo": "권위자, 대가",
+      "ipa": "/əˈθɔrəti/",
+      "synonyms": [
+        "expert",
+        "specialist"
+      ],
+      "matchText": "authority",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She is an authority on Korean history.",
+        "ko": "그녀는 한국사의 권위자다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "in search of",
+      "pos": "phrase",
+      "meaningKo": "~을 찾아서",
+      "ipa": "/ɪn sɝtʃ ʌv/",
+      "synonyms": [
+        "looking for",
+        "seeking"
+      ],
+      "matchText": "in search of",
+      "sentenceId": "s4",
+      "example": {
+        "en": "They traveled north in search of work.",
+        "ko": "그들은 일자리를 찾아 북쪽으로 갔다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "hustle",
+      "pos": "verb",
+      "meaningKo": "거칠게 밀치다, 떠밀다",
+      "ipa": "/ˈhʌsəl/",
+      "synonyms": [
+        "shove",
+        "push",
+        "jostle"
+      ],
+      "matchText": "hustled",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The guards hustled the reporters out of the hall.",
+        "ko": "경비원들이 기자들을 홀 밖으로 떠밀어 냈다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "There",
+          "role": "M",
+          "sub": false,
+          "ko": "(유도부사)"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": false,
+          "ko": "있었다"
+        },
+        {
+          "text": "a number of carved stone figures",
+          "role": "S",
+          "sub": false,
+          "ko": "돌을 깎아 만든 여러 조각상이"
+        },
+        {
+          "text": "placed at intervals along the parapets of the old Cathedral;",
+          "role": "M",
+          "sub": false,
+          "ko": "오래된 대성당 난간을 따라 일정한 간격으로 놓인"
+        },
+        {
+          "text": "some of them",
+          "role": "S",
+          "sub": false,
+          "ko": "그중 어떤 것은"
+        },
+        {
+          "text": "represented",
+          "role": "V",
+          "sub": false,
+          "ko": "나타냈다"
+        },
+        {
+          "text": "angels,",
+          "role": "O",
+          "sub": false,
+          "ko": "천사를"
+        },
+        {
+          "text": "others",
+          "role": "S",
+          "sub": false,
+          "ko": "다른 것들은 (represented 생략)"
+        },
+        {
+          "text": "kings and bishops,",
+          "role": "O",
+          "sub": false,
+          "ko": "왕과 주교를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "nearly all",
+          "role": "S",
+          "sub": false,
+          "ko": "거의 모두가"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": false,
+          "ko": "~에 있었다"
+        },
+        {
+          "text": "in attitudes of pious exaltation and composure.",
+          "role": "C",
+          "sub": false,
+          "ko": "경건한 고양과 평온의 자세에"
+        }
+      ],
+      "skeleton": "There were figures; some represented angels, others (represented) kings",
+      "explanation": "There were + 주어 구문에서 과거분사구 placed …가 figures를 뒤에서 꾸민다. 세미콜론 뒤 others kings and bishops에서는 앞과 같은 동사 represented가 생략되었다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "One autumn day",
+          "role": "M",
+          "sub": false,
+          "ko": "어느 가을날"
+        },
+        {
+          "text": "there",
+          "role": "M",
+          "sub": false,
+          "ko": "(유도부사)"
+        },
+        {
+          "text": "fluttered",
+          "role": "V",
+          "sub": false,
+          "ko": "퍼덕이며 날아왔다"
+        },
+        {
+          "text": "on to the Cathedral roof",
+          "role": "M",
+          "sub": false,
+          "ko": "대성당 지붕 위로"
+        },
+        {
+          "text": "a slender, sweet-voiced bird",
+          "role": "S",
+          "sub": false,
+          "ko": "몸이 가늘고 목소리 고운 새 한 마리가"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그 새는)"
+        },
+        {
+          "text": "had wandered away",
+          "role": "V",
+          "sub": true,
+          "ko": "떠나 헤맸었다"
+        },
+        {
+          "text": "from the bare fields and thinning hedgerows",
+          "role": "M",
+          "sub": true,
+          "ko": "헐벗은 들판과 듬성해지는 산울타리에서"
+        },
+        {
+          "text": "in search of a winter roosting-place.",
+          "role": "M",
+          "sub": true,
+          "ko": "겨울 잠자리를 찾아"
+        }
+      ],
+      "skeleton": "there fluttered a bird (V+S 도치)",
+      "explanation": "there + 자동사 + 주어 어순으로, 주어(a slender, sweet-voiced bird)가 동사 뒤로 갔다. 주어가 길어서 문장 끝으로 보내 관계대명사절 that had wandered …로 설명한다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "No respectable bird",
+          "role": "S",
+          "sub": false,
+          "ko": "어떤 점잖은 새도"
+        },
+        {
+          "text": "sang",
+          "role": "V",
+          "sub": false,
+          "ko": "노래하지 않았다"
+        },
+        {
+          "text": "with so much feeling,",
+          "role": "M",
+          "sub": false,
+          "ko": "그렇게 많은 감정을 담아"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "cheeped",
+          "role": "V",
+          "sub": false,
+          "ko": "짹짹거렸다"
+        },
+        {
+          "text": "one to another,",
+          "role": "M",
+          "sub": false,
+          "ko": "서로에게"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the wanderer",
+          "role": "S",
+          "sub": false,
+          "ko": "떠돌이 새는"
+        },
+        {
+          "text": "had to move on.",
+          "role": "V",
+          "sub": false,
+          "ko": "옮겨 가야 했다"
+        }
+      ],
+      "skeleton": "No bird sang ~, they cheeped, and the wanderer had to move on",
+      "explanation": "앞부분 No respectable bird sang with so much feeling은 새들이 짹짹거린 말의 내용(따옴표 없는 간접 인용)이고 they cheeped가 그 말을 전한다. No + 명사 주어는 '어떤 ~도 …하지 않는다'는 전체 부정이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "must be = ~임이 틀림없다 (강한 추측)",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "it must be a demon"
+      ],
+      "explanation": "must는 '~해야 한다'(의무) 외에 '~임이 틀림없다'(강한 추측)의 뜻이 있다. 비둘기들이 그 석상을 보고 '악마임이 틀림없다'고 확신하며 말한 것이다.",
+      "example": {
+        "en": "He has worked all day. He must be tired.",
+        "ko": "그는 하루 종일 일했다. 피곤한 게 틀림없다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "유도부사 there + 동사 + 주어 (도치)",
+      "tags": [
+        "도치",
+        "어순"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "there fluttered on to the Cathedral roof a slender, sweet-voiced bird"
+      ],
+      "explanation": "There is/are처럼 there 뒤에는 be동사뿐 아니라 come, live, fly 같은 '등장·존재'의 자동사도 올 수 있고, 이때 주어는 동사 뒤에 온다. 주어가 길 때 이야기에 새 인물을 등장시키는 방법이다.",
+      "example": {
+        "en": "Once upon a time there lived a wise king.",
+        "ko": "옛날 옛적에 한 현명한 왕이 살았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "복합관계부사 wherever = ~하는 곳은 어디든",
+      "tags": [
+        "관계사",
+        "부사절"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "from wherever it settled"
+      ],
+      "explanation": "wherever는 '어디에 ~하든, ~하는 곳은 어디든지'. from wherever it settled는 '새가 내려앉는 곳이 어디든 그곳에서'라는 뜻이다.",
+      "example": {
+        "en": "My dog follows me wherever I go.",
+        "ko": "우리 개는 내가 가는 곳마다 따라온다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(유도부사) ~이 있다; 그렇게",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있었다, ~이었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "ko": "수 (a number of: 여러)",
+      "form": null,
+      "synonyms": [
+        "several",
+        "many"
+      ],
+      "ipa": "/ˈnʌmbər/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "carved": {
+      "lemma": "carve",
+      "pos": "adjective",
+      "ko": "조각된, 깎아 만든",
+      "form": "과거분사",
+      "synonyms": [
+        "sculpted",
+        "chiseled"
+      ],
+      "ipa": "/kɑːrvd/"
+    },
+    "stone": {
+      "lemma": "stone",
+      "pos": "noun",
+      "ko": "돌",
+      "form": null,
+      "synonyms": [
+        "rock"
+      ],
+      "ipa": "/stoʊn/"
+    },
+    "figures": {
+      "lemma": "figure",
+      "pos": "noun",
+      "ko": "조각상, 인물상",
+      "form": "복수형",
+      "synonyms": [
+        "statues",
+        "images"
+      ],
+      "ipa": "/ˈfɪɡjərz/"
+    },
+    "placed": {
+      "lemma": "place",
+      "pos": "verb",
+      "ko": "놓인",
+      "form": "과거분사",
+      "synonyms": [
+        "set",
+        "put",
+        "positioned"
+      ],
+      "ipa": "/pleɪst/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "intervals": {
+      "lemma": "interval",
+      "pos": "noun",
+      "ko": "간격 (at intervals: 일정한 간격으로)",
+      "form": "복수형",
+      "synonyms": [
+        "spaces",
+        "gaps"
+      ],
+      "ipa": "/ˈɪntərvəlz/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "preposition",
+      "ko": "~을 따라",
+      "form": null,
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "parapets": {
+      "lemma": "parapet",
+      "pos": "noun",
+      "ko": "(지붕·다리의) 난간",
+      "form": "복수형",
+      "synonyms": [
+        "railings",
+        "walls"
+      ],
+      "ipa": "/ˈpærəpɪts/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "오래된, 늙은",
+      "form": null,
+      "synonyms": [
+        "ancient",
+        "aged"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "cathedral": {
+      "lemma": "cathedral",
+      "pos": "noun",
+      "ko": "대성당",
+      "form": null,
+      "synonyms": [
+        "church",
+        "minster"
+      ],
+      "ipa": "/kəˈθiːdrəl/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "pronoun",
+      "ko": "어떤 것들",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "them": {
+      "lemma": "them",
+      "pos": "pronoun",
+      "ko": "그것들",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "represented": {
+      "lemma": "represent",
+      "pos": "verb",
+      "ko": "나타내다, 묘사하다",
+      "form": "과거형",
+      "synonyms": [
+        "depicted",
+        "portrayed"
+      ],
+      "ipa": "/ˌrɛprɪˈzɛntɪd/"
+    },
+    "angels": {
+      "lemma": "angel",
+      "pos": "noun",
+      "ko": "천사",
+      "form": "복수형",
+      "ipa": "/ˈeɪndʒəlz/"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 것들",
+      "form": "복수형",
+      "ipa": "/ˈʌðərz/"
+    },
+    "kings": {
+      "lemma": "king",
+      "pos": "noun",
+      "ko": "왕",
+      "form": "복수형",
+      "synonyms": [
+        "monarchs",
+        "rulers"
+      ],
+      "ipa": "/kɪŋz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "bishops": {
+      "lemma": "bishop",
+      "pos": "noun",
+      "ko": "주교",
+      "form": "복수형",
+      "ipa": "/ˈbɪʃəps/"
+    },
+    "nearly": {
+      "lemma": "nearly",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "almost"
+      ],
+      "ipa": "/ˈnɪrli/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "모두; (all day) 하루 종일",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~의 상태로",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "attitudes": {
+      "lemma": "attitude",
+      "pos": "noun",
+      "ko": "자세, 몸가짐",
+      "form": "복수형",
+      "synonyms": [
+        "poses",
+        "postures"
+      ],
+      "ipa": "/ˈætəˌtuːdz/"
+    },
+    "pious": {
+      "lemma": "pious",
+      "pos": "adjective",
+      "ko": "경건한",
+      "form": null,
+      "synonyms": [
+        "devout",
+        "holy"
+      ],
+      "ipa": "/ˈpaɪəs/"
+    },
+    "exaltation": {
+      "lemma": "exaltation",
+      "pos": "noun",
+      "ko": "고양, 황홀한 기쁨",
+      "form": null,
+      "synonyms": [
+        "rapture",
+        "elation"
+      ],
+      "ipa": "/ˌɛɡzɔlˈteɪʃən/"
+    },
+    "composure": {
+      "lemma": "composure",
+      "pos": "noun",
+      "ko": "평온, 침착",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "serenity"
+      ],
+      "ipa": "/kəmˈpoʊʒər/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "하나의, 어느",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "figure": {
+      "lemma": "figure",
+      "pos": "noun",
+      "ko": "조각상",
+      "form": null,
+      "synonyms": [
+        "statue",
+        "image"
+      ],
+      "ipa": "/ˈfɪɡjər/"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adverb",
+      "ko": "낮게",
+      "form": null,
+      "synonyms": [
+        "below"
+      ],
+      "ipa": "/loʊ/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래쪽에",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에, ~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "ko": "차가운",
+      "form": null,
+      "synonyms": [
+        "chilly",
+        "cool"
+      ],
+      "ipa": "/koʊld/"
+    },
+    "north": {
+      "lemma": "north",
+      "pos": "adjective",
+      "ko": "북쪽의",
+      "form": null,
+      "synonyms": [
+        "northern"
+      ],
+      "ipa": "/nɔːrθ/"
+    },
+    "side": {
+      "lemma": "side",
+      "pos": "noun",
+      "ko": "쪽, 면",
+      "form": null,
+      "synonyms": [
+        "face",
+        "wall"
+      ],
+      "ipa": "/saɪd/"
+    },
+    "building": {
+      "lemma": "building",
+      "pos": "noun",
+      "ko": "건물",
+      "form": null,
+      "synonyms": [
+        "structure",
+        "edifice"
+      ],
+      "ipa": "/ˈbɪldɪŋ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다; (과거완료) ~했었다",
+      "form": "과거형",
+      "synonyms": [
+        "possessed",
+        "bore"
+      ],
+      "ipa": "/hæd/"
+    },
+    "neither": {
+      "lemma": "neither",
+      "pos": "conjunction",
+      "ko": "(neither A nor B) A도 B도 아닌",
+      "form": null,
+      "ipa": "/ˈniːðər/"
+    },
+    "crown": {
+      "lemma": "crown",
+      "pos": "noun",
+      "ko": "왕관",
+      "form": null,
+      "synonyms": [
+        "diadem",
+        "coronet"
+      ],
+      "ipa": "/kraʊn/"
+    },
+    "mitre": {
+      "lemma": "mitre",
+      "pos": "noun",
+      "ko": "주교관 (주교가 쓰는 높은 모자, 영국식 철자)",
+      "form": null,
+      "synonyms": [
+        "miter"
+      ],
+      "ipa": "/ˈmɪtri/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "(원문 그대로) ~도 아닌 (nor 자리)",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "nimbus": {
+      "lemma": "nimbus",
+      "pos": "noun",
+      "ko": "후광, 광륜",
+      "form": null,
+      "synonyms": [
+        "halo",
+        "aura"
+      ],
+      "ipa": "/ˈnɪmbəs/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": "소유격",
+      "ipa": "/ɪts/"
+    },
+    "face": {
+      "lemma": "face",
+      "pos": "noun",
+      "ko": "얼굴",
+      "form": null,
+      "synonyms": [
+        "features",
+        "countenance"
+      ],
+      "ipa": "/feɪs/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "ko": "딱딱한, 굳은",
+      "form": null,
+      "synonyms": [
+        "stern",
+        "harsh"
+      ],
+      "ipa": "/hɑːrd/"
+    },
+    "bitter": {
+      "lemma": "bitter",
+      "pos": "adjective",
+      "ko": "씁쓸한, 괴로운",
+      "form": null,
+      "synonyms": [
+        "resentful",
+        "sour"
+      ],
+      "ipa": "/ˈbɪtər/"
+    },
+    "downcast": {
+      "lemma": "downcast",
+      "pos": "adjective",
+      "ko": "풀이 죽은",
+      "form": null,
+      "synonyms": [
+        "dejected",
+        "gloomy"
+      ],
+      "ipa": "/ˈdaʊnˌkæst/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "~임이 틀림없다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "demon": {
+      "lemma": "demon",
+      "pos": "noun",
+      "ko": "악마",
+      "form": null,
+      "synonyms": [
+        "devil",
+        "fiend"
+      ],
+      "ipa": "/ˈdiːmən/"
+    },
+    "declared": {
+      "lemma": "declare",
+      "pos": "verb",
+      "ko": "단언하다, 선언하다",
+      "form": "과거형",
+      "synonyms": [
+        "announced",
+        "stated",
+        "insisted"
+      ],
+      "ipa": "/dɪˈklɛrd/"
+    },
+    "fat": {
+      "lemma": "fat",
+      "pos": "adjective",
+      "ko": "통통한, 살찐",
+      "form": null,
+      "synonyms": [
+        "plump",
+        "stout"
+      ],
+      "ipa": "/fæt/"
+    },
+    "blue": {
+      "lemma": "blue",
+      "pos": "adjective",
+      "ko": "파란",
+      "form": null,
+      "ipa": "/bluː/"
+    },
+    "pigeons": {
+      "lemma": "pigeon",
+      "pos": "noun",
+      "ko": "비둘기",
+      "form": "복수형",
+      "synonyms": [
+        "doves"
+      ],
+      "ipa": "/ˈpɪdʒənz/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "roosted": {
+      "lemma": "roost",
+      "pos": "verb",
+      "ko": "(새가) 앉아 쉬다, 둥지를 틀다",
+      "form": "과거형",
+      "synonyms": [
+        "perched",
+        "nested"
+      ],
+      "ipa": "/ˈruːstɪd/"
+    },
+    "sunned": {
+      "lemma": "sun",
+      "pos": "verb",
+      "ko": "햇볕을 쬐다",
+      "form": "과거형",
+      "synonyms": [
+        "basked"
+      ],
+      "ipa": "/sʌnd/"
+    },
+    "themselves": {
+      "lemma": "themselves",
+      "pos": "pronoun",
+      "ko": "그들 자신",
+      "form": null,
+      "ipa": "/ðɛmˈsɛlvz/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 하루",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "ledges": {
+      "lemma": "ledge",
+      "pos": "noun",
+      "ko": "(벽에서 튀어나온) 턱, 선반",
+      "form": "복수형",
+      "synonyms": [
+        "shelves",
+        "sills"
+      ],
+      "ipa": "/ˈlɛdʒɪz/"
+    },
+    "parapet": {
+      "lemma": "parapet",
+      "pos": "noun",
+      "ko": "난간",
+      "form": null,
+      "synonyms": [
+        "railing",
+        "wall"
+      ],
+      "ipa": "/ˈpɛrəˌpɛt/"
+    },
+    "belfry": {
+      "lemma": "belfry",
+      "pos": "noun",
+      "ko": "종탑",
+      "form": null,
+      "synonyms": [
+        "bell tower",
+        "steeple"
+      ],
+      "ipa": "/ˈbɛlfri/"
+    },
+    "jackdaw": {
+      "lemma": "jackdaw",
+      "pos": "noun",
+      "ko": "갈까마귀",
+      "form": null,
+      "ipa": "/ˈdʒækˌdɔ/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~인",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "authority": {
+      "lemma": "authority",
+      "pos": "noun",
+      "ko": "권위자",
+      "form": null,
+      "synonyms": [
+        "expert",
+        "specialist"
+      ],
+      "ipa": "/əˈθɔːrəti/"
+    },
+    "ecclesiastical": {
+      "lemma": "ecclesiastical",
+      "pos": "adjective",
+      "ko": "교회의",
+      "form": null,
+      "synonyms": [
+        "church",
+        "religious"
+      ],
+      "ipa": "/ɪˌkliːziˈæstɪkəl/"
+    },
+    "architecture": {
+      "lemma": "architecture",
+      "pos": "noun",
+      "ko": "건축",
+      "form": null,
+      "synonyms": [
+        "building design"
+      ],
+      "ipa": "/ˈɑːrkəˌtɛktʃər/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "claimed"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "lost": {
+      "lemma": "lose",
+      "pos": "adjective",
+      "ko": "길 잃은, 구원받지 못한",
+      "form": "과거분사",
+      "synonyms": [
+        "damned",
+        "doomed"
+      ],
+      "ipa": "/lɔːst/"
+    },
+    "soul": {
+      "lemma": "soul",
+      "pos": "noun",
+      "ko": "영혼",
+      "form": null,
+      "synonyms": [
+        "spirit"
+      ],
+      "ipa": "/soʊl/"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "noun",
+      "ko": "문제, 일",
+      "form": null,
+      "synonyms": [
+        "question",
+        "issue"
+      ],
+      "ipa": "/ˈmætər/"
+    },
+    "rested": {
+      "lemma": "rest",
+      "pos": "verb",
+      "ko": "(문제가) 그대로 머물다, 정리되다",
+      "form": "과거형",
+      "synonyms": [
+        "remained",
+        "stood"
+      ],
+      "ipa": "/ˈrɛstəd/"
+    },
+    "autumn": {
+      "lemma": "autumn",
+      "pos": "noun",
+      "ko": "가을",
+      "form": null,
+      "synonyms": [
+        "fall"
+      ],
+      "ipa": "/ˈɔːtəm/"
+    },
+    "fluttered": {
+      "lemma": "flutter",
+      "pos": "verb",
+      "ko": "날개를 퍼덕이며 날다",
+      "form": "과거형",
+      "synonyms": [
+        "flapped",
+        "flitted"
+      ],
+      "ipa": "/ˈflʌtərd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~으로; ~하는 것 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "roof": {
+      "lemma": "roof",
+      "pos": "noun",
+      "ko": "지붕",
+      "form": null,
+      "synonyms": [
+        "rooftop"
+      ],
+      "ipa": "/ruːf/"
+    },
+    "slender": {
+      "lemma": "slender",
+      "pos": "adjective",
+      "ko": "가느다란, 날씬한",
+      "form": null,
+      "synonyms": [
+        "slim",
+        "thin"
+      ],
+      "ipa": "/ˈslɛndər/"
+    },
+    "sweet-voiced": {
+      "lemma": "sweet-voiced",
+      "pos": "adjective",
+      "ko": "목소리가 고운",
+      "form": null,
+      "synonyms": [
+        "melodious",
+        "tuneful"
+      ],
+      "ipa": "/swiːt-vɔɪst/"
+    },
+    "bird": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새",
+      "form": null,
+      "ipa": "/bɜːrd/"
+    },
+    "wandered": {
+      "lemma": "wander",
+      "pos": "verb",
+      "ko": "헤매다, 떠돌다",
+      "form": "과거분사",
+      "synonyms": [
+        "roamed",
+        "strayed"
+      ],
+      "ipa": "/ˈwɑːndərd/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "떠나서, 멀리",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "bare": {
+      "lemma": "bare",
+      "pos": "adjective",
+      "ko": "헐벗은, 텅 빈",
+      "form": null,
+      "synonyms": [
+        "empty",
+        "barren"
+      ],
+      "ipa": "/bɛr/"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "들판",
+      "form": "복수형",
+      "synonyms": [
+        "meadows"
+      ],
+      "ipa": "/fiːldz/"
+    },
+    "thinning": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "ko": "듬성듬성해지는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "sparse",
+        "thinning out"
+      ],
+      "ipa": "/ˈθɪnɪŋ/"
+    },
+    "hedgerows": {
+      "lemma": "hedgerow",
+      "pos": "noun",
+      "ko": "산울타리 (관목 울타리)",
+      "form": "복수형",
+      "synonyms": [
+        "hedges"
+      ],
+      "ipa": "/ˈhɛdʒˌroʊz/"
+    },
+    "search": {
+      "lemma": "search",
+      "pos": "noun",
+      "ko": "찾기 (in search of: ~을 찾아)",
+      "form": null,
+      "synonyms": [
+        "quest",
+        "hunt"
+      ],
+      "ipa": "/sɜːrtʃ/"
+    },
+    "winter": {
+      "lemma": "winter",
+      "pos": "noun",
+      "ko": "겨울",
+      "form": null,
+      "ipa": "/ˈwɪntər/"
+    },
+    "roosting-place": {
+      "lemma": "roosting-place",
+      "pos": "noun",
+      "ko": "(새의) 잠자리, 쉴 곳",
+      "form": null,
+      "synonyms": [
+        "perch",
+        "nest"
+      ],
+      "ipa": "/ˈruːstɪŋ-pleɪs/"
+    },
+    "tried": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "~하려고 하다",
+      "form": "과거형",
+      "synonyms": [
+        "attempted"
+      ],
+      "ipa": "/traɪd/"
+    },
+    "rest": {
+      "lemma": "rest",
+      "pos": "verb",
+      "ko": "쉬게 하다",
+      "form": null,
+      "synonyms": [
+        "relax",
+        "ease"
+      ],
+      "ipa": "/rɛst/"
+    },
+    "tired": {
+      "lemma": "tired",
+      "pos": "adjective",
+      "ko": "지친",
+      "form": null,
+      "synonyms": [
+        "weary",
+        "exhausted"
+      ],
+      "ipa": "/ˈtaɪərd/"
+    },
+    "feet": {
+      "lemma": "foot",
+      "pos": "noun",
+      "ko": "발",
+      "form": "복수형",
+      "ipa": "/fiːt/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래에",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "shade": {
+      "lemma": "shade",
+      "pos": "noun",
+      "ko": "그늘",
+      "form": null,
+      "synonyms": [
+        "shadow",
+        "cover"
+      ],
+      "ipa": "/ʃeɪd/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "커다란",
+      "form": null,
+      "synonyms": [
+        "huge",
+        "large"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "angel-wing": {
+      "lemma": "angel-wing",
+      "pos": "noun",
+      "ko": "천사의 날개 (조각)",
+      "form": null,
+      "ipa": "/ˈeɪndʒəl-wɪŋ/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "nestle": {
+      "lemma": "nestle",
+      "pos": "verb",
+      "ko": "포근히 파묻히다, 자리 잡다",
+      "form": null,
+      "synonyms": [
+        "snuggle",
+        "settle"
+      ],
+      "ipa": "/ˈnɛsəl/"
+    },
+    "sculptured": {
+      "lemma": "sculpture",
+      "pos": "adjective",
+      "ko": "조각된",
+      "form": "과거분사",
+      "synonyms": [
+        "carved",
+        "sculpted"
+      ],
+      "ipa": "/ˈskʌlptʃərd/"
+    },
+    "folds": {
+      "lemma": "fold",
+      "pos": "noun",
+      "ko": "(옷의) 주름",
+      "form": "복수형",
+      "synonyms": [
+        "pleats",
+        "creases"
+      ],
+      "ipa": "/foʊldz/"
+    },
+    "kingly": {
+      "lemma": "kingly",
+      "pos": "adjective",
+      "ko": "왕의, 왕다운",
+      "form": null,
+      "synonyms": [
+        "royal",
+        "regal"
+      ],
+      "ipa": "/ˈkɪŋli/"
+    },
+    "robe": {
+      "lemma": "robe",
+      "pos": "noun",
+      "ko": "길고 헐거운 겉옷, 예복",
+      "form": null,
+      "synonyms": [
+        "gown",
+        "cloak"
+      ],
+      "ipa": "/roʊb/"
+    },
+    "hustled": {
+      "lemma": "hustle",
+      "pos": "verb",
+      "ko": "밀쳐 내다",
+      "form": "과거형",
+      "synonyms": [
+        "shoved",
+        "pushed"
+      ],
+      "ipa": "/ˈhʌsəld/"
+    },
+    "wherever": {
+      "lemma": "wherever",
+      "pos": "conjunction",
+      "ko": "~하는 곳은 어디든",
+      "form": null,
+      "ipa": "/wɛˈrɛvər/"
+    },
+    "settled": {
+      "lemma": "settle",
+      "pos": "verb",
+      "ko": "(새가) 내려앉다",
+      "form": "과거형",
+      "synonyms": [
+        "landed",
+        "alighted"
+      ],
+      "ipa": "/ˈsɛtəld/"
+    },
+    "noisy": {
+      "lemma": "noisy",
+      "pos": "adjective",
+      "ko": "시끄러운",
+      "form": null,
+      "synonyms": [
+        "loud",
+        "rowdy"
+      ],
+      "ipa": "/ˈnɔɪzi/"
+    },
+    "sparrow-folk": {
+      "lemma": "sparrow-folk",
+      "pos": "noun",
+      "ko": "참새 무리 (참새들)",
+      "form": null,
+      "synonyms": [
+        "sparrows"
+      ],
+      "ipa": "/ˈspɛroʊ-foʊk/"
+    },
+    "drove": {
+      "lemma": "drive",
+      "pos": "verb",
+      "ko": "쫓아내다 (drive off)",
+      "form": "과거형",
+      "synonyms": [
+        "chased",
+        "forced"
+      ],
+      "ipa": "/droʊv/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "preposition",
+      "ko": "~에서 떨어져",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 아닌",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "respectable": {
+      "lemma": "respectable",
+      "pos": "adjective",
+      "ko": "점잖은, 품위 있는",
+      "form": null,
+      "synonyms": [
+        "decent",
+        "proper"
+      ],
+      "ipa": "/rɪˈspɛktəbəl/"
+    },
+    "sang": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래하다",
+      "form": "과거형",
+      "synonyms": [
+        "warbled",
+        "chirped"
+      ],
+      "ipa": "/sæŋ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가지고, ~을 담아",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "feeling": {
+      "lemma": "feeling",
+      "pos": "noun",
+      "ko": "감정",
+      "form": null,
+      "synonyms": [
+        "emotion",
+        "passion"
+      ],
+      "ipa": "/ˈfiːlɪŋ/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "cheeped": {
+      "lemma": "cheep",
+      "pos": "verb",
+      "ko": "짹짹거리다",
+      "form": "과거형",
+      "synonyms": [
+        "chirped",
+        "peeped",
+        "tweeted"
+      ],
+      "ipa": "/tʃipt/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "pronoun",
+      "ko": "다른 하나 (one to another: 서로)",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "wanderer": {
+      "lemma": "wanderer",
+      "pos": "noun",
+      "ko": "떠돌이, 방랑자",
+      "form": null,
+      "synonyms": [
+        "drifter",
+        "rover",
+        "traveler"
+      ],
+      "ipa": "/ˈwɑːndərər/"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "ko": "옮겨 가다 (move on: 다른 곳으로 가다)",
+      "form": null,
+      "synonyms": [
+        "go",
+        "leave"
+      ],
+      "ipa": "/muːv/"
+    }
+  }
+}
