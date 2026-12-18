@@ -1,0 +1,1164 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part6",
+  "id": "2026-12-19-L1-part6",
+  "date": "2026-12-19",
+  "level": 1,
+  "title": "Water Service Interruption",
+  "titleKo": "단수(물 공급 중단) 안내문",
+  "genre": "notice",
+  "tags": [
+    "TOEIC Part 6"
+  ],
+  "source": {
+    "work": "TOEIC-style practice set",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 103,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "Maple Tower 전체 입주자 안내"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "1월 7일 목요일에 Maple Tower의 물 공급이 중단됩니다. 작업자들이 5층의 오래된 배관 일부를 교체할 예정입니다. 작업은 오전 9시에 시작해 오후 4시에 끝납니다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "ko": "그 결과, 모든 층의 화장실과 주방을 사용할 수 없습니다. 집에서 생수를 가져오시기를 권해 드립니다. 작업이 끝나면 즉시 물 공급이 다시 시작됩니다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8",
+        "s9"
+      ],
+      "ko": "궁금한 점이 있으면 관리 사무소(555-0147)로 전화 주세요. 기다려 주셔서 감사합니다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "Maple Tower 관리 사무소"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Notice to All Tenants of Maple Tower",
+      "ko": "Maple Tower 전체 입주자 안내",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "The water in Maple Tower will be turned off on Thursday, January 7.",
+      "ko": "1월 7일 목요일에 Maple Tower의 물 공급이 중단됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "Workers will replace some old pipes on the fifth floor.",
+      "ko": "작업자들이 5층의 오래된 배관 일부를 교체할 예정입니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "The work will start at nine in the morning and finish at four in the afternoon.",
+      "ko": "작업은 오전 9시에 시작해 오후 4시에 끝납니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "As a result, the restrooms and kitchens on every floor will not be available.",
+      "ko": "그 결과, 모든 층의 화장실과 주방을 사용할 수 없습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "We recommend that you bring bottled water from home.",
+      "ko": "집에서 생수를 가져오시기를 권해 드립니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "The water will be turned back on immediately after the work is finished.",
+      "ko": "작업이 끝나면 즉시 물 공급이 다시 시작됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "Please call the management office at 555-0147 if you have any questions.",
+      "ko": "궁금한 점이 있으면 관리 사무소(555-0147)로 전화 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "Thank you for your patience.",
+      "ko": "기다려 주셔서 감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p5",
+      "en": "Maple Tower Management Office",
+      "ko": "Maple Tower 관리 사무소",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "turn off",
+      "pos": "phrase",
+      "meaningKo": "(물·전기 등을) 끄다, 잠그다",
+      "ipa": "/tɝn ɔf/",
+      "synonyms": [
+        "shut off",
+        "switch off"
+      ],
+      "matchText": "turned off",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Please turn off the lights when you leave.",
+        "ko": "나갈 때 불을 꺼 주세요."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "replace",
+      "pos": "verb",
+      "meaningKo": "교체하다, 바꾸다",
+      "ipa": "/rɪˈpleɪs/",
+      "synonyms": [
+        "change",
+        "substitute"
+      ],
+      "matchText": "replace",
+      "sentenceId": "s3",
+      "example": {
+        "en": "We need to replace the old printer.",
+        "ko": "오래된 프린터를 교체해야 한다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "available",
+      "pos": "adjective",
+      "meaningKo": "이용할 수 있는",
+      "ipa": "/əˈveɪləbəl/",
+      "synonyms": [
+        "usable",
+        "open"
+      ],
+      "matchText": "available",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The meeting room is available after three.",
+        "ko": "회의실은 3시 이후에 이용할 수 있다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "recommend",
+      "pos": "verb",
+      "meaningKo": "권하다, 추천하다",
+      "ipa": "/ˌrɛkəˈmɛnd/",
+      "synonyms": [
+        "suggest",
+        "advise"
+      ],
+      "matchText": "recommend",
+      "sentenceId": "s6",
+      "example": {
+        "en": "I recommend the fish soup at this restaurant.",
+        "ko": "이 식당에서는 생선 수프를 추천해요."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "patience",
+      "pos": "noun",
+      "meaningKo": "인내, 참을성",
+      "ipa": "/ˈpeɪʃəns/",
+      "synonyms": [
+        "understanding",
+        "tolerance"
+      ],
+      "matchText": "patience",
+      "sentenceId": "s9",
+      "example": {
+        "en": "Thank you for your patience while we fix the problem.",
+        "ko": "문제를 해결하는 동안 기다려 주셔서 감사합니다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "The work",
+          "role": "S",
+          "ko": "작업은"
+        },
+        {
+          "text": "will start",
+          "role": "V",
+          "ko": "시작할 것이다"
+        },
+        {
+          "text": "at nine in the morning",
+          "role": "M",
+          "ko": "오전 9시에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "ko": "그리고"
+        },
+        {
+          "text": "finish",
+          "role": "V",
+          "ko": "끝날 것이다"
+        },
+        {
+          "text": "at four in the afternoon.",
+          "role": "M",
+          "ko": "오후 4시에"
+        }
+      ],
+      "skeleton": "The work will start at nine and finish at four.",
+      "explanation": "동사 start와 finish가 and로 연결되어 둘 다 will에 걸린다(will finish)."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "The water",
+          "role": "S",
+          "ko": "물은"
+        },
+        {
+          "text": "will be turned back on",
+          "role": "V",
+          "ko": "다시 공급될 것이다"
+        },
+        {
+          "text": "immediately",
+          "role": "M",
+          "ko": "즉시"
+        },
+        {
+          "text": "after",
+          "role": "CONJ",
+          "ko": "~한 후에",
+          "sub": true
+        },
+        {
+          "text": "the work",
+          "role": "S",
+          "ko": "작업이",
+          "sub": true
+        },
+        {
+          "text": "is finished.",
+          "role": "V",
+          "ko": "끝나다",
+          "sub": true
+        }
+      ],
+      "skeleton": "The water will be turned back on after the work is finished.",
+      "explanation": "after가 이끄는 시간 부사절에서는 미래 일이라도 현재 시제(is finished)를 쓴다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "미래 수동태 will be + p.p.",
+      "tags": [
+        "수동태",
+        "시제"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "will be turned off"
+      ],
+      "explanation": "주어(The water)가 스스로 끄는 것이 아니라 '꺼지는' 것이므로 수동태를 쓴다. 미래 일이므로 will be + 과거분사.",
+      "example": {
+        "en": "The new computers will be delivered tomorrow.",
+        "ko": "새 컴퓨터는 내일 배달될 것이다."
+      },
+      "note": "주어가 동작을 당하면 be + p.p., 미래면 will be + p.p."
+    },
+    {
+      "id": "g2",
+      "title": "recommend that + 주어 + 동사원형",
+      "tags": [
+        "명사절"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "recommend that you bring"
+      ],
+      "explanation": "recommend(권하다) 뒤에 that절을 쓸 수 있다. 이때 that절의 동사는 동사원형을 쓴다.",
+      "example": {
+        "en": "We recommend that you arrive early.",
+        "ko": "일찍 도착하시기를 권합니다."
+      },
+      "note": "recommend/suggest + that + 주어 + 동사원형."
+    },
+    {
+      "id": "g3",
+      "title": "시간 부사절의 현재 시제",
+      "tags": [
+        "부사절",
+        "시제"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "after the work is finished"
+      ],
+      "explanation": "after, when, before 같은 시간 접속사가 이끄는 절에서는 미래 일이어도 will 대신 현재 시제를 쓴다.",
+      "example": {
+        "en": "I will call you when I arrive.",
+        "ko": "도착하면 전화할게요."
+      },
+      "note": "시간·조건 부사절 = 현재 시제로 미래 표현."
+    }
+  ],
+  "glossary": {
+    "notice": {
+      "lemma": "notice",
+      "pos": "noun",
+      "ko": "안내, 공지",
+      "form": null,
+      "synonyms": [
+        "announcement",
+        "bulletin"
+      ],
+      "ipa": "/ˈnoʊtəs/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~으로, ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "tenants": {
+      "lemma": "tenant",
+      "pos": "noun",
+      "ko": "입주자, 세입자",
+      "form": "복수형",
+      "synonyms": [
+        "occupant",
+        "renter"
+      ],
+      "ipa": "/ˈtɛnənts/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "maple": {
+      "lemma": "Maple",
+      "pos": "proper-noun",
+      "ko": "메이플 (건물 이름의 일부)",
+      "form": null,
+      "ipa": "/ˈmeɪpəl/"
+    },
+    "tower": {
+      "lemma": "tower",
+      "pos": "noun",
+      "ko": "타워, 고층 건물",
+      "form": null,
+      "synonyms": [
+        "building",
+        "high-rise"
+      ],
+      "ipa": "/ˈtaʊər/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물, 수돗물",
+      "form": null,
+      "synonyms": [
+        "tap water"
+      ],
+      "ipa": "/ˈwɔːtər/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~되다, ~이다",
+      "form": null,
+      "synonyms": [
+        "remain",
+        "become"
+      ],
+      "ipa": "/biː/"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "(turn off/on) 끄다/켜다",
+      "form": "과거분사",
+      "synonyms": [
+        "switch",
+        "shut"
+      ],
+      "ipa": "/tɜːrnd/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "(turn off) 꺼진, 끊긴",
+      "form": null,
+      "synonyms": [
+        "out"
+      ],
+      "ipa": "/ɔːf/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에 대해, ~에(날짜·장소)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "thursday": {
+      "lemma": "Thursday",
+      "pos": "proper-noun",
+      "ko": "목요일",
+      "form": null,
+      "ipa": "/ˈθɜːrzˌdeɪ/"
+    },
+    "january": {
+      "lemma": "January",
+      "pos": "proper-noun",
+      "ko": "1월",
+      "form": null,
+      "ipa": "/ˈdʒænjuˌɛri/"
+    },
+    "workers": {
+      "lemma": "worker",
+      "pos": "noun",
+      "ko": "직원, 작업자",
+      "form": "복수형",
+      "synonyms": [
+        "employee",
+        "staff member"
+      ],
+      "ipa": "/ˈwɜːrkərz/"
+    },
+    "replace": {
+      "lemma": "replace",
+      "pos": "verb",
+      "ko": "교체하다",
+      "form": null,
+      "synonyms": [
+        "change",
+        "substitute"
+      ],
+      "ipa": "/ˌriːˈpleɪs/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "몇몇의, 일부의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "오래된, 예전의",
+      "form": null,
+      "synonyms": [
+        "former",
+        "used"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "pipes": {
+      "lemma": "pipe",
+      "pos": "noun",
+      "ko": "배관, 파이프",
+      "form": "복수형",
+      "synonyms": [
+        "tube",
+        "line"
+      ],
+      "ipa": "/paɪps/"
+    },
+    "fifth": {
+      "lemma": "fifth",
+      "pos": "number",
+      "ko": "다섯 번째의",
+      "form": null,
+      "ipa": "/fɪfθ/"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "ko": "층",
+      "form": null,
+      "synonyms": [
+        "level",
+        "story"
+      ],
+      "ipa": "/flɔːr/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "noun",
+      "ko": "작업, 공사",
+      "form": null,
+      "synonyms": [
+        "job",
+        "task"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "start": {
+      "lemma": "start",
+      "pos": "verb",
+      "ko": "시작하다",
+      "form": null,
+      "synonyms": [
+        "begin",
+        "commence"
+      ],
+      "ipa": "/stɑːrt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서, ~에(시각)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "nine": {
+      "lemma": "nine",
+      "pos": "number",
+      "ko": "9, 아홉 (시)",
+      "form": null,
+      "ipa": "/naɪn/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침, 오전",
+      "form": null,
+      "synonyms": [
+        "a.m.",
+        "daybreak"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "finish": {
+      "lemma": "finish",
+      "pos": "verb",
+      "ko": "끝나다",
+      "form": null,
+      "synonyms": [
+        "end",
+        "conclude"
+      ],
+      "ipa": "/ˈfɪnɪʃ/"
+    },
+    "four": {
+      "lemma": "four",
+      "pos": "number",
+      "ko": "4, 네 (시)",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "afternoon": {
+      "lemma": "afternoon",
+      "pos": "noun",
+      "ko": "오후",
+      "form": null,
+      "synonyms": [
+        "p.m."
+      ],
+      "ipa": "/ˌæftərˈnuːn/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "preposition",
+      "ko": "(as a result) ~로서, 그 결과",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "result": {
+      "lemma": "result",
+      "pos": "noun",
+      "ko": "결과 (as a result 그 결과)",
+      "form": null,
+      "synonyms": [
+        "outcome",
+        "consequence"
+      ],
+      "ipa": "/rɪˈzʌlt/"
+    },
+    "restrooms": {
+      "lemma": "restroom",
+      "pos": "noun",
+      "ko": "화장실",
+      "form": "복수형",
+      "synonyms": [
+        "bathroom",
+        "toilet"
+      ],
+      "ipa": "/ˈrɛˌstruːmz/"
+    },
+    "kitchens": {
+      "lemma": "kitchen",
+      "pos": "noun",
+      "ko": "주방, 부엌",
+      "form": "복수형",
+      "synonyms": [
+        "galley",
+        "cooking area"
+      ],
+      "ipa": "/ˈkɪtʃənz/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든, ~마다",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "available": {
+      "lemma": "available",
+      "pos": "adjective",
+      "ko": "이용할 수 있는",
+      "form": null,
+      "synonyms": [
+        "usable",
+        "open"
+      ],
+      "ipa": "/əˈveɪləbəl/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "recommend": {
+      "lemma": "recommend",
+      "pos": "verb",
+      "ko": "권하다, 추천하다",
+      "form": null,
+      "synonyms": [
+        "suggest",
+        "advise"
+      ],
+      "ipa": "/ˌrɛkəˈmɛnd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것 (접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "bring": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "가져오다",
+      "form": null,
+      "synonyms": [
+        "carry",
+        "take along"
+      ],
+      "ipa": "/brɪŋ/"
+    },
+    "bottled": {
+      "lemma": "bottled",
+      "pos": "adjective",
+      "ko": "병에 든",
+      "form": null,
+      "synonyms": [
+        "packaged",
+        "canned"
+      ],
+      "ipa": "/ˈbɑːtəld/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "house",
+        "residence"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "다시, 원래대로",
+      "form": null,
+      "synonyms": [
+        "again"
+      ],
+      "ipa": "/bæk/"
+    },
+    "immediately": {
+      "lemma": "immediately",
+      "pos": "adverb",
+      "ko": "즉시",
+      "form": null,
+      "synonyms": [
+        "right away",
+        "at once"
+      ],
+      "ipa": "/ˌɪˈmiːˌdiːətli/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "conjunction",
+      "ko": "~한 후에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~에 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "exist",
+        "remain"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "finished": {
+      "lemma": "finish",
+      "pos": "verb",
+      "ko": "끝난",
+      "form": "과거분사",
+      "synonyms": [
+        "complete",
+        "end"
+      ],
+      "ipa": "/ˈfɪnɪʃt/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "부디, ~해 주세요",
+      "form": null,
+      "synonyms": [
+        "kindly"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "전화하다",
+      "form": null,
+      "synonyms": [
+        "phone",
+        "contact"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "management": {
+      "lemma": "management",
+      "pos": "noun",
+      "ko": "관리 (management office 관리 사무소)",
+      "form": null,
+      "synonyms": [
+        "administration",
+        "operations"
+      ],
+      "ipa": "/ˈmænədʒmənt/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실, 사무소",
+      "form": null,
+      "synonyms": [
+        "workplace",
+        "bureau"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "555-0147": {
+      "lemma": "555-0147",
+      "pos": "number",
+      "ko": "전화번호 555-0147",
+      "form": null,
+      "ipa": null
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있다",
+      "form": null,
+      "synonyms": [
+        "own",
+        "hold"
+      ],
+      "ipa": "/hæv/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤, 무슨",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "questions": {
+      "lemma": "question",
+      "pos": "noun",
+      "ko": "질문, 궁금한 점",
+      "form": "복수형",
+      "synonyms": [
+        "inquiry",
+        "query"
+      ],
+      "ipa": "/ˈkwɛstʃənz/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "감사하다",
+      "form": null,
+      "synonyms": [
+        "appreciate"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~에 대해, ~을 위해, ~ 동안",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "patience": {
+      "lemma": "patience",
+      "pos": "noun",
+      "ko": "인내, 기다려 줌",
+      "form": null,
+      "synonyms": [
+        "understanding",
+        "tolerance"
+      ],
+      "ipa": "/ˈpeɪʃəns/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s3",
+        "answerText": "will replace"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "replaced"
+        },
+        {
+          "key": "B",
+          "text": "will replace"
+        },
+        {
+          "key": "C",
+          "text": "have replaced"
+        },
+        {
+          "key": "D",
+          "text": "replacing"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "앞 문장에서 1월 7일 목요일에 물이 끊길 것(will be turned off)이라고 했으니 배관 교체도 앞으로 할 일이다. 미래 시제 will replace가 정답.",
+      "choiceNotesKo": {
+        "A": "replaced는 과거라 앞으로 있을 작업과 맞지 않는다.",
+        "D": "replacing만으로는 문장의 동사가 될 수 없다."
+      },
+      "skill": "미래 시제(앞 문장 단서)"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s5",
+        "answerText": "As a result"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "However"
+        },
+        {
+          "key": "B",
+          "text": "For example"
+        },
+        {
+          "key": "C",
+          "text": "As a result"
+        },
+        {
+          "key": "D",
+          "text": "Instead"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "물이 끊기기 '때문에' 화장실과 주방을 쓸 수 없다는 결과를 말하고 있다. 결과를 나타내는 As a result(그 결과)가 정답.",
+      "choiceNotesKo": {
+        "A": "However(하지만)는 앞 내용과 반대될 때 쓴다.",
+        "B": "For example(예를 들어)은 예시를 들 때 쓴다."
+      },
+      "skill": "접속부사(As a result)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part6-sentence",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s6",
+        "answerText": "We recommend that you bring bottled water from home."
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "We recommend that you bring bottled water from home."
+        },
+        {
+          "key": "B",
+          "text": "The new pipes were made in a factory in Ohio."
+        },
+        {
+          "key": "C",
+          "text": "Our restaurant on the first floor is now hiring."
+        },
+        {
+          "key": "D",
+          "text": "The elevators were repaired last month."
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "바로 앞에서 화장실과 주방을 쓸 수 없다고 했다. 그래서 '집에서 생수를 가져오라'는 권고가 자연스럽게 이어진다.",
+      "choiceNotesKo": {
+        "B": "새 배관이 어디서 만들어졌는지는 입주자에게 필요한 정보가 아니다.",
+        "D": "엘리베이터 수리는 물 공급 중단과 관계없다."
+      },
+      "skill": "문장 넣기(앞뒤 흐름)"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s7",
+        "answerText": "immediately"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "immediate"
+        },
+        {
+          "key": "B",
+          "text": "immediacy"
+        },
+        {
+          "key": "C",
+          "text": "more immediate"
+        },
+        {
+          "key": "D",
+          "text": "immediately"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "'will be turned back on'이라는 동사 뒤에서 '즉시'라는 뜻으로 동사를 꾸미는 부사가 필요하다. 그래서 immediately가 정답.",
+      "choiceNotesKo": {
+        "A": "immediate는 형용사라 명사를 꾸민다."
+      },
+      "skill": "부사 자리(완전한 문장 뒤)"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s9",
+        "answerText": "patience"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "reservation"
+        },
+        {
+          "key": "B",
+          "text": "patience"
+        },
+        {
+          "key": "C",
+          "text": "purchase"
+        },
+        {
+          "key": "D",
+          "text": "application"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "공사로 불편을 겪는 입주자에게 '기다려 주셔서(참아 주셔서) 감사하다'는 인사가 자연스럽다. Thank you for your patience는 안내문 끝에 자주 나오는 표현.",
+      "choiceNotesKo": {
+        "C": "purchase(구매)는 물건을 산 고객에게 하는 인사라 이 안내문과 맞지 않는다."
+      },
+      "skill": "명사 어휘(patience)"
+    }
+  ]
+}
