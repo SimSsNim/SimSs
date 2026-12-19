@@ -1,0 +1,1213 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-20-L1-3",
+  "date": "2026-12-20",
+  "level": 1,
+  "title": "A Riddling Tale",
+  "titleKo": "수수께끼 이야기",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy tale",
+    "riddle"
+  ],
+  "source": {
+    "work": "Household Tales (A Riddling Tale)",
+    "author": "Jacob Grimm and Wilhelm Grimm",
+    "translator": "Margaret Hunt",
+    "year": 1884,
+    "edition": "Project Gutenberg #5314",
+    "url": "https://www.gutenberg.org/ebooks/5314",
+    "license": "public-domain",
+    "excerptNote": "Household Tales 160번 'A Riddling Tale' 전문(한 단락). Project Gutenberg 원문(pg5314.txt)에서 줄바꿈만 공백 하나로 이음, 둥근 따옴표(“ ”)와 thou/wilt/thee 같은 옛 표현은 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/household_tales_1708_librivox/householdtales_160_grimm_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/household_tales_1708_librivox/householdtales_160_grimm_64kb.mp3",
+    "pageUrl": "https://librivox.org/household-tales-by-jacob-wilhelm-grimm/",
+    "reader": "Greg Giordano",
+    "durationSec": 100,
+    "startSec": null,
+    "endSec": null,
+    "note": "LibriVox Household Tales (Margaret Hunt 번역, Project Gutenberg #5314 대본) 160번 트랙 단독 이야기. 앞부분에 LibriVox 안내 멘트가 있음. 트랙·낭독자·길이는 LibriVox API로 확인함"
+  },
+  "wordCount": 131,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "세 여자가 들판에 피어 있는 꽃으로 변해 버렸다. 하지만 그중 한 사람은 밤에는 자기 집에 가 있어도 되었다. 그러던 어느 날 날이 밝아 와서 그녀가 들판의 동무들에게 돌아가 다시 꽃이 되어야 했을 때, 그녀는 남편에게 말했다. “당신이 오늘 오후에 와서 나를 꺾어 주면, 나는 풀려나 앞으로는 당신과 함께 살 수 있어요.” 그리고 남편은 그렇게 했다. 자, 문제는 이것이다. 꽃들은 똑같이 생겨서 조금도 다른 점이 없었는데, 남편은 어떻게 아내를 알아보았을까? 정답: 그녀는 밤 동안 들판이 아니라 집에 있었기 때문에, 다른 꽃들과 달리 그녀에게는 이슬이 내리지 않았다. 남편은 이것을 보고 아내를 알아보았다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Three women were changed into flowers which grew in the field, but one of them was allowed to be in her own home at night.",
+      "ko": "세 여자가 들판에 피어 있는 꽃으로 변해 버렸다. 하지만 그중 한 사람은 밤에는 자기 집에 가 있어도 되었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Then once when day was drawing near, and she was forced to go back to her companions in the field and become a flower again, she said to her husband, “If thou wilt come this afternoon and gather me, I shall be set free and henceforth stay with thee.”",
+      "ko": "그러던 어느 날 날이 밝아 와서 그녀가 들판의 동무들에게 돌아가 다시 꽃이 되어야 했을 때, 그녀는 남편에게 말했다. “당신이 오늘 오후에 와서 나를 꺾어 주면, 나는 풀려나 앞으로는 당신과 함께 살 수 있어요.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "And he did so.",
+      "ko": "그리고 남편은 그렇게 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Now the question is, how did her husband know her, for the flowers were exactly alike, and without any difference?",
+      "ko": "자, 문제는 이것이다. 꽃들은 똑같이 생겨서 조금도 다른 점이 없었는데, 남편은 어떻게 아내를 알아보았을까?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "Answer: as she was at her home during the night and not in the field, no dew fell on her as it did on the others, and by this her husband knew her.",
+      "ko": "정답: 그녀는 밤 동안 들판이 아니라 집에 있었기 때문에, 다른 꽃들과 달리 그녀에게는 이슬이 내리지 않았다. 남편은 이것을 보고 아내를 알아보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "change into",
+      "pos": "phrasal-verb",
+      "meaningKo": "~으로 변하다, 바뀌다",
+      "ipa": "/tʃeɪndʒ ˈɪntuː/",
+      "synonyms": [
+        "turn into",
+        "transform into"
+      ],
+      "matchText": "changed into",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The frog was changed into a prince.",
+        "ko": "개구리가 왕자로 변했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "draw near",
+      "pos": "phrasal-verb",
+      "meaningKo": "다가오다, 가까워지다",
+      "ipa": "/drɔː nɪr/",
+      "synonyms": [
+        "approach",
+        "come close"
+      ],
+      "matchText": "drawing near",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Winter is drawing near.",
+        "ko": "겨울이 다가오고 있다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "companion",
+      "pos": "noun",
+      "meaningKo": "동료, 친구",
+      "ipa": "/kəmˈpænjən/",
+      "synonyms": [
+        "friend",
+        "partner",
+        "mate"
+      ],
+      "matchText": "companions",
+      "sentenceId": "s2",
+      "example": {
+        "en": "My dog is my best companion.",
+        "ko": "우리 개는 나의 가장 좋은 친구다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "henceforth",
+      "pos": "adverb",
+      "meaningKo": "이제부터, 앞으로는",
+      "ipa": "/ˌhɛnsˈfɔːrθ/",
+      "synonyms": [
+        "from now on",
+        "hereafter"
+      ],
+      "matchText": "henceforth",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Henceforth, I will get up early.",
+        "ko": "이제부터 나는 일찍 일어날 것이다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "alike",
+      "pos": "adjective",
+      "meaningKo": "(아주) 비슷한, 똑같은",
+      "ipa": "/əˈlaɪk/",
+      "synonyms": [
+        "similar",
+        "identical",
+        "the same"
+      ],
+      "matchText": "alike",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The twins look exactly alike.",
+        "ko": "그 쌍둥이는 똑같이 생겼다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "Three women",
+          "role": "S",
+          "sub": false,
+          "ko": "세 여자가"
+        },
+        {
+          "text": "were changed",
+          "role": "V",
+          "sub": false,
+          "ko": "변하게 되었다"
+        },
+        {
+          "text": "into flowers",
+          "role": "M",
+          "sub": false,
+          "ko": "꽃으로"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그 꽃은)"
+        },
+        {
+          "text": "grew",
+          "role": "V",
+          "sub": true,
+          "ko": "자랐다"
+        },
+        {
+          "text": "in the field,",
+          "role": "M",
+          "sub": true,
+          "ko": "들판에서"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "one of them",
+          "role": "S",
+          "sub": false,
+          "ko": "그들 중 한 명은"
+        },
+        {
+          "text": "was allowed",
+          "role": "V",
+          "sub": false,
+          "ko": "허락받았다"
+        },
+        {
+          "text": "to be in her own home",
+          "role": "O",
+          "sub": false,
+          "ko": "자기 집에 있는 것을"
+        },
+        {
+          "text": "at night.",
+          "role": "M",
+          "sub": false,
+          "ko": "밤에"
+        }
+      ],
+      "skeleton": "Three women were changed into flowers, but one was allowed to be at home",
+      "explanation": "were changed, was allowed는 둘 다 수동태다. which grew in the field는 flowers를 꾸미는 관계사절로 '들판에 자라는 (꽃)'이다. be allowed to + 동사원형은 '~하도록 허락받다'라는 뜻이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "Now",
+          "role": "M",
+          "sub": false,
+          "ko": "자"
+        },
+        {
+          "text": "the question",
+          "role": "S",
+          "sub": false,
+          "ko": "문제는"
+        },
+        {
+          "text": "is,",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "how did her husband know her,",
+          "role": "C",
+          "sub": false,
+          "ko": "남편이 어떻게 그녀를 알아보았는가"
+        },
+        {
+          "text": "for",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "the flowers",
+          "role": "S",
+          "sub": true,
+          "ko": "꽃들은"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "exactly alike,",
+          "role": "C",
+          "sub": true,
+          "ko": "똑같이 생긴"
+        },
+        {
+          "text": "and without any difference?",
+          "role": "C",
+          "sub": true,
+          "ko": "그리고 아무 차이가 없는"
+        }
+      ],
+      "skeleton": "the question is, how did her husband know her",
+      "explanation": "the question is 뒤에 의문문(how did her husband know her)이 그대로 와서 '문제는 ~인가 하는 것이다'라는 뜻이 된다. for는 여기서 '왜냐하면'이라는 접속사로, 왜 그것이 어려운 문제인지 이유를 덧붙인다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "Answer:",
+          "role": "M",
+          "sub": false,
+          "ko": "정답:"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~이기 때문에"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "있었다"
+        },
+        {
+          "text": "at her home during the night and not in the field,",
+          "role": "M",
+          "sub": true,
+          "ko": "밤 동안 들판이 아니라 집에"
+        },
+        {
+          "text": "no dew",
+          "role": "S",
+          "sub": false,
+          "ko": "아무 이슬도"
+        },
+        {
+          "text": "fell",
+          "role": "V",
+          "sub": false,
+          "ko": "내리지 않았다"
+        },
+        {
+          "text": "on her",
+          "role": "M",
+          "sub": false,
+          "ko": "그녀 위에는"
+        },
+        {
+          "text": "as",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~처럼"
+        },
+        {
+          "text": "it did",
+          "role": "V",
+          "sub": true,
+          "ko": "그랬던 것"
+        },
+        {
+          "text": "on the others,",
+          "role": "M",
+          "sub": true,
+          "ko": "다른 꽃들 위에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "by this",
+          "role": "M",
+          "sub": false,
+          "ko": "이것으로"
+        },
+        {
+          "text": "her husband",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀의 남편이"
+        },
+        {
+          "text": "knew",
+          "role": "V",
+          "sub": false,
+          "ko": "알아보았다"
+        },
+        {
+          "text": "her.",
+          "role": "O",
+          "sub": false,
+          "ko": "그녀를"
+        }
+      ],
+      "skeleton": "no dew fell on her, and her husband knew her",
+      "explanation": "첫 번째 as는 '~이기 때문에'(이유), 두 번째 as는 '~처럼'(비교)이다. it did의 did는 앞의 fell을 대신하는 대동사로, as it did on the others는 '다른 꽃들 위에는 이슬이 내렸던 것처럼'이라는 뜻이다. no dew는 '이슬이 전혀 없다'는 부정 주어다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "수동태 be + 과거분사",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "were changed",
+        "was allowed"
+      ],
+      "explanation": "'be + 과거분사'는 '~되다, ~받다'라는 뜻이다. were changed into flowers는 '꽃으로 변하게 되었다'(누군가의 마법으로), was allowed to be는 '~해도 된다고 허락받았다'는 뜻이다.",
+      "example": {
+        "en": "Students are allowed to use the library.",
+        "ko": "학생들은 도서관을 이용하는 것이 허락된다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "옛 영어 thou / thee / wilt",
+      "tags": [
+        "대명사",
+        "어휘"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "thou wilt",
+        "thee"
+      ],
+      "explanation": "thou는 옛 영어에서 친한 사이에 쓰던 '너(당신)는', thee는 '너를/너와'이다. thou와 함께 쓰는 will은 wilt가 된다. 지금 영어로 바꾸면 If you will come … stay with you.가 된다. 동화의 옛 말투를 살린 표현이다.",
+      "example": {
+        "en": "If thou wilt help me, I will thank thee. (= If you will help me, I will thank you.)",
+        "ko": "당신이 나를 도와주면 당신에게 감사할게요."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "as의 두 가지 뜻 (이유 / ~처럼)",
+      "tags": [
+        "접속사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "as she was at her home",
+        "as it did on the others"
+      ],
+      "explanation": "as는 뜻이 여러 가지다. 문장 앞의 as she was at her home은 '그녀가 집에 있었기 때문에'(이유)이고, as it did on the others는 '다른 꽃들에게 그랬던 것처럼'(비교·방식)이다. 문맥을 보고 뜻을 고른다.",
+      "example": {
+        "en": "As it was raining, we stayed home.",
+        "ko": "비가 오고 있었기 때문에 우리는 집에 있었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "three": {
+      "lemma": "three",
+      "pos": "number",
+      "ko": "셋, 세",
+      "form": null,
+      "ipa": "/θriː/"
+    },
+    "women": {
+      "lemma": "woman",
+      "pos": "noun",
+      "ko": "여자",
+      "form": "복수형",
+      "synonyms": [
+        "ladies"
+      ],
+      "ipa": "/ˈwɪmən/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다; (수동태) ~되었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "changed": {
+      "lemma": "change",
+      "pos": "verb",
+      "ko": "(change into) ~으로 바뀌다",
+      "form": "과거분사",
+      "synonyms": [
+        "turned",
+        "transformed"
+      ],
+      "ipa": "/tʃeɪndʒd/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~으로 (변화)",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "flowers": {
+      "lemma": "flower",
+      "pos": "noun",
+      "ko": "꽃",
+      "form": "복수형",
+      "synonyms": [
+        "blossoms",
+        "blooms"
+      ],
+      "ipa": "/ˈflaʊərz/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "자라다, 피다",
+      "form": "과거형",
+      "synonyms": [
+        "bloomed",
+        "sprouted"
+      ],
+      "ipa": "/ɡruː/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "들판, 밭",
+      "form": null,
+      "synonyms": [
+        "meadow"
+      ],
+      "ipa": "/fiːld/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "한 사람",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~ 중의, ~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다; (수동태) ~되었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "allowed": {
+      "lemma": "allow",
+      "pos": "verb",
+      "ko": "허락하다",
+      "form": "과거분사",
+      "synonyms": [
+        "permitted",
+        "let"
+      ],
+      "ipa": "/əˈlaʊd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게; ~하는 것 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있다, ~이다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀의; 그녀를",
+      "form": "소유격·목적격",
+      "ipa": "/hɜːr/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "synonyms": [
+        "personal"
+      ],
+      "ipa": "/oʊn/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "house"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (at night: 밤에)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "ko": "밤",
+      "form": null,
+      "synonyms": [
+        "nighttime",
+        "evening"
+      ],
+      "ipa": "/naɪt/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러다가, 그때",
+      "form": null,
+      "synonyms": [
+        "next"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한 번은, 어느 때",
+      "form": null,
+      "synonyms": [
+        "one time"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 낮 (날이 밝음)",
+      "form": null,
+      "synonyms": [
+        "daylight",
+        "morning"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "drawing": {
+      "lemma": "draw",
+      "pos": "verb",
+      "ko": "(draw near) 다가오다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "coming",
+        "approaching"
+      ],
+      "ipa": "/ˈdrɔːɪŋ/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "adverb",
+      "ko": "가까이",
+      "form": null,
+      "synonyms": [
+        "close"
+      ],
+      "ipa": "/nɪr/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "forced": {
+      "lemma": "force",
+      "pos": "verb",
+      "ko": "억지로 ~하게 하다",
+      "form": "과거분사",
+      "synonyms": [
+        "made",
+        "compelled"
+      ],
+      "ipa": "/fɔːrst/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다 (go back: 돌아가다)",
+      "form": null,
+      "synonyms": [
+        "return"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "되돌아",
+      "form": null,
+      "ipa": "/bæk/"
+    },
+    "companions": {
+      "lemma": "companion",
+      "pos": "noun",
+      "ko": "동료, 동무",
+      "form": "복수형",
+      "synonyms": [
+        "friends",
+        "mates"
+      ],
+      "ipa": "/kəmˈpænjənz/"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "ko": "~이 되다",
+      "form": null,
+      "synonyms": [
+        "turn into"
+      ],
+      "ipa": "/bɪˈkʌm/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "flower": {
+      "lemma": "flower",
+      "pos": "noun",
+      "ko": "꽃",
+      "form": null,
+      "synonyms": [
+        "blossom",
+        "bloom"
+      ],
+      "ipa": "/ˈflaʊər/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "synonyms": [
+        "once more"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "husband": {
+      "lemma": "husband",
+      "pos": "noun",
+      "ko": "남편",
+      "form": null,
+      "synonyms": [
+        "spouse"
+      ],
+      "ipa": "/ˈhʌzbənd/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~하면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "thou": {
+      "lemma": "thou",
+      "pos": "pronoun",
+      "ko": "너는, 당신은 (옛 영어 = you)",
+      "form": null,
+      "ipa": "/ðaʊ/"
+    },
+    "wilt": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (옛 영어, thou와 함께 씀)",
+      "form": "옛 형태(thou와 함께)",
+      "ipa": "/wɪlt/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": null,
+      "synonyms": [
+        "arrive"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이, 오늘 (this afternoon: 오늘 오후)",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "afternoon": {
+      "lemma": "afternoon",
+      "pos": "noun",
+      "ko": "오후",
+      "form": null,
+      "synonyms": [
+        "midday"
+      ],
+      "ipa": "/ˌæftərˈnuːn/"
+    },
+    "gather": {
+      "lemma": "gather",
+      "pos": "verb",
+      "ko": "(꽃을) 꺾다, 따다",
+      "form": null,
+      "synonyms": [
+        "pick",
+        "pluck"
+      ],
+      "ipa": "/ˈɡæðər/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (미래)",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "(set free) 풀어 주다",
+      "form": "과거분사",
+      "synonyms": [
+        "released"
+      ],
+      "ipa": "/sɛt/"
+    },
+    "free": {
+      "lemma": "free",
+      "pos": "adjective",
+      "ko": "자유로운, 풀려난",
+      "form": null,
+      "synonyms": [
+        "released",
+        "loose"
+      ],
+      "ipa": "/friː/"
+    },
+    "henceforth": {
+      "lemma": "henceforth",
+      "pos": "adverb",
+      "ko": "이제부터, 앞으로",
+      "form": null,
+      "synonyms": [
+        "from now on",
+        "hereafter"
+      ],
+      "ipa": "/ˈhɛnsˈfɔːrθ/"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "ko": "머무르다, 함께 지내다",
+      "form": null,
+      "synonyms": [
+        "remain",
+        "live"
+      ],
+      "ipa": "/steɪ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "thee": {
+      "lemma": "thee",
+      "pos": "pronoun",
+      "ko": "너를, 너와 (옛 영어 = you)",
+      "form": "목적격",
+      "ipa": "/ðiː/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다; (대동사) 그렇게 했다",
+      "form": "과거형",
+      "synonyms": [
+        "performed"
+      ],
+      "ipa": "/dɪd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "자, 그런데 (화제를 바꿀 때)",
+      "form": null,
+      "synonyms": [
+        "well"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "question": {
+      "lemma": "question",
+      "pos": "noun",
+      "ko": "질문, 문제",
+      "form": null,
+      "synonyms": [
+        "puzzle",
+        "riddle"
+      ],
+      "ipa": "/ˈkwɛstʃən/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "어떻게",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알아보다",
+      "form": null,
+      "synonyms": [
+        "recognize",
+        "identify"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "conjunction",
+      "ko": "왜냐하면 ~이니까",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "exactly": {
+      "lemma": "exactly",
+      "pos": "adverb",
+      "ko": "정확히, 꼭",
+      "form": null,
+      "synonyms": [
+        "precisely",
+        "perfectly"
+      ],
+      "ipa": "/ɪɡˈzæktli/"
+    },
+    "alike": {
+      "lemma": "alike",
+      "pos": "adjective",
+      "ko": "똑같은, 비슷한",
+      "form": null,
+      "synonyms": [
+        "similar",
+        "identical"
+      ],
+      "ipa": "/əˈlaɪk/"
+    },
+    "without": {
+      "lemma": "without",
+      "pos": "preposition",
+      "ko": "~ 없이",
+      "form": null,
+      "ipa": "/wɪˈθaʊt/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤, 조금의",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "difference": {
+      "lemma": "difference",
+      "pos": "noun",
+      "ko": "차이, 다른 점",
+      "form": null,
+      "synonyms": [
+        "distinction",
+        "contrast"
+      ],
+      "ipa": "/ˈdɪfərəns/"
+    },
+    "answer": {
+      "lemma": "answer",
+      "pos": "noun",
+      "ko": "정답, 대답",
+      "form": null,
+      "synonyms": [
+        "solution",
+        "reply"
+      ],
+      "ipa": "/ˈænsər/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~이기 때문에; ~처럼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "during": {
+      "lemma": "during",
+      "pos": "preposition",
+      "ko": "~ 동안",
+      "form": null,
+      "ipa": "/ˈdʊrɪŋ/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~이 아니라",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "아무 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "dew": {
+      "lemma": "dew",
+      "pos": "noun",
+      "ko": "이슬",
+      "form": null,
+      "synonyms": [
+        "moisture",
+        "dampness"
+      ],
+      "ipa": "/duː/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "(이슬이) 내리다, 떨어지다",
+      "form": "과거형",
+      "synonyms": [
+        "dropped",
+        "settled"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (여기서는 이슬)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 것들 (다른 꽃들)",
+      "form": "복수형",
+      "ipa": "/ˈʌðərz/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~로, ~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알아보다",
+      "form": "과거형",
+      "synonyms": [
+        "recognized",
+        "identified"
+      ],
+      "ipa": "/nuː/"
+    }
+  }
+}
