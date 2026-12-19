@@ -1,0 +1,1250 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-20-L1",
+  "date": "2026-12-20",
+  "level": 1,
+  "title": "The Fox Who Served a Lion",
+  "titleKo": "사자를 섬긴 여우",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄(들여쓰기된 교훈은 별도 단락으로). Project Gutenberg 원문(pg11339.txt)에서 줄바꿈만 공백 하나로 이음, didn't·despatched·콜론 등은 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_eleven_librivox/fables_11_03_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_eleven_librivox/fables_11_03_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-11-fables-251-275",
+    "reader": "Rob Howard",
+    "durationSec": 90,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 11, 03번 트랙(전체 253번 우화). 앞부분에 LibriVox 안내 멘트가 있음. 트랙·낭독자·길이는 LibriVox API로 확인함"
+  },
+  "wordCount": 119,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "사자 한 마리가 여우 한 마리를 시중꾼으로 두고 있었는데, 둘이 사냥을 나갈 때마다 여우가 먹잇감을 찾아내면 사자가 덤벼들어 그것을 죽였고, 그런 다음 둘은 정해진 몫대로 그것을 나누었다. 그런데 사자는 언제나 아주 큰 몫을, 여우는 아주 작은 몫을 가졌고, 이것이 여우는 전혀 마음에 들지 않았다. 그래서 여우는 혼자 독립하기로 마음먹었다. 여우는 먼저 양 떼에서 새끼 양 한 마리를 훔치려고 해 보았다. 그러나 양치기가 여우를 보고 개들을 풀어 덤비게 했다. 이제 사냥하던 자가 사냥당하는 신세가 되었고, 여우는 곧 개들에게 잡혀 죽고 말았다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5"
+      ],
+      "ko": "위험한 자유보다 안전한 종살이가 낫다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Lion had a Fox to attend on him, and whenever they went hunting the Fox found the prey and the Lion fell upon it and killed it, and then they divided it between them in certain proportions.",
+      "ko": "사자 한 마리가 여우 한 마리를 시중꾼으로 두고 있었는데, 둘이 사냥을 나갈 때마다 여우가 먹잇감을 찾아내면 사자가 덤벼들어 그것을 죽였고, 그런 다음 둘은 정해진 몫대로 그것을 나누었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "But the Lion always got a very large share, and the Fox a very small one, which didn't please the latter at all; so he determined to set up on his own account.",
+      "ko": "그런데 사자는 언제나 아주 큰 몫을, 여우는 아주 작은 몫을 가졌고, 이것이 여우(후자)는 전혀 마음에 들지 않았다. 그래서 여우는 혼자 독립하기로 마음먹었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "He began by trying to steal a lamb from a flock of sheep: but the shepherd saw him and set his dogs on him.",
+      "ko": "여우는 먼저 양 떼에서 새끼 양 한 마리를 훔치려고 해 보았다. 그러나 양치기가 여우를 보고 개들을 풀어 덤비게 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "The hunter was now the hunted, and was very soon caught and despatched by the dogs.",
+      "ko": "이제 사냥하던 자가 사냥당하는 신세가 되었고, 여우는 곧 개들에게 잡혀 죽고 말았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "Better servitude with safety than freedom with danger.",
+      "ko": "위험한 자유보다 안전한 종살이가 낫다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "attend on",
+      "pos": "phrasal-verb",
+      "meaningKo": "~의 시중을 들다, ~를 모시다",
+      "ipa": "/əˈtɛnd ɑːn/",
+      "synonyms": [
+        "serve",
+        "wait on"
+      ],
+      "matchText": "attend on",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The young man attended on the old king.",
+        "ko": "그 젊은이는 늙은 왕의 시중을 들었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "prey",
+      "pos": "noun",
+      "meaningKo": "먹이, 사냥감",
+      "ipa": "/preɪ/",
+      "synonyms": [
+        "quarry",
+        "game"
+      ],
+      "matchText": "prey",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The eagle flew down and caught its prey.",
+        "ko": "독수리가 내려와 먹이를 잡았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "share",
+      "pos": "noun",
+      "meaningKo": "몫, 배당",
+      "ipa": "/ʃɛr/",
+      "synonyms": [
+        "portion",
+        "part"
+      ],
+      "matchText": "share",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Everyone got a fair share of the cake.",
+        "ko": "모두가 케이크를 공평하게 한 몫씩 받았다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "on one's own account",
+      "pos": "idiom",
+      "meaningKo": "혼자 힘으로, 독립해서",
+      "ipa": "/ɑːn wʌnz oʊn əˈkaʊnt/",
+      "synonyms": [
+        "independently",
+        "by oneself"
+      ],
+      "matchText": "on his own account",
+      "sentenceId": "s2",
+      "example": {
+        "en": "After ten years, she started a shop on her own account.",
+        "ko": "10년 뒤 그녀는 혼자 힘으로 가게를 차렸다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "flock",
+      "pos": "noun",
+      "meaningKo": "(양·새의) 떼, 무리",
+      "ipa": "/flɑːk/",
+      "synonyms": [
+        "herd",
+        "group"
+      ],
+      "matchText": "flock",
+      "sentenceId": "s3",
+      "example": {
+        "en": "A flock of birds flew over the lake.",
+        "ko": "새 떼가 호수 위로 날아갔다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Lion",
+          "role": "S",
+          "sub": false,
+          "ko": "사자 한 마리가"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "두고 있었다"
+        },
+        {
+          "text": "a Fox",
+          "role": "O",
+          "sub": false,
+          "ko": "여우 한 마리를"
+        },
+        {
+          "text": "to attend on him,",
+          "role": "M",
+          "sub": false,
+          "ko": "자기 시중을 들"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "whenever",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~할 때마다"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그들이"
+        },
+        {
+          "text": "went",
+          "role": "V",
+          "sub": true,
+          "ko": "갔다"
+        },
+        {
+          "text": "hunting",
+          "role": "M",
+          "sub": true,
+          "ko": "사냥하러"
+        },
+        {
+          "text": "the Fox",
+          "role": "S",
+          "sub": false,
+          "ko": "여우가"
+        },
+        {
+          "text": "found",
+          "role": "V",
+          "sub": false,
+          "ko": "찾았다"
+        },
+        {
+          "text": "the prey",
+          "role": "O",
+          "sub": false,
+          "ko": "먹잇감을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the Lion",
+          "role": "S",
+          "sub": false,
+          "ko": "사자가"
+        },
+        {
+          "text": "fell upon",
+          "role": "V",
+          "sub": false,
+          "ko": "덮쳤다"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "killed",
+          "role": "V",
+          "sub": false,
+          "ko": "죽였다"
+        },
+        {
+          "text": "it,",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을"
+        },
+        {
+          "text": "and then",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런 다음"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "divided",
+          "role": "V",
+          "sub": false,
+          "ko": "나누었다"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을"
+        },
+        {
+          "text": "between them",
+          "role": "M",
+          "sub": false,
+          "ko": "자기들끼리"
+        },
+        {
+          "text": "in certain proportions.",
+          "role": "M",
+          "sub": false,
+          "ko": "정해진 비율로"
+        }
+      ],
+      "skeleton": "A Lion had a Fox … the Fox found … the Lion fell upon … they divided",
+      "explanation": "and로 이어진 여러 문장이 한 문장 안에 들어 있다. to attend on him은 a Fox를 꾸며 '시중을 들 여우'라는 뜻이다(to부정사의 형용사적 용법). whenever가 이끄는 종속절(they went hunting)은 '사냥을 갈 때마다'라는 시간의 뜻을 더한다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데"
+        },
+        {
+          "text": "the Lion",
+          "role": "S",
+          "sub": false,
+          "ko": "사자는"
+        },
+        {
+          "text": "always",
+          "role": "M",
+          "sub": false,
+          "ko": "언제나"
+        },
+        {
+          "text": "got",
+          "role": "V",
+          "sub": false,
+          "ko": "가졌다"
+        },
+        {
+          "text": "a very large share,",
+          "role": "O",
+          "sub": false,
+          "ko": "아주 큰 몫을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the Fox",
+          "role": "S",
+          "sub": false,
+          "ko": "여우는"
+        },
+        {
+          "text": "a very small one,",
+          "role": "O",
+          "sub": false,
+          "ko": "아주 작은 몫을 (got 생략)"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고 이것이"
+        },
+        {
+          "text": "didn't please",
+          "role": "V",
+          "sub": true,
+          "ko": "기쁘게 하지 않았다"
+        },
+        {
+          "text": "the latter",
+          "role": "O",
+          "sub": true,
+          "ko": "후자(여우)를"
+        },
+        {
+          "text": "at all;",
+          "role": "M",
+          "sub": true,
+          "ko": "전혀"
+        },
+        {
+          "text": "so",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "determined",
+          "role": "V",
+          "sub": false,
+          "ko": "결심했다"
+        },
+        {
+          "text": "to set up on his own account.",
+          "role": "O",
+          "sub": false,
+          "ko": "혼자 독립하기로"
+        }
+      ],
+      "skeleton": "the Lion got a large share, (and) the Fox (got) a small one; he determined to set up",
+      "explanation": "the Fox a very small one에서는 앞에 나온 동사 got이 반복되지 않고 생략되었다. one은 share를 대신한다. 쉼표 뒤의 which는 앞 내용 전체(사자가 많이, 여우가 적게 갖는 것)를 받는 관계대명사이고, the latter는 앞에 나온 둘(사자와 여우) 중 '뒤의 것', 곧 여우다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "The hunter",
+          "role": "S",
+          "sub": false,
+          "ko": "사냥꾼(사냥하던 자)이"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~이었다"
+        },
+        {
+          "text": "now",
+          "role": "M",
+          "sub": false,
+          "ko": "이제"
+        },
+        {
+          "text": "the hunted,",
+          "role": "C",
+          "sub": false,
+          "ko": "사냥당하는 자"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "was very soon caught and despatched",
+          "role": "V",
+          "sub": false,
+          "ko": "곧 잡혀서 죽임을 당했다"
+        },
+        {
+          "text": "by the dogs.",
+          "role": "M",
+          "sub": false,
+          "ko": "개들에 의해"
+        }
+      ],
+      "skeleton": "The hunter was the hunted, and was caught and despatched",
+      "explanation": "the hunted는 'the + 과거분사'로 '사냥당하는 자'라는 명사처럼 쓰였다. 뒤쪽은 주어 The hunter가 반복되지 않고 was caught and despatched(수동태 두 개)가 이어진다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "the + 형용사/분사 = ~한 사람",
+      "tags": [
+        "품사",
+        "분사"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "the hunted"
+      ],
+      "explanation": "'the + 형용사·분사'는 '~한 사람(들)'이라는 명사처럼 쓰인다. the hunted는 '사냥당하는 자'라는 뜻이다. 앞의 the hunter(사냥하는 자)와 짝을 이루어 처지가 뒤바뀐 것을 재미있게 보여 준다.",
+      "example": {
+        "en": "We should help the poor and the sick.",
+        "ko": "우리는 가난한 사람들과 아픈 사람들을 도와야 한다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "수동태 be + 과거분사 (+ by ~)",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "was very soon caught and despatched by the dogs"
+      ],
+      "explanation": "'be + 과거분사'는 '~되다, ~당하다'라는 수동의 뜻이다. was caught는 '잡혔다', (was) despatched는 '처치되었다(죽임을 당했다)'이다. 누가 했는지는 by the dogs(개들에 의해)로 나타낸다.",
+      "example": {
+        "en": "The window was broken by a ball.",
+        "ko": "창문이 공에 맞아 깨졌다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "Better A than B (생략된 비교 표현)",
+      "tags": [
+        "비교",
+        "생략"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "Better",
+        "than"
+      ],
+      "explanation": "교훈이나 속담에서는 'It is better A than B'에서 It is를 빼고 Better A than B라고 짧게 쓴다. 'B보다 A가 낫다'는 뜻이다. 여기서는 '위험한 자유보다 안전한 종살이가 낫다'가 된다.",
+      "example": {
+        "en": "Better late than never.",
+        "ko": "안 하는 것보다 늦게라도 하는 것이 낫다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "lion": {
+      "lemma": "lion",
+      "pos": "noun",
+      "ko": "사자",
+      "form": null,
+      "synonyms": [
+        "big cat"
+      ],
+      "ipa": "/ˈlaɪən/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(곁에) 두다, 가지다",
+      "form": "과거형",
+      "synonyms": [
+        "kept",
+        "owned"
+      ],
+      "ipa": "/hæd/"
+    },
+    "fox": {
+      "lemma": "fox",
+      "pos": "noun",
+      "ko": "여우",
+      "form": null,
+      "synonyms": [
+        "vixen"
+      ],
+      "ipa": "/fɑːks/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기 위해, ~하기로 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "attend": {
+      "lemma": "attend",
+      "pos": "verb",
+      "ko": "(attend on) 시중들다",
+      "form": null,
+      "synonyms": [
+        "serve",
+        "wait on"
+      ],
+      "ipa": "/əˈtɛnd/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에게, ~에 대해 (attend on, set … on)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "whenever": {
+      "lemma": "whenever",
+      "pos": "conjunction",
+      "ko": "~할 때마다",
+      "form": null,
+      "ipa": "/wɛˈnɛvər/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": "과거형",
+      "synonyms": [
+        "set out"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "hunting": {
+      "lemma": "hunt",
+      "pos": "verb",
+      "ko": "사냥하다 (go hunting: 사냥하러 가다)",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "chasing"
+      ],
+      "ipa": "/ˈhʌntɪŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "찾아내다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered",
+        "spotted"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "prey": {
+      "lemma": "prey",
+      "pos": "noun",
+      "ko": "먹이, 사냥감",
+      "form": null,
+      "synonyms": [
+        "quarry",
+        "game"
+      ],
+      "ipa": "/preɪ/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "(fall upon) 덮치다, 덤벼들다",
+      "form": "과거형",
+      "synonyms": [
+        "attacked",
+        "pounced"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~ 위에, ~에게 (fall upon: 덮치다)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "killed": {
+      "lemma": "kill",
+      "pos": "verb",
+      "ko": "죽이다",
+      "form": "과거형",
+      "synonyms": [
+        "slew"
+      ],
+      "ipa": "/kɪld/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그런 다음",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterwards"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "divided": {
+      "lemma": "divide",
+      "pos": "verb",
+      "ko": "나누다",
+      "form": "과거형",
+      "synonyms": [
+        "split",
+        "shared"
+      ],
+      "ipa": "/dɪˈvaɪdɪd/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~ 사이에서",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~으로, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "adjective",
+      "ko": "일정한, 정해진",
+      "form": null,
+      "synonyms": [
+        "fixed",
+        "set"
+      ],
+      "ipa": "/ˈsɜːrtən/"
+    },
+    "proportions": {
+      "lemma": "proportion",
+      "pos": "noun",
+      "ko": "비율, 몫",
+      "form": "복수형",
+      "synonyms": [
+        "ratios",
+        "shares"
+      ],
+      "ipa": "/prəˈpɔːrʃənz/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 그런데",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "언제나, 항상",
+      "form": null,
+      "synonyms": [
+        "every time",
+        "forever"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "얻다, 가지다",
+      "form": "과거형",
+      "synonyms": [
+        "received",
+        "took"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "big",
+        "huge"
+      ],
+      "ipa": "/lɑːrdʒ/"
+    },
+    "share": {
+      "lemma": "share",
+      "pos": "noun",
+      "ko": "몫",
+      "form": null,
+      "synonyms": [
+        "portion",
+        "part"
+      ],
+      "ipa": "/ʃɛr/"
+    },
+    "small": {
+      "lemma": "small",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "little",
+        "tiny"
+      ],
+      "ipa": "/smɔːl/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "것 (앞의 share를 대신함)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "그리고 그것은 (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "didn't": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "~하지 않았다 (did not)",
+      "form": "줄임말",
+      "ipa": "/ˈdɪdənt/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "verb",
+      "ko": "기쁘게 하다, 마음에 들다",
+      "form": null,
+      "synonyms": [
+        "satisfy",
+        "delight"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "latter": {
+      "lemma": "latter",
+      "pos": "noun",
+      "ko": "(둘 중) 후자",
+      "form": null,
+      "synonyms": [
+        "second",
+        "last-mentioned"
+      ],
+      "ipa": "/ˈlætər/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at all) 전혀; ~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "(not … at all) 전혀",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는 (여우)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "determined": {
+      "lemma": "determine",
+      "pos": "verb",
+      "ko": "결심하다",
+      "form": "과거형",
+      "synonyms": [
+        "decided",
+        "resolved"
+      ],
+      "ipa": "/dɪˈtɜːrmənd/"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "(set up) 자리 잡다, 독립하다; (set … on) ~를 덤비게 하다",
+      "form": "과거형",
+      "synonyms": [
+        "established",
+        "turned"
+      ],
+      "ipa": "/sɛt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(set up) 시작하여, 세워",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "pronoun",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "synonyms": [
+        "personal",
+        "private"
+      ],
+      "ipa": "/oʊn/"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "ko": "(on one's own account) 자기 힘으로, 독립해서",
+      "form": null,
+      "synonyms": [
+        "behalf",
+        "responsibility"
+      ],
+      "ipa": "/əˈkaʊnt/"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작하다",
+      "form": "과거형",
+      "synonyms": [
+        "started"
+      ],
+      "ipa": "/bɪˈɡæn/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~함으로써; ~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "trying": {
+      "lemma": "try",
+      "pos": "verb",
+      "ko": "시도하다, 해 보다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "attempting"
+      ],
+      "ipa": "/ˈtraɪɪŋ/"
+    },
+    "steal": {
+      "lemma": "steal",
+      "pos": "verb",
+      "ko": "훔치다",
+      "form": null,
+      "synonyms": [
+        "take",
+        "snatch"
+      ],
+      "ipa": "/stiːl/"
+    },
+    "lamb": {
+      "lemma": "lamb",
+      "pos": "noun",
+      "ko": "새끼 양",
+      "form": null,
+      "synonyms": [
+        "young sheep"
+      ],
+      "ipa": "/læm/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "flock": {
+      "lemma": "flock",
+      "pos": "noun",
+      "ko": "(양의) 떼",
+      "form": null,
+      "synonyms": [
+        "herd",
+        "group"
+      ],
+      "ipa": "/flɑːk/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "sheep": {
+      "lemma": "sheep",
+      "pos": "noun",
+      "ko": "양 (단수·복수 같음)",
+      "form": "복수형",
+      "synonyms": [
+        "ewes"
+      ],
+      "ipa": "/ʃiːp/"
+    },
+    "shepherd": {
+      "lemma": "shepherd",
+      "pos": "noun",
+      "ko": "양치기",
+      "form": null,
+      "synonyms": [
+        "herdsman"
+      ],
+      "ipa": "/ˈʃɛpərd/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거형",
+      "synonyms": [
+        "noticed",
+        "spotted"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "dogs": {
+      "lemma": "dog",
+      "pos": "noun",
+      "ko": "개",
+      "form": "복수형",
+      "synonyms": [
+        "hounds"
+      ],
+      "ipa": "/dɑːɡz/"
+    },
+    "hunter": {
+      "lemma": "hunter",
+      "pos": "noun",
+      "ko": "사냥꾼, 사냥하는 자",
+      "form": null,
+      "synonyms": [
+        "chaser"
+      ],
+      "ipa": "/ˈhʌntər/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다; (수동태) ~되었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제",
+      "form": null,
+      "synonyms": [
+        "at this point"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "hunted": {
+      "lemma": "hunt",
+      "pos": "verb",
+      "ko": "(the hunted) 사냥당하는 자",
+      "form": "과거분사",
+      "synonyms": [
+        "chased",
+        "pursued"
+      ],
+      "ipa": "/ˈhʌntəd/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "synonyms": [
+        "quickly",
+        "shortly"
+      ],
+      "ipa": "/suːn/"
+    },
+    "caught": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "잡다",
+      "form": "과거분사",
+      "synonyms": [
+        "seized",
+        "captured"
+      ],
+      "ipa": "/kɑːt/"
+    },
+    "despatched": {
+      "lemma": "despatch",
+      "pos": "verb",
+      "ko": "처치하다, 죽이다 (= dispatch)",
+      "form": "과거분사",
+      "synonyms": [
+        "killed",
+        "finished off"
+      ],
+      "ipa": "/dɪˈspætʃt/"
+    },
+    "better": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "더 나은",
+      "form": "비교급",
+      "synonyms": [
+        "preferable"
+      ],
+      "ipa": "/ˈbɛtər/"
+    },
+    "servitude": {
+      "lemma": "servitude",
+      "pos": "noun",
+      "ko": "종살이, 남을 섬기는 처지",
+      "form": null,
+      "synonyms": [
+        "service",
+        "bondage"
+      ],
+      "ipa": "/ˈsɜːrvəˌtuːd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~이 있는, ~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "safety": {
+      "lemma": "safety",
+      "pos": "noun",
+      "ko": "안전",
+      "form": null,
+      "synonyms": [
+        "security",
+        "protection"
+      ],
+      "ipa": "/ˈseɪfti/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "freedom": {
+      "lemma": "freedom",
+      "pos": "noun",
+      "ko": "자유",
+      "form": null,
+      "synonyms": [
+        "liberty",
+        "independence"
+      ],
+      "ipa": "/ˈfriːdəm/"
+    },
+    "danger": {
+      "lemma": "danger",
+      "pos": "noun",
+      "ko": "위험",
+      "form": null,
+      "synonyms": [
+        "risk",
+        "peril"
+      ],
+      "ipa": "/ˈdeɪndʒər/"
+    }
+  }
+}
