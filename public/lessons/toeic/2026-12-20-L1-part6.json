@@ -1,0 +1,1316 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part6",
+  "id": "2026-12-20-L1-part6",
+  "date": "2026-12-20",
+  "level": 1,
+  "title": "Your First Day",
+  "titleKo": "첫 출근 안내 이메일",
+  "genre": "email",
+  "tags": [
+    "TOEIC Part 6"
+  ],
+  "source": {
+    "work": "TOEIC-style practice set",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 110,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "받는 사람: Jason Lee"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "보내는 사람: Emily Carter"
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "제목: 첫 출근 안내"
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "Jason 씨께,"
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "Bluestone Design에 오신 것을 환영합니다! 첫 출근일은 5월 4일 월요일입니다. 오전 9시에 1층 안내 데스크로 와 주세요. 제가 거기서 만나 사무실을 둘러보도록 안내해 드리겠습니다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "ko": "그다음 우리 컴퓨터 시스템에 관한 짧은 교육에 참석하게 됩니다. 교육은 두 시간쯤 걸립니다. 교육이 끝난 뒤에는 새 팀원들과 점심을 먹게 됩니다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s12",
+        "s13"
+      ],
+      "ko": "직원 출입증을 만들 수 있도록 사진이 있는 신분증을 가져와 주세요. 새 일이 아주 흥미로울 거라고 확신합니다."
+    },
+    {
+      "id": "p8",
+      "sentenceIds": [
+        "s14"
+      ],
+      "ko": "안부를 전하며,"
+    },
+    {
+      "id": "p9",
+      "sentenceIds": [
+        "s15"
+      ],
+      "ko": "Emily Carter, 인사 담당 매니저"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "To: Jason Lee",
+      "ko": "받는 사람: Jason Lee",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "From: Emily Carter",
+      "ko": "보내는 사람: Emily Carter",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "Subject: Your First Day",
+      "ko": "제목: 첫 출근 안내",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p4",
+      "en": "Dear Jason,",
+      "ko": "Jason 씨께,",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p5",
+      "en": "Welcome to Bluestone Design!",
+      "ko": "Bluestone Design에 오신 것을 환영합니다!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p5",
+      "en": "Your first day will be Monday, May 4.",
+      "ko": "첫 출근일은 5월 4일 월요일입니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p5",
+      "en": "Please come to the reception desk on the first floor at nine in the morning.",
+      "ko": "오전 9시에 1층 안내 데스크로 와 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p5",
+      "en": "I will meet you there and show you around the office.",
+      "ko": "제가 거기서 만나 사무실을 둘러보도록 안내해 드리겠습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p6",
+      "en": "Then you will attend a short training session about our computer system.",
+      "ko": "그다음 우리 컴퓨터 시스템에 관한 짧은 교육에 참석하게 됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p6",
+      "en": "It will last about two hours.",
+      "ko": "교육은 두 시간쯤 걸립니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p6",
+      "en": "After the session, you will have lunch with your new team.",
+      "ko": "교육이 끝난 뒤에는 새 팀원들과 점심을 먹게 됩니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p7",
+      "en": "Please bring a photo ID so that we can make your employee badge.",
+      "ko": "직원 출입증을 만들 수 있도록 사진이 있는 신분증을 가져와 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p7",
+      "en": "I am sure you will find your new job very interesting.",
+      "ko": "새 일이 아주 흥미로울 거라고 확신합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p8",
+      "en": "Best regards,",
+      "ko": "안부를 전하며,",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p9",
+      "en": "Emily Carter, Human Resources Manager",
+      "ko": "Emily Carter, 인사 담당 매니저",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "reception desk",
+      "pos": "noun",
+      "meaningKo": "안내 데스크, 접수처",
+      "ipa": "/rɪˈsɛpʃən dɛsk/",
+      "synonyms": [
+        "front desk",
+        "information desk"
+      ],
+      "matchText": "reception desk",
+      "sentenceId": "s7",
+      "example": {
+        "en": "Please leave the package at the reception desk.",
+        "ko": "소포는 안내 데스크에 맡겨 주세요."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "show around",
+      "pos": "phrase",
+      "meaningKo": "(장소를) 구경시켜 주다, 안내하다",
+      "ipa": "/ʃoʊ əˈraʊnd/",
+      "synonyms": [
+        "give a tour",
+        "guide"
+      ],
+      "matchText": "show you around",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Let me show you around our factory.",
+        "ko": "저희 공장을 안내해 드릴게요."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "attend",
+      "pos": "verb",
+      "meaningKo": "참석하다",
+      "ipa": "/əˈtɛnd/",
+      "synonyms": [
+        "go to",
+        "join"
+      ],
+      "matchText": "attend",
+      "sentenceId": "s9",
+      "example": {
+        "en": "All staff must attend the meeting.",
+        "ko": "모든 직원은 회의에 참석해야 한다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "last",
+      "pos": "verb",
+      "meaningKo": "(시간이) 계속되다, 걸리다",
+      "ipa": "/læst/",
+      "synonyms": [
+        "continue",
+        "take"
+      ],
+      "matchText": "last",
+      "sentenceId": "s10",
+      "example": {
+        "en": "The concert lasted three hours.",
+        "ko": "콘서트는 세 시간 동안 계속되었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "badge",
+      "pos": "noun",
+      "meaningKo": "(이름표가 있는) 출입증, 명찰",
+      "ipa": "/bædʒ/",
+      "synonyms": [
+        "ID card",
+        "name tag"
+      ],
+      "matchText": "badge",
+      "sentenceId": "s12",
+      "example": {
+        "en": "Visitors must wear a badge.",
+        "ko": "방문객은 출입증을 달아야 한다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "I",
+          "role": "S",
+          "ko": "나는"
+        },
+        {
+          "text": "will meet",
+          "role": "V",
+          "ko": "만날 것이다"
+        },
+        {
+          "text": "you",
+          "role": "O",
+          "ko": "당신을"
+        },
+        {
+          "text": "there",
+          "role": "M",
+          "ko": "거기서"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "ko": "그리고"
+        },
+        {
+          "text": "show",
+          "role": "V",
+          "ko": "보여 줄 것이다"
+        },
+        {
+          "text": "you",
+          "role": "O",
+          "ko": "당신에게"
+        },
+        {
+          "text": "around the office.",
+          "role": "M",
+          "ko": "사무실 곳곳을"
+        }
+      ],
+      "skeleton": "I will meet you and show you around.",
+      "explanation": "주어 I 하나에 동사 두 개(will meet, show)가 and로 이어졌다. show 앞에는 will이 생략되어 있다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s12",
+      "chunks": [
+        {
+          "text": "Please bring",
+          "role": "V",
+          "ko": "가져와 주세요"
+        },
+        {
+          "text": "a photo ID",
+          "role": "O",
+          "ko": "사진이 있는 신분증을"
+        },
+        {
+          "text": "so that",
+          "role": "CONJ",
+          "ko": "~할 수 있도록",
+          "sub": true
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "ko": "우리가",
+          "sub": true
+        },
+        {
+          "text": "can make",
+          "role": "V",
+          "ko": "만들 수 있다",
+          "sub": true
+        },
+        {
+          "text": "your employee badge.",
+          "role": "O",
+          "ko": "당신의 직원 출입증을",
+          "sub": true
+        }
+      ],
+      "skeleton": "Please bring a photo ID.",
+      "explanation": "명령문 뒤에 목적을 나타내는 so that + 주어 + can + 동사원형(~할 수 있도록)이 이어졌다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "미래 시제 will",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "will last"
+      ],
+      "explanation": "앞으로 일어날 일(첫 출근일의 교육)을 말할 때는 will + 동사원형을 쓴다. last는 여기서 '(시간이) 걸리다'라는 동사다.",
+      "example": {
+        "en": "The meeting will start at ten.",
+        "ko": "회의는 10시에 시작할 것이다."
+      },
+      "note": "미래 일정 → will + 동사원형."
+    },
+    {
+      "id": "g2",
+      "title": "목적의 so that",
+      "tags": [
+        "접속사"
+      ],
+      "sentenceId": "s12",
+      "highlight": [
+        "so that we can make"
+      ],
+      "explanation": "so that + 주어 + can + 동사원형은 '~할 수 있도록'이라는 목적을 나타낸다.",
+      "example": {
+        "en": "Speak loudly so that everyone can hear you.",
+        "ko": "모두가 들을 수 있도록 크게 말하세요."
+      },
+      "note": "so that 뒤에는 완전한 절(주어 + 동사)이 온다."
+    },
+    {
+      "id": "g3",
+      "title": "find + 목적어 + 형용사",
+      "tags": [
+        "품사"
+      ],
+      "sentenceId": "s13",
+      "highlight": [
+        "find your new job very interesting"
+      ],
+      "explanation": "find + 목적어 + 형용사는 '~을 …하다고 생각하다(느끼다)'라는 뜻이다. 목적어 뒤 보어 자리에는 형용사가 온다.",
+      "example": {
+        "en": "I found the book very useful.",
+        "ko": "나는 그 책이 아주 유용하다고 느꼈다."
+      },
+      "note": "find + O + 형용사(부사 X)."
+    }
+  ],
+  "glossary": {
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; ~하기 위해(to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "jason": {
+      "lemma": "Jason",
+      "pos": "proper-noun",
+      "ko": "제이슨 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈdʒeɪsən/"
+    },
+    "lee": {
+      "lemma": "Lee",
+      "pos": "proper-noun",
+      "ko": "이(사람 성)",
+      "ipa": "/liː/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에게서, ~로부터",
+      "ipa": "/frʌm/"
+    },
+    "emily": {
+      "lemma": "Emily",
+      "pos": "proper-noun",
+      "ko": "에밀리 (여자 이름)",
+      "form": null,
+      "ipa": "/ˈɛmɪli/"
+    },
+    "carter": {
+      "lemma": "Carter",
+      "pos": "proper-noun",
+      "ko": "카터 (사람 성)",
+      "form": null,
+      "ipa": "/ˈkɑːrtər/"
+    },
+    "subject": {
+      "lemma": "subject",
+      "pos": "noun",
+      "ko": "(이메일) 제목",
+      "form": null,
+      "synonyms": [
+        "topic",
+        "title"
+      ],
+      "ipa": "/səbˈdʒɛkt/"
+    },
+    "your": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너의, 당신의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adjective",
+      "ko": "첫 번째의, 처음 (at first: 처음에)",
+      "synonyms": [
+        "initial",
+        "opening",
+        "earliest"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 하루",
+      "synonyms": [
+        "date",
+        "time"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "~께, ~에게 (편지 인사말)",
+      "form": null,
+      "synonyms": [
+        "beloved"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "welcome": {
+      "lemma": "welcome",
+      "pos": "verb",
+      "ko": "환영하다, 맞이하다",
+      "form": null,
+      "synonyms": [
+        "greet",
+        "receive"
+      ],
+      "ipa": "/ˈwɛlkəm/"
+    },
+    "bluestone": {
+      "lemma": "Bluestone",
+      "pos": "proper-noun",
+      "ko": "블루스톤 (회사 이름)",
+      "form": null,
+      "ipa": "/ˈbluːˌstoʊn/"
+    },
+    "design": {
+      "lemma": "Design",
+      "pos": "proper-noun",
+      "ko": "디자인 (회사 이름의 일부)",
+      "form": null,
+      "ipa": "/dɪˈzaɪn/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (미래)",
+      "ipa": "/wɪl/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~이 되다",
+      "ipa": "/biː/"
+    },
+    "monday": {
+      "lemma": "Monday",
+      "pos": "proper-noun",
+      "ko": "월요일",
+      "form": null,
+      "ipa": "/ˈmʌndi/"
+    },
+    "may": {
+      "lemma": "May",
+      "pos": "proper-noun",
+      "ko": "5월",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "부디, ~해 주세요",
+      "form": null,
+      "ipa": "/pliːz/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": null,
+      "synonyms": [
+        "arrive",
+        "go"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "ipa": "/ðə/"
+    },
+    "reception": {
+      "lemma": "reception",
+      "pos": "noun",
+      "ko": "안내, 접수 (reception desk: 안내 데스크)",
+      "form": null,
+      "synonyms": [
+        "front desk",
+        "check-in"
+      ],
+      "ipa": "/rɪˈsɛpʃən/"
+    },
+    "desk": {
+      "lemma": "desk",
+      "pos": "noun",
+      "ko": "데스크, 책상",
+      "form": null,
+      "synonyms": [
+        "counter",
+        "table"
+      ],
+      "ipa": "/dɛsk/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "ipa": "/ɑːn/"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "ko": "층",
+      "form": null,
+      "synonyms": [
+        "story",
+        "level"
+      ],
+      "ipa": "/flɔːr/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~(값)으로",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "nine": {
+      "lemma": "nine",
+      "pos": "number",
+      "ko": "아홉 (9시)",
+      "form": null,
+      "ipa": "/naɪn/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에",
+      "ipa": "/ɪn/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "synonyms": [
+        "dawn",
+        "daybreak"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나, 내가",
+      "ipa": "/aɪ/"
+    },
+    "meet": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만나다",
+      "form": null,
+      "synonyms": [
+        "greet",
+        "see"
+      ],
+      "ipa": "/miːt/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 너",
+      "ipa": "/juː/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기서, 그곳에",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "ipa": "/ənd/"
+    },
+    "show": {
+      "lemma": "show",
+      "pos": "verb",
+      "ko": "보여 주다",
+      "synonyms": [
+        "display",
+        "present",
+        "reveal"
+      ],
+      "ipa": "/ʃoʊ/"
+    },
+    "around": {
+      "lemma": "around",
+      "pos": "adverb",
+      "ko": "여기저기, 곳곳에 (show around: 안내하다)",
+      "form": null,
+      "ipa": "/əˈraʊnd/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실, 부서",
+      "form": null,
+      "synonyms": [
+        "workplace",
+        "department"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에",
+      "form": null,
+      "synonyms": [
+        "next",
+        "after that"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "attend": {
+      "lemma": "attend",
+      "pos": "verb",
+      "ko": "참석하다",
+      "form": null,
+      "synonyms": [
+        "go to",
+        "join"
+      ],
+      "ipa": "/əˈtɛnd/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "ipa": "/ə/"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "ko": "짧은",
+      "form": null,
+      "synonyms": [
+        "brief",
+        "quick"
+      ],
+      "ipa": "/ʃɔːrt/"
+    },
+    "training": {
+      "lemma": "training",
+      "pos": "noun",
+      "ko": "훈련",
+      "synonyms": [
+        "instruction",
+        "practice"
+      ],
+      "ipa": "/ˈtreɪnɪŋ/"
+    },
+    "session": {
+      "lemma": "session",
+      "pos": "noun",
+      "ko": "(교육) 시간, 세션",
+      "synonyms": [
+        "class",
+        "meeting",
+        "period"
+      ],
+      "ipa": "/ˈsɛʃən/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 관한; 약, 대략",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": "we의 소유격",
+      "ipa": "/ˈaʊər/"
+    },
+    "computer": {
+      "lemma": "computer",
+      "pos": "noun",
+      "ko": "컴퓨터",
+      "form": null,
+      "synonyms": [
+        "PC"
+      ],
+      "ipa": "/kəmˈpjuːtər/"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "ko": "시스템",
+      "form": null,
+      "synonyms": [
+        "program",
+        "setup"
+      ],
+      "ipa": "/ˈsɪstəm/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것, 그것을",
+      "ipa": "/ɪt/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "verb",
+      "ko": "(시간이) 계속되다, 걸리다",
+      "form": null,
+      "synonyms": [
+        "continue",
+        "take"
+      ],
+      "ipa": "/læst/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두 개의",
+      "ipa": "/tuː/"
+    },
+    "hours": {
+      "lemma": "hour",
+      "pos": "noun",
+      "ko": "시간 (영업·생활 시간)",
+      "form": "복수형",
+      "synonyms": [
+        "time"
+      ],
+      "ipa": "/ˈaʊərz/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~ 후에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "먹다 (have lunch: 점심을 먹다)",
+      "form": null,
+      "synonyms": [
+        "eat",
+        "enjoy"
+      ],
+      "ipa": "/hæv/"
+    },
+    "lunch": {
+      "lemma": "lunch",
+      "pos": "noun",
+      "ko": "점심, 간단한 식사",
+      "form": null,
+      "synonyms": [
+        "meal"
+      ],
+      "ipa": "/lʌntʃ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가진 채, ~와 함께",
+      "ipa": "/wɪð/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "synonyms": [
+        "fresh",
+        "recent",
+        "modern"
+      ],
+      "ipa": "/nuː/"
+    },
+    "team": {
+      "lemma": "team",
+      "pos": "noun",
+      "ko": "팀",
+      "synonyms": [
+        "crew",
+        "group",
+        "unit"
+      ],
+      "ipa": "/tiːm/"
+    },
+    "bring": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "가져오다",
+      "form": null,
+      "synonyms": [
+        "carry",
+        "take"
+      ],
+      "ipa": "/brɪŋ/"
+    },
+    "photo": {
+      "lemma": "photo",
+      "pos": "noun",
+      "ko": "사진 (photo ID: 사진이 있는 신분증)",
+      "form": null,
+      "synonyms": [
+        "picture",
+        "photograph"
+      ],
+      "ipa": "/ˈfoʊˌtoʊ/"
+    },
+    "id": {
+      "lemma": "ID",
+      "pos": "noun",
+      "ko": "신분증, 출입증 (ID card)",
+      "form": "줄임말",
+      "synonyms": [
+        "identification"
+      ],
+      "ipa": "/ɪd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "(so that) ~하도록",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "(so that) ~하도록; ~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리, 우리는",
+      "ipa": "/wiː/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "ipa": "/kæn/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "만들다",
+      "form": null,
+      "synonyms": [
+        "create",
+        "produce"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "employee": {
+      "lemma": "employee",
+      "pos": "noun",
+      "ko": "직원 (employee benefits: 직원 복리후생)",
+      "synonyms": [
+        "worker",
+        "staff"
+      ],
+      "ipa": "/ɛmˈplɔɪi/"
+    },
+    "badge": {
+      "lemma": "badge",
+      "pos": "noun",
+      "ko": "출입증, 명찰",
+      "form": null,
+      "synonyms": [
+        "ID card",
+        "name tag"
+      ],
+      "ipa": "/bædʒ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재형",
+      "ipa": "/æm/"
+    },
+    "sure": {
+      "lemma": "sure",
+      "pos": "adjective",
+      "ko": "확신하는",
+      "form": null,
+      "synonyms": [
+        "certain",
+        "confident"
+      ],
+      "ipa": "/ʃʊr/"
+    },
+    "find": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "(find + 목적어 + 형용사) ~라고 여기다",
+      "form": null,
+      "synonyms": [
+        "consider",
+        "think"
+      ],
+      "ipa": "/faɪnd/"
+    },
+    "job": {
+      "lemma": "job",
+      "pos": "noun",
+      "ko": "일, 직업",
+      "form": null,
+      "synonyms": [
+        "work",
+        "position"
+      ],
+      "ipa": "/dʒɑːb/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "interesting": {
+      "lemma": "interesting",
+      "pos": "adjective",
+      "ko": "흥미로운",
+      "form": null,
+      "synonyms": [
+        "fascinating",
+        "intriguing"
+      ],
+      "ipa": "/ˈɪntrəstɪŋ/"
+    },
+    "best": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "가장 좋은 (Best regards: 안부를 전하며)",
+      "form": "최상급",
+      "synonyms": [
+        "finest"
+      ],
+      "ipa": "/bɛst/"
+    },
+    "regards": {
+      "lemma": "regard",
+      "pos": "noun",
+      "ko": "안부 (편지 맺음말)",
+      "form": "복수형",
+      "synonyms": [
+        "greetings",
+        "wishes"
+      ],
+      "ipa": "/rɪˈɡɑːrdz/"
+    },
+    "human": {
+      "lemma": "human",
+      "pos": "adjective",
+      "ko": "인간의 (Human Resources: 인사부)",
+      "form": null,
+      "synonyms": [
+        "personnel"
+      ],
+      "ipa": "/ˈhjuːmən/"
+    },
+    "resources": {
+      "lemma": "resource",
+      "pos": "noun",
+      "ko": "자원 (Human Resources: 인사부)",
+      "form": "복수형",
+      "synonyms": [
+        "assets"
+      ],
+      "ipa": "/ˈriːsɔrsɪz/"
+    },
+    "manager": {
+      "lemma": "manager",
+      "pos": "noun",
+      "ko": "관리자, 매니저",
+      "form": null,
+      "synonyms": [
+        "director",
+        "head"
+      ],
+      "ipa": "/ˈmænədʒər/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s7",
+        "answerText": "reception"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "receive"
+        },
+        {
+          "key": "B",
+          "text": "received"
+        },
+        {
+          "key": "C",
+          "text": "reception"
+        },
+        {
+          "key": "D",
+          "text": "receptive"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "관사 the 뒤, 명사 desk 앞에서 'reception desk(안내 데스크)'라는 복합 명사를 만든다. 명사 reception이 정답.",
+      "choiceNotesKo": {
+        "A": "receive는 동사라 the 뒤에 올 수 없다.",
+        "D": "receptive는 '잘 받아들이는'이라는 형용사라 뜻이 맞지 않는다."
+      },
+      "skill": "복합 명사(명사 + 명사)"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s9",
+        "answerText": "attend"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "attend"
+        },
+        {
+          "key": "B",
+          "text": "arrive"
+        },
+        {
+          "key": "C",
+          "text": "apply"
+        },
+        {
+          "key": "D",
+          "text": "agree"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "'교육(training session)에 참석하다'는 attend다. attend는 전치사 없이 바로 목적어를 받는다.",
+      "choiceNotesKo": {
+        "B": "arrive는 arrive at처럼 전치사가 필요하고, '도착하다'라는 뜻이다.",
+        "C": "apply는 '지원하다'라는 뜻이다."
+      },
+      "skill": "동사 어휘(attend)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part6-sentence",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s10",
+        "answerText": "It will last about two hours."
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "Our office is closed on weekends."
+        },
+        {
+          "key": "B",
+          "text": "Many customers have praised our designs."
+        },
+        {
+          "key": "C",
+          "text": "Your desk is next to the window."
+        },
+        {
+          "key": "D",
+          "text": "It will last about two hours."
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "바로 앞 문장에서 짧은 교육(training session)을 이야기했다. It으로 그 교육을 받아 '두 시간쯤 걸린다'고 설명하는 D가 자연스럽고, 다음 문장 After the session과도 이어진다.",
+      "choiceNotesKo": {
+        "C": "자리 이야기는 교육 일정 설명 사이에 들어가기 어색하다.",
+        "A": "주말 휴무는 첫 출근일 일정과 관계없다."
+      },
+      "skill": "문장 넣기(It = training session)"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s11",
+        "answerText": "After"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "Among"
+        },
+        {
+          "key": "B",
+          "text": "After"
+        },
+        {
+          "key": "C",
+          "text": "Since"
+        },
+        {
+          "key": "D",
+          "text": "Between"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "교육을 받은 '뒤에' 점심을 먹는 순서다. 그래서 After(~ 후에)가 정답.",
+      "choiceNotesKo": {
+        "C": "Since는 '~ 이후로 (계속)'라는 뜻이라 현재완료와 함께 쓰인다.",
+        "D": "Between은 'A와 B 사이'처럼 두 대상이 필요하다."
+      },
+      "skill": "시간 전치사 after"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s13",
+        "answerText": "interesting"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "interest"
+        },
+        {
+          "key": "B",
+          "text": "interestingly"
+        },
+        {
+          "key": "C",
+          "text": "interesting"
+        },
+        {
+          "key": "D",
+          "text": "interested"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "find + 목적어(your new job) + 형용사 구조다. 일이 '흥미를 주는' 것이므로 interesting이 정답.",
+      "choiceNotesKo": {
+        "D": "interested는 사람이 '흥미를 느끼는'이라는 뜻이라 job에는 맞지 않는다.",
+        "B": "interestingly는 부사라 보어 자리에 올 수 없다."
+      },
+      "skill": "형용사 자리(-ing vs -ed)"
+    }
+  ]
+}
