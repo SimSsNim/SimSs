@@ -1,0 +1,1218 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-21-L1",
+  "date": "2026-12-21",
+  "level": 1,
+  "title": "The Ass and the Old Peasant",
+  "titleKo": "당나귀와 늙은 농부",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. Project Gutenberg 원문(pg11339.txt)에서 줄바꿈만 공백 하나로 이음, 구두점·곧은 따옴표는 원문 그대로"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_four_librivox/fables_04_24_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_four_librivox/fables_04_24_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-4-fables-76-100",
+    "reader": "Leah Baskett",
+    "durationSec": 61,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 04, 24번 트랙(전체 99번 우화). 앞부분에 LibriVox 안내 멘트가 있음. 트랙·낭독자·길이는 LibriVox API로 확인함"
+  },
+  "wordCount": 111,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "늙은 농부 한 사람이 풀밭에 앉아 가까이에서 풀을 뜯고 있는 자기 당나귀를 지켜보고 있었는데, 갑자기 무장한 사람들이 몰래 다가오는 것이 눈에 들어왔다. 그는 순식간에 벌떡 일어나, 있는 힘껏 빨리 자기와 함께 달아나자고 당나귀에게 애원하며 말했다. \"그러지 않으면 우리 둘 다 적에게 붙잡히고 말 거야.\" 하지만 당나귀는 그저 느릿느릿 주위를 둘러보더니 말했다. \"그렇게 되면요, 그 사람들이 지금 제가 나르는 것보다 더 무거운 짐을 나르게 할 거라고 생각하세요?\" \"아니.\" 주인이 말했다. \"아, 그렇다면야,\" 당나귀가 말했다. \"그 사람들이 정말 저를 데려가도 저는 상관없어요. 지금보다 조금도 더 나빠질 게 없을 테니까요.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "An old Peasant was sitting in a meadow watching his Ass, which was grazing close by, when all of a sudden he caught sight of armed men stealthily approaching.",
+      "ko": "늙은 농부 한 사람이 풀밭에 앉아 가까이에서 풀을 뜯고 있는 자기 당나귀를 지켜보고 있었는데, 갑자기 무장한 사람들이 몰래 다가오는 것이 눈에 들어왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "He jumped up in a moment, and begged the Ass to fly with him as fast as he could, \"Or else,\" said he, \"we shall both be captured by the enemy.\"",
+      "ko": "그는 순식간에 벌떡 일어나, 있는 힘껏 빨리 자기와 함께 달아나자고 당나귀에게 애원하며 말했다. \"그러지 않으면 우리 둘 다 적에게 붙잡히고 말 거야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "But the Ass just looked round lazily and said, \"And if so, do you think they'll make me carry heavier loads than I have to now?\"",
+      "ko": "하지만 당나귀는 그저 느릿느릿 주위를 둘러보더니 말했다. \"그렇게 되면요, 그 사람들이 지금 제가 나르는 것보다 더 무거운 짐을 나르게 할 거라고 생각하세요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "\"No,\" said his master.",
+      "ko": "\"아니.\" 주인이 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "\"Oh, well, then,\" said the Ass, \"I don't mind if they do take me, for I shan't be any worse off.\"",
+      "ko": "\"아, 그렇다면야,\" 당나귀가 말했다. \"그 사람들이 정말 저를 데려가도 저는 상관없어요. 지금보다 조금도 더 나빠질 게 없을 테니까요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "meadow",
+      "pos": "noun",
+      "meaningKo": "풀밭, 목초지",
+      "ipa": "/ˈmɛdoʊ/",
+      "synonyms": [
+        "pasture",
+        "field"
+      ],
+      "matchText": "meadow",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Cows were eating grass in the meadow.",
+        "ko": "소들이 풀밭에서 풀을 먹고 있었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "all of a sudden",
+      "pos": "idiom",
+      "meaningKo": "갑자기",
+      "ipa": "/ɔːl əv ə ˈsʌdən/",
+      "synonyms": [
+        "suddenly",
+        "all at once"
+      ],
+      "matchText": "all of a sudden",
+      "sentenceId": "s1",
+      "example": {
+        "en": "All of a sudden, it began to rain.",
+        "ko": "갑자기 비가 내리기 시작했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "capture",
+      "pos": "verb",
+      "meaningKo": "붙잡다, 사로잡다",
+      "ipa": "/ˈkæptʃər/",
+      "synonyms": [
+        "catch",
+        "seize"
+      ],
+      "matchText": "captured",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The police captured the thief.",
+        "ko": "경찰이 그 도둑을 붙잡았다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "lazily",
+      "pos": "adverb",
+      "meaningKo": "느릿느릿, 게으르게",
+      "ipa": "/ˈleɪzəli/",
+      "synonyms": [
+        "slowly",
+        "idly"
+      ],
+      "matchText": "lazily",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The cat stretched lazily in the sun.",
+        "ko": "고양이가 햇볕 아래서 느릿느릿 기지개를 켰다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "worse off",
+      "pos": "phrase",
+      "meaningKo": "형편이 더 나쁜",
+      "ipa": "/wɜrs ɔːf/",
+      "synonyms": [
+        "poorer",
+        "in a worse state"
+      ],
+      "matchText": "worse off",
+      "sentenceId": "s5",
+      "example": {
+        "en": "Without a job, he was worse off than before.",
+        "ko": "일자리를 잃고 그는 전보다 형편이 더 나빠졌다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "An old Peasant",
+          "role": "S",
+          "sub": false,
+          "ko": "늙은 농부가"
+        },
+        {
+          "text": "was sitting",
+          "role": "V",
+          "sub": false,
+          "ko": "앉아 있었다"
+        },
+        {
+          "text": "in a meadow",
+          "role": "M",
+          "sub": false,
+          "ko": "풀밭에"
+        },
+        {
+          "text": "watching his Ass,",
+          "role": "M",
+          "sub": false,
+          "ko": "자기 당나귀를 지켜보며"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그 당나귀는"
+        },
+        {
+          "text": "was grazing",
+          "role": "V",
+          "sub": true,
+          "ko": "풀을 뜯고 있었다"
+        },
+        {
+          "text": "close by,",
+          "role": "M",
+          "sub": true,
+          "ko": "가까이에서"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그때"
+        },
+        {
+          "text": "all of a sudden",
+          "role": "M",
+          "sub": true,
+          "ko": "갑자기"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "caught sight of",
+          "role": "V",
+          "sub": true,
+          "ko": "보았다"
+        },
+        {
+          "text": "armed men",
+          "role": "O",
+          "sub": true,
+          "ko": "무장한 사람들이"
+        },
+        {
+          "text": "stealthily approaching.",
+          "role": "OC",
+          "sub": true,
+          "ko": "몰래 다가오는 것을"
+        }
+      ],
+      "skeleton": "An old Peasant was sitting (in a meadow)",
+      "explanation": "뼈대는 'An old Peasant was sitting(늙은 농부가 앉아 있었다)'이다. watching his Ass는 '당나귀를 지켜보면서'라는 분사구문, which ~ close by는 Ass를 덧붙여 설명하는 관계사절이다. when 이하는 '그때 ~했다'처럼 앞에서부터 이어 읽으면 자연스럽다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "the Ass",
+          "role": "S",
+          "sub": false,
+          "ko": "당나귀는"
+        },
+        {
+          "text": "just looked round",
+          "role": "V",
+          "sub": false,
+          "ko": "그저 둘러보았다"
+        },
+        {
+          "text": "lazily",
+          "role": "M",
+          "sub": false,
+          "ko": "느릿느릿"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "said,",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "\"And if so,",
+          "role": "M",
+          "sub": true,
+          "ko": "\"그렇다면"
+        },
+        {
+          "text": "do you think",
+          "role": "V",
+          "sub": true,
+          "ko": "생각하세요"
+        },
+        {
+          "text": "they'll",
+          "role": "S",
+          "sub": true,
+          "ko": "그 사람들이"
+        },
+        {
+          "text": "make",
+          "role": "V",
+          "sub": true,
+          "ko": "시킬 거라고"
+        },
+        {
+          "text": "me",
+          "role": "O",
+          "sub": true,
+          "ko": "나에게"
+        },
+        {
+          "text": "carry",
+          "role": "OC",
+          "sub": true,
+          "ko": "나르게"
+        },
+        {
+          "text": "heavier loads",
+          "role": "O",
+          "sub": true,
+          "ko": "더 무거운 짐을"
+        },
+        {
+          "text": "than I have to now?\"",
+          "role": "M",
+          "sub": true,
+          "ko": "지금 날라야 하는 것보다\""
+        }
+      ],
+      "skeleton": "the Ass looked round and said, \"…\"",
+      "explanation": "주어 the Ass에 동사 looked round와 said 두 개가 and로 이어져 있다. 따옴표 안은 said의 목적어인데, do you think 뒤에 '(that) they'll make me carry …'가 생각의 내용으로 이어진다. than I have to (carry) now에서는 반복되는 carry가 생략되었다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "\"Oh, well, then,\"",
+          "role": "M",
+          "sub": false,
+          "ko": "\"아, 그렇다면야,\""
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "the Ass,",
+          "role": "S",
+          "sub": false,
+          "ko": "당나귀가"
+        },
+        {
+          "text": "\"I",
+          "role": "S",
+          "sub": true,
+          "ko": "\"나는"
+        },
+        {
+          "text": "don't mind",
+          "role": "V",
+          "sub": true,
+          "ko": "상관없어요"
+        },
+        {
+          "text": "if",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~해도"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그 사람들이"
+        },
+        {
+          "text": "do take",
+          "role": "V",
+          "sub": true,
+          "ko": "정말 데려가다"
+        },
+        {
+          "text": "me,",
+          "role": "O",
+          "sub": true,
+          "ko": "나를"
+        },
+        {
+          "text": "for",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": true,
+          "ko": "나는"
+        },
+        {
+          "text": "shan't be",
+          "role": "V",
+          "sub": true,
+          "ko": "되지 않을 테니까요"
+        },
+        {
+          "text": "any worse off.\"",
+          "role": "C",
+          "sub": true,
+          "ko": "조금도 더 나쁜 처지가\""
+        }
+      ],
+      "skeleton": "said the Ass, \"I don't mind …\"",
+      "explanation": "said the Ass는 주어와 동사의 자리가 바뀐 형태(=the Ass said)로, 인용문 사이에 자주 쓰인다. 따옴표 안의 뼈대는 I don't mind(상관없다)이고, if절은 조건, for절은 '왜냐하면'이라는 이유를 나타낸다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "지각동사 + 목적어 + -ing",
+      "tags": [
+        "분사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "caught sight of armed men stealthily approaching"
+      ],
+      "explanation": "catch sight of(~을 보다)처럼 '보다'라는 뜻의 표현 뒤에 '목적어 + -ing'를 쓰면 '목적어가 ~하고 있는 것을 보다'라는 뜻이 된다. 여기서는 무장한 사람들이 '다가오고 있는' 모습을 본 것이다.",
+      "example": {
+        "en": "I saw a dog running in the park.",
+        "ko": "나는 개 한 마리가 공원에서 달리고 있는 것을 보았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "사역동사 make + 목적어 + 동사원형",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "make me carry"
+      ],
+      "explanation": "make는 '목적어에게 ~하게 시키다'라는 뜻일 때 목적어 뒤에 to 없는 동사원형을 쓴다. make me carry는 '나에게 나르게 하다'라는 뜻이다.",
+      "example": {
+        "en": "My mom made me clean my room.",
+        "ko": "엄마는 내게 방을 청소하게 하셨다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "동사를 강조하는 do",
+      "tags": [
+        "강조"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "do take"
+      ],
+      "explanation": "긍정문에서 동사 앞에 do(does, did)를 넣으면 '정말로, 진짜로'라는 강조의 뜻이 된다. they do take me는 '그들이 정말로 나를 데려간다 해도'라는 뜻이다.",
+      "example": {
+        "en": "I do like your new shoes.",
+        "ko": "네 새 신발 정말 마음에 든다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은, 나이 든",
+      "form": null,
+      "synonyms": [
+        "elderly",
+        "aged"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "peasant": {
+      "lemma": "peasant",
+      "pos": "noun",
+      "ko": "농부, 소작농",
+      "form": null,
+      "synonyms": [
+        "farmer",
+        "countryman"
+      ],
+      "ipa": "/ˈpɛzənt/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(진행형을 만드는) ~하고 있었다; ~였다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "sitting": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "resting",
+        "seated"
+      ],
+      "ipa": "/ˈsɪtɪŋ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "meadow": {
+      "lemma": "meadow",
+      "pos": "noun",
+      "ko": "풀밭, 목초지",
+      "form": null,
+      "synonyms": [
+        "pasture",
+        "field"
+      ],
+      "ipa": "/ˈmɛˌdoʊ/"
+    },
+    "watching": {
+      "lemma": "watch",
+      "pos": "verb",
+      "ko": "지켜보다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "observing",
+        "looking at"
+      ],
+      "ipa": "/ˈwɑːtʃɪŋ/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "ass": {
+      "lemma": "ass",
+      "pos": "noun",
+      "ko": "당나귀",
+      "form": null,
+      "synonyms": [
+        "donkey"
+      ],
+      "ipa": "/æs/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것은, ~하는",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "grazing": {
+      "lemma": "graze",
+      "pos": "verb",
+      "ko": "풀을 뜯어 먹다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "feeding",
+        "browsing"
+      ],
+      "ipa": "/ˈɡreɪzɪŋ/"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adverb",
+      "ko": "가까이",
+      "form": null,
+      "synonyms": [
+        "near",
+        "nearby"
+      ],
+      "ipa": "/kloʊs/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "곁에; (수동태에서) ~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때, 그때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든 (all of a sudden: 갑자기)",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의 (catch sight of: ~을 보다)",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "sudden": {
+      "lemma": "sudden",
+      "pos": "adjective",
+      "ko": "갑작스러운 (all of a sudden: 갑자기)",
+      "form": null,
+      "synonyms": [
+        "abrupt",
+        "unexpected"
+      ],
+      "ipa": "/ˈsʌdən/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그, 그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "caught": {
+      "lemma": "catch",
+      "pos": "verb",
+      "ko": "잡다 (catch sight of: ~을 언뜻 보다)",
+      "form": "과거형",
+      "synonyms": [
+        "spotted",
+        "glimpsed"
+      ],
+      "ipa": "/kɑːt/"
+    },
+    "sight": {
+      "lemma": "sight",
+      "pos": "noun",
+      "ko": "봄, 시야 (catch sight of: ~을 보다)",
+      "form": null,
+      "synonyms": [
+        "view",
+        "glimpse"
+      ],
+      "ipa": "/saɪt/"
+    },
+    "armed": {
+      "lemma": "armed",
+      "pos": "adjective",
+      "ko": "무장한, 무기를 든",
+      "form": null,
+      "synonyms": [
+        "weaponed",
+        "equipped"
+      ],
+      "ipa": "/ɑːrmd/"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": "복수형",
+      "synonyms": [
+        "people",
+        "persons"
+      ],
+      "ipa": "/mɛn/"
+    },
+    "stealthily": {
+      "lemma": "stealthily",
+      "pos": "adverb",
+      "ko": "몰래, 살금살금",
+      "form": null,
+      "synonyms": [
+        "secretly",
+        "quietly",
+        "sneakily"
+      ],
+      "ipa": "/ˈstɛlθəli/"
+    },
+    "approaching": {
+      "lemma": "approach",
+      "pos": "verb",
+      "ko": "다가오다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "coming near",
+        "nearing"
+      ],
+      "ipa": "/əˈproʊtʃɪŋ/"
+    },
+    "jumped": {
+      "lemma": "jump",
+      "pos": "verb",
+      "ko": "뛰다 (jump up: 벌떡 일어나다)",
+      "form": "과거형",
+      "synonyms": [
+        "leaped",
+        "sprang"
+      ],
+      "ipa": "/dʒʌmpt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로 (jump up: 벌떡 일어나다)",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "moment": {
+      "lemma": "moment",
+      "pos": "noun",
+      "ko": "순간 (in a moment: 순식간에)",
+      "form": null,
+      "synonyms": [
+        "instant",
+        "second"
+      ],
+      "ipa": "/ˈmoʊmənt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "begged": {
+      "lemma": "beg",
+      "pos": "verb",
+      "ko": "애원하다, 간청하다",
+      "form": "과거형",
+      "synonyms": [
+        "pleaded with",
+        "urged"
+      ],
+      "ipa": "/bɛɡd/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~하도록, ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "fly": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "달아나다, 도망치다",
+      "form": null,
+      "synonyms": [
+        "flee",
+        "run away",
+        "escape"
+      ],
+      "ipa": "/flaɪ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그와",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "(as ~ as) ~만큼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "fast": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "ko": "빨리",
+      "form": null,
+      "synonyms": [
+        "quickly",
+        "swiftly"
+      ],
+      "ipa": "/fæst/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는 (or else: 그렇지 않으면)",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "else": {
+      "lemma": "else",
+      "pos": "adverb",
+      "ko": "그 밖에 (or else: 그렇지 않으면)",
+      "form": null,
+      "synonyms": [
+        "otherwise"
+      ],
+      "ipa": "/ɛls/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "replied"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리, 우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (미래)",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "pronoun",
+      "ko": "둘 다",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(수동태) ~되다; ~이다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "captured": {
+      "lemma": "capture",
+      "pos": "verb",
+      "ko": "붙잡다, 사로잡다",
+      "form": "과거분사",
+      "synonyms": [
+        "caught",
+        "seized"
+      ],
+      "ipa": "/ˈkæptʃərd/"
+    },
+    "enemy": {
+      "lemma": "enemy",
+      "pos": "noun",
+      "ko": "적, 적군",
+      "form": null,
+      "synonyms": [
+        "foe",
+        "opponent"
+      ],
+      "ipa": "/ˈɛnəmi/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "그저, 단지",
+      "form": null,
+      "synonyms": [
+        "only",
+        "simply"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "보다 (look round: 둘러보다)",
+      "form": "과거형",
+      "synonyms": [
+        "glanced",
+        "gazed"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "adverb",
+      "ko": "주위를, 빙 둘러",
+      "form": null,
+      "ipa": "/raʊnd/"
+    },
+    "lazily": {
+      "lemma": "lazily",
+      "pos": "adverb",
+      "ko": "느릿느릿, 게으르게",
+      "form": null,
+      "synonyms": [
+        "slowly",
+        "idly"
+      ],
+      "ipa": "/ˈlæzəli/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면, ~해도",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게 (if so: 그렇다면)",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(의문문을 만드는 조동사); (강조) 정말로",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": null,
+      "synonyms": [
+        "believe",
+        "suppose"
+      ],
+      "ipa": "/θɪŋk/"
+    },
+    "they'll": {
+      "lemma": "they will",
+      "pos": "pronoun",
+      "ko": "그들은 ~할 것이다",
+      "form": "줄임말 (they will)",
+      "ipa": "/ðeɪl/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(make+목적어+동사원형) ~하게 시키다",
+      "form": null,
+      "synonyms": [
+        "force",
+        "cause"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "me": {
+      "lemma": "me",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": null,
+      "ipa": "/miː/"
+    },
+    "carry": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "나르다, 운반하다",
+      "form": null,
+      "synonyms": [
+        "bear",
+        "transport"
+      ],
+      "ipa": "/ˈkæri/"
+    },
+    "heavier": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "ko": "무거운",
+      "form": "비교급",
+      "synonyms": [
+        "weightier"
+      ],
+      "ipa": "/ˈhɛviər/"
+    },
+    "loads": {
+      "lemma": "load",
+      "pos": "noun",
+      "ko": "짐, 화물",
+      "form": "복수형",
+      "synonyms": [
+        "burdens",
+        "cargo"
+      ],
+      "ipa": "/loʊdz/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나, 나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(have to) ~해야 하다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "지금",
+      "form": null,
+      "synonyms": [
+        "at present",
+        "currently"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "interjection",
+      "ko": "아니",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "noun",
+      "ko": "주인",
+      "form": null,
+      "synonyms": [
+        "owner",
+        "keeper"
+      ],
+      "ipa": "/ˈmæstər/"
+    },
+    "oh": {
+      "lemma": "oh",
+      "pos": "interjection",
+      "ko": "아, 오",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "interjection",
+      "ko": "글쎄, 그럼",
+      "form": null,
+      "ipa": "/wɛl/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그렇다면, 그러면",
+      "form": null,
+      "ipa": "/ðɛn/"
+    },
+    "don't": {
+      "lemma": "do not",
+      "pos": "auxiliary",
+      "ko": "~하지 않다",
+      "form": "줄임말 (do not)",
+      "ipa": "/doʊnt/"
+    },
+    "mind": {
+      "lemma": "mind",
+      "pos": "verb",
+      "ko": "꺼리다, 신경 쓰다",
+      "form": null,
+      "synonyms": [
+        "care",
+        "object"
+      ],
+      "ipa": "/maɪnd/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들, 그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "데려가다",
+      "form": null,
+      "synonyms": [
+        "seize",
+        "carry off"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "conjunction",
+      "ko": "왜냐하면 ~이니까",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "shan't": {
+      "lemma": "shall not",
+      "pos": "auxiliary",
+      "ko": "~하지 않을 것이다",
+      "form": "줄임말 (shall not)",
+      "ipa": "/ʃænt/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "adverb",
+      "ko": "(비교급 앞에서) 조금이라도",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "worse": {
+      "lemma": "bad",
+      "pos": "adjective",
+      "ko": "나쁜 (worse off: 형편이 더 나쁜)",
+      "form": "비교급",
+      "synonyms": [
+        "poorer"
+      ],
+      "ipa": "/wɜːrs/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "(well off / worse off) 형편이 ~한",
+      "form": null,
+      "ipa": "/ɔːf/"
+    }
+  }
+}

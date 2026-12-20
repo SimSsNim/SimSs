@@ -1,0 +1,1282 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-21-L2-3",
+  "date": "2026-12-21",
+  "level": 2,
+  "title": "The Falcon and the Cock",
+  "titleKo": "매와 수탉",
+  "genre": "fable",
+  "tags": [
+    "Tolstoy",
+    "fable"
+  ],
+  "source": {
+    "work": "Fables for Children (The Falcon and the Cock)",
+    "author": "Leo Tolstoy",
+    "translator": "Leo Wiener",
+    "year": 1904,
+    "edition": "Project Gutenberg #38025",
+    "url": "https://www.gutenberg.org/ebooks/38025",
+    "license": "public-domain",
+    "excerptNote": "The Complete Works of Count Tolstóy, Vol. XII의 'Fables for Children' 가운데 'The Falcon and the Cock' 전문(4단락), 136단어로 레벨 2 기준 150단어보다 조금 짧음. Project Gutenberg 원문(pg38025.txt)에서 줄바꿈만 공백 하나로 이음, 쌍점·곧은 따옴표는 원문 그대로"
+  },
+  "audio": null,
+  "wordCount": 136,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "매는 주인에게 길들어 있어서 부르면 주인의 손으로 날아왔다. 그러나 수탉은 주인에게서 달아났고, 사람들이 다가가면 꽥꽥 울어 댔다. 그래서 매가 수탉에게 말했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "ko": "\"너희 수탉들에게는 고마워할 줄 아는 마음이 없어. 너희가 천한 혈통이라는 걸 누구라도 알 수 있지. 너희는 배고플 때만 주인에게 가잖아. 우리 야생의 새들은 달라. 우리는 힘이 세고 누구보다 빨리 날 수 있어. 그런데도 우리는 사람들에게서 달아나지 않고, 부르면 스스로 그들의 손으로 가지. 그들이 우리에게 먹이를 준다는 걸 기억하거든.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "그러자 수탉이 말했다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "\"너희가 사람들에게서 달아나지 않는 건 구운 매를 한 번도 본 적이 없어서야. 그런데 우리는 말이야, 구운 수탉을 보거든.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "The Falcon was used to the master, and came to his hand when he was called; the Cock ran away from his master and cried when people went up to him.",
+      "ko": "매는 주인에게 길들어 있어서 부르면 주인의 손으로 날아왔다. 그러나 수탉은 주인에게서 달아났고, 사람들이 다가가면 꽥꽥 울어 댔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "So the Falcon said to the Cock:",
+      "ko": "그래서 매가 수탉에게 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"In you Cocks there is no gratitude; one can see that you are of a common breed.",
+      "ko": "\"너희 수탉들에게는 고마워할 줄 아는 마음이 없어. 너희가 천한 혈통이라는 걸 누구라도 알 수 있지.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "You go to your masters only when you are hungry.",
+      "ko": "너희는 배고플 때만 주인에게 가잖아.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "It is different with us wild birds.",
+      "ko": "우리 야생의 새들은 달라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "We have much strength, and we can fly faster than anybody; still we do not fly away from people, but of our own accord go to their hands when we are called.",
+      "ko": "우리는 힘이 세고 누구보다 빨리 날 수 있어. 그런데도 우리는 사람들에게서 달아나지 않고, 부르면 스스로 그들의 손으로 가지.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "We remember that they feed us.\"",
+      "ko": "그들이 우리에게 먹이를 준다는 걸 기억하거든.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "Then the Cock said:",
+      "ko": "그러자 수탉이 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "\"You do not run away from people because you have never seen a roast Falcon, but we, you know, see roast Cocks.\"",
+      "ko": "\"너희가 사람들에게서 달아나지 않는 건 구운 매를 한 번도 본 적이 없어서야. 그런데 우리는 말이야, 구운 수탉을 보거든.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "be used to",
+      "pos": "phrase",
+      "meaningKo": "~에 익숙하다, 길들어 있다",
+      "ipa": "/bi juːst tuː/",
+      "synonyms": [
+        "be accustomed to",
+        "be familiar with"
+      ],
+      "matchText": "was used to",
+      "sentenceId": "s1",
+      "example": {
+        "en": "I am used to getting up early.",
+        "ko": "나는 일찍 일어나는 데 익숙하다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "gratitude",
+      "pos": "noun",
+      "meaningKo": "고마움, 감사하는 마음",
+      "ipa": "/ˈɡrætɪˌtuːd/",
+      "synonyms": [
+        "thankfulness",
+        "appreciation"
+      ],
+      "matchText": "gratitude",
+      "sentenceId": "s3",
+      "example": {
+        "en": "She showed her gratitude with a small gift.",
+        "ko": "그녀는 작은 선물로 고마운 마음을 표현했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "breed",
+      "pos": "noun",
+      "meaningKo": "품종, 혈통",
+      "ipa": "/brid/",
+      "synonyms": [
+        "kind",
+        "stock",
+        "type"
+      ],
+      "matchText": "breed",
+      "sentenceId": "s3",
+      "example": {
+        "en": "This dog is a rare breed.",
+        "ko": "이 개는 희귀한 품종이다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "of one's own accord",
+      "pos": "idiom",
+      "meaningKo": "스스로, 자진해서",
+      "ipa": "/əv wʌnz oʊn əˈkɔrd/",
+      "synonyms": [
+        "willingly",
+        "voluntarily"
+      ],
+      "matchText": "of our own accord",
+      "sentenceId": "s6",
+      "example": {
+        "en": "He cleaned his room of his own accord.",
+        "ko": "그는 스스로 자기 방을 청소했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "roast",
+      "pos": "adjective",
+      "meaningKo": "구운",
+      "ipa": "/roʊst/",
+      "synonyms": [
+        "roasted",
+        "cooked",
+        "baked"
+      ],
+      "matchText": "roast",
+      "sentenceId": "s9",
+      "example": {
+        "en": "We had roast chicken for dinner.",
+        "ko": "우리는 저녁으로 구운 닭고기를 먹었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "The Falcon",
+          "role": "S",
+          "sub": false,
+          "ko": "매는"
+        },
+        {
+          "text": "was used to",
+          "role": "V",
+          "sub": false,
+          "ko": "~에 길들어 있었다"
+        },
+        {
+          "text": "the master,",
+          "role": "O",
+          "sub": false,
+          "ko": "주인에게"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "came",
+          "role": "V",
+          "sub": false,
+          "ko": "왔다"
+        },
+        {
+          "text": "to his hand",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 손으로"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "was called;",
+          "role": "V",
+          "sub": true,
+          "ko": "불렸다"
+        },
+        {
+          "text": "the Cock",
+          "role": "S",
+          "sub": false,
+          "ko": "수탉은"
+        },
+        {
+          "text": "ran away",
+          "role": "V",
+          "sub": false,
+          "ko": "달아났다"
+        },
+        {
+          "text": "from his master",
+          "role": "M",
+          "sub": false,
+          "ko": "주인에게서"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "cried",
+          "role": "V",
+          "sub": false,
+          "ko": "울어 댔다"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "people",
+          "role": "S",
+          "sub": true,
+          "ko": "사람들이"
+        },
+        {
+          "text": "went up",
+          "role": "V",
+          "sub": true,
+          "ko": "다가갔다"
+        },
+        {
+          "text": "to him.",
+          "role": "M",
+          "sub": true,
+          "ko": "그에게"
+        }
+      ],
+      "skeleton": "The Falcon was used to … and came …; the Cock ran away … and cried …",
+      "explanation": "쌍반점(;)을 사이에 두고 매와 수탉이 대조된다. 앞쪽은 매가 '길들어 있었고 손으로 왔다', 뒤쪽은 수탉이 '달아났고 울어 댔다'는 내용이다. 두 개의 when절은 각각 '불릴 때', '사람들이 다가갈 때'라는 시간을 나타낸다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "We",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "have",
+          "role": "V",
+          "sub": false,
+          "ko": "가지고 있다"
+        },
+        {
+          "text": "much strength,",
+          "role": "O",
+          "sub": false,
+          "ko": "많은 힘을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "can fly",
+          "role": "V",
+          "sub": false,
+          "ko": "날 수 있다"
+        },
+        {
+          "text": "faster than anybody;",
+          "role": "M",
+          "sub": false,
+          "ko": "누구보다 빨리"
+        },
+        {
+          "text": "still",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데도"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "do not fly away",
+          "role": "V",
+          "sub": false,
+          "ko": "날아가 버리지 않는다"
+        },
+        {
+          "text": "from people,",
+          "role": "M",
+          "sub": false,
+          "ko": "사람들에게서"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "오히려"
+        },
+        {
+          "text": "of our own accord",
+          "role": "M",
+          "sub": false,
+          "ko": "스스로"
+        },
+        {
+          "text": "go",
+          "role": "V",
+          "sub": false,
+          "ko": "간다"
+        },
+        {
+          "text": "to their hands",
+          "role": "M",
+          "sub": false,
+          "ko": "그들의 손으로"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~할 때"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": true,
+          "ko": "우리가"
+        },
+        {
+          "text": "are called.",
+          "role": "V",
+          "sub": true,
+          "ko": "불린다"
+        }
+      ],
+      "skeleton": "We have … and we can fly …; still we do not fly away … but go …",
+      "explanation": "앞부분은 매의 자랑(힘이 세고 빨리 난다), 쌍반점 뒤 still(그런데도)부터는 '그런데도 달아나지 않는다'는 대조다. not A but B(A가 아니라 B) 구조로 do not fly away와 go가 이어진다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "\"You",
+          "role": "S",
+          "sub": false,
+          "ko": "\"너희는"
+        },
+        {
+          "text": "do not run away",
+          "role": "V",
+          "sub": false,
+          "ko": "달아나지 않는다"
+        },
+        {
+          "text": "from people",
+          "role": "M",
+          "sub": false,
+          "ko": "사람들에게서"
+        },
+        {
+          "text": "because",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "너희가"
+        },
+        {
+          "text": "have never seen",
+          "role": "V",
+          "sub": true,
+          "ko": "한 번도 본 적이 없다"
+        },
+        {
+          "text": "a roast Falcon,",
+          "role": "O",
+          "sub": true,
+          "ko": "구운 매를"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "we,",
+          "role": "S",
+          "sub": false,
+          "ko": "우리는"
+        },
+        {
+          "text": "you know,",
+          "role": "M",
+          "sub": false,
+          "ko": "있잖아,"
+        },
+        {
+          "text": "see",
+          "role": "V",
+          "sub": false,
+          "ko": "본다"
+        },
+        {
+          "text": "roast Cocks.\"",
+          "role": "O",
+          "sub": false,
+          "ko": "구운 수탉들을\""
+        }
+      ],
+      "skeleton": "You do not run away … because …, but we … see roast Cocks",
+      "explanation": "앞 절의 뼈대는 'You do not run away(너희는 달아나지 않는다)'이고, because절이 그 이유(구운 매를 본 적이 없어서)다. but 뒤에서는 we see roast Cocks로 수탉의 처지를 대조하며, you know는 '있잖아' 정도의 끼워 넣은 말이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "be used to + 명사 = ~에 익숙하다",
+      "tags": [
+        "어휘"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "was used to the master"
+      ],
+      "explanation": "'be used to + 명사(또는 -ing)'는 '~에 익숙하다'는 뜻이다. 'used to + 동사원형'(예전에 ~하곤 했다)과 모양이 비슷하니 구별해야 한다.",
+      "example": {
+        "en": "She is used to cold weather.",
+        "ko": "그녀는 추운 날씨에 익숙하다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "비교급 + than anybody",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "faster than anybody"
+      ],
+      "explanation": "'비교급 + than anybody(anyone)'는 '누구보다도 더 ~한'이라는 뜻으로, 사실상 최상급처럼 쓰인다. faster than anybody는 '누구보다 빨리'라는 뜻이다.",
+      "example": {
+        "en": "He runs faster than anybody in our class.",
+        "ko": "그는 우리 반의 누구보다 빨리 달린다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "현재완료(경험) have never + 과거분사",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "have never seen"
+      ],
+      "explanation": "'have + 과거분사'에 never를 넣으면 '한 번도 ~해 본 적이 없다'라는 경험을 나타낸다. have never seen a roast Falcon은 '구운 매를 한 번도 본 적이 없다'는 뜻이다.",
+      "example": {
+        "en": "I have never been to Jeju Island.",
+        "ko": "나는 제주도에 한 번도 가 본 적이 없다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "falcon": {
+      "lemma": "falcon",
+      "pos": "noun",
+      "ko": "매",
+      "form": null,
+      "synonyms": [
+        "hawk"
+      ],
+      "ipa": "/ˈfælkən/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~이었다; (수동태) ~되다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "used": {
+      "lemma": "used",
+      "pos": "adjective",
+      "ko": "(be used to) ~에 익숙한",
+      "form": null,
+      "synonyms": [
+        "accustomed"
+      ],
+      "ipa": "/juːzd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에, ~으로",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "noun",
+      "ko": "주인",
+      "form": null,
+      "synonyms": [
+        "owner",
+        "keeper"
+      ],
+      "ipa": "/ˈmæstər/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": "과거형",
+      "synonyms": [
+        "flew",
+        "arrived"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": null,
+      "synonyms": [
+        "palm",
+        "fist"
+      ],
+      "ipa": "/hænd/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그, 그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "부르다",
+      "form": "과거분사",
+      "synonyms": [
+        "summoned"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "cock": {
+      "lemma": "cock",
+      "pos": "noun",
+      "ko": "수탉",
+      "form": null,
+      "synonyms": [
+        "rooster"
+      ],
+      "ipa": "/kɑːk/"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달리다 (run away: 달아나다)",
+      "form": "과거형",
+      "synonyms": [
+        "fled",
+        "dashed"
+      ],
+      "ipa": "/ræn/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "멀리, 떠나서",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에게서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "cried": {
+      "lemma": "cry",
+      "pos": "verb",
+      "ko": "울다, 소리치다",
+      "form": "과거형",
+      "synonyms": [
+        "squawked",
+        "screamed"
+      ],
+      "ipa": "/kraɪd/"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": null,
+      "synonyms": [
+        "humans",
+        "folks"
+      ],
+      "ipa": "/ˈpiːpəl/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다 (go up to: ~에게 다가가다)",
+      "form": "과거형",
+      "synonyms": [
+        "approached"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "가까이 (go up to: 다가가다)",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에게는",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 너희",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "cocks": {
+      "lemma": "cock",
+      "pos": "noun",
+      "ko": "수탉",
+      "form": "복수형",
+      "synonyms": [
+        "roosters"
+      ],
+      "ipa": "/kɑːks/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "pronoun",
+      "ko": "(there is) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있다, ~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "gratitude": {
+      "lemma": "gratitude",
+      "pos": "noun",
+      "ko": "고마움, 감사하는 마음",
+      "form": null,
+      "synonyms": [
+        "thankfulness",
+        "appreciation"
+      ],
+      "ipa": "/ˈɡrætəˌtuːd/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(일반적인) 사람, 누구나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "알다, 보다",
+      "form": null,
+      "synonyms": [
+        "tell",
+        "notice"
+      ],
+      "ipa": "/siː/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다; (수동태) ~되다",
+      "form": "현재형 복수",
+      "ipa": "/ɑːr/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의 (be of a breed: ~ 혈통이다)",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "common": {
+      "lemma": "common",
+      "pos": "adjective",
+      "ko": "평범한, 천한",
+      "form": null,
+      "synonyms": [
+        "ordinary",
+        "lowly",
+        "plain"
+      ],
+      "ipa": "/ˈkɑːmən/"
+    },
+    "breed": {
+      "lemma": "breed",
+      "pos": "noun",
+      "ko": "품종, 혈통",
+      "form": null,
+      "synonyms": [
+        "kind",
+        "stock"
+      ],
+      "ipa": "/briːd/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "synonyms": [
+        "come",
+        "fly"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너희의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "masters": {
+      "lemma": "master",
+      "pos": "noun",
+      "ko": "주인",
+      "form": "복수형",
+      "synonyms": [
+        "owners",
+        "keepers"
+      ],
+      "ipa": "/ˈmæstərz/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, ~만",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "hungry": {
+      "lemma": "hungry",
+      "pos": "adjective",
+      "ko": "배고픈",
+      "form": null,
+      "synonyms": [
+        "starving",
+        "famished"
+      ],
+      "ipa": "/ˈhʌŋɡri/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것, (상황을 가리키는) 그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "different": {
+      "lemma": "different",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "unlike",
+        "distinct"
+      ],
+      "ipa": "/ˈdɪfərənt/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~에게는, ~의 경우에는",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "us": {
+      "lemma": "us",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/ʌs/"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "ko": "야생의",
+      "form": null,
+      "synonyms": [
+        "untamed",
+        "free"
+      ],
+      "ipa": "/waɪld/"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새",
+      "form": "복수형",
+      "synonyms": [
+        "fowl"
+      ],
+      "ipa": "/bɜːrdz/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리, 우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다; (현재완료) ~한 적이 있다",
+      "form": null,
+      "synonyms": [
+        "possess"
+      ],
+      "ipa": "/hæv/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "strength": {
+      "lemma": "strength",
+      "pos": "noun",
+      "ko": "힘",
+      "form": null,
+      "synonyms": [
+        "power",
+        "might"
+      ],
+      "ipa": "/strɛŋkθ/"
+    },
+    "fly": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "날다",
+      "form": null,
+      "synonyms": [
+        "soar",
+        "wing"
+      ],
+      "ipa": "/flaɪ/"
+    },
+    "faster": {
+      "lemma": "fast",
+      "pos": "adverb",
+      "ko": "빨리",
+      "form": "비교급",
+      "synonyms": [
+        "quicker",
+        "more swiftly"
+      ],
+      "ipa": "/ˈfæstər/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "anybody": {
+      "lemma": "anybody",
+      "pos": "pronoun",
+      "ko": "누구, 아무나",
+      "form": null,
+      "ipa": "/ˈɛnibədi/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "그런데도, 그래도",
+      "form": null,
+      "synonyms": [
+        "yet",
+        "nevertheless"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만, (not A but B) A가 아니라 B",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자신의 (of one's own accord: 스스로)",
+      "form": null,
+      "synonyms": [
+        "personal"
+      ],
+      "ipa": "/oʊn/"
+    },
+    "accord": {
+      "lemma": "accord",
+      "pos": "noun",
+      "ko": "(of one's own accord) 자진해서, 스스로",
+      "form": null,
+      "synonyms": [
+        "will",
+        "choice"
+      ],
+      "ipa": "/əˈkɔːrd/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": "복수형",
+      "synonyms": [
+        "palms"
+      ],
+      "ipa": "/hændz/"
+    },
+    "remember": {
+      "lemma": "remember",
+      "pos": "verb",
+      "ko": "기억하다",
+      "form": null,
+      "synonyms": [
+        "recall",
+        "keep in mind"
+      ],
+      "ipa": "/rɪˈmɛmbər/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들, 그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "feed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "ko": "먹이를 주다",
+      "form": null,
+      "synonyms": [
+        "nourish",
+        "provide for"
+      ],
+      "ipa": "/fiːd/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러자, 그때",
+      "form": null,
+      "ipa": "/ðɛn/"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달리다 (run away: 달아나다)",
+      "form": null,
+      "synonyms": [
+        "flee",
+        "dash"
+      ],
+      "ipa": "/rʌn/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코(한 번도) ~않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "과거분사",
+      "synonyms": [
+        "witnessed",
+        "watched"
+      ],
+      "ipa": "/siːn/"
+    },
+    "roast": {
+      "lemma": "roast",
+      "pos": "adjective",
+      "ko": "구운",
+      "form": null,
+      "synonyms": [
+        "roasted",
+        "cooked"
+      ],
+      "ipa": "/roʊst/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다 (you know: 있잖아, 알다시피)",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "realize"
+      ],
+      "ipa": "/noʊ/"
+    }
+  }
+}
