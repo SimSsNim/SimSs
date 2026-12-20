@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-21-L2-2",
+  "date": "2026-12-21",
+  "level": 2,
+  "title": "The Blind Man and the Milk",
+  "titleKo": "눈먼 사람과 우유",
+  "genre": "fable",
+  "tags": [
+    "Tolstoy",
+    "fable"
+  ],
+  "source": {
+    "work": "Fables for Children (The Blind Man and the Milk)",
+    "author": "Leo Tolstoy",
+    "translator": "Leo Wiener",
+    "year": 1904,
+    "edition": "Project Gutenberg #38025",
+    "url": "https://www.gutenberg.org/ebooks/38025",
+    "license": "public-domain",
+    "excerptNote": "The Complete Works of Count Tolstóy, Vol. XII의 'Fables for Children' 가운데 'The Blind Man and the Milk' 전문(11단락), 144단어로 레벨 2 기준 150단어보다 조금 짧음. 영국식 철자 colour는 원문 그대로. Project Gutenberg 원문(pg38025.txt)에서 줄바꿈만 공백 하나로 이음, 쌍점·곧은 따옴표는 원문 그대로"
+  },
+  "audio": null,
+  "wordCount": 144,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "태어날 때부터 눈이 먼 사람이 눈이 보이는 사람에게 물었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "\"우유는 무슨 색인가요?\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "눈이 보이는 사람이 말했다. \"우유의 색은 흰 종이의 색과 같아요.\""
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "눈먼 사람이 물었다. \"그럼 그 색은 종이처럼 손안에서 바스락거리나요?\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s5"
+      ],
+      "ko": "눈이 보이는 사람이 말했다. \"아니요, 흰 밀가루처럼 하얘요.\""
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "눈먼 사람이 물었다. \"그럼 밀가루처럼 부드럽고 가루 같나요?\""
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "눈이 보이는 사람이 말했다. \"아니요, 그냥 흰 토끼처럼 하얘요.\""
+    },
+    {
+      "id": "p8",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "눈먼 사람이 물었다. \"그럼 토끼처럼 보송보송하고 부드럽나요?\""
+    },
+    {
+      "id": "p9",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "눈이 보이는 사람이 말했다. \"아니요, 눈처럼 하얘요.\""
+    },
+    {
+      "id": "p10",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "눈먼 사람이 물었다. \"그럼 눈처럼 차갑나요?\""
+    },
+    {
+      "id": "p11",
+      "sentenceIds": [
+        "s11"
+      ],
+      "ko": "그리고 눈이 보이는 사람이 아무리 많은 예를 들어도, 눈먼 사람은 우유의 흰색이 어떤 것인지 이해할 수 없었다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Man born blind asked a Seeing Man:",
+      "ko": "태어날 때부터 눈이 먼 사람이 눈이 보이는 사람에게 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "\"Of what colour is milk?\"",
+      "ko": "\"우유는 무슨 색인가요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "The Seeing Man said: \"The colour of milk is the same as that of white paper.\"",
+      "ko": "눈이 보이는 사람이 말했다. \"우유의 색은 흰 종이의 색과 같아요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p4",
+      "en": "The Blind Man asked: \"Well, does that colour rustle in your hands like paper?\"",
+      "ko": "눈먼 사람이 물었다. \"그럼 그 색은 종이처럼 손안에서 바스락거리나요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p5",
+      "en": "The Seeing Man said: \"No, it is as white as white flour.\"",
+      "ko": "눈이 보이는 사람이 말했다. \"아니요, 흰 밀가루처럼 하얘요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p6",
+      "en": "The Blind Man asked: \"Well, is it as soft and as powdery as flour?\"",
+      "ko": "눈먼 사람이 물었다. \"그럼 밀가루처럼 부드럽고 가루 같나요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p7",
+      "en": "The Seeing Man said: \"No, it is simply as white as a white hare.\"",
+      "ko": "눈이 보이는 사람이 말했다. \"아니요, 그냥 흰 토끼처럼 하얘요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p8",
+      "en": "The Blind Man asked: \"Well, is it as fluffy and soft as a hare?\"",
+      "ko": "눈먼 사람이 물었다. \"그럼 토끼처럼 보송보송하고 부드럽나요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p9",
+      "en": "The Seeing Man said: \"No, it is as white as snow.\"",
+      "ko": "눈이 보이는 사람이 말했다. \"아니요, 눈처럼 하얘요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p10",
+      "en": "The Blind Man asked: \"Well, is it as cold as snow?\"",
+      "ko": "눈먼 사람이 물었다. \"그럼 눈처럼 차갑나요?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p11",
+      "en": "And no matter how many examples the Seeing Man gave, the Blind Man was unable to understand what the white colour of milk was like.",
+      "ko": "그리고 눈이 보이는 사람이 아무리 많은 예를 들어도, 눈먼 사람은 우유의 흰색이 어떤 것인지 이해할 수 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "born blind",
+      "pos": "phrase",
+      "meaningKo": "태어날 때부터 눈이 먼",
+      "ipa": "/bɔrn blaɪnd/",
+      "synonyms": [
+        "blind from birth",
+        "sightless"
+      ],
+      "matchText": "born blind",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The girl was born blind, but she loved music.",
+        "ko": "그 소녀는 태어날 때부터 눈이 멀었지만 음악을 사랑했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "rustle",
+      "pos": "verb",
+      "meaningKo": "바스락거리다",
+      "ipa": "/ˈrʌsəl/",
+      "synonyms": [
+        "crackle",
+        "swish"
+      ],
+      "matchText": "rustle",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The dry leaves rustled in the wind.",
+        "ko": "마른 잎들이 바람에 바스락거렸다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "powdery",
+      "pos": "adjective",
+      "meaningKo": "가루 같은, 가루로 된",
+      "ipa": "/ˈpaʊdəri/",
+      "synonyms": [
+        "fine",
+        "dusty"
+      ],
+      "matchText": "powdery",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The snow was light and powdery.",
+        "ko": "눈은 가볍고 가루 같았다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "fluffy",
+      "pos": "adjective",
+      "meaningKo": "보송보송한, 솜털 같은",
+      "ipa": "/ˈflʌfi/",
+      "synonyms": [
+        "soft",
+        "fuzzy"
+      ],
+      "matchText": "fluffy",
+      "sentenceId": "s8",
+      "example": {
+        "en": "She has a fluffy white kitten.",
+        "ko": "그녀에게는 보송보송한 흰 새끼 고양이가 있다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "no matter how",
+      "pos": "phrase",
+      "meaningKo": "아무리 ~해도",
+      "ipa": "/noʊ ˈmætər haʊ/",
+      "synonyms": [
+        "however"
+      ],
+      "matchText": "no matter how",
+      "sentenceId": "s11",
+      "example": {
+        "en": "No matter how hard I tried, I couldn't open the box.",
+        "ko": "아무리 애써도 나는 그 상자를 열 수 없었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "The Seeing Man",
+          "role": "S",
+          "sub": false,
+          "ko": "눈이 보이는 사람이"
+        },
+        {
+          "text": "said:",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "\"The colour of milk",
+          "role": "S",
+          "sub": true,
+          "ko": "\"우유의 색은"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "the same",
+          "role": "C",
+          "sub": true,
+          "ko": "같은 것"
+        },
+        {
+          "text": "as that of white paper.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "흰 종이의 그것(색)과\""
+        }
+      ],
+      "skeleton": "The Seeing Man said: \"The colour … is the same …\"",
+      "explanation": "따옴표 안의 뼈대는 'The colour is the same(색이 같다)'이다. the same as ~는 '~와 같은'이라는 뜻이고, that of white paper의 that은 앞에 나온 the colour를 대신하는 대명사다(= the colour of white paper)."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "The Seeing Man",
+          "role": "S",
+          "sub": false,
+          "ko": "눈이 보이는 사람이"
+        },
+        {
+          "text": "said:",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "\"No,",
+          "role": "M",
+          "sub": true,
+          "ko": "\"아니요,"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "그것은"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "as white",
+          "role": "C",
+          "sub": true,
+          "ko": "하얀"
+        },
+        {
+          "text": "as white flour.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "흰 밀가루만큼\""
+        }
+      ],
+      "skeleton": "\"it is as white as white flour\"",
+      "explanation": "'as + 형용사 + as + 명사'는 '~만큼 …한'이라는 비교 표현이다. as white as white flour는 '흰 밀가루만큼 하얀'이라는 뜻이다. 이야기 내내 이 형태가 되풀이된다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s11",
+      "chunks": [
+        {
+          "text": "And",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "no matter how many examples",
+          "role": "O",
+          "sub": true,
+          "ko": "아무리 많은 예를"
+        },
+        {
+          "text": "the Seeing Man",
+          "role": "S",
+          "sub": true,
+          "ko": "눈이 보이는 사람이"
+        },
+        {
+          "text": "gave,",
+          "role": "V",
+          "sub": true,
+          "ko": "들어도"
+        },
+        {
+          "text": "the Blind Man",
+          "role": "S",
+          "sub": false,
+          "ko": "눈먼 사람은"
+        },
+        {
+          "text": "was unable",
+          "role": "V",
+          "sub": false,
+          "ko": "~할 수 없었다"
+        },
+        {
+          "text": "to understand",
+          "role": "M",
+          "sub": false,
+          "ko": "이해하는 것을"
+        },
+        {
+          "text": "what",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "무엇인지"
+        },
+        {
+          "text": "the white colour of milk",
+          "role": "S",
+          "sub": true,
+          "ko": "우유의 흰색이"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~이었다"
+        },
+        {
+          "text": "like.",
+          "role": "M",
+          "sub": true,
+          "ko": "어떤 것과 같은지"
+        }
+      ],
+      "skeleton": "the Blind Man was unable to understand (what …)",
+      "explanation": "앞부분 no matter how many examples ~ gave는 '아무리 많은 예를 들어도'라는 양보의 부사절이다. 뼈대는 'the Blind Man was unable to understand(이해할 수 없었다)'이고, what ~ was like는 '~이 어떤 것인지'라는 명사절로 understand의 목적어 역할을 한다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "as + 형용사 + as = ~만큼 …한",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "as white as white flour"
+      ],
+      "explanation": "두 대상이 같은 정도임을 말할 때 'as + 형용사(부사) + as'를 쓴다. as white as white flour는 '흰 밀가루만큼 하얀'이라는 뜻이다. s6의 as soft and as powdery as flour처럼 형용사 두 개를 이어 쓸 수도 있다.",
+      "example": {
+        "en": "My brother is as tall as my father.",
+        "ko": "내 남동생은 아버지만큼 키가 크다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "no matter how + 형용사 + 주어 + 동사",
+      "tags": [
+        "부사절"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "no matter how many examples the Seeing Man gave"
+      ],
+      "explanation": "'no matter how ~'는 '아무리 ~해도'라는 양보의 뜻을 가진 부사절을 만든다. how 바로 뒤에 many examples처럼 형용사(+명사)가 붙는다.",
+      "example": {
+        "en": "No matter how tired you are, you should eat breakfast.",
+        "ko": "아무리 피곤해도 아침은 먹어야 해."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "what ~ like = ~이 어떤 것인지",
+      "tags": [
+        "명사절"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "what the white colour of milk was like"
+      ],
+      "explanation": "'What is it like?'는 '그것은 어떤 것이니?'라는 질문이다. 이것이 문장 속에 들어가면 'what + 주어 + 동사 + like' 순서의 명사절이 된다. 여기서는 understand의 목적어로 쓰였다.",
+      "example": {
+        "en": "I don't know what the new teacher is like.",
+        "ko": "나는 새로 오신 선생님이 어떤 분인지 모른다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람, 남자",
+      "form": null,
+      "synonyms": [
+        "person",
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "born": {
+      "lemma": "bear",
+      "pos": "verb",
+      "ko": "(be born) 태어나다",
+      "form": "과거분사",
+      "synonyms": [
+        "delivered"
+      ],
+      "ipa": "/bɔːrn/"
+    },
+    "blind": {
+      "lemma": "blind",
+      "pos": "adjective",
+      "ko": "눈이 먼",
+      "form": null,
+      "synonyms": [
+        "sightless",
+        "unseeing"
+      ],
+      "ipa": "/blaɪnd/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "묻다",
+      "form": "과거형",
+      "synonyms": [
+        "questioned",
+        "inquired of"
+      ],
+      "ipa": "/æskt/"
+    },
+    "seeing": {
+      "lemma": "seeing",
+      "pos": "adjective",
+      "ko": "눈이 보이는",
+      "form": null,
+      "synonyms": [
+        "sighted"
+      ],
+      "ipa": "/ˈsiːɪŋ/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇, 어떤 것 (what ~ like: ~이 어떤지)",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "colour": {
+      "lemma": "colour",
+      "pos": "noun",
+      "ko": "색, 색깔 (영국식 철자)",
+      "form": null,
+      "synonyms": [
+        "color",
+        "hue",
+        "shade"
+      ],
+      "ipa": "/ˈkʌlər/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "milk": {
+      "lemma": "milk",
+      "pos": "noun",
+      "ko": "우유",
+      "form": null,
+      "ipa": "/mɪlk/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "replied",
+        "answered"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "same": {
+      "lemma": "same",
+      "pos": "adjective",
+      "ko": "같은 (the same as: ~와 같은)",
+      "form": null,
+      "synonyms": [
+        "identical",
+        "alike"
+      ],
+      "ipa": "/seɪm/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "adverb",
+      "ko": "(as ~ as) ~만큼; ~와 (the same as)",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(앞의 명사를 대신하여) 그것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "ko": "흰, 하얀",
+      "form": null,
+      "synonyms": [
+        "snowy",
+        "pale"
+      ],
+      "ipa": "/waɪt/"
+    },
+    "paper": {
+      "lemma": "paper",
+      "pos": "noun",
+      "ko": "종이",
+      "form": null,
+      "synonyms": [
+        "sheet"
+      ],
+      "ipa": "/ˈpeɪpər/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "interjection",
+      "ko": "그럼, 글쎄",
+      "form": null,
+      "ipa": "/wɛl/"
+    },
+    "does": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(의문문을 만드는 조동사)",
+      "form": "3인칭 단수",
+      "ipa": "/dʌz/"
+    },
+    "rustle": {
+      "lemma": "rustle",
+      "pos": "verb",
+      "ko": "바스락거리다",
+      "form": null,
+      "synonyms": [
+        "crackle",
+        "swish"
+      ],
+      "ipa": "/ˈrʌsəl/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": "복수형",
+      "synonyms": [
+        "palms"
+      ],
+      "ipa": "/hændz/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~처럼, ~와 같은",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "interjection",
+      "ko": "아니요 (no matter how: 아무리 ~해도)",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "flour": {
+      "lemma": "flour",
+      "pos": "noun",
+      "ko": "밀가루",
+      "form": null,
+      "synonyms": [
+        "meal",
+        "powder"
+      ],
+      "ipa": "/ˈflaʊər/"
+    },
+    "soft": {
+      "lemma": "soft",
+      "pos": "adjective",
+      "ko": "부드러운",
+      "form": null,
+      "synonyms": [
+        "smooth",
+        "gentle"
+      ],
+      "ipa": "/sɑːft/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "powdery": {
+      "lemma": "powdery",
+      "pos": "adjective",
+      "ko": "가루 같은",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "dusty"
+      ],
+      "ipa": "/ˈpaʊdəri/"
+    },
+    "simply": {
+      "lemma": "simply",
+      "pos": "adverb",
+      "ko": "그냥, 단순히",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈsɪmpli/"
+    },
+    "hare": {
+      "lemma": "hare",
+      "pos": "noun",
+      "ko": "산토끼",
+      "form": null,
+      "synonyms": [
+        "rabbit"
+      ],
+      "ipa": "/hɛr/"
+    },
+    "fluffy": {
+      "lemma": "fluffy",
+      "pos": "adjective",
+      "ko": "보송보송한, 솜털 같은",
+      "form": null,
+      "synonyms": [
+        "fuzzy",
+        "downy"
+      ],
+      "ipa": "/ˈflʌfi/"
+    },
+    "snow": {
+      "lemma": "snow",
+      "pos": "noun",
+      "ko": "눈",
+      "form": null,
+      "synonyms": [
+        "snowflakes"
+      ],
+      "ipa": "/snoʊ/"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "ko": "차가운",
+      "form": null,
+      "synonyms": [
+        "chilly",
+        "icy"
+      ],
+      "ipa": "/koʊld/"
+    },
+    "matter": {
+      "lemma": "matter",
+      "pos": "verb",
+      "ko": "(no matter how) 아무리 ~해도",
+      "form": null,
+      "synonyms": [
+        "count"
+      ],
+      "ipa": "/ˈmætər/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "얼마나 (no matter how: 아무리 ~해도)",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "examples": {
+      "lemma": "example",
+      "pos": "noun",
+      "ko": "예, 보기",
+      "form": "복수형",
+      "synonyms": [
+        "instances",
+        "comparisons"
+      ],
+      "ipa": "/ɪɡˈzæmpəlz/"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다, (예를) 들다",
+      "form": "과거형",
+      "synonyms": [
+        "offered",
+        "provided"
+      ],
+      "ipa": "/ɡeɪv/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~였다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "unable": {
+      "lemma": "unable",
+      "pos": "adjective",
+      "ko": "~할 수 없는",
+      "form": null,
+      "synonyms": [
+        "incapable",
+        "powerless"
+      ],
+      "ipa": "/əˈneɪbəl/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "understand": {
+      "lemma": "understand",
+      "pos": "verb",
+      "ko": "이해하다",
+      "form": null,
+      "synonyms": [
+        "grasp",
+        "comprehend"
+      ],
+      "ipa": "/ˌʌndərˈstænd/"
+    }
+  }
+}
