@@ -1,0 +1,1944 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-21-L3",
+  "date": "2026-12-21",
+  "level": 3,
+  "title": "A Christmas Carol: Solitary as an Oyster",
+  "titleKo": "크리스마스 캐럴: 굴처럼 외톨이인 스크루지",
+  "genre": "short-story",
+  "tags": [
+    "Charles Dickens",
+    "A Christmas Carol",
+    "Christmas",
+    "novella",
+    "character description"
+  ],
+  "source": {
+    "work": "A Christmas Carol (Stave One: Marley's Ghost)",
+    "author": "Charles Dickens",
+    "translator": null,
+    "year": 1843,
+    "edition": "Project Gutenberg #46",
+    "url": "https://www.gutenberg.org/ebooks/46",
+    "license": "public-domain",
+    "excerptNote": "『크리스마스 캐럴』 제1장(Stave I: Marley's Ghost)의 다섯째~일곱째 단락 전체 (‘Scrooge never painted out Old Marley's name.’부터 ‘…and Scrooge never did.’까지, 248단어). 말리가 죽은 지 여러 해가 지나도 간판에서 그 이름을 지우지 않은 스크루지가 얼마나 인색하고 차가운 사람인지, 날씨에 빗대어 묘사하는 유명한 대목 (말리의 죽음을 거듭 강조하는 앞 네 단락은 뺌). gutenberg.org에서 curl로 받은 텍스트(pg46.txt)에서 가져왔고 줄바꿈만 공백 하나로 이었다. Scrooge! 뒤 소문자로 이어지는 a squeezing…, shrivelled 같은 영국식 철자, 곧은 따옴표(\"came down\")는 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/christmascarol_km_librivox/christmascarol_01_dickens.mp3",
+    "mp3Low": "https://www.archive.org/download/christmascarol_km_librivox/christmascarol_01_dickens_64kb.mp3",
+    "pageUrl": "https://librivox.org/a-christmas-carol-by-charles-dickens-4/",
+    "reader": "Kyle Munley",
+    "durationSec": 2704,
+    "startSec": 140,
+    "endSec": 250,
+    "note": "LibriVox 'A Christmas Carol' (Kyle Munley 낭독) 트랙 01 'Stave I: Marley's Ghost'(전체 45:04). 지문은 장 첫머리에서 약 2:20~4:10 (앞 단락 단어 수로 어림한 추정). 트랙·길이는 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 248,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "스크루지는 늙은 말리의 이름을 한 번도 페인트로 지우지 않았다. 몇 년이 지난 뒤에도 창고 문 위에는 '스크루지 앤드 말리'라는 이름이 그대로 있었고, 회사도 그 이름으로 알려져 있었다. 업계에 새로 온 사람들은 그를 스크루지라고도, 말리라고도 불렀지만 그는 두 이름 모두에 대답했다. 그에게는 어느 쪽이든 상관없었다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "ko": "아! 하지만 스크루지는 맷돌을 꽉 쥐고 놓지 않는 지독한 구두쇠였다! 쥐어짜고, 비틀어 빼앗고, 움켜쥐고, 긁어모으고, 꽉 붙드는 탐욕스러운 늙은 죄인! 부싯돌처럼 단단하고 날카로웠지만 어떤 쇠붙이도 그에게서 너그러운 불꽃을 쳐 낸 적이 없었고, 비밀스럽고 속을 드러내지 않으며 굴처럼 외톨이였다. 그의 속에 든 냉기가 늙은 얼굴을 얼리고, 뾰족한 코를 꼬집고, 뺨을 쪼그라뜨리고, 걸음걸이를 뻣뻣하게 했으며, 눈은 빨갛게 얇은 입술은 파랗게 만들고, 거슬리는 목소리로 날카롭게 튀어나왔다. 머리와 눈썹과 뻣뻣한 턱에는 하얀 서리가 앉아 있었다. 그는 늘 자신만의 낮은 체온을 지니고 다녀서, 한여름 무더위에도 사무실을 차갑게 얼렸고 크리스마스에도 단 1도도 녹이지 않았다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s17"
+      ],
+      "ko": "바깥의 더위와 추위는 스크루지에게 거의 영향을 주지 못했다. 어떤 온기도 그를 데우지 못했고 어떤 겨울 날씨도 그를 춥게 하지 못했다. 어떤 바람도 그보다 매섭지 않았고, 어떤 눈도 그보다 제 목적에 골몰하지 않았으며, 어떤 비도 그보다 사정을 덜 들어주지는 않았다. 궂은 날씨조차 그를 어떻게 다뤄야 할지 몰랐다. 가장 심한 비와 눈, 우박과 진눈깨비도 그보다 나은 점은 딱 하나뿐이었다. 그것들은 자주 아낌없이 \"내려왔지만\", 스크루지는 결코 그러지 않았다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Scrooge never painted out Old Marley's name.",
+      "ko": "스크루지는 늙은 말리의 이름을 한 번도 페인트로 지우지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "There it stood, years afterwards, above the warehouse door: Scrooge and Marley.",
+      "ko": "몇 년이 지난 뒤에도 그 이름은 창고 문 위에 그대로 있었다. '스크루지 앤드 말리'.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The firm was known as Scrooge and Marley.",
+      "ko": "그 회사는 '스크루지 앤드 말리'로 알려져 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Sometimes people new to the business called Scrooge Scrooge, and sometimes Marley, but he answered to both names.",
+      "ko": "그 업계에 새로 온 사람들은 스크루지를 때로는 스크루지라고, 때로는 말리라고 불렀지만, 그는 두 이름 모두에 대답했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "It was all the same to him.",
+      "ko": "그에게는 어느 쪽이든 마찬가지였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Oh!",
+      "ko": "아!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "But he was a tight-fisted hand at the grind-stone, Scrooge! a squeezing, wrenching, grasping, scraping, clutching, covetous, old sinner!",
+      "ko": "하지만 그는 맷돌을 손에 꽉 쥐고 놓지 않는 지독한 구두쇠였다, 스크루지는! 쥐어짜고, 비틀어 빼앗고, 움켜쥐고, 긁어모으고, 꽉 붙드는, 탐욕스러운 늙은 죄인!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p2",
+      "en": "Hard and sharp as flint, from which no steel had ever struck out generous fire; secret, and self-contained, and solitary as an oyster.",
+      "ko": "부싯돌처럼 단단하고 날카로웠지만, 어떤 쇠붙이도 그에게서 너그러운 불꽃을 쳐 낸 적이 없었다. 그는 비밀스럽고, 속을 드러내지 않으며, 굴처럼 외톨이였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p2",
+      "en": "The cold within him froze his old features, nipped his pointed nose, shrivelled his cheek, stiffened his gait; made his eyes red, his thin lips blue; and spoke out shrewdly in his grating voice.",
+      "ko": "그의 속에 든 냉기가 늙은 얼굴을 얼렸고, 뾰족한 코를 꼬집었고, 뺨을 쪼그라뜨렸고, 걸음걸이를 뻣뻣하게 했다. 눈을 빨갛게, 얇은 입술을 파랗게 만들었고, 거슬리는 목소리로 날카롭게 튀어나왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p2",
+      "en": "A frosty rime was on his head, and on his eyebrows, and his wiry chin.",
+      "ko": "그의 머리와 눈썹과 뻣뻣한 턱에는 하얀 서리가 앉아 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p2",
+      "en": "He carried his own low temperature always about with him; he iced his office in the dog-days; and didn't thaw it one degree at Christmas.",
+      "ko": "그는 늘 자신만의 낮은 체온을 몸에 지니고 다녔다. 한여름 무더위에도 사무실을 얼음처럼 차갑게 했고, 크리스마스에도 단 1도도 녹이지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p3",
+      "en": "External heat and cold had little influence on Scrooge.",
+      "ko": "바깥의 더위와 추위는 스크루지에게 거의 영향을 주지 못했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p3",
+      "en": "No warmth could warm, no wintry weather chill him.",
+      "ko": "어떤 온기도 그를 따뜻하게 할 수 없었고, 어떤 겨울 날씨도 그를 춥게 할 수 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p3",
+      "en": "No wind that blew was bitterer than he, no falling snow was more intent upon its purpose, no pelting rain less open to entreaty.",
+      "ko": "부는 어떤 바람도 그보다 매섭지 않았고, 내리는 어떤 눈도 그보다 제 목적에 더 골몰하지 않았으며, 퍼붓는 어떤 비도 그보다 사정에 귀를 덜 기울이지는 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p3",
+      "en": "Foul weather didn't know where to have him.",
+      "ko": "궂은 날씨도 그를 어떻게 다뤄야 할지 몰랐다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s16",
+      "paragraphId": "p3",
+      "en": "The heaviest rain, and snow, and hail, and sleet, could boast of the advantage over him in only one respect.",
+      "ko": "가장 심한 비와 눈과 우박과 진눈깨비도 오직 한 가지 점에서만 그보다 낫다고 뽐낼 수 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s17",
+      "paragraphId": "p3",
+      "en": "They often \"came down\" handsomely, and Scrooge never did.",
+      "ko": "그것들은 자주 아낌없이 \"내려왔지만(베풀었지만)\", 스크루지는 결코 그러지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "covetous",
+      "pos": "adjective",
+      "meaningKo": "탐욕스러운, (남의 것을) 몹시 탐내는",
+      "ipa": "/ˈkʌvətəs/",
+      "synonyms": [
+        "greedy",
+        "grasping",
+        "avaricious"
+      ],
+      "matchText": "covetous",
+      "sentenceId": "s7",
+      "example": {
+        "en": "He gave the covetous man a single coin.",
+        "ko": "그는 탐욕스러운 남자에게 동전 한 닢을 주었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "solitary",
+      "pos": "adjective",
+      "meaningKo": "혼자 지내는, 외톨이의",
+      "ipa": "/ˈsɑːləˌtɛri/",
+      "synonyms": [
+        "lonely",
+        "alone",
+        "isolated"
+      ],
+      "matchText": "solitary",
+      "sentenceId": "s8",
+      "example": {
+        "en": "My grandfather lives a solitary life in the mountains.",
+        "ko": "할아버지는 산속에서 홀로 지내신다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "influence",
+      "pos": "noun",
+      "meaningKo": "영향(력)",
+      "ipa": "/ˈɪnfluəns/",
+      "synonyms": [
+        "effect",
+        "impact"
+      ],
+      "matchText": "influence",
+      "sentenceId": "s12",
+      "example": {
+        "en": "Music has a great influence on my mood.",
+        "ko": "음악은 내 기분에 큰 영향을 준다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "intent upon",
+      "pos": "phrase",
+      "meaningKo": "~에 몰두한, ~하려고 열중한",
+      "ipa": "/ɪnˈtɛnt əˈpɑːn/",
+      "synonyms": [
+        "focused on",
+        "determined to",
+        "set on"
+      ],
+      "matchText": "intent upon",
+      "sentenceId": "s14",
+      "example": {
+        "en": "She was intent upon finishing the puzzle before dinner.",
+        "ko": "그녀는 저녁 전에 퍼즐을 끝내는 데 몰두해 있었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "boast of",
+      "pos": "phrase",
+      "meaningKo": "~을 자랑하다, (자랑할 만한 것을) 지니다",
+      "ipa": "/boʊst ʌv/",
+      "synonyms": [
+        "brag about",
+        "show off",
+        "pride oneself on"
+      ],
+      "matchText": "boast of",
+      "sentenceId": "s16",
+      "example": {
+        "en": "Our town can boast of the oldest library in the country.",
+        "ko": "우리 마을은 나라에서 가장 오래된 도서관을 자랑할 만하다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "Sometimes",
+          "role": "M",
+          "sub": false,
+          "ko": "때때로"
+        },
+        {
+          "text": "people new to the business",
+          "role": "S",
+          "sub": false,
+          "ko": "그 업계에 새로 온 사람들은"
+        },
+        {
+          "text": "called",
+          "role": "V",
+          "sub": false,
+          "ko": "불렀다"
+        },
+        {
+          "text": "Scrooge",
+          "role": "O",
+          "sub": false,
+          "ko": "스크루지를"
+        },
+        {
+          "text": "Scrooge,",
+          "role": "OC",
+          "sub": false,
+          "ko": "스크루지라고,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "sometimes Marley,",
+          "role": "OC",
+          "sub": false,
+          "ko": "때로는 말리라고"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "answered",
+          "role": "V",
+          "sub": false,
+          "ko": "대답했다"
+        },
+        {
+          "text": "to both names.",
+          "role": "M",
+          "sub": false,
+          "ko": "두 이름 모두에"
+        }
+      ],
+      "skeleton": "people called Scrooge Scrooge (S+V+O+OC) / he answered (S+V)",
+      "explanation": "call은 'call + 목적어 + 목적격보어'로 '~을 …라고 부르다'라는 5형식 문장을 만든다. 첫 Scrooge가 목적어, 둘째 Scrooge(와 Marley)가 목적격보어라서 같은 이름이 두 번 이어진다. new to the business는 뒤에서 people을 꾸미는 형용사구다. but 뒤는 '주어+자동사+전치사구' 1형식 문장이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s12",
+      "chunks": [
+        {
+          "text": "External heat and cold",
+          "role": "S",
+          "sub": false,
+          "ko": "바깥의 더위와 추위는"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "가졌다"
+        },
+        {
+          "text": "little influence",
+          "role": "O",
+          "sub": false,
+          "ko": "거의 없는 영향을 (=거의 영향을 주지 못했다)"
+        },
+        {
+          "text": "on Scrooge.",
+          "role": "M",
+          "sub": false,
+          "ko": "스크루지에게"
+        }
+      ],
+      "skeleton": "heat and cold had little influence (S+V+O)",
+      "explanation": "주어는 heat and cold 두 명사를 and로 묶고 형용사 External이 함께 꾸민다. little은 셀 수 없는 명사 앞에서 '거의 없는'이라는 부정의 뜻이므로 '영향이 거의 없었다'로 옮긴다. have an influence on ~ 은 '~에 영향을 주다'라는 표현이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s14",
+      "chunks": [
+        {
+          "text": "No wind",
+          "role": "S",
+          "sub": false,
+          "ko": "어떤 바람도 ~않았다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는"
+        },
+        {
+          "text": "blew",
+          "role": "V",
+          "sub": true,
+          "ko": "불었던"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "bitterer",
+          "role": "C",
+          "sub": false,
+          "ko": "더 매서운"
+        },
+        {
+          "text": "than he,",
+          "role": "M",
+          "sub": false,
+          "ko": "그보다"
+        },
+        {
+          "text": "no falling snow",
+          "role": "S",
+          "sub": false,
+          "ko": "어떤 내리는 눈도 ~않았다"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "more intent upon its purpose,",
+          "role": "C",
+          "sub": false,
+          "ko": "제 목적에 더 몰두한"
+        },
+        {
+          "text": "no pelting rain",
+          "role": "S",
+          "sub": false,
+          "ko": "어떤 퍼붓는 비도 ~않았다"
+        },
+        {
+          "text": "less open to entreaty.",
+          "role": "C",
+          "sub": false,
+          "ko": "(was) 간청에 덜 열린"
+        }
+      ],
+      "skeleton": "No wind was bitterer than he (S+V+C) ×3",
+      "explanation": "'No + 명사 + 비교급 + than' 구조가 세 번 반복된다. '어떤 ~도 그보다 더 …하지 않다' 즉 '그가 가장 …하다'는 최상급의 뜻이다. that blew는 wind를 꾸미는 관계사절이고, 셋째 절은 반복되는 was가 생략되었다. than he는 than he was의 줄임으로, 격식체에서 주격 he를 썼다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "No + 비교급 + than = 최상급의 뜻",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s14",
+      "highlight": [
+        "No wind that blew was bitterer than he"
+      ],
+      "explanation": "'No (other) + 명사 + 비교급 + than A'는 '어떤 ~도 A보다 더 …하지 않다', 결국 'A가 가장 …하다'라는 뜻이다. 디킨스는 바람·눈·비를 차례로 끌어와 스크루지가 자연보다도 더 매섭고 고집스럽다고 과장한다.",
+      "example": {
+        "en": "No other student in our class is taller than Minho.",
+        "ko": "우리 반의 어떤 학생도 민호보다 키가 크지 않다. (= 민호가 가장 크다)"
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "A as B: ~처럼 …한 (직유)",
+      "tags": [
+        "비교",
+        "생략"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "Hard and sharp as flint",
+        "solitary as an oyster"
+      ],
+      "explanation": "'형용사 + as + 명사'는 'as 형용사 as 명사'에서 앞의 as가 빠진 꼴로, '~만큼(처럼) …한'이라는 비유(직유)다. 주어와 동사 없이 형용사구만으로 스크루지의 성격을 짧고 강하게 묘사한다.",
+      "example": {
+        "en": "The bread was hard as a rock.",
+        "ko": "그 빵은 돌처럼 딱딱했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "세미콜론(;)으로 이은 동사 나열",
+      "tags": [
+        "접속사",
+        "어순"
+      ],
+      "sentenceId": "s11",
+      "highlight": [
+        "he iced his office in the dog-days;"
+      ],
+      "explanation": "세미콜론(;)은 마침표보다 약하게 독립된 절들을 이어 준다. 이 문장은 He carried…; he iced…; and didn't thaw…처럼 같은 주어의 행동을 이어 붙여 리듬을 만든다. 마지막 절은 주어 he가 생략되고 and로 연결되었다.",
+      "example": {
+        "en": "I woke up early; I made breakfast; and I left for school.",
+        "ko": "나는 일찍 일어났고, 아침을 만들었고, 학교로 떠났다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "scrooge": {
+      "lemma": "Scrooge",
+      "pos": "proper-noun",
+      "ko": "스크루지 (주인공 이름, 구두쇠)",
+      "form": null,
+      "ipa": "/skruːdʒ/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "한 번도 ~않다, 결코 ~않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "painted": {
+      "lemma": "paint out",
+      "pos": "verb",
+      "ko": "(페인트를 칠해) 지우다",
+      "form": "과거형",
+      "synonyms": [
+        "erase",
+        "cover"
+      ],
+      "ipa": "/ˈpeɪntɪd/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(paint out) 지워 없애다; (strike out) 쳐서 내다; (spoke out) 밖으로 나오다",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은, 나이 든",
+      "form": null,
+      "synonyms": [
+        "elderly",
+        "aged"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "marley's": {
+      "lemma": "Marley",
+      "pos": "proper-noun",
+      "ko": "말리의 (스크루지의 죽은 동업자)",
+      "form": "소유격",
+      "ipa": "/ˈmɑːrliz/"
+    },
+    "name": {
+      "lemma": "name",
+      "pos": "noun",
+      "ko": "이름",
+      "form": null,
+      "ipa": "/neɪm/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "stood": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "(그 자리에) 있다, 서 있다",
+      "form": "과거형",
+      "synonyms": [
+        "remain",
+        "stay"
+      ],
+      "ipa": "/stʊd/"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "해, 년",
+      "form": "복수형",
+      "ipa": "/jɪrz/"
+    },
+    "afterwards": {
+      "lemma": "afterwards",
+      "pos": "adverb",
+      "ko": "그 후에, 나중에",
+      "form": null,
+      "synonyms": [
+        "later",
+        "afterward"
+      ],
+      "ipa": "/ˈæftərwərdz/"
+    },
+    "above": {
+      "lemma": "above",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/əˈbʌv/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "warehouse": {
+      "lemma": "warehouse",
+      "pos": "noun",
+      "ko": "창고",
+      "form": null,
+      "synonyms": [
+        "storehouse",
+        "depot"
+      ],
+      "ipa": "/ˈwɛrˌhaʊs/"
+    },
+    "door": {
+      "lemma": "door",
+      "pos": "noun",
+      "ko": "문",
+      "form": null,
+      "ipa": "/dɔːr/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "marley": {
+      "lemma": "Marley",
+      "pos": "proper-noun",
+      "ko": "말리 (스크루지의 죽은 동업자)",
+      "form": null,
+      "ipa": "/ˈmɑːrli/"
+    },
+    "firm": {
+      "lemma": "firm",
+      "pos": "noun",
+      "ko": "회사, 상회",
+      "form": null,
+      "synonyms": [
+        "company",
+        "business"
+      ],
+      "ipa": "/fɜːrm/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~였다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "(be known as) ~로 알려지다",
+      "form": "과거분사",
+      "synonyms": [
+        "recognized"
+      ],
+      "ipa": "/noʊn/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "preposition",
+      "ko": "~로서; ~처럼 (as an oyster)",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "sometimes": {
+      "lemma": "sometimes",
+      "pos": "adverb",
+      "ko": "때때로",
+      "form": null,
+      "synonyms": [
+        "occasionally"
+      ],
+      "ipa": "/səmˈtaɪmz/"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": null,
+      "ipa": "/ˈpiːpəl/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "(~에) 새로 온, 익숙하지 않은",
+      "form": null,
+      "synonyms": [
+        "inexperienced",
+        "unfamiliar"
+      ],
+      "ipa": "/nuː/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에, ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "ko": "사업, 업계",
+      "form": null,
+      "synonyms": [
+        "trade",
+        "commerce"
+      ],
+      "ipa": "/ˈbɪznəs/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "~라고 부르다",
+      "form": "과거형",
+      "synonyms": [
+        "name"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "answered": {
+      "lemma": "answer",
+      "pos": "verb",
+      "ko": "(answer to) ~에 대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "respond",
+        "reply"
+      ],
+      "ipa": "/ˈænsərd/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "determiner",
+      "ko": "둘 다의",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "names": {
+      "lemma": "name",
+      "pos": "noun",
+      "ko": "이름",
+      "form": "복수형",
+      "ipa": "/neɪmz/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "(all the same) 완전히 마찬가지인",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "same": {
+      "lemma": "same",
+      "pos": "adjective",
+      "ko": "같은",
+      "form": null,
+      "synonyms": [
+        "identical"
+      ],
+      "ipa": "/seɪm/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "oh": {
+      "lemma": "oh",
+      "pos": "interjection",
+      "ko": "아!, 오! (감탄)",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "tight-fisted": {
+      "lemma": "tight-fisted",
+      "pos": "adjective",
+      "ko": "인색한, 구두쇠의",
+      "form": null,
+      "synonyms": [
+        "stingy",
+        "miserly"
+      ],
+      "ipa": "/taɪt-ˈfɪstɪd/"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "(어떤 일을 하는) 사람, 일꾼",
+      "form": null,
+      "synonyms": [
+        "worker"
+      ],
+      "ipa": "/hænd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "grind-stone": {
+      "lemma": "grindstone",
+      "pos": "noun",
+      "ko": "숫돌, 맷돌 (힘든 일의 비유)",
+      "form": null,
+      "synonyms": [
+        "millstone"
+      ],
+      "ipa": "/ɡraɪnd-stoʊn/"
+    },
+    "squeezing": {
+      "lemma": "squeeze",
+      "pos": "adjective",
+      "ko": "쥐어짜는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "wringing"
+      ],
+      "ipa": "/ˈskwiːzɪŋ/"
+    },
+    "wrenching": {
+      "lemma": "wrench",
+      "pos": "adjective",
+      "ko": "비틀어 빼앗는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "twisting"
+      ],
+      "ipa": "/ˈrɛntʃɪŋ/"
+    },
+    "grasping": {
+      "lemma": "grasping",
+      "pos": "adjective",
+      "ko": "움켜쥐는, 욕심 많은",
+      "form": null,
+      "synonyms": [
+        "greedy"
+      ],
+      "ipa": "/ˈɡræspɪŋ/"
+    },
+    "scraping": {
+      "lemma": "scrape",
+      "pos": "adjective",
+      "ko": "(돈을) 긁어모으는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "scrimping"
+      ],
+      "ipa": "/ˈskreɪpɪŋ/"
+    },
+    "clutching": {
+      "lemma": "clutch",
+      "pos": "adjective",
+      "ko": "꽉 움켜잡는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "gripping"
+      ],
+      "ipa": "/ˈklʌtʃɪŋ/"
+    },
+    "covetous": {
+      "lemma": "covetous",
+      "pos": "adjective",
+      "ko": "탐욕스러운",
+      "form": null,
+      "synonyms": [
+        "greedy",
+        "avaricious"
+      ],
+      "ipa": "/ˈkʌvətəs/"
+    },
+    "sinner": {
+      "lemma": "sinner",
+      "pos": "noun",
+      "ko": "죄인",
+      "form": null,
+      "synonyms": [
+        "wrongdoer"
+      ],
+      "ipa": "/ˈsɪnər/"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "ko": "단단한",
+      "form": null,
+      "synonyms": [
+        "firm",
+        "tough"
+      ],
+      "ipa": "/hɑːrd/"
+    },
+    "sharp": {
+      "lemma": "sharp",
+      "pos": "adjective",
+      "ko": "날카로운",
+      "form": null,
+      "synonyms": [
+        "keen",
+        "pointed"
+      ],
+      "ipa": "/ʃɑːrp/"
+    },
+    "flint": {
+      "lemma": "flint",
+      "pos": "noun",
+      "ko": "부싯돌",
+      "form": null,
+      "ipa": "/flɪnt/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에게서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것 (= flint)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "steel": {
+      "lemma": "steel",
+      "pos": "noun",
+      "ko": "강철 (부싯돌을 치는 쇠)",
+      "form": null,
+      "synonyms": [
+        "iron"
+      ],
+      "ipa": "/stiːl/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had struck) 과거완료를 만드는 조동사; (had little influence) 가졌다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "ever": {
+      "lemma": "ever",
+      "pos": "adverb",
+      "ko": "일찍이, 한 번이라도",
+      "form": null,
+      "ipa": "/ˈɛvər/"
+    },
+    "struck": {
+      "lemma": "strike",
+      "pos": "verb",
+      "ko": "(strike out) 쳐서 (불꽃을) 내다",
+      "form": "과거분사",
+      "synonyms": [
+        "hit"
+      ],
+      "ipa": "/strʌk/"
+    },
+    "generous": {
+      "lemma": "generous",
+      "pos": "adjective",
+      "ko": "너그러운, 후한",
+      "form": null,
+      "synonyms": [
+        "kind",
+        "giving"
+      ],
+      "ipa": "/ˈdʒɛnərəs/"
+    },
+    "fire": {
+      "lemma": "fire",
+      "pos": "noun",
+      "ko": "불, 불꽃",
+      "form": null,
+      "synonyms": [
+        "spark",
+        "flame"
+      ],
+      "ipa": "/ˈfaɪər/"
+    },
+    "secret": {
+      "lemma": "secret",
+      "pos": "adjective",
+      "ko": "비밀스러운, 숨기는",
+      "form": null,
+      "synonyms": [
+        "secretive",
+        "private"
+      ],
+      "ipa": "/ˈsiːkrət/"
+    },
+    "self-contained": {
+      "lemma": "self-contained",
+      "pos": "adjective",
+      "ko": "남과 어울리지 않는, 속을 드러내지 않는",
+      "form": null,
+      "synonyms": [
+        "reserved",
+        "aloof"
+      ],
+      "ipa": "/sɛlf-kənˈteɪnd/"
+    },
+    "solitary": {
+      "lemma": "solitary",
+      "pos": "adjective",
+      "ko": "혼자 지내는, 외톨이의",
+      "form": null,
+      "synonyms": [
+        "lonely",
+        "isolated"
+      ],
+      "ipa": "/ˈsɑːləˌtɛri/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사, 모음 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "oyster": {
+      "lemma": "oyster",
+      "pos": "noun",
+      "ko": "굴 (조개)",
+      "form": null,
+      "ipa": "/ˈɔɪstər/"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "noun",
+      "ko": "추위, 냉기",
+      "form": null,
+      "synonyms": [
+        "chill",
+        "coldness"
+      ],
+      "ipa": "/koʊld/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~ 안에",
+      "form": null,
+      "synonyms": [
+        "inside"
+      ],
+      "ipa": "/wɪˈðɪn/"
+    },
+    "froze": {
+      "lemma": "freeze",
+      "pos": "verb",
+      "ko": "얼리다",
+      "form": "과거형",
+      "synonyms": [
+        "chill",
+        "ice"
+      ],
+      "ipa": "/froʊz/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "features": {
+      "lemma": "feature",
+      "pos": "noun",
+      "ko": "얼굴 생김새, 이목구비",
+      "form": "복수형",
+      "synonyms": [
+        "face",
+        "looks"
+      ],
+      "ipa": "/ˈfiːtʃərz/"
+    },
+    "nipped": {
+      "lemma": "nip",
+      "pos": "verb",
+      "ko": "꼬집다, (추위가) 얼얼하게 하다",
+      "form": "과거형",
+      "synonyms": [
+        "pinch",
+        "bite"
+      ],
+      "ipa": "/nɪpt/"
+    },
+    "pointed": {
+      "lemma": "pointed",
+      "pos": "adjective",
+      "ko": "뾰족한",
+      "form": null,
+      "synonyms": [
+        "sharp",
+        "peaked"
+      ],
+      "ipa": "/ˈpɔɪntɪd/"
+    },
+    "nose": {
+      "lemma": "nose",
+      "pos": "noun",
+      "ko": "코",
+      "form": null,
+      "ipa": "/noʊz/"
+    },
+    "shrivelled": {
+      "lemma": "shrivel",
+      "pos": "verb",
+      "ko": "쪼그라들게 하다",
+      "form": "과거형 (영국식 철자)",
+      "synonyms": [
+        "wither",
+        "shrink"
+      ],
+      "ipa": "/ˈʃrɪvəld/"
+    },
+    "cheek": {
+      "lemma": "cheek",
+      "pos": "noun",
+      "ko": "뺨",
+      "form": null,
+      "ipa": "/tʃiːk/"
+    },
+    "stiffened": {
+      "lemma": "stiffen",
+      "pos": "verb",
+      "ko": "뻣뻣하게 하다",
+      "form": "과거형",
+      "synonyms": [
+        "harden",
+        "tighten"
+      ],
+      "ipa": "/ˈstɪfənd/"
+    },
+    "gait": {
+      "lemma": "gait",
+      "pos": "noun",
+      "ko": "걸음걸이",
+      "form": null,
+      "synonyms": [
+        "walk",
+        "stride"
+      ],
+      "ipa": "/ɡeɪt/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~을 …하게 만들다",
+      "form": "과거형",
+      "ipa": "/meɪd/"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈",
+      "form": "복수형",
+      "ipa": "/aɪz/"
+    },
+    "red": {
+      "lemma": "red",
+      "pos": "adjective",
+      "ko": "빨간",
+      "form": null,
+      "ipa": "/rɛd/"
+    },
+    "thin": {
+      "lemma": "thin",
+      "pos": "adjective",
+      "ko": "얇은",
+      "form": null,
+      "synonyms": [
+        "narrow",
+        "slim"
+      ],
+      "ipa": "/θɪn/"
+    },
+    "lips": {
+      "lemma": "lip",
+      "pos": "noun",
+      "ko": "입술",
+      "form": "복수형",
+      "ipa": "/lɪps/"
+    },
+    "blue": {
+      "lemma": "blue",
+      "pos": "adjective",
+      "ko": "파란",
+      "form": null,
+      "ipa": "/bluː/"
+    },
+    "spoke": {
+      "lemma": "speak",
+      "pos": "verb",
+      "ko": "(spoke out) 소리로 드러나다, 말하다",
+      "form": "과거형",
+      "ipa": "/spoʊk/"
+    },
+    "shrewdly": {
+      "lemma": "shrewdly",
+      "pos": "adverb",
+      "ko": "날카롭게, 매섭게",
+      "form": null,
+      "synonyms": [
+        "sharply",
+        "keenly"
+      ],
+      "ipa": "/ˈʃruːdli/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~으로",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "grating": {
+      "lemma": "grating",
+      "pos": "adjective",
+      "ko": "귀에 거슬리는",
+      "form": null,
+      "synonyms": [
+        "harsh",
+        "rasping"
+      ],
+      "ipa": "/ˈɡreɪtɪŋ/"
+    },
+    "voice": {
+      "lemma": "voice",
+      "pos": "noun",
+      "ko": "목소리",
+      "form": null,
+      "ipa": "/vɔɪs/"
+    },
+    "frosty": {
+      "lemma": "frosty",
+      "pos": "adjective",
+      "ko": "서리 같은, 하얗게 언",
+      "form": null,
+      "synonyms": [
+        "icy",
+        "frozen"
+      ],
+      "ipa": "/ˈfrɔːsti/"
+    },
+    "rime": {
+      "lemma": "rime",
+      "pos": "noun",
+      "ko": "흰 서리",
+      "form": null,
+      "synonyms": [
+        "frost",
+        "hoarfrost"
+      ],
+      "ipa": "/raɪm/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에; (influence on) ~에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리",
+      "form": null,
+      "ipa": "/hɛd/"
+    },
+    "eyebrows": {
+      "lemma": "eyebrow",
+      "pos": "noun",
+      "ko": "눈썹",
+      "form": "복수형",
+      "ipa": "/ˈaɪˌbraʊz/"
+    },
+    "wiry": {
+      "lemma": "wiry",
+      "pos": "adjective",
+      "ko": "(털이) 뻣뻣한, 철사 같은",
+      "form": null,
+      "synonyms": [
+        "bristly",
+        "stiff"
+      ],
+      "ipa": "/ˈwɪri/"
+    },
+    "chin": {
+      "lemma": "chin",
+      "pos": "noun",
+      "ko": "턱",
+      "form": null,
+      "ipa": "/tʃɪn/"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "지니고 다니다",
+      "form": "과거형",
+      "synonyms": [
+        "bear",
+        "take"
+      ],
+      "ipa": "/ˈkɛrid/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "ipa": "/oʊn/"
+    },
+    "low": {
+      "lemma": "low",
+      "pos": "adjective",
+      "ko": "낮은",
+      "form": null,
+      "ipa": "/loʊ/"
+    },
+    "temperature": {
+      "lemma": "temperature",
+      "pos": "noun",
+      "ko": "온도, 체온",
+      "form": null,
+      "ipa": "/ˈtɛmprətʃər/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "항상",
+      "form": null,
+      "synonyms": [
+        "constantly"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "(carry about) 이리저리 가지고 다니는",
+      "form": null,
+      "synonyms": [
+        "around"
+      ],
+      "ipa": "/əˈbaʊt/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "iced": {
+      "lemma": "ice",
+      "pos": "verb",
+      "ko": "얼음처럼 차게 하다",
+      "form": "과거형",
+      "synonyms": [
+        "chill",
+        "freeze"
+      ],
+      "ipa": "/aɪst/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실",
+      "form": null,
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "dog-days": {
+      "lemma": "dog days",
+      "pos": "noun",
+      "ko": "한여름 무더위의 시기, 삼복",
+      "form": "복수형",
+      "synonyms": [
+        "midsummer"
+      ],
+      "ipa": "/dɔːɡ-deɪz/"
+    },
+    "didn't": {
+      "lemma": "do not",
+      "pos": "auxiliary",
+      "ko": "~하지 않았다",
+      "form": "줄임말 (did not)",
+      "ipa": "/ˈdɪdənt/"
+    },
+    "thaw": {
+      "lemma": "thaw",
+      "pos": "verb",
+      "ko": "녹이다",
+      "form": null,
+      "synonyms": [
+        "melt",
+        "warm"
+      ],
+      "ipa": "/θɔː/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "하나의, 단 하나",
+      "form": null,
+      "synonyms": [
+        "single"
+      ],
+      "ipa": "/wʌn/"
+    },
+    "degree": {
+      "lemma": "degree",
+      "pos": "noun",
+      "ko": "(온도) 도",
+      "form": null,
+      "ipa": "/dɪˈɡriː/"
+    },
+    "christmas": {
+      "lemma": "Christmas",
+      "pos": "proper-noun",
+      "ko": "크리스마스",
+      "form": null,
+      "ipa": "/ˈkrɪsməs/"
+    },
+    "external": {
+      "lemma": "external",
+      "pos": "adjective",
+      "ko": "바깥의, 외부의",
+      "form": null,
+      "synonyms": [
+        "outside",
+        "outer"
+      ],
+      "ipa": "/ɪkˈstɜːrnəl/"
+    },
+    "heat": {
+      "lemma": "heat",
+      "pos": "noun",
+      "ko": "더위, 열",
+      "form": null,
+      "synonyms": [
+        "warmth",
+        "hotness"
+      ],
+      "ipa": "/hiːt/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "determiner",
+      "ko": "거의 없는 (셀 수 없는 명사 앞)",
+      "form": null,
+      "ipa": "/ˈlɪtəl/"
+    },
+    "influence": {
+      "lemma": "influence",
+      "pos": "noun",
+      "ko": "영향(력)",
+      "form": null,
+      "synonyms": [
+        "effect",
+        "impact"
+      ],
+      "ipa": "/ˈɪnfluəns/"
+    },
+    "warmth": {
+      "lemma": "warmth",
+      "pos": "noun",
+      "ko": "따뜻함, 온기",
+      "form": null,
+      "synonyms": [
+        "heat"
+      ],
+      "ipa": "/wɔːrmθ/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "verb",
+      "ko": "따뜻하게 하다",
+      "form": null,
+      "synonyms": [
+        "heat"
+      ],
+      "ipa": "/wɔːrm/"
+    },
+    "wintry": {
+      "lemma": "wintry",
+      "pos": "adjective",
+      "ko": "겨울 같은, 추운",
+      "form": null,
+      "synonyms": [
+        "cold",
+        "frosty"
+      ],
+      "ipa": "/ˈwɪntri/"
+    },
+    "weather": {
+      "lemma": "weather",
+      "pos": "noun",
+      "ko": "날씨",
+      "form": null,
+      "synonyms": [
+        "climate"
+      ],
+      "ipa": "/ˈwɛðər/"
+    },
+    "chill": {
+      "lemma": "chill",
+      "pos": "verb",
+      "ko": "춥게 하다, 오싹하게 하다",
+      "form": null,
+      "synonyms": [
+        "cool",
+        "freeze"
+      ],
+      "ipa": "/tʃɪl/"
+    },
+    "wind": {
+      "lemma": "wind",
+      "pos": "noun",
+      "ko": "바람",
+      "form": null,
+      "synonyms": [
+        "breeze",
+        "gale"
+      ],
+      "ipa": "/waɪnd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "blew": {
+      "lemma": "blow",
+      "pos": "verb",
+      "ko": "(바람이) 불다",
+      "form": "과거형",
+      "synonyms": [
+        "gust"
+      ],
+      "ipa": "/bluː/"
+    },
+    "bitterer": {
+      "lemma": "bitter",
+      "pos": "adjective",
+      "ko": "(바람이) 매서운, 혹독한",
+      "form": "비교급",
+      "synonyms": [
+        "harsher",
+        "colder"
+      ],
+      "ipa": "/ˈbɪtərər/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "falling": {
+      "lemma": "falling",
+      "pos": "adjective",
+      "ko": "떨어지는, 내리는",
+      "form": null,
+      "synonyms": [
+        "descending"
+      ],
+      "ipa": "/ˈfɑːlɪŋ/"
+    },
+    "snow": {
+      "lemma": "snow",
+      "pos": "noun",
+      "ko": "눈",
+      "form": null,
+      "ipa": "/snoʊ/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "intent": {
+      "lemma": "intent",
+      "pos": "adjective",
+      "ko": "(intent upon) ~에 몰두한",
+      "form": null,
+      "synonyms": [
+        "focused",
+        "determined"
+      ],
+      "ipa": "/ˌɪnˈtɛnt/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~에 (= on)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "purpose": {
+      "lemma": "purpose",
+      "pos": "noun",
+      "ko": "목적",
+      "form": null,
+      "synonyms": [
+        "goal",
+        "aim"
+      ],
+      "ipa": "/ˈpɜːrpəs/"
+    },
+    "pelting": {
+      "lemma": "pelting",
+      "pos": "adjective",
+      "ko": "세차게 퍼붓는",
+      "form": null,
+      "synonyms": [
+        "pouring",
+        "driving"
+      ],
+      "ipa": "/ˈpɛltɪŋ/"
+    },
+    "rain": {
+      "lemma": "rain",
+      "pos": "noun",
+      "ko": "비",
+      "form": null,
+      "ipa": "/reɪn/"
+    },
+    "less": {
+      "lemma": "less",
+      "pos": "adverb",
+      "ko": "덜",
+      "form": null,
+      "ipa": "/lɛs/"
+    },
+    "open": {
+      "lemma": "open",
+      "pos": "adjective",
+      "ko": "(~을) 기꺼이 받아들이는",
+      "form": null,
+      "synonyms": [
+        "receptive",
+        "responsive"
+      ],
+      "ipa": "/ˈoʊpən/"
+    },
+    "entreaty": {
+      "lemma": "entreaty",
+      "pos": "noun",
+      "ko": "간청, 애원",
+      "form": null,
+      "synonyms": [
+        "plea",
+        "appeal"
+      ],
+      "ipa": "/ɛnˈtriːti/"
+    },
+    "foul": {
+      "lemma": "foul",
+      "pos": "adjective",
+      "ko": "(날씨가) 궂은, 나쁜",
+      "form": null,
+      "synonyms": [
+        "nasty",
+        "stormy"
+      ],
+      "ipa": "/faʊl/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "어디에 (where to have him: 그를 어떻게 다룰지)",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(where to have him) 상대하다, 다루다",
+      "form": null,
+      "synonyms": [
+        "handle"
+      ],
+      "ipa": "/hæv/"
+    },
+    "heaviest": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "ko": "(비·눈이) 가장 심한",
+      "form": "최상급",
+      "synonyms": [
+        "strongest",
+        "thickest"
+      ],
+      "ipa": "/ˈhɛviəst/"
+    },
+    "hail": {
+      "lemma": "hail",
+      "pos": "noun",
+      "ko": "우박",
+      "form": null,
+      "ipa": "/heɪl/"
+    },
+    "sleet": {
+      "lemma": "sleet",
+      "pos": "noun",
+      "ko": "진눈깨비",
+      "form": null,
+      "ipa": "/sliːt/"
+    },
+    "boast": {
+      "lemma": "boast",
+      "pos": "verb",
+      "ko": "(boast of) ~을 자랑하다",
+      "form": null,
+      "synonyms": [
+        "brag",
+        "claim"
+      ],
+      "ipa": "/boʊst/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~에 대해",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "advantage": {
+      "lemma": "advantage",
+      "pos": "noun",
+      "ko": "유리한 점, 우위",
+      "form": null,
+      "synonyms": [
+        "edge",
+        "superiority"
+      ],
+      "ipa": "/ædˈvæntɪdʒ/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "~보다 (우위에)",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adjective",
+      "ko": "오직 ~뿐인",
+      "form": null,
+      "synonyms": [
+        "sole",
+        "single"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "respect": {
+      "lemma": "respect",
+      "pos": "noun",
+      "ko": "점, 측면",
+      "form": null,
+      "synonyms": [
+        "aspect",
+        "regard"
+      ],
+      "ipa": "/rɪˈspɛkt/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들은 (비·눈 등)",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "often": {
+      "lemma": "often",
+      "pos": "adverb",
+      "ko": "자주",
+      "form": null,
+      "synonyms": [
+        "frequently"
+      ],
+      "ipa": "/ˈɔːfən/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(come down) (비·눈이) 내리다; (돈을) 아낌없이 내놓다 (말장난)",
+      "form": "과거형",
+      "synonyms": [
+        "fall",
+        "descend"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "handsomely": {
+      "lemma": "handsomely",
+      "pos": "adverb",
+      "ko": "아낌없이, 후하게; 엄청나게",
+      "form": null,
+      "synonyms": [
+        "generously",
+        "lavishly"
+      ],
+      "ipa": "/ˈhænsəmli/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(앞의 동사를 대신) 그렇게 했다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    }
+  }
+}
