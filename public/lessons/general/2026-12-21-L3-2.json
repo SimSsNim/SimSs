@@ -1,0 +1,1718 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-21-L3-2",
+  "date": "2026-12-21",
+  "level": 3,
+  "title": "A Scandal in Bohemia: I Had Seen Little of Holmes",
+  "titleKo": "보헤미아 왕국의 스캔들: 한동안 보지 못한 홈스",
+  "genre": "short-story",
+  "tags": [
+    "Arthur Conan Doyle",
+    "Sherlock Holmes",
+    "detective story",
+    "short-story"
+  ],
+  "source": {
+    "work": "The Adventures of Sherlock Holmes (A Scandal in Bohemia)",
+    "author": "Arthur Conan Doyle",
+    "translator": null,
+    "year": 1892,
+    "edition": "Project Gutenberg #1661",
+    "url": "https://www.gutenberg.org/ebooks/1661",
+    "license": "public-domain",
+    "excerptNote": "「A Scandal in Bohemia」(「보헤미아 왕국의 스캔들」, 1891년 발표·1892년 단행본) 1장의 둘째 단락 전체 (‘I had seen little of Holmes lately.’부터 ‘…my former friend and companion.’까지, 222단어). 결혼한 왓슨이 홈스와 멀어진 사이, 베이커 가에 홀로 남은 홈스가 어떻게 지내며 어떤 사건들을 해결했는지 소문으로만 듣던 시절을 회상하는 대목 (아이린 애들러를 소개하는 첫 단락과 왓슨이 베이커 가를 다시 찾는 셋째 단락은 뺌). gutenberg.org에서 curl로 받은 텍스트(pg1661.txt)에서 가져왔고 줄바꿈만 공백 하나로 이었다. home-centred 같은 영국식 철자와 원문 쉼표는 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_01_doyle.mp3",
+    "mp3Low": "https://www.archive.org/download/adventures_sherlockholmes_1007_librivox/adventuresherlockholmes_01_doyle_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-adventures-of-sherlock-holmes-by-sir-arthur-conan-doyle-2/",
+    "reader": "Mark F. Smith",
+    "durationSec": 3475,
+    "startSec": 105,
+    "endSec": 200,
+    "note": "LibriVox 'The Adventures of Sherlock Holmes' (Mark F. Smith 낭독) 트랙 01 'A Scandal in Bohemia'(전체 57:55). 지문은 약 1:45~3:20 (첫 단락 단어 수로 어림한 추정). 트랙·길이는 archive.org 메타데이터로 확인함."
+  },
+  "wordCount": 222,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "나는 요즘 홈스를 거의 보지 못했다. 내 결혼이 우리 사이를 멀어지게 했기 때문이다. 나는 나 자신의 완벽한 행복과, 처음으로 한 집안의 주인이 된 남자에게 생겨나는 가정의 일들에 온 정신을 빼앗겼다. 반면 사교 생활이라면 보헤미안 기질을 다해 질색하던 홈스는 베이커 가의 하숙방에 그대로 남아 옛 책들에 파묻혀, 한 주씩 코카인과 야망 사이를, 약에 취한 나른함과 타고난 예리함에서 나오는 맹렬한 에너지 사이를 오가며 지냈다. 그는 여전히 범죄 연구에 깊이 빠져 있어서, 엄청난 능력과 비범한 관찰력을 공식 경찰이 가망 없다며 포기한 단서를 추적하고 수수께끼를 푸는 데 쏟았다. 이따금 나는 그의 활동에 관한 막연한 소식을 들었다. 트레포프 살인 사건으로 오데사에 불려 간 일, 트링코말리에서 일어난 앳킨슨 형제의 기이한 비극을 해결한 일, 그리고 마지막으로 네덜란드 왕실을 위해 아주 섬세하고 훌륭하게 해낸 임무에 관한 것이었다. 하지만 일간 신문 독자라면 누구나 아는 이런 활동의 흔적 말고는, 나는 예전의 친구이자 동료에 대해 아는 것이 거의 없었다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "I had seen little of Holmes lately.",
+      "ko": "나는 요즘 홈스를 거의 보지 못했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "My marriage had drifted us away from each other.",
+      "ko": "내 결혼이 우리를 서로에게서 멀어지게 했던 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "My own complete happiness, and the home-centred interests which rise up around the man who first finds himself master of his own establishment, were sufficient to absorb all my attention, while Holmes, who loathed every form of society with his whole Bohemian soul, remained in our lodgings in Baker Street, buried among his old books, and alternating from week to week between cocaine and ambition, the drowsiness of the drug, and the fierce energy of his own keen nature.",
+      "ko": "나 자신의 완벽한 행복과, 처음으로 자기 집의 주인이 된 남자 주위에 생겨나는 가정 중심의 관심사들만으로도 내 모든 주의를 빼앗기에 충분했다. 반면 홈스는 보헤미안 같은 영혼을 다해 온갖 형태의 사교를 몹시 싫어했기에, 베이커 가의 우리 하숙방에 그대로 남아 옛 책들 속에 파묻힌 채, 한 주 한 주 코카인과 야망 사이를, 즉 약에 취한 나른함과 그 자신의 예리한 본성에서 나오는 맹렬한 에너지 사이를 오가며 지냈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "He was still, as ever, deeply attracted by the study of crime, and occupied his immense faculties and extraordinary powers of observation in following out those clues, and clearing up those mysteries which had been abandoned as hopeless by the official police.",
+      "ko": "그는 여전히, 언제나처럼 범죄 연구에 깊이 끌려 있었고, 자신의 엄청난 능력과 비범한 관찰력을 공식 경찰이 가망 없다며 포기한 단서들을 끝까지 추적하고 수수께끼들을 풀어내는 데 쏟고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "From time to time I heard some vague account of his doings: of his summons to Odessa in the case of the Trepoff murder, of his clearing up of the singular tragedy of the Atkinson brothers at Trincomalee, and finally of the mission which he had accomplished so delicately and successfully for the reigning family of Holland.",
+      "ko": "이따금 나는 그의 활동에 관한 막연한 이야기를 들었다. 트레포프 살인 사건으로 오데사에 불려 간 일, 트링코말리에서 일어난 앳킨슨 형제의 기이한 비극을 해결한 일, 그리고 마지막으로 네덜란드 왕실을 위해 아주 섬세하고 성공적으로 해낸 임무에 대한 것이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "Beyond these signs of his activity, however, which I merely shared with all the readers of the daily press, I knew little of my former friend and companion.",
+      "ko": "하지만 일간 신문의 모든 독자와 똑같이 알게 된 이런 활동의 흔적 말고는, 나는 예전의 친구이자 동료에 대해 아는 것이 거의 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "drift away",
+      "pos": "phrasal-verb",
+      "meaningKo": "멀어지다; (drift A away) A를 서서히 멀어지게 하다",
+      "ipa": "/drɪft əˈweɪ/",
+      "synonyms": [
+        "grow apart",
+        "move apart",
+        "separate"
+      ],
+      "matchText": "drifted us away",
+      "sentenceId": "s2",
+      "example": {
+        "en": "After high school, the two friends slowly drifted away from each other.",
+        "ko": "고등학교를 졸업한 뒤 두 친구는 서서히 멀어졌다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "sufficient",
+      "pos": "adjective",
+      "meaningKo": "충분한",
+      "ipa": "/səˈfɪʃənt/",
+      "synonyms": [
+        "enough",
+        "adequate",
+        "ample"
+      ],
+      "matchText": "sufficient",
+      "sentenceId": "s3",
+      "example": {
+        "en": "One hour is sufficient to finish this test.",
+        "ko": "이 시험을 끝내는 데 한 시간이면 충분하다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "loathe",
+      "pos": "verb",
+      "meaningKo": "몹시 싫어하다, 질색하다",
+      "ipa": "/loʊð/",
+      "synonyms": [
+        "hate",
+        "detest",
+        "despise"
+      ],
+      "matchText": "loathed",
+      "sentenceId": "s3",
+      "example": {
+        "en": "My brother loathes waking up early.",
+        "ko": "내 동생은 일찍 일어나는 것을 질색한다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "abandon",
+      "pos": "verb",
+      "meaningKo": "(희망·계획 등을) 포기하다, 버리다",
+      "ipa": "/əˈbændən/",
+      "synonyms": [
+        "give up",
+        "drop",
+        "desert"
+      ],
+      "matchText": "abandoned",
+      "sentenceId": "s4",
+      "example": {
+        "en": "They abandoned the game because of the heavy rain.",
+        "ko": "폭우 때문에 그들은 경기를 포기했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "accomplish",
+      "pos": "verb",
+      "meaningKo": "이루다, 해내다",
+      "ipa": "/əˈkɑːmplɪʃ/",
+      "synonyms": [
+        "achieve",
+        "complete",
+        "carry out"
+      ],
+      "matchText": "accomplished",
+      "sentenceId": "s5",
+      "example": {
+        "en": "She accomplished her goal of reading fifty books this year.",
+        "ko": "그녀는 올해 책 50권 읽기라는 목표를 해냈다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "My marriage",
+          "role": "S",
+          "sub": false,
+          "ko": "내 결혼이"
+        },
+        {
+          "text": "had drifted",
+          "role": "V",
+          "sub": false,
+          "ko": "멀어지게 했었다"
+        },
+        {
+          "text": "us",
+          "role": "O",
+          "sub": false,
+          "ko": "우리를"
+        },
+        {
+          "text": "away from each other.",
+          "role": "M",
+          "sub": false,
+          "ko": "서로에게서"
+        }
+      ],
+      "skeleton": "My marriage had drifted us away (S+V+O)",
+      "explanation": "사람이 아닌 사물(My marriage)이 주어인 무생물 주어 문장이다. '결혼이 우리를 멀어지게 했다'보다 '결혼 때문에 우리는 서로 멀어졌다'로 옮기면 자연스럽다. had drifted는 과거완료로, 이야기 시점(과거)보다 앞서 이미 일어난 일을 나타낸다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "My own complete happiness,",
+          "role": "S",
+          "sub": false,
+          "ko": "나 자신의 완벽한 행복과,"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the home-centred interests",
+          "role": "S",
+          "sub": false,
+          "ko": "가정 중심의 관심사들은"
+        },
+        {
+          "text": "which",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는"
+        },
+        {
+          "text": "rise up",
+          "role": "V",
+          "sub": true,
+          "ko": "생겨나는"
+        },
+        {
+          "text": "around the man",
+          "role": "M",
+          "sub": true,
+          "ko": "그 남자 주위에"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~하는"
+        },
+        {
+          "text": "first finds",
+          "role": "V",
+          "sub": true,
+          "ko": "처음으로 ~임을 알게 되는"
+        },
+        {
+          "text": "himself",
+          "role": "O",
+          "sub": true,
+          "ko": "자신이"
+        },
+        {
+          "text": "master of his own establishment,",
+          "role": "OC",
+          "sub": true,
+          "ko": "자기 집의 주인임을,"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "sufficient",
+          "role": "C",
+          "sub": false,
+          "ko": "충분한"
+        },
+        {
+          "text": "to absorb all my attention,",
+          "role": "M",
+          "sub": false,
+          "ko": "내 모든 주의를 빼앗기에"
+        },
+        {
+          "text": "while",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "반면에"
+        },
+        {
+          "text": "Holmes,",
+          "role": "S",
+          "sub": true,
+          "ko": "홈스는"
+        },
+        {
+          "text": "who loathed every form of society with his whole Bohemian soul,",
+          "role": "M",
+          "sub": true,
+          "ko": "보헤미안 영혼을 다해 온갖 사교를 질색하던"
+        },
+        {
+          "text": "remained",
+          "role": "V",
+          "sub": true,
+          "ko": "남아 있었다"
+        },
+        {
+          "text": "in our lodgings in Baker Street,",
+          "role": "M",
+          "sub": true,
+          "ko": "베이커 가의 우리 하숙방에"
+        },
+        {
+          "text": "buried among his old books,",
+          "role": "M",
+          "sub": true,
+          "ko": "옛 책들 속에 파묻혀"
+        },
+        {
+          "text": "and alternating from week to week between cocaine and ambition,",
+          "role": "M",
+          "sub": true,
+          "ko": "그리고 한 주씩 코카인과 야망 사이를 오가며"
+        },
+        {
+          "text": "the drowsiness of the drug, and the fierce energy of his own keen nature.",
+          "role": "M",
+          "sub": true,
+          "ko": "(즉) 약의 나른함과 그의 예리한 본성의 맹렬한 에너지 (사이를)"
+        }
+      ],
+      "skeleton": "happiness and interests were sufficient (S+V+C), while Holmes remained (S+V)",
+      "explanation": "앞 절의 주어는 happiness와 interests 두 개라서 동사가 were다. interests 뒤에는 which 관계사절이, 그 안의 the man 뒤에는 다시 who 관계사절이 겹쳐 있다(find oneself + 명사: 자신이 ~임을 알게 되다). while 뒤 절은 대조를 나타내며, 주어 Holmes와 동사 remained 사이에 who 관계사절이 끼어 있다. buried…, alternating… 은 홈스의 상태를 덧붙이는 분사구문이다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "Beyond these signs of his activity,",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 활동에 대한 이런 흔적들 말고는,"
+        },
+        {
+          "text": "however,",
+          "role": "M",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "which I merely shared with all the readers of the daily press,",
+          "role": "M",
+          "sub": true,
+          "ko": "(그 흔적은) 내가 일간 신문의 모든 독자와 단지 함께 알았던"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "knew",
+          "role": "V",
+          "sub": false,
+          "ko": "알았다"
+        },
+        {
+          "text": "little",
+          "role": "O",
+          "sub": false,
+          "ko": "거의 없는 것을 (=거의 알지 못했다)"
+        },
+        {
+          "text": "of my former friend and companion.",
+          "role": "M",
+          "sub": false,
+          "ko": "예전의 친구이자 동료에 대해"
+        }
+      ],
+      "skeleton": "I knew little (S+V+O)",
+      "explanation": "문장의 뼈대는 맨 뒤의 I knew little of ~ (~에 대해 거의 알지 못했다)이다. 앞에 Beyond(~ 이외에는)로 시작하는 전치사구와 접속부사 however, 그리고 signs를 보충 설명하는 계속적 용법 which 절이 길게 나온다. little은 '거의 없는 것'이라는 부정의 뜻의 대명사로 쓰였다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거완료 had p.p.: 과거보다 더 이전",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "had seen"
+      ],
+      "explanation": "had + 과거분사는 과거의 어느 시점(왓슨이 이 이야기를 시작하는 1888년 3월)보다 앞서 이미 일어났거나 그때까지 계속된 일을 나타낸다. '그때까지 한동안 홈스를 거의 못 본 상태였다'는 뜻이다. s2의 had drifted, s4의 had been abandoned, s5의 had accomplished도 같은 과거완료다.",
+      "example": {
+        "en": "When I arrived at the station, the train had already left.",
+        "ko": "내가 역에 도착했을 때 기차는 이미 떠나 버린 뒤였다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "계속적 용법 관계대명사 (, who / , which)",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "Holmes, who loathed"
+      ],
+      "explanation": "관계대명사 앞에 쉼표가 있으면 앞 명사를 한정하지 않고 '그런데 그는 ~'처럼 덧붙여 설명한다(계속적 용법). Holmes처럼 이미 누구인지 분명한 고유명사 뒤에는 이렇게 쉼표 있는 관계사절을 쓴다. s6의 ', which I merely shared…'도 같은 용법이다.",
+      "example": {
+        "en": "I met Mr. Kim, who teaches music at my school.",
+        "ko": "나는 김 선생님을 만났는데, 그분은 우리 학교에서 음악을 가르치신다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "수동태 + by: had been abandoned … by the police",
+      "tags": [
+        "수동태",
+        "시제"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "had been abandoned as hopeless by the official police"
+      ],
+      "explanation": "had been + 과거분사는 과거완료 수동태로, '(그 전에 이미) ~에 의해 …되었다'는 뜻이다. 행위자는 by 뒤에 온다. abandon A as hopeless는 'A를 가망 없다고 포기하다'이고, 수동태가 되면서 A(mysteries)가 앞으로 나왔다.",
+      "example": {
+        "en": "The old house had been abandoned by its owners for years.",
+        "ko": "그 낡은 집은 몇 년 동안 주인들에게 버려져 있었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had p.p.) 과거완료를 만드는 조동사",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다, 만나다",
+      "form": "과거분사",
+      "synonyms": [
+        "meet",
+        "visit"
+      ],
+      "ipa": "/siːn/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "ko": "거의 없는 것 (거의 ~않다)",
+      "form": null,
+      "ipa": "/ˈlɪtəl/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의; ~에 대해",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "holmes": {
+      "lemma": "Holmes",
+      "pos": "proper-noun",
+      "ko": "홈스 (명탐정 셜록 홈스)",
+      "form": null,
+      "ipa": "/hoʊmz/"
+    },
+    "lately": {
+      "lemma": "lately",
+      "pos": "adverb",
+      "ko": "요즘, 최근에",
+      "form": null,
+      "synonyms": [
+        "recently"
+      ],
+      "ipa": "/ˈleɪtli/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "marriage": {
+      "lemma": "marriage",
+      "pos": "noun",
+      "ko": "결혼",
+      "form": null,
+      "synonyms": [
+        "wedding",
+        "union"
+      ],
+      "ipa": "/ˈmɛrɪdʒ/"
+    },
+    "drifted": {
+      "lemma": "drift",
+      "pos": "verb",
+      "ko": "(drift away) 서서히 멀어지게 하다",
+      "form": "과거분사",
+      "synonyms": [
+        "separate",
+        "move"
+      ],
+      "ipa": "/ˈdrɪftəd/"
+    },
+    "us": {
+      "lemma": "us",
+      "pos": "pronoun",
+      "ko": "우리를",
+      "form": null,
+      "ipa": "/ʌs/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "멀리, 떨어져",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~로부터; (from week to week) ~에서 …까지",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "(each other) 서로",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "(each other) 서로",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "ipa": "/oʊn/"
+    },
+    "complete": {
+      "lemma": "complete",
+      "pos": "adjective",
+      "ko": "완벽한, 완전한",
+      "form": null,
+      "synonyms": [
+        "total",
+        "perfect"
+      ],
+      "ipa": "/kəmˈpliːt/"
+    },
+    "happiness": {
+      "lemma": "happiness",
+      "pos": "noun",
+      "ko": "행복",
+      "form": null,
+      "synonyms": [
+        "joy",
+        "contentment"
+      ],
+      "ipa": "/ˈhæpinəs/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "home-centred": {
+      "lemma": "home-centred",
+      "pos": "adjective",
+      "ko": "가정 중심의 (영국식 철자)",
+      "form": null,
+      "synonyms": [
+        "domestic",
+        "family-focused"
+      ],
+      "ipa": "/ˈhoʊmˌsɛntərd/"
+    },
+    "interests": {
+      "lemma": "interest",
+      "pos": "noun",
+      "ko": "관심사, 관심 있는 일",
+      "form": "복수형",
+      "synonyms": [
+        "concerns",
+        "affairs"
+      ],
+      "ipa": "/ˈɪntrəsts/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 것",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "rise": {
+      "lemma": "rise",
+      "pos": "verb",
+      "ko": "(rise up) 생겨나다, 일어나다",
+      "form": null,
+      "synonyms": [
+        "arise",
+        "emerge"
+      ],
+      "ipa": "/raɪz/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(rise up) 솟아오르다; (clear up) 해결하다",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "around": {
+      "lemma": "around",
+      "pos": "preposition",
+      "ko": "~의 주위에",
+      "form": null,
+      "synonyms": [
+        "about"
+      ],
+      "ipa": "/əˈraʊnd/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "ipa": "/mæn/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 사람",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "adverb",
+      "ko": "처음으로",
+      "form": null,
+      "ipa": "/fɜːrst/"
+    },
+    "finds": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "(find oneself) 자신이 ~임을 알게 되다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "discover"
+      ],
+      "ipa": "/faɪndz/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "자기 자신을",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "master": {
+      "lemma": "master",
+      "pos": "noun",
+      "ko": "주인, 가장",
+      "form": null,
+      "synonyms": [
+        "head",
+        "owner"
+      ],
+      "ipa": "/ˈmæstər/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "establishment": {
+      "lemma": "establishment",
+      "pos": "noun",
+      "ko": "살림, 가정",
+      "form": null,
+      "synonyms": [
+        "household",
+        "home"
+      ],
+      "ipa": "/ɪˈstæblɪʃmənt/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "sufficient": {
+      "lemma": "sufficient",
+      "pos": "adjective",
+      "ko": "충분한",
+      "form": null,
+      "synonyms": [
+        "enough",
+        "adequate"
+      ],
+      "ipa": "/səˈfɪʃənt/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~하기에; ~에",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "absorb": {
+      "lemma": "absorb",
+      "pos": "verb",
+      "ko": "(주의를) 빼앗다, 몰두하게 하다",
+      "form": null,
+      "synonyms": [
+        "occupy",
+        "engross"
+      ],
+      "ipa": "/əbˈzɔːrb/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "attention": {
+      "lemma": "attention",
+      "pos": "noun",
+      "ko": "주의, 관심",
+      "form": null,
+      "synonyms": [
+        "focus",
+        "concentration"
+      ],
+      "ipa": "/əˈtɛnʃən/"
+    },
+    "while": {
+      "lemma": "while",
+      "pos": "conjunction",
+      "ko": "반면에",
+      "form": null,
+      "synonyms": [
+        "whereas"
+      ],
+      "ipa": "/waɪl/"
+    },
+    "loathed": {
+      "lemma": "loathe",
+      "pos": "verb",
+      "ko": "몹시 싫어하다",
+      "form": "과거형",
+      "synonyms": [
+        "hated",
+        "detested"
+      ],
+      "ipa": "/loʊðd/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "ko": "형태, 종류",
+      "form": null,
+      "synonyms": [
+        "kind",
+        "type"
+      ],
+      "ipa": "/fɔːrm/"
+    },
+    "society": {
+      "lemma": "society",
+      "pos": "noun",
+      "ko": "사교, 사교계",
+      "form": null,
+      "synonyms": [
+        "company",
+        "socializing"
+      ],
+      "ipa": "/səˈsaɪəti/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가지고, ~로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "ko": "전체의, 온",
+      "form": null,
+      "synonyms": [
+        "entire",
+        "complete"
+      ],
+      "ipa": "/hoʊl/"
+    },
+    "bohemian": {
+      "lemma": "Bohemian",
+      "pos": "adjective",
+      "ko": "자유분방한, 보헤미안 기질의",
+      "form": null,
+      "synonyms": [
+        "unconventional",
+        "free-spirited"
+      ],
+      "ipa": "/boʊˈhiːmiən/"
+    },
+    "soul": {
+      "lemma": "soul",
+      "pos": "noun",
+      "ko": "영혼, 마음",
+      "form": null,
+      "synonyms": [
+        "spirit",
+        "heart"
+      ],
+      "ipa": "/soʊl/"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "ko": "남아 있다",
+      "form": "과거형",
+      "synonyms": [
+        "stayed"
+      ],
+      "ipa": "/rɪˈmeɪnd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "lodgings": {
+      "lemma": "lodgings",
+      "pos": "noun",
+      "ko": "하숙방, 셋방",
+      "form": null,
+      "synonyms": [
+        "rooms",
+        "quarters"
+      ],
+      "ipa": "/ˈlɑːdʒɪŋz/"
+    },
+    "baker": {
+      "lemma": "Baker",
+      "pos": "proper-noun",
+      "ko": "베이커 (Baker Street: 런던의 거리, 홈스의 집)",
+      "form": null,
+      "ipa": "/ˈbeɪkər/"
+    },
+    "street": {
+      "lemma": "Street",
+      "pos": "proper-noun",
+      "ko": "거리 (Baker Street)",
+      "form": null,
+      "ipa": "/striːt/"
+    },
+    "buried": {
+      "lemma": "bury",
+      "pos": "verb",
+      "ko": "(책 등에) 파묻히다",
+      "form": "과거분사",
+      "synonyms": [
+        "immersed",
+        "absorbed"
+      ],
+      "ipa": "/ˈbɛrid/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "~ 사이에, ~ 속에",
+      "form": null,
+      "synonyms": [
+        "amid"
+      ],
+      "ipa": "/əˈmʌŋ/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "오래된, 낡은",
+      "form": null,
+      "ipa": "/oʊld/"
+    },
+    "books": {
+      "lemma": "book",
+      "pos": "noun",
+      "ko": "책",
+      "form": "복수형",
+      "ipa": "/bʊks/"
+    },
+    "alternating": {
+      "lemma": "alternate",
+      "pos": "verb",
+      "ko": "번갈아 오가다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "switching",
+        "swinging"
+      ],
+      "ipa": "/ˈɔːltərˌneɪtɪŋ/"
+    },
+    "week": {
+      "lemma": "week",
+      "pos": "noun",
+      "ko": "주, 일주일",
+      "form": null,
+      "ipa": "/wiːk/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~ 사이에",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "cocaine": {
+      "lemma": "cocaine",
+      "pos": "noun",
+      "ko": "코카인 (마약)",
+      "form": null,
+      "ipa": "/koʊˈkeɪn/"
+    },
+    "ambition": {
+      "lemma": "ambition",
+      "pos": "noun",
+      "ko": "야망, 의욕",
+      "form": null,
+      "synonyms": [
+        "drive",
+        "aspiration"
+      ],
+      "ipa": "/æmˈbɪʃən/"
+    },
+    "drowsiness": {
+      "lemma": "drowsiness",
+      "pos": "noun",
+      "ko": "나른함, 졸림",
+      "form": null,
+      "synonyms": [
+        "sleepiness",
+        "lethargy"
+      ],
+      "ipa": "/ˈdraʊzinəs/"
+    },
+    "drug": {
+      "lemma": "drug",
+      "pos": "noun",
+      "ko": "약, 마약",
+      "form": null,
+      "synonyms": [
+        "narcotic"
+      ],
+      "ipa": "/drʌɡ/"
+    },
+    "fierce": {
+      "lemma": "fierce",
+      "pos": "adjective",
+      "ko": "맹렬한, 사나운",
+      "form": null,
+      "synonyms": [
+        "intense",
+        "fiery"
+      ],
+      "ipa": "/fɪrs/"
+    },
+    "energy": {
+      "lemma": "energy",
+      "pos": "noun",
+      "ko": "에너지, 활력",
+      "form": null,
+      "synonyms": [
+        "vigor",
+        "vitality"
+      ],
+      "ipa": "/ˈɛnərdʒi/"
+    },
+    "keen": {
+      "lemma": "keen",
+      "pos": "adjective",
+      "ko": "예리한, 날카로운",
+      "form": null,
+      "synonyms": [
+        "sharp",
+        "acute"
+      ],
+      "ipa": "/kiːn/"
+    },
+    "nature": {
+      "lemma": "nature",
+      "pos": "noun",
+      "ko": "본성, 천성",
+      "form": null,
+      "synonyms": [
+        "character",
+        "temperament"
+      ],
+      "ipa": "/ˈneɪtʃər/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "여전히",
+      "form": null,
+      "synonyms": [
+        "yet"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "(as ever) ~처럼; (as hopeless) ~라고, ~로서",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "ever": {
+      "lemma": "ever",
+      "pos": "adverb",
+      "ko": "(as ever) 언제나처럼",
+      "form": null,
+      "ipa": "/ˈɛvər/"
+    },
+    "deeply": {
+      "lemma": "deeply",
+      "pos": "adverb",
+      "ko": "깊이",
+      "form": null,
+      "synonyms": [
+        "profoundly"
+      ],
+      "ipa": "/ˈdiːpli/"
+    },
+    "attracted": {
+      "lemma": "attract",
+      "pos": "verb",
+      "ko": "(be attracted by) ~에 끌리다",
+      "form": "과거분사",
+      "synonyms": [
+        "drawn",
+        "fascinated"
+      ],
+      "ipa": "/əˈtræktɪd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "study": {
+      "lemma": "study",
+      "pos": "noun",
+      "ko": "연구",
+      "form": null,
+      "synonyms": [
+        "research",
+        "investigation"
+      ],
+      "ipa": "/ˈstʌdi/"
+    },
+    "crime": {
+      "lemma": "crime",
+      "pos": "noun",
+      "ko": "범죄",
+      "form": null,
+      "ipa": "/kraɪm/"
+    },
+    "occupied": {
+      "lemma": "occupy",
+      "pos": "verb",
+      "ko": "(능력·시간을) ~에 쏟다, 쓰다",
+      "form": "과거형",
+      "synonyms": [
+        "employed",
+        "used"
+      ],
+      "ipa": "/ˈɑːkjəˌpaɪd/"
+    },
+    "immense": {
+      "lemma": "immense",
+      "pos": "adjective",
+      "ko": "엄청난, 막대한",
+      "form": null,
+      "synonyms": [
+        "huge",
+        "enormous"
+      ],
+      "ipa": "/ˌɪˈmɛns/"
+    },
+    "faculties": {
+      "lemma": "faculty",
+      "pos": "noun",
+      "ko": "(타고난) 능력",
+      "form": "복수형",
+      "synonyms": [
+        "abilities",
+        "powers"
+      ],
+      "ipa": "/ˈfækəltiz/"
+    },
+    "extraordinary": {
+      "lemma": "extraordinary",
+      "pos": "adjective",
+      "ko": "비범한, 놀라운",
+      "form": null,
+      "synonyms": [
+        "remarkable",
+        "exceptional"
+      ],
+      "ipa": "/ˌɛkstrəˈɔːrdəˌnɛri/"
+    },
+    "powers": {
+      "lemma": "power",
+      "pos": "noun",
+      "ko": "힘, 능력",
+      "form": "복수형",
+      "synonyms": [
+        "abilities",
+        "capacities"
+      ],
+      "ipa": "/ˈpaʊərz/"
+    },
+    "observation": {
+      "lemma": "observation",
+      "pos": "noun",
+      "ko": "관찰",
+      "form": null,
+      "synonyms": [
+        "watching",
+        "notice"
+      ],
+      "ipa": "/ˌɑːbzərˈveɪʃən/"
+    },
+    "following": {
+      "lemma": "follow",
+      "pos": "verb",
+      "ko": "(follow out) 끝까지 추적하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "pursuing",
+        "tracking"
+      ],
+      "ipa": "/ˈfɑːloʊɪŋ/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(follow out) 끝까지",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "those": {
+      "lemma": "those",
+      "pos": "determiner",
+      "ko": "그, 저 (that의 복수)",
+      "form": null,
+      "ipa": "/ðoʊz/"
+    },
+    "clues": {
+      "lemma": "clue",
+      "pos": "noun",
+      "ko": "단서",
+      "form": "복수형",
+      "synonyms": [
+        "hints",
+        "leads"
+      ],
+      "ipa": "/kluːz/"
+    },
+    "clearing": {
+      "lemma": "clear",
+      "pos": "verb",
+      "ko": "(clear up) 해결하다, 풀다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "solving",
+        "resolving"
+      ],
+      "ipa": "/ˈklɪrɪŋ/"
+    },
+    "mysteries": {
+      "lemma": "mystery",
+      "pos": "noun",
+      "ko": "수수께끼, 미스터리",
+      "form": "복수형",
+      "synonyms": [
+        "puzzles",
+        "riddles"
+      ],
+      "ipa": "/ˈmɪstəriz/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(had been p.p.) 과거완료 수동태",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "abandoned": {
+      "lemma": "abandon",
+      "pos": "verb",
+      "ko": "포기하다, 버리다",
+      "form": "과거분사",
+      "synonyms": [
+        "given up",
+        "dropped"
+      ],
+      "ipa": "/əˈbændənd/"
+    },
+    "hopeless": {
+      "lemma": "hopeless",
+      "pos": "adjective",
+      "ko": "가망 없는",
+      "form": null,
+      "synonyms": [
+        "impossible",
+        "futile"
+      ],
+      "ipa": "/ˈhoʊpləs/"
+    },
+    "official": {
+      "lemma": "official",
+      "pos": "adjective",
+      "ko": "공식의, 관청의",
+      "form": null,
+      "synonyms": [
+        "formal",
+        "government"
+      ],
+      "ipa": "/əˈfɪʃəl/"
+    },
+    "police": {
+      "lemma": "police",
+      "pos": "noun",
+      "ko": "경찰",
+      "form": null,
+      "ipa": "/pəˈliːs/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "(from time to time) 때때로",
+      "form": null,
+      "ipa": "/taɪm/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다",
+      "form": "과거형",
+      "ipa": "/hɜːrd/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "어떤, 약간의",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "vague": {
+      "lemma": "vague",
+      "pos": "adjective",
+      "ko": "막연한, 흐릿한",
+      "form": null,
+      "synonyms": [
+        "unclear",
+        "hazy"
+      ],
+      "ipa": "/veɪɡ/"
+    },
+    "account": {
+      "lemma": "account",
+      "pos": "noun",
+      "ko": "이야기, 소식",
+      "form": null,
+      "synonyms": [
+        "report",
+        "story"
+      ],
+      "ipa": "/əˈkaʊnt/"
+    },
+    "doings": {
+      "lemma": "doings",
+      "pos": "noun",
+      "ko": "활동, 하는 일",
+      "form": "복수형",
+      "synonyms": [
+        "activities",
+        "deeds"
+      ],
+      "ipa": "/ˈduːɪŋz/"
+    },
+    "summons": {
+      "lemma": "summons",
+      "pos": "noun",
+      "ko": "소환, 호출",
+      "form": null,
+      "synonyms": [
+        "call",
+        "request"
+      ],
+      "ipa": "/ˈsʌmənz/"
+    },
+    "odessa": {
+      "lemma": "Odessa",
+      "pos": "proper-noun",
+      "ko": "오데사 (흑해 연안의 항구 도시)",
+      "form": null,
+      "ipa": "/oʊˈdɛsə/"
+    },
+    "case": {
+      "lemma": "case",
+      "pos": "noun",
+      "ko": "사건",
+      "form": null,
+      "synonyms": [
+        "affair",
+        "matter"
+      ],
+      "ipa": "/keɪs/"
+    },
+    "trepoff": {
+      "lemma": "Trepoff",
+      "pos": "proper-noun",
+      "ko": "트레포프 (사건에 붙은 이름)",
+      "form": null,
+      "ipa": "/ˈtrɛpɔf/"
+    },
+    "murder": {
+      "lemma": "murder",
+      "pos": "noun",
+      "ko": "살인",
+      "form": null,
+      "synonyms": [
+        "killing"
+      ],
+      "ipa": "/ˈmɜːrdər/"
+    },
+    "singular": {
+      "lemma": "singular",
+      "pos": "adjective",
+      "ko": "기이한, 특이한",
+      "form": null,
+      "synonyms": [
+        "strange",
+        "peculiar"
+      ],
+      "ipa": "/ˈsɪŋɡjələr/"
+    },
+    "tragedy": {
+      "lemma": "tragedy",
+      "pos": "noun",
+      "ko": "비극",
+      "form": null,
+      "synonyms": [
+        "disaster"
+      ],
+      "ipa": "/ˈtrædʒədi/"
+    },
+    "atkinson": {
+      "lemma": "Atkinson",
+      "pos": "proper-noun",
+      "ko": "앳킨슨 (사람의 성)",
+      "form": null,
+      "ipa": "/ˈætkənsən/"
+    },
+    "brothers": {
+      "lemma": "brother",
+      "pos": "noun",
+      "ko": "형제",
+      "form": "복수형",
+      "ipa": "/ˈbrʌðərz/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "trincomalee": {
+      "lemma": "Trincomalee",
+      "pos": "proper-noun",
+      "ko": "트링코말리 (스리랑카의 항구 도시)",
+      "form": null,
+      "ipa": "/trɪŋˈkoʊməli/"
+    },
+    "finally": {
+      "lemma": "finally",
+      "pos": "adverb",
+      "ko": "마지막으로",
+      "form": null,
+      "synonyms": [
+        "lastly"
+      ],
+      "ipa": "/ˈfaɪnəli/"
+    },
+    "mission": {
+      "lemma": "mission",
+      "pos": "noun",
+      "ko": "임무",
+      "form": null,
+      "synonyms": [
+        "task",
+        "assignment"
+      ],
+      "ipa": "/ˈmɪʃən/"
+    },
+    "accomplished": {
+      "lemma": "accomplish",
+      "pos": "verb",
+      "ko": "이루다, 해내다",
+      "form": "과거분사",
+      "synonyms": [
+        "achieved",
+        "completed"
+      ],
+      "ipa": "/əˈkɑːmplɪʃt/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "synonyms": [
+        "very"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "delicately": {
+      "lemma": "delicately",
+      "pos": "adverb",
+      "ko": "섬세하게, 신중하게",
+      "form": null,
+      "synonyms": [
+        "tactfully",
+        "carefully"
+      ],
+      "ipa": "/ˈdɛləkətli/"
+    },
+    "successfully": {
+      "lemma": "successfully",
+      "pos": "adverb",
+      "ko": "성공적으로",
+      "form": null,
+      "ipa": "/səkˈsɛsfəli/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~를 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "reigning": {
+      "lemma": "reigning",
+      "pos": "adjective",
+      "ko": "군림하는, 재위 중인",
+      "form": null,
+      "synonyms": [
+        "ruling"
+      ],
+      "ipa": "/ˈreɪnɪŋ/"
+    },
+    "family": {
+      "lemma": "family",
+      "pos": "noun",
+      "ko": "가문, 일가 (왕실)",
+      "form": null,
+      "synonyms": [
+        "house",
+        "dynasty"
+      ],
+      "ipa": "/ˈfæməli/"
+    },
+    "holland": {
+      "lemma": "Holland",
+      "pos": "proper-noun",
+      "ko": "홀란드 (네덜란드)",
+      "form": null,
+      "ipa": "/ˈhɑːlənd/"
+    },
+    "beyond": {
+      "lemma": "beyond",
+      "pos": "preposition",
+      "ko": "~ 이외에는, ~을 넘어서",
+      "form": null,
+      "synonyms": [
+        "besides",
+        "apart from"
+      ],
+      "ipa": "/bɪˈɑːnd/"
+    },
+    "these": {
+      "lemma": "these",
+      "pos": "determiner",
+      "ko": "이러한 (this의 복수)",
+      "form": null,
+      "ipa": "/ðiːz/"
+    },
+    "signs": {
+      "lemma": "sign",
+      "pos": "noun",
+      "ko": "흔적, 징후",
+      "form": "복수형",
+      "synonyms": [
+        "traces",
+        "indications"
+      ],
+      "ipa": "/saɪnz/"
+    },
+    "activity": {
+      "lemma": "activity",
+      "pos": "noun",
+      "ko": "활동",
+      "form": null,
+      "synonyms": [
+        "action",
+        "work"
+      ],
+      "ipa": "/ækˈtɪvəti/"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "ko": "그러나",
+      "form": null,
+      "synonyms": [
+        "nevertheless"
+      ],
+      "ipa": "/ˌhaʊˈɛvər/"
+    },
+    "merely": {
+      "lemma": "merely",
+      "pos": "adverb",
+      "ko": "단지, 그저",
+      "form": null,
+      "synonyms": [
+        "only",
+        "simply"
+      ],
+      "ipa": "/ˈmɪrli/"
+    },
+    "shared": {
+      "lemma": "share",
+      "pos": "verb",
+      "ko": "함께 갖다, 공유하다",
+      "form": "과거형",
+      "ipa": "/ʃɛrd/"
+    },
+    "readers": {
+      "lemma": "reader",
+      "pos": "noun",
+      "ko": "독자",
+      "form": "복수형",
+      "ipa": "/ˈriːdərz/"
+    },
+    "daily": {
+      "lemma": "daily",
+      "pos": "adjective",
+      "ko": "매일의, 일간의",
+      "form": null,
+      "ipa": "/ˈdeɪli/"
+    },
+    "press": {
+      "lemma": "press",
+      "pos": "noun",
+      "ko": "신문, 언론",
+      "form": null,
+      "synonyms": [
+        "newspapers",
+        "media"
+      ],
+      "ipa": "/prɛs/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": "과거형",
+      "ipa": "/nuː/"
+    },
+    "former": {
+      "lemma": "former",
+      "pos": "adjective",
+      "ko": "예전의, 이전의",
+      "form": null,
+      "synonyms": [
+        "previous",
+        "old"
+      ],
+      "ipa": "/ˈfɔːrmər/"
+    },
+    "friend": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": null,
+      "ipa": "/frɛnd/"
+    },
+    "companion": {
+      "lemma": "companion",
+      "pos": "noun",
+      "ko": "동료, 동반자",
+      "form": null,
+      "synonyms": [
+        "partner",
+        "comrade"
+      ],
+      "ipa": "/kəmˈpænjən/"
+    }
+  }
+}
