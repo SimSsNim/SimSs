@@ -1,0 +1,1182 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-22-L2",
+  "date": "2026-12-22",
+  "level": 2,
+  "title": "Sweet Porridge",
+  "titleKo": "달콤한 죽",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy-tale"
+  ],
+  "source": {
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Margaret Hunt",
+    "year": 1884,
+    "edition": "Project Gutenberg #5314",
+    "url": "https://www.gutenberg.org/ebooks/5314",
+    "license": "public-domain",
+    "work": "Household Tales (Sweet Porridge)",
+    "excerptNote": "그림 동화 103번 'Sweet Porridge'의 뒷부분('Once on a time when the girl had gone out'부터 끝까지, 한 단락의 뒤 네 문장). 앞 이야기: 가난한 소녀가 숲에서 만난 할머니에게서, “Cook, little pot, cook”이라고 하면 달콤한 죽을 끓이고 “Stop, little pot”이라고 하면 멈추는 작은 냄비를 받았다. 144단어로 레벨 2 기준 150단어보다 조금 짧음. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/household_tales_1708_librivox/householdtales_103_grimm_128kb.mp3",
+    "mp3Low": "https://archive.org/download/household_tales_1708_librivox/householdtales_103_grimm_64kb.mp3",
+    "pageUrl": "https://librivox.org/household-tales-by-jacob-wilhelm-grimm/",
+    "reader": "Jason in Panama",
+    "durationSec": 113,
+    "startSec": 55,
+    "endSec": null,
+    "note": "Household Tales 103번 트랙. 지문은 트랙의 뒷부분이며 시작 시각은 단어 수로 어림한 값"
+  },
+  "wordCount": 144,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "옛날 어느 날 소녀가 밖에 나가고 없을 때 어머니가 말했다. “끓여라, 작은 냄비야, 끓여라.” 그러자 냄비는 정말로 죽을 끓였고 어머니는 배부를 때까지 먹었다. 그런 다음 냄비가 그만 끓이기를 바랐지만, 멈추게 하는 말을 알지 못했다. 그래서 냄비는 계속 끓였고 죽은 가장자리를 넘쳐 올라왔다. 그래도 여전히 계속 끓여서 부엌과 온 집 안이 가득 차고, 그다음에는 옆집이, 그다음에는 온 거리가 가득 찼다. 마치 온 세상의 배고픔을 채워 주고 싶어 하는 것 같았다. 그야말로 큰 난리가 났지만, 아무도 어떻게 멈추는지 몰랐다. 마침내 단 한 집만 남았을 때 아이가 집에 돌아와 그저 “멈춰라, 작은 냄비야” 하고 말하자, 냄비는 멈추고 끓이기를 그만두었다. 그리고 마을로 돌아가고 싶은 사람은 누구나 죽을 먹어서 길을 내며 돌아가야 했다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Once on a time when the girl had gone out, her mother said, “Cook, little pot, cook.”",
+      "ko": "옛날 어느 날 소녀가 밖에 나가고 없을 때 어머니가 말했다. “끓여라, 작은 냄비야, 끓여라.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "And it did cook and she ate till she was satisfied, and then she wanted the pot to stop cooking, but did not know the word.",
+      "ko": "그러자 냄비는 정말로 죽을 끓였고 어머니는 배부를 때까지 먹었다. 그런 다음 냄비가 그만 끓이기를 바랐지만, 멈추게 하는 말을 알지 못했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "So it went on cooking and the porridge rose over the edge, and still it cooked on until the kitchen and whole house were full, and then the next house, and then the whole street, just as if it wanted to satisfy the hunger of the whole world, and there was the greatest distress, but no one knew how to stop it.",
+      "ko": "그래서 냄비는 계속 끓였고 죽은 가장자리를 넘쳐 올라왔다. 그래도 여전히 계속 끓여서 부엌과 온 집 안이 가득 차고, 그다음에는 옆집이, 그다음에는 온 거리가 가득 찼다. 마치 온 세상의 배고픔을 채워 주고 싶어 하는 것 같았다. 그야말로 큰 난리가 났지만, 아무도 어떻게 멈추는지 몰랐다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "At last when only one single house remained, the child came home and just said, “Stop, little pot,” and it stopped and gave up cooking, and whosoever wished to return to the town had to eat his way back.",
+      "ko": "마침내 단 한 집만 남았을 때 아이가 집에 돌아와 그저 “멈춰라, 작은 냄비야” 하고 말하자, 냄비는 멈추고 끓이기를 그만두었다. 그리고 마을로 돌아가고 싶은 사람은 누구나 죽을 먹어서 길을 내며 돌아가야 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "satisfied",
+      "pos": "adjective",
+      "meaningKo": "만족한, 배부른",
+      "ipa": "/ˈsætɪsˌfaɪd/",
+      "synonyms": [
+        "content",
+        "full"
+      ],
+      "matchText": "satisfied",
+      "sentenceId": "s2",
+      "example": {
+        "en": "I ate two bowls and felt satisfied.",
+        "ko": "나는 두 그릇을 먹고 배가 불렀다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "go on -ing",
+      "pos": "phrase",
+      "meaningKo": "계속 ~하다",
+      "ipa": "/ɡoʊ ɑːn/",
+      "synonyms": [
+        "continue",
+        "keep"
+      ],
+      "matchText": "went on cooking",
+      "sentenceId": "s3",
+      "example": {
+        "en": "He went on talking for an hour.",
+        "ko": "그는 한 시간 동안 계속 말했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "distress",
+      "pos": "noun",
+      "meaningKo": "곤경, 고통",
+      "ipa": "/dɪˈstrɛs/",
+      "synonyms": [
+        "trouble",
+        "misery"
+      ],
+      "matchText": "distress",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The ship was in distress.",
+        "ko": "그 배는 조난을 당한 상태였다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "remain",
+      "pos": "verb",
+      "meaningKo": "남다, 남아 있다",
+      "ipa": "/rɪˈmeɪn/",
+      "synonyms": [
+        "stay",
+        "be left"
+      ],
+      "matchText": "remained",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Only one cookie remained on the plate.",
+        "ko": "접시에 쿠키가 하나만 남았다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "give up",
+      "pos": "phrasal-verb",
+      "meaningKo": "그만두다, 포기하다",
+      "ipa": "/ɡɪv ʌp/",
+      "synonyms": [
+        "quit",
+        "stop"
+      ],
+      "matchText": "gave up",
+      "sentenceId": "s4",
+      "example": {
+        "en": "My father gave up smoking.",
+        "ko": "아버지는 담배를 끊으셨다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "Once on a time",
+          "role": "M",
+          "sub": false,
+          "ko": "옛날 어느 날"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~할 때"
+        },
+        {
+          "text": "the girl",
+          "role": "S",
+          "sub": true,
+          "ko": "소녀가"
+        },
+        {
+          "text": "had gone",
+          "role": "V",
+          "sub": true,
+          "ko": "나가고 없었다"
+        },
+        {
+          "text": "out,",
+          "role": "M",
+          "sub": true,
+          "ko": "밖으로"
+        },
+        {
+          "text": "her mother",
+          "role": "S",
+          "sub": false,
+          "ko": "어머니가"
+        },
+        {
+          "text": "said,",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "“Cook, little pot, cook.”",
+          "role": "O",
+          "sub": false,
+          "ko": "“끓여라, 작은 냄비야, 끓여라.”"
+        }
+      ],
+      "skeleton": "her mother said, “Cook …”",
+      "explanation": "when절이 시간 배경을 만들고, 중심 문장은 her mother said이다. 따옴표 안의 말 전체가 said의 목적어 구실을 한다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "And",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러자"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "그것(냄비)은"
+        },
+        {
+          "text": "did cook",
+          "role": "V",
+          "sub": false,
+          "ko": "정말로 끓였다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "ate",
+          "role": "V",
+          "sub": false,
+          "ko": "먹었다"
+        },
+        {
+          "text": "till",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~할 때까지"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀가"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "satisfied,",
+          "role": "C",
+          "sub": true,
+          "ko": "배부른"
+        },
+        {
+          "text": "and then",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런 다음"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "wanted",
+          "role": "V",
+          "sub": false,
+          "ko": "바랐다"
+        },
+        {
+          "text": "the pot",
+          "role": "O",
+          "sub": false,
+          "ko": "냄비가"
+        },
+        {
+          "text": "to stop cooking,",
+          "role": "OC",
+          "sub": false,
+          "ko": "끓이기를 멈추기를"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "하지만"
+        },
+        {
+          "text": "did not know",
+          "role": "V",
+          "sub": false,
+          "ko": "알지 못했다"
+        },
+        {
+          "text": "the word.",
+          "role": "O",
+          "sub": false,
+          "ko": "그 말을"
+        }
+      ],
+      "skeleton": "it did cook and she ate, and she wanted the pot to stop but did not know the word",
+      "explanation": "짧은 문장 여러 개가 and와 but으로 이어진다. wanted the pot to stop은 \"want + 목적어 + to부정사\"로 \"냄비가 멈추기를 바라다\"라는 5형식이다. but 뒤에는 주어 she가 생략되었다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "want + 목적어 + to부정사",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "wanted the pot to stop cooking"
+      ],
+      "explanation": "'누가 ~하기를 바라다'는 want + 누구 + to + 동사원형으로 쓴다. 멈추는 것은 she가 아니라 the pot이다. stop 뒤의 cooking은 동명사로 '끓이는 것을 멈추다'라는 뜻이다.",
+      "example": {
+        "en": "I want you to be happy.",
+        "ko": "나는 네가 행복하기를 바란다."
+      },
+      "note": "stop to cook은 \"끓이기 위해 멈추다\"가 되어 뜻이 달라진다."
+    },
+    {
+      "id": "g2",
+      "title": "동사를 강조하는 do/did",
+      "tags": [
+        "강조"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "did cook"
+      ],
+      "explanation": "일반동사 앞에 do, does, did를 넣으면 '정말로 ~하다'라고 힘을 준다. 과거이므로 did를 쓰고 뒤에는 동사원형 cook이 온다.",
+      "example": {
+        "en": "I did lock the door!",
+        "ko": "나 정말로 문을 잠갔어!"
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "의문사 + to부정사",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "how to stop it"
+      ],
+      "explanation": "how to + 동사원형은 '~하는 방법'이라는 뜻으로 knew의 목적어가 되었다. what to do(무엇을 할지), where to go(어디로 갈지)도 같은 꼴이다.",
+      "example": {
+        "en": "Do you know how to swim?",
+        "ko": "너는 수영하는 법을 아니?"
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(once on a time) 옛날 어느 날",
+      "form": null,
+      "synonyms": [
+        "one time"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에; (go on ~ing) 계속해서",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시간",
+      "form": null,
+      "synonyms": [
+        "moment",
+        "occasion"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "girl": {
+      "lemma": "girl",
+      "pos": "noun",
+      "ko": "소녀",
+      "form": null,
+      "synonyms": [
+        "lass"
+      ],
+      "ipa": "/ɡɜːrl/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "~했었다 (과거완료); had to: ~해야 했다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "gone": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다 (go out: 외출하다)",
+      "form": "과거분사",
+      "synonyms": [
+        "left"
+      ],
+      "ipa": "/ɡɔːn/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "synonyms": [
+        "outside"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "determiner",
+      "ko": "그녀의",
+      "form": "소유격",
+      "ipa": "/hɜːr/"
+    },
+    "mother": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "어머니",
+      "form": null,
+      "synonyms": [
+        "mom"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "stated"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "cook": {
+      "lemma": "cook",
+      "pos": "verb",
+      "ko": "요리하다, (음식을) 끓이다",
+      "form": null,
+      "synonyms": [
+        "prepare",
+        "boil"
+      ],
+      "ipa": "/kʊk/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "pot": {
+      "lemma": "pot",
+      "pos": "noun",
+      "ko": "냄비, 솥",
+      "form": null,
+      "synonyms": [
+        "pan",
+        "kettle"
+      ],
+      "ipa": "/pɑːt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (냄비, 죽)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "정말로 ~했다 (강조); did not: ~하지 않았다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "ate": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": "과거형",
+      "synonyms": [
+        "consumed",
+        "dined"
+      ],
+      "ipa": "/eɪt/"
+    },
+    "till": {
+      "lemma": "till",
+      "pos": "conjunction",
+      "ko": "~할 때까지",
+      "form": null,
+      "ipa": "/tɪl/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "satisfied": {
+      "lemma": "satisfied",
+      "pos": "adjective",
+      "ko": "만족한, 배부른",
+      "form": null,
+      "synonyms": [
+        "content",
+        "full"
+      ],
+      "ipa": "/ˈsætəsˌfaɪd/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그런 다음, 그러고는",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterwards"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "wanted": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하다",
+      "form": "과거형",
+      "synonyms": [
+        "wished",
+        "desired"
+      ],
+      "ipa": "/ˈwɔːntɪd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로; ~하기를, ~하는 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "stop": {
+      "lemma": "stop",
+      "pos": "verb",
+      "ko": "멈추다",
+      "form": null,
+      "synonyms": [
+        "cease",
+        "halt"
+      ],
+      "ipa": "/stɑːp/"
+    },
+    "cooking": {
+      "lemma": "cook",
+      "pos": "verb",
+      "ko": "요리하다, 끓이다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "preparing",
+        "boiling"
+      ],
+      "ipa": "/ˈkʊkɪŋ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~하지 않다",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "word": {
+      "lemma": "word",
+      "pos": "noun",
+      "ko": "말, 단어",
+      "form": null,
+      "synonyms": [
+        "term",
+        "expression"
+      ],
+      "ipa": "/wɜːrd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": "과거형",
+      "synonyms": [
+        "moved",
+        "walked"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "porridge": {
+      "lemma": "porridge",
+      "pos": "noun",
+      "ko": "죽",
+      "form": null,
+      "synonyms": [
+        "oatmeal"
+      ],
+      "ipa": "/ˈpɔːrədʒ/"
+    },
+    "rose": {
+      "lemma": "rise",
+      "pos": "verb",
+      "ko": "올라오다, 솟다",
+      "form": "과거형",
+      "synonyms": [
+        "went up",
+        "climbed"
+      ],
+      "ipa": "/roʊz/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "~을 넘어",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "edge": {
+      "lemma": "edge",
+      "pos": "noun",
+      "ko": "가장자리",
+      "form": null,
+      "synonyms": [
+        "rim",
+        "brim"
+      ],
+      "ipa": "/ɛdʒ/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "여전히, 계속해서",
+      "form": null,
+      "synonyms": [
+        "yet",
+        "continually"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "cooked": {
+      "lemma": "cook",
+      "pos": "verb",
+      "ko": "요리하다, 끓이다",
+      "form": "과거형",
+      "synonyms": [
+        "boiled",
+        "prepared"
+      ],
+      "ipa": "/kʊkt/"
+    },
+    "until": {
+      "lemma": "until",
+      "pos": "conjunction",
+      "ko": "~할 때까지",
+      "form": null,
+      "ipa": "/ənˈtɪl/"
+    },
+    "kitchen": {
+      "lemma": "kitchen",
+      "pos": "noun",
+      "ko": "부엌",
+      "form": null,
+      "synonyms": [
+        "cookroom"
+      ],
+      "ipa": "/ˈkɪtʃən/"
+    },
+    "whole": {
+      "lemma": "whole",
+      "pos": "adjective",
+      "ko": "온, 전체의",
+      "form": null,
+      "synonyms": [
+        "entire",
+        "complete"
+      ],
+      "ipa": "/hoʊl/"
+    },
+    "house": {
+      "lemma": "house",
+      "pos": "noun",
+      "ko": "집",
+      "form": null,
+      "synonyms": [
+        "home",
+        "dwelling"
+      ],
+      "ipa": "/haʊs/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, (~에) 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/wɜːr/"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "ko": "가득 찬",
+      "form": null,
+      "synonyms": [
+        "filled",
+        "packed"
+      ],
+      "ipa": "/fʊl/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의, 옆의",
+      "form": null,
+      "synonyms": [
+        "following",
+        "neighboring"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "street": {
+      "lemma": "street",
+      "pos": "noun",
+      "ko": "거리",
+      "form": null,
+      "synonyms": [
+        "road",
+        "avenue"
+      ],
+      "ipa": "/striːt/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "꼭, 그저",
+      "form": null,
+      "synonyms": [
+        "exactly",
+        "simply"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "(as if) 마치 ~인 것처럼",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "(as if) 마치 ~인 것처럼",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "satisfy": {
+      "lemma": "satisfy",
+      "pos": "verb",
+      "ko": "채워 주다, 만족시키다",
+      "form": null,
+      "synonyms": [
+        "fulfill",
+        "fill"
+      ],
+      "ipa": "/ˈsætəsˌfaɪ/"
+    },
+    "hunger": {
+      "lemma": "hunger",
+      "pos": "noun",
+      "ko": "배고픔",
+      "form": null,
+      "synonyms": [
+        "starvation"
+      ],
+      "ipa": "/ˈhʌŋɡər/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세상",
+      "form": null,
+      "synonyms": [
+        "earth",
+        "globe"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there was) ~이 있었다",
+      "form": null,
+      "synonyms": [
+        "in existence"
+      ],
+      "ipa": "/ðɛr/"
+    },
+    "greatest": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 극심한",
+      "form": "최상급",
+      "synonyms": [
+        "biggest",
+        "utmost"
+      ],
+      "ipa": "/ˈɡreɪtəst/"
+    },
+    "distress": {
+      "lemma": "distress",
+      "pos": "noun",
+      "ko": "곤경, 고통",
+      "form": null,
+      "synonyms": [
+        "trouble",
+        "misery"
+      ],
+      "ipa": "/dɪˈstrɛs/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "(no one) 아무도 ~ 않다",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "하나의, 한",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "knew": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": "과거형",
+      "synonyms": [
+        "understood"
+      ],
+      "ipa": "/nuː/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "(how to ~) ~하는 방법",
+      "form": null,
+      "synonyms": [
+        "in what way"
+      ],
+      "ipa": "/haʊ/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at last) 마침내",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "마지막 (at last: 마침내)",
+      "form": null,
+      "synonyms": [
+        "end"
+      ],
+      "ipa": "/læst/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, 다만",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "ko": "단 하나의",
+      "form": null,
+      "synonyms": [
+        "sole",
+        "lone"
+      ],
+      "ipa": "/ˈsɪŋɡəl/"
+    },
+    "remained": {
+      "lemma": "remain",
+      "pos": "verb",
+      "ko": "남다",
+      "form": "과거형",
+      "synonyms": [
+        "stayed",
+        "was left"
+      ],
+      "ipa": "/rɪˈmeɪnd/"
+    },
+    "child": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이",
+      "form": null,
+      "synonyms": [
+        "kid"
+      ],
+      "ipa": "/tʃaɪld/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived",
+        "appeared"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "ko": "집으로",
+      "form": null,
+      "synonyms": [
+        "to one's house"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "stopped": {
+      "lemma": "stop",
+      "pos": "verb",
+      "ko": "멈추다",
+      "form": "과거형",
+      "synonyms": [
+        "ceased",
+        "halted"
+      ],
+      "ipa": "/stɑːpt/"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "(give up) 그만두다, 포기하다",
+      "form": "과거형",
+      "synonyms": [
+        "quit"
+      ],
+      "ipa": "/ɡeɪv/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(give up) 그만, 완전히",
+      "form": null,
+      "synonyms": [
+        "completely"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "whosoever": {
+      "lemma": "whosoever",
+      "pos": "pronoun",
+      "ko": "누구든지 ~하는 사람 (whoever의 옛말)",
+      "form": null,
+      "ipa": "/ˌhuːsoʊˈɛvər/"
+    },
+    "wished": {
+      "lemma": "wish",
+      "pos": "verb",
+      "ko": "바라다, 원하다",
+      "form": "과거형",
+      "synonyms": [
+        "wanted",
+        "desired"
+      ],
+      "ipa": "/wɪʃt/"
+    },
+    "return": {
+      "lemma": "return",
+      "pos": "verb",
+      "ko": "돌아가다",
+      "form": null,
+      "synonyms": [
+        "go back",
+        "come back"
+      ],
+      "ipa": "/rɪˈtɜːrn/"
+    },
+    "town": {
+      "lemma": "town",
+      "pos": "noun",
+      "ko": "마을, 읍내",
+      "form": null,
+      "synonyms": [
+        "village",
+        "city"
+      ],
+      "ipa": "/taʊn/"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": null,
+      "synonyms": [
+        "consume",
+        "devour"
+      ],
+      "ipa": "/iːt/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길",
+      "form": null,
+      "synonyms": [
+        "path",
+        "route"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "되돌아",
+      "form": null,
+      "synonyms": [
+        "in return"
+      ],
+      "ipa": "/bæk/"
+    }
+  }
+}

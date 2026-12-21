@@ -1,0 +1,1056 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-22-L1",
+  "date": "2026-12-22",
+  "level": 1,
+  "title": "The Shipwrecked Man and the Sea",
+  "titleKo": "난파한 사람과 바다",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체(이 우화에는 따로 교훈 줄이 없음). Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_four_librivox/fables_04_11_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_four_librivox/fables_04_11_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-4-fables-76-100/",
+    "reader": "Sara Schein",
+    "durationSec": 55,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 4, 11번 트랙(전체 86번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 115,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "배가 난파되어 바닷가로 떠밀려 온 한 남자가 파도와 사투를 벌인 끝에 잠이 들었다. 잠에서 깨어난 그는 바다를 몹시 원망하며 꾸짖었다. 잔잔하게 미소 짓는 수면으로 사람들을 꾀어 놓고는, 그들이 한참 바다로 나오면 사납게 덮쳐 배와 선원을 모두 파멸로 몰아넣는 배신을 저지른다는 것이었다. 바다가 여인의 모습으로 솟아올라 대답했다. \"오 뱃사람이여, 나를 탓하지 말고 바람을 탓하세요. 나는 본래 육지만큼이나 잔잔하고 안전하답니다. 하지만 바람이 돌풍과 강풍으로 나를 덮치고 후려쳐서, 내 본성이 아닌 사나움으로 몰아넣는 것이지요.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Shipwrecked Man cast up on the beach fell asleep after his struggle with the waves.",
+      "ko": "배가 난파되어 바닷가로 떠밀려 온 한 남자가 파도와 사투를 벌인 끝에 잠이 들었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "When he woke up, he bitterly reproached the Sea for its treachery in enticing men with its smooth and smiling surface, and then, when they were well embarked, turning in fury upon them and sending both ship and sailors to destruction.",
+      "ko": "잠에서 깨어난 그는 바다를 몹시 원망하며 꾸짖었다. 잔잔하게 미소 짓는 수면으로 사람들을 꾀어 놓고는, 그들이 한참 바다로 나오면 사납게 덮쳐 배와 선원을 모두 파멸로 몰아넣는 배신을 저지른다는 것이었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The Sea arose in the form of a woman, and replied, \"Lay not the blame on me, O sailor, but on the Winds.",
+      "ko": "바다가 여인의 모습으로 솟아올라 대답했다. \"오 뱃사람이여, 나를 탓하지 말고 바람을 탓하세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "By nature I am as calm and safe as the land itself: but the Winds fall upon me with their gusts and gales, and lash me into a fury that is not natural to me.\"",
+      "ko": "나는 본래 육지만큼이나 잔잔하고 안전하답니다. 하지만 바람이 돌풍과 강풍으로 나를 덮치고 후려쳐서, 내 본성이 아닌 사나움으로 몰아넣는 것이지요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "struggle",
+      "pos": "noun",
+      "meaningKo": "몸부림, 사투",
+      "ipa": "/ˈstrʌɡəl/",
+      "synonyms": [
+        "fight",
+        "battle"
+      ],
+      "matchText": "struggle",
+      "sentenceId": "s1",
+      "example": {
+        "en": "He won after a long struggle.",
+        "ko": "그는 오랜 싸움 끝에 이겼다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "reproach",
+      "pos": "verb",
+      "meaningKo": "꾸짖다, 비난하다",
+      "ipa": "/rɪˈproʊtʃ/",
+      "synonyms": [
+        "blame",
+        "scold"
+      ],
+      "matchText": "reproached",
+      "sentenceId": "s2",
+      "example": {
+        "en": "She reproached him for being late.",
+        "ko": "그녀는 늦었다고 그를 나무랐다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "entice",
+      "pos": "verb",
+      "meaningKo": "꾀다, 유혹하다",
+      "ipa": "/ɪnˈtaɪs/",
+      "synonyms": [
+        "tempt",
+        "lure"
+      ],
+      "matchText": "enticing",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The smell enticed us into the bakery.",
+        "ko": "그 냄새가 우리를 빵집으로 이끌었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "lay the blame on",
+      "pos": "idiom",
+      "meaningKo": "~에게 탓을 돌리다",
+      "ipa": "/leɪ ðə bleɪm ɑːn/",
+      "synonyms": [
+        "blame",
+        "accuse"
+      ],
+      "matchText": "Lay not the blame on",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Don't lay the blame on your brother.",
+        "ko": "네 동생 탓으로 돌리지 마라."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "by nature",
+      "pos": "phrase",
+      "meaningKo": "본래, 천성적으로",
+      "ipa": "/baɪ ˈneɪtʃər/",
+      "synonyms": [
+        "naturally",
+        "inherently"
+      ],
+      "matchText": "By nature",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Cats are curious by nature.",
+        "ko": "고양이는 천성적으로 호기심이 많다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Shipwrecked Man",
+          "role": "S",
+          "sub": false,
+          "ko": "난파한 한 남자가"
+        },
+        {
+          "text": "cast up on the beach",
+          "role": "M",
+          "sub": false,
+          "ko": "바닷가로 떠밀려 온"
+        },
+        {
+          "text": "fell",
+          "role": "V",
+          "sub": false,
+          "ko": "~하게 되었다"
+        },
+        {
+          "text": "asleep",
+          "role": "C",
+          "sub": false,
+          "ko": "잠든"
+        },
+        {
+          "text": "after his struggle with the waves.",
+          "role": "M",
+          "sub": false,
+          "ko": "파도와의 사투 뒤에"
+        }
+      ],
+      "skeleton": "A Shipwrecked Man fell asleep",
+      "explanation": "진짜 동사는 fell이다. cast는 과거형과 과거분사가 같은 모양인데, 여기서는 과거분사로 앞의 Man을 꾸며 \"떠밀려 온 남자\"가 된다. fell asleep은 \"잠들었다\"라는 뜻의 2형식(S+V+C)이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "The Sea",
+          "role": "S",
+          "sub": false,
+          "ko": "바다가"
+        },
+        {
+          "text": "arose",
+          "role": "V",
+          "sub": false,
+          "ko": "솟아올랐다"
+        },
+        {
+          "text": "in the form of a woman,",
+          "role": "M",
+          "sub": false,
+          "ko": "여인의 모습으로"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "replied,",
+          "role": "V",
+          "sub": false,
+          "ko": "대답했다"
+        },
+        {
+          "text": "\"Lay not",
+          "role": "V",
+          "sub": true,
+          "ko": "두지 마세요"
+        },
+        {
+          "text": "the blame",
+          "role": "O",
+          "sub": true,
+          "ko": "탓을"
+        },
+        {
+          "text": "on me,",
+          "role": "M",
+          "sub": true,
+          "ko": "나에게"
+        },
+        {
+          "text": "O sailor,",
+          "role": "M",
+          "sub": true,
+          "ko": "오 뱃사람이여"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "대신"
+        },
+        {
+          "text": "on the Winds.",
+          "role": "M",
+          "sub": true,
+          "ko": "바람에게"
+        }
+      ],
+      "skeleton": "The Sea arose and replied, \"Lay not the blame on me\"",
+      "explanation": "주어 The Sea에 동사 arose와 replied가 and로 이어진다. 따옴표 안은 명령문이며, not A but B(A가 아니라 B)로 on me와 on the Winds가 짝을 이룬다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "과거분사가 명사를 뒤에서 꾸미기",
+      "tags": [
+        "분사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "cast up on the beach"
+      ],
+      "explanation": "과거분사에 다른 말이 붙어 길어지면 명사 뒤에서 꾸민다. \"바닷가로 떠밀려 온\" 남자라는 뜻이다. who was가 빠졌다고 생각하면 쉽다.",
+      "example": {
+        "en": "I found a letter written in English.",
+        "ko": "나는 영어로 쓰인 편지를 발견했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "as + 형용사 + as = ~만큼 …한",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "as calm and safe as the land itself"
+      ],
+      "explanation": "두 대상이 비슷한 정도임을 말할 때 as ~ as를 쓴다. 바다가 자신을 육지와 비교해 \"육지만큼 잔잔하고 안전하다\"고 말한다.",
+      "example": {
+        "en": "My bag is as heavy as yours.",
+        "ko": "내 가방은 네 것만큼 무겁다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "옛날식 부정 명령문",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "Lay not the blame on me"
+      ],
+      "explanation": "옛 영어에서는 동사 바로 뒤에 not을 붙여 '~하지 마라'라고 했다. 지금은 Don't lay the blame on me라고 쓴다.",
+      "example": {
+        "en": "Don't be afraid of the dog.",
+        "ko": "그 개를 무서워하지 마."
+      },
+      "note": "동화나 옛글에서 Fear not(두려워 마라) 같은 표현으로 자주 만난다."
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "shipwrecked": {
+      "lemma": "shipwrecked",
+      "pos": "adjective",
+      "ko": "배가 난파된",
+      "form": null,
+      "synonyms": [
+        "wrecked",
+        "stranded"
+      ],
+      "ipa": null
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람, 남자",
+      "form": null,
+      "synonyms": [
+        "person",
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "cast": {
+      "lemma": "cast",
+      "pos": "verb",
+      "ko": "(cast up) (물가로) 밀어 올리다",
+      "form": "과거분사",
+      "synonyms": [
+        "thrown",
+        "tossed"
+      ],
+      "ipa": "/kæst/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로 (cast up: 밀어 올리다, wake up: 깨다)",
+      "form": null,
+      "synonyms": [
+        "upward"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에, ~ 위에 (lay the blame on: ~을 탓하다)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "beach": {
+      "lemma": "beach",
+      "pos": "noun",
+      "ko": "바닷가, 해변",
+      "form": null,
+      "synonyms": [
+        "shore",
+        "seaside"
+      ],
+      "ipa": "/biːtʃ/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "(fall asleep) 잠들다",
+      "form": "과거형",
+      "synonyms": [
+        "drifted",
+        "dropped"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "asleep": {
+      "lemma": "asleep",
+      "pos": "adjective",
+      "ko": "잠든",
+      "form": null,
+      "synonyms": [
+        "sleeping"
+      ],
+      "ipa": "/əˈsliːp/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~ 뒤에",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "struggle": {
+      "lemma": "struggle",
+      "pos": "noun",
+      "ko": "몸부림, 사투",
+      "form": null,
+      "synonyms": [
+        "fight",
+        "battle"
+      ],
+      "ipa": "/ˈstrʌɡəl/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "waves": {
+      "lemma": "wave",
+      "pos": "noun",
+      "ko": "파도",
+      "form": "복수형",
+      "synonyms": [
+        "breakers",
+        "swells"
+      ],
+      "ipa": "/weɪvz/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "woke": {
+      "lemma": "wake",
+      "pos": "verb",
+      "ko": "(wake up) 잠에서 깨다",
+      "form": "과거형",
+      "synonyms": [
+        "awoke",
+        "stirred"
+      ],
+      "ipa": "/woʊk/"
+    },
+    "bitterly": {
+      "lemma": "bitterly",
+      "pos": "adverb",
+      "ko": "몹시, 원망스럽게",
+      "form": null,
+      "synonyms": [
+        "harshly",
+        "angrily"
+      ],
+      "ipa": "/ˈbɪtərli/"
+    },
+    "reproached": {
+      "lemma": "reproach",
+      "pos": "verb",
+      "ko": "꾸짖다, 비난하다",
+      "form": "과거형",
+      "synonyms": [
+        "blamed",
+        "scolded"
+      ],
+      "ipa": null
+    },
+    "sea": {
+      "lemma": "sea",
+      "pos": "noun",
+      "ko": "바다",
+      "form": null,
+      "synonyms": [
+        "ocean"
+      ],
+      "ipa": "/siː/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 때문에, ~을 이유로",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "its": {
+      "lemma": "it",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": "소유격",
+      "ipa": "/ɪts/"
+    },
+    "treachery": {
+      "lemma": "treachery",
+      "pos": "noun",
+      "ko": "배신, 속임수",
+      "form": null,
+      "synonyms": [
+        "betrayal",
+        "deceit"
+      ],
+      "ipa": "/ˈtrɛtʃəri/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "enticing": {
+      "lemma": "entice",
+      "pos": "verb",
+      "ko": "꾀다, 유혹하다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "tempting",
+        "luring"
+      ],
+      "ipa": "/ɛnˈtaɪsɪŋ/"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": "복수형",
+      "synonyms": [
+        "people",
+        "humans"
+      ],
+      "ipa": "/mɛn/"
+    },
+    "smooth": {
+      "lemma": "smooth",
+      "pos": "adjective",
+      "ko": "매끄러운, 잔잔한",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "even"
+      ],
+      "ipa": "/smuːð/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "smiling": {
+      "lemma": "smiling",
+      "pos": "adjective",
+      "ko": "미소 짓는, 평온해 보이는",
+      "form": null,
+      "synonyms": [
+        "pleasant",
+        "cheerful"
+      ],
+      "ipa": "/ˈsmaɪlɪŋ/"
+    },
+    "surface": {
+      "lemma": "surface",
+      "pos": "noun",
+      "ko": "표면, 수면",
+      "form": null,
+      "synonyms": [
+        "top",
+        "face"
+      ],
+      "ipa": "/ˈsɜːrfəs/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그런 다음, 그러고는",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterwards"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~한 상태였다 (were embarked)",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "한참, 완전히",
+      "form": null,
+      "synonyms": [
+        "fully",
+        "far"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "embarked": {
+      "lemma": "embark",
+      "pos": "verb",
+      "ko": "배를 타고 떠나다",
+      "form": "과거분사",
+      "synonyms": [
+        "set sail",
+        "boarded"
+      ],
+      "ipa": "/ɛmˈbɑːrkt/"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "(turn upon) 갑자기 덤벼들다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "attacking"
+      ],
+      "ipa": "/ˈtɜːrnɪŋ/"
+    },
+    "fury": {
+      "lemma": "fury",
+      "pos": "noun",
+      "ko": "격노, 사나움",
+      "form": null,
+      "synonyms": [
+        "rage",
+        "anger"
+      ],
+      "ipa": "/ˈfjʊri/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~에게 (turn/fall upon: ~을 덮치다)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "sending": {
+      "lemma": "send",
+      "pos": "verb",
+      "ko": "보내다, (어떤 상태로) 몰아넣다",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "driving"
+      ],
+      "ipa": "/ˈsɛndɪŋ/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "conjunction",
+      "ko": "(both A and B) A와 B 둘 다",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "ship": {
+      "lemma": "ship",
+      "pos": "noun",
+      "ko": "배",
+      "form": null,
+      "synonyms": [
+        "vessel",
+        "boat"
+      ],
+      "ipa": "/ʃɪp/"
+    },
+    "sailors": {
+      "lemma": "sailor",
+      "pos": "noun",
+      "ko": "선원, 뱃사람",
+      "form": "복수형",
+      "synonyms": [
+        "seamen",
+        "mariners"
+      ],
+      "ipa": "/ˈseɪlərz/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~으로, ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "destruction": {
+      "lemma": "destruction",
+      "pos": "noun",
+      "ko": "파멸, 파괴",
+      "form": null,
+      "synonyms": [
+        "ruin"
+      ],
+      "ipa": "/dɪˈstrʌkʃən/"
+    },
+    "arose": {
+      "lemma": "arise",
+      "pos": "verb",
+      "ko": "일어나다, 솟아오르다",
+      "form": "과거형",
+      "synonyms": [
+        "rose",
+        "emerged"
+      ],
+      "ipa": "/əˈroʊz/"
+    },
+    "form": {
+      "lemma": "form",
+      "pos": "noun",
+      "ko": "모습, 형태",
+      "form": null,
+      "synonyms": [
+        "shape",
+        "figure"
+      ],
+      "ipa": "/fɔːrm/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "ko": "여자",
+      "form": null,
+      "synonyms": [
+        "lady"
+      ],
+      "ipa": "/ˈwʊmən/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "lay": {
+      "lemma": "lay",
+      "pos": "verb",
+      "ko": "(lay the blame on) ~에게 탓을 돌리다",
+      "form": null,
+      "synonyms": [
+        "put",
+        "place"
+      ],
+      "ipa": "/leɪ/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~하지 않다",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "blame": {
+      "lemma": "blame",
+      "pos": "noun",
+      "ko": "탓, 책임",
+      "form": null,
+      "synonyms": [
+        "fault",
+        "responsibility"
+      ],
+      "ipa": "/bleɪm/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "o": {
+      "lemma": "O",
+      "pos": "interjection",
+      "ko": "오 (부르는 말)",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "sailor": {
+      "lemma": "sailor",
+      "pos": "noun",
+      "ko": "선원, 뱃사람",
+      "form": null,
+      "synonyms": [
+        "seaman",
+        "mariner"
+      ],
+      "ipa": "/ˈseɪlər/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "winds": {
+      "lemma": "wind",
+      "pos": "noun",
+      "ko": "바람",
+      "form": "복수형",
+      "synonyms": [
+        "breezes",
+        "gales"
+      ],
+      "ipa": "/wɪndz/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해, (by nature) 본래",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "nature": {
+      "lemma": "nature",
+      "pos": "noun",
+      "ko": "본성, 천성",
+      "form": null,
+      "synonyms": [
+        "character"
+      ],
+      "ipa": "/ˈneɪtʃər/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재형",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/æm/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "(as ~ as) ~만큼 …한",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "calm": {
+      "lemma": "calm",
+      "pos": "adjective",
+      "ko": "잔잔한, 차분한",
+      "form": null,
+      "synonyms": [
+        "peaceful",
+        "still"
+      ],
+      "ipa": "/kɑːm/"
+    },
+    "safe": {
+      "lemma": "safe",
+      "pos": "adjective",
+      "ko": "안전한",
+      "form": null,
+      "synonyms": [
+        "secure",
+        "harmless"
+      ],
+      "ipa": "/seɪf/"
+    },
+    "land": {
+      "lemma": "land",
+      "pos": "noun",
+      "ko": "땅, 육지",
+      "form": null,
+      "synonyms": [
+        "ground",
+        "earth"
+      ],
+      "ipa": "/lænd/"
+    },
+    "itself": {
+      "lemma": "itself",
+      "pos": "pronoun",
+      "ko": "그 자체",
+      "form": null,
+      "ipa": "/ˌɪtˈsɛlf/"
+    },
+    "fall": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "(fall upon) 덮치다, 몰아치다",
+      "form": null,
+      "synonyms": [
+        "attack",
+        "strike"
+      ],
+      "ipa": "/fɔːl/"
+    },
+    "their": {
+      "lemma": "they",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "gusts": {
+      "lemma": "gust",
+      "pos": "noun",
+      "ko": "돌풍",
+      "form": "복수형",
+      "synonyms": [
+        "blasts",
+        "squalls"
+      ],
+      "ipa": "/ɡʌsts/"
+    },
+    "gales": {
+      "lemma": "gale",
+      "pos": "noun",
+      "ko": "강풍, 큰바람",
+      "form": "복수형",
+      "synonyms": [
+        "storms"
+      ],
+      "ipa": "/ɡeɪlz/"
+    },
+    "lash": {
+      "lemma": "lash",
+      "pos": "verb",
+      "ko": "후려치다, 몰아치다",
+      "form": null,
+      "synonyms": [
+        "whip",
+        "beat"
+      ],
+      "ipa": "/læʃ/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로, ~한 상태로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수 현재형",
+      "synonyms": [
+        "exists"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "natural": {
+      "lemma": "natural",
+      "pos": "adjective",
+      "ko": "타고난, 자연스러운",
+      "form": null,
+      "synonyms": [
+        "inborn",
+        "normal"
+      ],
+      "ipa": "/ˈnætʃərəl/"
+    }
+  }
+}
