@@ -1,0 +1,1289 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part7",
+  "id": "2026-12-22-L1-part7",
+  "date": "2026-12-22",
+  "level": 1,
+  "title": "Lunch with Clients",
+  "titleKo": "고객 점심 장소를 정하는 온라인 채팅",
+  "genre": "chat",
+  "tags": [
+    "TOEIC Part 7"
+  ],
+  "source": {
+    "work": "TOEIC-style practice set",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 137,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "Nina Brooks (9:12): 좋은 아침이에요, Omar, Julie. Dunmore Toys의 고객들이 목요일에 우리를 방문하는데, 점심 식사에 모시고 가고 싶어요. 사무실 근처에 좋은 곳을 아세요?"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "Omar Haddad (9:14): Lantern Grill는 어때요? 음식이 훌륭하고, 여기서 걸어서 5분밖에 안 걸려요."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "ko": "Julie Tran (9:15): 거기는 다음 달까지 수리 때문에 문을 닫아요. Pine 가에 있는 Casa Verde에는 단체를 위한 조용한 방이 있어요. 고기가 들어가지 않은 요리도 많고요."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s9",
+        "s10"
+      ],
+      "ko": "Nina Brooks (9:17): 고객 중 한 분이 채식주의자라서 딱 좋겠네요. Omar, 정오에 여섯 명으로 그 방을 예약해 주시겠어요?"
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s11",
+        "s12"
+      ],
+      "ko": "Omar Haddad (9:18): 문제없어요. 지금 바로 전화할게요."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s13",
+        "s14"
+      ],
+      "ko": "Nina Brooks (9:19): 두 분 다 고마워요. 제가 오늘 오후에 고객들에게 주소를 보낼게요."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Nina Brooks (9:12): Good morning, Omar and Julie.",
+      "ko": "Nina Brooks (9:12): 좋은 아침이에요, Omar, Julie.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Our clients from Dunmore Toys are visiting us on Thursday, and I want to take them to lunch.",
+      "ko": "Dunmore Toys의 고객들이 목요일에 우리를 방문하는데, 점심 식사에 모시고 가고 싶어요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Do you know a good place near the office?",
+      "ko": "사무실 근처에 좋은 곳을 아세요?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "Omar Haddad (9:14): How about the Lantern Grill?",
+      "ko": "Omar Haddad (9:14): Lantern Grill는 어때요?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "The food is great, and it is only a five-minute walk from here.",
+      "ko": "음식이 훌륭하고, 여기서 걸어서 5분밖에 안 걸려요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "Julie Tran (9:15): It is closed for repairs until next month.",
+      "ko": "Julie Tran (9:15): 거기는 다음 달까지 수리 때문에 문을 닫아요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "Casa Verde on Pine Street has a quiet room for groups.",
+      "ko": "Pine 가에 있는 Casa Verde에는 단체를 위한 조용한 방이 있어요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "It also has many dishes without meat.",
+      "ko": "고기가 들어가지 않은 요리도 많고요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "Nina Brooks (9:17): That sounds perfect because one of our clients is a vegetarian.",
+      "ko": "Nina Brooks (9:17): 고객 중 한 분이 채식주의자라서 딱 좋겠네요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p4",
+      "en": "Omar, could you reserve the room for six people at noon?",
+      "ko": "Omar, 정오에 여섯 명으로 그 방을 예약해 주시겠어요?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p5",
+      "en": "Omar Haddad (9:18): No problem.",
+      "ko": "Omar Haddad (9:18): 문제없어요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p5",
+      "en": "I will call them right now.",
+      "ko": "지금 바로 전화할게요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p6",
+      "en": "Nina Brooks (9:19): Thank you both.",
+      "ko": "Nina Brooks (9:19): 두 분 다 고마워요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p6",
+      "en": "I will send the address to our clients this afternoon.",
+      "ko": "제가 오늘 오후에 고객들에게 주소를 보낼게요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "client",
+      "pos": "noun",
+      "meaningKo": "고객, 의뢰인",
+      "ipa": "/ˈklaɪənt/",
+      "synonyms": [
+        "customer"
+      ],
+      "matchText": "clients",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Ms. Lee is meeting a client this morning.",
+        "ko": "Lee 씨는 오늘 아침에 고객을 만난다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "take ~ to lunch",
+      "pos": "phrase",
+      "meaningKo": "~에게 점심을 대접하다",
+      "ipa": "/teɪk tə lʌntʃ/",
+      "synonyms": [
+        "treat ~ to lunch"
+      ],
+      "matchText": "take them to lunch",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The manager took the new employees to lunch.",
+        "ko": "관리자는 신입 직원들에게 점심을 대접했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "repair",
+      "pos": "noun",
+      "meaningKo": "수리, 보수",
+      "ipa": "/rɪˈpɛr/",
+      "synonyms": [
+        "fixing",
+        "maintenance"
+      ],
+      "matchText": "repairs",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The elevator is closed for repairs today.",
+        "ko": "엘리베이터는 오늘 수리 때문에 이용할 수 없다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "vegetarian",
+      "pos": "noun",
+      "meaningKo": "채식주의자",
+      "ipa": "/ˌvɛdʒəˈtɛriən/",
+      "synonyms": [
+        "non-meat eater"
+      ],
+      "matchText": "vegetarian",
+      "sentenceId": "s9",
+      "example": {
+        "en": "The restaurant has a special menu for vegetarians.",
+        "ko": "그 식당에는 채식주의자를 위한 특별 메뉴가 있다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "reserve",
+      "pos": "verb",
+      "meaningKo": "예약하다",
+      "ipa": "/rɪˈzɜːrv/",
+      "synonyms": [
+        "book"
+      ],
+      "matchText": "reserve",
+      "sentenceId": "s10",
+      "example": {
+        "en": "I would like to reserve a table for two.",
+        "ko": "두 명 자리를 예약하고 싶습니다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "Our clients from Dunmore Toys",
+          "role": "S",
+          "ko": "Dunmore Toys의 고객들이"
+        },
+        {
+          "text": "are visiting",
+          "role": "V",
+          "ko": "방문할 예정이다"
+        },
+        {
+          "text": "us",
+          "role": "O",
+          "ko": "우리를"
+        },
+        {
+          "text": "on Thursday,",
+          "role": "M",
+          "ko": "목요일에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "ko": "그리고"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "ko": "나는"
+        },
+        {
+          "text": "want",
+          "role": "V",
+          "ko": "원한다"
+        },
+        {
+          "text": "to take them to lunch.",
+          "role": "O",
+          "ko": "그들에게 점심을 대접하는 것을"
+        }
+      ],
+      "skeleton": "Clients are visiting us, and I want to take them to lunch.",
+      "explanation": "두 문장이 and로 이어졌다. are visiting은 정해진 가까운 미래의 계획을 나타낸다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "Omar,",
+          "role": "M",
+          "ko": "Omar,"
+        },
+        {
+          "text": "could",
+          "role": "V",
+          "ko": "~해 주시겠어요"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "ko": "당신이"
+        },
+        {
+          "text": "reserve",
+          "role": "V",
+          "ko": "예약하다"
+        },
+        {
+          "text": "the room",
+          "role": "O",
+          "ko": "그 방을"
+        },
+        {
+          "text": "for six people",
+          "role": "M",
+          "ko": "여섯 명으로"
+        },
+        {
+          "text": "at noon?",
+          "role": "M",
+          "ko": "정오에"
+        }
+      ],
+      "skeleton": "Could you reserve the room?",
+      "explanation": "부탁하는 의문문이라 조동사 could가 주어 you 앞으로 나왔다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "가까운 계획을 말하는 현재진행",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "are visiting us on Thursday"
+      ],
+      "explanation": "이미 정해진 가까운 미래의 약속은 be + -ing로 말할 수 있다. on Thursday 같은 미래 시간 표현이 함께 온다.",
+      "example": {
+        "en": "We are moving to a new office next week.",
+        "ko": "우리는 다음 주에 새 사무실로 이사한다."
+      },
+      "note": "be + -ing + 미래 시간 표현 = 정해진 계획."
+    },
+    {
+      "id": "g2",
+      "title": "정중한 부탁 Could you ~?",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s10",
+      "highlight": [
+        "could you reserve"
+      ],
+      "explanation": "Could you + 동사원형 ~?은 '~해 주시겠어요?'라는 정중한 부탁이다. Can you보다 더 공손하다.",
+      "example": {
+        "en": "Could you send me the file?",
+        "ko": "그 파일을 보내 주시겠어요?"
+      },
+      "note": "채팅·이메일 지문에서 Could you 뒤에는 다음에 할 일의 단서가 자주 나온다."
+    }
+  ],
+  "glossary": {
+    "nina": {
+      "lemma": "Nina",
+      "pos": "proper-noun",
+      "ko": "니나 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈniːnə/"
+    },
+    "brooks": {
+      "lemma": "Brooks",
+      "pos": "proper-noun",
+      "ko": "브룩스 (사람 성)",
+      "form": null,
+      "ipa": "/brʊks/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은",
+      "form": null,
+      "synonyms": [
+        "great",
+        "nice"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침, 오전",
+      "form": null,
+      "synonyms": [
+        "forenoon"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "omar": {
+      "lemma": "Omar",
+      "pos": "proper-noun",
+      "ko": "오마르 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈoʊmɑr/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "julie": {
+      "lemma": "Julie",
+      "pos": "proper-noun",
+      "ko": "줄리 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈdʒuːli/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "clients": {
+      "lemma": "client",
+      "pos": "noun",
+      "ko": "고객",
+      "form": "복수형",
+      "synonyms": [
+        "customer"
+      ],
+      "ipa": "/ˈklaɪənts/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "dunmore": {
+      "lemma": "Dunmore",
+      "pos": "proper-noun",
+      "ko": "던모어 (회사 이름의 일부)",
+      "form": null,
+      "ipa": "/ˈdʌnmɔːr/"
+    },
+    "toys": {
+      "lemma": "Toys",
+      "pos": "proper-noun",
+      "ko": "토이즈 (회사 이름의 일부: 장난감)",
+      "form": null,
+      "ipa": "/tɔɪz/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(진행형) ~할 예정이다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "visiting": {
+      "lemma": "visit",
+      "pos": "verb",
+      "ko": "방문하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "come to see",
+        "call on"
+      ],
+      "ipa": "/ˈvɪzɪtɪŋ/"
+    },
+    "us": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리를",
+      "form": "목적격",
+      "ipa": "/ʌs/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에, ~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "thursday": {
+      "lemma": "Thursday",
+      "pos": "proper-noun",
+      "ko": "목요일",
+      "form": null,
+      "ipa": "/ˈθɜːrzˌdeɪ/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나, 저",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "want": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하다",
+      "form": null,
+      "synonyms": [
+        "wish",
+        "hope"
+      ],
+      "ipa": "/wɑːnt/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에, ~로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(사람을) 데려가다",
+      "form": null,
+      "synonyms": [
+        "bring",
+        "treat"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "lunch": {
+      "lemma": "lunch",
+      "pos": "noun",
+      "ko": "점심",
+      "form": null,
+      "synonyms": [
+        "midday meal"
+      ],
+      "ipa": "/lʌntʃ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(의문문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "be aware of"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "place": {
+      "lemma": "place",
+      "pos": "noun",
+      "ko": "장소, 곳",
+      "form": null,
+      "synonyms": [
+        "spot",
+        "location"
+      ],
+      "ipa": "/pleɪs/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "preposition",
+      "ko": "~ 근처에",
+      "form": null,
+      "ipa": "/nɪr/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실",
+      "form": null,
+      "synonyms": [
+        "workplace"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "haddad": {
+      "lemma": "Haddad",
+      "pos": "proper-noun",
+      "ko": "하다드 (사람 성)",
+      "form": null,
+      "ipa": "/ˈhædəd/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "(How about ~?) ~은 어때요",
+      "form": null,
+      "ipa": "/haʊ/",
+      "synonyms": [
+        "what about"
+      ]
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "(How about ~?) ~은 어때요",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "lantern": {
+      "lemma": "Lantern",
+      "pos": "proper-noun",
+      "ko": "랜턴 (식당 이름의 일부)",
+      "form": null,
+      "ipa": "/ˈlæntərn/"
+    },
+    "grill": {
+      "lemma": "Grill",
+      "pos": "proper-noun",
+      "ko": "그릴 (식당 이름의 일부)",
+      "form": null,
+      "ipa": "/ɡrɪl/"
+    },
+    "food": {
+      "lemma": "food",
+      "pos": "noun",
+      "ko": "음식",
+      "form": null,
+      "synonyms": [
+        "meals",
+        "dishes"
+      ],
+      "ipa": "/fuːd/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/",
+      "synonyms": [
+        "exist"
+      ]
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "훌륭한",
+      "form": null,
+      "synonyms": [
+        "excellent",
+        "wonderful"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, ~만",
+      "form": null,
+      "synonyms": [
+        "just",
+        "solely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "five-minute": {
+      "lemma": "five-minute",
+      "pos": "adjective",
+      "ko": "5분의, 5분 걸리는",
+      "form": null,
+      "synonyms": [
+        "short",
+        "brief"
+      ],
+      "ipa": "/faɪv-ˈmɪnət/"
+    },
+    "walk": {
+      "lemma": "walk",
+      "pos": "noun",
+      "ko": "걷기, 걸어서 가는 거리",
+      "form": null,
+      "synonyms": [
+        "stroll"
+      ],
+      "ipa": "/wɔːk/"
+    },
+    "here": {
+      "lemma": "here",
+      "pos": "adverb",
+      "ko": "여기 (from here: 여기에서)",
+      "form": null,
+      "ipa": "/hiːr/",
+      "synonyms": [
+        "this place"
+      ]
+    },
+    "tran": {
+      "lemma": "Tran",
+      "pos": "proper-noun",
+      "ko": "트란 (사람 성)",
+      "form": null,
+      "ipa": "/træn/"
+    },
+    "closed": {
+      "lemma": "closed",
+      "pos": "adjective",
+      "ko": "문을 닫은",
+      "form": null,
+      "synonyms": [
+        "shut",
+        "not open"
+      ],
+      "ipa": "/kloʊzd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 때문에, ~을 위한",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "repairs": {
+      "lemma": "repair",
+      "pos": "noun",
+      "ko": "수리, 보수 공사",
+      "form": "복수형",
+      "synonyms": [
+        "fix",
+        "maintenance"
+      ],
+      "ipa": "/rɪˈpɛrz/"
+    },
+    "until": {
+      "lemma": "until",
+      "pos": "preposition",
+      "ko": "~까지",
+      "form": null,
+      "ipa": "/ənˈtɪl/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following",
+        "coming"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "month": {
+      "lemma": "month",
+      "pos": "noun",
+      "ko": "달, 월",
+      "form": null,
+      "ipa": "/mʌnθ/",
+      "synonyms": [
+        "four weeks"
+      ]
+    },
+    "casa": {
+      "lemma": "Casa",
+      "pos": "proper-noun",
+      "ko": "카사 (식당 이름 Casa Verde의 일부)",
+      "form": null,
+      "ipa": "/ˈkɑːsə/"
+    },
+    "verde": {
+      "lemma": "Verde",
+      "pos": "proper-noun",
+      "ko": "베르데 (식당 이름 Casa Verde의 일부)",
+      "form": null,
+      "ipa": "/ˈvɜːrdi/"
+    },
+    "pine": {
+      "lemma": "Pine",
+      "pos": "proper-noun",
+      "ko": "파인 (거리 이름)",
+      "form": null,
+      "ipa": "/paɪn/"
+    },
+    "street": {
+      "lemma": "street",
+      "pos": "noun",
+      "ko": "거리, ~가",
+      "form": null,
+      "synonyms": [
+        "road",
+        "avenue"
+      ],
+      "ipa": "/striːt/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "own",
+        "offer"
+      ],
+      "ipa": "/hæz/"
+    },
+    "quiet": {
+      "lemma": "quiet",
+      "pos": "adjective",
+      "ko": "조용한",
+      "form": null,
+      "synonyms": [
+        "peaceful",
+        "calm"
+      ],
+      "ipa": "/ˈkwaɪət/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방, 실",
+      "form": null,
+      "synonyms": [
+        "space",
+        "hall"
+      ],
+      "ipa": "/ruːm/"
+    },
+    "groups": {
+      "lemma": "group",
+      "pos": "noun",
+      "ko": "단체, 무리",
+      "form": "복수형",
+      "synonyms": [
+        "party",
+        "team"
+      ],
+      "ipa": "/ɡruːps/"
+    },
+    "also": {
+      "lemma": "also",
+      "pos": "adverb",
+      "ko": "또한",
+      "form": null,
+      "synonyms": [
+        "too",
+        "as well"
+      ],
+      "ipa": "/ˈɔːlsoʊ/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "dishes": {
+      "lemma": "dish",
+      "pos": "noun",
+      "ko": "요리",
+      "form": "복수형",
+      "synonyms": [
+        "meal",
+        "course"
+      ],
+      "ipa": "/ˈdɪʃəz/"
+    },
+    "without": {
+      "lemma": "without",
+      "pos": "preposition",
+      "ko": "~ 없이",
+      "form": null,
+      "ipa": "/wɪˈθaʊt/"
+    },
+    "meat": {
+      "lemma": "meat",
+      "pos": "noun",
+      "ko": "고기",
+      "form": null,
+      "synonyms": [
+        "beef",
+        "pork"
+      ],
+      "ipa": "/miːt/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것 (앞에 말한 내용)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "sounds": {
+      "lemma": "sound",
+      "pos": "verb",
+      "ko": "~하게 들리다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "seem"
+      ],
+      "ipa": "/saʊndz/"
+    },
+    "perfect": {
+      "lemma": "perfect",
+      "pos": "adjective",
+      "ko": "아주 알맞은, 완벽한",
+      "form": null,
+      "synonyms": [
+        "ideal",
+        "suitable"
+      ],
+      "ipa": "/pərˈfɛkt/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "한 명, 하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "vegetarian": {
+      "lemma": "vegetarian",
+      "pos": "noun",
+      "ko": "채식주의자",
+      "form": null,
+      "synonyms": [
+        "non-meat eater"
+      ],
+      "ipa": "/ˌvɛdʒəˈtɛˌriːən/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "(Could you ~?) ~해 주시겠어요",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "reserve": {
+      "lemma": "reserve",
+      "pos": "verb",
+      "ko": "예약하다",
+      "form": null,
+      "synonyms": [
+        "book",
+        "hold"
+      ],
+      "ipa": "/rɪˈzɜːrv/"
+    },
+    "six": {
+      "lemma": "six",
+      "pos": "number",
+      "ko": "6, 여섯",
+      "form": null,
+      "ipa": "/sɪks/"
+    },
+    "people": {
+      "lemma": "person",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": "복수형",
+      "synonyms": [
+        "individuals"
+      ],
+      "ipa": "/ˈpiːpəl/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (장소·시점)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "noon": {
+      "lemma": "noon",
+      "pos": "noun",
+      "ko": "정오",
+      "form": null,
+      "synonyms": [
+        "midday"
+      ],
+      "ipa": "/nuːn/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "(No problem) 문제없어요",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "problem": {
+      "lemma": "problem",
+      "pos": "noun",
+      "ko": "문제",
+      "form": null,
+      "synonyms": [
+        "issue",
+        "trouble"
+      ],
+      "ipa": "/ˈprɑːbləm/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "call": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "전화하다",
+      "form": null,
+      "synonyms": [
+        "phone",
+        "contact"
+      ],
+      "ipa": "/kɔːl/"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adverb",
+      "ko": "바로 (right now: 지금 당장)",
+      "form": null,
+      "synonyms": [
+        "just"
+      ],
+      "ipa": "/raɪt/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 지금",
+      "form": null,
+      "synonyms": [
+        "currently"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "감사하다",
+      "form": null,
+      "synonyms": [
+        "appreciate"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "both": {
+      "lemma": "both",
+      "pos": "pronoun",
+      "ko": "둘 다",
+      "form": null,
+      "ipa": "/boʊθ/"
+    },
+    "send": {
+      "lemma": "send",
+      "pos": "verb",
+      "ko": "보내다",
+      "form": null,
+      "synonyms": [
+        "mail",
+        "forward"
+      ],
+      "ipa": "/sɛnd/"
+    },
+    "address": {
+      "lemma": "address",
+      "pos": "noun",
+      "ko": "주소",
+      "form": null,
+      "synonyms": [
+        "location"
+      ],
+      "ipa": "/ˈæˌdrɛs/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "afternoon": {
+      "lemma": "afternoon",
+      "pos": "noun",
+      "ko": "오후",
+      "form": null,
+      "ipa": "/ˌæftərˈnuːn/",
+      "synonyms": [
+        "p.m."
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part7-purpose",
+      "prompt": "Why did Ms. Brooks start the online chat?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "To invite her coworkers to a party"
+        },
+        {
+          "key": "B",
+          "text": "To change the date of a meeting"
+        },
+        {
+          "key": "C",
+          "text": "To get advice on where to eat"
+        },
+        {
+          "key": "D",
+          "text": "To ask for directions to an office"
+        }
+      ],
+      "answer": "C",
+      "evidenceSentenceIds": [
+        "s2",
+        "s3"
+      ],
+      "explanationKo": "Brooks 씨는 고객에게 점심을 대접하고 싶다며 '사무실 근처에 좋은 곳을 아세요?'라고 물었다. 이것을 '어디서 먹을지 조언을 얻기 위해'로 바꿔 말한 C가 정답.",
+      "choiceNotesKo": {
+        "B": "고객이 목요일에 온다고만 했고, 날짜를 바꾸자는 말은 없다."
+      },
+      "skill": "글의 목적"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part7-detail",
+      "prompt": "What is the problem with the Lantern Grill?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "It is not open at the moment."
+        },
+        {
+          "key": "B",
+          "text": "It is far from the office."
+        },
+        {
+          "key": "C",
+          "text": "It does not have enough seats."
+        },
+        {
+          "key": "D",
+          "text": "Its prices are too high."
+        }
+      ],
+      "answer": "A",
+      "evidenceSentenceIds": [
+        "s6"
+      ],
+      "explanationKo": "Tran 씨가 'It is closed for repairs until next month(다음 달까지 수리로 문을 닫는다)'라고 했다. closed를 not open으로 바꿔 말한 A가 정답.",
+      "choiceNotesKo": {
+        "B": "걸어서 5분 거리라고 했으므로 가깝다."
+      },
+      "skill": "세부 사항(패러프레이징)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part7-inference",
+      "prompt": "What will Mr. Haddad most likely do next?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Send an address to the clients"
+        },
+        {
+          "key": "B",
+          "text": "Cook a meal without meat"
+        },
+        {
+          "key": "C",
+          "text": "Meet the clients at noon"
+        },
+        {
+          "key": "D",
+          "text": "Contact a restaurant"
+        }
+      ],
+      "answer": "D",
+      "evidenceSentenceIds": [
+        "s10",
+        "s12"
+      ],
+      "explanationKo": "Brooks 씨가 방을 예약해 달라고 하자 Haddad 씨가 'I will call them right now(지금 바로 전화할게요)'라고 했다. them은 Casa Verde 식당이므로 '식당에 연락한다'가 정답.",
+      "choiceNotesKo": {
+        "A": "주소를 보내는 사람은 Haddad 씨가 아니라 Brooks 씨다."
+      },
+      "skill": "다음에 할 일 추론"
+    }
+  ]
+}
