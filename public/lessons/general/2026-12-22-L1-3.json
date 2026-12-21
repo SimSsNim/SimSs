@@ -1,0 +1,998 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-22-L1-3",
+  "date": "2026-12-22",
+  "level": 1,
+  "title": "The Herdsman and the Lost Bull",
+  "titleKo": "소 치는 사람과 잃어버린 황소",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체(이 우화에는 따로 교훈 줄이 없음). Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_19_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_19_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-8-fables-176-200/",
+    "reader": "Desdemona",
+    "durationSec": 55,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 8, 19번 트랙(전체 194번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 115,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "소 치는 사람이 소 떼를 돌보다가, 무리 가운데 가장 좋은 소에 드는 어린 황소 한 마리가 없어진 것을 알아차렸다. 그는 곧바로 황소를 찾으러 나섰지만 찾지 못하자, 만약 도둑을 찾아내면 유피테르에게 송아지 한 마리를 제물로 바치겠다고 맹세했다. 계속 찾아다니다가 그는 덤불숲에 들어갔고, 거기서 이윽고 사자가 잃어버린 황소를 먹어 치우고 있는 것을 보았다. 두려움에 질린 그는 하늘로 두 손을 들고 외쳤다. \"위대한 유피테르여, 도둑을 찾아내면 송아지 한 마리를 바치겠다고 맹세했지요. 하지만 이제는 제가 저놈의 손아귀에서 다치지 않고 벗어나게만 해 주시면 다 자란 황소를 바치겠다고 약속합니다.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Herdsman was tending his cattle when he missed a young Bull, one of the finest of the herd.",
+      "ko": "소 치는 사람이 소 떼를 돌보다가, 무리 가운데 가장 좋은 소에 드는 어린 황소 한 마리가 없어진 것을 알아차렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "He went at once to look for him, but, meeting with no success in his search, he made a vow that, if he should discover the thief, he would sacrifice a calf to Jupiter.",
+      "ko": "그는 곧바로 황소를 찾으러 나섰지만 찾지 못하자, 만약 도둑을 찾아내면 유피테르에게 송아지 한 마리를 제물로 바치겠다고 맹세했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Continuing his search, he entered a thicket, where he presently espied a lion devouring the lost Bull.",
+      "ko": "계속 찾아다니다가 그는 덤불숲에 들어갔고, 거기서 이윽고 사자가 잃어버린 황소를 먹어 치우고 있는 것을 보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Terrified with fear, he raised his hands to heaven and cried, \"Great Jupiter, I vowed I would sacrifice a calf to thee if I should discover the thief: but now a full-grown Bull I promise thee if only I myself escape unhurt from his clutches.\"",
+      "ko": "두려움에 질린 그는 하늘로 두 손을 들고 외쳤다. \"위대한 유피테르여, 도둑을 찾아내면 송아지 한 마리를 바치겠다고 맹세했지요. 하지만 이제는 제가 저놈의 손아귀에서 다치지 않고 벗어나게만 해 주시면 다 자란 황소를 바치겠다고 약속합니다.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "tend",
+      "pos": "verb",
+      "meaningKo": "돌보다",
+      "ipa": "/tɛnd/",
+      "synonyms": [
+        "look after",
+        "mind"
+      ],
+      "matchText": "tending",
+      "sentenceId": "s1",
+      "example": {
+        "en": "He tends his garden every morning.",
+        "ko": "그는 매일 아침 정원을 돌본다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "at once",
+      "pos": "idiom",
+      "meaningKo": "곧바로, 즉시",
+      "ipa": "/æt wʌns/",
+      "synonyms": [
+        "immediately",
+        "right away"
+      ],
+      "matchText": "at once",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Please come home at once.",
+        "ko": "당장 집으로 오세요."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "make a vow",
+      "pos": "phrase",
+      "meaningKo": "맹세하다",
+      "ipa": "/meɪk ə vaʊ/",
+      "synonyms": [
+        "swear",
+        "promise"
+      ],
+      "matchText": "made a vow",
+      "sentenceId": "s2",
+      "example": {
+        "en": "They made a vow to help each other.",
+        "ko": "그들은 서로 돕겠다고 맹세했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "devour",
+      "pos": "verb",
+      "meaningKo": "게걸스럽게 먹어 치우다",
+      "ipa": "/dɪˈvaʊər/",
+      "synonyms": [
+        "eat up",
+        "gobble"
+      ],
+      "matchText": "devouring",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The hungry boy devoured the pizza.",
+        "ko": "배고픈 소년은 피자를 먹어 치웠다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "escape",
+      "pos": "verb",
+      "meaningKo": "벗어나다, 달아나다",
+      "ipa": "/ɪˈskeɪp/",
+      "synonyms": [
+        "get away",
+        "flee"
+      ],
+      "matchText": "escape",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The bird escaped from its cage.",
+        "ko": "새가 새장에서 달아났다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Herdsman",
+          "role": "S",
+          "sub": false,
+          "ko": "소 치는 사람이"
+        },
+        {
+          "text": "was tending",
+          "role": "V",
+          "sub": false,
+          "ko": "돌보고 있었다"
+        },
+        {
+          "text": "his cattle",
+          "role": "O",
+          "sub": false,
+          "ko": "자기 소 떼를"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그때"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "missed",
+          "role": "V",
+          "sub": true,
+          "ko": "없어진 것을 알았다"
+        },
+        {
+          "text": "a young Bull,",
+          "role": "O",
+          "sub": true,
+          "ko": "어린 황소 한 마리가"
+        },
+        {
+          "text": "one of the finest of the herd.",
+          "role": "M",
+          "sub": true,
+          "ko": "무리에서 가장 좋은 소 중 하나인"
+        }
+      ],
+      "skeleton": "A Herdsman was tending his cattle when he missed a Bull",
+      "explanation": "진행 중이던 일(was tending) 중간에 다른 일(missed)이 일어났다. one of the finest of the herd는 a young Bull을 다시 설명하는 동격 표현이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "Continuing his search,",
+          "role": "M",
+          "sub": false,
+          "ko": "계속 찾다가"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "entered",
+          "role": "V",
+          "sub": false,
+          "ko": "들어갔다"
+        },
+        {
+          "text": "a thicket,",
+          "role": "O",
+          "sub": false,
+          "ko": "덤불숲에"
+        },
+        {
+          "text": "where",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고 거기서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "presently",
+          "role": "M",
+          "sub": true,
+          "ko": "이윽고"
+        },
+        {
+          "text": "espied",
+          "role": "V",
+          "sub": true,
+          "ko": "보았다"
+        },
+        {
+          "text": "a lion",
+          "role": "O",
+          "sub": true,
+          "ko": "사자가"
+        },
+        {
+          "text": "devouring the lost Bull.",
+          "role": "OC",
+          "sub": true,
+          "ko": "잃어버린 황소를 먹고 있는 것을"
+        }
+      ],
+      "skeleton": "he entered a thicket, where he espied a lion",
+      "explanation": "중심 문장은 he entered a thicket이다. where는 and there(그리고 거기서)로 풀면 쉽다. espy는 see처럼 \"목적어가 ~하고 있는 것을 보다\"의 꼴로 쓰였다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Continuing ~, 분사구문",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "Continuing his search"
+      ],
+      "explanation": "문장 앞의 -ing 덩어리는 '~하면서, ~하다가'라는 뜻을 더한다. While he continued his search를 짧게 쓴 것이다.",
+      "example": {
+        "en": "Walking home, I met my teacher.",
+        "ko": "집으로 걸어가다가 나는 선생님을 만났다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "one of the + 최상급 = 가장 ~한 것 중 하나",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "one of the finest"
+      ],
+      "explanation": "'제일 좋은 하나'가 아니라 '가장 좋은 것들 중 하나'라는 뜻이다. 보통 뒤에 복수 명사가 오는데, 여기서는 bulls가 생략되었다.",
+      "example": {
+        "en": "She is one of the best singers in Korea.",
+        "ko": "그녀는 한국 최고의 가수 중 한 명이다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "관계부사 where",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "where he presently espied a lion"
+      ],
+      "explanation": "장소를 나타내는 말(a thicket) 뒤에 where를 써서 그 장소에서 일어난 일을 이어 말한다. 쉼표가 있으면 \"그리고 거기서\"로 해석한다.",
+      "example": {
+        "en": "We went to the park, where we had lunch.",
+        "ko": "우리는 공원에 갔고, 거기서 점심을 먹었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "herdsman": {
+      "lemma": "herdsman",
+      "pos": "noun",
+      "ko": "소 치는 사람, 목동",
+      "form": null,
+      "synonyms": [
+        "cowherd",
+        "herder"
+      ],
+      "ipa": null
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~하고 있었다 (진행형)",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "tending": {
+      "lemma": "tend",
+      "pos": "verb",
+      "ko": "돌보다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "minding",
+        "looking after"
+      ],
+      "ipa": "/ˈtɛndɪŋ/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "cattle": {
+      "lemma": "cattle",
+      "pos": "noun",
+      "ko": "소 떼",
+      "form": null,
+      "synonyms": [
+        "cows",
+        "livestock"
+      ],
+      "ipa": "/ˈkætəl/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "missed": {
+      "lemma": "miss",
+      "pos": "verb",
+      "ko": "없어진 것을 알아차리다",
+      "form": "과거형",
+      "synonyms": [
+        "noticed the loss of"
+      ],
+      "ipa": "/mɪst/"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "어린",
+      "form": null,
+      "synonyms": [
+        "little",
+        "youthful"
+      ],
+      "ipa": "/jʌŋ/"
+    },
+    "bull": {
+      "lemma": "bull",
+      "pos": "noun",
+      "ko": "황소",
+      "form": null,
+      "synonyms": [
+        "ox"
+      ],
+      "ipa": "/bʊl/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(one of ~) ~ 중 하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "finest": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "훌륭한, 좋은",
+      "form": "최상급",
+      "synonyms": [
+        "best",
+        "choicest"
+      ],
+      "ipa": "/ˈfaɪnəst/"
+    },
+    "herd": {
+      "lemma": "herd",
+      "pos": "noun",
+      "ko": "(가축의) 떼",
+      "form": null,
+      "synonyms": [
+        "group",
+        "drove"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": "과거형",
+      "synonyms": [
+        "moved",
+        "walked"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(at once) 곧바로",
+      "form": null,
+      "synonyms": [
+        "immediately"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게; ~하기 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(look for) 찾다",
+      "form": null,
+      "synonyms": [
+        "search",
+        "seek"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 (look for: ~을 찾다)",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "meeting": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "(meet with) 만나다, 겪다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "experiencing",
+        "finding"
+      ],
+      "ipa": "/ˈmiːtɪŋ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~으로, ~을 (meet with)",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "아무 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "success": {
+      "lemma": "success",
+      "pos": "noun",
+      "ko": "성공",
+      "form": null,
+      "synonyms": [
+        "good result"
+      ],
+      "ipa": "/səkˈsɛs/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "search": {
+      "lemma": "search",
+      "pos": "noun",
+      "ko": "찾기, 수색",
+      "form": null,
+      "synonyms": [
+        "hunt",
+        "quest"
+      ],
+      "ipa": "/sɜːrtʃ/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "만들다, 하다",
+      "form": "과거형",
+      "synonyms": [
+        "formed"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "vow": {
+      "lemma": "vow",
+      "pos": "noun",
+      "ko": "맹세, 서약",
+      "form": null,
+      "synonyms": [
+        "oath",
+        "promise"
+      ],
+      "ipa": "/vaʊ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는, ~라고 (접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "(만일) ~한다면 (if ~ should)",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "discover": {
+      "lemma": "discover",
+      "pos": "verb",
+      "ko": "찾아내다, 발견하다",
+      "form": null,
+      "synonyms": [
+        "find",
+        "detect"
+      ],
+      "ipa": "/dɪˈskʌvər/"
+    },
+    "thief": {
+      "lemma": "thief",
+      "pos": "noun",
+      "ko": "도둑",
+      "form": null,
+      "synonyms": [
+        "robber"
+      ],
+      "ipa": "/θiːf/"
+    },
+    "would": {
+      "lemma": "would",
+      "pos": "auxiliary",
+      "ko": "~하겠다, ~할 것이다",
+      "form": "will의 과거형",
+      "ipa": "/wʊd/"
+    },
+    "sacrifice": {
+      "lemma": "sacrifice",
+      "pos": "verb",
+      "ko": "제물로 바치다",
+      "form": null,
+      "synonyms": [
+        "offer up"
+      ],
+      "ipa": "/ˈsækrəˌfaɪs/"
+    },
+    "calf": {
+      "lemma": "calf",
+      "pos": "noun",
+      "ko": "송아지",
+      "form": null,
+      "synonyms": [
+        "young cow"
+      ],
+      "ipa": "/kæf/"
+    },
+    "jupiter": {
+      "lemma": "Jupiter",
+      "pos": "proper-noun",
+      "ko": "유피테르 (로마 신화의 최고신, 제우스)",
+      "form": null,
+      "ipa": "/ˈdʒuːpətər/"
+    },
+    "continuing": {
+      "lemma": "continue",
+      "pos": "verb",
+      "ko": "계속하다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "going on with"
+      ],
+      "ipa": "/kənˈtɪnjuɪŋ/"
+    },
+    "entered": {
+      "lemma": "enter",
+      "pos": "verb",
+      "ko": "들어가다",
+      "form": "과거형",
+      "synonyms": [
+        "went into"
+      ],
+      "ipa": "/ˈɛntərd/"
+    },
+    "thicket": {
+      "lemma": "thicket",
+      "pos": "noun",
+      "ko": "덤불숲",
+      "form": null,
+      "synonyms": [
+        "bushes",
+        "undergrowth"
+      ],
+      "ipa": "/ˈθɪkɪt/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "(관계부사) 그리고 거기서",
+      "form": null,
+      "synonyms": [
+        "in which place"
+      ],
+      "ipa": "/wɛr/"
+    },
+    "presently": {
+      "lemma": "presently",
+      "pos": "adverb",
+      "ko": "이윽고, 곧",
+      "form": null,
+      "synonyms": [
+        "soon",
+        "shortly"
+      ],
+      "ipa": "/ˈprɛzəntli/"
+    },
+    "espied": {
+      "lemma": "espy",
+      "pos": "verb",
+      "ko": "(문득) 보다, 발견하다",
+      "form": "과거형",
+      "synonyms": [
+        "spotted",
+        "noticed"
+      ],
+      "ipa": null
+    },
+    "lion": {
+      "lemma": "lion",
+      "pos": "noun",
+      "ko": "사자",
+      "form": null,
+      "synonyms": [
+        "big cat"
+      ],
+      "ipa": "/ˈlaɪən/"
+    },
+    "devouring": {
+      "lemma": "devour",
+      "pos": "verb",
+      "ko": "게걸스럽게 먹다",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "eating",
+        "gobbling"
+      ],
+      "ipa": "/dɪˈvaʊərɪŋ/"
+    },
+    "lost": {
+      "lemma": "lost",
+      "pos": "adjective",
+      "ko": "잃어버린",
+      "form": null,
+      "synonyms": [
+        "missing"
+      ],
+      "ipa": "/lɔːst/"
+    },
+    "terrified": {
+      "lemma": "terrified",
+      "pos": "adjective",
+      "ko": "겁에 질린",
+      "form": null,
+      "synonyms": [
+        "scared",
+        "frightened"
+      ],
+      "ipa": "/ˈtɛrəˌfaɪd/"
+    },
+    "fear": {
+      "lemma": "fear",
+      "pos": "noun",
+      "ko": "두려움",
+      "form": null,
+      "synonyms": [
+        "fright",
+        "terror"
+      ],
+      "ipa": "/fɪr/"
+    },
+    "raised": {
+      "lemma": "raise",
+      "pos": "verb",
+      "ko": "들어 올리다",
+      "form": "과거형",
+      "synonyms": [
+        "lifted"
+      ],
+      "ipa": "/reɪzd/"
+    },
+    "hands": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손",
+      "form": "복수형",
+      "synonyms": [
+        "palms"
+      ],
+      "ipa": "/hændz/"
+    },
+    "heaven": {
+      "lemma": "heaven",
+      "pos": "noun",
+      "ko": "하늘",
+      "form": null,
+      "synonyms": [
+        "sky"
+      ],
+      "ipa": "/ˈhɛvən/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "cried": {
+      "lemma": "cry",
+      "pos": "verb",
+      "ko": "외치다",
+      "form": "과거형",
+      "synonyms": [
+        "shouted",
+        "exclaimed"
+      ],
+      "ipa": "/kraɪd/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "위대한",
+      "form": null,
+      "synonyms": [
+        "mighty",
+        "grand"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "vowed": {
+      "lemma": "vow",
+      "pos": "verb",
+      "ko": "맹세하다",
+      "form": "과거형",
+      "synonyms": [
+        "swore",
+        "promised"
+      ],
+      "ipa": "/vaʊd/"
+    },
+    "thee": {
+      "lemma": "thou",
+      "pos": "pronoun",
+      "ko": "그대에게 (you의 옛말)",
+      "form": "목적격",
+      "ipa": "/ðiː/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 지금",
+      "form": null,
+      "synonyms": [
+        "at present"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "full-grown": {
+      "lemma": "full-grown",
+      "pos": "adjective",
+      "ko": "다 자란",
+      "form": null,
+      "synonyms": [
+        "adult",
+        "mature"
+      ],
+      "ipa": "/fʊl-ɡroʊn/"
+    },
+    "promise": {
+      "lemma": "promise",
+      "pos": "verb",
+      "ko": "약속하다",
+      "form": null,
+      "synonyms": [
+        "swear",
+        "pledge"
+      ],
+      "ipa": "/ˈprɑːməs/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "(if only) ~하기만 하면",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "myself": {
+      "lemma": "myself",
+      "pos": "pronoun",
+      "ko": "나 자신",
+      "form": null,
+      "ipa": "/ˌmaɪˈsɛlf/"
+    },
+    "escape": {
+      "lemma": "escape",
+      "pos": "verb",
+      "ko": "달아나다, 벗어나다",
+      "form": null,
+      "synonyms": [
+        "get away",
+        "flee"
+      ],
+      "ipa": "/ɪˈskeɪp/"
+    },
+    "unhurt": {
+      "lemma": "unhurt",
+      "pos": "adjective",
+      "ko": "다치지 않은",
+      "form": null,
+      "synonyms": [
+        "unharmed",
+        "safe"
+      ],
+      "ipa": "/ənˈhɜːrt/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "clutches": {
+      "lemma": "clutch",
+      "pos": "noun",
+      "ko": "손아귀, 움켜쥔 발톱",
+      "form": "복수형",
+      "synonyms": [
+        "grip",
+        "claws"
+      ],
+      "ipa": "/ˈklʌtʃəz/"
+    }
+  }
+}

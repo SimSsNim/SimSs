@@ -1,0 +1,1530 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-22-L2-3",
+  "date": "2026-12-22",
+  "level": 2,
+  "title": "The Nail",
+  "titleKo": "못 하나",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy-tale"
+  ],
+  "source": {
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Margaret Hunt",
+    "year": 1884,
+    "edition": "Project Gutenberg #5314",
+    "url": "https://www.gutenberg.org/ebooks/5314",
+    "license": "public-domain",
+    "work": "Household Tales (The Nail)",
+    "excerptNote": "그림 동화 184번 'The Nail'의 둘째 단락('At noon he rested in a town')부터 끝의 교훈까지(첫 단락 생략). 앞 이야기: 장에서 돈을 많이 번 상인이 해 지기 전에 집에 닿으려고, 돈이 든 가방을 말에 싣고 길을 떠났다. 215단어로 레벨 2 기준 200단어를 조금 넘음. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/household_tales_1708_librivox/householdtales_184_grimm_128kb.mp3",
+    "mp3Low": "https://archive.org/download/household_tales_1708_librivox/householdtales_184_grimm_64kb.mp3",
+    "pageUrl": "https://librivox.org/household-tales-by-jacob-wilhelm-grimm/",
+    "reader": "SaraHale",
+    "durationSec": 147,
+    "startSec": 40,
+    "endSec": null,
+    "note": "Household Tales 184번 트랙. 지문은 둘째 단락부터이며 시작 시각은 단어 수로 어림한 값"
+  },
+  "wordCount": 215,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "정오에 그는 어느 마을에서 쉬었다. 다시 길을 가려고 하자 마구간 일꾼이 말을 끌고 나와 말했다. “손님, 왼쪽 뒷발 편자에 못이 하나 없습니다.” “없는 대로 두게.” 상인이 대답했다. “아직 가야 할 6마일 동안은 편자가 틀림없이 붙어 있을 걸세. 나는 급하네.”"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "ko": "오후에 그가 다시 한 번 말에서 내려 말에게 먹이를 주게 했을 때, 마구간 일꾼이 방으로 들어와 그에게 말했다. “손님, 말의 왼쪽 뒷발에 편자가 없습니다. 제가 말을 대장장이에게 데려갈까요?” “그냥 없는 대로 두게.” 남자가 대답했다. “남은 2마일쯤은 말이 충분히 버틸 수 있네. 나는 급하네.”"
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "ko": "그는 말을 타고 나아갔지만, 머지않아 말이 절뚝거리기 시작했다. 절뚝거린 지 얼마 안 되어 비틀거리기 시작했고, 비틀거린 지 얼마 안 되어 쓰러져 다리가 부러졌다. 상인은 어쩔 수 없이 말을 그 자리에 버려두고, 가방을 풀어 등에 지고, 걸어서 집으로 가야 했다. 그리고 그는 밤이 아주 늦어서야 집에 도착했다. “저 재수 없는 못 하나가,” 그는 혼잣말을 했다. “이 모든 불행을 일으켰구나.”"
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s13"
+      ],
+      "ko": "급할수록 천천히."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "At noon he rested in a town, and when he wanted to go farther the stable-boy brought out his horse and said, “A nail is wanting, sir, in the shoe of its left hind foot.”",
+      "ko": "정오에 그는 어느 마을에서 쉬었다. 다시 길을 가려고 하자 마구간 일꾼이 말을 끌고 나와 말했다. “손님, 왼쪽 뒷발 편자에 못이 하나 없습니다.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "“Let it be wanting,” answered the merchant; “the shoe will certainly stay on for the six miles I have still to go.",
+      "ko": "“없는 대로 두게.” 상인이 대답했다. “아직 가야 할 6마일 동안은 편자가 틀림없이 붙어 있을 걸세.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "I am in a hurry.”",
+      "ko": "나는 급하네.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "In the afternoon, when he once more alighted and had his horse fed, the stable-boy went into the room to him and said, “Sir, a shoe is missing from your horse’s left hind foot.",
+      "ko": "오후에 그가 다시 한 번 말에서 내려 말에게 먹이를 주게 했을 때, 마구간 일꾼이 방으로 들어와 그에게 말했다. “손님, 말의 왼쪽 뒷발에 편자가 없습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "Shall I take him to the blacksmith?”",
+      "ko": "제가 말을 대장장이에게 데려갈까요?”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "“Let it still be wanting,” answered the man; “the horse can very well hold out for the couple of miles which remain.",
+      "ko": "“그냥 없는 대로 두게.” 남자가 대답했다. “남은 2마일쯤은 말이 충분히 버틸 수 있네.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "I am in haste.”",
+      "ko": "나는 급하네.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "He rode forth, but before long the horse began to limp.",
+      "ko": "그는 말을 타고 나아갔지만, 머지않아 말이 절뚝거리기 시작했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "It had not limped long before it began to stumble, and it had not stumbled long before it fell down and broke its leg.",
+      "ko": "절뚝거린 지 얼마 안 되어 비틀거리기 시작했고, 비틀거린 지 얼마 안 되어 쓰러져 다리가 부러졌다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p3",
+      "en": "The merchant was forced to leave the horse where it was, and unbuckle the trunk, take it on his back, and go home on foot.",
+      "ko": "상인은 어쩔 수 없이 말을 그 자리에 버려두고, 가방을 풀어 등에 지고, 걸어서 집으로 가야 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p3",
+      "en": "And there he did not arrive until quite late at night.",
+      "ko": "그리고 그는 밤이 아주 늦어서야 집에 도착했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p3",
+      "en": "“And that unlucky nail,” said he to himself, “has caused all this disaster.”",
+      "ko": "“저 재수 없는 못 하나가,” 그는 혼잣말을 했다. “이 모든 불행을 일으켰구나.”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p4",
+      "en": "Hasten slowly.",
+      "ko": "급할수록 천천히.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "in a hurry",
+      "pos": "idiom",
+      "meaningKo": "급한, 서둘러",
+      "ipa": "/ɪn ə ˈhɜːri/",
+      "synonyms": [
+        "in haste",
+        "rushed"
+      ],
+      "matchText": "in a hurry",
+      "sentenceId": "s3",
+      "example": {
+        "en": "I can't talk now. I'm in a hurry.",
+        "ko": "지금은 말할 수 없어. 급하거든."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "missing",
+      "pos": "adjective",
+      "meaningKo": "없어진, 빠진",
+      "ipa": "/ˈmɪsɪŋ/",
+      "synonyms": [
+        "lost",
+        "absent"
+      ],
+      "matchText": "missing",
+      "sentenceId": "s4",
+      "example": {
+        "en": "One button is missing from my shirt.",
+        "ko": "내 셔츠에서 단추 하나가 없어졌다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "hold out",
+      "pos": "phrasal-verb",
+      "meaningKo": "버티다, 견디다",
+      "ipa": "/hoʊld aʊt/",
+      "synonyms": [
+        "last",
+        "endure"
+      ],
+      "matchText": "hold out",
+      "sentenceId": "s6",
+      "example": {
+        "en": "Our food will hold out for a week.",
+        "ko": "우리 식량은 일주일은 버틸 것이다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "limp",
+      "pos": "verb",
+      "meaningKo": "절뚝거리다",
+      "ipa": "/lɪmp/",
+      "synonyms": [
+        "hobble",
+        "walk lamely"
+      ],
+      "matchText": "limp",
+      "sentenceId": "s8",
+      "example": {
+        "en": "The player limped off the field.",
+        "ko": "그 선수는 절뚝거리며 경기장을 나갔다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "be forced to",
+      "pos": "phrase",
+      "meaningKo": "어쩔 수 없이 ~하다",
+      "ipa": "/bi fɔːrst tuː/",
+      "synonyms": [
+        "have to",
+        "be obliged to"
+      ],
+      "matchText": "was forced to",
+      "sentenceId": "s10",
+      "example": {
+        "en": "We were forced to cancel the trip.",
+        "ko": "우리는 어쩔 수 없이 여행을 취소했다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "He",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "rode",
+          "role": "V",
+          "sub": false,
+          "ko": "말을 타고 갔다"
+        },
+        {
+          "text": "forth,",
+          "role": "M",
+          "sub": false,
+          "ko": "앞으로"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "before long",
+          "role": "M",
+          "sub": false,
+          "ko": "머지않아"
+        },
+        {
+          "text": "the horse",
+          "role": "S",
+          "sub": false,
+          "ko": "말이"
+        },
+        {
+          "text": "began",
+          "role": "V",
+          "sub": false,
+          "ko": "시작했다"
+        },
+        {
+          "text": "to limp.",
+          "role": "O",
+          "sub": false,
+          "ko": "절뚝거리기를"
+        }
+      ],
+      "skeleton": "He rode forth, but the horse began to limp",
+      "explanation": "두 문장이 but으로 이어진 구조다. to limp는 began의 목적어로 \"절뚝거리는 것을 시작했다\"가 된다. before long은 \"오래되기 전에\", 곧 \"머지않아\"라는 숙어다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "The merchant",
+          "role": "S",
+          "sub": false,
+          "ko": "상인은"
+        },
+        {
+          "text": "was forced",
+          "role": "V",
+          "sub": false,
+          "ko": "어쩔 수 없었다"
+        },
+        {
+          "text": "to leave the horse",
+          "role": "C",
+          "sub": false,
+          "ko": "말을 두고 갈 수밖에"
+        },
+        {
+          "text": "where",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~한 자리에"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": true,
+          "ko": "그것이"
+        },
+        {
+          "text": "was,",
+          "role": "V",
+          "sub": true,
+          "ko": "있던"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "unbuckle the trunk,",
+          "role": "C",
+          "sub": false,
+          "ko": "가방을 풀고"
+        },
+        {
+          "text": "take it on his back,",
+          "role": "C",
+          "sub": false,
+          "ko": "그것을 등에 지고"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "go home on foot.",
+          "role": "C",
+          "sub": false,
+          "ko": "걸어서 집에 갈 수밖에"
+        }
+      ],
+      "skeleton": "The merchant was forced to leave …, unbuckle …, take …, and go …",
+      "explanation": "was forced to 하나에 leave, unbuckle, take, go 네 동사원형이 나란히 걸린다. where it was는 \"그것이 있던 자리에\"라는 장소의 부사절이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "had + 목적어 + 과거분사 = ~되게 하다",
+      "tags": [
+        "분사",
+        "어휘"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "had his horse fed"
+      ],
+      "explanation": "have + 목적어 + 과거분사는 '남을 시켜 ~되게 하다'라는 뜻이다. 상인이 직접 먹이를 준 것이 아니라 일꾼에게 시켰다. 말은 먹이를 '받는' 쪽이므로 과거분사 fed를 쓴다.",
+      "example": {
+        "en": "I had my hair cut yesterday.",
+        "ko": "나는 어제 머리를 잘랐다(미용사가 잘라 주었다)."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "과거완료 had + 과거분사 ~ before",
+      "tags": [
+        "시제",
+        "접속사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "had not limped long before it began to stumble"
+      ],
+      "explanation": "had not + 과거분사 + long before ~는 '~한 지 오래지 않아 …했다'라는 뜻이다. 먼저 일어난 일(limped)에 과거완료를, 나중 일(began)에 과거를 썼다.",
+      "example": {
+        "en": "I had not waited long before the bus came.",
+        "ko": "기다린 지 얼마 안 되어 버스가 왔다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "관계대명사가 생략된 문장",
+      "tags": [
+        "관계사",
+        "생략"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "the six miles I have still to go"
+      ],
+      "explanation": "six miles 뒤에 목적격 관계대명사 that(which)이 생략되었다. '내가 아직 가야 할 6마일'이라는 뜻이다. s6의 which remain은 주어 구실을 하므로 which를 생략할 수 없다.",
+      "example": {
+        "en": "This is the book I bought yesterday.",
+        "ko": "이것은 내가 어제 산 책이다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "noon": {
+      "lemma": "noon",
+      "pos": "noun",
+      "ko": "정오, 한낮",
+      "form": null,
+      "synonyms": [
+        "midday"
+      ],
+      "ipa": "/nuːn/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "rested": {
+      "lemma": "rest",
+      "pos": "verb",
+      "ko": "쉬다",
+      "form": "과거형",
+      "synonyms": [
+        "relaxed",
+        "paused"
+      ],
+      "ipa": "/ˈrɛstəd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "한, 하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "town": {
+      "lemma": "town",
+      "pos": "noun",
+      "ko": "마을, 읍내",
+      "form": null,
+      "synonyms": [
+        "village",
+        "city"
+      ],
+      "ipa": "/taʊn/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "wanted": {
+      "lemma": "want",
+      "pos": "verb",
+      "ko": "원하다",
+      "form": "과거형",
+      "synonyms": [
+        "wished",
+        "desired"
+      ],
+      "ipa": "/ˈwɔːntɪd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게; ~하기 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "synonyms": [
+        "travel",
+        "move"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "farther": {
+      "lemma": "far",
+      "pos": "adverb",
+      "ko": "더 멀리",
+      "form": "비교급",
+      "synonyms": [
+        "further"
+      ],
+      "ipa": "/ˈfɑːrðər/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "stable-boy": {
+      "lemma": "stable-boy",
+      "pos": "noun",
+      "ko": "마구간 일꾼",
+      "form": null,
+      "synonyms": [
+        "groom"
+      ],
+      "ipa": "/ˈsteɪbəl-bɔɪ/"
+    },
+    "brought": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "데려오다 (bring out: 끌어내다)",
+      "form": "과거형",
+      "synonyms": [
+        "led",
+        "fetched"
+      ],
+      "ipa": "/brɔːt/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로; (hold out) 끝까지",
+      "form": null,
+      "synonyms": [
+        "outside"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "horse": {
+      "lemma": "horse",
+      "pos": "noun",
+      "ko": "말",
+      "form": null,
+      "synonyms": [
+        "steed"
+      ],
+      "ipa": "/hɔːrs/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "stated"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "nail": {
+      "lemma": "nail",
+      "pos": "noun",
+      "ko": "못",
+      "form": null,
+      "synonyms": [
+        "spike",
+        "pin"
+      ],
+      "ipa": "/neɪl/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수 현재형",
+      "synonyms": [
+        "exists"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "wanting": {
+      "lemma": "wanting",
+      "pos": "adjective",
+      "ko": "없는, 모자란",
+      "form": null,
+      "synonyms": [
+        "missing",
+        "lacking"
+      ],
+      "ipa": "/ˈwɑːntɪŋ/"
+    },
+    "sir": {
+      "lemma": "sir",
+      "pos": "noun",
+      "ko": "나리, 손님 (남자를 높여 부르는 말)",
+      "form": null,
+      "synonyms": [
+        "mister"
+      ],
+      "ipa": "/sɜːr/"
+    },
+    "shoe": {
+      "lemma": "shoe",
+      "pos": "noun",
+      "ko": "편자(말굽), 신발",
+      "form": null,
+      "synonyms": [
+        "horseshoe"
+      ],
+      "ipa": "/ʃuː/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "its": {
+      "lemma": "it",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": "소유격",
+      "ipa": "/ɪts/"
+    },
+    "left": {
+      "lemma": "left",
+      "pos": "adjective",
+      "ko": "왼쪽의",
+      "form": null,
+      "synonyms": [
+        "left-hand"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "hind": {
+      "lemma": "hind",
+      "pos": "adjective",
+      "ko": "(동물 다리가) 뒤쪽의",
+      "form": null,
+      "synonyms": [
+        "back",
+        "rear"
+      ],
+      "ipa": "/haɪnd/"
+    },
+    "foot": {
+      "lemma": "foot",
+      "pos": "noun",
+      "ko": "발",
+      "form": null,
+      "synonyms": [
+        "hoof"
+      ],
+      "ipa": "/fʊt/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 두다",
+      "form": null,
+      "synonyms": [
+        "allow",
+        "permit"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, ~인 상태이다",
+      "form": null,
+      "synonyms": [
+        "exist",
+        "remain"
+      ],
+      "ipa": "/biː/"
+    },
+    "answered": {
+      "lemma": "answer",
+      "pos": "verb",
+      "ko": "대답하다",
+      "form": "과거형",
+      "synonyms": [
+        "replied",
+        "responded"
+      ],
+      "ipa": "/ˈænsərd/"
+    },
+    "merchant": {
+      "lemma": "merchant",
+      "pos": "noun",
+      "ko": "상인",
+      "form": null,
+      "synonyms": [
+        "trader",
+        "dealer"
+      ],
+      "ipa": "/ˈmɜːrtʃənt/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "certainly": {
+      "lemma": "certainly",
+      "pos": "adverb",
+      "ko": "틀림없이",
+      "form": null,
+      "synonyms": [
+        "surely",
+        "definitely"
+      ],
+      "ipa": "/ˈsɜːrtənli/"
+    },
+    "stay": {
+      "lemma": "stay",
+      "pos": "verb",
+      "ko": "그대로 있다 (stay on: 붙어 있다)",
+      "form": null,
+      "synonyms": [
+        "remain",
+        "keep"
+      ],
+      "ipa": "/steɪ/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에; (stay on) 붙어서; (on foot) 걸어서",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 동안, ~에 걸쳐",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "six": {
+      "lemma": "six",
+      "pos": "number",
+      "ko": "여섯",
+      "form": null,
+      "ipa": "/sɪks/"
+    },
+    "miles": {
+      "lemma": "mile",
+      "pos": "noun",
+      "ko": "마일 (약 1.6km)",
+      "form": "복수형",
+      "synonyms": [
+        "distance units"
+      ],
+      "ipa": "/maɪlz/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(have to) ~해야 한다",
+      "form": null,
+      "synonyms": [
+        "need",
+        "must"
+      ],
+      "ipa": "/hæv/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "여전히, 아직도",
+      "form": null,
+      "synonyms": [
+        "yet"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "1인칭 단수 현재형",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/æm/"
+    },
+    "hurry": {
+      "lemma": "hurry",
+      "pos": "noun",
+      "ko": "서두름, 급함",
+      "form": null,
+      "synonyms": [
+        "rush",
+        "haste"
+      ],
+      "ipa": "/ˈhɜːri/"
+    },
+    "afternoon": {
+      "lemma": "afternoon",
+      "pos": "noun",
+      "ko": "오후",
+      "form": null,
+      "synonyms": [
+        "later part of the day"
+      ],
+      "ipa": "/ˌæftərˈnuːn/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(once more) 다시 한 번",
+      "form": null,
+      "synonyms": [
+        "again"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더 (once more: 다시 한 번)",
+      "form": null,
+      "synonyms": [
+        "again"
+      ],
+      "ipa": "/mɔːr/"
+    },
+    "alighted": {
+      "lemma": "alight",
+      "pos": "verb",
+      "ko": "(말·탈것에서) 내리다",
+      "form": "과거형",
+      "synonyms": [
+        "dismounted",
+        "got off"
+      ],
+      "ipa": null
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(have + 목적어 + 과거분사) ~하게 하다; had+과거분사: 과거완료",
+      "form": "과거형",
+      "synonyms": [
+        "got"
+      ],
+      "ipa": "/hæd/"
+    },
+    "fed": {
+      "lemma": "feed",
+      "pos": "verb",
+      "ko": "먹이를 주다",
+      "form": "과거분사",
+      "synonyms": [
+        "given food",
+        "nourished"
+      ],
+      "ipa": "/fɛd/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": "과거형",
+      "synonyms": [
+        "moved",
+        "walked"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로, ~한 상태로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방",
+      "form": null,
+      "synonyms": [
+        "chamber"
+      ],
+      "ipa": "/ruːm/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "missing": {
+      "lemma": "missing",
+      "pos": "adjective",
+      "ko": "없어진, 빠진",
+      "form": null,
+      "synonyms": [
+        "lost",
+        "absent"
+      ],
+      "ipa": "/ˈmɪsɪŋ/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "your": {
+      "lemma": "you",
+      "pos": "determiner",
+      "ko": "너의, 당신의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "horse's": {
+      "lemma": "horse",
+      "pos": "noun",
+      "ko": "말의",
+      "form": "소유격",
+      "synonyms": [
+        "steed's"
+      ],
+      "ipa": "/ˈhɔːrsəz/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "(제가) ~할까요?",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "가져가다; (시간이) 걸리다",
+      "form": null,
+      "synonyms": [
+        "carry",
+        "bring"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "blacksmith": {
+      "lemma": "blacksmith",
+      "pos": "noun",
+      "ko": "대장장이",
+      "form": null,
+      "synonyms": [
+        "smith",
+        "horseshoer"
+      ],
+      "ipa": "/ˈblækˌsmɪθ/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람, 남자",
+      "form": null,
+      "synonyms": [
+        "person",
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "(very well) 충분히, 아주",
+      "form": null,
+      "synonyms": [
+        "quite",
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "잘, 충분히",
+      "form": null,
+      "synonyms": [
+        "nicely",
+        "fully"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "hold": {
+      "lemma": "hold",
+      "pos": "verb",
+      "ko": "(hold out) 버티다, 견디다",
+      "form": null,
+      "synonyms": [
+        "last",
+        "endure"
+      ],
+      "ipa": "/hoʊld/"
+    },
+    "couple": {
+      "lemma": "couple",
+      "pos": "noun",
+      "ko": "두어 개, 둘",
+      "form": null,
+      "synonyms": [
+        "pair",
+        "few"
+      ],
+      "ipa": "/ˈkʌpəl/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "remain": {
+      "lemma": "remain",
+      "pos": "verb",
+      "ko": "남다",
+      "form": null,
+      "synonyms": [
+        "be left",
+        "stay"
+      ],
+      "ipa": "/rɪˈmeɪn/"
+    },
+    "haste": {
+      "lemma": "haste",
+      "pos": "noun",
+      "ko": "서두름, 급함",
+      "form": null,
+      "synonyms": [
+        "hurry",
+        "rush"
+      ],
+      "ipa": "/heɪst/"
+    },
+    "rode": {
+      "lemma": "ride",
+      "pos": "verb",
+      "ko": "(말을) 타고 가다",
+      "form": "과거형",
+      "synonyms": [
+        "traveled on horseback"
+      ],
+      "ipa": "/roʊd/"
+    },
+    "forth": {
+      "lemma": "forth",
+      "pos": "adverb",
+      "ko": "앞으로, 밖으로",
+      "form": null,
+      "synonyms": [
+        "forward",
+        "onward"
+      ],
+      "ipa": "/fɔːrθ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "오래 (before long: 머지않아)",
+      "form": null,
+      "synonyms": [
+        "for a while"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작하다",
+      "form": "과거형",
+      "synonyms": [
+        "started"
+      ],
+      "ipa": "/bɪˈɡæn/"
+    },
+    "limp": {
+      "lemma": "limp",
+      "pos": "verb",
+      "ko": "절뚝거리다",
+      "form": null,
+      "synonyms": [
+        "hobble"
+      ],
+      "ipa": "/lɪmp/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~하지 않다",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "limped": {
+      "lemma": "limp",
+      "pos": "verb",
+      "ko": "절뚝거리다",
+      "form": "과거분사",
+      "synonyms": [
+        "hobbled"
+      ],
+      "ipa": "/lɪmpt/"
+    },
+    "stumble": {
+      "lemma": "stumble",
+      "pos": "verb",
+      "ko": "비틀거리다, 발을 헛디디다",
+      "form": null,
+      "synonyms": [
+        "trip",
+        "stagger"
+      ],
+      "ipa": "/ˈstʌmbəl/"
+    },
+    "stumbled": {
+      "lemma": "stumble",
+      "pos": "verb",
+      "ko": "비틀거리다, 발을 헛디디다",
+      "form": "과거분사",
+      "synonyms": [
+        "tripped",
+        "staggered"
+      ],
+      "ipa": "/ˈstʌmbəld/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "쓰러지다",
+      "form": "과거형",
+      "synonyms": [
+        "collapsed",
+        "tumbled"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로, 쓰러뜨려",
+      "form": null,
+      "synonyms": [
+        "downward"
+      ],
+      "ipa": "/daʊn/"
+    },
+    "broke": {
+      "lemma": "break",
+      "pos": "verb",
+      "ko": "부러뜨리다",
+      "form": "과거형",
+      "synonyms": [
+        "fractured",
+        "snapped"
+      ],
+      "ipa": "/broʊk/"
+    },
+    "leg": {
+      "lemma": "leg",
+      "pos": "noun",
+      "ko": "다리",
+      "form": null,
+      "synonyms": [
+        "limb"
+      ],
+      "ipa": "/lɛɡ/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, (~에) 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/wɑːz/"
+    },
+    "forced": {
+      "lemma": "force",
+      "pos": "verb",
+      "ko": "(be forced to) 어쩔 수 없이 ~하다",
+      "form": "과거분사",
+      "synonyms": [
+        "compelled",
+        "obliged"
+      ],
+      "ipa": "/fɔːrst/"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "두고 가다",
+      "form": null,
+      "synonyms": [
+        "abandon"
+      ],
+      "ipa": "/liːv/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "conjunction",
+      "ko": "~한 곳에, ~한 자리에",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "unbuckle": {
+      "lemma": "unbuckle",
+      "pos": "verb",
+      "ko": "(버클·끈을) 풀다",
+      "form": null,
+      "synonyms": [
+        "unfasten",
+        "undo"
+      ],
+      "ipa": null
+    },
+    "trunk": {
+      "lemma": "trunk",
+      "pos": "noun",
+      "ko": "여행용 큰 가방, 궤짝",
+      "form": null,
+      "synonyms": [
+        "chest",
+        "case"
+      ],
+      "ipa": "/trʌŋk/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "noun",
+      "ko": "등",
+      "form": null,
+      "synonyms": [
+        "rear"
+      ],
+      "ipa": "/bæk/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "adverb",
+      "ko": "집으로",
+      "form": null,
+      "synonyms": [
+        "to one's house"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "거기에 (집에)",
+      "form": null,
+      "synonyms": [
+        "in that place"
+      ],
+      "ipa": "/ðɛr/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(did not) ~하지 않았다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "arrive": {
+      "lemma": "arrive",
+      "pos": "verb",
+      "ko": "도착하다",
+      "form": null,
+      "synonyms": [
+        "come",
+        "reach"
+      ],
+      "ipa": "/əˈraɪv/"
+    },
+    "until": {
+      "lemma": "until",
+      "pos": "preposition",
+      "ko": "~까지",
+      "form": null,
+      "ipa": "/ənˈtɪl/"
+    },
+    "quite": {
+      "lemma": "quite",
+      "pos": "adverb",
+      "ko": "꽤, 아주",
+      "form": null,
+      "synonyms": [
+        "very",
+        "rather"
+      ],
+      "ipa": "/kwaɪt/"
+    },
+    "late": {
+      "lemma": "late",
+      "pos": "adverb",
+      "ko": "늦게",
+      "form": null,
+      "synonyms": [
+        "behind time"
+      ],
+      "ipa": "/leɪt/"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "ko": "밤",
+      "form": null,
+      "synonyms": [
+        "nighttime"
+      ],
+      "ipa": "/naɪt/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "determiner",
+      "ko": "저, 그",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "unlucky": {
+      "lemma": "unlucky",
+      "pos": "adjective",
+      "ko": "재수 없는, 불운한",
+      "form": null,
+      "synonyms": [
+        "unfortunate",
+        "ill-fated"
+      ],
+      "ipa": "/ənˈlʌki/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "그 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "~했다 (현재완료)",
+      "form": "3인칭 단수 현재형",
+      "ipa": "/hæz/"
+    },
+    "caused": {
+      "lemma": "cause",
+      "pos": "verb",
+      "ko": "일으키다",
+      "form": "과거분사",
+      "synonyms": [
+        "brought about",
+        "produced"
+      ],
+      "ipa": "/kɑːzd/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "disaster": {
+      "lemma": "disaster",
+      "pos": "noun",
+      "ko": "재난, 큰 불행",
+      "form": null,
+      "synonyms": [
+        "catastrophe",
+        "calamity"
+      ],
+      "ipa": "/dɪˈzæstər/"
+    },
+    "hasten": {
+      "lemma": "hasten",
+      "pos": "verb",
+      "ko": "서두르다",
+      "form": null,
+      "synonyms": [
+        "hurry",
+        "rush"
+      ],
+      "ipa": "/ˈheɪsən/"
+    },
+    "slowly": {
+      "lemma": "slowly",
+      "pos": "adverb",
+      "ko": "천천히",
+      "form": null,
+      "synonyms": [
+        "unhurriedly",
+        "gradually"
+      ],
+      "ipa": "/ˈsloʊli/"
+    }
+  }
+}
