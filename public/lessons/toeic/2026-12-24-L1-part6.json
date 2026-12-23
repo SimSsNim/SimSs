@@ -1,0 +1,1379 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part6",
+  "id": "2026-12-24-L1-part6",
+  "date": "2026-12-24",
+  "level": 1,
+  "title": "Correction to Your December Invoice",
+  "titleKo": "12월 청구서 정정 안내",
+  "genre": "email",
+  "tags": [
+    "TOEIC Part 6"
+  ],
+  "source": {
+    "work": "TOEIC-style practice set",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2026,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 119,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "받는 사람: Carol Jensen"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "보낸 사람: Marcus Webb, Brightway 사무용품"
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "제목: 12월 청구서 정정"
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "Jensen 씨께,"
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "ko": "최근에 종이와 잉크를 주문해 주셔서 감사합니다. 안타깝게도 12월 18일에 보내 드린 청구서에서 실수를 발견했습니다. 종이 열 상자 값이 청구되었지만, 고객님은 여덟 상자만 주문하셨습니다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "정확한 총액이 적힌 새 청구서를 이 이메일에 첨부했습니다. 결제하실 때 그것을 사용해 주세요. 결제 기한은 그대로 1월 10일이니 시간은 충분합니다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s11",
+        "s12"
+      ],
+      "ko": "혼란을 드려 대단히 죄송합니다. 앞으로는 모든 청구서를 보내기 전에 더 꼼꼼히 확인하겠습니다."
+    },
+    {
+      "id": "p8",
+      "sentenceIds": [
+        "s13"
+      ],
+      "ko": "감사합니다."
+    },
+    {
+      "id": "p9",
+      "sentenceIds": [
+        "s14"
+      ],
+      "ko": "Marcus Webb"
+    },
+    {
+      "id": "p10",
+      "sentenceIds": [
+        "s15"
+      ],
+      "ko": "Brightway 사무용품 고객 서비스팀"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "To: Carol Jensen",
+      "ko": "받는 사람: Carol Jensen",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "From: Marcus Webb, Brightway Office Supplies",
+      "ko": "보낸 사람: Marcus Webb, Brightway 사무용품",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "Subject: Correction to Your December Invoice",
+      "ko": "제목: 12월 청구서 정정",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p4",
+      "en": "Dear Ms. Jensen,",
+      "ko": "Jensen 씨께,",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p5",
+      "en": "Thank you for your recent order of paper and ink.",
+      "ko": "최근에 종이와 잉크를 주문해 주셔서 감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p5",
+      "en": "Unfortunately, we found a mistake on the invoice that we sent you on December 18.",
+      "ko": "안타깝게도 12월 18일에 보내 드린 청구서에서 실수를 발견했습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p5",
+      "en": "You were charged for ten boxes of paper, but you ordered only eight.",
+      "ko": "종이 열 상자 값이 청구되었지만, 고객님은 여덟 상자만 주문하셨습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p6",
+      "en": "A new invoice with the correct total is attached to this email.",
+      "ko": "정확한 총액이 적힌 새 청구서를 이 이메일에 첨부했습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p6",
+      "en": "Please use it when you make your payment.",
+      "ko": "결제하실 때 그것을 사용해 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p6",
+      "en": "The payment is still due on January 10, so you have plenty of time.",
+      "ko": "결제 기한은 그대로 1월 10일이니 시간은 충분합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p7",
+      "en": "We are very sorry for the confusion.",
+      "ko": "혼란을 드려 대단히 죄송합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s12",
+      "paragraphId": "p7",
+      "en": "From now on, we will check every invoice more carefully before we send it.",
+      "ko": "앞으로는 모든 청구서를 보내기 전에 더 꼼꼼히 확인하겠습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s13",
+      "paragraphId": "p8",
+      "en": "Sincerely,",
+      "ko": "감사합니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s14",
+      "paragraphId": "p9",
+      "en": "Marcus Webb",
+      "ko": "Marcus Webb",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s15",
+      "paragraphId": "p10",
+      "en": "Customer Service, Brightway Office Supplies",
+      "ko": "Brightway 사무용품 고객 서비스팀",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "invoice",
+      "pos": "noun",
+      "meaningKo": "청구서, 송장",
+      "ipa": "/ˈɪnvɔɪs/",
+      "synonyms": [
+        "bill"
+      ],
+      "matchText": "invoice",
+      "sentenceId": "s6",
+      "example": {
+        "en": "Please send the invoice to our office.",
+        "ko": "청구서를 저희 사무실로 보내 주세요."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "charge",
+      "pos": "verb",
+      "meaningKo": "(요금을) 청구하다",
+      "ipa": "/tʃɑːrdʒ/",
+      "synonyms": [
+        "bill"
+      ],
+      "matchText": "charged",
+      "sentenceId": "s7",
+      "example": {
+        "en": "The hotel charged us for two nights.",
+        "ko": "호텔은 우리에게 이틀 치 요금을 청구했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "attach",
+      "pos": "verb",
+      "meaningKo": "첨부하다",
+      "ipa": "/əˈtætʃ/",
+      "synonyms": [
+        "add",
+        "include"
+      ],
+      "matchText": "attached",
+      "sentenceId": "s8",
+      "example": {
+        "en": "I attached a photo to the message.",
+        "ko": "나는 메시지에 사진을 첨부했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "due",
+      "pos": "adjective",
+      "meaningKo": "(돈을) 내야 하는, 기한이 된",
+      "ipa": "/duː/",
+      "synonyms": [
+        "payable"
+      ],
+      "matchText": "due",
+      "sentenceId": "s10",
+      "example": {
+        "en": "The rent is due on the first of the month.",
+        "ko": "집세는 매달 1일에 내야 한다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "confusion",
+      "pos": "noun",
+      "meaningKo": "혼란, 혼동",
+      "ipa": "/kənˈfjuːʒən/",
+      "synonyms": [
+        "misunderstanding",
+        "mix-up"
+      ],
+      "matchText": "confusion",
+      "sentenceId": "s11",
+      "example": {
+        "en": "The two similar names caused confusion.",
+        "ko": "비슷한 두 이름이 혼란을 일으켰다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "Unfortunately,",
+          "role": "M",
+          "ko": "안타깝게도"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "ko": "저희는"
+        },
+        {
+          "text": "found",
+          "role": "V",
+          "ko": "발견했다"
+        },
+        {
+          "text": "a mistake",
+          "role": "O",
+          "ko": "실수를"
+        },
+        {
+          "text": "on the invoice",
+          "role": "M",
+          "ko": "청구서에서"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "ko": "그것을"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "ko": "저희가",
+          "sub": true
+        },
+        {
+          "text": "sent",
+          "role": "V",
+          "ko": "보냈다",
+          "sub": true
+        },
+        {
+          "text": "you",
+          "role": "IO",
+          "ko": "고객님께",
+          "sub": true
+        },
+        {
+          "text": "on December 18.",
+          "role": "M",
+          "ko": "12월 18일에",
+          "sub": true
+        }
+      ],
+      "skeleton": "We found a mistake on the invoice.",
+      "explanation": "that we sent you on December 18이 앞의 invoice를 꾸민다. '저희가 보내 드린 청구서'라고 뒤에서부터 묶어 읽는다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "A new invoice with the correct total",
+          "role": "S",
+          "ko": "정확한 총액이 적힌 새 청구서가"
+        },
+        {
+          "text": "is attached",
+          "role": "V",
+          "ko": "첨부되어 있다"
+        },
+        {
+          "text": "to this email.",
+          "role": "M",
+          "ko": "이 이메일에"
+        }
+      ],
+      "skeleton": "A new invoice is attached.",
+      "explanation": "주어의 핵심은 invoice이고, with the correct total이 뒤에서 꾸민다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s12",
+      "chunks": [
+        {
+          "text": "From now on,",
+          "role": "M",
+          "ko": "앞으로는"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "ko": "저희는"
+        },
+        {
+          "text": "will check",
+          "role": "V",
+          "ko": "확인하겠다"
+        },
+        {
+          "text": "every invoice",
+          "role": "O",
+          "ko": "모든 청구서를"
+        },
+        {
+          "text": "more carefully",
+          "role": "M",
+          "ko": "더 꼼꼼히"
+        },
+        {
+          "text": "before",
+          "role": "CONJ",
+          "ko": "~하기 전에"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "ko": "저희가",
+          "sub": true
+        },
+        {
+          "text": "send",
+          "role": "V",
+          "ko": "보낸다",
+          "sub": true
+        },
+        {
+          "text": "it.",
+          "role": "O",
+          "ko": "그것을",
+          "sub": true
+        }
+      ],
+      "skeleton": "We will check every invoice.",
+      "explanation": "before 뒤에 '주어 + 동사'가 왔다. it은 앞의 every invoice를 가리킨다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "be charged for",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "were charged for"
+      ],
+      "explanation": "charge는 '청구하다', be charged for는 '~에 대해 요금이 청구되다'라는 뜻이다. 돈을 내는 사람이 주어이면 수동태가 된다.",
+      "example": {
+        "en": "I was charged for two coffees.",
+        "ko": "나는 커피 두 잔 값을 청구받았다."
+      },
+      "note": "고객이 주어 + charge → 대개 수동태(be charged)."
+    },
+    {
+      "id": "g2",
+      "title": "시간 접속사 when + 현재형",
+      "tags": [
+        "부사절"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "when you make your payment"
+      ],
+      "explanation": "when 뒤에는 '주어 + 동사'가 온다. 앞으로 할 일이지만 when절에서는 현재형을 쓴다.",
+      "example": {
+        "en": "Please call us when you arrive.",
+        "ko": "도착하시면 저희에게 전화해 주세요."
+      },
+      "note": "when/before/after 절에서는 미래의 일도 현재형으로 쓴다."
+    },
+    {
+      "id": "g3",
+      "title": "부사의 비교급 more + 부사",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s12",
+      "highlight": [
+        "more carefully"
+      ],
+      "explanation": "-ly로 끝나는 부사는 앞에 more를 붙여 '더 ~하게'라는 뜻을 만든다.",
+      "example": {
+        "en": "Please speak more slowly.",
+        "ko": "더 천천히 말해 주세요."
+      },
+      "note": "more 뒤가 형용사인지 부사인지는 무엇을 꾸미는지로 정한다."
+    }
+  ],
+  "glossary": {
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에; (받는 사람) ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "carol": {
+      "lemma": "Carol",
+      "pos": "proper-noun",
+      "ko": "캐럴 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈkærəl/"
+    },
+    "jensen": {
+      "lemma": "Jensen",
+      "pos": "proper-noun",
+      "ko": "젠슨 (사람 성)",
+      "form": null,
+      "ipa": "/ˈdʒɛnsən/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "(보낸 사람) ~에게서; (from now on) ~부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "marcus": {
+      "lemma": "Marcus",
+      "pos": "proper-noun",
+      "ko": "마커스 (사람 이름)",
+      "form": null,
+      "ipa": "/ˈmɑːrkəs/"
+    },
+    "webb": {
+      "lemma": "Webb",
+      "pos": "proper-noun",
+      "ko": "웹 (사람 성)",
+      "form": null,
+      "ipa": "/wɛb/"
+    },
+    "brightway": {
+      "lemma": "Brightway",
+      "pos": "proper-noun",
+      "ko": "브라이트웨이 (회사 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실",
+      "form": null,
+      "synonyms": [
+        "workplace"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "supplies": {
+      "lemma": "supply",
+      "pos": "noun",
+      "ko": "용품, 비품",
+      "form": "복수형",
+      "synonyms": [
+        "goods",
+        "materials"
+      ],
+      "ipa": "/səˈplaɪz/"
+    },
+    "subject": {
+      "lemma": "subject",
+      "pos": "noun",
+      "ko": "제목, 주제",
+      "form": null,
+      "synonyms": [
+        "topic"
+      ],
+      "ipa": "/səbˈdʒɛkt/"
+    },
+    "correction": {
+      "lemma": "correction",
+      "pos": "noun",
+      "ko": "정정, 수정",
+      "form": null,
+      "synonyms": [
+        "change",
+        "revision"
+      ],
+      "ipa": "/kəˈrɛkʃən/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의, 고객님의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "december": {
+      "lemma": "December",
+      "pos": "proper-noun",
+      "ko": "12월",
+      "form": null,
+      "ipa": "/dɪˈsɛmbər/"
+    },
+    "invoice": {
+      "lemma": "invoice",
+      "pos": "noun",
+      "ko": "청구서",
+      "form": null,
+      "synonyms": [
+        "bill"
+      ],
+      "ipa": "/ˈɪnvɔɪs/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "adjective",
+      "ko": "(편지 첫머리) ~께, 친애하는",
+      "form": null,
+      "synonyms": [
+        "respected"
+      ],
+      "ipa": "/dɪr/"
+    },
+    "ms": {
+      "lemma": "Ms.",
+      "pos": "noun",
+      "ko": "~씨 (여성 존칭)",
+      "form": "줄임말",
+      "ipa": "/mɪz/"
+    },
+    "thank": {
+      "lemma": "thank",
+      "pos": "verb",
+      "ko": "감사하다",
+      "form": null,
+      "synonyms": [
+        "show gratitude to"
+      ],
+      "ipa": "/θæŋk/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 고객님",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~에 대해, ~ 때문에",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "recent": {
+      "lemma": "recent",
+      "pos": "adjective",
+      "ko": "최근의",
+      "form": null,
+      "synonyms": [
+        "latest",
+        "new"
+      ],
+      "ipa": "/ˈriːsənt/"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "noun",
+      "ko": "주문",
+      "form": null,
+      "synonyms": [
+        "purchase"
+      ],
+      "ipa": "/ˈɔːrdər/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "paper": {
+      "lemma": "paper",
+      "pos": "noun",
+      "ko": "종이",
+      "form": null,
+      "synonyms": [
+        "printed sheet"
+      ],
+      "ipa": "/ˈpeɪpər/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "ink": {
+      "lemma": "ink",
+      "pos": "noun",
+      "ko": "잉크",
+      "form": null,
+      "synonyms": [
+        "toner"
+      ],
+      "ipa": "/ɪŋk/"
+    },
+    "unfortunately": {
+      "lemma": "unfortunately",
+      "pos": "adverb",
+      "ko": "안타깝게도, 유감스럽게도",
+      "form": null,
+      "synonyms": [
+        "sadly",
+        "regrettably"
+      ],
+      "ipa": "/ənˈfɔːrtʃənətli/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리, 저희",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "발견했다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered",
+        "noticed"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "mistake": {
+      "lemma": "mistake",
+      "pos": "noun",
+      "ko": "실수, 오류",
+      "form": null,
+      "synonyms": [
+        "error"
+      ],
+      "ipa": "/mɪˈsteɪk/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에, ~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "sent": {
+      "lemma": "send",
+      "pos": "verb",
+      "ko": "보냈다",
+      "form": "과거형",
+      "synonyms": [
+        "mailed",
+        "delivered"
+      ],
+      "ipa": "/sɛnt/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(수동태) ~되었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "charged": {
+      "lemma": "charge",
+      "pos": "verb",
+      "ko": "(요금이) 청구된",
+      "form": "과거분사",
+      "synonyms": [
+        "billed"
+      ],
+      "ipa": "/tʃɑːrdʒd/"
+    },
+    "ten": {
+      "lemma": "ten",
+      "pos": "number",
+      "ko": "10, 열",
+      "form": null,
+      "ipa": "/tɛn/"
+    },
+    "boxes": {
+      "lemma": "box",
+      "pos": "noun",
+      "ko": "상자들",
+      "form": "복수형",
+      "synonyms": [
+        "cartons",
+        "packages"
+      ],
+      "ipa": "/ˈbɑːksəz/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만, ~지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "ordered": {
+      "lemma": "order",
+      "pos": "verb",
+      "ko": "주문했다",
+      "form": "과거형",
+      "synonyms": [
+        "requested",
+        "bought"
+      ],
+      "ipa": "/ˈɔːrdərd/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "단지, ~만",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "eight": {
+      "lemma": "eight",
+      "pos": "number",
+      "ko": "8, 여덟",
+      "form": null,
+      "ipa": "/eɪt/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "latest",
+        "recent"
+      ],
+      "ipa": "/nuː/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~이 있는, ~을 가진",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "correct": {
+      "lemma": "correct",
+      "pos": "adjective",
+      "ko": "정확한, 맞는",
+      "form": null,
+      "synonyms": [
+        "right",
+        "accurate"
+      ],
+      "ipa": "/kəˈrɛkt/"
+    },
+    "total": {
+      "lemma": "total",
+      "pos": "noun",
+      "ko": "총액, 합계",
+      "form": null,
+      "synonyms": [
+        "sum"
+      ],
+      "ipa": "/ˈtoʊtəl/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(수동태) ~되어 있다; ~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "attached": {
+      "lemma": "attach",
+      "pos": "verb",
+      "ko": "첨부된",
+      "form": "과거분사",
+      "synonyms": [
+        "added",
+        "included"
+      ],
+      "ipa": "/əˈtætʃt/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "email": {
+      "lemma": "email",
+      "pos": "noun",
+      "ko": "이메일, 전자 우편",
+      "form": null,
+      "synonyms": [
+        "message"
+      ],
+      "ipa": "/iˈmeɪl/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "부디, ~해 주세요",
+      "form": null,
+      "synonyms": [
+        "kindly"
+      ],
+      "ipa": "/pliːz/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "사용하다, 이용하다",
+      "form": null,
+      "synonyms": [
+        "apply",
+        "utilize"
+      ],
+      "ipa": "/juːs/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "(결제를) 하다",
+      "form": null,
+      "synonyms": [
+        "complete"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "payment": {
+      "lemma": "payment",
+      "pos": "noun",
+      "ko": "결제, 지불",
+      "form": null,
+      "synonyms": [
+        "settlement"
+      ],
+      "ipa": "/ˈpeɪmənt/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "여전히, 아직도",
+      "form": null,
+      "synonyms": [
+        "yet",
+        "even now"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "due": {
+      "lemma": "due",
+      "pos": "adjective",
+      "ko": "(돈을) 내야 하는, 기한이 된",
+      "form": null,
+      "synonyms": [
+        "payable"
+      ],
+      "ipa": "/duː/"
+    },
+    "january": {
+      "lemma": "January",
+      "pos": "proper-noun",
+      "ko": "1월",
+      "form": null,
+      "ipa": "/ˈdʒænjuˌɛri/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지다, 있다",
+      "form": null,
+      "synonyms": [
+        "possess"
+      ],
+      "ipa": "/hæv/"
+    },
+    "plenty": {
+      "lemma": "plenty",
+      "pos": "pronoun",
+      "ko": "많음, 충분한 양",
+      "form": null,
+      "ipa": "/ˈplɛnti/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간",
+      "form": null,
+      "synonyms": [
+        "period"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우, 아주",
+      "form": null,
+      "synonyms": [
+        "extremely",
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "sorry": {
+      "lemma": "sorry",
+      "pos": "adjective",
+      "ko": "미안한, 죄송한",
+      "form": null,
+      "synonyms": [
+        "apologetic",
+        "regretful"
+      ],
+      "ipa": "/ˈsɑːri/"
+    },
+    "confusion": {
+      "lemma": "confusion",
+      "pos": "noun",
+      "ko": "혼란, 혼동",
+      "form": null,
+      "synonyms": [
+        "misunderstanding",
+        "mix-up"
+      ],
+      "ipa": "/kənˈfjuːʒən/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "noun",
+      "ko": "지금",
+      "form": null,
+      "synonyms": [
+        "the present"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "verb",
+      "ko": "확인하다, 점검하다",
+      "form": null,
+      "synonyms": [
+        "examine",
+        "review"
+      ],
+      "ipa": "/tʃɛk/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든, 하나하나의",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더, 더욱",
+      "form": null,
+      "synonyms": [
+        "to a greater degree"
+      ],
+      "ipa": "/mɔːr/"
+    },
+    "carefully": {
+      "lemma": "carefully",
+      "pos": "adverb",
+      "ko": "주의 깊게, 꼼꼼히",
+      "form": null,
+      "synonyms": [
+        "closely",
+        "thoroughly"
+      ],
+      "ipa": "/ˈkɛrfəli/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "send": {
+      "lemma": "send",
+      "pos": "verb",
+      "ko": "보내다",
+      "form": null,
+      "synonyms": [
+        "mail",
+        "forward"
+      ],
+      "ipa": "/sɛnd/"
+    },
+    "sincerely": {
+      "lemma": "sincerely",
+      "pos": "adverb",
+      "ko": "(편지 맺음말) 진심을 담아, ~드림",
+      "form": null,
+      "synonyms": [
+        "truly",
+        "respectfully"
+      ],
+      "ipa": "/sɪnˈsɪrli/"
+    },
+    "customer": {
+      "lemma": "customer",
+      "pos": "noun",
+      "ko": "고객",
+      "form": null,
+      "synonyms": [
+        "client",
+        "shopper"
+      ],
+      "ipa": "/ˈkʌstəmər/"
+    },
+    "service": {
+      "lemma": "service",
+      "pos": "noun",
+      "ko": "(고객) 서비스, 응대",
+      "form": null,
+      "synonyms": [
+        "support",
+        "assistance"
+      ],
+      "ipa": "/ˈsɜːrvəs/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s7",
+        "answerText": "were charged"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "charging"
+        },
+        {
+          "key": "B",
+          "text": "to charge"
+        },
+        {
+          "key": "C",
+          "text": "were charged"
+        },
+        {
+          "key": "D",
+          "text": "charges"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "문장에 동사가 없으므로 동사 자리이다. 고객은 돈을 '청구받는' 쪽이므로 수동태 were charged가 맞다.",
+      "choiceNotesKo": {
+        "A": "charging만으로는 문장의 동사가 될 수 없다.",
+        "D": "주어 You에는 -s가 붙은 동사를 쓰지 않는다."
+      },
+      "skill": "동사 자리와 수동태"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part6-sentence",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s8",
+        "answerText": "A new invoice with the correct total is attached to this email."
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "The boxes of ink were too heavy to carry."
+        },
+        {
+          "key": "B",
+          "text": "A new invoice with the correct total is attached to this email."
+        },
+        {
+          "key": "C",
+          "text": "You can also visit our store on the weekend."
+        },
+        {
+          "key": "D",
+          "text": "We are happy to hear that you like the printer."
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "바로 뒤 문장의 it은 '결제할 때 사용할 것'이다. 새 청구서를 첨부했다는 문장이 와야 it이 새 청구서를 가리키게 된다.",
+      "choiceNotesKo": {
+        "A": "뒤 문장의 it이 가리킬 만한 것이 없고, 청구서 실수 이야기와도 이어지지 않는다.",
+        "D": "고객이 프린터를 칭찬했다는 내용은 앞에 없다."
+      },
+      "skill": "문장 넣기(뒤 문장의 it 단서)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s10",
+        "answerText": "due"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "due"
+        },
+        {
+          "key": "B",
+          "text": "busy"
+        },
+        {
+          "key": "C",
+          "text": "narrow"
+        },
+        {
+          "key": "D",
+          "text": "heavy"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "due on + 날짜는 '~까지 내야 하는'이라는 뜻이다. 결제 기한을 말하는 문장이므로 due가 정답이다.",
+      "choiceNotesKo": {
+        "B": "busy(바쁜)는 payment(결제)를 설명할 수 없다."
+      },
+      "skill": "형용사 어휘(due)"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s11",
+        "answerText": "confusion"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "confuse"
+        },
+        {
+          "key": "B",
+          "text": "confused"
+        },
+        {
+          "key": "C",
+          "text": "confusing"
+        },
+        {
+          "key": "D",
+          "text": "confusion"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "'the + ___' 자리이고 뒤에 다른 명사가 없으므로 명사 confusion(혼란)이 정답이다.",
+      "choiceNotesKo": {
+        "C": "confusing은 형용사라서 뒤에 꾸밀 명사가 있어야 한다."
+      },
+      "skill": "명사 자리(the + ___)"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part6-word",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s12",
+        "answerText": "carefully"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "care"
+        },
+        {
+          "key": "B",
+          "text": "careful"
+        },
+        {
+          "key": "C",
+          "text": "carefully"
+        },
+        {
+          "key": "D",
+          "text": "caring"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "동사 check를 꾸미는 부사 자리이다. more carefully는 '더 꼼꼼하게'라는 뜻이다.",
+      "choiceNotesKo": {
+        "B": "형용사는 동사를 꾸밀 수 없다."
+      },
+      "skill": "부사 자리(동사 수식)"
+    }
+  ]
+}
