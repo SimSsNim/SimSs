@@ -1,0 +1,1754 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-24-L3-2",
+  "date": "2026-12-24",
+  "level": 3,
+  "title": "Alice's Adventures in Wonderland: Down the Rabbit-Hole",
+  "titleKo": "이상한 나라의 앨리스: 토끼 굴 아래로",
+  "genre": "fairy-tale",
+  "tags": [
+    "Lewis Carroll",
+    "Alice",
+    "fantasy",
+    "children's literature"
+  ],
+  "source": {
+    "work": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "translator": null,
+    "year": 1865,
+    "edition": "Project Gutenberg #11",
+    "url": "https://www.gutenberg.org/ebooks/11",
+    "license": "public-domain",
+    "excerptNote": "장편 동화 『이상한 나라의 앨리스』 제1장 'Down the Rabbit-Hole' 첫 세 단락 전체 ('Alice was beginning to get very tired…'부터 '…a large rabbit-hole under the hedge.'까지, 253단어). 심심하던 앨리스가 조끼 주머니에서 시계를 꺼내는 흰 토끼를 보고 뒤쫓아 가는 첫 장면. gutenberg.org에서 curl로 받은 텍스트(pg11.txt) 그대로이며 줄바꿈만 공백 하나로 잇고 기울임 표시 밑줄(_)만 뺐다."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/alice_wonderland_0711_librivox/alice_01_carroll_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/alice_wonderland_0711_librivox/alice_01_carroll_64kb.mp3",
+    "pageUrl": "https://librivox.org/alices-adventures-in-wonderland-by-lewis-carroll-3/",
+    "reader": "Peter Yearsley",
+    "durationSec": 786,
+    "startSec": 22,
+    "endSec": 110,
+    "note": "LibriVox 'Alice's Adventures in Wonderland (version 3)' 트랙 01 'Down the Rabbit Hole'(전체 13:06). 지문은 맨 앞 약 0:22~1:50 (단어 수에 비례해 어림한 추정)."
+  },
+  "wordCount": 253,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "앨리스는 강둑에서 언니 곁에 앉아 아무 할 일도 없이 있는 것이 몹시 지루해지기 시작했다. 언니가 읽고 있는 책을 한두 번 슬쩍 들여다보았지만, 그 책에는 그림도 대화도 없었다. ‘그림도 대화도 없는 책이 무슨 소용이람?’ 하고 앨리스는 생각했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "그래서 앨리스는 데이지 꽃목걸이를 만드는 즐거움이 일어나서 데이지를 꺾는 수고를 할 만한 가치가 있을지 마음속으로 곰곰이 따져 보고 있었는데(더운 날씨 탓에 몹시 졸리고 머리가 멍해서 할 수 있는 만큼만 말이다), 그때 갑자기 분홍색 눈의 흰 토끼 한 마리가 바로 곁을 달려 지나갔다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "그것은 뭐 그리 대단히 놀랄 만한 일은 아니었다. 토끼가 혼잣말로 이렇게 말하는 것을 듣고도 앨리스는 그리 이상하다고 생각하지 않았다. “이런! 이런! 늦겠는걸!” (나중에 곰곰이 돌이켜 보니 그때 이상하게 여겼어야 했다는 생각이 들었지만, 그 당시에는 모든 것이 아주 자연스러워 보였다.) 하지만 토끼가 정말로 조끼 주머니에서 시계를 꺼내 들여다보고는 서둘러 가 버리자, 앨리스는 벌떡 일어섰다. 조끼 주머니가 있는 토끼도, 거기서 꺼낼 시계가 있는 토끼도 이제껏 한 번도 본 적이 없다는 생각이 번쩍 스쳤기 때문이다. 앨리스는 호기심에 불타 토끼를 쫓아 들판을 가로질러 달려갔고, 다행히도 토끼가 산울타리 밑 커다란 토끼 굴로 쏙 들어가는 것을 때맞춰 보았다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?”",
+      "ko": "앨리스는 강둑에서 언니 곁에 앉아 아무 할 일도 없이 있는 것이 몹시 지루해지기 시작했다. 언니가 읽고 있는 책을 한두 번 슬쩍 들여다보았지만, 그 책에는 그림도 대화도 없었다. ‘그림도 대화도 없는 책이 무슨 소용이람?’ 하고 앨리스는 생각했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.",
+      "ko": "그래서 앨리스는 데이지 꽃목걸이를 만드는 즐거움이 일어나서 데이지를 꺾는 수고를 할 만한 가치가 있을지 마음속으로 곰곰이 따져 보고 있었는데(더운 날씨 탓에 몹시 졸리고 머리가 멍해서 할 수 있는 만큼만 말이다), 그때 갑자기 분홍색 눈의 흰 토끼 한 마리가 바로 곁을 달려 지나갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "There was nothing so very remarkable in that; nor did Alice think it so very much out of the way to hear the Rabbit say to itself, “Oh dear!",
+      "ko": "그것은 뭐 그리 대단히 놀랄 만한 일은 아니었다. 토끼가 혼잣말로 이렇게 말하는 것을 듣고도 앨리스는 그리 이상하다고 생각하지 않았다. “이런!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p3",
+      "en": "Oh dear!",
+      "ko": "이런!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "I shall be late!”",
+      "ko": "늦겠는걸!”",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "(when she thought it over afterwards, it occurred to her that she ought to have wondered at this, but at the time it all seemed quite natural); but when the Rabbit actually took a watch out of its waistcoat-pocket, and looked at it, and then hurried on, Alice started to her feet, for it flashed across her mind that she had never before seen a rabbit with either a waistcoat-pocket, or a watch to take out of it, and burning with curiosity, she ran across the field after it, and fortunately was just in time to see it pop down a large rabbit-hole under the hedge.",
+      "ko": "(나중에 곰곰이 돌이켜 보니 그때 이상하게 여겼어야 했다는 생각이 들었지만, 그 당시에는 모든 것이 아주 자연스러워 보였다.) 하지만 토끼가 정말로 조끼 주머니에서 시계를 꺼내 들여다보고는 서둘러 가 버리자, 앨리스는 벌떡 일어섰다. 조끼 주머니가 있는 토끼도, 거기서 꺼낼 시계가 있는 토끼도 이제껏 한 번도 본 적이 없다는 생각이 번쩍 스쳤기 때문이다. 앨리스는 호기심에 불타 토끼를 쫓아 들판을 가로질러 달려갔고, 다행히도 토끼가 산울타리 밑 커다란 토끼 굴로 쏙 들어가는 것을 때맞춰 보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "peep into",
+      "pos": "phrasal-verb",
+      "meaningKo": "~을 슬쩍 들여다보다",
+      "ipa": "/piːp ˈɪntuː/",
+      "synonyms": [
+        "glance into",
+        "peek into"
+      ],
+      "matchText": "peeped into",
+      "sentenceId": "s1",
+      "example": {
+        "en": "He peeped into the box to see his present.",
+        "ko": "그는 선물을 보려고 상자 안을 슬쩍 들여다보았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "remarkable",
+      "pos": "adjective",
+      "meaningKo": "놀랄 만한, 주목할 만한",
+      "ipa": "/rɪˈmɑːrkəbəl/",
+      "synonyms": [
+        "extraordinary",
+        "striking"
+      ],
+      "matchText": "remarkable",
+      "sentenceId": "s3",
+      "example": {
+        "en": "It was a remarkable discovery.",
+        "ko": "그것은 놀랄 만한 발견이었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "out of the way",
+      "pos": "idiom",
+      "meaningKo": "이상한, 특이한 (옛 표현)",
+      "ipa": "/aʊt əv ðə weɪ/",
+      "synonyms": [
+        "unusual",
+        "strange"
+      ],
+      "matchText": "out of the way",
+      "sentenceId": "s3",
+      "example": {
+        "en": "There was nothing out of the way in his answer.",
+        "ko": "그의 대답에는 특이한 점이 전혀 없었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "occur to",
+      "pos": "phrasal-verb",
+      "meaningKo": "(생각이) ~에게 떠오르다",
+      "ipa": "/əˈkɜːr tuː/",
+      "synonyms": [
+        "come to mind",
+        "strike"
+      ],
+      "matchText": "occurred to",
+      "sentenceId": "s6",
+      "example": {
+        "en": "It occurred to me that I had left my key at home.",
+        "ko": "열쇠를 집에 두고 왔다는 생각이 떠올랐다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "burn with curiosity",
+      "pos": "phrase",
+      "meaningKo": "호기심에 불타다",
+      "ipa": "/bɜːrn wɪð ˌkjʊriˈɑːsəti/",
+      "synonyms": [
+        "be very curious",
+        "be eager to know"
+      ],
+      "matchText": "burning with curiosity",
+      "sentenceId": "s6",
+      "example": {
+        "en": "The children were burning with curiosity about the new teacher.",
+        "ko": "아이들은 새 선생님에 대한 호기심에 불타고 있었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "So",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "was considering",
+          "role": "V",
+          "sub": false,
+          "ko": "따져 보고 있었다"
+        },
+        {
+          "text": "in her own mind",
+          "role": "M",
+          "sub": false,
+          "ko": "마음속으로"
+        },
+        {
+          "text": "(as well as she could,",
+          "role": "M",
+          "sub": true,
+          "ko": "할 수 있는 만큼"
+        },
+        {
+          "text": "for",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "왜냐하면"
+        },
+        {
+          "text": "the hot day",
+          "role": "S",
+          "sub": true,
+          "ko": "더운 날씨가"
+        },
+        {
+          "text": "made",
+          "role": "V",
+          "sub": true,
+          "ko": "만들었으므로"
+        },
+        {
+          "text": "her",
+          "role": "O",
+          "sub": true,
+          "ko": "그녀를"
+        },
+        {
+          "text": "feel very sleepy and stupid),",
+          "role": "OC",
+          "sub": true,
+          "ko": "몹시 졸리고 멍하게"
+        },
+        {
+          "text": "whether",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~인지 아닌지를"
+        },
+        {
+          "text": "the pleasure of making a daisy-chain",
+          "role": "S",
+          "sub": true,
+          "ko": "데이지 꽃목걸이를 만드는 즐거움이"
+        },
+        {
+          "text": "would be",
+          "role": "V",
+          "sub": true,
+          "ko": "~일지"
+        },
+        {
+          "text": "worth the trouble of getting up and picking the daisies,",
+          "role": "C",
+          "sub": true,
+          "ko": "일어나 데이지를 꺾는 수고를 할 가치가 있는"
+        },
+        {
+          "text": "when",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그때"
+        },
+        {
+          "text": "suddenly",
+          "role": "M",
+          "sub": true,
+          "ko": "갑자기"
+        },
+        {
+          "text": "a White Rabbit with pink eyes",
+          "role": "S",
+          "sub": true,
+          "ko": "분홍색 눈의 흰 토끼가"
+        },
+        {
+          "text": "ran",
+          "role": "V",
+          "sub": true,
+          "ko": "달려갔다"
+        },
+        {
+          "text": "close by her.",
+          "role": "M",
+          "sub": true,
+          "ko": "그녀 바로 곁을"
+        }
+      ],
+      "skeleton": "she was considering whether ~ (S+V+O(whether절))",
+      "explanation": "괄호 부분을 빼면 considering의 목적어가 whether절임을 쉽게 알 수 있다. 쉼표 뒤의 when은 '~할 때'보다 '(…하고 있는데) 그때'로 앞에서부터 옮기면 자연스럽다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "Alice",
+          "role": "S",
+          "sub": false,
+          "ko": "앨리스는"
+        },
+        {
+          "text": "was beginning",
+          "role": "V",
+          "sub": false,
+          "ko": "시작하고 있었다"
+        },
+        {
+          "text": "to get very tired",
+          "role": "O",
+          "sub": false,
+          "ko": "몹시 지루해지기"
+        },
+        {
+          "text": "of sitting by her sister on the bank,",
+          "role": "M",
+          "sub": false,
+          "ko": "강둑에서 언니 곁에 앉아 있는 것에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "of having nothing to do:",
+          "role": "M",
+          "sub": false,
+          "ko": "할 일이 없는 것에"
+        },
+        {
+          "text": "once or twice",
+          "role": "M",
+          "sub": false,
+          "ko": "한두 번"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "had peeped",
+          "role": "V",
+          "sub": false,
+          "ko": "슬쩍 들여다보았다"
+        },
+        {
+          "text": "into the book",
+          "role": "M",
+          "sub": false,
+          "ko": "책 안을"
+        },
+        {
+          "text": "her sister",
+          "role": "S",
+          "sub": true,
+          "ko": "언니가"
+        },
+        {
+          "text": "was reading,",
+          "role": "V",
+          "sub": true,
+          "ko": "읽고 있던"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "그것은"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "가지고 있었다 (뒤의 no와 함께 '없었다')"
+        },
+        {
+          "text": "no pictures or conversations",
+          "role": "O",
+          "sub": false,
+          "ko": "어떤 그림도 대화도 ~ 않다"
+        },
+        {
+          "text": "in it,",
+          "role": "M",
+          "sub": false,
+          "ko": "그 안에"
+        },
+        {
+          "text": "“and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "“그런데"
+        },
+        {
+          "text": "what",
+          "role": "C",
+          "sub": false,
+          "ko": "무엇"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "인가"
+        },
+        {
+          "text": "the use of a book,”",
+          "role": "S",
+          "sub": false,
+          "ko": "책의 쓸모는”"
+        },
+        {
+          "text": "thought",
+          "role": "V",
+          "sub": false,
+          "ko": "생각했다"
+        },
+        {
+          "text": "Alice",
+          "role": "S",
+          "sub": false,
+          "ko": "앨리스는"
+        },
+        {
+          "text": "“without pictures or conversations?”",
+          "role": "M",
+          "sub": false,
+          "ko": "“그림이나 대화가 없는”"
+        }
+      ],
+      "skeleton": "Alice was beginning to get tired / she had peeped / it had no pictures",
+      "explanation": "콜론(:) 뒤는 왜 지루한지에 대한 설명이다. get tired of 뒤에 동명사 sitting과 having이 and로 나란히 이어진다. the book 뒤에는 관계대명사 that(which)이 생략되어 있다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "ought to have + 과거분사: ~했어야 했다",
+      "tags": [
+        "조동사",
+        "시제"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "ought to have wondered"
+      ],
+      "explanation": "과거에 했어야 했는데 하지 않은 일을 나타낸다. 앨리스는 그때 이상하게 여기지 않았고, 나중에야 그랬어야 했다고 생각한다.",
+      "example": {
+        "en": "You ought to have told me earlier.",
+        "ko": "너는 나에게 더 일찍 말했어야 했다."
+      },
+      "note": "should have + 과거분사와 같은 뜻이다."
+    },
+    {
+      "id": "g2",
+      "title": "nor + 조동사 + 주어: ~도 또한 아니다",
+      "tags": [
+        "도치",
+        "접속사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "nor did Alice think it"
+      ],
+      "explanation": "앞의 부정문에 이어 '~도 역시 아니다'라고 할 때 nor를 쓴다. nor가 앞에 오면 의문문처럼 조동사 did가 주어 앞으로 나온다. it은 뒤의 to hear 이하를 가리키는 가목적어이다.",
+      "example": {
+        "en": "I don't like coffee, nor do I drink tea.",
+        "ko": "나는 커피를 좋아하지 않고, 차도 마시지 않는다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "전치사 뒤의 동명사와 worth",
+      "tags": [
+        "동명사",
+        "전치사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "of making a daisy-chain",
+        "worth the trouble of getting up and picking the daisies"
+      ],
+      "explanation": "전치사 of 뒤에는 동사원형이 아니라 동명사(-ing)가 온다. worth는 바로 뒤에 명사나 동명사를 써서 '~할 가치가 있는'이라는 뜻을 나타낸다.",
+      "example": {
+        "en": "The book is worth the trouble of reading it twice.",
+        "ko": "그 책은 두 번 읽는 수고를 할 가치가 있다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "alice": {
+      "lemma": "Alice",
+      "pos": "proper-noun",
+      "ko": "앨리스 (주인공 소녀)",
+      "form": null,
+      "ipa": "/ˈæləs/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "beginning": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작하고 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "starting"
+      ],
+      "ipa": "/bɪˈɡɪnɪŋ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to부정사) ~하기, ~할; ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "~해지다",
+      "form": null,
+      "synonyms": [
+        "become"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "ipa": "/ˈvɛri/"
+    },
+    "tired": {
+      "lemma": "tired",
+      "pos": "adjective",
+      "ko": "싫증 난, 지루한 (tired of)",
+      "form": null,
+      "synonyms": [
+        "bored",
+        "weary"
+      ],
+      "ipa": "/ˈtaɪərd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "sitting": {
+      "lemma": "sit",
+      "pos": "verb",
+      "ko": "앉아 있는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "being seated"
+      ],
+      "ipa": "/ˈsɪtɪŋ/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~ 옆에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "sister": {
+      "lemma": "sister",
+      "pos": "noun",
+      "ko": "언니",
+      "form": null,
+      "synonyms": [
+        "sibling"
+      ],
+      "ipa": "/ˈsɪstər/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "adverb",
+      "ko": "계속해서 (hurry on: 서둘러 가다); (전치사) ~ 위에",
+      "form": null,
+      "synonyms": [
+        "onward"
+      ],
+      "ipa": "/ɑːn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "bank": {
+      "lemma": "bank",
+      "pos": "noun",
+      "ko": "둑, 강기슭",
+      "form": null,
+      "synonyms": [
+        "shore",
+        "riverside"
+      ],
+      "ipa": "/bæŋk/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "having": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "possessing"
+      ],
+      "ipa": "/ˈhævɪŋ/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~않다",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한 번 (once or twice: 한두 번)",
+      "form": null,
+      "synonyms": [
+        "one time"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "twice": {
+      "lemma": "twice",
+      "pos": "adverb",
+      "ko": "두 번",
+      "form": null,
+      "synonyms": [
+        "two times"
+      ],
+      "ipa": "/twaɪs/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다; (과거완료) ~했었다",
+      "form": "과거형",
+      "synonyms": [
+        "possessed"
+      ],
+      "ipa": "/hæd/"
+    },
+    "peeped": {
+      "lemma": "peep",
+      "pos": "verb",
+      "ko": "(peep into) 슬쩍 들여다본",
+      "form": "과거분사",
+      "synonyms": [
+        "peeked",
+        "glanced"
+      ],
+      "ipa": "/piːpt/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "book": {
+      "lemma": "book",
+      "pos": "noun",
+      "ko": "책",
+      "form": null,
+      "synonyms": [
+        "volume"
+      ],
+      "ipa": "/bʊk/"
+    },
+    "reading": {
+      "lemma": "read",
+      "pos": "verb",
+      "ko": "읽고 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "perusing"
+      ],
+      "ipa": "/ˈriːdɪŋ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "pictures": {
+      "lemma": "picture",
+      "pos": "noun",
+      "ko": "그림",
+      "form": "복수형",
+      "synonyms": [
+        "paintings",
+        "artworks"
+      ],
+      "ipa": "/ˈpɪktʃərz/"
+    },
+    "conversations": {
+      "lemma": "conversation",
+      "pos": "noun",
+      "ko": "대화",
+      "form": "복수형",
+      "synonyms": [
+        "talk",
+        "discussion"
+      ],
+      "ipa": "/ˌkɑːnvərˈseɪʃənz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "noun",
+      "ko": "쓸모, 소용",
+      "form": null,
+      "synonyms": [
+        "purpose",
+        "value"
+      ],
+      "ipa": "/juːs/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각했다",
+      "form": "과거형",
+      "synonyms": [
+        "reflected"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "without": {
+      "lemma": "without",
+      "pos": "preposition",
+      "ko": "~ 없이",
+      "form": null,
+      "ipa": "/wɪˈθaʊt/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게; (문장 앞에서) 그래서",
+      "form": null,
+      "synonyms": [
+        "very"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "considering": {
+      "lemma": "consider",
+      "pos": "verb",
+      "ko": "곰곰이 생각하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "pondering",
+        "weighing"
+      ],
+      "ipa": "/kənˈsɪdərɪŋ/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의",
+      "form": null,
+      "ipa": "/oʊn/"
+    },
+    "mind": {
+      "lemma": "mind",
+      "pos": "noun",
+      "ko": "마음",
+      "form": null,
+      "synonyms": [
+        "thoughts"
+      ],
+      "ipa": "/maɪnd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~만큼, ~하는 대로",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "잘",
+      "form": null,
+      "synonyms": [
+        "nicely",
+        "properly"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있었다",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "conjunction",
+      "ko": "왜냐하면 ~이므로",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "hot": {
+      "lemma": "hot",
+      "pos": "adjective",
+      "ko": "더운, 뜨거운",
+      "form": null,
+      "synonyms": [
+        "warm",
+        "scorching"
+      ],
+      "ipa": "/hɑːt/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": null,
+      "ipa": "/deɪ/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들었다",
+      "form": "과거형",
+      "synonyms": [
+        "caused"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "feel": {
+      "lemma": "feel",
+      "pos": "verb",
+      "ko": "느끼다",
+      "form": null,
+      "synonyms": [
+        "sense"
+      ],
+      "ipa": "/fiːl/"
+    },
+    "sleepy": {
+      "lemma": "sleepy",
+      "pos": "adjective",
+      "ko": "졸린",
+      "form": null,
+      "synonyms": [
+        "drowsy",
+        "tired"
+      ],
+      "ipa": "/ˈsliːpi/"
+    },
+    "stupid": {
+      "lemma": "stupid",
+      "pos": "adjective",
+      "ko": "멍한, 머리가 둔한",
+      "form": null,
+      "synonyms": [
+        "dull",
+        "dazed"
+      ],
+      "ipa": "/ˈstuːpəd/"
+    },
+    "whether": {
+      "lemma": "whether",
+      "pos": "conjunction",
+      "ko": "~인지 아닌지",
+      "form": null,
+      "ipa": "/ˈwɛðər/"
+    },
+    "pleasure": {
+      "lemma": "pleasure",
+      "pos": "noun",
+      "ko": "기쁨, 즐거움",
+      "form": null,
+      "synonyms": [
+        "delight",
+        "joy"
+      ],
+      "ipa": "/ˈplɛʒər/"
+    },
+    "making": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "만드는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "creating"
+      ],
+      "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "daisy-chain": {
+      "lemma": "daisy-chain",
+      "pos": "noun",
+      "ko": "데이지 꽃을 엮은 꽃줄",
+      "form": null,
+      "synonyms": [
+        "flower garland"
+      ],
+      "ipa": "/ˈdeɪzi-tʃeɪn/"
+    },
+    "would": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "worth": {
+      "lemma": "worth",
+      "pos": "adjective",
+      "ko": "~할 가치가 있는",
+      "form": null,
+      "synonyms": [
+        "deserving"
+      ],
+      "ipa": "/wɜːrθ/"
+    },
+    "trouble": {
+      "lemma": "trouble",
+      "pos": "noun",
+      "ko": "수고, 애씀",
+      "form": null,
+      "synonyms": [
+        "effort",
+        "pains"
+      ],
+      "ipa": "/ˈtrʌbəl/"
+    },
+    "getting": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get up) 일어나는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "rising"
+      ],
+      "ipa": "/ˈɡɛtɪŋ/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "picking": {
+      "lemma": "pick",
+      "pos": "verb",
+      "ko": "(꽃을) 꺾는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "plucking",
+        "gathering"
+      ],
+      "ipa": "/ˈpɪkɪŋ/"
+    },
+    "daisies": {
+      "lemma": "daisy",
+      "pos": "noun",
+      "ko": "데이지 꽃",
+      "form": "복수형",
+      "synonyms": [
+        "flowers"
+      ],
+      "ipa": "/ˈdeɪziz/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "(바로) 그때; ~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "suddenly": {
+      "lemma": "suddenly",
+      "pos": "adverb",
+      "ko": "갑자기",
+      "form": null,
+      "synonyms": [
+        "abruptly",
+        "all at once"
+      ],
+      "ipa": "/ˈsʌdənli/"
+    },
+    "white": {
+      "lemma": "white",
+      "pos": "adjective",
+      "ko": "하얀",
+      "form": null,
+      "synonyms": [
+        "snowy",
+        "pale"
+      ],
+      "ipa": "/waɪt/"
+    },
+    "rabbit": {
+      "lemma": "Rabbit",
+      "pos": "noun",
+      "ko": "토끼",
+      "form": null,
+      "synonyms": [
+        "bunny"
+      ],
+      "ipa": "/ˈræbət/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~을 가진; ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "pink": {
+      "lemma": "pink",
+      "pos": "adjective",
+      "ko": "분홍색의",
+      "form": null,
+      "synonyms": [
+        "rosy"
+      ],
+      "ipa": "/pɪŋk/"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈",
+      "form": "복수형",
+      "ipa": "/aɪz/"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달렸다",
+      "form": "과거형",
+      "synonyms": [
+        "dashed",
+        "raced"
+      ],
+      "ipa": "/ræn/"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adverb",
+      "ko": "(close by) 바로 곁에",
+      "form": null,
+      "synonyms": [
+        "near"
+      ],
+      "ipa": "/kloʊs/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there was) ~이 있었다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "remarkable": {
+      "lemma": "remarkable",
+      "pos": "adjective",
+      "ko": "놀라운, 주목할 만한",
+      "form": null,
+      "synonyms": [
+        "extraordinary",
+        "striking"
+      ],
+      "ipa": "/rɪˈmɑːrkəbəl/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것; (접속사) ~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "nor": {
+      "lemma": "nor",
+      "pos": "conjunction",
+      "ko": "~도 또한 아니다",
+      "form": null,
+      "ipa": "/nɔːr/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(nor 뒤 도치) ~했다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": null,
+      "synonyms": [
+        "believe",
+        "suppose"
+      ],
+      "ipa": "/θɪŋk/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "훨씬, 매우",
+      "form": null,
+      "synonyms": [
+        "greatly"
+      ],
+      "ipa": "/mʌtʃ/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로 (out of the way: 이상한)",
+      "form": null,
+      "synonyms": [
+        "outside"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길 (out of the way: 이상한, 특이한)",
+      "form": null,
+      "synonyms": [
+        "path"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "hear": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다",
+      "form": null,
+      "synonyms": [
+        "listen to"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "tell",
+        "speak"
+      ],
+      "ipa": "/seɪ/"
+    },
+    "itself": {
+      "lemma": "itself",
+      "pos": "pronoun",
+      "ko": "자기 자신 (say to itself: 혼잣말하다)",
+      "form": "재귀대명사",
+      "ipa": "/ˌɪtˈsɛlf/"
+    },
+    "oh": {
+      "lemma": "oh",
+      "pos": "interjection",
+      "ko": "아, 오",
+      "form": null,
+      "ipa": "/oʊ/"
+    },
+    "dear": {
+      "lemma": "dear",
+      "pos": "interjection",
+      "ko": "(Oh dear!) 이런, 어머나",
+      "form": null,
+      "ipa": "/dɪr/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "late": {
+      "lemma": "late",
+      "pos": "adjective",
+      "ko": "늦은",
+      "form": null,
+      "synonyms": [
+        "tardy",
+        "delayed"
+      ],
+      "ipa": "/leɪt/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "adverb",
+      "ko": "(think over) 곰곰이",
+      "form": null,
+      "synonyms": [
+        "through"
+      ],
+      "ipa": "/ˈoʊvər/"
+    },
+    "afterwards": {
+      "lemma": "afterwards",
+      "pos": "adverb",
+      "ko": "그 후에, 나중에",
+      "form": null,
+      "synonyms": [
+        "later",
+        "after"
+      ],
+      "ipa": "/ˈæftərwərdz/"
+    },
+    "occurred": {
+      "lemma": "occur",
+      "pos": "verb",
+      "ko": "(생각이) 떠올랐다",
+      "form": "과거형",
+      "synonyms": [
+        "came to mind"
+      ],
+      "ipa": "/əˈkɜːrd/"
+    },
+    "ought": {
+      "lemma": "ought",
+      "pos": "auxiliary",
+      "ko": "(ought to) ~해야 한다",
+      "form": null,
+      "ipa": "/ɔːt/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~해 왔다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "wondered": {
+      "lemma": "wonder",
+      "pos": "verb",
+      "ko": "이상하게 여기다",
+      "form": "과거분사",
+      "synonyms": [
+        "marveled"
+      ],
+      "ipa": "/ˈwʌndərd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 대해; (at the time) ~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시간",
+      "form": null,
+      "synonyms": [
+        "moment"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "adverb",
+      "ko": "모두, 온통",
+      "form": null,
+      "synonyms": [
+        "entirely"
+      ],
+      "ipa": "/ɔːl/"
+    },
+    "seemed": {
+      "lemma": "seem",
+      "pos": "verb",
+      "ko": "~인 것 같았다",
+      "form": "과거형",
+      "synonyms": [
+        "appeared",
+        "looked"
+      ],
+      "ipa": "/siːmd/"
+    },
+    "quite": {
+      "lemma": "quite",
+      "pos": "adverb",
+      "ko": "아주, 꽤",
+      "form": null,
+      "synonyms": [
+        "completely"
+      ],
+      "ipa": "/kwaɪt/"
+    },
+    "natural": {
+      "lemma": "natural",
+      "pos": "adjective",
+      "ko": "자연스러운, 당연한",
+      "form": null,
+      "synonyms": [
+        "normal"
+      ],
+      "ipa": "/ˈnætʃərəl/"
+    },
+    "actually": {
+      "lemma": "actually",
+      "pos": "adverb",
+      "ko": "실제로, 사실",
+      "form": null,
+      "synonyms": [
+        "really",
+        "in fact",
+        "truly"
+      ],
+      "ipa": "/ˈækˌtʃuːəli/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "꺼냈다 (take out of)",
+      "form": "과거형",
+      "synonyms": [
+        "pulled"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "watch": {
+      "lemma": "watch",
+      "pos": "noun",
+      "ko": "(회중)시계",
+      "form": null,
+      "synonyms": [
+        "timepiece"
+      ],
+      "ipa": "/wɑːtʃ/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "waistcoat-pocket": {
+      "lemma": "waistcoat-pocket",
+      "pos": "noun",
+      "ko": "조끼 주머니",
+      "form": null,
+      "synonyms": [
+        "vest pocket"
+      ],
+      "ipa": null
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(look at) 보았다",
+      "form": "과거형",
+      "synonyms": [
+        "gazed",
+        "glanced"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러고 나서",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterward"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "hurried": {
+      "lemma": "hurry",
+      "pos": "verb",
+      "ko": "서둘러 갔다",
+      "form": "과거형",
+      "synonyms": [
+        "rushed"
+      ],
+      "ipa": "/ˈhɜːrid/"
+    },
+    "started": {
+      "lemma": "start",
+      "pos": "verb",
+      "ko": "(놀라) 벌떡 일어섰다",
+      "form": "과거형",
+      "synonyms": [
+        "sprang",
+        "jumped"
+      ],
+      "ipa": "/ˈstɑːrtɪd/"
+    },
+    "feet": {
+      "lemma": "foot",
+      "pos": "noun",
+      "ko": "발",
+      "form": "복수형",
+      "ipa": "/fiːt/"
+    },
+    "flashed": {
+      "lemma": "flash",
+      "pos": "verb",
+      "ko": "(생각이) 번쩍 스쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "darted"
+      ],
+      "ipa": "/flæʃt/"
+    },
+    "across": {
+      "lemma": "across",
+      "pos": "preposition",
+      "ko": "~을 가로질러, ~을 스쳐",
+      "form": null,
+      "ipa": "/əˈkrɔːs/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "adverb",
+      "ko": "전에",
+      "form": null,
+      "synonyms": [
+        "previously"
+      ],
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "seen": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "본",
+      "form": "과거분사",
+      "synonyms": [
+        "noticed"
+      ],
+      "ipa": "/siːn/"
+    },
+    "either": {
+      "lemma": "either",
+      "pos": "conjunction",
+      "ko": "(either A or B) A이든 B이든",
+      "form": null,
+      "ipa": "/ˈiːðər/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take out) 꺼내다",
+      "form": null,
+      "synonyms": [
+        "pull"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "burning": {
+      "lemma": "burn",
+      "pos": "verb",
+      "ko": "(burning with) ~에 불타는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "blazing"
+      ],
+      "ipa": "/ˈbɜːrnɪŋ/"
+    },
+    "curiosity": {
+      "lemma": "curiosity",
+      "pos": "noun",
+      "ko": "호기심",
+      "form": null,
+      "synonyms": [
+        "inquisitiveness",
+        "interest"
+      ],
+      "ipa": "/ˌkjʊriˈɑːsəti/"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "들판, 밭",
+      "form": null,
+      "synonyms": [
+        "meadow",
+        "pasture"
+      ],
+      "ipa": "/fiːld/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~을 뒤쫓아",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "fortunately": {
+      "lemma": "fortunately",
+      "pos": "adverb",
+      "ko": "운 좋게",
+      "form": null,
+      "synonyms": [
+        "luckily",
+        "happily"
+      ],
+      "ipa": "/ˈfɔːrtʃənətli/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "딱, 마침 (just in time: 때맞춰)",
+      "form": null,
+      "synonyms": [
+        "exactly"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": null,
+      "synonyms": [
+        "watch",
+        "witness"
+      ],
+      "ipa": "/siː/"
+    },
+    "pop": {
+      "lemma": "pop",
+      "pos": "verb",
+      "ko": "쏙 들어가다",
+      "form": null,
+      "synonyms": [
+        "dart",
+        "slip"
+      ],
+      "ipa": "/pɑːp/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "preposition",
+      "ko": "~ 아래로",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "big",
+        "huge"
+      ],
+      "ipa": "/lɑːrdʒ/"
+    },
+    "rabbit-hole": {
+      "lemma": "rabbit-hole",
+      "pos": "noun",
+      "ko": "토끼 굴",
+      "form": null,
+      "synonyms": [
+        "burrow"
+      ],
+      "ipa": "/ˈræbət-hoʊl/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래에",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "hedge": {
+      "lemma": "hedge",
+      "pos": "noun",
+      "ko": "산울타리",
+      "form": null,
+      "synonyms": [
+        "hedgerow"
+      ],
+      "ipa": "/hɛdʒ/"
+    }
+  }
+}

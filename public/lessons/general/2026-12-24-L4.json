@@ -1,0 +1,1919 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-24-L4",
+  "date": "2026-12-24",
+  "level": 4,
+  "title": "The Sketch-Book: Christmas",
+  "titleKo": "스케치북: 크리스마스",
+  "genre": "essay",
+  "tags": [
+    "Washington Irving",
+    "Christmas",
+    "essay",
+    "tradition"
+  ],
+  "source": {
+    "work": "The Sketch-Book of Geoffrey Crayon (Christmas)",
+    "author": "Washington Irving",
+    "translator": null,
+    "year": 1820,
+    "edition": "Project Gutenberg #2048",
+    "url": "https://www.gutenberg.org/ebooks/2048",
+    "license": "public-domain",
+    "excerptNote": "수필집 『스케치북』의 'Christmas' 두 번째~세 번째 단락 전체 ('Of all the old festivals, however…'부터 '…the endearing mementos of childhood.'까지, 250단어). 성탄절이 주는 경건한 기쁨과, 흩어진 가족이 다시 모이는 아름다움을 말하는 부분. gutenberg.org에서 curl로 받은 텍스트(pg2048.txt) 그대로이며 줄바꿈만 공백 하나로 이었다."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/sketchbook_geoffreycrayon_1203_librivox/geoffreycrayon_20_irving.mp3",
+    "mp3Low": "https://www.archive.org/download/sketchbook_geoffreycrayon_1203_librivox/geoffreycrayon_20_irving_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-sketch-book-of-geoffrey-crayon-gent-by-washington-irving/",
+    "reader": "Easton",
+    "durationSec": 942,
+    "startSec": 165,
+    "endSec": 285,
+    "note": "LibriVox 'The Sketch Book of Geoffrey Crayon, Gent.' 트랙 20 'Christmas'(전체 15:42). 지문은 약 2:45~4:45 (단어 수에 비례해 어림한 추정)."
+  },
+  "wordCount": 250,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "그러나 모든 옛 축제 가운데 가장 강렬하고 가장 진심 어린 추억과 느낌을 일깨우는 것은 크리스마스이다. 거기에는 우리의 흥겨움과 어우러져, 마음을 거룩하고 고양된 기쁨의 상태로 끌어올리는 엄숙하고 성스러운 감정의 색조가 있다. 이 무렵 교회의 예배는 더없이 다정하고 감동적이다. 예배는 우리 신앙의 기원에 관한 아름다운 이야기와, 그 소식이 전해질 때 함께한 목가적인 장면들을 찬찬히 들려준다. 대림절 동안 예배는 열정과 애틋함을 점점 더해 가다가, 마침내 사람들에게 평화와 선의를 가져다준 그날 아침에 이르러 충만한 환희로 터져 나온다. 대성당에서 성가대 전원과 울려 퍼지는 오르간이 크리스마스 찬가를 연주하며 그 거대한 건물 구석구석을 승리에 찬 화음으로 가득 채우는 것을 듣는 일보다 더 장엄하게 도덕적 감정을 움직이는 음악의 효과를 나는 알지 못한다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "평화와 사랑의 종교가 세상에 알려진 것을 기념하는 이 축제가, 가족과 친척이 한데 모이고, 세상의 근심과 쾌락과 슬픔이 끊임없이 느슨하게 풀어 놓으려 하는 혈육의 마음의 끈을 다시 바싹 조이는 때가 된 것 또한 먼 옛날부터 내려온 아름다운 관습이다. 그것은 인생의 길로 나서서 저마다 멀리 흩어져 떠돌던 한 집안의 자녀들을 다시 불러들여, 애정이 모이는 자리인 아버지 집의 난롯가에 한 번 더 모이게 하고, 그곳에서 어린 시절의 정겨운 추억의 물건들에 둘러싸여 다시 젊어지고 다시 사랑하게 하는 때이다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Of all the old festivals, however, that of Christmas awakens the strongest and most heartfelt associations.",
+      "ko": "그러나 모든 옛 축제 가운데 가장 강렬하고 가장 진심 어린 추억과 느낌을 일깨우는 것은 크리스마스이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "There is a tone of solemn and sacred feeling that blends with our conviviality and lifts the spirit to a state of hallowed and elevated enjoyment.",
+      "ko": "거기에는 우리의 흥겨움과 어우러져, 마음을 거룩하고 고양된 기쁨의 상태로 끌어올리는 엄숙하고 성스러운 감정의 색조가 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The services of the Church about this season are extremely tender and inspiring.",
+      "ko": "이 무렵 교회의 예배는 더없이 다정하고 감동적이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "They dwell on the beautiful story of the origin of our faith and the pastoral scenes that accompanied its announcement.",
+      "ko": "예배는 우리 신앙의 기원에 관한 아름다운 이야기와, 그 소식이 전해질 때 함께한 목가적인 장면들을 찬찬히 들려준다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "They gradually increase in fervor and pathos during the season of Advent, until they break forth in full jubilee on the morning that brought peace and good-will to men.",
+      "ko": "대림절 동안 예배는 열정과 애틋함을 점점 더해 가다가, 마침내 사람들에게 평화와 선의를 가져다준 그날 아침에 이르러 충만한 환희로 터져 나온다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "I do not know a grander effect of music on the moral feelings than to hear the full choir and the pealing organ performing a Christmas anthem in a cathedral, and filling every part of the vast pile with triumphant harmony.",
+      "ko": "대성당에서 성가대 전원과 울려 퍼지는 오르간이 크리스마스 찬가를 연주하며 그 거대한 건물 구석구석을 승리에 찬 화음으로 가득 채우는 것을 듣는 일보다 더 장엄하게 도덕적 감정을 움직이는 음악의 효과를 나는 알지 못한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "It is a beautiful arrangement, also, derived from days of yore, that this festival, which commemorates the announcement of the religion of peace and love, has been made the season for gathering together of family connections, and drawing closer again those bands of kindred hearts which the cares and pleasures and sorrows of the world are continually operating to cast loose; of calling back the children of a family who have launched forth in life and wandered widely asunder, once more to assemble about the paternal hearth, that rallying-place of the affections, there to grow young and loving again among the endearing mementos of childhood.",
+      "ko": "평화와 사랑의 종교가 세상에 알려진 것을 기념하는 이 축제가, 가족과 친척이 한데 모이고, 세상의 근심과 쾌락과 슬픔이 끊임없이 느슨하게 풀어 놓으려 하는 혈육의 마음의 끈을 다시 바싹 조이는 때가 된 것 또한 먼 옛날부터 내려온 아름다운 관습이다. 그것은 인생의 길로 나서서 저마다 멀리 흩어져 떠돌던 한 집안의 자녀들을 다시 불러들여, 애정이 모이는 자리인 아버지 집의 난롯가에 한 번 더 모이게 하고, 그곳에서 어린 시절의 정겨운 추억의 물건들에 둘러싸여 다시 젊어지고 다시 사랑하게 하는 때이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "conviviality",
+      "pos": "noun",
+      "meaningKo": "흥겨움, 떠들썩한 즐거움",
+      "ipa": "/kənˌvɪviˈæləti/",
+      "synonyms": [
+        "merriment",
+        "festivity"
+      ],
+      "matchText": "conviviality",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The conviviality of the party made everyone feel welcome.",
+        "ko": "파티의 흥겨움 덕분에 모두가 환영받는 느낌이 들었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "dwell on",
+      "pos": "phrasal-verb",
+      "meaningKo": "~을 곱씹다, ~을 길게 다루다",
+      "ipa": "/dwɛl ɑːn/",
+      "synonyms": [
+        "linger on",
+        "focus on"
+      ],
+      "matchText": "dwell on",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Try not to dwell on your past mistakes.",
+        "ko": "지난 실수를 곱씹지 않도록 해라."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "commemorate",
+      "pos": "verb",
+      "meaningKo": "기념하다",
+      "ipa": "/kəˈmɛməˌreɪt/",
+      "synonyms": [
+        "celebrate",
+        "honor"
+      ],
+      "matchText": "commemorates",
+      "sentenceId": "s7",
+      "example": {
+        "en": "This statue commemorates the end of the war.",
+        "ko": "이 동상은 전쟁이 끝난 것을 기념한다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "asunder",
+      "pos": "adverb",
+      "meaningKo": "따로따로, 산산이 흩어져",
+      "ipa": "/əˈsʌndər/",
+      "synonyms": [
+        "apart",
+        "into pieces"
+      ],
+      "matchText": "asunder",
+      "sentenceId": "s7",
+      "example": {
+        "en": "The family was torn asunder by the war.",
+        "ko": "그 가족은 전쟁으로 뿔뿔이 흩어졌다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "endearing",
+      "pos": "adjective",
+      "meaningKo": "정겨운, 사랑스러운",
+      "ipa": "/ɪnˈdɪrɪŋ/",
+      "synonyms": [
+        "lovable",
+        "charming"
+      ],
+      "matchText": "endearing",
+      "sentenceId": "s7",
+      "example": {
+        "en": "His shy smile is one of his endearing qualities.",
+        "ko": "수줍은 미소는 그의 사랑스러운 점 가운데 하나이다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "They",
+          "role": "S",
+          "sub": false,
+          "ko": "그것들(예배)은"
+        },
+        {
+          "text": "gradually",
+          "role": "M",
+          "sub": false,
+          "ko": "점점"
+        },
+        {
+          "text": "increase",
+          "role": "V",
+          "sub": false,
+          "ko": "더해 간다"
+        },
+        {
+          "text": "in fervor and pathos",
+          "role": "M",
+          "sub": false,
+          "ko": "열정과 애틋함에서"
+        },
+        {
+          "text": "during the season of Advent,",
+          "role": "M",
+          "sub": false,
+          "ko": "대림절 동안"
+        },
+        {
+          "text": "until",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "마침내 ~할 때까지"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": true,
+          "ko": "그것들이"
+        },
+        {
+          "text": "break forth",
+          "role": "V",
+          "sub": true,
+          "ko": "터져 나온다"
+        },
+        {
+          "text": "in full jubilee",
+          "role": "M",
+          "sub": true,
+          "ko": "충만한 환희로"
+        },
+        {
+          "text": "on the morning",
+          "role": "M",
+          "sub": true,
+          "ko": "그 아침에"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "(그 아침은)"
+        },
+        {
+          "text": "brought",
+          "role": "V",
+          "sub": true,
+          "ko": "가져다주었다"
+        },
+        {
+          "text": "peace and good-will",
+          "role": "O",
+          "sub": true,
+          "ko": "평화와 선의를"
+        },
+        {
+          "text": "to men.",
+          "role": "M",
+          "sub": true,
+          "ko": "사람들에게"
+        }
+      ],
+      "skeleton": "They increase, until they break forth ~ (S+V, until S+V)",
+      "explanation": "쉼표 뒤의 until은 '~할 때까지'보다 '…하다가 마침내 ~하다'로 앞에서부터 옮기면 자연스럽다. 끝의 that은 the morning을 꾸미는 주격 관계대명사이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "do not know",
+          "role": "V",
+          "sub": false,
+          "ko": "알지 못한다"
+        },
+        {
+          "text": "a grander effect of music on the moral feelings",
+          "role": "O",
+          "sub": false,
+          "ko": "도덕적 감정에 미치는 음악의 더 장엄한 효과를"
+        },
+        {
+          "text": "than",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~보다"
+        },
+        {
+          "text": "to hear",
+          "role": "M",
+          "sub": false,
+          "ko": "듣는 것"
+        },
+        {
+          "text": "the full choir and the pealing organ",
+          "role": "O",
+          "sub": true,
+          "ko": "성가대 전원과 울려 퍼지는 오르간이"
+        },
+        {
+          "text": "performing a Christmas anthem",
+          "role": "OC",
+          "sub": true,
+          "ko": "크리스마스 찬가를 연주하는 것을"
+        },
+        {
+          "text": "in a cathedral,",
+          "role": "M",
+          "sub": true,
+          "ko": "대성당에서"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "filling every part of the vast pile",
+          "role": "OC",
+          "sub": true,
+          "ko": "그 거대한 건물 구석구석을 채우는 것을"
+        },
+        {
+          "text": "with triumphant harmony.",
+          "role": "M",
+          "sub": true,
+          "ko": "승리에 찬 화음으로"
+        }
+      ],
+      "skeleton": "I do not know a grander effect than to hear ~ (S+V+O+than)",
+      "explanation": "than 뒤의 to부정사구 안은 hear + 목적어 + -ing(~가 …하고 있는 것을 듣다) 구조이다. 목적어는 choir와 organ이고, performing과 filling이 and로 이어진 목적격 보어이다. pile은 여기서 '더미'가 아니라 '웅장한 건물'이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "부정 + 비교급 = 최상급의 뜻",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "do not know a grander effect",
+        "than to hear"
+      ],
+      "explanation": "'~보다 더 장엄한 효과를 알지 못한다'는 곧 '~이 가장 장엄하다'는 뜻이다. 부정어와 비교급 + than을 함께 써서 최상급의 의미를 강조한다.",
+      "example": {
+        "en": "I know no greater joy than helping others.",
+        "ko": "나는 남을 돕는 것보다 더 큰 기쁨을 알지 못한다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "가주어 it과 진주어 that절",
+      "tags": [
+        "명사절",
+        "어순"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "It is a beautiful arrangement",
+        "that this festival",
+        "has been made the season"
+      ],
+      "explanation": "It은 가주어이고, 진짜 주어는 that this festival … has been made the season ~이다. 주어 this festival과 동사 has been made 사이에 which절이 끼어들어 문장이 길어졌다.",
+      "example": {
+        "en": "It is a pity, though, that he cannot come.",
+        "ko": "하지만 그가 올 수 없다니 아쉬운 일이다."
+      },
+      "note": "derived from days of yore는 앞의 arrangement를 덧붙여 설명하는 과거분사구이다."
+    },
+    {
+      "id": "g3",
+      "title": "앞 명사의 반복을 피하는 that",
+      "tags": [
+        "대명사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "that of Christmas"
+      ],
+      "explanation": "that은 앞에 나온 명사 festival을 다시 쓰지 않으려고 대신 쓴 대명사이다. that of Christmas는 the festival of Christmas와 같다.",
+      "example": {
+        "en": "The climate of Korea is milder than that of Russia.",
+        "ko": "한국의 기후는 러시아의 기후보다 온화하다."
+      },
+      "note": "복수 명사를 대신할 때는 those를 쓴다."
+    }
+  ],
+  "glossary": {
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~ 가운데; ~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "옛, 오래된",
+      "form": null,
+      "synonyms": [
+        "ancient",
+        "traditional"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "festivals": {
+      "lemma": "festival",
+      "pos": "noun",
+      "ko": "축제, 명절",
+      "form": "복수형",
+      "synonyms": [
+        "feasts",
+        "holidays"
+      ],
+      "ipa": "/ˈfɛstəvəlz/"
+    },
+    "however": {
+      "lemma": "however",
+      "pos": "adverb",
+      "ko": "그렇지만, 하지만",
+      "form": null,
+      "synonyms": [
+        "nevertheless",
+        "yet"
+      ],
+      "ipa": "/ˌhaʊˈɛvər/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(앞 명사 대신) 그것; (관계대명사) ~하는; (접속사) ~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "christmas": {
+      "lemma": "Christmas",
+      "pos": "proper-noun",
+      "ko": "크리스마스, 성탄절",
+      "form": null,
+      "ipa": "/ˈkrɪsməs/"
+    },
+    "awakens": {
+      "lemma": "awaken",
+      "pos": "verb",
+      "ko": "일깨우다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "arouses",
+        "stirs"
+      ],
+      "ipa": "/əˈweɪkənz/"
+    },
+    "strongest": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "ko": "가장 강한",
+      "form": "최상급",
+      "synonyms": [
+        "most intense"
+      ],
+      "ipa": "/ˈstrɔːŋɡəst/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "most": {
+      "lemma": "most",
+      "pos": "adverb",
+      "ko": "가장 (최상급)",
+      "form": null,
+      "ipa": "/moʊst/"
+    },
+    "heartfelt": {
+      "lemma": "heartfelt",
+      "pos": "adjective",
+      "ko": "진심 어린",
+      "form": null,
+      "synonyms": [
+        "sincere",
+        "deep"
+      ],
+      "ipa": "/ˈhɑːrtˌfɛlt/"
+    },
+    "associations": {
+      "lemma": "association",
+      "pos": "noun",
+      "ko": "연상되는 추억·느낌",
+      "form": "복수형",
+      "synonyms": [
+        "memories",
+        "connections"
+      ],
+      "ipa": "/əˌsoʊsiˈeɪʃənz/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there is) ~이 있다; 그곳에서",
+      "form": null,
+      "synonyms": [
+        "in that place"
+      ],
+      "ipa": "/ðɛr/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "tone": {
+      "lemma": "tone",
+      "pos": "noun",
+      "ko": "색조, 분위기",
+      "form": null,
+      "synonyms": [
+        "mood",
+        "air"
+      ],
+      "ipa": "/toʊn/"
+    },
+    "solemn": {
+      "lemma": "solemn",
+      "pos": "adjective",
+      "ko": "엄숙한",
+      "form": null,
+      "synonyms": [
+        "serious",
+        "sacred",
+        "formal"
+      ],
+      "ipa": "/ˈsɑːləm/"
+    },
+    "sacred": {
+      "lemma": "sacred",
+      "pos": "adjective",
+      "ko": "성스러운",
+      "form": null,
+      "synonyms": [
+        "holy"
+      ],
+      "ipa": "/ˈseɪkrəd/"
+    },
+    "feeling": {
+      "lemma": "feeling",
+      "pos": "noun",
+      "ko": "감정, 느낌",
+      "form": null,
+      "synonyms": [
+        "emotion"
+      ],
+      "ipa": "/ˈfiːlɪŋ/"
+    },
+    "blends": {
+      "lemma": "blend",
+      "pos": "verb",
+      "ko": "어우러지다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "mingles",
+        "mixes"
+      ],
+      "ipa": "/blɛndz/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "conviviality": {
+      "lemma": "conviviality",
+      "pos": "noun",
+      "ko": "흥겨움, 연회 분위기",
+      "form": null,
+      "synonyms": [
+        "merriment",
+        "festivity"
+      ],
+      "ipa": null
+    },
+    "lifts": {
+      "lemma": "lift",
+      "pos": "verb",
+      "ko": "끌어올리다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "raises"
+      ],
+      "ipa": "/lɪfts/"
+    },
+    "spirit": {
+      "lemma": "spirit",
+      "pos": "noun",
+      "ko": "마음, 정신",
+      "form": null,
+      "synonyms": [
+        "soul",
+        "mind",
+        "heart"
+      ],
+      "ipa": "/ˈspɪrət/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~으로, ~에게; (to부정사) ~하는 것",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "state": {
+      "lemma": "state",
+      "pos": "noun",
+      "ko": "상태",
+      "form": null,
+      "synonyms": [
+        "condition"
+      ],
+      "ipa": "/steɪt/"
+    },
+    "hallowed": {
+      "lemma": "hallowed",
+      "pos": "adjective",
+      "ko": "거룩한, 신성한",
+      "form": null,
+      "synonyms": [
+        "holy",
+        "sacred"
+      ],
+      "ipa": "/ˈhæloʊd/"
+    },
+    "elevated": {
+      "lemma": "elevated",
+      "pos": "adjective",
+      "ko": "고양된, 고상한",
+      "form": null,
+      "synonyms": [
+        "lofty",
+        "noble"
+      ],
+      "ipa": "/ˈɛləˌveɪtɪd/"
+    },
+    "enjoyment": {
+      "lemma": "enjoyment",
+      "pos": "noun",
+      "ko": "누림, 즐김",
+      "form": null,
+      "synonyms": [
+        "pleasure",
+        "delight"
+      ],
+      "ipa": "/ˌɛnˈdʒɔɪmənt/"
+    },
+    "services": {
+      "lemma": "service",
+      "pos": "noun",
+      "ko": "예배",
+      "form": "복수형",
+      "synonyms": [
+        "worship",
+        "ceremonies"
+      ],
+      "ipa": "/ˈsɜːrvəsəz/"
+    },
+    "church": {
+      "lemma": "Church",
+      "pos": "noun",
+      "ko": "교회",
+      "form": null,
+      "synonyms": [
+        "congregation"
+      ],
+      "ipa": "/tʃɜːrtʃ/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~ 무렵에; ~ 주위에",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "season": {
+      "lemma": "season",
+      "pos": "noun",
+      "ko": "철, 시기",
+      "form": null,
+      "synonyms": [
+        "time",
+        "period"
+      ],
+      "ipa": "/ˈsiːzən/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "extremely": {
+      "lemma": "extremely",
+      "pos": "adverb",
+      "ko": "극도로, 매우",
+      "form": null,
+      "synonyms": [
+        "very",
+        "highly"
+      ],
+      "ipa": "/ɛkˈstriːmli/"
+    },
+    "tender": {
+      "lemma": "tender",
+      "pos": "adjective",
+      "ko": "다정한, 부드러운",
+      "form": null,
+      "synonyms": [
+        "gentle",
+        "warm"
+      ],
+      "ipa": "/ˈtɛndər/"
+    },
+    "inspiring": {
+      "lemma": "inspiring",
+      "pos": "adjective",
+      "ko": "감동을 주는, 영감을 주는",
+      "form": null,
+      "synonyms": [
+        "moving",
+        "uplifting"
+      ],
+      "ipa": "/ˌɪnˈspaɪrɪŋ/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "dwell": {
+      "lemma": "dwell",
+      "pos": "verb",
+      "ko": "(dwell on) 길게 이야기하다, 곱씹다",
+      "form": null,
+      "synonyms": [
+        "linger",
+        "focus"
+      ],
+      "ipa": "/dwɛl/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에 대해; (날짜) ~에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "beautiful": {
+      "lemma": "beautiful",
+      "pos": "adjective",
+      "ko": "아름다운",
+      "form": null,
+      "synonyms": [
+        "lovely",
+        "pretty"
+      ],
+      "ipa": "/ˈbjuːtəfəl/"
+    },
+    "story": {
+      "lemma": "story",
+      "pos": "noun",
+      "ko": "이야기",
+      "form": null,
+      "synonyms": [
+        "tale",
+        "narrative"
+      ],
+      "ipa": "/ˈstɔːri/"
+    },
+    "origin": {
+      "lemma": "origin",
+      "pos": "noun",
+      "ko": "기원, 유래",
+      "form": null,
+      "synonyms": [
+        "beginning",
+        "source"
+      ],
+      "ipa": "/ˈɔːrədʒən/"
+    },
+    "faith": {
+      "lemma": "faith",
+      "pos": "noun",
+      "ko": "신앙",
+      "form": null,
+      "synonyms": [
+        "belief",
+        "religion"
+      ],
+      "ipa": "/feɪθ/"
+    },
+    "pastoral": {
+      "lemma": "pastoral",
+      "pos": "adjective",
+      "ko": "목가적인, 양치기의",
+      "form": null,
+      "synonyms": [
+        "rural",
+        "rustic"
+      ],
+      "ipa": "/ˈpæstərəl/"
+    },
+    "scenes": {
+      "lemma": "scene",
+      "pos": "noun",
+      "ko": "장면",
+      "form": "복수형",
+      "synonyms": [
+        "views",
+        "episodes"
+      ],
+      "ipa": "/siːnz/"
+    },
+    "accompanied": {
+      "lemma": "accompany",
+      "pos": "verb",
+      "ko": "~에 함께했다, 곁들여졌다",
+      "form": "과거형",
+      "synonyms": [
+        "attended",
+        "went with"
+      ],
+      "ipa": "/əˈkʌmpənid/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "announcement": {
+      "lemma": "announcement",
+      "pos": "noun",
+      "ko": "알림, 소식을 전함",
+      "form": null,
+      "synonyms": [
+        "proclamation"
+      ],
+      "ipa": "/əˈnaʊnsmənt/"
+    },
+    "gradually": {
+      "lemma": "gradually",
+      "pos": "adverb",
+      "ko": "점차, 서서히",
+      "form": "부사형",
+      "synonyms": [
+        "slowly",
+        "little by little",
+        "steadily"
+      ],
+      "ipa": "/ˈɡrædʒuəli/"
+    },
+    "increase": {
+      "lemma": "increase",
+      "pos": "verb",
+      "ko": "늘다, 더해 가다",
+      "form": null,
+      "synonyms": [
+        "grow",
+        "intensify"
+      ],
+      "ipa": "/ˌɪnˈkriːs/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에서, ~ 안에; ~의 면에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "fervor": {
+      "lemma": "fervor",
+      "pos": "noun",
+      "ko": "열정, 뜨거움",
+      "form": null,
+      "synonyms": [
+        "passion",
+        "zeal"
+      ],
+      "ipa": "/ˈfɜːrvər/"
+    },
+    "pathos": {
+      "lemma": "pathos",
+      "pos": "noun",
+      "ko": "애틋함, 비감",
+      "form": null,
+      "synonyms": [
+        "poignancy"
+      ],
+      "ipa": "/ˈpeɪθɑs/"
+    },
+    "during": {
+      "lemma": "during",
+      "pos": "preposition",
+      "ko": "~ 동안",
+      "form": null,
+      "ipa": "/ˈdʊrɪŋ/"
+    },
+    "advent": {
+      "lemma": "Advent",
+      "pos": "proper-noun",
+      "ko": "대림절 (성탄 전 4주간)",
+      "form": null,
+      "ipa": "/ˈædˌvɛnt/"
+    },
+    "until": {
+      "lemma": "until",
+      "pos": "conjunction",
+      "ko": "~할 때까지",
+      "form": null,
+      "ipa": "/ənˈtɪl/"
+    },
+    "break": {
+      "lemma": "break",
+      "pos": "verb",
+      "ko": "(break forth) 터져 나오다",
+      "form": null,
+      "synonyms": [
+        "burst"
+      ],
+      "ipa": "/breɪk/"
+    },
+    "forth": {
+      "lemma": "forth",
+      "pos": "adverb",
+      "ko": "앞으로, 밖으로",
+      "form": null,
+      "synonyms": [
+        "out",
+        "onward"
+      ],
+      "ipa": "/fɔːrθ/"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "ko": "충만한, 온전한",
+      "form": null,
+      "synonyms": [
+        "complete",
+        "entire"
+      ],
+      "ipa": "/fʊl/"
+    },
+    "jubilee": {
+      "lemma": "jubilee",
+      "pos": "noun",
+      "ko": "환희, 축제의 기쁨",
+      "form": null,
+      "synonyms": [
+        "rejoicing",
+        "celebration"
+      ],
+      "ipa": "/ˈdʒuːbəˌliː/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "brought": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "가져다주었다",
+      "form": "과거형",
+      "synonyms": [
+        "delivered",
+        "carried"
+      ],
+      "ipa": "/brɔːt/"
+    },
+    "peace": {
+      "lemma": "peace",
+      "pos": "noun",
+      "ko": "평화",
+      "form": null,
+      "synonyms": [
+        "calm",
+        "harmony"
+      ],
+      "ipa": "/piːs/"
+    },
+    "good-will": {
+      "lemma": "good-will",
+      "pos": "noun",
+      "ko": "선의, 호의",
+      "form": null,
+      "synonyms": [
+        "kindness",
+        "benevolence"
+      ],
+      "ipa": "/ɡʊd-wɪl/"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": "복수형",
+      "synonyms": [
+        "people"
+      ],
+      "ipa": "/mɛn/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "realize"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "grander": {
+      "lemma": "grand",
+      "pos": "adjective",
+      "ko": "더 장엄한",
+      "form": "비교급",
+      "synonyms": [
+        "more magnificent"
+      ],
+      "ipa": "/ˈɡrændər/"
+    },
+    "effect": {
+      "lemma": "effect",
+      "pos": "noun",
+      "ko": "효과, 영향",
+      "form": null,
+      "synonyms": [
+        "influence",
+        "impact"
+      ],
+      "ipa": "/ɪˈfɛkt/"
+    },
+    "music": {
+      "lemma": "music",
+      "pos": "noun",
+      "ko": "음악",
+      "form": null,
+      "ipa": "/ˈmjuːzɪk/"
+    },
+    "moral": {
+      "lemma": "moral",
+      "pos": "adjective",
+      "ko": "도덕적인",
+      "form": null,
+      "synonyms": [
+        "ethical"
+      ],
+      "ipa": "/ˈmɔːrəl/"
+    },
+    "feelings": {
+      "lemma": "feeling",
+      "pos": "noun",
+      "ko": "감정, 마음",
+      "form": "복수형",
+      "synonyms": [
+        "emotions",
+        "sentiments"
+      ],
+      "ipa": "/ˈfiːlɪŋz/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "hear": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "듣다",
+      "form": null,
+      "synonyms": [
+        "listen to"
+      ],
+      "ipa": "/hiːr/"
+    },
+    "choir": {
+      "lemma": "choir",
+      "pos": "noun",
+      "ko": "성가대, 합창단",
+      "form": null,
+      "synonyms": [
+        "chorus"
+      ],
+      "ipa": "/ˈkwaɪər/"
+    },
+    "pealing": {
+      "lemma": "peal",
+      "pos": "adjective",
+      "ko": "크게 울려 퍼지는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "resounding",
+        "ringing"
+      ],
+      "ipa": null
+    },
+    "organ": {
+      "lemma": "organ",
+      "pos": "noun",
+      "ko": "(파이프) 오르간",
+      "form": null,
+      "synonyms": [
+        "pipe organ"
+      ],
+      "ipa": "/ˈɔːrɡən/"
+    },
+    "performing": {
+      "lemma": "perform",
+      "pos": "verb",
+      "ko": "연주하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "playing",
+        "presenting"
+      ],
+      "ipa": "/pərˈfɔːrmɪŋ/"
+    },
+    "anthem": {
+      "lemma": "anthem",
+      "pos": "noun",
+      "ko": "찬가, 성가",
+      "form": null,
+      "synonyms": [
+        "hymn"
+      ],
+      "ipa": "/ˈænθəm/"
+    },
+    "cathedral": {
+      "lemma": "cathedral",
+      "pos": "noun",
+      "ko": "대성당",
+      "form": null,
+      "synonyms": [
+        "church",
+        "minster"
+      ],
+      "ipa": "/kəˈθiːdrəl/"
+    },
+    "filling": {
+      "lemma": "fill",
+      "pos": "verb",
+      "ko": "가득 채우는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "suffusing"
+      ],
+      "ipa": "/ˈfɪlɪŋ/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든, 하나하나의",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "ko": "일부, 부분",
+      "form": null,
+      "synonyms": [
+        "portion",
+        "piece"
+      ],
+      "ipa": "/pɑːrt/"
+    },
+    "vast": {
+      "lemma": "vast",
+      "pos": "adjective",
+      "ko": "거대한, 막대한",
+      "form": null,
+      "synonyms": [
+        "huge",
+        "enormous"
+      ],
+      "ipa": "/væst/"
+    },
+    "pile": {
+      "lemma": "pile",
+      "pos": "noun",
+      "ko": "웅장한 건물, 대건축물",
+      "form": null,
+      "synonyms": [
+        "edifice",
+        "building"
+      ],
+      "ipa": "/paɪl/"
+    },
+    "triumphant": {
+      "lemma": "triumphant",
+      "pos": "adjective",
+      "ko": "승리에 찬",
+      "form": null,
+      "synonyms": [
+        "victorious",
+        "exultant"
+      ],
+      "ipa": "/traɪˈʌmfənt/"
+    },
+    "harmony": {
+      "lemma": "harmony",
+      "pos": "noun",
+      "ko": "화음, 화성",
+      "form": null,
+      "synonyms": [
+        "concord"
+      ],
+      "ipa": "/ˈhɑːrməni/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "(가주어) 뒤의 that절",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "arrangement": {
+      "lemma": "arrangement",
+      "pos": "noun",
+      "ko": "관습, 마련된 방식",
+      "form": null,
+      "synonyms": [
+        "custom",
+        "plan"
+      ],
+      "ipa": "/əˈreɪndʒmənt/"
+    },
+    "also": {
+      "lemma": "also",
+      "pos": "adverb",
+      "ko": "또한",
+      "form": null,
+      "synonyms": [
+        "too",
+        "as well"
+      ],
+      "ipa": "/ˈɔːlsoʊ/"
+    },
+    "derived": {
+      "lemma": "derive",
+      "pos": "verb",
+      "ko": "(derived from) ~에서 유래한",
+      "form": "과거분사",
+      "synonyms": [
+        "originating",
+        "drawn"
+      ],
+      "ipa": "/dəˈraɪvd/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날",
+      "form": "복수형",
+      "ipa": "/deɪz/"
+    },
+    "yore": {
+      "lemma": "yore",
+      "pos": "noun",
+      "ko": "(문어) 먼 옛날 (days of yore)",
+      "form": null,
+      "synonyms": [
+        "olden times"
+      ],
+      "ipa": "/jɔːr/"
+    },
+    "festival": {
+      "lemma": "festival",
+      "pos": "noun",
+      "ko": "축제, 명절",
+      "form": null,
+      "synonyms": [
+        "feast",
+        "holiday"
+      ],
+      "ipa": "/ˈfɛstəvəl/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는 (것)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "commemorates": {
+      "lemma": "commemorate",
+      "pos": "verb",
+      "ko": "기념하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "celebrates",
+        "honors"
+      ],
+      "ipa": "/kəˈmɛməˌreɪts/"
+    },
+    "religion": {
+      "lemma": "religion",
+      "pos": "noun",
+      "ko": "종교",
+      "form": null,
+      "synonyms": [
+        "faith",
+        "creed"
+      ],
+      "ipa": "/rɪˈlɪdʒən/"
+    },
+    "love": {
+      "lemma": "love",
+      "pos": "noun",
+      "ko": "사랑",
+      "form": null,
+      "synonyms": [
+        "affection",
+        "passion"
+      ],
+      "ipa": "/lʌv/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~했다",
+      "form": "3인칭 단수",
+      "ipa": "/hæz/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(수동태) ~되다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~이 되게 된",
+      "form": "과거분사",
+      "synonyms": [
+        "turned into"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위한",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "gathering": {
+      "lemma": "gather",
+      "pos": "verb",
+      "ko": "(gather together) 모이는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "assembling"
+      ],
+      "ipa": "/ˈɡæðərɪŋ/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "family": {
+      "lemma": "family",
+      "pos": "noun",
+      "ko": "가족",
+      "form": null,
+      "synonyms": [
+        "household"
+      ],
+      "ipa": "/ˈfæməli/"
+    },
+    "connections": {
+      "lemma": "connection",
+      "pos": "noun",
+      "ko": "친척, 일가",
+      "form": "복수형",
+      "synonyms": [
+        "relatives",
+        "kin"
+      ],
+      "ipa": "/kəˈnɛkʃənz/"
+    },
+    "drawing": {
+      "lemma": "draw",
+      "pos": "verb",
+      "ko": "끌어당기는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "pulling"
+      ],
+      "ipa": "/ˈdrɔːɪŋ/"
+    },
+    "closer": {
+      "lemma": "close",
+      "pos": "adverb",
+      "ko": "더 가까이",
+      "form": "비교급",
+      "synonyms": [
+        "nearer"
+      ],
+      "ipa": "/ˈkloʊsər/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시",
+      "form": null,
+      "synonyms": [
+        "once more"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "those": {
+      "lemma": "those",
+      "pos": "determiner",
+      "ko": "그 (that의 복수)",
+      "form": "복수형",
+      "ipa": "/ðoʊz/"
+    },
+    "bands": {
+      "lemma": "band",
+      "pos": "noun",
+      "ko": "끈, 유대",
+      "form": "복수형",
+      "synonyms": [
+        "bonds",
+        "ties"
+      ],
+      "ipa": "/bændz/"
+    },
+    "kindred": {
+      "lemma": "kindred",
+      "pos": "adjective",
+      "ko": "혈육의, 친족의",
+      "form": null,
+      "synonyms": [
+        "related",
+        "family"
+      ],
+      "ipa": "/ˈkɪndrɪd/"
+    },
+    "hearts": {
+      "lemma": "heart",
+      "pos": "noun",
+      "ko": "마음",
+      "form": "복수형",
+      "synonyms": [
+        "affections",
+        "feelings"
+      ],
+      "ipa": "/hɑːrts/"
+    },
+    "cares": {
+      "lemma": "care",
+      "pos": "noun",
+      "ko": "걱정, 근심",
+      "form": "복수형",
+      "synonyms": [
+        "worries",
+        "troubles"
+      ],
+      "ipa": "/kɛrz/"
+    },
+    "pleasures": {
+      "lemma": "pleasure",
+      "pos": "noun",
+      "ko": "쾌락, 즐거움",
+      "form": "복수형",
+      "synonyms": [
+        "delights"
+      ],
+      "ipa": "/ˈplɛʒərz/"
+    },
+    "sorrows": {
+      "lemma": "sorrow",
+      "pos": "noun",
+      "ko": "슬픔",
+      "form": "복수형",
+      "synonyms": [
+        "griefs",
+        "sadness"
+      ],
+      "ipa": "/ˈsɑːroʊz/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세상",
+      "form": null,
+      "synonyms": [
+        "earth"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "continually": {
+      "lemma": "continually",
+      "pos": "adverb",
+      "ko": "끊임없이",
+      "form": null,
+      "synonyms": [
+        "constantly",
+        "always"
+      ],
+      "ipa": "/kənˈtɪnjuəli/"
+    },
+    "operating": {
+      "lemma": "operate",
+      "pos": "verb",
+      "ko": "작용하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "working",
+        "acting"
+      ],
+      "ipa": "/ˈɑːpəˌreɪtɪŋ/"
+    },
+    "cast": {
+      "lemma": "cast",
+      "pos": "verb",
+      "ko": "(cast loose) 풀어 놓다",
+      "form": null,
+      "synonyms": [
+        "throw",
+        "let go"
+      ],
+      "ipa": "/kæst/"
+    },
+    "loose": {
+      "lemma": "loose",
+      "pos": "adjective",
+      "ko": "느슨한, 풀린",
+      "form": null,
+      "synonyms": [
+        "slack",
+        "free"
+      ],
+      "ipa": "/luːs/"
+    },
+    "calling": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "(call back) 불러들이는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "summoning"
+      ],
+      "ipa": "/ˈkɔːlɪŋ/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "다시, 되돌려",
+      "form": null,
+      "synonyms": [
+        "home",
+        "again"
+      ],
+      "ipa": "/bæk/"
+    },
+    "children": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이들",
+      "form": "복수형",
+      "synonyms": [
+        "kids",
+        "youngsters"
+      ],
+      "ipa": "/ˈtʃɪldrən/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~해 왔다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "launched": {
+      "lemma": "launch",
+      "pos": "verb",
+      "ko": "(launch forth) 나선, 출발한",
+      "form": "과거분사",
+      "synonyms": [
+        "set out",
+        "embarked"
+      ],
+      "ipa": "/lɔːntʃt/"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "인생",
+      "form": null,
+      "synonyms": [
+        "existence",
+        "world"
+      ],
+      "ipa": "/laɪf/"
+    },
+    "wandered": {
+      "lemma": "wander",
+      "pos": "verb",
+      "ko": "떠돌아다닌",
+      "form": "과거분사",
+      "synonyms": [
+        "roamed",
+        "strayed"
+      ],
+      "ipa": "/ˈwɑːndərd/"
+    },
+    "widely": {
+      "lemma": "widely",
+      "pos": "adverb",
+      "ko": "멀리, 널리",
+      "form": null,
+      "synonyms": [
+        "far"
+      ],
+      "ipa": "/ˈwaɪdli/"
+    },
+    "asunder": {
+      "lemma": "asunder",
+      "pos": "adverb",
+      "ko": "따로따로, 흩어져",
+      "form": null,
+      "synonyms": [
+        "apart"
+      ],
+      "ipa": "/əˈsʌndər/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한 번 (once more: 다시 한번)",
+      "form": null,
+      "synonyms": [
+        "one time"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "adverb",
+      "ko": "더 (once more: 다시 한번)",
+      "form": null,
+      "synonyms": [
+        "further"
+      ],
+      "ipa": "/mɔːr/"
+    },
+    "assemble": {
+      "lemma": "assemble",
+      "pos": "verb",
+      "ko": "모이다",
+      "form": null,
+      "synonyms": [
+        "gather",
+        "meet"
+      ],
+      "ipa": "/əˈsɛmbəl/"
+    },
+    "paternal": {
+      "lemma": "paternal",
+      "pos": "adjective",
+      "ko": "아버지의, 조상의",
+      "form": null,
+      "synonyms": [
+        "fatherly",
+        "ancestral"
+      ],
+      "ipa": "/pəˈtɜːrnəl/"
+    },
+    "hearth": {
+      "lemma": "hearth",
+      "pos": "noun",
+      "ko": "난롯가, 가정",
+      "form": null,
+      "synonyms": [
+        "fireside",
+        "home"
+      ],
+      "ipa": "/hɑːrθ/"
+    },
+    "rallying-place": {
+      "lemma": "rallying-place",
+      "pos": "noun",
+      "ko": "모이는 자리",
+      "form": null,
+      "synonyms": [
+        "meeting place"
+      ],
+      "ipa": "/ˈræliɪŋ-pleɪs/"
+    },
+    "affections": {
+      "lemma": "affection",
+      "pos": "noun",
+      "ko": "애정",
+      "form": "복수형",
+      "synonyms": [
+        "love",
+        "fondness"
+      ],
+      "ipa": "/əˈfɛkʃənz/"
+    },
+    "grow": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "~해지다",
+      "form": null,
+      "synonyms": [
+        "become"
+      ],
+      "ipa": "/ɡroʊ/"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "젊은, 어린",
+      "form": null,
+      "synonyms": [
+        "youthful"
+      ],
+      "ipa": "/jʌŋ/"
+    },
+    "loving": {
+      "lemma": "loving",
+      "pos": "adjective",
+      "ko": "다정한, 사랑하는",
+      "form": null,
+      "synonyms": [
+        "affectionate",
+        "devoted"
+      ],
+      "ipa": "/ˈlʌvɪŋ/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "~ 사이에",
+      "form": null,
+      "ipa": "/əˈmʌŋ/"
+    },
+    "endearing": {
+      "lemma": "endearing",
+      "pos": "adjective",
+      "ko": "정겨운, 사랑스러운",
+      "form": null,
+      "synonyms": [
+        "lovable",
+        "charming"
+      ],
+      "ipa": "/ɛnˈdiːrɪŋ/"
+    },
+    "mementos": {
+      "lemma": "memento",
+      "pos": "noun",
+      "ko": "추억의 물건, 기념물",
+      "form": "복수형",
+      "synonyms": [
+        "keepsakes",
+        "souvenirs"
+      ],
+      "ipa": "/mɪˈmɛntoʊz/"
+    },
+    "childhood": {
+      "lemma": "childhood",
+      "pos": "noun",
+      "ko": "어린 시절",
+      "form": null,
+      "synonyms": [
+        "youth",
+        "infancy"
+      ],
+      "ipa": "/ˈtʃaɪldˌhʊd/"
+    }
+  }
+}

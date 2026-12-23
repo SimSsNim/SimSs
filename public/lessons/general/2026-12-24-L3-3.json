@@ -1,0 +1,1768 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-24-L3-3",
+  "date": "2026-12-24",
+  "level": 3,
+  "title": "The Life and Adventures of Santa Claus: The Forest of Burzee",
+  "titleKo": "산타클로스의 생애와 모험: 버지 숲",
+  "genre": "fairy-tale",
+  "tags": [
+    "L. Frank Baum",
+    "Santa Claus",
+    "Christmas",
+    "fantasy"
+  ],
+  "source": {
+    "work": "The Life and Adventures of Santa Claus",
+    "author": "L. Frank Baum",
+    "translator": null,
+    "year": 1902,
+    "edition": "Project Gutenberg #520",
+    "url": "https://www.gutenberg.org/ebooks/520",
+    "license": "public-domain",
+    "excerptNote": "장편 동화 『산타클로스의 생애와 모험』 제1부 제1장 'Burzee' 전체 다섯 단락 ('Have you heard of the great Forest of Burzee?'부터 'Will it ever, I wonder?'까지, 223단어). 아기 산타가 자라게 될 신비한 숲을 소개하는 첫 장. gutenberg.org에서 curl로 받은 텍스트(pg520.txt) 그대로이며 줄바꿈만 공백 하나로 이었다. 두 줄 붙임표(--)와 옛 철자 inclosure도 원문 그대로."
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/lifeandadventuresofsantaclaus_2011_librivox/lifeandadventuresofsantaclaus_v4_01_baum_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/lifeandadventuresofsantaclaus_2011_librivox/lifeandadventuresofsantaclaus_v4_01_baum_64kb.mp3",
+    "pageUrl": "https://librivox.org/the-life-and-adventures-of-santa-claus-version-4-by-l-frank-baum/",
+    "reader": "Lynda Marie Neilson",
+    "durationSec": 157,
+    "startSec": null,
+    "endSec": null,
+    "note": "LibriVox 'The Life and Adventures of Santa Claus (version 4)' 트랙 01 'Burzee'(전체 2:37). 이 장 전체가 트랙 하나이다."
+  },
+  "wordCount": 223,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "버지라는 커다란 숲 이야기를 들어 본 적이 있는가? 내가 어렸을 때 유모가 그 숲을 노래로 들려주곤 했다. 유모는 노래했다. 서로 바싹 붙어 서서, 땅 밑에서는 뿌리가, 땅 위에서는 가지가 서로 뒤얽힌 굵은 나무줄기들을. 거친 나무껍질과 기묘하게 옹이 지고 뒤틀린 큰 가지들을. 그리고 온 숲을 지붕처럼 덮은 무성한 잎들을. 다만 햇살이 틈을 찾아 군데군데 땅에 닿으며, 이끼와 지의류와 수북이 쌓인 마른 잎 위에 기이하고 신비로운 그림자를 드리우는 곳만은 예외였다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "버지 숲은 그 그늘 아래로 살그머니 들어서는 이들에게 거대하고 웅장하며 경외심을 불러일으킨다. 햇빛 환한 풀밭에서 미로 같은 숲속으로 들어서면, 처음에는 어둑해 보이다가 이내 아늑해지고, 나중에는 끝없는 즐거움으로 가득 차 보인다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "수백 년 동안 그 숲은 더없이 장엄하게 우거져 왔고, 숲으로 둘러싸인 그곳의 고요는 바쁜 다람쥐가 찍찍거리는 소리와 들짐승이 으르렁거리는 소리, 새들의 노랫소리 말고는 깨지는 일이 없었다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "그런데도 버지에는 살고 있는 이들이 있다. 자연은 태초에 그곳을 요정과 누크와 릴과 님프들로 채웠다. 숲이 서 있는 한, 그곳은 숲 깊은 곳에서 아무 방해 없이 흥겹게 노는 이 사랑스러운 불멸의 존재들에게 집이자 안식처이자 놀이터가 될 것이다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s10",
+        "s11"
+      ],
+      "ko": "문명은 아직 한 번도 버지에 닿지 못했다. 과연 언젠가는 닿게 될까?"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Have you heard of the great Forest of Burzee?",
+      "ko": "버지라는 커다란 숲 이야기를 들어 본 적이 있는가?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Nurse used to sing of it when I was a child.",
+      "ko": "내가 어렸을 때 유모가 그 숲을 노래로 들려주곤 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "She sang of the big tree-trunks, standing close together, with their roots intertwining below the earth and their branches intertwining above it; of their rough coating of bark and queer, gnarled limbs; of the bushy foliage that roofed the entire forest, save where the sunbeams found a path through which to touch the ground in little spots and to cast weird and curious shadows over the mosses, the lichens and the drifts of dried leaves.",
+      "ko": "유모는 노래했다. 서로 바싹 붙어 서서, 땅 밑에서는 뿌리가, 땅 위에서는 가지가 서로 뒤얽힌 굵은 나무줄기들을. 거친 나무껍질과 기묘하게 옹이 지고 뒤틀린 큰 가지들을. 그리고 온 숲을 지붕처럼 덮은 무성한 잎들을. 다만 햇살이 틈을 찾아 군데군데 땅에 닿으며, 이끼와 지의류와 수북이 쌓인 마른 잎 위에 기이하고 신비로운 그림자를 드리우는 곳만은 예외였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "The Forest of Burzee is mighty and grand and awesome to those who steal beneath its shade.",
+      "ko": "버지 숲은 그 그늘 아래로 살그머니 들어서는 이들에게 거대하고 웅장하며 경외심을 불러일으킨다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "Coming from the sunlit meadows into its mazes it seems at first gloomy, then pleasant, and afterward filled with never-ending delights.",
+      "ko": "햇빛 환한 풀밭에서 미로 같은 숲속으로 들어서면, 처음에는 어둑해 보이다가 이내 아늑해지고, 나중에는 끝없는 즐거움으로 가득 차 보인다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p3",
+      "en": "For hundreds of years it has flourished in all its magnificence, the silence of its inclosure unbroken save by the chirp of busy chipmunks, the growl of wild beasts and the songs of birds.",
+      "ko": "수백 년 동안 그 숲은 더없이 장엄하게 우거져 왔고, 숲으로 둘러싸인 그곳의 고요는 바쁜 다람쥐가 찍찍거리는 소리와 들짐승이 으르렁거리는 소리, 새들의 노랫소리 말고는 깨지는 일이 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p4",
+      "en": "Yet Burzee has its inhabitants--for all this.",
+      "ko": "그런데도 버지에는 살고 있는 이들이 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "Nature peopled it in the beginning with Fairies, Knooks, Ryls and Nymphs.",
+      "ko": "자연은 태초에 그곳을 요정과 누크와 릴과 님프들로 채웠다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p4",
+      "en": "As long as the Forest stands it will be a home, a refuge and a playground to these sweet immortals, who revel undisturbed in its depths.",
+      "ko": "숲이 서 있는 한, 그곳은 숲 깊은 곳에서 아무 방해 없이 흥겹게 노는 이 사랑스러운 불멸의 존재들에게 집이자 안식처이자 놀이터가 될 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p5",
+      "en": "Civilization has never yet reached Burzee.",
+      "ko": "문명은 아직 한 번도 버지에 닿지 못했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s11",
+      "paragraphId": "p5",
+      "en": "Will it ever, I wonder?",
+      "ko": "과연 언젠가는 닿게 될까?",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "intertwine",
+      "pos": "verb",
+      "meaningKo": "서로 얽히다, 엮이다",
+      "ipa": "/ˌɪntərˈtwaɪn/",
+      "synonyms": [
+        "interweave",
+        "entwine"
+      ],
+      "matchText": "intertwining",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The branches of the two trees intertwine above the path.",
+        "ko": "두 나무의 가지가 길 위에서 서로 얽혀 있다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "foliage",
+      "pos": "noun",
+      "meaningKo": "무성한 잎, 나뭇잎",
+      "ipa": "/ˈfoʊliɪdʒ/",
+      "synonyms": [
+        "leaves",
+        "greenery"
+      ],
+      "matchText": "foliage",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The autumn foliage was red and gold.",
+        "ko": "가을 나뭇잎은 붉은빛과 금빛이었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "flourish",
+      "pos": "verb",
+      "meaningKo": "번성하다, 잘 자라다",
+      "ipa": "/ˈflɜːrɪʃ/",
+      "synonyms": [
+        "thrive",
+        "prosper"
+      ],
+      "matchText": "flourished",
+      "sentenceId": "s6",
+      "example": {
+        "en": "These plants flourish in warm weather.",
+        "ko": "이 식물들은 따뜻한 날씨에 잘 자란다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "inhabitant",
+      "pos": "noun",
+      "meaningKo": "주민, 서식하는 존재",
+      "ipa": "/ɪnˈhæbətənt/",
+      "synonyms": [
+        "resident",
+        "dweller"
+      ],
+      "matchText": "inhabitants",
+      "sentenceId": "s7",
+      "example": {
+        "en": "The island has only fifty inhabitants.",
+        "ko": "그 섬에는 주민이 쉰 명뿐이다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "refuge",
+      "pos": "noun",
+      "meaningKo": "피난처, 안식처",
+      "ipa": "/ˈrɛfjuːdʒ/",
+      "synonyms": [
+        "shelter",
+        "haven"
+      ],
+      "matchText": "refuge",
+      "sentenceId": "s9",
+      "example": {
+        "en": "The old barn was a refuge from the storm.",
+        "ko": "낡은 헛간은 폭풍을 피하는 안식처였다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "Coming from the sunlit meadows into its mazes",
+          "role": "M",
+          "sub": false,
+          "ko": "햇빛 환한 풀밭에서 미로 같은 숲속으로 들어서면"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "그것은"
+        },
+        {
+          "text": "seems",
+          "role": "V",
+          "sub": false,
+          "ko": "~해 보인다"
+        },
+        {
+          "text": "at first",
+          "role": "M",
+          "sub": false,
+          "ko": "처음에는"
+        },
+        {
+          "text": "gloomy,",
+          "role": "C",
+          "sub": false,
+          "ko": "어둑한"
+        },
+        {
+          "text": "then",
+          "role": "M",
+          "sub": false,
+          "ko": "그다음에는"
+        },
+        {
+          "text": "pleasant,",
+          "role": "C",
+          "sub": false,
+          "ko": "아늑한"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "afterward",
+          "role": "M",
+          "sub": false,
+          "ko": "나중에는"
+        },
+        {
+          "text": "filled with never-ending delights.",
+          "role": "C",
+          "sub": false,
+          "ko": "끝없는 즐거움으로 가득 찬"
+        }
+      ],
+      "skeleton": "it seems gloomy, pleasant, and filled ~ (S+V+C)",
+      "explanation": "seems 하나에 보어 gloomy, pleasant, filled가 차례로 이어지고, 각각 at first, then, afterward가 시간 순서를 알려 준다. 앞의 Coming ~은 '~로 들어서면'이라는 뜻의 분사구문이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "As long as",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하는 한"
+        },
+        {
+          "text": "the Forest",
+          "role": "S",
+          "sub": true,
+          "ko": "그 숲이"
+        },
+        {
+          "text": "stands",
+          "role": "V",
+          "sub": true,
+          "ko": "서 있다"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "그것은"
+        },
+        {
+          "text": "will be",
+          "role": "V",
+          "sub": false,
+          "ko": "~가 될 것이다"
+        },
+        {
+          "text": "a home, a refuge and a playground",
+          "role": "C",
+          "sub": false,
+          "ko": "집이자 안식처이자 놀이터"
+        },
+        {
+          "text": "to these sweet immortals,",
+          "role": "M",
+          "sub": false,
+          "ko": "이 사랑스러운 불멸의 존재들에게"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "(그들은)"
+        },
+        {
+          "text": "revel",
+          "role": "V",
+          "sub": true,
+          "ko": "흥겹게 논다"
+        },
+        {
+          "text": "undisturbed",
+          "role": "C",
+          "sub": true,
+          "ko": "방해받지 않은 채"
+        },
+        {
+          "text": "in its depths.",
+          "role": "M",
+          "sub": true,
+          "ko": "숲 깊은 곳에서"
+        }
+      ],
+      "skeleton": "it will be a home, a refuge and a playground (S+V+C)",
+      "explanation": "As long as는 '~하는 한'이라는 조건을 나타내는 접속사이다. 쉼표 뒤의 who절은 immortals가 어떻게 지내는지 덧붙여 설명한다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "used to + 동사원형: ~하곤 했다",
+      "tags": [
+        "조동사",
+        "시제"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "used to sing"
+      ],
+      "explanation": "지금은 하지 않지만 과거에 되풀이하던 일을 나타낸다.",
+      "example": {
+        "en": "My grandfather used to tell me stories.",
+        "ko": "할아버지는 내게 이야기를 들려주시곤 했다."
+      },
+      "note": "be used to + -ing(~에 익숙하다)와 헷갈리지 않도록 한다."
+    },
+    {
+      "id": "g2",
+      "title": "주어가 달라 보이는 분사구문",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "Coming from the sunlit meadows into its mazes"
+      ],
+      "explanation": "분사구문의 주어는 보통 주절의 주어와 같아야 한다. 그런데 여기서 숲에 들어서는 것은 사람이고 주절의 주어는 it(숲)이다. 옛글이나 이야기체에서는 이렇게 '누구든 ~하면'이라는 뜻으로 느슨하게 쓰기도 한다.",
+      "example": {
+        "en": "Walking into the room, I smelled fresh bread.",
+        "ko": "방에 들어서자 갓 구운 빵 냄새가 났다."
+      },
+      "note": "시험이나 글쓰기에서는 예문처럼 두 주어를 일치시키는 것이 바르다."
+    },
+    {
+      "id": "g3",
+      "title": "save (for/by) = except: ~을 제외하고",
+      "tags": [
+        "전치사",
+        "어휘"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "save by the chirp of busy chipmunks"
+      ],
+      "explanation": "여기서 save는 '구하다'가 아니라 '~을 제외하고'라는 뜻의 문어체 표현이다. '다람쥐 소리 등으로 깨지는 것 말고는 깨지지 않는'으로 이해한다.",
+      "example": {
+        "en": "The street was empty save for a cat.",
+        "ko": "거리는 고양이 한 마리 말고는 텅 비어 있었다."
+      },
+      "note": "s3의 save where(~한 곳만 빼고)도 같은 쓰임이다."
+    }
+  ],
+  "glossary": {
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(현재완료) ~해 왔다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "heard": {
+      "lemma": "hear",
+      "pos": "verb",
+      "ko": "들어 본",
+      "form": "과거분사",
+      "synonyms": [
+        "learned"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의; ~에 대해",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "커다란, 위대한",
+      "form": null,
+      "synonyms": [
+        "vast",
+        "grand"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "forest": {
+      "lemma": "Forest",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "woods"
+      ],
+      "ipa": "/ˈfɔːrəst/"
+    },
+    "burzee": {
+      "lemma": "Burzee",
+      "pos": "proper-noun",
+      "ko": "버지 (이야기 속 신비한 숲)",
+      "form": null,
+      "ipa": null
+    },
+    "nurse": {
+      "lemma": "Nurse",
+      "pos": "noun",
+      "ko": "유모, 보모",
+      "form": null,
+      "synonyms": [
+        "nanny"
+      ],
+      "ipa": "/nɜːrs/"
+    },
+    "used": {
+      "lemma": "use",
+      "pos": "auxiliary",
+      "ko": "(used to) ~하곤 했다",
+      "form": "과거형",
+      "ipa": "/juːzd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게; (to부정사) ~하기; (used to) ~하곤 했다",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "sing": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래하다",
+      "form": null,
+      "synonyms": [
+        "chant",
+        "warble"
+      ],
+      "ipa": "/sɪŋ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "child": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이",
+      "form": null,
+      "synonyms": [
+        "kid",
+        "little one"
+      ],
+      "ipa": "/tʃaɪld/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "sang": {
+      "lemma": "sing",
+      "pos": "verb",
+      "ko": "노래했다",
+      "form": "과거형",
+      "synonyms": [
+        "chanted"
+      ],
+      "ipa": "/sæŋ/"
+    },
+    "big": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "large",
+        "huge"
+      ],
+      "ipa": "/bɪɡ/"
+    },
+    "tree-trunks": {
+      "lemma": "tree-trunk",
+      "pos": "noun",
+      "ko": "나무줄기",
+      "form": "복수형",
+      "synonyms": [
+        "boles"
+      ],
+      "ipa": "/triː-trʌŋks/"
+    },
+    "standing": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "서 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "waiting"
+      ],
+      "ipa": "/ˈstændɪŋ/"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adverb",
+      "ko": "바싹, 가까이",
+      "form": null,
+      "synonyms": [
+        "near"
+      ],
+      "ipa": "/kloʊs/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~한 채로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "roots": {
+      "lemma": "root",
+      "pos": "noun",
+      "ko": "뿌리",
+      "form": "복수형",
+      "ipa": "/ruːts/"
+    },
+    "intertwining": {
+      "lemma": "intertwine",
+      "pos": "verb",
+      "ko": "서로 얽히는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "interweaving"
+      ],
+      "ipa": "/ˈɪntərˌtwaɪnɪŋ/"
+    },
+    "below": {
+      "lemma": "below",
+      "pos": "preposition",
+      "ko": "~ 아래에서",
+      "form": null,
+      "ipa": "/bɪˈloʊ/"
+    },
+    "earth": {
+      "lemma": "earth",
+      "pos": "noun",
+      "ko": "땅",
+      "form": null,
+      "synonyms": [
+        "ground"
+      ],
+      "ipa": "/ɜːrθ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "branches": {
+      "lemma": "branch",
+      "pos": "noun",
+      "ko": "나뭇가지",
+      "form": "복수형",
+      "synonyms": [
+        "boughs",
+        "limbs"
+      ],
+      "ipa": "/ˈbræntʃəz/"
+    },
+    "above": {
+      "lemma": "above",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/əˈbʌv/"
+    },
+    "rough": {
+      "lemma": "rough",
+      "pos": "adjective",
+      "ko": "거친, 울퉁불퉁한",
+      "form": null,
+      "synonyms": [
+        "coarse"
+      ],
+      "ipa": "/rʌf/"
+    },
+    "coating": {
+      "lemma": "coating",
+      "pos": "noun",
+      "ko": "겉껍질, 겉을 덮은 층",
+      "form": null,
+      "synonyms": [
+        "covering",
+        "layer"
+      ],
+      "ipa": "/ˈkoʊtɪŋ/"
+    },
+    "bark": {
+      "lemma": "bark",
+      "pos": "noun",
+      "ko": "나무껍질",
+      "form": null,
+      "synonyms": [
+        "rind"
+      ],
+      "ipa": "/bɑːrk/"
+    },
+    "queer": {
+      "lemma": "queer",
+      "pos": "adjective",
+      "ko": "기묘한, 이상한",
+      "form": null,
+      "synonyms": [
+        "odd",
+        "strange"
+      ],
+      "ipa": "/kwɪr/"
+    },
+    "gnarled": {
+      "lemma": "gnarled",
+      "pos": "adjective",
+      "ko": "옹이 지고 뒤틀린",
+      "form": null,
+      "synonyms": [
+        "twisted",
+        "knotted"
+      ],
+      "ipa": "/nɑːrld/"
+    },
+    "limbs": {
+      "lemma": "limb",
+      "pos": "noun",
+      "ko": "큰 나뭇가지",
+      "form": "복수형",
+      "synonyms": [
+        "boughs"
+      ],
+      "ipa": "/lɪmz/"
+    },
+    "bushy": {
+      "lemma": "bushy",
+      "pos": "adjective",
+      "ko": "무성한, 우거진",
+      "form": null,
+      "synonyms": [
+        "thick",
+        "dense"
+      ],
+      "ipa": "/ˈbʊʃi/"
+    },
+    "foliage": {
+      "lemma": "foliage",
+      "pos": "noun",
+      "ko": "무성한 잎",
+      "form": null,
+      "synonyms": [
+        "leaves",
+        "greenery"
+      ],
+      "ipa": "/ˈfoʊlɪdʒ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "roofed": {
+      "lemma": "roof",
+      "pos": "verb",
+      "ko": "지붕처럼 덮었다",
+      "form": "과거형",
+      "synonyms": [
+        "covered"
+      ],
+      "ipa": "/ruːft/"
+    },
+    "entire": {
+      "lemma": "entire",
+      "pos": "adjective",
+      "ko": "전체의",
+      "form": null,
+      "synonyms": [
+        "whole",
+        "complete"
+      ],
+      "ipa": "/ɪnˈtaɪər/"
+    },
+    "save": {
+      "lemma": "save",
+      "pos": "preposition",
+      "ko": "~을 제외하고 (= except)",
+      "form": null,
+      "ipa": "/seɪv/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "conjunction",
+      "ko": "~하는 곳",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "sunbeams": {
+      "lemma": "sunbeam",
+      "pos": "noun",
+      "ko": "햇살, 햇빛 줄기",
+      "form": "복수형",
+      "synonyms": [
+        "sunrays"
+      ],
+      "ipa": null
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "찾아냈다",
+      "form": "과거형",
+      "synonyms": [
+        "discovered"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "path": {
+      "lemma": "path",
+      "pos": "noun",
+      "ko": "오솔길",
+      "form": null,
+      "synonyms": [
+        "trail",
+        "track"
+      ],
+      "ipa": "/pæθ/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 통해",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것 (through which: 그것을 통해)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "touch": {
+      "lemma": "touch",
+      "pos": "verb",
+      "ko": "닿다",
+      "form": null,
+      "synonyms": [
+        "reach",
+        "contact"
+      ],
+      "ipa": "/tʌtʃ/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅",
+      "form": null,
+      "synonyms": [
+        "earth",
+        "soil"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "spots": {
+      "lemma": "spot",
+      "pos": "noun",
+      "ko": "(작은) 자리, 얼룩",
+      "form": "복수형",
+      "synonyms": [
+        "patches"
+      ],
+      "ipa": "/spɑːts/"
+    },
+    "cast": {
+      "lemma": "cast",
+      "pos": "verb",
+      "ko": "(그림자를) 드리우다",
+      "form": null,
+      "synonyms": [
+        "throw",
+        "project"
+      ],
+      "ipa": "/kæst/"
+    },
+    "weird": {
+      "lemma": "weird",
+      "pos": "adjective",
+      "ko": "기이한, 신비로운",
+      "form": null,
+      "synonyms": [
+        "eerie",
+        "strange"
+      ],
+      "ipa": "/wɪrd/"
+    },
+    "curious": {
+      "lemma": "curious",
+      "pos": "adjective",
+      "ko": "신기한, 별난",
+      "form": null,
+      "synonyms": [
+        "strange"
+      ],
+      "ipa": "/ˈkjʊriəs/"
+    },
+    "shadows": {
+      "lemma": "shadow",
+      "pos": "noun",
+      "ko": "그림자, 어둠",
+      "form": "복수형",
+      "synonyms": [
+        "shade",
+        "darkness"
+      ],
+      "ipa": "/ˈʃæˌdoʊz/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "~ 위에, ~을 덮어",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "mosses": {
+      "lemma": "moss",
+      "pos": "noun",
+      "ko": "이끼",
+      "form": "복수형",
+      "synonyms": [
+        "lichen"
+      ],
+      "ipa": "/ˈmɔːsəz/"
+    },
+    "lichens": {
+      "lemma": "lichen",
+      "pos": "noun",
+      "ko": "지의류 (바위·나무에 이끼처럼 붙는 것)",
+      "form": "복수형",
+      "synonyms": [
+        "moss-like growths"
+      ],
+      "ipa": "/ˈlaɪkənz/"
+    },
+    "drifts": {
+      "lemma": "drift",
+      "pos": "noun",
+      "ko": "(바람에 쌓인) 더미",
+      "form": "복수형",
+      "synonyms": [
+        "heaps",
+        "piles"
+      ],
+      "ipa": "/drɪfts/"
+    },
+    "dried": {
+      "lemma": "dry",
+      "pos": "adjective",
+      "ko": "마른",
+      "form": "과거분사",
+      "synonyms": [
+        "withered"
+      ],
+      "ipa": "/draɪd/"
+    },
+    "leaves": {
+      "lemma": "leaf",
+      "pos": "noun",
+      "ko": "잎",
+      "form": "복수형",
+      "synonyms": [
+        "foliage"
+      ],
+      "ipa": "/liːvz/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "mighty": {
+      "lemma": "mighty",
+      "pos": "adjective",
+      "ko": "거대한, 힘찬",
+      "form": null,
+      "synonyms": [
+        "powerful",
+        "great"
+      ],
+      "ipa": "/ˈmaɪti/"
+    },
+    "grand": {
+      "lemma": "grand",
+      "pos": "adjective",
+      "ko": "웅장한, 장엄한",
+      "form": null,
+      "synonyms": [
+        "magnificent",
+        "majestic"
+      ],
+      "ipa": "/ɡrænd/"
+    },
+    "awesome": {
+      "lemma": "awesome",
+      "pos": "adjective",
+      "ko": "경외심을 일으키는",
+      "form": null,
+      "synonyms": [
+        "awe-inspiring"
+      ],
+      "ipa": "/ˈɑːsəm/"
+    },
+    "those": {
+      "lemma": "those",
+      "pos": "pronoun",
+      "ko": "(those who) ~하는 사람들",
+      "form": null,
+      "ipa": "/ðoʊz/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "(관계대명사) ~하는",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "steal": {
+      "lemma": "steal",
+      "pos": "verb",
+      "ko": "살그머니 들어가다",
+      "form": null,
+      "synonyms": [
+        "creep",
+        "sneak"
+      ],
+      "ipa": "/stiːl/"
+    },
+    "beneath": {
+      "lemma": "beneath",
+      "pos": "preposition",
+      "ko": "~ 아래에",
+      "form": null,
+      "ipa": "/bɪˈniːθ/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의 (숲의)",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "shade": {
+      "lemma": "shade",
+      "pos": "noun",
+      "ko": "그늘",
+      "form": null,
+      "synonyms": [
+        "shadow"
+      ],
+      "ipa": "/ʃeɪd/"
+    },
+    "coming": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(~에서) 오면, 들어서면",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "entering"
+      ],
+      "ipa": "/ˈkʌmɪŋ/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "sunlit": {
+      "lemma": "sunlit",
+      "pos": "adjective",
+      "ko": "햇빛이 비치는",
+      "form": null,
+      "synonyms": [
+        "sunny"
+      ],
+      "ipa": "/ˈsʌnˌlɪt/"
+    },
+    "meadows": {
+      "lemma": "meadow",
+      "pos": "noun",
+      "ko": "풀밭, 목초지",
+      "form": "복수형",
+      "synonyms": [
+        "field",
+        "pasture",
+        "grassland"
+      ],
+      "ipa": "/ˈmɛˌdoʊz/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "mazes": {
+      "lemma": "maze",
+      "pos": "noun",
+      "ko": "미로",
+      "form": "복수형",
+      "synonyms": [
+        "labyrinths"
+      ],
+      "ipa": "/ˈmeɪzɪz/"
+    },
+    "seems": {
+      "lemma": "seem",
+      "pos": "verb",
+      "ko": "~인 것 같다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "appears"
+      ],
+      "ipa": "/siːmz/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에 (at first: 처음에는)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "first": {
+      "lemma": "first",
+      "pos": "noun",
+      "ko": "처음 (at first)",
+      "form": null,
+      "synonyms": [
+        "beginning"
+      ],
+      "ipa": "/fɜːrst/"
+    },
+    "gloomy": {
+      "lemma": "gloomy",
+      "pos": "adjective",
+      "ko": "음침한, 어두운",
+      "form": null,
+      "synonyms": [
+        "dark",
+        "dismal"
+      ],
+      "ipa": "/ˈɡluːmi/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에는",
+      "form": null,
+      "synonyms": [
+        "next"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "pleasant": {
+      "lemma": "pleasant",
+      "pos": "adjective",
+      "ko": "아늑한, 쾌적한",
+      "form": null,
+      "synonyms": [
+        "agreeable",
+        "charming"
+      ],
+      "ipa": "/ˈplɛzənt/"
+    },
+    "afterward": {
+      "lemma": "afterward",
+      "pos": "adverb",
+      "ko": "나중에, 그 후에",
+      "form": null,
+      "synonyms": [
+        "later",
+        "subsequently"
+      ],
+      "ipa": "/ˈæftərwərd/"
+    },
+    "filled": {
+      "lemma": "fill",
+      "pos": "verb",
+      "ko": "(filled with) 가득 찬",
+      "form": "과거분사",
+      "synonyms": [
+        "packed"
+      ],
+      "ipa": "/fɪld/"
+    },
+    "never-ending": {
+      "lemma": "never-ending",
+      "pos": "adjective",
+      "ko": "끝없는",
+      "form": null,
+      "synonyms": [
+        "endless"
+      ],
+      "ipa": "/ˈnɛvər-ˈɛndɪŋ/"
+    },
+    "delights": {
+      "lemma": "delight",
+      "pos": "noun",
+      "ko": "기쁨, 즐거움",
+      "form": "복수형",
+      "synonyms": [
+        "joys"
+      ],
+      "ipa": "/dɪˈlaɪts/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 동안 (for all this: 그런데도)",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "ko": "수백 (hundreds of)",
+      "form": "복수형",
+      "synonyms": [
+        "scores"
+      ],
+      "ipa": "/ˈhʌndrədz/"
+    },
+    "years": {
+      "lemma": "year",
+      "pos": "noun",
+      "ko": "해, 년",
+      "form": "복수형",
+      "ipa": "/jɪrz/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있다; (현재완료) ~했다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "possesses"
+      ],
+      "ipa": "/hæz/"
+    },
+    "flourished": {
+      "lemma": "flourish",
+      "pos": "verb",
+      "ko": "번성한, 우거진",
+      "form": "과거분사",
+      "synonyms": [
+        "thrived"
+      ],
+      "ipa": "/ˈflɜːrɪʃt/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든, 온전한 (for all this: 그런데도)",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "magnificence": {
+      "lemma": "magnificence",
+      "pos": "noun",
+      "ko": "장엄함, 웅장함",
+      "form": null,
+      "synonyms": [
+        "grandeur",
+        "splendor"
+      ],
+      "ipa": null
+    },
+    "silence": {
+      "lemma": "silence",
+      "pos": "noun",
+      "ko": "고요, 정적",
+      "form": null,
+      "synonyms": [
+        "stillness"
+      ],
+      "ipa": "/ˈsaɪləns/"
+    },
+    "inclosure": {
+      "lemma": "inclosure",
+      "pos": "noun",
+      "ko": "둘러싸인 곳 (= enclosure)",
+      "form": null,
+      "synonyms": [
+        "enclosed area"
+      ],
+      "ipa": "/ˌɪnˈkloʊʒər/"
+    },
+    "unbroken": {
+      "lemma": "unbroken",
+      "pos": "adjective",
+      "ko": "깨지지 않은",
+      "form": null,
+      "synonyms": [
+        "undisturbed"
+      ],
+      "ipa": "/ənˈbroʊkən/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "chirp": {
+      "lemma": "chirp",
+      "pos": "noun",
+      "ko": "찍찍거리는 소리",
+      "form": null,
+      "synonyms": [
+        "chirping",
+        "tweet"
+      ],
+      "ipa": "/tʃɜːrp/"
+    },
+    "busy": {
+      "lemma": "busy",
+      "pos": "adjective",
+      "ko": "바쁜, 부지런한",
+      "form": null,
+      "synonyms": [
+        "active",
+        "bustling"
+      ],
+      "ipa": "/ˈbɪzi/"
+    },
+    "chipmunks": {
+      "lemma": "chipmunk",
+      "pos": "noun",
+      "ko": "(줄무늬) 다람쥐",
+      "form": "복수형",
+      "synonyms": [
+        "ground squirrels"
+      ],
+      "ipa": "/ˈtʃɪpməŋks/"
+    },
+    "growl": {
+      "lemma": "growl",
+      "pos": "noun",
+      "ko": "으르렁거리는 소리",
+      "form": null,
+      "synonyms": [
+        "snarl"
+      ],
+      "ipa": "/ɡraʊl/"
+    },
+    "wild": {
+      "lemma": "wild",
+      "pos": "adjective",
+      "ko": "야생의",
+      "form": null,
+      "synonyms": [
+        "untamed"
+      ],
+      "ipa": "/waɪld/"
+    },
+    "beasts": {
+      "lemma": "beast",
+      "pos": "noun",
+      "ko": "짐승",
+      "form": "복수형",
+      "synonyms": [
+        "animals"
+      ],
+      "ipa": "/biːsts/"
+    },
+    "songs": {
+      "lemma": "song",
+      "pos": "noun",
+      "ko": "노래",
+      "form": "복수형",
+      "synonyms": [
+        "tune"
+      ],
+      "ipa": "/sɔːŋz/"
+    },
+    "birds": {
+      "lemma": "bird",
+      "pos": "noun",
+      "ko": "새",
+      "form": "복수형",
+      "synonyms": [
+        "fowl"
+      ],
+      "ipa": "/bɜːrdz/"
+    },
+    "yet": {
+      "lemma": "yet",
+      "pos": "adverb",
+      "ko": "그런데도; (never yet) 아직",
+      "form": null,
+      "synonyms": [
+        "nevertheless",
+        "still"
+      ],
+      "ipa": "/jɛt/"
+    },
+    "inhabitants": {
+      "lemma": "inhabitant",
+      "pos": "noun",
+      "ko": "주민, 살고 있는 이들",
+      "form": "복수형",
+      "synonyms": [
+        "residents",
+        "dwellers"
+      ],
+      "ipa": "/ɪnˈhæbətənts/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "nature": {
+      "lemma": "Nature",
+      "pos": "noun",
+      "ko": "자연",
+      "form": null,
+      "synonyms": [
+        "creation"
+      ],
+      "ipa": "/ˈneɪtʃər/"
+    },
+    "peopled": {
+      "lemma": "people",
+      "pos": "verb",
+      "ko": "(주민으로) 채웠다",
+      "form": "과거형",
+      "synonyms": [
+        "populated"
+      ],
+      "ipa": "/ˈpiːpəld/"
+    },
+    "beginning": {
+      "lemma": "beginning",
+      "pos": "noun",
+      "ko": "처음, 태초",
+      "form": null,
+      "synonyms": [
+        "start",
+        "origin"
+      ],
+      "ipa": "/bɪˈɡɪnɪŋ/"
+    },
+    "fairies": {
+      "lemma": "Fairy",
+      "pos": "noun",
+      "ko": "요정",
+      "form": "복수형",
+      "synonyms": [
+        "sprites"
+      ],
+      "ipa": "/ˈfɛriz/"
+    },
+    "knooks": {
+      "lemma": "Knook",
+      "pos": "proper-noun",
+      "ko": "누크 (숲의 나무·동물을 돌보는 상상의 존재)",
+      "form": "복수형",
+      "ipa": null
+    },
+    "ryls": {
+      "lemma": "Ryl",
+      "pos": "proper-noun",
+      "ko": "릴 (꽃을 돌보는 상상의 존재)",
+      "form": "복수형",
+      "ipa": null
+    },
+    "nymphs": {
+      "lemma": "Nymph",
+      "pos": "noun",
+      "ko": "님프 (자연의 요정)",
+      "form": "복수형",
+      "synonyms": [
+        "nature spirits"
+      ],
+      "ipa": "/nɪmfs/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "(as long as) ~하는 한",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "오래 (as long as: ~하는 한)",
+      "form": null,
+      "synonyms": [
+        "for a time"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "stands": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "서 있다, 존재하다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "remains",
+        "exists"
+      ],
+      "ipa": "/stændz/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "home": {
+      "lemma": "home",
+      "pos": "noun",
+      "ko": "집, 보금자리",
+      "form": null,
+      "synonyms": [
+        "dwelling"
+      ],
+      "ipa": "/hoʊm/"
+    },
+    "refuge": {
+      "lemma": "refuge",
+      "pos": "noun",
+      "ko": "안식처, 피난처",
+      "form": null,
+      "synonyms": [
+        "shelter",
+        "haven"
+      ],
+      "ipa": "/ˈrɛfjudʒ/"
+    },
+    "playground": {
+      "lemma": "playground",
+      "pos": "noun",
+      "ko": "놀이터",
+      "form": null,
+      "synonyms": [
+        "play area"
+      ],
+      "ipa": "/ˈpleɪˌɡraʊnd/"
+    },
+    "these": {
+      "lemma": "these",
+      "pos": "determiner",
+      "ko": "이 (복수)",
+      "form": null,
+      "ipa": "/ðiːz/"
+    },
+    "sweet": {
+      "lemma": "sweet",
+      "pos": "adjective",
+      "ko": "사랑스러운",
+      "form": null,
+      "synonyms": [
+        "lovely",
+        "charming"
+      ],
+      "ipa": "/swiːt/"
+    },
+    "immortals": {
+      "lemma": "immortal",
+      "pos": "noun",
+      "ko": "불멸의 존재, 죽지 않는 이",
+      "form": "복수형",
+      "synonyms": [
+        "deathless beings"
+      ],
+      "ipa": "/ˌɪˈmɔːrtəlz/"
+    },
+    "revel": {
+      "lemma": "revel",
+      "pos": "verb",
+      "ko": "흥겹게 놀다",
+      "form": null,
+      "synonyms": [
+        "make merry",
+        "celebrate"
+      ],
+      "ipa": "/ˈrɛvəl/"
+    },
+    "undisturbed": {
+      "lemma": "undisturbed",
+      "pos": "adjective",
+      "ko": "방해받지 않는",
+      "form": null,
+      "synonyms": [
+        "untroubled",
+        "peaceful"
+      ],
+      "ipa": "/ˌʌndɪˈstɜːrbd/"
+    },
+    "depths": {
+      "lemma": "depth",
+      "pos": "noun",
+      "ko": "깊은 곳",
+      "form": "복수형",
+      "synonyms": [
+        "recesses"
+      ],
+      "ipa": "/dɛpθs/"
+    },
+    "civilization": {
+      "lemma": "civilization",
+      "pos": "noun",
+      "ko": "문명",
+      "form": null,
+      "synonyms": [
+        "developed society"
+      ],
+      "ipa": "/ˌsɪvəlɪˈzeɪʃən/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "ko": "도달한",
+      "form": "과거분사",
+      "synonyms": [
+        "arrived at"
+      ],
+      "ipa": "/riːtʃt/"
+    },
+    "ever": {
+      "lemma": "ever",
+      "pos": "adverb",
+      "ko": "언젠가, 한 번이라도",
+      "form": null,
+      "synonyms": [
+        "at any time"
+      ],
+      "ipa": "/ˈɛvər/"
+    },
+    "wonder": {
+      "lemma": "wonder",
+      "pos": "verb",
+      "ko": "궁금해하다",
+      "form": null,
+      "synonyms": [
+        "ask oneself\""
+      ],
+      "ipa": "/ˈwʌndər/"
+    }
+  }
+}
