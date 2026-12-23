@@ -1,0 +1,1030 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-24-L1-2",
+  "date": "2026-12-24",
+  "level": 1,
+  "title": "Hercules and Plutus",
+  "titleKo": "헤라클레스와 플루토스",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "Greek gods"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_eleven_librivox/fables_11_06_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_eleven_librivox/fables_11_06_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-11-fables-251-275",
+    "reader": "David Barnes",
+    "durationSec": 80,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 11, 06번 트랙(전체 256번 우화). 앞부분에 LibriVox 안내 멘트가 있음. 길이는 archive.org 파일 기준(LibriVox 페이지 표기는 0:55)"
+  },
+  "wordCount": 115,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "헤라클레스가 신들의 무리에 받아들여져 유피테르가 연 잔치에서 대접을 받았을 때, 그는 부의 신 플루토스만 빼고 모두의 인사에 예의 바르게 답했다. 플루토스가 다가오자, 헤라클레스는 땅으로 눈을 내리깔고 돌아서서 그를 못 본 체했다. 유피테르는 헤라클레스의 이런 행동에 놀라서, 다른 모든 신에게는 그토록 다정하게 대하고서 왜 플루토스에게는 그렇게 굴었느냐고 물었다. \"폐하,\" 헤라클레스가 말했다. \"저는 플루토스를 좋아하지 않습니다. 그 이유를 말씀드리겠습니다. 우리가 함께 땅 위에 있었을 때, 그는 언제나 악당들과 어울리고 있더군요.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "When Hercules was received among the gods and was entertained at a banquet by Jupiter, he responded courteously to the greetings of all with the exception of Plutus, the god of wealth.",
+      "ko": "헤라클레스가 신들의 무리에 받아들여져 유피테르가 연 잔치에서 대접을 받았을 때, 그는 부의 신 플루토스만 빼고 모두의 인사에 예의 바르게 답했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "When Plutus approached him, he cast his eyes upon the ground, and turned away and pretended not to see him.",
+      "ko": "플루토스가 다가오자, 헤라클레스는 땅으로 눈을 내리깔고 돌아서서 그를 못 본 체했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Jupiter was surprised at this conduct on his part, and asked why, after having been so cordial with all the other gods, he had behaved like that to Plutus.",
+      "ko": "유피테르는 헤라클레스의 이런 행동에 놀라서, 다른 모든 신에게는 그토록 다정하게 대하고서 왜 플루토스에게는 그렇게 굴었느냐고 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "\"Sire,\" said Hercules, \"I do not like Plutus, and I will tell you why.",
+      "ko": "\"폐하,\" 헤라클레스가 말했다. \"저는 플루토스를 좋아하지 않습니다. 그 이유를 말씀드리겠습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "When we were on earth together I always noticed that he was to be found in the company of scoundrels.\"",
+      "ko": "우리가 함께 땅 위에 있었을 때, 그는 언제나 악당들과 어울리고 있더군요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "courteously",
+      "pos": "adverb",
+      "meaningKo": "예의 바르게, 공손하게",
+      "ipa": "/ˈkɜːrtiəsli/",
+      "synonyms": [
+        "politely",
+        "kindly"
+      ],
+      "matchText": "courteously",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The clerk answered courteously.",
+        "ko": "점원은 공손하게 대답했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "with the exception of",
+      "pos": "phrase",
+      "meaningKo": "~을 제외하고",
+      "ipa": "/wɪð ði ɪkˈsɛpʃən ʌv/",
+      "synonyms": [
+        "except for",
+        "apart from"
+      ],
+      "matchText": "with the exception of",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Everyone came with the exception of Tom.",
+        "ko": "톰을 제외하고 모두 왔다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "pretend",
+      "pos": "verb",
+      "meaningKo": "~인 척하다",
+      "ipa": "/prɪˈtɛnd/",
+      "synonyms": [
+        "fake",
+        "make believe"
+      ],
+      "matchText": "pretended",
+      "sentenceId": "s2",
+      "example": {
+        "en": "He pretended to be asleep.",
+        "ko": "그는 자는 척했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "cordial",
+      "pos": "adjective",
+      "meaningKo": "다정한, 상냥한",
+      "ipa": "/ˈkɔːrdʒəl/",
+      "synonyms": [
+        "friendly",
+        "warm"
+      ],
+      "matchText": "cordial",
+      "sentenceId": "s3",
+      "example": {
+        "en": "They gave us a cordial welcome.",
+        "ko": "그들은 우리를 다정하게 맞아 주었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "scoundrel",
+      "pos": "noun",
+      "meaningKo": "악당, 못된 사람",
+      "ipa": "/ˈskaʊndrəl/",
+      "synonyms": [
+        "villain",
+        "rascal"
+      ],
+      "matchText": "scoundrels",
+      "sentenceId": "s5",
+      "example": {
+        "en": "That scoundrel stole my money.",
+        "ko": "저 악당이 내 돈을 훔쳤다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "Plutus",
+          "role": "S",
+          "sub": true,
+          "ko": "플루토스가"
+        },
+        {
+          "text": "approached",
+          "role": "V",
+          "sub": true,
+          "ko": "다가갔다"
+        },
+        {
+          "text": "him,",
+          "role": "O",
+          "sub": true,
+          "ko": "그에게"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "cast",
+          "role": "V",
+          "sub": false,
+          "ko": "던졌다(내리깔았다)"
+        },
+        {
+          "text": "his eyes",
+          "role": "O",
+          "sub": false,
+          "ko": "그의 눈을"
+        },
+        {
+          "text": "upon the ground,",
+          "role": "M",
+          "sub": false,
+          "ko": "땅 위로"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "turned away",
+          "role": "V",
+          "sub": false,
+          "ko": "돌아섰다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "pretended",
+          "role": "V",
+          "sub": false,
+          "ko": "~인 척했다"
+        },
+        {
+          "text": "not to see him.",
+          "role": "O",
+          "sub": false,
+          "ko": "그를 보지 못한 것을"
+        }
+      ],
+      "skeleton": "he cast his eyes / turned away / pretended",
+      "explanation": "When절은 \"언제\"를 알려 주는 말이다. 중심 문장에서는 주어 he 하나에 동사 세 개(cast, turned away, pretended)가 and로 이어진다. 헤라클레스가 차례로 한 행동 세 가지이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "sub": true,
+          "ko": "우리가"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": true,
+          "ko": "있었다"
+        },
+        {
+          "text": "on earth",
+          "role": "M",
+          "sub": true,
+          "ko": "땅 위에"
+        },
+        {
+          "text": "together",
+          "role": "M",
+          "sub": true,
+          "ko": "함께"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "always",
+          "role": "M",
+          "sub": false,
+          "ko": "늘"
+        },
+        {
+          "text": "noticed",
+          "role": "V",
+          "sub": false,
+          "ko": "알아차렸다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~라는 것을"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그가"
+        },
+        {
+          "text": "was to be found",
+          "role": "V",
+          "sub": true,
+          "ko": "발견되곤 했다"
+        },
+        {
+          "text": "in the company of scoundrels.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "악당들과 함께 있는 채로"
+        }
+      ],
+      "skeleton": "I noticed that ~",
+      "explanation": "뼈대는 I noticed(나는 알아차렸다)이고, that 이하 전체가 \"무엇을\" 알아차렸는지 알려 주는 목적어이다. 맨 앞의 When절은 때를 나타낸다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "pretend not to = ~하지 않는 척하다",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "pretended not to see"
+      ],
+      "explanation": "pretend 뒤에는 to + 동사원형을 쓴다. \"~하지 않는 척\"이라고 할 때는 to 바로 앞에 not을 넣는다.",
+      "example": {
+        "en": "She pretended not to hear me.",
+        "ko": "그녀는 내 말을 못 들은 척했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "had + 과거분사: 더 먼저 일어난 일",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "he had behaved"
+      ],
+      "explanation": "물은 것(asked)보다 행동한 것(had behaved)이 먼저 일어났다. 과거보다 더 앞선 일은 had + 과거분사로 쓴다.",
+      "example": {
+        "en": "I asked why he had left.",
+        "ko": "나는 그가 왜 떠났었는지 물었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "be to be found = 발견되다, 볼 수 있다",
+      "tags": [
+        "to부정사",
+        "수동태"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "was to be found"
+      ],
+      "explanation": "\"be to + 동사원형\"은 여러 뜻이 있는데, 여기서는 \"~될 수 있다\"라는 뜻이다. 즉 \"그는 악당들 곁에서 볼 수 있었다\"라는 말이다.",
+      "example": {
+        "en": "The key was to be found under the mat.",
+        "ko": "그 열쇠는 매트 밑에서 찾을 수 있었다."
+      },
+      "note": "조금 어려운 표현이니 뜻만 알아 두자."
+    }
+  ],
+  "glossary": {
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "hercules": {
+      "lemma": "Hercules",
+      "pos": "proper-noun",
+      "ko": "헤라클레스 (그리스 신화의 힘센 영웅)",
+      "form": null,
+      "ipa": "/ˈhɜːrkjəˌliːz/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다 / (수동태) ~되었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "received": {
+      "lemma": "receive",
+      "pos": "verb",
+      "ko": "받아들여진",
+      "form": "과거분사",
+      "synonyms": [
+        "welcomed",
+        "accepted"
+      ],
+      "ipa": "/rəˈsiːvd/"
+    },
+    "among": {
+      "lemma": "among",
+      "pos": "preposition",
+      "ko": "~ 사이에",
+      "form": null,
+      "ipa": "/əˈmʌŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "gods": {
+      "lemma": "god",
+      "pos": "noun",
+      "ko": "신들",
+      "form": "복수형",
+      "synonyms": [
+        "deities"
+      ],
+      "ipa": "/ɡɑːdz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "entertained": {
+      "lemma": "entertain",
+      "pos": "verb",
+      "ko": "대접받은",
+      "form": "과거분사",
+      "synonyms": [
+        "treated",
+        "hosted"
+      ],
+      "ipa": "/ˌɛntərˈteɪnd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서; ~에 (놀라)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "banquet": {
+      "lemma": "banquet",
+      "pos": "noun",
+      "ko": "잔치, 연회",
+      "form": null,
+      "synonyms": [
+        "feast"
+      ],
+      "ipa": "/ˈbæŋkwət/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "jupiter": {
+      "lemma": "Jupiter",
+      "pos": "proper-noun",
+      "ko": "유피테르 (로마 신화의 최고 신, 제우스)",
+      "form": null,
+      "ipa": "/ˈdʒuːpətər/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그 (헤라클레스)",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "responded": {
+      "lemma": "respond",
+      "pos": "verb",
+      "ko": "답했다",
+      "form": "과거형",
+      "synonyms": [
+        "replied",
+        "answered"
+      ],
+      "ipa": "/rɪˈspɑːndɪd/"
+    },
+    "courteously": {
+      "lemma": "courteously",
+      "pos": "adverb",
+      "ko": "예의 바르게",
+      "form": null,
+      "synonyms": [
+        "politely"
+      ],
+      "ipa": "/ˈkɜːrtiəsli/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "greetings": {
+      "lemma": "greeting",
+      "pos": "noun",
+      "ko": "인사",
+      "form": "복수형",
+      "synonyms": [
+        "welcomes"
+      ],
+      "ipa": "/ˈɡriːtɪŋz/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "모두; (determiner) 모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께 (with the exception of ~을 빼고)",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "exception": {
+      "lemma": "exception",
+      "pos": "noun",
+      "ko": "예외, 제외",
+      "form": null,
+      "synonyms": [
+        "exclusion"
+      ],
+      "ipa": "/ɪkˈsɛpʃən/"
+    },
+    "plutus": {
+      "lemma": "Plutus",
+      "pos": "proper-noun",
+      "ko": "플루토스 (그리스 신화의 부의 신)",
+      "form": null,
+      "ipa": "/ˈpluːtəs/"
+    },
+    "god": {
+      "lemma": "god",
+      "pos": "noun",
+      "ko": "신",
+      "form": null,
+      "synonyms": [
+        "deity"
+      ],
+      "ipa": "/ɡɑːd/"
+    },
+    "wealth": {
+      "lemma": "wealth",
+      "pos": "noun",
+      "ko": "부, 재산",
+      "form": null,
+      "synonyms": [
+        "riches",
+        "fortune"
+      ],
+      "ipa": "/wɛlθ/"
+    },
+    "approached": {
+      "lemma": "approach",
+      "pos": "verb",
+      "ko": "다가왔다",
+      "form": "과거형",
+      "synonyms": [
+        "neared"
+      ],
+      "ipa": "/əˈproʊtʃt/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "cast": {
+      "lemma": "cast",
+      "pos": "verb",
+      "ko": "(눈길을) 던졌다",
+      "form": "과거형",
+      "synonyms": [
+        "threw",
+        "directed"
+      ],
+      "ipa": "/kæst/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "eyes": {
+      "lemma": "eye",
+      "pos": "noun",
+      "ko": "눈",
+      "form": "복수형",
+      "synonyms": [
+        "gaze"
+      ],
+      "ipa": "/aɪz/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~ 위로 (= on)",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "ground": {
+      "lemma": "ground",
+      "pos": "noun",
+      "ko": "땅",
+      "form": null,
+      "synonyms": [
+        "floor",
+        "earth"
+      ],
+      "ipa": "/ɡraʊnd/"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "돌렸다 (turn away 돌아서다)",
+      "form": "과거형",
+      "synonyms": [
+        "spun"
+      ],
+      "ipa": "/tɜːrnd/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "다른 쪽으로",
+      "form": null,
+      "synonyms": [
+        "aside"
+      ],
+      "ipa": "/əˈweɪ/"
+    },
+    "pretended": {
+      "lemma": "pretend",
+      "pos": "verb",
+      "ko": "~인 척했다",
+      "form": "과거형",
+      "synonyms": [
+        "faked"
+      ],
+      "ipa": "/priˈtɛndɪd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아닌, ~하지 않은",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": null,
+      "synonyms": [
+        "notice"
+      ],
+      "ipa": "/siː/"
+    },
+    "surprised": {
+      "lemma": "surprised",
+      "pos": "adjective",
+      "ko": "놀란",
+      "form": null,
+      "synonyms": [
+        "amazed",
+        "astonished"
+      ],
+      "ipa": "/sərˈpraɪzd/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "conduct": {
+      "lemma": "conduct",
+      "pos": "noun",
+      "ko": "행동, 처신",
+      "form": null,
+      "synonyms": [
+        "behavior"
+      ],
+      "ipa": "/ˈkɑːndəkt/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에 (on his part 그가 한)",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "part": {
+      "lemma": "part",
+      "pos": "noun",
+      "ko": "쪽, 편",
+      "form": null,
+      "synonyms": [
+        "side"
+      ],
+      "ipa": "/pɑːrt/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "물었다",
+      "form": "과거형",
+      "synonyms": [
+        "questioned"
+      ],
+      "ipa": "/æskt/"
+    },
+    "why": {
+      "lemma": "why",
+      "pos": "adverb",
+      "ko": "왜, ~하는 이유",
+      "form": null,
+      "ipa": "/waɪ/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "~한 후에, ~하고서",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "having": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(having + p.p.) ~하고 나서",
+      "form": "동명사(-ing)",
+      "ipa": "/ˈhævɪŋ/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었던 (having been ~이고 나서)",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그토록, 매우",
+      "form": null,
+      "synonyms": [
+        "very"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "cordial": {
+      "lemma": "cordial",
+      "pos": "adjective",
+      "ko": "다정한",
+      "form": null,
+      "synonyms": [
+        "friendly",
+        "warm"
+      ],
+      "ipa": "/ˈkɔːrdʒəl/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "determiner",
+      "ko": "다른",
+      "form": null,
+      "ipa": "/ˈʌðər/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(과거완료) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "behaved": {
+      "lemma": "behave",
+      "pos": "verb",
+      "ko": "행동한",
+      "form": "과거분사",
+      "synonyms": [
+        "acted"
+      ],
+      "ipa": "/bɪˈheɪvd/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "preposition",
+      "ko": "~처럼 (like that 그렇게); (verb) 좋아하다",
+      "form": null,
+      "ipa": "/laɪk/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것 (like that 그렇게); (conjunction) ~라는 것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "sire": {
+      "lemma": "sire",
+      "pos": "noun",
+      "ko": "폐하 (왕을 높여 부르는 말)",
+      "form": null,
+      "synonyms": [
+        "lord",
+        "majesty"
+      ],
+      "ipa": "/ˈsaɪər/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(do not) ~하지 않다",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "inform"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "earth": {
+      "lemma": "earth",
+      "pos": "noun",
+      "ko": "땅 위, 이 세상",
+      "form": null,
+      "synonyms": [
+        "world"
+      ],
+      "ipa": "/ɜːrθ/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "늘, 언제나",
+      "form": null,
+      "synonyms": [
+        "constantly"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "noticed": {
+      "lemma": "notice",
+      "pos": "verb",
+      "ko": "알아차렸다",
+      "form": "과거형",
+      "synonyms": [
+        "observed",
+        "saw"
+      ],
+      "ipa": "/ˈnoʊtəst/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다 / (수동태) ~되다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "발견된",
+      "form": "과거분사",
+      "synonyms": [
+        "seen",
+        "discovered"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에 (in the company of ~와 함께)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "ko": "함께 있음, 어울림",
+      "form": null,
+      "synonyms": [
+        "companionship"
+      ],
+      "ipa": "/ˈkʌmpəˌniː/"
+    },
+    "scoundrels": {
+      "lemma": "scoundrel",
+      "pos": "noun",
+      "ko": "악당들",
+      "form": "복수형",
+      "synonyms": [
+        "villains",
+        "rascals"
+      ],
+      "ipa": "/ˈskaʊndrəlz/"
+    }
+  }
+}
