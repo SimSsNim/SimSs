@@ -1,0 +1,1072 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-25-L1-3",
+  "date": "2026-12-25",
+  "level": 1,
+  "title": "The Heifer and the Ox",
+  "titleKo": "어린 암소와 황소",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_05_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_05_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-8-fables-176-200",
+    "reader": "Mike Phillips",
+    "durationSec": 59,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 08, 5번 트랙(전체 180번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 100,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "어린 암소가 쟁기를 끄느라 안간힘을 쓰고 있는 황소에게 다가가, 그렇게 힘들게 일해야 하다니 안됐다며 좀 잘난 체하는 태도로 동정했다. 얼마 지나지 않아 마을에 축제가 열려 모두가 하루를 쉬었다. 그런데 황소는 풀밭에 풀려난 반면, 어린 암소는 붙잡혀 제물로 끌려갔다. 황소가 씁쓸한 미소를 지으며 말했다. \"아, 네가 왜 그렇게 한가하게 지낼 수 있었는지 이제 알겠다. 너는 처음부터 제단에 바쳐질 몸이었기 때문이구나.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Heifer went up to an Ox, who was straining hard at the plough, and sympathised with him in a rather patronising sort of way on the necessity of his having to work so hard.",
+      "ko": "어린 암소가 쟁기를 끄느라 안간힘을 쓰고 있는 황소에게 다가가, 그렇게 힘들게 일해야 하다니 안됐다며 좀 잘난 체하는 태도로 동정했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Not long afterwards there was a festival in the village and every one kept holiday: but, whereas the Ox was turned loose into the pasture, the Heifer was seized and led off to sacrifice.",
+      "ko": "얼마 지나지 않아 마을에 축제가 열려 모두가 하루를 쉬었다. 그런데 황소는 풀밭에 풀려난 반면, 어린 암소는 붙잡혀 제물로 끌려갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "\"Ah,\" said the Ox, with a grim smile, \"I see now why you were allowed to have such an idle time: it was because you were always intended for the altar.\"",
+      "ko": "황소가 씁쓸한 미소를 지으며 말했다. \"아, 네가 왜 그렇게 한가하게 지낼 수 있었는지 이제 알겠다. 너는 처음부터 제단에 바쳐질 몸이었기 때문이구나.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "strain",
+      "pos": "verb",
+      "meaningKo": "안간힘을 쓰다, 온 힘을 다하다",
+      "ipa": "/streɪn/",
+      "synonyms": [
+        "struggle",
+        "toil"
+      ],
+      "matchText": "straining",
+      "sentenceId": "s1",
+      "example": {
+        "en": "He strained to lift the box.",
+        "ko": "그는 상자를 들어 올리려고 안간힘을 썼다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "sympathise with",
+      "pos": "phrasal-verb",
+      "meaningKo": "~을 동정하다, 안쓰러워하다",
+      "ipa": "/ˈsɪmpəˌθaɪz wɪð/",
+      "synonyms": [
+        "pity",
+        "feel sorry for"
+      ],
+      "matchText": "sympathised with",
+      "sentenceId": "s1",
+      "example": {
+        "en": "I sympathise with people who lose their homes.",
+        "ko": "나는 집을 잃은 사람들을 안쓰럽게 여긴다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "whereas",
+      "pos": "conjunction",
+      "meaningKo": "~인 반면에",
+      "ipa": "/ˌwɛrˈæz/",
+      "synonyms": [
+        "while",
+        "but"
+      ],
+      "matchText": "whereas",
+      "sentenceId": "s2",
+      "example": {
+        "en": "I like tea, whereas my sister likes milk.",
+        "ko": "나는 차를 좋아하는 반면 언니는 우유를 좋아한다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "seize",
+      "pos": "verb",
+      "meaningKo": "붙잡다",
+      "ipa": "/siːz/",
+      "synonyms": [
+        "grab",
+        "catch"
+      ],
+      "matchText": "seized",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The police seized the thief.",
+        "ko": "경찰이 도둑을 붙잡았다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "idle",
+      "pos": "adjective",
+      "meaningKo": "한가한, 하는 일 없는",
+      "ipa": "/ˈaɪdəl/",
+      "synonyms": [
+        "lazy",
+        "leisurely"
+      ],
+      "matchText": "idle",
+      "sentenceId": "s3",
+      "example": {
+        "en": "We spent an idle afternoon at the beach.",
+        "ko": "우리는 해변에서 한가한 오후를 보냈다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "Not long afterwards",
+          "role": "M",
+          "sub": false,
+          "ko": "얼마 안 되어"
+        },
+        {
+          "text": "there was",
+          "role": "V",
+          "sub": false,
+          "ko": "있었다"
+        },
+        {
+          "text": "a festival",
+          "role": "S",
+          "sub": false,
+          "ko": "축제가"
+        },
+        {
+          "text": "in the village",
+          "role": "M",
+          "sub": false,
+          "ko": "마을에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "every one",
+          "role": "S",
+          "sub": false,
+          "ko": "모두가"
+        },
+        {
+          "text": "kept",
+          "role": "V",
+          "sub": false,
+          "ko": "지냈다"
+        },
+        {
+          "text": "holiday:",
+          "role": "O",
+          "sub": false,
+          "ko": "휴일을"
+        },
+        {
+          "text": "but,",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데"
+        },
+        {
+          "text": "whereas",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~인 반면에"
+        },
+        {
+          "text": "the Ox",
+          "role": "S",
+          "sub": true,
+          "ko": "황소는"
+        },
+        {
+          "text": "was turned",
+          "role": "V",
+          "sub": true,
+          "ko": "~하게 되었다"
+        },
+        {
+          "text": "loose",
+          "role": "C",
+          "sub": true,
+          "ko": "풀려난"
+        },
+        {
+          "text": "into the pasture,",
+          "role": "M",
+          "sub": true,
+          "ko": "풀밭으로"
+        },
+        {
+          "text": "the Heifer",
+          "role": "S",
+          "sub": false,
+          "ko": "어린 암소는"
+        },
+        {
+          "text": "was seized",
+          "role": "V",
+          "sub": false,
+          "ko": "붙잡혔다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "led off",
+          "role": "V",
+          "sub": false,
+          "ko": "끌려갔다"
+        },
+        {
+          "text": "to sacrifice.",
+          "role": "M",
+          "sub": false,
+          "ko": "제물로"
+        }
+      ],
+      "skeleton": "there was a festival / every one kept holiday / the Heifer was seized and led off",
+      "explanation": "but 뒤의 중심은 the Heifer was seized and led off(암소는 붙잡혀 끌려갔다)이다. whereas ~ pasture는 황소의 처지를 암소와 견주려고 끼워 넣은 말이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "\"Ah,\"",
+          "role": "M",
+          "sub": false,
+          "ko": "\"아,\""
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "the Ox,",
+          "role": "S",
+          "sub": false,
+          "ko": "황소가"
+        },
+        {
+          "text": "with a grim smile,",
+          "role": "M",
+          "sub": false,
+          "ko": "씁쓸한 미소를 지으며"
+        },
+        {
+          "text": "\"I",
+          "role": "S",
+          "sub": false,
+          "ko": "\"나는"
+        },
+        {
+          "text": "see",
+          "role": "V",
+          "sub": false,
+          "ko": "알겠다"
+        },
+        {
+          "text": "now",
+          "role": "M",
+          "sub": false,
+          "ko": "이제"
+        },
+        {
+          "text": "why",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "왜"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "네가"
+        },
+        {
+          "text": "were allowed",
+          "role": "V",
+          "sub": true,
+          "ko": "허락받았는지"
+        },
+        {
+          "text": "to have such an idle time:",
+          "role": "C",
+          "sub": true,
+          "ko": "그렇게 한가하게 지내도록"
+        },
+        {
+          "text": "it",
+          "role": "S",
+          "sub": false,
+          "ko": "그것은"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~이었다"
+        },
+        {
+          "text": "because",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "~ 때문"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "네가"
+        },
+        {
+          "text": "were always intended",
+          "role": "V",
+          "sub": true,
+          "ko": "처음부터 정해져 있었기"
+        },
+        {
+          "text": "for the altar.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "제단에 바쳐지기로"
+        }
+      ],
+      "skeleton": "I see why ~ / it was because ~",
+      "explanation": "황소의 말은 I see(나는 알겠다) + why절(무엇을 알겠는지)이다. 콜론(:) 뒤의 it was because ~가 그 까닭을 밝혀 준다. said the Ox는 주어와 동사의 순서가 바뀐 모양이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "수동태: be동사 + 과거분사",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "was turned loose",
+        "was seized"
+      ],
+      "explanation": "황소와 암소가 스스로 한 일이 아니라 사람에게 \"당한\" 일이라서 was + 과거분사를 쓴다.",
+      "example": {
+        "en": "The bird was caught by a boy.",
+        "ko": "그 새는 한 소년에게 잡혔다."
+      },
+      "note": "and 뒤의 led off 앞에는 was가 생략되어 있다."
+    },
+    {
+      "id": "g2",
+      "title": "관계대명사 who: 앞의 대상을 더 설명하기",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "who was straining hard at the plough"
+      ],
+      "explanation": "쉼표 뒤의 who는 앞의 an Ox를 가리키며 \"그런데 그 황소는 ~하고 있었다\"라고 설명을 덧붙인다.",
+      "example": {
+        "en": "I met Tom, who was waiting for a bus.",
+        "ko": "나는 톰을 만났는데, 그는 버스를 기다리고 있었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "see + why + 주어 + 동사: 왜 ~인지 알다",
+      "tags": [
+        "명사절",
+        "어순"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "why you were allowed"
+      ],
+      "explanation": "문장 속에 들어간 의문문은 \"why + 주어 + 동사\" 순서로 쓴다. why were you가 아니라 why you were이다.",
+      "example": {
+        "en": "I know why he is angry.",
+        "ko": "나는 그가 왜 화났는지 안다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "heifer": {
+      "lemma": "heifer",
+      "pos": "noun",
+      "ko": "(새끼를 낳은 적 없는) 어린 암소",
+      "form": null,
+      "synonyms": [
+        "young cow"
+      ],
+      "ipa": "/ˈhɛfər/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "갔다",
+      "form": "과거형",
+      "synonyms": [
+        "walked",
+        "moved"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "(go up to) ~에게 다가가",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~하러, ~하기 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "an": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (모음 소리 앞의 a)",
+      "form": "이형태",
+      "ipa": "/æn/"
+    },
+    "ox": {
+      "lemma": "ox",
+      "pos": "noun",
+      "ko": "(일하는) 황소",
+      "form": null,
+      "synonyms": [
+        "bullock"
+      ],
+      "ipa": "/ɑːks/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람·동물) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "straining": {
+      "lemma": "strain",
+      "pos": "verb",
+      "ko": "안간힘을 쓰는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "struggling",
+        "toiling"
+      ],
+      "ipa": "/ˈstreɪnɪŋ/"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adverb",
+      "ko": "열심히, 힘들게",
+      "form": null,
+      "synonyms": [
+        "strenuously"
+      ],
+      "ipa": "/hɑːrd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(~에 매달려) ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "plough": {
+      "lemma": "plough",
+      "pos": "noun",
+      "ko": "쟁기 (=plow)",
+      "form": null,
+      "synonyms": [
+        "plow"
+      ],
+      "ipa": "/plaʊ/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "sympathised": {
+      "lemma": "sympathise",
+      "pos": "verb",
+      "ko": "동정했다 (=sympathized)",
+      "form": "과거형",
+      "synonyms": [
+        "pitied"
+      ],
+      "ipa": "/ˈsɪmpəˌθaɪzd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "rather": {
+      "lemma": "rather",
+      "pos": "adverb",
+      "ko": "좀, 꽤",
+      "form": null,
+      "synonyms": [
+        "somewhat",
+        "quite"
+      ],
+      "ipa": "/ˈræðər/"
+    },
+    "patronising": {
+      "lemma": "patronising",
+      "pos": "adjective",
+      "ko": "잘난 체하며 봐주는 듯한",
+      "form": null,
+      "synonyms": [
+        "condescending"
+      ],
+      "ipa": "/ˈpeɪtrəˌnaɪzɪŋ/"
+    },
+    "sort": {
+      "lemma": "sort",
+      "pos": "noun",
+      "ko": "종류 (sort of 일종의)",
+      "form": null,
+      "synonyms": [
+        "kind",
+        "type"
+      ],
+      "ipa": "/sɔːrt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중에서",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "방식, 태도",
+      "form": null,
+      "synonyms": [
+        "manner"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "necessity": {
+      "lemma": "necessity",
+      "pos": "noun",
+      "ko": "(어쩔 수 없는) 필요, 사정",
+      "form": null,
+      "synonyms": [
+        "need"
+      ],
+      "ipa": "/nəˈsɛsəti/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "having": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(have to) ~해야 하는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "needing"
+      ],
+      "ipa": "/ˈhævɪŋ/"
+    },
+    "work": {
+      "lemma": "work",
+      "pos": "verb",
+      "ko": "일하다",
+      "form": null,
+      "synonyms": [
+        "labor",
+        "toil"
+      ],
+      "ipa": "/wɜːrk/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게, 매우",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니게 (not long afterwards 얼마 안 되어)",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adverb",
+      "ko": "오래",
+      "form": null,
+      "ipa": "/lɔːŋ/"
+    },
+    "afterwards": {
+      "lemma": "afterwards",
+      "pos": "adverb",
+      "ko": "그 뒤에",
+      "form": null,
+      "synonyms": [
+        "later"
+      ],
+      "ipa": "/ˈæftərwərdz/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there was) ~이 있었다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "festival": {
+      "lemma": "festival",
+      "pos": "noun",
+      "ko": "축제",
+      "form": null,
+      "synonyms": [
+        "feast",
+        "celebration"
+      ],
+      "ipa": "/ˈfɛstəvəl/"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "ko": "마을",
+      "form": null,
+      "synonyms": [
+        "hamlet"
+      ],
+      "ipa": "/ˈvɪlədʒ/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든 (every one 모두)",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(every one) 사람",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "kept": {
+      "lemma": "keep",
+      "pos": "verb",
+      "ko": "(keep holiday) 휴일을 지냈다",
+      "form": "과거형",
+      "synonyms": [
+        "observed"
+      ],
+      "ipa": "/kɛpt/"
+    },
+    "holiday": {
+      "lemma": "holiday",
+      "pos": "noun",
+      "ko": "휴일, 축제일",
+      "form": null,
+      "synonyms": [
+        "day off"
+      ],
+      "ipa": "/ˈhɑːləˌdeɪ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "whereas": {
+      "lemma": "whereas",
+      "pos": "conjunction",
+      "ko": "~인 반면에",
+      "form": null,
+      "ipa": "/wɛˈræz/"
+    },
+    "turned": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "(turn loose) 풀어놓은",
+      "form": "과거분사",
+      "synonyms": [
+        "set",
+        "let"
+      ],
+      "ipa": "/tɜːrnd/"
+    },
+    "loose": {
+      "lemma": "loose",
+      "pos": "adjective",
+      "ko": "묶이지 않은, 풀린",
+      "form": null,
+      "synonyms": [
+        "free"
+      ],
+      "ipa": "/luːs/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "pasture": {
+      "lemma": "pasture",
+      "pos": "noun",
+      "ko": "풀밭, 목초지",
+      "form": null,
+      "synonyms": [
+        "meadow",
+        "field"
+      ],
+      "ipa": "/ˈpæstʃər/"
+    },
+    "seized": {
+      "lemma": "seize",
+      "pos": "verb",
+      "ko": "붙잡힌",
+      "form": "과거분사",
+      "synonyms": [
+        "grabbed",
+        "caught"
+      ],
+      "ipa": "/siːzd/"
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "verb",
+      "ko": "끌려간",
+      "form": "과거분사",
+      "synonyms": [
+        "taken",
+        "guided"
+      ],
+      "ipa": "/lɛd/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "떨어져, 벗어나",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "sacrifice": {
+      "lemma": "sacrifice",
+      "pos": "noun",
+      "ko": "(신에게 바치는) 제물, 희생",
+      "form": null,
+      "synonyms": [
+        "offering"
+      ],
+      "ipa": "/ˈsækrəˌfaɪs/"
+    },
+    "ah": {
+      "lemma": "ah",
+      "pos": "interjection",
+      "ko": "아",
+      "form": null,
+      "ipa": "/ɑː/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "told"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "grim": {
+      "lemma": "grim",
+      "pos": "adjective",
+      "ko": "씁쓸한, 엄숙한",
+      "form": null,
+      "synonyms": [
+        "stern",
+        "bitter"
+      ],
+      "ipa": "/ɡrɪm/"
+    },
+    "smile": {
+      "lemma": "smile",
+      "pos": "noun",
+      "ko": "미소",
+      "form": null,
+      "synonyms": [
+        "grin"
+      ],
+      "ipa": "/smaɪl/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "알다, 깨닫다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "realize"
+      ],
+      "ipa": "/siː/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제, 지금",
+      "form": null,
+      "synonyms": [
+        "presently"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "why": {
+      "lemma": "why",
+      "pos": "adverb",
+      "ko": "왜",
+      "form": null,
+      "ipa": "/waɪ/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신(들)",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(수동태) ~되었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "allowed": {
+      "lemma": "allow",
+      "pos": "verb",
+      "ko": "허락받은",
+      "form": "과거분사",
+      "synonyms": [
+        "permitted",
+        "let"
+      ],
+      "ipa": "/əˈlaʊd/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(시간을) 보내다",
+      "form": null,
+      "synonyms": [
+        "enjoy",
+        "spend"
+      ],
+      "ipa": "/hæv/"
+    },
+    "such": {
+      "lemma": "such",
+      "pos": "determiner",
+      "ko": "그렇게, 그런",
+      "form": null,
+      "ipa": "/sʌtʃ/"
+    },
+    "idle": {
+      "lemma": "idle",
+      "pos": "adjective",
+      "ko": "한가한, 빈둥거리는",
+      "form": null,
+      "synonyms": [
+        "lazy",
+        "leisurely"
+      ],
+      "ipa": "/ˈaɪdəl/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "시간, 시절",
+      "form": null,
+      "synonyms": [
+        "period"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "always": {
+      "lemma": "always",
+      "pos": "adverb",
+      "ko": "늘, 처음부터",
+      "form": null,
+      "synonyms": [
+        "all along"
+      ],
+      "ipa": "/ˈɔːlˌweɪz/"
+    },
+    "intended": {
+      "lemma": "intend",
+      "pos": "verb",
+      "ko": "~하기로 정해진",
+      "form": "과거분사",
+      "synonyms": [
+        "meant",
+        "destined"
+      ],
+      "ipa": "/ˌɪnˈtɛndɪd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~에 대해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "altar": {
+      "lemma": "altar",
+      "pos": "noun",
+      "ko": "제단",
+      "form": null,
+      "ipa": "/ˈɔːltər/"
+    }
+  }
+}

@@ -1,0 +1,1349 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-25-L2-2",
+  "date": "2026-12-25",
+  "level": 2,
+  "title": "The Star-Money",
+  "titleKo": "별 동전 (별에서 내려온 돈)",
+  "genre": "fairy-tale",
+  "tags": [
+    "Grimm",
+    "fairy-tale"
+  ],
+  "source": {
+    "work": "Grimm's Household Tales (The Star-Money)",
+    "author": "Jacob and Wilhelm Grimm",
+    "translator": "Margaret Hunt",
+    "year": 1884,
+    "edition": "Project Gutenberg #5314",
+    "url": "https://www.gutenberg.org/ebooks/5314",
+    "license": "public-domain",
+    "excerptNote": "'Then came a child who moaned'부터 끝까지(앞부분 생략). 앞 이야기: 부모를 잃고 옷과 빵 한 조각밖에 없는 착한 소녀가 하느님을 믿고 들판으로 나섰다가, 배고픈 남자에게 빵을 모두 주었다. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/household_tales_1708_librivox/householdtales_153_grimm.mp3",
+    "mp3Low": "https://archive.org/download/household_tales_1708_librivox/householdtales_153_grimm_64kb.mp3",
+    "pageUrl": "https://librivox.org/household-tales-by-jacob-wilhelm-grimm/",
+    "reader": "Greg Giordano",
+    "durationSec": 187,
+    "startSec": 83,
+    "endSec": 182,
+    "note": "Household Tales 153번 이야기. 지문은 중간부터 끝까지이며 시작·끝 시각은 단어 수로 어림한 값"
+  },
+  "wordCount": 204,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "그때 한 아이가 와서 끙끙거리며 말했다. \"머리가 너무 추워요. 머리에 쓸 것을 좀 주세요.\" 그래서 소녀는 두건을 벗어 아이에게 주었다. 조금 더 걸어가다가 소녀는 웃옷이 없어 꽁꽁 언 다른 아이를 만났다. 그러자 소녀는 자기 웃옷을 주었다. 조금 더 가니 한 아이가 원피스를 달라고 간청했고, 소녀는 그것도 주어 버렸다. 마침내 소녀는 어느 숲에 들어섰는데 날은 벌써 어두워져 있었다. 그때 또 한 아이가 와서 작은 셔츠를 달라고 했다. 착한 어린 소녀는 속으로 \"어두운 밤이라 아무도 너를 보지 않으니, 네 작은 셔츠도 얼마든지 줄 수 있어.\"라고 생각하고, 셔츠를 벗어 그것마저 주어 버렸다. 그렇게 단 하나도 남은 것 없이 서 있는데, 갑자기 하늘에서 별 몇 개가 떨어졌다. 그것은 다름 아닌 단단하고 매끄러운 동전들이었다. 그리고 소녀는 방금 작은 셔츠를 주어 버렸는데도, 가장 고운 아마포로 지은 새 셔츠를 입고 있었다. 그러자 소녀는 그 셔츠에 돈을 주워 모았고, 평생 부유하게 살았다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Then came a child who moaned and said, “My head is so cold, give me something to cover it with.”",
+      "ko": "그때 한 아이가 와서 끙끙거리며 말했다. \"머리가 너무 추워요. 머리에 쓸 것을 좀 주세요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "So she took off her hood and gave it to him; and when she had walked a little farther, she met another child who had no jacket and was frozen with cold.",
+      "ko": "그래서 소녀는 두건을 벗어 아이에게 주었다. 조금 더 걸어가다가 소녀는 웃옷이 없어 꽁꽁 언 다른 아이를 만났다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Then she gave it her own; and a little farther on one begged for a frock, and she gave away that also.",
+      "ko": "그러자 소녀는 자기 웃옷을 주었다. 조금 더 가니 한 아이가 원피스를 달라고 간청했고, 소녀는 그것도 주어 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "At length she got into a forest and it had already become dark, and there came yet another child, and asked for a little shirt, and the good little girl thought to herself, “It is a dark night and no one sees thee, thou canst very well give thy little shirt away,” and took it off, and gave away that also.",
+      "ko": "마침내 소녀는 어느 숲에 들어섰는데 날은 벌써 어두워져 있었다. 그때 또 한 아이가 와서 작은 셔츠를 달라고 했다. 착한 어린 소녀는 속으로 \"어두운 밤이라 아무도 너를 보지 않으니, 네 작은 셔츠도 얼마든지 줄 수 있어.\"라고 생각하고, 셔츠를 벗어 그것마저 주어 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "And as she so stood, and had not one single thing left, suddenly some stars from heaven fell down, and they were nothing else but hard smooth pieces of money, and although she had just given her little shirt away, she had a new one which was of the very finest linen.",
+      "ko": "그렇게 단 하나도 남은 것 없이 서 있는데, 갑자기 하늘에서 별 몇 개가 떨어졌다. 그것은 다름 아닌 단단하고 매끄러운 동전들이었다. 그리고 소녀는 방금 작은 셔츠를 주어 버렸는데도, 가장 고운 아마포로 지은 새 셔츠를 입고 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p1",
+      "en": "Then she gathered together the money into this, and was rich all the days of her life.",
+      "ko": "그러자 소녀는 그 셔츠에 돈을 주워 모았고, 평생 부유하게 살았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "moan",
+      "pos": "verb",
+      "meaningKo": "신음하다, 끙끙거리다",
+      "ipa": "/moʊn/",
+      "synonyms": [
+        "groan",
+        "whimper"
+      ],
+      "matchText": "moaned",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The sick man moaned all night.",
+        "ko": "아픈 남자는 밤새 신음했다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "beg for",
+      "pos": "phrasal-verb",
+      "meaningKo": "~을 간청하다, 구걸하다",
+      "ipa": "/bɛɡ fɔːr/",
+      "synonyms": [
+        "plead for",
+        "ask for"
+      ],
+      "matchText": "begged for",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The dog begged for food.",
+        "ko": "개가 먹이를 달라고 졸랐다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "give away",
+      "pos": "phrasal-verb",
+      "meaningKo": "(남에게) 주어 버리다, 거저 주다",
+      "ipa": "/ɡɪv əˈweɪ/",
+      "synonyms": [
+        "donate",
+        "hand out"
+      ],
+      "matchText": "gave away",
+      "sentenceId": "s3",
+      "example": {
+        "en": "He gave away all his old books.",
+        "ko": "그는 헌책을 모두 남에게 주었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "at length",
+      "pos": "phrase",
+      "meaningKo": "마침내, 한참 뒤에",
+      "ipa": "/æt lɛŋθ/",
+      "synonyms": [
+        "finally",
+        "at last"
+      ],
+      "matchText": "At length",
+      "sentenceId": "s4",
+      "example": {
+        "en": "At length the bus arrived.",
+        "ko": "마침내 버스가 도착했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "gather",
+      "pos": "verb",
+      "meaningKo": "모으다",
+      "ipa": "/ˈɡæðər/",
+      "synonyms": [
+        "collect",
+        "pick up"
+      ],
+      "matchText": "gathered",
+      "sentenceId": "s6",
+      "example": {
+        "en": "We gathered shells on the beach.",
+        "ko": "우리는 바닷가에서 조개껍데기를 모았다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "Then",
+          "role": "M",
+          "sub": false,
+          "ko": "그때"
+        },
+        {
+          "text": "came",
+          "role": "V",
+          "sub": false,
+          "ko": "왔다"
+        },
+        {
+          "text": "a child",
+          "role": "S",
+          "sub": false,
+          "ko": "한 아이가"
+        },
+        {
+          "text": "who",
+          "role": "S",
+          "sub": true,
+          "ko": "그 아이는"
+        },
+        {
+          "text": "moaned",
+          "role": "V",
+          "sub": true,
+          "ko": "끙끙거렸다"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "그리고"
+        },
+        {
+          "text": "said,",
+          "role": "V",
+          "sub": true,
+          "ko": "말했다"
+        },
+        {
+          "text": "“My head",
+          "role": "S",
+          "sub": false,
+          "ko": "\"제 머리가"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "so cold,",
+          "role": "C",
+          "sub": false,
+          "ko": "너무 추운"
+        },
+        {
+          "text": "give",
+          "role": "V",
+          "sub": false,
+          "ko": "주세요"
+        },
+        {
+          "text": "me",
+          "role": "IO",
+          "sub": false,
+          "ko": "나에게"
+        },
+        {
+          "text": "something",
+          "role": "O",
+          "sub": false,
+          "ko": "무언가를"
+        },
+        {
+          "text": "to cover it with.”",
+          "role": "M",
+          "sub": false,
+          "ko": "그것을 덮을\""
+        }
+      ],
+      "skeleton": "came a child / My head is so cold / give me something",
+      "explanation": "Then이 앞에 와서 동사 came이 주어 a child보다 먼저 나왔다. 아이의 말에는 \"주다 + 누구에게 + 무엇을\"(give + me + something) 순서가 들어 있고, to cover it with가 something을 뒤에서 꾸민다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s6",
+      "chunks": [
+        {
+          "text": "Then",
+          "role": "M",
+          "sub": false,
+          "ko": "그러고 나서"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": false,
+          "ko": "그녀는"
+        },
+        {
+          "text": "gathered together",
+          "role": "V",
+          "sub": false,
+          "ko": "주워 모았다"
+        },
+        {
+          "text": "the money",
+          "role": "O",
+          "sub": false,
+          "ko": "그 돈을"
+        },
+        {
+          "text": "into this,",
+          "role": "M",
+          "sub": false,
+          "ko": "이 셔츠 안에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "rich",
+          "role": "C",
+          "sub": false,
+          "ko": "부유한"
+        },
+        {
+          "text": "all the days of her life.",
+          "role": "M",
+          "sub": false,
+          "ko": "평생 동안"
+        }
+      ],
+      "skeleton": "she gathered the money and was rich",
+      "explanation": "주어 she 하나에 동사 gathered와 was가 and로 이어진 문장이다. this는 바로 앞 문장에 나온 새 셔츠를 가리킨다. all the days of her life는 \"얼마나 오래\"를 알려 주는 말이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "to부정사가 명사를 뒤에서 꾸미기",
+      "tags": [
+        "to부정사",
+        "전치사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "something to cover it with"
+      ],
+      "explanation": "\"그것을 덮을 무언가\"라는 뜻이다. cover it with something(무언가로 그것을 덮다)에서 온 말이라 끝에 with가 남는다.",
+      "example": {
+        "en": "I need a pen to write with.",
+        "ko": "나는 쓸 펜이 필요하다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "과거완료: had + 과거분사",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "had just given her little shirt away"
+      ],
+      "explanation": "새 셔츠를 입고 있던 때보다 셔츠를 준 일이 먼저 일어났다. 과거보다 더 앞선 일은 had + 과거분사로 쓴다.",
+      "example": {
+        "en": "The train had left when I arrived.",
+        "ko": "내가 도착했을 때 기차는 이미 떠난 뒤였다."
+      },
+      "note": "s2의 had walked, s4의 had already become도 과거완료이다."
+    },
+    {
+      "id": "g3",
+      "title": "옛날 영어 thou, thee, thy",
+      "tags": [
+        "대명사",
+        "어휘"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "no one sees thee",
+        "thou canst",
+        "thy little shirt"
+      ],
+      "explanation": "옛 영어에서는 \"너\"를 thou(너는), thee(너를), thy(너의)로 썼다. canst는 thou와 함께 쓰는 can이다. 지금 말로는 you can give your shirt away가 된다.",
+      "example": {
+        "en": "“I love thee” means “I love you.”",
+        "ko": "\"I love thee\"는 \"나는 너를 사랑해\"라는 뜻이다."
+      },
+      "note": "시험에 나오는 문법은 아니니 뜻만 알아 두면 된다."
+    }
+  ],
+  "glossary": {
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그다음에",
+      "form": null,
+      "synonyms": [
+        "next"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived",
+        "approached"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "child": {
+      "lemma": "child",
+      "pos": "noun",
+      "ko": "아이",
+      "form": null,
+      "synonyms": [
+        "kid"
+      ],
+      "ipa": "/tʃaɪld/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람·동물) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "moaned": {
+      "lemma": "moan",
+      "pos": "verb",
+      "ko": "신음했다, 끙끙거렸다",
+      "form": "과거형",
+      "synonyms": [
+        "groaned"
+      ],
+      "ipa": "/moʊnd/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "told"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리",
+      "form": null,
+      "ipa": "/hɛd/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "매우, 그래서, 그렇게",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "cold": {
+      "lemma": "cold",
+      "pos": "adjective",
+      "ko": "추운, 차가운",
+      "form": null,
+      "synonyms": [
+        "chilly",
+        "freezing"
+      ],
+      "ipa": "/koʊld/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다",
+      "form": null,
+      "synonyms": [
+        "hand"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "something": {
+      "lemma": "something",
+      "pos": "pronoun",
+      "ko": "무언가",
+      "form": null,
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게 / ~할 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "cover": {
+      "lemma": "cover",
+      "pos": "verb",
+      "ko": "덮다",
+      "form": null,
+      "synonyms": [
+        "wrap"
+      ],
+      "ipa": "/ˈkʌvər/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 / (시간·날씨) 뜻 없는 주어",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take off) 벗었다",
+      "form": "과거형",
+      "synonyms": [
+        "removed"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "(take off) 벗어",
+      "form": null,
+      "ipa": "/ɔːf/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의, 그녀에게",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "hood": {
+      "lemma": "hood",
+      "pos": "noun",
+      "ko": "두건, 모자",
+      "form": null,
+      "synonyms": [
+        "cap"
+      ],
+      "ipa": "/hʊd/"
+    },
+    "gave": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주었다",
+      "form": "과거형",
+      "synonyms": [
+        "handed"
+      ],
+      "ipa": "/ɡeɪv/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다 / (had + 과거분사) ~했다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "walked": {
+      "lemma": "walk",
+      "pos": "verb",
+      "ko": "걸었다",
+      "form": "과거분사",
+      "synonyms": [
+        "gone",
+        "strolled"
+      ],
+      "ipa": "/wɔːkt/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은, 어린 (a little 조금)",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "farther": {
+      "lemma": "far",
+      "pos": "adverb",
+      "ko": "더 멀리",
+      "form": "비교급",
+      "synonyms": [
+        "further"
+      ],
+      "ipa": "/ˈfɑːrðər/"
+    },
+    "met": {
+      "lemma": "meet",
+      "pos": "verb",
+      "ko": "만났다",
+      "form": "과거형",
+      "synonyms": [
+        "encountered"
+      ],
+      "ipa": "/mɛt/"
+    },
+    "another": {
+      "lemma": "another",
+      "pos": "determiner",
+      "ko": "또 다른",
+      "form": null,
+      "ipa": "/əˈnʌðər/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "하나도 ~ 없는 (no one 아무도 ~ 않다)",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "jacket": {
+      "lemma": "jacket",
+      "pos": "noun",
+      "ko": "웃옷, 재킷",
+      "form": null,
+      "synonyms": [
+        "coat"
+      ],
+      "ipa": "/ˈdʒækət/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "frozen": {
+      "lemma": "freeze",
+      "pos": "verb",
+      "ko": "얼어붙은, 몹시 추운",
+      "form": "과거분사",
+      "synonyms": [
+        "chilled",
+        "numb"
+      ],
+      "ipa": "/ˈfroʊzən/"
+    },
+    "own": {
+      "lemma": "own",
+      "pos": "adjective",
+      "ko": "자기 자신의 (것)",
+      "form": null,
+      "synonyms": [
+        "personal"
+      ],
+      "ipa": "/oʊn/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "adverb",
+      "ko": "(길을) 계속 가서",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "한 사람, 한 아이 / 하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "begged": {
+      "lemma": "beg",
+      "pos": "verb",
+      "ko": "간청했다, 구걸했다",
+      "form": "과거형",
+      "synonyms": [
+        "asked",
+        "pleaded"
+      ],
+      "ipa": "/bɛɡd/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~에 대해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "frock": {
+      "lemma": "frock",
+      "pos": "noun",
+      "ko": "원피스, 옷",
+      "form": null,
+      "synonyms": [
+        "dress"
+      ],
+      "ipa": "/frɑːk/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "(give away) 남에게 주어 버려",
+      "form": null,
+      "ipa": "/əˈweɪ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "also": {
+      "lemma": "also",
+      "pos": "adverb",
+      "ko": "또한, ~도",
+      "form": null,
+      "synonyms": [
+        "too"
+      ],
+      "ipa": "/ˈɔːlsoʊ/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "length": {
+      "lemma": "length",
+      "pos": "noun",
+      "ko": "(at length) 마침내",
+      "form": null,
+      "ipa": "/lɛŋkθ/"
+    },
+    "got": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get into) ~에 들어갔다",
+      "form": "과거형",
+      "synonyms": [
+        "entered",
+        "arrived"
+      ],
+      "ipa": "/ɡɑːt/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "woods"
+      ],
+      "ipa": "/ˈfɔːrəst/"
+    },
+    "already": {
+      "lemma": "already",
+      "pos": "adverb",
+      "ko": "이미, 벌써",
+      "form": null,
+      "synonyms": [
+        "by then"
+      ],
+      "ipa": "/ɔlˈrɛdi/"
+    },
+    "become": {
+      "lemma": "become",
+      "pos": "verb",
+      "ko": "~이 된",
+      "form": "과거분사",
+      "synonyms": [
+        "turned",
+        "grown"
+      ],
+      "ipa": "/bɪˈkʌm/"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "ko": "어두운",
+      "form": null,
+      "synonyms": [
+        "dim",
+        "black"
+      ],
+      "ipa": "/dɑːrk/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there came) ~이 왔다 / 거기",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "yet": {
+      "lemma": "yet",
+      "pos": "adverb",
+      "ko": "(yet another) 또 하나의",
+      "form": null,
+      "synonyms": [
+        "still"
+      ],
+      "ipa": "/jɛt/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "(ask for) 달라고 했다",
+      "form": "과거형",
+      "synonyms": [
+        "requested",
+        "begged"
+      ],
+      "ipa": "/æskt/"
+    },
+    "shirt": {
+      "lemma": "shirt",
+      "pos": "noun",
+      "ko": "셔츠, 속옷",
+      "form": null,
+      "synonyms": [
+        "undershirt"
+      ],
+      "ipa": "/ʃɜːrt/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "착한",
+      "form": null,
+      "synonyms": [
+        "kind",
+        "virtuous"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "girl": {
+      "lemma": "girl",
+      "pos": "noun",
+      "ko": "소녀",
+      "form": null,
+      "synonyms": [
+        "lass"
+      ],
+      "ipa": "/ɡɜːrl/"
+    },
+    "thought": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각했다",
+      "form": "과거형",
+      "synonyms": [
+        "reflected"
+      ],
+      "ipa": "/θɔːt/"
+    },
+    "herself": {
+      "lemma": "herself",
+      "pos": "pronoun",
+      "ko": "그녀 자신에게 (think to oneself 속으로 생각하다)",
+      "form": null,
+      "ipa": "/hərˈsɛlf/"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "ko": "밤",
+      "form": null,
+      "synonyms": [
+        "nighttime"
+      ],
+      "ipa": "/naɪt/"
+    },
+    "sees": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "notices"
+      ],
+      "ipa": "/siːz/"
+    },
+    "thee": {
+      "lemma": "thou",
+      "pos": "pronoun",
+      "ko": "너를 (you의 옛말)",
+      "form": "목적격",
+      "ipa": "/ðiː/"
+    },
+    "thou": {
+      "lemma": "thou",
+      "pos": "pronoun",
+      "ko": "너는 (you의 옛말)",
+      "form": null,
+      "ipa": "/ðaʊ/"
+    },
+    "canst": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다 (thou 뒤의 can, 옛말)",
+      "form": "2인칭 단수(옛말)",
+      "ipa": "/kænst/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우 (very well 얼마든지) / 정말",
+      "form": null,
+      "synonyms": [
+        "really"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "well": {
+      "lemma": "well",
+      "pos": "adverb",
+      "ko": "(can very well) 충분히, 얼마든지",
+      "form": null,
+      "synonyms": [
+        "easily"
+      ],
+      "ipa": "/wɛl/"
+    },
+    "thy": {
+      "lemma": "thy",
+      "pos": "determiner",
+      "ko": "너의 (your의 옛말)",
+      "form": null,
+      "ipa": "/ðaɪ/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때, ~한 채",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "stood": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "서 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "remained"
+      ],
+      "ipa": "/stʊd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "ko": "단 하나의",
+      "form": null,
+      "synonyms": [
+        "sole",
+        "only"
+      ],
+      "ipa": "/ˈsɪŋɡəl/"
+    },
+    "thing": {
+      "lemma": "thing",
+      "pos": "noun",
+      "ko": "것, 물건",
+      "form": null,
+      "synonyms": [
+        "object",
+        "item"
+      ],
+      "ipa": "/θɪŋ/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "남은",
+      "form": "과거분사",
+      "synonyms": [
+        "remaining"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "suddenly": {
+      "lemma": "suddenly",
+      "pos": "adverb",
+      "ko": "갑자기",
+      "form": null,
+      "synonyms": [
+        "abruptly"
+      ],
+      "ipa": "/ˈsʌdənli/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "몇몇의, 어떤",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "stars": {
+      "lemma": "star",
+      "pos": "noun",
+      "ko": "별들",
+      "form": "복수형",
+      "ipa": "/stɑːrz/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~로부터, ~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "heaven": {
+      "lemma": "heaven",
+      "pos": "noun",
+      "ko": "하늘",
+      "form": null,
+      "synonyms": [
+        "sky"
+      ],
+      "ipa": "/ˈhɛvən/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "떨어졌다",
+      "form": "과거형",
+      "synonyms": [
+        "dropped"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~ 아닌 것",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "else": {
+      "lemma": "else",
+      "pos": "adverb",
+      "ko": "그 밖에, 다른",
+      "form": null,
+      "synonyms": [
+        "besides"
+      ],
+      "ipa": "/ɛls/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "preposition",
+      "ko": "(nothing else but) 바로 ~인",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "hard": {
+      "lemma": "hard",
+      "pos": "adjective",
+      "ko": "단단한",
+      "form": null,
+      "synonyms": [
+        "solid",
+        "firm"
+      ],
+      "ipa": "/hɑːrd/"
+    },
+    "smooth": {
+      "lemma": "smooth",
+      "pos": "adjective",
+      "ko": "매끄러운",
+      "form": null,
+      "synonyms": [
+        "polished",
+        "even"
+      ],
+      "ipa": "/smuːð/"
+    },
+    "pieces": {
+      "lemma": "piece",
+      "pos": "noun",
+      "ko": "조각들 (pieces of money 동전들)",
+      "form": "복수형",
+      "synonyms": [
+        "bits"
+      ],
+      "ipa": "/ˈpiːsəz/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중에서",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "money": {
+      "lemma": "money",
+      "pos": "noun",
+      "ko": "돈",
+      "form": null,
+      "synonyms": [
+        "cash",
+        "coins"
+      ],
+      "ipa": "/ˈmʌni/"
+    },
+    "although": {
+      "lemma": "although",
+      "pos": "conjunction",
+      "ko": "비록 ~이지만",
+      "form": null,
+      "ipa": "/ˌɔːlˈðoʊ/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "방금, 막",
+      "form": null,
+      "synonyms": [
+        "recently"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "given": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "준",
+      "form": "과거분사",
+      "synonyms": [
+        "handed"
+      ],
+      "ipa": "/ˈɡɪvən/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새, 새로운",
+      "form": null,
+      "synonyms": [
+        "fresh"
+      ],
+      "ipa": "/nuː/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "~하는 (것) (관계대명사)",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "finest": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "가장 고운, 가장 좋은",
+      "form": "최상급",
+      "synonyms": [
+        "best"
+      ],
+      "ipa": "/ˈfaɪnəst/"
+    },
+    "linen": {
+      "lemma": "linen",
+      "pos": "noun",
+      "ko": "아마포, 리넨",
+      "form": null,
+      "synonyms": [
+        "flax cloth"
+      ],
+      "ipa": "/ˈlɪnən/"
+    },
+    "gathered": {
+      "lemma": "gather",
+      "pos": "verb",
+      "ko": "모았다",
+      "form": "과거형",
+      "synonyms": [
+        "collected"
+      ],
+      "ipa": "/ˈɡæðərd/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "한데",
+      "form": null,
+      "ipa": "/təˈɡɛðər/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것 (새 셔츠)",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "rich": {
+      "lemma": "rich",
+      "pos": "adjective",
+      "ko": "부유한",
+      "form": null,
+      "synonyms": [
+        "wealthy"
+      ],
+      "ipa": "/rɪtʃ/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든, 내내",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날들",
+      "form": "복수형",
+      "ipa": "/deɪz/"
+    },
+    "life": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "삶, 평생",
+      "form": null,
+      "synonyms": [
+        "lifetime"
+      ],
+      "ipa": "/laɪf/"
+    }
+  }
+}
