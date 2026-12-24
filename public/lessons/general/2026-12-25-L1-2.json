@@ -1,0 +1,997 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-25-L1-2",
+  "date": "2026-12-25",
+  "level": 1,
+  "title": "The Sick Stag",
+  "titleKo": "병든 사슴",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_02_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_02_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-8-fables-176-200",
+    "reader": "Mike Phillips",
+    "durationSec": 59,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 08, 2번 트랙(전체 177번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 101,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "사슴 한 마리가 병이 들어 숲속 빈터에 누워 있었는데, 너무 약해져서 그 자리에서 움직일 수 없었다. 사슴이 아프다는 소식이 퍼지자 다른 짐승들이 여럿 안부를 물으러 왔다. 그런데 너 나 할 것 없이 병든 사슴 둘레에 자란 풀을 조금씩 뜯어 먹어서, 마침내 사슴이 닿는 곳에는 풀 한 잎도 남지 않았다. 며칠이 지나자 사슴은 낫기 시작했지만, 아직 너무 허약해서 일어나 먹이를 찾으러 갈 수 없었다. 그리하여 사슴은 친구들의 생각 없는 행동 때문에 비참하게 굶어 죽었다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Stag fell sick and lay in a clearing in the forest, too weak to move from the spot.",
+      "ko": "사슴 한 마리가 병이 들어 숲속 빈터에 누워 있었는데, 너무 약해져서 그 자리에서 움직일 수 없었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "When the news of his illness spread, a number of the other beasts came to inquire after his health, and they one and all nibbled a little of the grass that grew round the invalid till at last there was not a blade within his reach.",
+      "ko": "사슴이 아프다는 소식이 퍼지자 다른 짐승들이 여럿 안부를 물으러 왔다. 그런데 너 나 할 것 없이 병든 사슴 둘레에 자란 풀을 조금씩 뜯어 먹어서, 마침내 사슴이 닿는 곳에는 풀 한 잎도 남지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "In a few days he began to mend, but was still too feeble to get up and go in search of fodder; and thus he perished miserably of hunger owing to the thoughtlessness of his friends.",
+      "ko": "며칠이 지나자 사슴은 낫기 시작했지만, 아직 너무 허약해서 일어나 먹이를 찾으러 갈 수 없었다. 그리하여 사슴은 친구들의 생각 없는 행동 때문에 비참하게 굶어 죽었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "inquire after",
+      "pos": "phrasal-verb",
+      "meaningKo": "~의 안부를 묻다",
+      "ipa": "/ɪnˈkwaɪər ˈæftər/",
+      "synonyms": [
+        "ask about",
+        "ask after"
+      ],
+      "matchText": "inquire after",
+      "sentenceId": "s2",
+      "example": {
+        "en": "He inquired after my mother.",
+        "ko": "그는 우리 어머니의 안부를 물었다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "nibble",
+      "pos": "verb",
+      "meaningKo": "조금씩 뜯어 먹다",
+      "ipa": "/ˈnɪbəl/",
+      "synonyms": [
+        "bite",
+        "munch"
+      ],
+      "matchText": "nibbled",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The rabbit nibbled a carrot.",
+        "ko": "토끼가 당근을 조금씩 갉아 먹었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "mend",
+      "pos": "verb",
+      "meaningKo": "(병이) 낫다, 회복하다",
+      "ipa": "/mɛnd/",
+      "synonyms": [
+        "recover",
+        "heal"
+      ],
+      "matchText": "mend",
+      "sentenceId": "s3",
+      "example": {
+        "en": "His broken arm is mending well.",
+        "ko": "그의 부러진 팔은 잘 낫고 있다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "in search of",
+      "pos": "phrase",
+      "meaningKo": "~을 찾아서",
+      "ipa": "/ɪn sɜːrtʃ ʌv/",
+      "synonyms": [
+        "looking for",
+        "seeking"
+      ],
+      "matchText": "in search of",
+      "sentenceId": "s3",
+      "example": {
+        "en": "They went out in search of water.",
+        "ko": "그들은 물을 찾아 나섰다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "owing to",
+      "pos": "preposition",
+      "meaningKo": "~ 때문에",
+      "ipa": "/ˈoʊɪŋ tuː/",
+      "synonyms": [
+        "because of",
+        "due to"
+      ],
+      "matchText": "owing to",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The game was canceled owing to rain.",
+        "ko": "비 때문에 경기가 취소되었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Stag",
+          "role": "S",
+          "sub": false,
+          "ko": "사슴 한 마리가"
+        },
+        {
+          "text": "fell",
+          "role": "V",
+          "sub": false,
+          "ko": "(어떤 상태가) 되었다"
+        },
+        {
+          "text": "sick",
+          "role": "C",
+          "sub": false,
+          "ko": "아픈"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "lay",
+          "role": "V",
+          "sub": false,
+          "ko": "누워 있었다"
+        },
+        {
+          "text": "in a clearing in the forest,",
+          "role": "M",
+          "sub": false,
+          "ko": "숲속 빈터에"
+        },
+        {
+          "text": "too weak to move from the spot.",
+          "role": "M",
+          "sub": false,
+          "ko": "너무 약해 그 자리에서 움직일 수 없는 채로"
+        }
+      ],
+      "skeleton": "A Stag fell sick and lay",
+      "explanation": "주어 A Stag 하나에 동사가 둘(fell, lay) 있다. fell sick은 \"병이 들었다\"는 뜻이다. 쉼표 뒤의 too weak ~는 사슴이 어떤 상태였는지 덧붙인 말이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "In a few days",
+          "role": "M",
+          "sub": false,
+          "ko": "며칠 뒤에"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "began",
+          "role": "V",
+          "sub": false,
+          "ko": "시작했다"
+        },
+        {
+          "text": "to mend,",
+          "role": "O",
+          "sub": false,
+          "ko": "낫기를"
+        },
+        {
+          "text": "but",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "still",
+          "role": "M",
+          "sub": false,
+          "ko": "아직"
+        },
+        {
+          "text": "too feeble",
+          "role": "C",
+          "sub": false,
+          "ko": "너무 허약한"
+        },
+        {
+          "text": "to get up",
+          "role": "M",
+          "sub": false,
+          "ko": "일어나기에는"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "go in search of fodder;",
+          "role": "M",
+          "sub": false,
+          "ko": "먹이를 찾으러 가기에는"
+        },
+        {
+          "text": "and thus",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그래서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "perished",
+          "role": "V",
+          "sub": false,
+          "ko": "죽었다"
+        },
+        {
+          "text": "miserably",
+          "role": "M",
+          "sub": false,
+          "ko": "비참하게"
+        },
+        {
+          "text": "of hunger",
+          "role": "M",
+          "sub": false,
+          "ko": "굶주림으로"
+        },
+        {
+          "text": "owing to the thoughtlessness of his friends.",
+          "role": "M",
+          "sub": false,
+          "ko": "친구들의 생각 없음 때문에"
+        }
+      ],
+      "skeleton": "he began to mend / (he) was too feeble / he perished",
+      "explanation": "짧은 문장 세 개가 이어진 모양이다. 낫기 시작했다 → 하지만 아직 허약했다 → 그래서 죽었다. but 뒤의 was 앞에는 he가 생략되어 있다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "too + 형용사 + to + 동사 = 너무 ~해서 …할 수 없다",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "too weak to move"
+      ],
+      "explanation": "not이 없어도 \"할 수 없다\"는 뜻이 들어 있다. so weak that he could not move와 같은 뜻이다.",
+      "example": {
+        "en": "I am too tired to walk.",
+        "ko": "나는 너무 피곤해서 걸을 수 없다."
+      },
+      "note": "s3의 too feeble to get up도 같은 모양이다."
+    },
+    {
+      "id": "g2",
+      "title": "관계대명사 that: 앞의 명사를 꾸미기",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "the grass that grew round the invalid"
+      ],
+      "explanation": "that 뒤의 말이 앞의 the grass를 꾸며서 \"병든 사슴 둘레에 자란 풀\"이 된다. 우리말과 달리 꾸미는 말이 뒤에 온다.",
+      "example": {
+        "en": "I like the flowers that grow here.",
+        "ko": "나는 여기에 자라는 꽃들을 좋아한다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "a number of + 복수 명사 = 많은, 여러",
+      "tags": [
+        "일치",
+        "어휘"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "a number of the other beasts"
+      ],
+      "explanation": "\"여럿의\"라는 뜻이라서 뒤에 beasts처럼 여럿을 나타내는 모양(복수형)이 온다.",
+      "example": {
+        "en": "A number of students were late.",
+        "ko": "여러 학생이 지각했다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "stag": {
+      "lemma": "stag",
+      "pos": "noun",
+      "ko": "수사슴",
+      "form": null,
+      "synonyms": [
+        "deer",
+        "buck"
+      ],
+      "ipa": "/stæɡ/"
+    },
+    "fell": {
+      "lemma": "fall",
+      "pos": "verb",
+      "ko": "(fall sick) 병이 들었다",
+      "form": "과거형",
+      "synonyms": [
+        "became"
+      ],
+      "ipa": "/fɛl/"
+    },
+    "sick": {
+      "lemma": "sick",
+      "pos": "adjective",
+      "ko": "아픈, 병든",
+      "form": null,
+      "synonyms": [
+        "ill",
+        "unwell"
+      ],
+      "ipa": "/sɪk/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "lay": {
+      "lemma": "lie",
+      "pos": "verb",
+      "ko": "누워 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "rested"
+      ],
+      "ipa": "/leɪ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~ 지나서 (in a few days 며칠 뒤)",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "clearing": {
+      "lemma": "clearing",
+      "pos": "noun",
+      "ko": "(숲속의) 빈터",
+      "form": null,
+      "synonyms": [
+        "glade",
+        "opening"
+      ],
+      "ipa": "/ˈklɪrɪŋ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "woods"
+      ],
+      "ipa": "/ˈfɔːrəst/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "너무 (too ~ to … 너무 ~해서 …할 수 없는)",
+      "form": null,
+      "synonyms": [
+        "overly"
+      ],
+      "ipa": "/tuː/"
+    },
+    "weak": {
+      "lemma": "weak",
+      "pos": "adjective",
+      "ko": "약한, 힘없는",
+      "form": null,
+      "synonyms": [
+        "feeble",
+        "frail"
+      ],
+      "ipa": "/wiːk/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~하기, ~할 (to부정사)",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "move": {
+      "lemma": "move",
+      "pos": "verb",
+      "ko": "움직이다",
+      "form": null,
+      "synonyms": [
+        "stir"
+      ],
+      "ipa": "/muːv/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~로부터, ~에서",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "spot": {
+      "lemma": "spot",
+      "pos": "noun",
+      "ko": "자리, 곳",
+      "form": null,
+      "synonyms": [
+        "place"
+      ],
+      "ipa": "/spɑːt/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "news": {
+      "lemma": "news",
+      "pos": "noun",
+      "ko": "소식",
+      "form": null,
+      "synonyms": [
+        "word",
+        "report"
+      ],
+      "ipa": "/nuːz/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~으로 (원인)",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "illness": {
+      "lemma": "illness",
+      "pos": "noun",
+      "ko": "병",
+      "form": null,
+      "synonyms": [
+        "sickness",
+        "disease"
+      ],
+      "ipa": "/ˈɪlnəs/"
+    },
+    "spread": {
+      "lemma": "spread",
+      "pos": "verb",
+      "ko": "퍼졌다",
+      "form": "과거형",
+      "synonyms": [
+        "got around",
+        "circulated"
+      ],
+      "ipa": "/sprɛd/"
+    },
+    "number": {
+      "lemma": "number",
+      "pos": "noun",
+      "ko": "수 (a number of 많은, 여러)",
+      "form": null,
+      "synonyms": [
+        "group"
+      ],
+      "ipa": "/ˈnʌmbər/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "different"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "beasts": {
+      "lemma": "beast",
+      "pos": "noun",
+      "ko": "짐승들",
+      "form": "복수형",
+      "synonyms": [
+        "animals"
+      ],
+      "ipa": "/biːsts/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived",
+        "approached"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "inquire": {
+      "lemma": "inquire",
+      "pos": "verb",
+      "ko": "묻다 (inquire after ~의 안부를 묻다)",
+      "form": null,
+      "synonyms": [
+        "ask"
+      ],
+      "ipa": "/ˌɪnˈkwaɪr/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "(inquire after) ~의 안부를",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "health": {
+      "lemma": "health",
+      "pos": "noun",
+      "ko": "건강",
+      "form": null,
+      "synonyms": [
+        "condition"
+      ],
+      "ipa": "/hɛlθ/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(one and all) 하나하나",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "모두 (one and all 너 나 할 것 없이)",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "nibbled": {
+      "lemma": "nibble",
+      "pos": "verb",
+      "ko": "조금씩 뜯어 먹었다",
+      "form": "과거형",
+      "synonyms": [
+        "bit",
+        "ate"
+      ],
+      "ipa": "/ˈnɪbəld/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "noun",
+      "ko": "조금 (a little of ~을 조금)",
+      "form": null,
+      "synonyms": [
+        "bit"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "grass": {
+      "lemma": "grass",
+      "pos": "noun",
+      "ko": "풀",
+      "form": null,
+      "synonyms": [
+        "herbage"
+      ],
+      "ipa": "/ɡræs/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "grew": {
+      "lemma": "grow",
+      "pos": "verb",
+      "ko": "자랐다",
+      "form": "과거형",
+      "synonyms": [
+        "sprouted"
+      ],
+      "ipa": "/ɡruː/"
+    },
+    "round": {
+      "lemma": "round",
+      "pos": "preposition",
+      "ko": "~ 둘레에 (=around)",
+      "form": null,
+      "ipa": "/raʊnd/"
+    },
+    "invalid": {
+      "lemma": "invalid",
+      "pos": "noun",
+      "ko": "환자, 병자",
+      "form": null,
+      "synonyms": [
+        "patient",
+        "sufferer"
+      ],
+      "ipa": "/ˈɪnvəlɪd/"
+    },
+    "till": {
+      "lemma": "till",
+      "pos": "conjunction",
+      "ko": "~할 때까지, 마침내",
+      "form": null,
+      "ipa": "/tɪl/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at last) 마침내",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "(at last) 마침내",
+      "form": null,
+      "synonyms": [
+        "end"
+      ],
+      "ipa": "/læst/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there + be) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "blade": {
+      "lemma": "blade",
+      "pos": "noun",
+      "ko": "(풀) 한 잎",
+      "form": null,
+      "synonyms": [
+        "leaf"
+      ],
+      "ipa": "/bleɪd/"
+    },
+    "within": {
+      "lemma": "within",
+      "pos": "preposition",
+      "ko": "~ 안에",
+      "form": null,
+      "ipa": "/wɪˈðɪn/"
+    },
+    "reach": {
+      "lemma": "reach",
+      "pos": "noun",
+      "ko": "닿는 거리",
+      "form": null,
+      "synonyms": [
+        "range",
+        "grasp"
+      ],
+      "ipa": "/riːtʃ/"
+    },
+    "few": {
+      "lemma": "few",
+      "pos": "determiner",
+      "ko": "몇몇의 (a few 며칠·몇 개의)",
+      "form": null,
+      "ipa": "/fjuː/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날들",
+      "form": "복수형",
+      "ipa": "/deɪz/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작했다",
+      "form": "과거형",
+      "synonyms": [
+        "started"
+      ],
+      "ipa": "/bɪˈɡæn/"
+    },
+    "mend": {
+      "lemma": "mend",
+      "pos": "verb",
+      "ko": "낫다, 회복하다",
+      "form": null,
+      "synonyms": [
+        "recover",
+        "heal"
+      ],
+      "ipa": "/mɛnd/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나 (was 앞에 he가 생략됨)",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "still": {
+      "lemma": "still",
+      "pos": "adverb",
+      "ko": "아직도, 여전히",
+      "form": null,
+      "synonyms": [
+        "yet"
+      ],
+      "ipa": "/stɪl/"
+    },
+    "feeble": {
+      "lemma": "feeble",
+      "pos": "adjective",
+      "ko": "허약한",
+      "form": null,
+      "synonyms": [
+        "weak",
+        "frail"
+      ],
+      "ipa": "/ˈfiːbəl/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get up) 일어나다",
+      "form": null,
+      "synonyms": [
+        "rise",
+        "stand"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로",
+      "form": null,
+      "ipa": "/ʌp/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "synonyms": [
+        "move"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "search": {
+      "lemma": "search",
+      "pos": "noun",
+      "ko": "찾기 (in search of ~을 찾아)",
+      "form": null,
+      "synonyms": [
+        "hunt",
+        "quest"
+      ],
+      "ipa": "/sɜːrtʃ/"
+    },
+    "fodder": {
+      "lemma": "fodder",
+      "pos": "noun",
+      "ko": "(가축·짐승의) 먹이, 풀",
+      "form": null,
+      "synonyms": [
+        "feed",
+        "food"
+      ],
+      "ipa": "/ˈfɑːdər/"
+    },
+    "thus": {
+      "lemma": "thus",
+      "pos": "adverb",
+      "ko": "이렇게 해서",
+      "form": null,
+      "synonyms": [
+        "so",
+        "therefore"
+      ],
+      "ipa": "/ðʌs/"
+    },
+    "perished": {
+      "lemma": "perish",
+      "pos": "verb",
+      "ko": "죽었다",
+      "form": "과거형",
+      "synonyms": [
+        "died"
+      ],
+      "ipa": "/ˈpɛrɪʃt/"
+    },
+    "miserably": {
+      "lemma": "miserably",
+      "pos": "adverb",
+      "ko": "비참하게",
+      "form": null,
+      "synonyms": [
+        "wretchedly",
+        "sadly"
+      ],
+      "ipa": "/ˈmɪzərəbli/"
+    },
+    "hunger": {
+      "lemma": "hunger",
+      "pos": "noun",
+      "ko": "굶주림, 배고픔",
+      "form": null,
+      "synonyms": [
+        "starvation"
+      ],
+      "ipa": "/ˈhʌŋɡər/"
+    },
+    "owing": {
+      "lemma": "owing",
+      "pos": "adjective",
+      "ko": "(owing to) ~ 때문에",
+      "form": null,
+      "synonyms": [
+        "due"
+      ],
+      "ipa": "/ˈoʊɪŋ/"
+    },
+    "thoughtlessness": {
+      "lemma": "thoughtlessness",
+      "pos": "noun",
+      "ko": "생각 없음, 배려 없음",
+      "form": null,
+      "synonyms": [
+        "carelessness"
+      ],
+      "ipa": "/ˈθɔːtləsnəs/"
+    },
+    "friends": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구들",
+      "form": "복수형",
+      "synonyms": [
+        "companions"
+      ],
+      "ipa": "/frɛndz/"
+    }
+  }
+}
