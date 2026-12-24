@@ -1,0 +1,1785 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-25-L3-news",
+  "date": "2026-12-25",
+  "level": 3,
+  "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+  "titleKo": "NASA 허블 망원경, 행성의 대기를 벗겨 내는 모항성을 포착하다",
+  "genre": "news",
+  "tags": [
+    "NASA",
+    "space",
+    "Hubble",
+    "exoplanet"
+  ],
+  "source": {
+    "work": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+    "author": "NASA",
+    "translator": null,
+    "year": 2026,
+    "edition": "NASA News",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+    "license": "us-government-work",
+    "excerptNote": "첫 3단락 발췌"
+  },
+  "audio": null,
+  "wordCount": 225,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "외계 행성이라 불리는, 우리 태양계 밖의 젊은 행성들은 모항성의 영향으로 극심한 압박을 받을 수 있는데, 특히 별에 가까운 궤도를 돌고 있을 때 그렇다. 활동적인 별의 강력한 항성풍과 강한 복사는 행성의 대기를 벗겨 내어 우주로 날려 보낼 수 있다. NASA의 허블 우주망원경을 이용하는 천문학자들은 대기가 제거되고 있을 뿐만 아니라, 별의 자기장에 의해 별 쪽으로 빨려 들어가고 있는 행성을 발견했다. 이는 자기적 항성-행성 상호작용으로 알려진 현상의 한 유형인 ‘자기 사이펀 작용’의, 지금까지 한 번도 관측된 적 없는 사례이다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5",
+        "s6"
+      ],
+      "ko": "목요일 《네이처 천문학》에 발표된 이 연구 결과는 행성들이 생애 초기에 노출될 수 있는 극한 환경을 잘 보여 준다. 또한 일부 행성계의 초기 진화를 형성하는 데 항성 자기장이 할 수 있는 역할도 보여 준다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "ko": "이 행성 DS 투카나이 A b는 따뜻한 해왕성 크기의 세계로, 800만 마일(1,300만 킬로미터)이 채 안 되는 거리에서 8일마다 한 번씩 자기 별의 둘레를 돈다. 모항성인 DS Tuc A는 지구에서 겨우 약 140광년 떨어진 곳에 있는, 태양과 비슷한 젊은 별이다. NASA의 TESS(외계 행성 횡단 탐사 위성)가 2019년에 횡단 관측법으로 DS Tuc A b를 발견했을 때, 천문학자들은 이 행성이 활동적인 별 주위의 가까운 궤도를 돌기 때문에 대기 유출의 징후를 찾기에 완벽한 대상이 되리라는 것을 알아보았다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits.",
+      "ko": "외계 행성이라 불리는, 우리 태양계 밖의 젊은 행성들은 모항성의 영향으로 극심한 압박을 받을 수 있는데, 특히 별에 가까운 궤도를 돌고 있을 때 그렇다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space.",
+      "ko": "활동적인 별의 강력한 항성풍과 강한 복사는 행성의 대기를 벗겨 내어 우주로 날려 보낼 수 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field.",
+      "ko": "NASA의 허블 우주망원경을 이용하는 천문학자들은 대기가 제거되고 있을 뿐만 아니라, 별의 자기장에 의해 별 쪽으로 빨려 들어가고 있는 행성을 발견했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.",
+      "ko": "이는 자기적 항성-행성 상호작용으로 알려진 현상의 한 유형인 ‘자기 사이펀 작용’의, 지금까지 한 번도 관측된 적 없는 사례이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "The finding, published Thursday in Nature Astronomy, illustrates the extreme environments that planets can be exposed to in their early lives.",
+      "ko": "목요일 《네이처 천문학》에 발표된 이 연구 결과는 행성들이 생애 초기에 노출될 수 있는 극한 환경을 잘 보여 준다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.",
+      "ko": "또한 일부 행성계의 초기 진화를 형성하는 데 항성 자기장이 할 수 있는 역할도 보여 준다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "The planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers).",
+      "ko": "이 행성 DS 투카나이 A b는 따뜻한 해왕성 크기의 세계로, 800만 마일(1,300만 킬로미터)이 채 안 되는 거리에서 8일마다 한 번씩 자기 별의 둘레를 돈다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth.",
+      "ko": "모항성인 DS Tuc A는 지구에서 겨우 약 140광년 떨어진 곳에 있는, 태양과 비슷한 젊은 별이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method, astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star.",
+      "ko": "NASA의 TESS(외계 행성 횡단 탐사 위성)가 2019년에 횡단 관측법으로 DS Tuc A b를 발견했을 때, 천문학자들은 이 행성이 활동적인 별 주위의 가까운 궤도를 돌기 때문에 대기 유출의 징후를 찾기에 완벽한 대상이 되리라는 것을 알아보았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "be subjected to",
+      "pos": "phrase",
+      "meaningKo": "(힘든 일을) 당하다, 받다",
+      "ipa": "/bi səbˈdʒɛktɪd tu/",
+      "synonyms": [
+        "undergo",
+        "suffer"
+      ],
+      "matchText": "be subjected to",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The new car was subjected to many safety tests.",
+        "ko": "그 새 차는 많은 안전 시험을 거쳤다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "strip",
+      "pos": "verb",
+      "meaningKo": "벗겨 내다, 빼앗다",
+      "ipa": "/strɪp/",
+      "synonyms": [
+        "remove",
+        "tear off"
+      ],
+      "matchText": "strip",
+      "sentenceId": "s2",
+      "example": {
+        "en": "Strong winds stripped the leaves from the trees.",
+        "ko": "강한 바람이 나무에서 잎을 떨어뜨렸다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "funnel",
+      "pos": "verb",
+      "meaningKo": "(좁은 통로로) 보내다, 흘려보내다",
+      "ipa": "/ˈfʌnəl/",
+      "synonyms": [
+        "channel",
+        "direct"
+      ],
+      "matchText": "funneled",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The narrow streets funneled the crowd toward the square.",
+        "ko": "좁은 거리들이 군중을 광장 쪽으로 몰아갔다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "illustrate",
+      "pos": "verb",
+      "meaningKo": "(분명히) 보여 주다, 설명하다",
+      "ipa": "/ˈɪləˌstreɪt/",
+      "synonyms": [
+        "show",
+        "demonstrate"
+      ],
+      "matchText": "illustrates",
+      "sentenceId": "s5",
+      "example": {
+        "en": "This story illustrates the importance of honesty.",
+        "ko": "이 이야기는 정직의 중요성을 보여 준다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "orbit",
+      "pos": "verb",
+      "meaningKo": "~의 궤도를 돌다",
+      "ipa": "/ˈɔːrbɪt/",
+      "synonyms": [
+        "circle",
+        "revolve around"
+      ],
+      "matchText": "orbits",
+      "sentenceId": "s7",
+      "example": {
+        "en": "The Moon orbits the Earth about every 27 days.",
+        "ko": "달은 약 27일마다 지구 둘레를 돈다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "The active star’s powerful winds and strong radiation",
+          "role": "S",
+          "sub": false,
+          "ko": "활동적인 별의 강력한 항성풍과 강한 복사는"
+        },
+        {
+          "text": "can strip",
+          "role": "V",
+          "sub": false,
+          "ko": "벗겨 낼 수 있다"
+        },
+        {
+          "text": "the planet’s atmosphere,",
+          "role": "O",
+          "sub": false,
+          "ko": "행성의 대기를"
+        },
+        {
+          "text": "blowing",
+          "role": "V",
+          "sub": true,
+          "ko": "(그리하여) 날려 보내면서"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": true,
+          "ko": "그것을"
+        },
+        {
+          "text": "away into space.",
+          "role": "M",
+          "sub": true,
+          "ko": "우주로 멀리"
+        }
+      ],
+      "skeleton": "winds and radiation can strip the atmosphere",
+      "explanation": "주어는 winds와 radiation 두 개를 and로 묶은 긴 덩어리이고, 중심은 S+V+O입니다. 쉼표 뒤의 'blowing it away …'는 앞일에 이어지는 결과를 덧붙이는 분사구문이며, it은 the planet’s atmosphere를 가리킵니다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "The finding,",
+          "role": "S",
+          "sub": false,
+          "ko": "이 연구 결과는"
+        },
+        {
+          "text": "published Thursday in Nature Astronomy,",
+          "role": "M",
+          "sub": true,
+          "ko": "목요일 《네이처 천문학》에 발표된"
+        },
+        {
+          "text": "illustrates",
+          "role": "V",
+          "sub": false,
+          "ko": "잘 보여 준다"
+        },
+        {
+          "text": "the extreme environments",
+          "role": "O",
+          "sub": false,
+          "ko": "극한 환경을"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": true,
+          "ko": "(그 환경에)"
+        },
+        {
+          "text": "planets",
+          "role": "S",
+          "sub": true,
+          "ko": "행성들이"
+        },
+        {
+          "text": "can be exposed to",
+          "role": "V",
+          "sub": true,
+          "ko": "노출될 수 있는"
+        },
+        {
+          "text": "in their early lives.",
+          "role": "M",
+          "sub": true,
+          "ko": "생애 초기에"
+        }
+      ],
+      "skeleton": "The finding illustrates the environments",
+      "explanation": "주어 The finding과 동사 illustrates 사이에 과거분사구 'published …'가 쉼표로 끼어 있습니다. that은 목적격 관계대명사로, 관계절 끝의 전치사 to의 목적어(the extreme environments)를 대신합니다."
+    },
+    {
+      "id": "st3",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "The planet,",
+          "role": "S",
+          "sub": false,
+          "ko": "이 행성은"
+        },
+        {
+          "text": "DS Tucanae A b,",
+          "role": "M",
+          "sub": false,
+          "ko": "(이름이) DS 투카나이 A b인"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "~이다"
+        },
+        {
+          "text": "a warm, Neptune-sized world",
+          "role": "C",
+          "sub": false,
+          "ko": "따뜻한 해왕성 크기의 세계"
+        },
+        {
+          "text": "that",
+          "role": "S",
+          "sub": true,
+          "ko": "(그 세계는)"
+        },
+        {
+          "text": "orbits",
+          "role": "V",
+          "sub": true,
+          "ko": "궤도를 돈다"
+        },
+        {
+          "text": "its star",
+          "role": "O",
+          "sub": true,
+          "ko": "자기 별의"
+        },
+        {
+          "text": "every eight days",
+          "role": "M",
+          "sub": true,
+          "ko": "8일마다"
+        },
+        {
+          "text": "at a distance of less than 8 million miles (13 million kilometers).",
+          "role": "M",
+          "sub": true,
+          "ko": "800만 마일(1,300만 킬로미터) 미만의 거리에서"
+        }
+      ],
+      "skeleton": "The planet is a world",
+      "explanation": "중심은 S+V+C입니다. 쉼표 사이의 DS Tucanae A b는 The planet의 이름을 알려 주는 동격입니다. that은 world를 꾸미는 주격 관계대명사로, 관계절 안에서 주어 역할을 합니다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "진행형 수동태: be being + 과거분사 (~되고 있다)",
+      "tags": [
+        "수동태",
+        "시제"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "is not only being removed",
+        "is being funneled"
+      ],
+      "explanation": "대기가 스스로 하는 일이 아니라 '당하는' 일이고, 지금 진행 중이므로 진행형과 수동태를 합쳐 'is being + 과거분사'로 썼습니다. 여기에 'not only A but also B(A뿐만 아니라 B도)'가 두 동사를 이어 줍니다.",
+      "example": {
+        "en": "The old bridge is being repaired this week.",
+        "ko": "그 오래된 다리는 이번 주에 수리되고 있다."
+      },
+      "note": "누가 하는지는 by로 나타냅니다: by the star’s magnetic field."
+    },
+    {
+      "id": "g2",
+      "title": "소유격 관계대명사 whose",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "a planet whose atmosphere"
+      ],
+      "explanation": "whose는 '그 행성의'라는 소유의 뜻으로 앞의 a planet과 뒤의 atmosphere를 연결합니다. whose 뒤에는 관사 없이 바로 명사가 옵니다. 사람뿐 아니라 사물에도 쓸 수 있습니다.",
+      "example": {
+        "en": "I live in a house whose windows face the sea.",
+        "ko": "나는 창문이 바다를 향한 집에 산다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "과거에서 본 미래: would",
+      "tags": [
+        "시제",
+        "조동사",
+        "명사절"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "recognized that it would be"
+      ],
+      "explanation": "주절 동사가 과거(recognized)이므로, 그 시점에서 앞으로의 일을 말하는 will이 would로 바뀌었습니다. that절은 recognized의 목적어 역할을 하는 명사절입니다.",
+      "example": {
+        "en": "She knew that the test would be difficult.",
+        "ko": "그녀는 그 시험이 어려우리라는 것을 알고 있었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "젊은, 생긴 지 얼마 안 된",
+      "form": null,
+      "synonyms": [
+        "new",
+        "youthful"
+      ],
+      "ipa": "/jʌŋ/"
+    },
+    "planets": {
+      "lemma": "planet",
+      "pos": "noun",
+      "ko": "행성들",
+      "form": "복수형",
+      "synonyms": [
+        "world"
+      ],
+      "ipa": "/ˈplænəts/"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "preposition",
+      "ko": "~ 밖의",
+      "form": null,
+      "ipa": "/ˈaʊtˈsaɪd/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "solar": {
+      "lemma": "solar",
+      "pos": "adjective",
+      "ko": "태양의",
+      "form": null,
+      "synonyms": [
+        "of the sun"
+      ],
+      "ipa": "/ˈsoʊlər/"
+    },
+    "system": {
+      "lemma": "system",
+      "pos": "noun",
+      "ko": "계, 체계 (solar system 태양계)",
+      "form": null,
+      "synonyms": [
+        "arrangement",
+        "network"
+      ],
+      "ipa": "/ˈsɪstəm/"
+    },
+    "called": {
+      "lemma": "call",
+      "pos": "verb",
+      "ko": "~라고 불리는",
+      "form": "과거분사",
+      "synonyms": [
+        "named",
+        "termed"
+      ],
+      "ipa": "/kɔːld/"
+    },
+    "exoplanets": {
+      "lemma": "exoplanet",
+      "pos": "noun",
+      "ko": "외계 행성들",
+      "form": "복수형",
+      "synonyms": [
+        "extrasolar planet"
+      ],
+      "ipa": "/ˈɛksoʊˌplænɪts/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~되다 (수동태), ~이다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "subjected": {
+      "lemma": "subject",
+      "pos": "verb",
+      "ko": "(나쁜 일을) 겪게 된",
+      "form": "과거분사",
+      "synonyms": [
+        "expose"
+      ],
+      "ipa": "/səbˈdʒɛktɪd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에, ~을 (받다); ~하기 위해",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "severe": {
+      "lemma": "severe",
+      "pos": "adjective",
+      "ko": "극심한, 혹독한",
+      "form": null,
+      "synonyms": [
+        "harsh",
+        "extreme"
+      ],
+      "ipa": "/səˈvɪr/"
+    },
+    "stresses": {
+      "lemma": "stress",
+      "pos": "noun",
+      "ko": "압박, 부담",
+      "form": "복수형",
+      "synonyms": [
+        "pressure",
+        "strain"
+      ],
+      "ipa": "/ˈstrɛsəz/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래에서, ~을 받아",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "influence": {
+      "lemma": "influence",
+      "pos": "noun",
+      "ko": "영향, 영향력",
+      "form": null,
+      "synonyms": [
+        "effect",
+        "impact"
+      ],
+      "ipa": "/ˈɪnfluəns/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의, 그것들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "host": {
+      "lemma": "host",
+      "pos": "noun",
+      "ko": "주인 (host star 모항성)",
+      "form": null,
+      "synonyms": [
+        "parent"
+      ],
+      "ipa": "/hoʊst/"
+    },
+    "star": {
+      "lemma": "star",
+      "pos": "noun",
+      "ko": "별, 항성",
+      "form": null,
+      "synonyms": [
+        "sun"
+      ],
+      "ipa": "/stɑːr/"
+    },
+    "particularly": {
+      "lemma": "particularly",
+      "pos": "adverb",
+      "ko": "특히",
+      "form": null,
+      "synonyms": [
+        "especially",
+        "notably"
+      ],
+      "ipa": "/ˌpɑːrˈtɪkjələrli/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그것들은 (행성들)",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~에 있다, ~이다",
+      "form": "현재형 (복수)",
+      "synonyms": [
+        "exist"
+      ],
+      "ipa": "/ɑːr/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adjective",
+      "ko": "가까운",
+      "form": null,
+      "synonyms": [
+        "near",
+        "nearby"
+      ],
+      "ipa": "/kloʊs/"
+    },
+    "orbits": {
+      "lemma": "orbit",
+      "pos": "noun",
+      "ko": "궤도; (동사) 궤도를 돌다",
+      "form": "복수형 / 3인칭 단수",
+      "synonyms": [
+        "path",
+        "circuit"
+      ],
+      "ipa": "/ˈɔːrbəts/"
+    },
+    "active": {
+      "lemma": "active",
+      "pos": "adjective",
+      "ko": "활동적인, 활발한",
+      "form": null,
+      "synonyms": [
+        "energetic",
+        "lively"
+      ],
+      "ipa": "/ˈæktɪv/"
+    },
+    "star's": {
+      "lemma": "star",
+      "pos": "noun",
+      "ko": "별의",
+      "form": "소유격",
+      "synonyms": [
+        "sun"
+      ],
+      "ipa": "/stɑːrz/"
+    },
+    "powerful": {
+      "lemma": "powerful",
+      "pos": "adjective",
+      "ko": "강력한",
+      "form": null,
+      "synonyms": [
+        "strong",
+        "mighty"
+      ],
+      "ipa": "/ˈpaʊərfəl/"
+    },
+    "winds": {
+      "lemma": "wind",
+      "pos": "noun",
+      "ko": "항성풍 (별이 내뿜는 입자 흐름)",
+      "form": "복수형",
+      "synonyms": [
+        "gust",
+        "stream"
+      ],
+      "ipa": "/wɪndz/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "strong": {
+      "lemma": "strong",
+      "pos": "adjective",
+      "ko": "강한",
+      "form": null,
+      "synonyms": [
+        "powerful",
+        "intense"
+      ],
+      "ipa": "/strɔːŋ/"
+    },
+    "radiation": {
+      "lemma": "radiation",
+      "pos": "noun",
+      "ko": "복사, 방사선",
+      "form": null,
+      "synonyms": [
+        "rays",
+        "emission"
+      ],
+      "ipa": "/ˌreɪdiˈeɪʃən/"
+    },
+    "strip": {
+      "lemma": "strip",
+      "pos": "verb",
+      "ko": "벗겨 내다",
+      "form": null,
+      "synonyms": [
+        "remove",
+        "tear off"
+      ],
+      "ipa": "/strɪp/"
+    },
+    "planet's": {
+      "lemma": "planet",
+      "pos": "noun",
+      "ko": "행성의",
+      "form": "소유격",
+      "synonyms": [
+        "world"
+      ],
+      "ipa": "/ˈplænəts/"
+    },
+    "atmosphere": {
+      "lemma": "atmosphere",
+      "pos": "noun",
+      "ko": "대기",
+      "form": null,
+      "synonyms": [
+        "air"
+      ],
+      "ipa": "/ˈætməsˌfɪr/"
+    },
+    "blowing": {
+      "lemma": "blow",
+      "pos": "verb",
+      "ko": "날려 보내면서",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "drive",
+        "sweep"
+      ],
+      "ipa": "/ˈbloʊɪŋ/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것 (대기, 행성, 연구 결과)",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "멀리, 떨어져",
+      "form": null,
+      "synonyms": [
+        "off"
+      ],
+      "ipa": "/əˈweɪ/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로, ~로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "space": {
+      "lemma": "space",
+      "pos": "noun",
+      "ko": "우주 (공간)",
+      "form": null,
+      "synonyms": [
+        "outer space"
+      ],
+      "ipa": "/speɪs/"
+    },
+    "astronomers": {
+      "lemma": "astronomer",
+      "pos": "noun",
+      "ko": "천문학자들",
+      "form": "복수형",
+      "synonyms": [
+        "stargazer"
+      ],
+      "ipa": "/əˈstrɑːnəmərz/"
+    },
+    "using": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "이용하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "employ",
+        "utilize"
+      ],
+      "ipa": "/ˈjuːzɪŋ/"
+    },
+    "nasa's": {
+      "lemma": "NASA",
+      "pos": "proper-noun",
+      "ko": "나사(미국 항공우주국)의",
+      "form": "소유격",
+      "ipa": "/ˈnæsəz/"
+    },
+    "hubble": {
+      "lemma": "Hubble",
+      "pos": "proper-noun",
+      "ko": "허블 (우주망원경 이름)",
+      "form": null,
+      "ipa": "/ˈhʌbəl/"
+    },
+    "telescope": {
+      "lemma": "telescope",
+      "pos": "noun",
+      "ko": "망원경",
+      "form": null,
+      "synonyms": [
+        "scope"
+      ],
+      "ipa": "/ˈtɛləˌskoʊp/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "~했다 (현재완료)",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "발견한",
+      "form": "과거분사",
+      "synonyms": [
+        "discover",
+        "detect"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의; (천체 이름 속) A",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "planet": {
+      "lemma": "planet",
+      "pos": "noun",
+      "ko": "행성",
+      "form": null,
+      "synonyms": [
+        "world"
+      ],
+      "ipa": "/ˈplænət/"
+    },
+    "whose": {
+      "lemma": "whose",
+      "pos": "pronoun",
+      "ko": "그것의 (소유격 관계대명사)",
+      "form": null,
+      "ipa": "/huːz/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~되고 있다, ~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~가 아니다 (not only ~뿐만 아니라)",
+      "form": null,
+      "synonyms": [
+        "never"
+      ],
+      "ipa": "/nɑːt/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, 겨우",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "being": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~되고 있는 중인",
+      "form": "현재분사(-ing)",
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    "removed": {
+      "lemma": "remove",
+      "pos": "verb",
+      "ko": "제거된",
+      "form": "과거분사",
+      "synonyms": [
+        "take away",
+        "strip"
+      ],
+      "ipa": "/riˈmuːvd/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "(not only와 함께) ~뿐 아니라",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "also": {
+      "lemma": "also",
+      "pos": "adverb",
+      "ko": "또한",
+      "form": null,
+      "synonyms": [
+        "too",
+        "as well"
+      ],
+      "ipa": "/ˈɔːlsoʊ/"
+    },
+    "funneled": {
+      "lemma": "funnel",
+      "pos": "verb",
+      "ko": "(좁은 통로로) 흘려보내진",
+      "form": "과거분사",
+      "synonyms": [
+        "channel",
+        "direct"
+      ],
+      "ipa": "/ˈfʌnəld/"
+    },
+    "toward": {
+      "lemma": "toward",
+      "pos": "preposition",
+      "ko": "~ 쪽으로",
+      "form": null,
+      "ipa": "/təˈwɔːrd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "magnetic": {
+      "lemma": "magnetic",
+      "pos": "adjective",
+      "ko": "자기의, 자성의",
+      "form": null,
+      "synonyms": [
+        "magnetized"
+      ],
+      "ipa": "/mæɡˈnɛtɪk/"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "(자기)장",
+      "form": null,
+      "synonyms": [
+        "force field"
+      ],
+      "ipa": "/fiːld/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것은",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "represents": {
+      "lemma": "represent",
+      "pos": "verb",
+      "ko": "~에 해당하다, 나타내다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "constitute",
+        "exemplify"
+      ],
+      "ipa": "/ˌrɛprɪˈzɛnts/"
+    },
+    "never-before-seen": {
+      "lemma": "never-before-seen",
+      "pos": "adjective",
+      "ko": "전에 본 적 없는",
+      "form": null,
+      "synonyms": [
+        "unprecedented",
+        "novel"
+      ],
+      "ipa": "/ˈnɛvər-bɪˈfɔːr-siːn/"
+    },
+    "example": {
+      "lemma": "example",
+      "pos": "noun",
+      "ko": "사례, 예",
+      "form": null,
+      "synonyms": [
+        "instance",
+        "case"
+      ],
+      "ipa": "/ɪɡˈzæmpəl/"
+    },
+    "siphoning": {
+      "lemma": "siphon",
+      "pos": "noun",
+      "ko": "빨아내기, 사이펀 작용",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "drawing off",
+        "draining"
+      ],
+      "ipa": "/ˈsaɪfənɪŋ/"
+    },
+    "type": {
+      "lemma": "type",
+      "pos": "noun",
+      "ko": "유형, 종류",
+      "form": null,
+      "synonyms": [
+        "kind",
+        "sort"
+      ],
+      "ipa": "/taɪp/"
+    },
+    "phenomenon": {
+      "lemma": "phenomenon",
+      "pos": "noun",
+      "ko": "현상",
+      "form": null,
+      "synonyms": [
+        "occurrence",
+        "event"
+      ],
+      "ipa": "/fəˈnɑːməˌnɑːn/"
+    },
+    "known": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "(~로) 알려진",
+      "form": "과거분사",
+      "synonyms": [
+        "call",
+        "recognize"
+      ],
+      "ipa": "/noʊn/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "preposition",
+      "ko": "~로(서)",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "star-planet": {
+      "lemma": "star-planet",
+      "pos": "adjective",
+      "ko": "항성과 행성 사이의",
+      "form": null,
+      "synonyms": [
+        "stellar-planetary"
+      ],
+      "ipa": "/stɑːr-ˈplænət/"
+    },
+    "interaction": {
+      "lemma": "interaction",
+      "pos": "noun",
+      "ko": "상호작용",
+      "form": null,
+      "synonyms": [
+        "interplay"
+      ],
+      "ipa": "/ˌɪntəˈrækʃən/"
+    },
+    "finding": {
+      "lemma": "finding",
+      "pos": "noun",
+      "ko": "연구 결과, 발견",
+      "form": null,
+      "synonyms": [
+        "discovery",
+        "result"
+      ],
+      "ipa": "/ˈfaɪndɪŋ/"
+    },
+    "published": {
+      "lemma": "publish",
+      "pos": "verb",
+      "ko": "발표된, 게재된",
+      "form": "과거분사",
+      "synonyms": [
+        "release",
+        "issue"
+      ],
+      "ipa": "/ˈpʌblɪʃt/"
+    },
+    "thursday": {
+      "lemma": "Thursday",
+      "pos": "proper-noun",
+      "ko": "목요일",
+      "form": null,
+      "ipa": "/ˈθɜːrzˌdeɪ/"
+    },
+    "nature": {
+      "lemma": "Nature",
+      "pos": "proper-noun",
+      "ko": "네이처 (Nature Astronomy 학술지)",
+      "form": null,
+      "ipa": "/ˈneɪtʃər/"
+    },
+    "astronomy": {
+      "lemma": "Astronomy",
+      "pos": "proper-noun",
+      "ko": "천문학 (Nature Astronomy 학술지)",
+      "form": null,
+      "ipa": "/əˈstrɑːnəmi/"
+    },
+    "illustrates": {
+      "lemma": "illustrate",
+      "pos": "verb",
+      "ko": "잘 보여 주다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "show",
+        "demonstrate"
+      ],
+      "ipa": "/ˈɪləˌstreɪts/"
+    },
+    "extreme": {
+      "lemma": "extreme",
+      "pos": "adjective",
+      "ko": "극한의, 극심한",
+      "form": null,
+      "synonyms": [
+        "severe",
+        "harsh"
+      ],
+      "ipa": "/ɛkˈstriːm/"
+    },
+    "environments": {
+      "lemma": "environment",
+      "pos": "noun",
+      "ko": "환경",
+      "form": "복수형",
+      "synonyms": [
+        "surroundings",
+        "conditions"
+      ],
+      "ipa": "/ɪnˈvaɪrənmənts/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "pronoun",
+      "ko": "~하는 (관계대명사); ~라는 것 (접속사)",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "exposed": {
+      "lemma": "expose",
+      "pos": "verb",
+      "ko": "(~에) 노출된",
+      "form": "과거분사",
+      "synonyms": [
+        "subject"
+      ],
+      "ipa": "/ɪkˈspoʊzd/"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adjective",
+      "ko": "초기의",
+      "form": null,
+      "synonyms": [
+        "initial",
+        "young"
+      ],
+      "ipa": "/ˈɜːrli/"
+    },
+    "lives": {
+      "lemma": "life",
+      "pos": "noun",
+      "ko": "생애, 일생",
+      "form": "복수형",
+      "synonyms": [
+        "lifetime",
+        "existence"
+      ],
+      "ipa": "/lɪvz/"
+    },
+    "demonstrates": {
+      "lemma": "demonstrate",
+      "pos": "verb",
+      "ko": "(증거로) 보여 주다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "show",
+        "prove"
+      ],
+      "ipa": "/ˈdɛmənˌstreɪts/"
+    },
+    "role": {
+      "lemma": "role",
+      "pos": "noun",
+      "ko": "역할",
+      "form": null,
+      "synonyms": [
+        "part",
+        "function"
+      ],
+      "ipa": "/roʊl/"
+    },
+    "stellar": {
+      "lemma": "stellar",
+      "pos": "adjective",
+      "ko": "별의, 항성의",
+      "form": null,
+      "synonyms": [
+        "astral"
+      ],
+      "ipa": "/ˈstɛlər/"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "(자기)장",
+      "form": "복수형",
+      "synonyms": [
+        "force field"
+      ],
+      "ipa": "/fiːldz/"
+    },
+    "play": {
+      "lemma": "play",
+      "pos": "verb",
+      "ko": "(역할을) 하다",
+      "form": null,
+      "synonyms": [
+        "perform",
+        "fulfill"
+      ],
+      "ipa": "/pleɪ/"
+    },
+    "shaping": {
+      "lemma": "shape",
+      "pos": "verb",
+      "ko": "형성하는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "form",
+        "mold"
+      ],
+      "ipa": "/ˈʃeɪpɪŋ/"
+    },
+    "evolution": {
+      "lemma": "evolution",
+      "pos": "noun",
+      "ko": "진화, 변화 과정",
+      "form": null,
+      "synonyms": [
+        "development"
+      ],
+      "ipa": "/ˌɛvəˈluːʃən/"
+    },
+    "some": {
+      "lemma": "some",
+      "pos": "determiner",
+      "ko": "일부의, 어떤",
+      "form": null,
+      "ipa": "/sʌm/"
+    },
+    "planetary": {
+      "lemma": "planetary",
+      "pos": "adjective",
+      "ko": "행성의",
+      "form": null,
+      "synonyms": [
+        "of planets"
+      ],
+      "ipa": "/ˈplænəˌtɛri/"
+    },
+    "systems": {
+      "lemma": "system",
+      "pos": "noun",
+      "ko": "계, 체계 (planetary system 행성계)",
+      "form": "복수형",
+      "synonyms": [
+        "arrangement",
+        "network"
+      ],
+      "ipa": "/ˈsɪstəmz/"
+    },
+    "ds": {
+      "lemma": "DS",
+      "pos": "proper-noun",
+      "ko": "DS (별 이름의 일부)",
+      "form": null,
+      "ipa": null
+    },
+    "tucanae": {
+      "lemma": "Tucanae",
+      "pos": "proper-noun",
+      "ko": "투카나이 (큰부리새자리의)",
+      "form": null,
+      "ipa": null
+    },
+    "b": {
+      "lemma": "b",
+      "pos": "proper-noun",
+      "ko": "b (그 별의 첫 행성 표시)",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "warm": {
+      "lemma": "warm",
+      "pos": "adjective",
+      "ko": "따뜻한",
+      "form": null,
+      "synonyms": [
+        "heated"
+      ],
+      "ipa": "/wɔːrm/"
+    },
+    "neptune-sized": {
+      "lemma": "Neptune-sized",
+      "pos": "adjective",
+      "ko": "해왕성 크기의",
+      "form": null,
+      "synonyms": [
+        "Neptune-size"
+      ],
+      "ipa": "/ˈnɛptun-saɪzd/"
+    },
+    "world": {
+      "lemma": "world",
+      "pos": "noun",
+      "ko": "세계, 천체",
+      "form": null,
+      "synonyms": [
+        "planet"
+      ],
+      "ipa": "/wɜːrld/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "~마다",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "eight": {
+      "lemma": "eight",
+      "pos": "number",
+      "ko": "여덟, 8",
+      "form": null,
+      "ipa": "/eɪt/"
+    },
+    "days": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 일",
+      "form": "복수형",
+      "synonyms": [
+        "24-hour period"
+      ],
+      "ipa": "/deɪz/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서 (거리)",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "distance": {
+      "lemma": "distance",
+      "pos": "noun",
+      "ko": "거리",
+      "form": null,
+      "synonyms": [
+        "gap",
+        "range"
+      ],
+      "ipa": "/ˈdɪstəns/"
+    },
+    "less": {
+      "lemma": "less",
+      "pos": "adverb",
+      "ko": "더 적게 (less than ~ 미만)",
+      "form": "비교급",
+      "synonyms": [
+        "under"
+      ],
+      "ipa": "/lɛs/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "million": {
+      "lemma": "million",
+      "pos": "number",
+      "ko": "100만",
+      "form": null,
+      "ipa": "/ˈmɪljən/"
+    },
+    "miles": {
+      "lemma": "mile",
+      "pos": "noun",
+      "ko": "마일 (1마일=약 1.6km)",
+      "form": "복수형",
+      "ipa": "/maɪlz/"
+    },
+    "kilometers": {
+      "lemma": "kilometer",
+      "pos": "noun",
+      "ko": "킬로미터",
+      "form": "복수형",
+      "ipa": "/kəˈlɑːˌmʌtərz/"
+    },
+    "tuc": {
+      "lemma": "Tuc",
+      "pos": "proper-noun",
+      "ko": "투크 (Tucanae의 줄임)",
+      "form": "줄임말",
+      "ipa": null
+    },
+    "sun-like": {
+      "lemma": "Sun-like",
+      "pos": "adjective",
+      "ko": "태양과 비슷한",
+      "form": null,
+      "synonyms": [
+        "solar-type"
+      ],
+      "ipa": "/sʌn-laɪk/"
+    },
+    "located": {
+      "lemma": "locate",
+      "pos": "verb",
+      "ko": "(~에) 위치한",
+      "form": "과거분사",
+      "synonyms": [
+        "situate",
+        "place"
+      ],
+      "ipa": "/ˈloʊˌkeɪtəd/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "약, 대략",
+      "form": null,
+      "synonyms": [
+        "approximately",
+        "roughly"
+      ],
+      "ipa": "/əˈbaʊt/"
+    },
+    "light-years": {
+      "lemma": "light-year",
+      "pos": "noun",
+      "ko": "광년 (빛이 1년 가는 거리)",
+      "form": "복수형",
+      "ipa": "/laɪt-jɪrz/"
+    },
+    "from": {
+      "lemma": "from",
+      "pos": "preposition",
+      "ko": "~에서, ~로부터",
+      "form": null,
+      "ipa": "/frʌm/"
+    },
+    "earth": {
+      "lemma": "Earth",
+      "pos": "proper-noun",
+      "ko": "지구",
+      "form": null,
+      "ipa": "/ɜːrθ/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~했을 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "tess": {
+      "lemma": "TESS",
+      "pos": "proper-noun",
+      "ko": "테스 (외계 행성 탐사 위성)",
+      "form": "줄임말",
+      "ipa": "/tɛs/"
+    },
+    "transiting": {
+      "lemma": "transit",
+      "pos": "verb",
+      "ko": "(별 앞을) 가로질러 지나가는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "cross",
+        "pass"
+      ],
+      "ipa": "/ˈtrænzɪtɪŋ/"
+    },
+    "exoplanet": {
+      "lemma": "exoplanet",
+      "pos": "noun",
+      "ko": "외계 행성",
+      "form": null,
+      "synonyms": [
+        "extrasolar planet"
+      ],
+      "ipa": "/ˈɛksoʊˌplænɪt/"
+    },
+    "survey": {
+      "lemma": "survey",
+      "pos": "noun",
+      "ko": "(광범위한) 탐사, 조사",
+      "form": null,
+      "synonyms": [
+        "study",
+        "search"
+      ],
+      "ipa": "/sərˈveɪ/"
+    },
+    "satellite": {
+      "lemma": "satellite",
+      "pos": "noun",
+      "ko": "인공위성",
+      "form": null,
+      "synonyms": [
+        "spacecraft"
+      ],
+      "ipa": "/ˈsætəˌlaɪt/"
+    },
+    "discovered": {
+      "lemma": "discover",
+      "pos": "verb",
+      "ko": "발견했다",
+      "form": "과거형",
+      "synonyms": [
+        "find",
+        "detect"
+      ],
+      "ipa": "/dɪˈskʌvərd/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 통해",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "transit": {
+      "lemma": "transit",
+      "pos": "noun",
+      "ko": "(별 앞) 통과, 횡단",
+      "form": null,
+      "synonyms": [
+        "passage",
+        "crossing"
+      ],
+      "ipa": "/ˈtrænzɪt/"
+    },
+    "method": {
+      "lemma": "method",
+      "pos": "noun",
+      "ko": "방법",
+      "form": null,
+      "synonyms": [
+        "technique",
+        "way"
+      ],
+      "ipa": "/ˈmɛθəd/"
+    },
+    "recognized": {
+      "lemma": "recognize",
+      "pos": "verb",
+      "ko": "알아보았다, 깨달았다",
+      "form": "과거형",
+      "synonyms": [
+        "realize",
+        "see"
+      ],
+      "ipa": "/ˈrɛkəɡˌnaɪzd/"
+    },
+    "would": {
+      "lemma": "would",
+      "pos": "auxiliary",
+      "ko": "~일 것이다 (과거에서 본 미래)",
+      "form": "will의 과거형",
+      "ipa": "/wʊd/"
+    },
+    "perfect": {
+      "lemma": "perfect",
+      "pos": "adjective",
+      "ko": "완벽한, 딱 맞는",
+      "form": null,
+      "synonyms": [
+        "ideal"
+      ],
+      "ipa": "/pərˈfɛkt/"
+    },
+    "target": {
+      "lemma": "target",
+      "pos": "noun",
+      "ko": "(관측) 대상, 목표",
+      "form": null,
+      "synonyms": [
+        "object",
+        "subject"
+      ],
+      "ipa": "/ˈtɑːrɡət/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(look for) 찾다",
+      "form": null,
+      "synonyms": [
+        "search",
+        "seek"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 (찾아)",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "signs": {
+      "lemma": "sign",
+      "pos": "noun",
+      "ko": "징후, 흔적",
+      "form": "복수형",
+      "synonyms": [
+        "indication",
+        "evidence"
+      ],
+      "ipa": "/saɪnz/"
+    },
+    "atmospheric": {
+      "lemma": "atmospheric",
+      "pos": "adjective",
+      "ko": "대기의",
+      "form": null,
+      "synonyms": [
+        "of the air"
+      ],
+      "ipa": "/ˌætməsˈfɛrɪk/"
+    },
+    "escape": {
+      "lemma": "escape",
+      "pos": "noun",
+      "ko": "빠져나감, 유출",
+      "form": null,
+      "synonyms": [
+        "leak",
+        "loss"
+      ],
+      "ipa": "/ɪˈskeɪp/"
+    },
+    "due": {
+      "lemma": "due",
+      "pos": "adjective",
+      "ko": "(due to) ~ 때문에",
+      "form": null,
+      "synonyms": [
+        "because of",
+        "owing to"
+      ],
+      "ipa": "/duː/"
+    },
+    "orbit": {
+      "lemma": "orbit",
+      "pos": "noun",
+      "ko": "궤도",
+      "form": null,
+      "synonyms": [
+        "path",
+        "circuit"
+      ],
+      "ipa": "/ˈɔːrbət/"
+    },
+    "around": {
+      "lemma": "around",
+      "pos": "preposition",
+      "ko": "~ 주위의",
+      "form": null,
+      "ipa": "/əˈraʊnd/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의",
+      "form": null,
+      "ipa": "/æn/"
+    }
+  }
+}
