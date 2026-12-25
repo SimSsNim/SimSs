@@ -1,0 +1,949 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-26-L1",
+  "date": "2026-12-26",
+  "level": 1,
+  "title": "Demades and His Fable",
+  "titleKo": "데마데스와 그의 우화",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_ten_librivox/fables_10_03_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_ten_librivox/fables_10_03_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-10-fables-226-250/",
+    "reader": "Nikolle Doolin",
+    "durationSec": 90,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 10, 3번 트랙(전체 228번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 109,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "연설가 데마데스가 한번은 아테네의 민회에서 연설을 하고 있었다. 그런데 사람들이 그의 말에 도무지 귀를 기울이지 않자, 그는 말을 멈추고 이렇게 말했다. \"여러분, 이솝의 우화를 하나 들려 드리고 싶습니다.\" 이 말에 모두가 열심히 귀를 기울였다. 그러자 데마데스가 이야기를 시작했다. \"데메테르 여신과 제비와 뱀장어가 한번은 함께 여행을 하다가 다리가 없는 강에 이르렀습니다. 제비는 강 위로 날아갔고, 뱀장어는 헤엄쳐 건넜습니다.\" 그러고 나서 그는 말을 멈추었다. \"데메테르는 어떻게 됐습니까?\" 청중 가운데 몇 사람이 외쳤다. 그가 대답했다. \"데메테르는 여러분에게 몹시 화가 나 있습니다. 나랏일에 신경 써야 할 때에 우화나 듣고 있으니까요.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Demades the orator was once speaking in the Assembly at Athens; but the people were very inattentive to what he was saying, so he stopped and said, \"Gentlemen, I should like to tell you one of Aesop's fables.\"",
+      "ko": "연설가 데마데스가 한번은 아테네의 민회에서 연설을 하고 있었다. 그런데 사람들이 그의 말에 도무지 귀를 기울이지 않자, 그는 말을 멈추고 이렇게 말했다. \"여러분, 이솝의 우화를 하나 들려 드리고 싶습니다.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "This made every one listen intently.",
+      "ko": "이 말에 모두가 열심히 귀를 기울였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Then Demades began: \"Demeter, a Swallow, and an Eel were once travelling together, and came to a river without a bridge: the Swallow flew over it, and the Eel swam across\"; and then he stopped.",
+      "ko": "그러자 데마데스가 이야기를 시작했다. \"데메테르 여신과 제비와 뱀장어가 한번은 함께 여행을 하다가 다리가 없는 강에 이르렀습니다. 제비는 강 위로 날아갔고, 뱀장어는 헤엄쳐 건넜습니다.\" 그러고 나서 그는 말을 멈추었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "\"What happened to Demeter?\" cried several people in the audience.",
+      "ko": "\"데메테르는 어떻게 됐습니까?\" 청중 가운데 몇 사람이 외쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "\"Demeter,\" he replied, \"is very angry with you for listening to fables when you ought to be minding public business.\"",
+      "ko": "그가 대답했다. \"데메테르는 여러분에게 몹시 화가 나 있습니다. 나랏일에 신경 써야 할 때에 우화나 듣고 있으니까요.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "inattentive",
+      "pos": "adjective",
+      "meaningKo": "주의를 기울이지 않는",
+      "ipa": "/ˌɪnəˈtɛntɪv/",
+      "synonyms": [
+        "careless",
+        "distracted"
+      ],
+      "matchText": "inattentive",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The inattentive student missed the answer.",
+        "ko": "주의를 기울이지 않던 학생은 답을 놓쳤다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "intently",
+      "pos": "adverb",
+      "meaningKo": "열심히, 집중해서",
+      "ipa": "/ɪnˈtɛntli/",
+      "synonyms": [
+        "closely",
+        "attentively"
+      ],
+      "matchText": "intently",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The cat watched the bird intently.",
+        "ko": "고양이는 새를 뚫어지게 지켜보았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "happen to",
+      "pos": "phrase",
+      "meaningKo": "(일이) ~에게 일어나다",
+      "ipa": "/ˈhæpən tuː/",
+      "synonyms": [
+        "occur to",
+        "befall"
+      ],
+      "matchText": "happened to",
+      "sentenceId": "s4",
+      "example": {
+        "en": "What happened to your arm?",
+        "ko": "네 팔 어떻게 된 거야?"
+      }
+    },
+    {
+      "id": "v4",
+      "term": "audience",
+      "pos": "noun",
+      "meaningKo": "청중, 관객",
+      "ipa": "/ˈɔːdiəns/",
+      "synonyms": [
+        "listeners",
+        "crowd"
+      ],
+      "matchText": "audience",
+      "sentenceId": "s4",
+      "example": {
+        "en": "The audience clapped for a long time.",
+        "ko": "관객들은 오랫동안 박수를 쳤다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "mind",
+      "pos": "verb",
+      "meaningKo": "신경 쓰다, 돌보다",
+      "ipa": "/maɪnd/",
+      "synonyms": [
+        "attend to",
+        "look after"
+      ],
+      "matchText": "minding",
+      "sentenceId": "s5",
+      "example": {
+        "en": "You should mind your own work.",
+        "ko": "너는 네 일에 신경 써야 해."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "This",
+          "role": "S",
+          "sub": false,
+          "ko": "이것이"
+        },
+        {
+          "text": "made",
+          "role": "V",
+          "sub": false,
+          "ko": "~하게 했다"
+        },
+        {
+          "text": "every one",
+          "role": "O",
+          "sub": false,
+          "ko": "모두를"
+        },
+        {
+          "text": "listen intently.",
+          "role": "OC",
+          "sub": false,
+          "ko": "열심히 듣게"
+        }
+      ],
+      "skeleton": "This made every one listen",
+      "explanation": "make + 누구 + 동사원형 모양이다. \"이것이 모두를 듣게 만들었다\", 곧 \"이 말에 모두가 귀를 기울였다\"라는 뜻이다. intently는 listen을 꾸며 \"어떻게\" 들었는지 알려 준다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "\"What",
+          "role": "S",
+          "sub": false,
+          "ko": "무엇이"
+        },
+        {
+          "text": "happened",
+          "role": "V",
+          "sub": false,
+          "ko": "일어났나요"
+        },
+        {
+          "text": "to Demeter?\"",
+          "role": "M",
+          "sub": false,
+          "ko": "데메테르에게"
+        },
+        {
+          "text": "cried",
+          "role": "V",
+          "sub": false,
+          "ko": "외쳤다"
+        },
+        {
+          "text": "several people",
+          "role": "S",
+          "sub": false,
+          "ko": "몇몇 사람들이"
+        },
+        {
+          "text": "in the audience.",
+          "role": "M",
+          "sub": false,
+          "ko": "청중 가운데"
+        }
+      ],
+      "skeleton": "What happened / several people cried",
+      "explanation": "따옴표 안에서는 What이 주어라서 바로 뒤에 동사 happened가 온다. 따옴표 뒤에서는 동사 cried가 먼저 나오고 주어 several people이 뒤에 왔다. 이야기글에서 자주 보는 순서이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "make + 사람 + 동사원형 = ~하게 만들다",
+      "tags": [
+        "어순",
+        "기타"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "made every one listen"
+      ],
+      "explanation": "make 뒤에 \"누구를\"이 오고, 그다음에 동사의 원래 모양이 온다. to listen이 아니라 listen을 쓴다.",
+      "example": {
+        "en": "The movie made us cry.",
+        "ko": "그 영화는 우리를 울게 했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "were + -ing: ~하고 있었다",
+      "tags": [
+        "시제"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "were once travelling"
+      ],
+      "explanation": "과거의 어느 때에 하고 있던 일을 나타낸다. were와 travelling 사이에 once(한번은)가 끼어 있다. travelling은 영국식 철자이고, 미국에서는 traveling이라고 쓴다.",
+      "example": {
+        "en": "They were playing in the park.",
+        "ko": "그들은 공원에서 놀고 있었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "ought to = ~해야 한다",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "ought to be minding"
+      ],
+      "explanation": "ought to는 should와 뜻이 비슷하다. 뒤에 be minding이 와서 \"(지금) 신경 쓰고 있어야 한다\"라는 뜻이 된다.",
+      "example": {
+        "en": "You ought to be sleeping now.",
+        "ko": "너는 지금 자고 있어야 해."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "demades": {
+      "lemma": "Demades",
+      "pos": "proper-noun",
+      "ko": "데마데스 (고대 아테네의 연설가)",
+      "form": null,
+      "ipa": "/dɪˈmeɪdiːz/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "orator": {
+      "lemma": "orator",
+      "pos": "noun",
+      "ko": "연설가",
+      "form": null,
+      "synonyms": [
+        "speaker"
+      ],
+      "ipa": "/ˈɔːrətər/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한번은, 언젠가",
+      "form": null,
+      "synonyms": [
+        "one time"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "speaking": {
+      "lemma": "speak",
+      "pos": "verb",
+      "ko": "연설하고 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "talking"
+      ],
+      "ipa": "/ˈspiːkɪŋ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "assembly": {
+      "lemma": "assembly",
+      "pos": "noun",
+      "ko": "(고대 아테네의) 민회, 의회",
+      "form": null,
+      "synonyms": [
+        "meeting",
+        "council"
+      ],
+      "ipa": "/əˈsɛmbli/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에, ~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "athens": {
+      "lemma": "Athens",
+      "pos": "proper-noun",
+      "ko": "아테네 (그리스의 도시)",
+      "form": null,
+      "ipa": "/ˈæθənz/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "people": {
+      "lemma": "people",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": null,
+      "synonyms": [
+        "crowd",
+        "citizens"
+      ],
+      "ipa": "/ˈpiːpəl/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "아주, 매우",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "inattentive": {
+      "lemma": "inattentive",
+      "pos": "adjective",
+      "ko": "주의를 기울이지 않는",
+      "form": null,
+      "synonyms": [
+        "careless",
+        "distracted"
+      ],
+      "ipa": "/ˌɪnəˈtɛntɪv/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에, ~에게; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "~하는 것 (관계대명사); 무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "saying": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하고 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "telling",
+        "speaking"
+      ],
+      "ipa": "/ˈseɪɪŋ/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "stopped": {
+      "lemma": "stop",
+      "pos": "verb",
+      "ko": "멈췄다",
+      "form": "과거형",
+      "synonyms": [
+        "paused",
+        "ceased"
+      ],
+      "ipa": "/stɑːpt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "replied"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "gentlemen": {
+      "lemma": "gentleman",
+      "pos": "noun",
+      "ko": "여러분, 신사 여러분",
+      "form": "복수형",
+      "synonyms": [
+        "sirs"
+      ],
+      "ipa": "/ˈdʒɛntəlmɪn/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "(should like to) ~하고 싶다",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "(should like to) ~하고 싶다",
+      "form": null,
+      "synonyms": [
+        "want",
+        "wish"
+      ],
+      "ipa": "/laɪk/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "말하다, 들려주다",
+      "form": null,
+      "synonyms": [
+        "relate",
+        "narrate"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "하나; (every one) 모두",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~ 중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "aesop's": {
+      "lemma": "Aesop",
+      "pos": "proper-noun",
+      "ko": "이솝의 (고대 그리스의 우화 작가)",
+      "form": "소유격",
+      "ipa": "/ˈiːˌsɑːps/"
+    },
+    "fables": {
+      "lemma": "fable",
+      "pos": "noun",
+      "ko": "우화",
+      "form": "복수형",
+      "synonyms": [
+        "tales",
+        "stories"
+      ],
+      "ipa": "/ˈfeɪbəlz/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "pronoun",
+      "ko": "이것, 이 말",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들었다",
+      "form": "과거형",
+      "synonyms": [
+        "caused"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "(every one) 모든 사람",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "listen": {
+      "lemma": "listen",
+      "pos": "verb",
+      "ko": "귀 기울여 듣다",
+      "form": null,
+      "synonyms": [
+        "hear",
+        "pay attention"
+      ],
+      "ipa": "/ˈlɪsən/"
+    },
+    "intently": {
+      "lemma": "intently",
+      "pos": "adverb",
+      "ko": "열심히, 집중해서",
+      "form": null,
+      "synonyms": [
+        "closely",
+        "attentively"
+      ],
+      "ipa": "/ˌɪnˈtɛntli/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그러자, 그다음에",
+      "form": null,
+      "synonyms": [
+        "next",
+        "after that"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작했다",
+      "form": "과거형",
+      "synonyms": [
+        "started"
+      ],
+      "ipa": "/bɪˈɡæn/"
+    },
+    "demeter": {
+      "lemma": "Demeter",
+      "pos": "proper-noun",
+      "ko": "데메테르 (그리스 신화의 곡식과 농사의 여신)",
+      "form": null,
+      "ipa": "/dɪˈmiːtər/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "swallow": {
+      "lemma": "swallow",
+      "pos": "noun",
+      "ko": "제비",
+      "form": null,
+      "synonyms": [
+        "bird"
+      ],
+      "ipa": "/ˈswɑːloʊ/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (모음 앞 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "eel": {
+      "lemma": "eel",
+      "pos": "noun",
+      "ko": "뱀장어",
+      "form": null,
+      "synonyms": [
+        "fish"
+      ],
+      "ipa": "/iːl/"
+    },
+    "travelling": {
+      "lemma": "travel",
+      "pos": "verb",
+      "ko": "여행하고 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "journeying"
+      ],
+      "ipa": "/ˈtrævəlɪŋ/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(come to) ~에 이르렀다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "river": {
+      "lemma": "river",
+      "pos": "noun",
+      "ko": "강",
+      "form": null,
+      "synonyms": [
+        "stream"
+      ],
+      "ipa": "/ˈrɪvər/"
+    },
+    "without": {
+      "lemma": "without",
+      "pos": "preposition",
+      "ko": "~이 없는",
+      "form": null,
+      "ipa": "/wɪˈθaʊt/"
+    },
+    "bridge": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "ko": "다리",
+      "form": null,
+      "synonyms": [
+        "crossing"
+      ],
+      "ipa": "/brɪdʒ/"
+    },
+    "flew": {
+      "lemma": "fly",
+      "pos": "verb",
+      "ko": "날아갔다",
+      "form": "과거형",
+      "synonyms": [
+        "soared"
+      ],
+      "ipa": "/fluː/"
+    },
+    "over": {
+      "lemma": "over",
+      "pos": "preposition",
+      "ko": "~ 위로, ~을 넘어",
+      "form": null,
+      "ipa": "/ˈoʊvər/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "swam": {
+      "lemma": "swim",
+      "pos": "verb",
+      "ko": "헤엄쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "paddled"
+      ],
+      "ipa": "/swæm/"
+    },
+    "across": {
+      "lemma": "across",
+      "pos": "adverb",
+      "ko": "건너서, 가로질러",
+      "form": null,
+      "synonyms": [
+        "over"
+      ],
+      "ipa": "/əˈkrɔːs/"
+    },
+    "happened": {
+      "lemma": "happen",
+      "pos": "verb",
+      "ko": "(일이) 일어났다",
+      "form": "과거형",
+      "synonyms": [
+        "occurred"
+      ],
+      "ipa": "/ˈhæpənd/"
+    },
+    "cried": {
+      "lemma": "cry",
+      "pos": "verb",
+      "ko": "외쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "shouted",
+        "exclaimed"
+      ],
+      "ipa": "/kraɪd/"
+    },
+    "several": {
+      "lemma": "several",
+      "pos": "determiner",
+      "ko": "몇몇의",
+      "form": null,
+      "ipa": "/ˈsɛvrəl/"
+    },
+    "audience": {
+      "lemma": "audience",
+      "pos": "noun",
+      "ko": "청중",
+      "form": null,
+      "synonyms": [
+        "listeners",
+        "crowd"
+      ],
+      "ipa": "/ˈɑːdiəns/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답했다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "angry": {
+      "lemma": "angry",
+      "pos": "adjective",
+      "ko": "화난",
+      "form": null,
+      "synonyms": [
+        "mad",
+        "furious"
+      ],
+      "ipa": "/ˈæŋɡri/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~에게 (angry with ~에게 화난)",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 때문에, ~한 것에 대해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "listening": {
+      "lemma": "listen",
+      "pos": "verb",
+      "ko": "듣는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "hearing"
+      ],
+      "ipa": "/ˈlɪsənɪŋ/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때; ~해야 하는데도",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "ought": {
+      "lemma": "ought",
+      "pos": "auxiliary",
+      "ko": "(ought to) ~해야 한다",
+      "form": null,
+      "ipa": "/ɔːt/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": null,
+      "ipa": "/biː/"
+    },
+    "minding": {
+      "lemma": "mind",
+      "pos": "verb",
+      "ko": "신경 쓰는, 돌보는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "attending to",
+        "looking after"
+      ],
+      "ipa": "/ˈmaɪndɪŋ/"
+    },
+    "public": {
+      "lemma": "public",
+      "pos": "adjective",
+      "ko": "공공의, 나라의",
+      "form": null,
+      "synonyms": [
+        "civic",
+        "common"
+      ],
+      "ipa": "/ˈpʌblɪk/"
+    },
+    "business": {
+      "lemma": "business",
+      "pos": "noun",
+      "ko": "일, 업무",
+      "form": null,
+      "synonyms": [
+        "affairs",
+        "work"
+      ],
+      "ipa": "/ˈbɪznəs/"
+    }
+  }
+}

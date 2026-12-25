@@ -1,0 +1,1054 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-26-L1-3",
+  "date": "2026-12-26",
+  "level": 1,
+  "title": "Mercury and the Man Bitten by an Ant",
+  "titleKo": "머큐리와 개미에게 물린 남자",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_ten_librivox/fables_10_15_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_ten_librivox/fables_10_15_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-10-fables-226-250/",
+    "reader": "Maria Celano",
+    "durationSec": 74,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 10, 15번 트랙(전체 240번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 106,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "ko": "한 남자가 어느 날 배 한 척이 선원들을 모두 태운 채 가라앉는 것을 보고, 신들이 불공평하다며 호되게 비난했다. 그가 말했다. \"신들은 사람의 됨됨이에는 전혀 관심이 없어. 착한 사람이든 나쁜 사람이든 함께 죽게 내버려 두잖아.\" 그가 서 있던 곳 바로 옆에 개미집이 하나 있었는데, 막 그렇게 말하는 순간 그는 개미에게 발을 물렸다. 그는 화가 나서 개미집 쪽으로 돌아서더니 그것을 쿵쿵 짓밟아 죄 없는 개미 수백 마리를 뭉개 버렸다. 갑자기 머큐리 신이 나타나 지팡이로 그를 마구 때리며 말했다. \"이 악당아, 네 그 훌륭한 정의감은 지금 어디 있느냐?\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Man once saw a ship go down with all its crew, and commented severely on the injustice of the gods.",
+      "ko": "한 남자가 어느 날 배 한 척이 선원들을 모두 태운 채 가라앉는 것을 보고, 신들이 불공평하다며 호되게 비난했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "\"They care nothing for a man's character,\" said he, \"but let the good and the bad go to their deaths together.\"",
+      "ko": "그가 말했다. \"신들은 사람의 됨됨이에는 전혀 관심이 없어. 착한 사람이든 나쁜 사람이든 함께 죽게 내버려 두잖아.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "There was an ant-heap close by where he was standing, and, just as he spoke, he was bitten in the foot by an Ant.",
+      "ko": "그가 서 있던 곳 바로 옆에 개미집이 하나 있었는데, 막 그렇게 말하는 순간 그는 개미에게 발을 물렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Turning in a temper to the ant-heap he stamped upon it and crushed hundreds of unoffending ants.",
+      "ko": "그는 화가 나서 개미집 쪽으로 돌아서더니 그것을 쿵쿵 짓밟아 죄 없는 개미 수백 마리를 뭉개 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p1",
+      "en": "Suddenly Mercury appeared, and belaboured him with his staff, saying as he did so, \"You villain, where's your nice sense of justice now?\"",
+      "ko": "갑자기 머큐리 신이 나타나 지팡이로 그를 마구 때리며 말했다. \"이 악당아, 네 그 훌륭한 정의감은 지금 어디 있느냐?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "go down",
+      "pos": "phrasal-verb",
+      "meaningKo": "(배가) 가라앉다",
+      "ipa": "/ɡoʊ daʊn/",
+      "synonyms": [
+        "sink"
+      ],
+      "matchText": "go down",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The old boat went down in the storm.",
+        "ko": "그 낡은 배는 폭풍 속에 가라앉았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "injustice",
+      "pos": "noun",
+      "meaningKo": "불공평, 부당함",
+      "ipa": "/ɪnˈdʒʌstɪs/",
+      "synonyms": [
+        "unfairness"
+      ],
+      "matchText": "injustice",
+      "sentenceId": "s1",
+      "example": {
+        "en": "She fought against injustice.",
+        "ko": "그녀는 불의에 맞서 싸웠다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "care nothing for",
+      "pos": "phrase",
+      "meaningKo": "~에 전혀 관심이 없다",
+      "ipa": "/kɛr ˈnʌθɪŋ fɔːr/",
+      "synonyms": [
+        "not care about",
+        "ignore"
+      ],
+      "matchText": "care nothing for",
+      "sentenceId": "s2",
+      "example": {
+        "en": "He cares nothing for money.",
+        "ko": "그는 돈에는 전혀 관심이 없다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "temper",
+      "pos": "noun",
+      "meaningKo": "화, 성질",
+      "ipa": "/ˈtɛmpər/",
+      "synonyms": [
+        "anger",
+        "rage"
+      ],
+      "matchText": "temper",
+      "sentenceId": "s4",
+      "example": {
+        "en": "He left the room in a temper.",
+        "ko": "그는 화가 나서 방을 나갔다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "crush",
+      "pos": "verb",
+      "meaningKo": "눌러 뭉개다",
+      "ipa": "/krʌʃ/",
+      "synonyms": [
+        "squash",
+        "smash"
+      ],
+      "matchText": "crushed",
+      "sentenceId": "s4",
+      "example": {
+        "en": "Don't crush the paper box.",
+        "ko": "종이 상자를 찌그러뜨리지 마."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Man",
+          "role": "S",
+          "sub": false,
+          "ko": "한 남자가"
+        },
+        {
+          "text": "once",
+          "role": "M",
+          "sub": false,
+          "ko": "한번은"
+        },
+        {
+          "text": "saw",
+          "role": "V",
+          "sub": false,
+          "ko": "보았다"
+        },
+        {
+          "text": "a ship",
+          "role": "O",
+          "sub": false,
+          "ko": "배가"
+        },
+        {
+          "text": "go down",
+          "role": "OC",
+          "sub": false,
+          "ko": "가라앉는 것을"
+        },
+        {
+          "text": "with all its crew,",
+          "role": "M",
+          "sub": false,
+          "ko": "선원 모두와 함께"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "commented",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "severely",
+          "role": "M",
+          "sub": false,
+          "ko": "호되게"
+        },
+        {
+          "text": "on the injustice of the gods.",
+          "role": "M",
+          "sub": false,
+          "ko": "신들의 불공평함에 대해"
+        }
+      ],
+      "skeleton": "A Man saw a ship go down / (he) commented",
+      "explanation": "see + 무엇 + 동사원형은 \"무엇이 ~하는 것을 보다\"라는 뜻이다. 주어 A Man에 동사 saw와 commented가 and로 이어져 있다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "Turning in a temper to the ant-heap",
+          "role": "M",
+          "sub": false,
+          "ko": "화가 나서 개미집으로 돌아서며"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "stamped",
+          "role": "V",
+          "sub": false,
+          "ko": "쿵쿵 밟았다"
+        },
+        {
+          "text": "upon it",
+          "role": "M",
+          "sub": false,
+          "ko": "그것 위를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "crushed",
+          "role": "V",
+          "sub": false,
+          "ko": "뭉갰다"
+        },
+        {
+          "text": "hundreds of unoffending ants.",
+          "role": "O",
+          "sub": false,
+          "ko": "죄 없는 개미 수백 마리를"
+        }
+      ],
+      "skeleton": "he stamped and crushed ants",
+      "explanation": "문장이 Turning으로 시작하지만 진짜 주어는 he이다. Turning ~ ant-heap은 \"돌아서면서\"라는 뜻으로 앞에 붙은 말이고, 뼈대는 \"그는 밟았고 개미들을 뭉갰다\"이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "see + 목적어 + 동사원형: ~가 …하는 것을 보다",
+      "tags": [
+        "어순",
+        "기타"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "saw a ship go down"
+      ],
+      "explanation": "see 뒤에 \"무엇이\"가 오고, 그다음에 동사의 원래 모양이 온다. went down이 아니라 go down이다.",
+      "example": {
+        "en": "I saw a cat climb the tree.",
+        "ko": "나는 고양이가 나무에 올라가는 것을 보았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "the + 형용사 = ~한 사람들",
+      "tags": [
+        "품사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "the good and the bad"
+      ],
+      "explanation": "the를 형용사 앞에 붙이면 \"그런 사람들\"이라는 뜻이 된다. the good은 착한 사람들, the bad는 나쁜 사람들이다.",
+      "example": {
+        "en": "We should help the poor.",
+        "ko": "우리는 가난한 사람들을 도와야 한다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "was + 과거분사 + by: ~에게 …당했다",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "was bitten in the foot by an Ant"
+      ],
+      "explanation": "남자가 문 것이 아니라 물린 것이다. was bitten(물렸다) 뒤에 by를 써서 누가 했는지 알려 준다.",
+      "example": {
+        "en": "I was bitten by a dog.",
+        "ko": "나는 개에게 물렸다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "synonyms": [
+        "person"
+      ],
+      "ipa": "/mæn/"
+    },
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "한번은, 언젠가",
+      "form": null,
+      "synonyms": [
+        "one time"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보았다",
+      "form": "과거형",
+      "synonyms": [
+        "watched",
+        "noticed"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "ship": {
+      "lemma": "ship",
+      "pos": "noun",
+      "ko": "배",
+      "form": null,
+      "synonyms": [
+        "boat",
+        "vessel"
+      ],
+      "ipa": "/ʃɪp/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다; (go down) 가라앉다",
+      "form": null,
+      "synonyms": [
+        "sink",
+        "move"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로 (go down 가라앉다)",
+      "form": null,
+      "synonyms": [
+        "below"
+      ],
+      "ipa": "/daʊn/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께; ~을 가지고, ~으로",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "its": {
+      "lemma": "it",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": "소유격",
+      "ipa": "/ɪts/"
+    },
+    "crew": {
+      "lemma": "crew",
+      "pos": "noun",
+      "ko": "선원들",
+      "form": null,
+      "synonyms": [
+        "sailors"
+      ],
+      "ipa": "/kruː/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "commented": {
+      "lemma": "comment",
+      "pos": "verb",
+      "ko": "의견을 말했다",
+      "form": "과거형",
+      "synonyms": [
+        "remarked"
+      ],
+      "ipa": "/ˈkɑːmɛntəd/"
+    },
+    "severely": {
+      "lemma": "severely",
+      "pos": "adverb",
+      "ko": "심하게, 호되게",
+      "form": null,
+      "synonyms": [
+        "harshly",
+        "strongly"
+      ],
+      "ipa": "/səˈvɪrli/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "injustice": {
+      "lemma": "injustice",
+      "pos": "noun",
+      "ko": "불공평, 부당함",
+      "form": null,
+      "synonyms": [
+        "unfairness"
+      ],
+      "ipa": "/ˌɪnˈdʒʌstɪs/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "gods": {
+      "lemma": "god",
+      "pos": "noun",
+      "ko": "신들",
+      "form": "복수형",
+      "synonyms": [
+        "deities"
+      ],
+      "ipa": "/ɡɑːdz/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "care": {
+      "lemma": "care",
+      "pos": "verb",
+      "ko": "신경 쓰다",
+      "form": null,
+      "synonyms": [
+        "mind"
+      ],
+      "ipa": "/kɛr/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~ 않다 (care nothing for 전혀 신경 쓰지 않다)",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "man's": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람의",
+      "form": "소유격",
+      "synonyms": [
+        "person's"
+      ],
+      "ipa": "/mænz/"
+    },
+    "character": {
+      "lemma": "character",
+      "pos": "noun",
+      "ko": "인격, 됨됨이",
+      "form": null,
+      "synonyms": [
+        "nature",
+        "personality"
+      ],
+      "ipa": "/ˈkɛrɪktər/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "replied"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "let": {
+      "lemma": "let",
+      "pos": "verb",
+      "ko": "~하게 두다",
+      "form": null,
+      "synonyms": [
+        "allow"
+      ],
+      "ipa": "/lɛt/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "착한 (the good 착한 사람들)",
+      "form": null,
+      "synonyms": [
+        "virtuous",
+        "kind"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "bad": {
+      "lemma": "bad",
+      "pos": "adjective",
+      "ko": "나쁜 (the bad 나쁜 사람들)",
+      "form": null,
+      "synonyms": [
+        "wicked",
+        "evil"
+      ],
+      "ipa": "/bæd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "their": {
+      "lemma": "they",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": "소유격",
+      "ipa": "/ðɛr/"
+    },
+    "deaths": {
+      "lemma": "death",
+      "pos": "noun",
+      "ko": "죽음",
+      "form": "복수형",
+      "synonyms": [
+        "end"
+      ],
+      "ipa": "/dɛθs/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께",
+      "form": null,
+      "synonyms": [
+        "jointly"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there was) ~이 있었다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (모음 앞 부정관사)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "ant-heap": {
+      "lemma": "ant-heap",
+      "pos": "noun",
+      "ko": "개미탑, 개미집",
+      "form": null,
+      "synonyms": [
+        "anthill"
+      ],
+      "ipa": "/ænt-hiːp/"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "adverb",
+      "ko": "가까이",
+      "form": null,
+      "synonyms": [
+        "near",
+        "nearby"
+      ],
+      "ipa": "/kloʊs/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~ 옆에; ~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "where": {
+      "lemma": "where",
+      "pos": "conjunction",
+      "ko": "~하는 곳",
+      "form": null,
+      "ipa": "/wɛr/"
+    },
+    "standing": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "서 있는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "rising",
+        "staying"
+      ],
+      "ipa": "/ˈstændɪŋ/"
+    },
+    "just": {
+      "lemma": "just",
+      "pos": "adverb",
+      "ko": "막, 바로",
+      "form": null,
+      "synonyms": [
+        "exactly",
+        "right"
+      ],
+      "ipa": "/dʒʌst/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때, ~하면서",
+      "form": null,
+      "ipa": "/æz/"
+    },
+    "spoke": {
+      "lemma": "speak",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "talked"
+      ],
+      "ipa": "/spoʊk/"
+    },
+    "bitten": {
+      "lemma": "bite",
+      "pos": "verb",
+      "ko": "물린",
+      "form": "과거분사",
+      "synonyms": [
+        "nipped",
+        "stung"
+      ],
+      "ipa": "/ˈbɪtən/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에; (in a temper) 화가 나서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "foot": {
+      "lemma": "foot",
+      "pos": "noun",
+      "ko": "발",
+      "form": null,
+      "synonyms": [
+        "sole"
+      ],
+      "ipa": "/fʊt/"
+    },
+    "ant": {
+      "lemma": "ant",
+      "pos": "noun",
+      "ko": "개미",
+      "form": null,
+      "synonyms": [
+        "insect"
+      ],
+      "ipa": "/ænt/"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "돌아서며",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "facing"
+      ],
+      "ipa": "/ˈtɜːrnɪŋ/"
+    },
+    "temper": {
+      "lemma": "temper",
+      "pos": "noun",
+      "ko": "화, 성질",
+      "form": null,
+      "synonyms": [
+        "rage",
+        "anger"
+      ],
+      "ipa": "/ˈtɛmpər/"
+    },
+    "stamped": {
+      "lemma": "stamp",
+      "pos": "verb",
+      "ko": "(발로) 쿵쿵 밟았다",
+      "form": "과거형",
+      "synonyms": [
+        "trampled",
+        "stomped"
+      ],
+      "ipa": "/stæmpt/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "crushed": {
+      "lemma": "crush",
+      "pos": "verb",
+      "ko": "짓밟아 뭉갰다",
+      "form": "과거형",
+      "synonyms": [
+        "squashed",
+        "smashed"
+      ],
+      "ipa": "/krʌʃt/"
+    },
+    "hundreds": {
+      "lemma": "hundred",
+      "pos": "noun",
+      "ko": "수백 (hundreds of 수백의)",
+      "form": "복수형",
+      "synonyms": [
+        "scores"
+      ],
+      "ipa": "/ˈhʌndrədz/"
+    },
+    "unoffending": {
+      "lemma": "unoffending",
+      "pos": "adjective",
+      "ko": "죄 없는, 해를 끼치지 않은",
+      "form": null,
+      "synonyms": [
+        "innocent",
+        "harmless"
+      ],
+      "ipa": "/ˌʌnəˈfɛndɪŋ/"
+    },
+    "ants": {
+      "lemma": "ant",
+      "pos": "noun",
+      "ko": "개미들",
+      "form": "복수형",
+      "synonyms": [
+        "insects"
+      ],
+      "ipa": "/ænts/"
+    },
+    "suddenly": {
+      "lemma": "suddenly",
+      "pos": "adverb",
+      "ko": "갑자기",
+      "form": null,
+      "synonyms": [
+        "all at once",
+        "abruptly"
+      ],
+      "ipa": "/ˈsʌdənli/"
+    },
+    "mercury": {
+      "lemma": "Mercury",
+      "pos": "proper-noun",
+      "ko": "머큐리 (로마 신화에서 신들의 심부름꾼)",
+      "form": null,
+      "ipa": "/ˈmɜːrkjəri/"
+    },
+    "appeared": {
+      "lemma": "appear",
+      "pos": "verb",
+      "ko": "나타났다",
+      "form": "과거형",
+      "synonyms": [
+        "showed up",
+        "emerged"
+      ],
+      "ipa": "/əˈpɪrd/"
+    },
+    "belaboured": {
+      "lemma": "belabour",
+      "pos": "verb",
+      "ko": "마구 때렸다",
+      "form": "과거형",
+      "synonyms": [
+        "beat",
+        "thrashed"
+      ],
+      "ipa": "/bɪˈleɪbərd/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "his": {
+      "lemma": "he",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": "소유격",
+      "ipa": "/hɪz/"
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "noun",
+      "ko": "지팡이",
+      "form": null,
+      "synonyms": [
+        "stick",
+        "rod"
+      ],
+      "ipa": "/stæf/"
+    },
+    "saying": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하면서",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "speaking"
+      ],
+      "ipa": "/ˈseɪɪŋ/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "했다",
+      "form": "과거형",
+      "synonyms": [
+        "acted"
+      ],
+      "ipa": "/dɪd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게",
+      "form": null,
+      "synonyms": [
+        "thus"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "villain": {
+      "lemma": "villain",
+      "pos": "noun",
+      "ko": "악당",
+      "form": null,
+      "synonyms": [
+        "scoundrel",
+        "rogue"
+      ],
+      "ipa": "/ˈvɪlən/"
+    },
+    "where's": {
+      "lemma": "where",
+      "pos": "adverb",
+      "ko": "~은 어디 있느냐",
+      "form": "줄임말(where is)",
+      "ipa": "/wɛrz/"
+    },
+    "your": {
+      "lemma": "you",
+      "pos": "determiner",
+      "ko": "너의, 당신의",
+      "form": "소유격",
+      "ipa": "/jɔːr/"
+    },
+    "nice": {
+      "lemma": "nice",
+      "pos": "adjective",
+      "ko": "훌륭한, 섬세한 (여기서는 비꼬는 말)",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "delicate"
+      ],
+      "ipa": "/naɪs/"
+    },
+    "sense": {
+      "lemma": "sense",
+      "pos": "noun",
+      "ko": "감각, 의식",
+      "form": null,
+      "synonyms": [
+        "feeling",
+        "awareness"
+      ],
+      "ipa": "/sɛns/"
+    },
+    "justice": {
+      "lemma": "justice",
+      "pos": "noun",
+      "ko": "정의, 공정함",
+      "form": null,
+      "synonyms": [
+        "fairness"
+      ],
+      "ipa": "/ˈdʒʌstəs/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "지금, 이제",
+      "form": null,
+      "synonyms": [
+        "at present"
+      ],
+      "ipa": "/naʊ/"
+    }
+  }
+}
