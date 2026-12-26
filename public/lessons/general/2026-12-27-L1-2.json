@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-27-L1-2",
+  "date": "2026-12-27",
+  "level": 1,
+  "title": "The Man and His Two Sweethearts",
+  "titleKo": "한 남자와 두 애인",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_seven_librivox/fables_07_19_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_seven_librivox/fables_07_19_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-7-fables-151-175/",
+    "reader": "Gail",
+    "durationSec": 74,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 07, 19번 트랙(전체 169번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 106,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "머리가 희끗희끗해지기 시작한 중년 남자에게 애인이 둘 있었는데, 한 명은 나이 든 여자였고 한 명은 젊은 여자였다. 둘 중 나이 든 쪽은 자기보다 훨씬 젊어 보이는 애인을 두는 것이 싫었다. 그래서 그가 만나러 올 때마다, 그를 늙어 보이게 하려고 머리에서 검은 머리카락을 뽑곤 했다. 반면에 젊은 쪽은 그가 자기보다 훨씬 늙어 보이는 것이 싫어서, 그를 젊어 보이게 하려고 틈만 나면 흰 머리카락을 뽑았다. 둘이서 그러는 사이에 그의 머리에는 머리카락이 한 올도 남지 않았고, 그는 완전히 대머리가 되고 말았다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Man of middle age, whose hair was turning grey, had two Sweethearts, an old woman and a young one.",
+      "ko": "머리가 희끗희끗해지기 시작한 중년 남자에게 애인이 둘 있었는데, 한 명은 나이 든 여자였고 한 명은 젊은 여자였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "The elder of the two didn't like having a lover who looked so much younger than herself; so, whenever he came to see her, she used to pull the dark hairs out of his head to make him look old.",
+      "ko": "둘 중 나이 든 쪽은 자기보다 훨씬 젊어 보이는 애인을 두는 것이 싫었다. 그래서 그가 만나러 올 때마다, 그를 늙어 보이게 하려고 머리에서 검은 머리카락을 뽑곤 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "The younger, on the other hand, didn't like him to look so much older than herself, and took every opportunity of pulling out the grey hairs, to make him look young.",
+      "ko": "반면에 젊은 쪽은 그가 자기보다 훨씬 늙어 보이는 것이 싫어서, 그를 젊어 보이게 하려고 틈만 나면 흰 머리카락을 뽑았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "Between them, they left not a hair in his head, and he became perfectly bald.",
+      "ko": "둘이서 그러는 사이에 그의 머리에는 머리카락이 한 올도 남지 않았고, 그는 완전히 대머리가 되고 말았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "middle age",
+      "pos": "phrase",
+      "meaningKo": "중년",
+      "ipa": "/ˌmɪdl ˈeɪdʒ/",
+      "synonyms": [
+        "midlife"
+      ],
+      "matchText": "middle age",
+      "sentenceId": "s1",
+      "example": {
+        "en": "He learned to swim in middle age.",
+        "ko": "그는 중년에 수영을 배웠다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "used to",
+      "pos": "phrase",
+      "meaningKo": "(예전에) ~하곤 했다",
+      "ipa": "/ˈjuːst tuː/",
+      "synonyms": [
+        "would"
+      ],
+      "matchText": "used to",
+      "sentenceId": "s2",
+      "example": {
+        "en": "I used to play here every day.",
+        "ko": "나는 매일 여기서 놀곤 했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "on the other hand",
+      "pos": "idiom",
+      "meaningKo": "반면에, 한편",
+      "ipa": "/ɑːn ði ˈʌðər hænd/",
+      "synonyms": [
+        "in contrast",
+        "however"
+      ],
+      "matchText": "on the other hand",
+      "sentenceId": "s3",
+      "example": {
+        "en": "Tom is loud. His sister, on the other hand, is quiet.",
+        "ko": "톰은 시끄럽다. 반면에 그의 여동생은 조용하다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "opportunity",
+      "pos": "noun",
+      "meaningKo": "기회",
+      "ipa": "/ˌɑːpərˈtuːnəti/",
+      "synonyms": [
+        "chance"
+      ],
+      "matchText": "opportunity",
+      "sentenceId": "s3",
+      "example": {
+        "en": "This is a good opportunity to learn.",
+        "ko": "이것은 배울 수 있는 좋은 기회이다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "bald",
+      "pos": "adjective",
+      "meaningKo": "대머리의",
+      "ipa": "/bɔːld/",
+      "synonyms": [
+        "hairless"
+      ],
+      "matchText": "bald",
+      "sentenceId": "s4",
+      "example": {
+        "en": "My uncle is bald, but he likes it.",
+        "ko": "우리 삼촌은 대머리이지만 그것을 좋아한다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "A Man",
+          "role": "S",
+          "sub": false,
+          "ko": "한 남자가"
+        },
+        {
+          "text": "of middle age,",
+          "role": "M",
+          "sub": false,
+          "ko": "중년의"
+        },
+        {
+          "text": "whose hair",
+          "role": "S",
+          "sub": true,
+          "ko": "그의 머리가"
+        },
+        {
+          "text": "was turning",
+          "role": "V",
+          "sub": true,
+          "ko": "변하고 있었다"
+        },
+        {
+          "text": "grey,",
+          "role": "C",
+          "sub": true,
+          "ko": "희끗희끗하게"
+        },
+        {
+          "text": "had",
+          "role": "V",
+          "sub": false,
+          "ko": "있었다(가지고 있었다)"
+        },
+        {
+          "text": "two Sweethearts,",
+          "role": "O",
+          "sub": false,
+          "ko": "두 애인이"
+        },
+        {
+          "text": "an old woman and a young one.",
+          "role": "O",
+          "sub": false,
+          "ko": "나이 든 여자와 젊은 여자"
+        }
+      ],
+      "skeleton": "A Man had two Sweethearts",
+      "explanation": "주어 A Man과 동사 had 사이에 설명이 길게 끼어 있다. whose hair was turning grey는 남자를 설명하는 말이다. 마지막 부분은 two Sweethearts가 누구인지 다시 풀어 준다. one은 woman을 대신한다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "Between them,",
+          "role": "M",
+          "sub": false,
+          "ko": "둘이서"
+        },
+        {
+          "text": "they",
+          "role": "S",
+          "sub": false,
+          "ko": "그들은"
+        },
+        {
+          "text": "left",
+          "role": "V",
+          "sub": false,
+          "ko": "남겼다"
+        },
+        {
+          "text": "not a hair",
+          "role": "O",
+          "sub": false,
+          "ko": "머리카락 한 올도 ~않게"
+        },
+        {
+          "text": "in his head,",
+          "role": "M",
+          "sub": false,
+          "ko": "그의 머리에"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "became",
+          "role": "V",
+          "sub": false,
+          "ko": "되었다"
+        },
+        {
+          "text": "perfectly bald.",
+          "role": "C",
+          "sub": false,
+          "ko": "완전히 대머리가"
+        }
+      ],
+      "skeleton": "they left not a hair / he became bald",
+      "explanation": "두 문장이 and로 이어져 있다. not a hair는 \"한 올도 없는\"이라는 강한 표현이다. became 뒤의 bald는 그가 어떤 상태가 되었는지 알려 주는 보어이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "used to + 동사원형 = ~하곤 했다",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "used to pull"
+      ],
+      "explanation": "예전에 자주 하던 일을 말할 때 쓴다. 지금은 그렇지 않다는 느낌이 있다.",
+      "example": {
+        "en": "We used to walk to school.",
+        "ko": "우리는 학교에 걸어 다니곤 했다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "make + 누구 + 동사원형 = ~하게 만들다",
+      "tags": [
+        "어순",
+        "to부정사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "to make him look old"
+      ],
+      "explanation": "make 뒤에 him이 오고, 그다음에 동사의 원래 모양 look이 온다. 맨 앞의 to는 \"~하려고\"라는 목적을 나타낸다.",
+      "example": {
+        "en": "This hat makes me look tall.",
+        "ko": "이 모자는 나를 키가 커 보이게 한다."
+      },
+      "note": "3번 문장의 to make him look young도 같은 모양이다."
+    },
+    {
+      "id": "g3",
+      "title": "비교급 + than = ~보다 더 …한",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "so much older than herself"
+      ],
+      "explanation": "older는 \"더 나이 든\", than은 \"~보다\"이다. much는 비교급 앞에서 \"훨씬\"이라는 뜻으로 힘을 준다.",
+      "example": {
+        "en": "My brother is much taller than me.",
+        "ko": "형은 나보다 훨씬 더 크다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "synonyms": [
+        "person"
+      ],
+      "ipa": "/mæn/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중에서",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "middle": {
+      "lemma": "middle",
+      "pos": "adjective",
+      "ko": "중간의, 중년의",
+      "form": null,
+      "synonyms": [
+        "mid"
+      ],
+      "ipa": "/ˈmɪdəl/"
+    },
+    "age": {
+      "lemma": "age",
+      "pos": "noun",
+      "ko": "나이",
+      "form": null,
+      "synonyms": [
+        "years"
+      ],
+      "ipa": "/eɪdʒ/"
+    },
+    "whose": {
+      "lemma": "whose",
+      "pos": "determiner",
+      "ko": "그의 ~가 …한 (소유 관계사)",
+      "form": null,
+      "ipa": "/huːz/"
+    },
+    "hair": {
+      "lemma": "hair",
+      "pos": "noun",
+      "ko": "머리카락",
+      "form": null,
+      "synonyms": [
+        "locks"
+      ],
+      "ipa": "/hɛr/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "turning": {
+      "lemma": "turn",
+      "pos": "verb",
+      "ko": "~하게 변하는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "becoming"
+      ],
+      "ipa": "/ˈtɜːrnɪŋ/"
+    },
+    "grey": {
+      "lemma": "grey",
+      "pos": "adjective",
+      "ko": "회색의, (머리가) 희끗한",
+      "form": null,
+      "synonyms": [
+        "silver"
+      ],
+      "ipa": "/ɡreɪ/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "possessed"
+      ],
+      "ipa": "/hæd/"
+    },
+    "two": {
+      "lemma": "two",
+      "pos": "number",
+      "ko": "둘, 두",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "sweethearts": {
+      "lemma": "sweetheart",
+      "pos": "noun",
+      "ko": "애인들",
+      "form": "복수형",
+      "synonyms": [
+        "lovers"
+      ],
+      "ipa": "/ˈswiːtˌhɑːrts/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사, 모음 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "나이 든, 늙은",
+      "form": null,
+      "synonyms": [
+        "aged",
+        "elderly"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "woman": {
+      "lemma": "woman",
+      "pos": "noun",
+      "ko": "여자",
+      "form": null,
+      "synonyms": [
+        "lady"
+      ],
+      "ipa": "/ˈwʊmən/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "젊은",
+      "form": null,
+      "synonyms": [
+        "youthful"
+      ],
+      "ipa": "/jʌŋ/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "~인 사람 (woman 대신)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "elder": {
+      "lemma": "elder",
+      "pos": "noun",
+      "ko": "나이가 더 많은 사람",
+      "form": null,
+      "synonyms": [
+        "older one"
+      ],
+      "ipa": "/ˈɛldər/"
+    },
+    "didn't": {
+      "lemma": "did not",
+      "pos": "auxiliary",
+      "ko": "~하지 않았다",
+      "form": "줄임말",
+      "ipa": "/ˈdɪdənt/"
+    },
+    "like": {
+      "lemma": "like",
+      "pos": "verb",
+      "ko": "좋아하다",
+      "form": null,
+      "synonyms": [
+        "enjoy"
+      ],
+      "ipa": "/laɪk/"
+    },
+    "having": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "두는 것, 가지는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "keeping"
+      ],
+      "ipa": "/ˈhævɪŋ/"
+    },
+    "lover": {
+      "lemma": "lover",
+      "pos": "noun",
+      "ko": "애인",
+      "form": null,
+      "synonyms": [
+        "sweetheart"
+      ],
+      "ipa": "/ˈlʌvər/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람을 꾸미는 관계사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "looked": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "~해 보였다",
+      "form": "과거형",
+      "synonyms": [
+        "seemed",
+        "appeared"
+      ],
+      "ipa": "/lʊkt/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게, 매우 / 그래서",
+      "form": null,
+      "synonyms": [
+        "very"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "adverb",
+      "ko": "훨씬",
+      "form": null,
+      "synonyms": [
+        "far"
+      ],
+      "ipa": "/mʌtʃ/"
+    },
+    "younger": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "더 젊은 (사람)",
+      "form": "비교급",
+      "synonyms": [
+        "more youthful"
+      ],
+      "ipa": "/ˈjʌŋɡər/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "herself": {
+      "lemma": "herself",
+      "pos": "pronoun",
+      "ko": "그녀 자신",
+      "form": null,
+      "ipa": "/hərˈsɛlf/"
+    },
+    "whenever": {
+      "lemma": "whenever",
+      "pos": "conjunction",
+      "ko": "~할 때마다",
+      "form": null,
+      "ipa": "/wɛˈnɛvər/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게 / (동사 앞) ~하기, ~하려고",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "만나다, 보다",
+      "form": null,
+      "synonyms": [
+        "visit",
+        "meet"
+      ],
+      "ipa": "/siː/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의 / 그녀를",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "used": {
+      "lemma": "used",
+      "pos": "auxiliary",
+      "ko": "(used to) ~하곤 했다",
+      "form": null,
+      "ipa": "/juːst/"
+    },
+    "pull": {
+      "lemma": "pull",
+      "pos": "verb",
+      "ko": "뽑다, 잡아당기다",
+      "form": null,
+      "synonyms": [
+        "pluck"
+      ],
+      "ipa": "/pʊl/"
+    },
+    "dark": {
+      "lemma": "dark",
+      "pos": "adjective",
+      "ko": "짙은 색의, 검은",
+      "form": null,
+      "synonyms": [
+        "black"
+      ],
+      "ipa": "/dɑːrk/"
+    },
+    "hairs": {
+      "lemma": "hair",
+      "pos": "noun",
+      "ko": "머리카락들",
+      "form": "복수형",
+      "synonyms": [
+        "strands"
+      ],
+      "ipa": "/hɛrz/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "head": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리",
+      "form": null,
+      "ipa": "/hɛd/"
+    },
+    "make": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "~하게 만들다",
+      "form": null,
+      "synonyms": [
+        "cause"
+      ],
+      "ipa": "/meɪk/"
+    },
+    "him": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": "목적격",
+      "ipa": "/hɪm/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "~해 보이다",
+      "form": null,
+      "synonyms": [
+        "seem",
+        "appear"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에, ~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "other": {
+      "lemma": "other",
+      "pos": "adjective",
+      "ko": "다른",
+      "form": null,
+      "synonyms": [
+        "opposite"
+      ],
+      "ipa": "/ˈʌðər/"
+    },
+    "hand": {
+      "lemma": "hand",
+      "pos": "noun",
+      "ko": "손, (비교하는) 한쪽 면",
+      "form": null,
+      "synonyms": [
+        "side"
+      ],
+      "ipa": "/hænd/"
+    },
+    "older": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "더 나이 든",
+      "form": "비교급",
+      "synonyms": [
+        "more aged"
+      ],
+      "ipa": "/ˈoʊldər/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(기회를) 잡았다",
+      "form": "과거형",
+      "synonyms": [
+        "seized"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "opportunity": {
+      "lemma": "opportunity",
+      "pos": "noun",
+      "ko": "기회",
+      "form": null,
+      "synonyms": [
+        "chance"
+      ],
+      "ipa": "/ˌɑːpərˈtuːnəti/"
+    },
+    "pulling": {
+      "lemma": "pull",
+      "pos": "verb",
+      "ko": "뽑는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "plucking"
+      ],
+      "ipa": "/ˈpʊlɪŋ/"
+    },
+    "between": {
+      "lemma": "between",
+      "pos": "preposition",
+      "ko": "~ 사이에, 둘이 합쳐",
+      "form": null,
+      "ipa": "/bɪˈtwiːn/"
+    },
+    "them": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들을, 그들에게",
+      "form": "목적격",
+      "ipa": "/ðɛm/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "남겼다",
+      "form": "과거형",
+      "synonyms": [
+        "kept"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "became": {
+      "lemma": "become",
+      "pos": "verb",
+      "ko": "~이 되었다",
+      "form": "과거형",
+      "synonyms": [
+        "turned",
+        "grew"
+      ],
+      "ipa": "/bɪˈkeɪm/"
+    },
+    "perfectly": {
+      "lemma": "perfectly",
+      "pos": "adverb",
+      "ko": "완전히",
+      "form": null,
+      "synonyms": [
+        "completely",
+        "totally"
+      ],
+      "ipa": "/ˈpɜːrfəktli/"
+    },
+    "bald": {
+      "lemma": "bald",
+      "pos": "adjective",
+      "ko": "대머리의",
+      "form": null,
+      "synonyms": [
+        "hairless"
+      ],
+      "ipa": "/bɔːld/"
+    }
+  }
+}
