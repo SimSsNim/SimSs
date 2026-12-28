@@ -1,0 +1,990 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-29-L1-3",
+  "date": "2026-12-29",
+  "level": 1,
+  "title": "The Witch",
+  "titleKo": "마녀",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_eleven_librivox/fables_11_10_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_eleven_librivox/fables_11_10_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-11-fables-251-275/",
+    "reader": "David Barnes",
+    "durationSec": 80,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 11, 10번 트랙(전체 260번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 112,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "한 마녀가 주문을 써서 신들의 분노를 막을 수 있다고 주장했는데, 그 비법은 자기만 안다는 것이었다. 그래서 그녀는 장사가 아주 잘되어 넉넉하게 먹고살았다. 그러나 어떤 사람들이 그녀를 흑마술을 쓴다고 고발하여 재판관들 앞으로 끌고 갔고, 악마와 거래한 죄로 처형해야 한다고 요구했다. 그녀는 유죄 판결을 받고 사형을 선고받았다. 그녀가 피고석을 떠날 때 재판관 한 사람이 그녀에게 말했다. \"너는 신들의 분노를 막을 수 있다고 한다. 그렇다면 어째서 인간들의 적개심은 누그러뜨리지 못했느냐?\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Witch professed to be able to avert the anger of the gods by means of charms, of which she alone possessed the secret; and she drove a brisk trade, and made a fat livelihood out of it.",
+      "ko": "한 마녀가 주문을 써서 신들의 분노를 막을 수 있다고 주장했는데, 그 비법은 자기만 안다는 것이었다. 그래서 그녀는 장사가 아주 잘되어 넉넉하게 먹고살았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "But certain persons accused her of black magic and carried her before the judges, and demanded that she should be put to death for dealings with the Devil.",
+      "ko": "그러나 어떤 사람들이 그녀를 흑마술을 쓴다고 고발하여 재판관들 앞으로 끌고 갔고, 악마와 거래한 죄로 처형해야 한다고 요구했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "She was found guilty and condemned to death: and one of the judges said to her as she was leaving the dock, \"You say you can avert the anger of the gods.",
+      "ko": "그녀는 유죄 판결을 받고 사형을 선고받았다. 그녀가 피고석을 떠날 때 재판관 한 사람이 그녀에게 말했다. \"너는 신들의 분노를 막을 수 있다고 한다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "How comes it, then, that you have failed to disarm the enmity of men?\"",
+      "ko": "그렇다면 어째서 인간들의 적개심은 누그러뜨리지 못했느냐?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "avert",
+      "pos": "verb",
+      "meaningKo": "막다, 피하게 하다",
+      "ipa": "/əˈvɜːrt/",
+      "synonyms": [
+        "prevent",
+        "ward off"
+      ],
+      "matchText": "avert",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The driver averted an accident.",
+        "ko": "운전자는 사고를 막았다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "by means of",
+      "pos": "phrase",
+      "meaningKo": "~을 써서, ~으로",
+      "ipa": "/baɪ miːnz əv/",
+      "synonyms": [
+        "by using",
+        "through"
+      ],
+      "matchText": "by means of",
+      "sentenceId": "s1",
+      "example": {
+        "en": "They crossed the river by means of a boat.",
+        "ko": "그들은 배를 이용해 강을 건넜다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "livelihood",
+      "pos": "noun",
+      "meaningKo": "생계, 먹고살 수단",
+      "ipa": "/ˈlaɪvlihʊd/",
+      "synonyms": [
+        "living",
+        "income"
+      ],
+      "matchText": "livelihood",
+      "sentenceId": "s1",
+      "example": {
+        "en": "Fishing is his livelihood.",
+        "ko": "고기잡이가 그의 생계 수단이다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "accuse A of B",
+      "pos": "phrase",
+      "meaningKo": "A를 B로 고발하다, 비난하다",
+      "ipa": "/əˈkjuːz əv/",
+      "synonyms": [
+        "charge with",
+        "blame for"
+      ],
+      "matchText": "accused her of",
+      "sentenceId": "s2",
+      "example": {
+        "en": "They accused him of lying.",
+        "ko": "그들은 그가 거짓말을 했다고 비난했다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "enmity",
+      "pos": "noun",
+      "meaningKo": "적개심, 증오",
+      "ipa": "/ˈenməti/",
+      "synonyms": [
+        "hatred",
+        "hostility"
+      ],
+      "matchText": "enmity",
+      "sentenceId": "s4",
+      "example": {
+        "en": "There was enmity between the two families.",
+        "ko": "두 집안 사이에는 적개심이 있었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "certain persons",
+          "role": "S",
+          "sub": false,
+          "ko": "어떤 사람들이"
+        },
+        {
+          "text": "accused",
+          "role": "V",
+          "sub": false,
+          "ko": "고발했다"
+        },
+        {
+          "text": "her",
+          "role": "O",
+          "sub": false,
+          "ko": "그녀를"
+        },
+        {
+          "text": "of black magic",
+          "role": "M",
+          "sub": false,
+          "ko": "흑마술을 쓴다고"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "carried",
+          "role": "V",
+          "sub": false,
+          "ko": "끌고 갔다"
+        },
+        {
+          "text": "her",
+          "role": "O",
+          "sub": false,
+          "ko": "그녀를"
+        },
+        {
+          "text": "before the judges,",
+          "role": "M",
+          "sub": false,
+          "ko": "재판관들 앞으로"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "demanded",
+          "role": "V",
+          "sub": false,
+          "ko": "요구했다"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~라고"
+        },
+        {
+          "text": "she",
+          "role": "S",
+          "sub": true,
+          "ko": "그녀가"
+        },
+        {
+          "text": "should be put",
+          "role": "V",
+          "sub": true,
+          "ko": "놓여야 한다"
+        },
+        {
+          "text": "to death",
+          "role": "M",
+          "sub": true,
+          "ko": "죽음에 (처형되어야)"
+        },
+        {
+          "text": "for dealings with the Devil.",
+          "role": "M",
+          "sub": true,
+          "ko": "악마와 거래한 죄로"
+        }
+      ],
+      "skeleton": "certain persons accused ~, and carried ~, and demanded (that ~)",
+      "explanation": "주어 certain persons 하나에 동사 accused, carried, demanded 세 개가 이어진다. that 이하는 demanded의 목적어로, 요구한 내용을 말한다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "How",
+          "role": "M",
+          "sub": false,
+          "ko": "어떻게"
+        },
+        {
+          "text": "comes",
+          "role": "V",
+          "sub": false,
+          "ko": "일어나는가"
+        },
+        {
+          "text": "it,",
+          "role": "S",
+          "sub": false,
+          "ko": "그것이"
+        },
+        {
+          "text": "then,",
+          "role": "M",
+          "sub": false,
+          "ko": "그렇다면"
+        },
+        {
+          "text": "that",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~라는 것이"
+        },
+        {
+          "text": "you",
+          "role": "S",
+          "sub": true,
+          "ko": "네가"
+        },
+        {
+          "text": "have failed",
+          "role": "V",
+          "sub": true,
+          "ko": "실패했다"
+        },
+        {
+          "text": "to disarm",
+          "role": "O",
+          "sub": true,
+          "ko": "누그러뜨리는 것을"
+        },
+        {
+          "text": "the enmity of men?\"",
+          "role": "O",
+          "sub": true,
+          "ko": "인간들의 적개심을"
+        }
+      ],
+      "skeleton": "How comes it that you have failed ~?",
+      "explanation": "How comes it that ~?은 \"어째서 ~인가?\"라는 옛 표현이다. it은 뒤의 that절을 대신하는 주어이고, the enmity of men은 to disarm의 목적어이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "be able to + 동사원형",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "be able to avert"
+      ],
+      "explanation": "\"~할 수 있다\"는 뜻으로 can과 같다. 앞에 to가 있어 can을 쓸 수 없으므로 be able to를 썼다.",
+      "example": {
+        "en": "I want to be able to swim.",
+        "ko": "나는 수영할 수 있게 되고 싶다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "수동태 be + 과거분사",
+      "tags": [
+        "수동태"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "was found guilty",
+        "condemned to death"
+      ],
+      "explanation": "마녀가 판결을 내린 것이 아니라 \"받은\" 것이므로 수동태를 썼다. condemned 앞에는 was가 생략되었다.",
+      "example": {
+        "en": "He was found guilty by the judge.",
+        "ko": "그는 판사에게 유죄 판결을 받았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "fail to + 동사원형",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "failed to disarm"
+      ],
+      "explanation": "\"~하지 못하다\"라는 뜻이다. fail 뒤에는 to부정사가 온다.",
+      "example": {
+        "en": "She failed to catch the bus.",
+        "ko": "그녀는 버스를 타지 못했다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "witch": {
+      "lemma": "witch",
+      "pos": "noun",
+      "ko": "마녀, 여자 마법사",
+      "synonyms": [
+        "sorceress",
+        "enchantress"
+      ],
+      "ipa": "/wɪtʃ/"
+    },
+    "professed": {
+      "lemma": "profess",
+      "pos": "verb",
+      "ko": "(~할 수 있다고) 주장했다, 자처했다",
+      "form": "과거형",
+      "synonyms": [
+        "claimed",
+        "declared"
+      ],
+      "ipa": "/prəˈfɛst/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~에; (to부정사) ~하는 것",
+      "ipa": "/tuː/"
+    },
+    "be": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다; (수동태) ~되다",
+      "ipa": "/biː/"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "ko": "(be able to) ~할 수 있는",
+      "form": null,
+      "synonyms": [
+        "capable"
+      ],
+      "ipa": "/ˈeɪbəl/"
+    },
+    "avert": {
+      "lemma": "avert",
+      "pos": "verb",
+      "ko": "막다, 피하게 하다",
+      "synonyms": [
+        "prevent",
+        "ward off"
+      ],
+      "ipa": "/əˈvɜːrt/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "anger": {
+      "lemma": "anger",
+      "pos": "noun",
+      "ko": "분노",
+      "form": null,
+      "synonyms": [
+        "rage",
+        "fury"
+      ],
+      "ipa": "/ˈæŋɡər/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "gods": {
+      "lemma": "god",
+      "pos": "noun",
+      "ko": "신",
+      "form": "복수형",
+      "synonyms": [
+        "deities"
+      ],
+      "ipa": "/ɡɑːdz/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "(by means of) ~으로, ~에 의해",
+      "ipa": "/baɪ/"
+    },
+    "means": {
+      "lemma": "means",
+      "pos": "noun",
+      "ko": "수단 (by means of: ~을 써서)",
+      "synonyms": [
+        "way",
+        "method"
+      ],
+      "ipa": "/miːnz/"
+    },
+    "charms": {
+      "lemma": "charm",
+      "pos": "noun",
+      "ko": "주문, 부적",
+      "form": "복수형",
+      "synonyms": [
+        "spells"
+      ],
+      "ipa": "/tʃɑːrmz/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "pronoun",
+      "ko": "(관계대명사) 그것",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "alone": {
+      "lemma": "alone",
+      "pos": "adverb",
+      "ko": "오직 ~만",
+      "synonyms": [
+        "only",
+        "solely"
+      ],
+      "ipa": "/əˈloʊn/"
+    },
+    "possessed": {
+      "lemma": "possess",
+      "pos": "verb",
+      "ko": "가지고 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "had",
+        "owned"
+      ],
+      "ipa": "/pəˈzɛst/"
+    },
+    "secret": {
+      "lemma": "secret",
+      "pos": "noun",
+      "ko": "비밀, 비법",
+      "synonyms": [
+        "key",
+        "mystery"
+      ],
+      "ipa": "/ˈsiːkrət/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "drove": {
+      "lemma": "drive",
+      "pos": "verb",
+      "ko": "(drive a trade) 장사를 했다",
+      "form": "과거형",
+      "synonyms": [
+        "carried on",
+        "ran"
+      ],
+      "ipa": "/droʊv/"
+    },
+    "brisk": {
+      "lemma": "brisk",
+      "pos": "adjective",
+      "ko": "활발한, 잘되는",
+      "synonyms": [
+        "busy",
+        "lively"
+      ],
+      "ipa": "/brɪsk/"
+    },
+    "trade": {
+      "lemma": "trade",
+      "pos": "noun",
+      "ko": "장사, 거래",
+      "synonyms": [
+        "business",
+        "commerce"
+      ],
+      "ipa": "/treɪd/"
+    },
+    "made": {
+      "lemma": "make",
+      "pos": "verb",
+      "ko": "벌었다",
+      "form": "과거형",
+      "synonyms": [
+        "earned",
+        "gained"
+      ],
+      "ipa": "/meɪd/"
+    },
+    "fat": {
+      "lemma": "fat",
+      "pos": "adjective",
+      "ko": "두둑한, 넉넉한",
+      "synonyms": [
+        "rich",
+        "profitable"
+      ],
+      "ipa": "/fæt/"
+    },
+    "livelihood": {
+      "lemma": "livelihood",
+      "pos": "noun",
+      "ko": "생계, 먹고살 수단",
+      "form": null,
+      "synonyms": [
+        "living",
+        "income"
+      ],
+      "ipa": "/ˈlaɪvliˌhʊd/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(out of) ~로부터, ~에서",
+      "ipa": "/aʊt/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "certain": {
+      "lemma": "certain",
+      "pos": "adjective",
+      "ko": "어떤, 어느",
+      "form": null,
+      "synonyms": [
+        "particular",
+        "some"
+      ],
+      "ipa": "/ˈsɜːrtən/"
+    },
+    "persons": {
+      "lemma": "person",
+      "pos": "noun",
+      "ko": "사람들",
+      "form": "복수형",
+      "synonyms": [
+        "people",
+        "individuals"
+      ],
+      "ipa": "/ˈpɜːrsənz/"
+    },
+    "accused": {
+      "lemma": "accuse",
+      "pos": "verb",
+      "ko": "(accuse A of B) B로 고발했다",
+      "form": "과거형",
+      "synonyms": [
+        "charged",
+        "blamed"
+      ],
+      "ipa": "/əˈkjuːzd/"
+    },
+    "her": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀를, 그녀에게",
+      "form": "목적격",
+      "ipa": "/hɜːr/"
+    },
+    "black": {
+      "lemma": "black",
+      "pos": "adjective",
+      "ko": "사악한; (black magic) 흑마술",
+      "synonyms": [
+        "evil",
+        "wicked"
+      ],
+      "ipa": "/blæk/"
+    },
+    "magic": {
+      "lemma": "magic",
+      "pos": "noun",
+      "ko": "마법",
+      "synonyms": [
+        "witchcraft",
+        "sorcery"
+      ],
+      "ipa": "/ˈmædʒɪk/"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "끌고 갔다, 데려갔다",
+      "form": "과거형",
+      "synonyms": [
+        "took",
+        "brought"
+      ],
+      "ipa": "/ˈkɛrid/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "preposition",
+      "ko": "~ 앞으로",
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "judges": {
+      "lemma": "judge",
+      "pos": "noun",
+      "ko": "재판관, 판사",
+      "form": "복수형",
+      "synonyms": [
+        "magistrates"
+      ],
+      "ipa": "/ˈdʒʌdʒɪz/"
+    },
+    "demanded": {
+      "lemma": "demand",
+      "pos": "verb",
+      "ko": "요구했다",
+      "form": "과거형",
+      "synonyms": [
+        "insisted",
+        "called for"
+      ],
+      "ipa": "/dɪˈmændəd/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라고, ~라는 것",
+      "ipa": "/ðæt/"
+    },
+    "should": {
+      "lemma": "should",
+      "pos": "auxiliary",
+      "ko": "~해야 한다",
+      "form": null,
+      "ipa": "/ʃʊd/"
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "(put to death) 처형하다",
+      "form": "과거분사",
+      "synonyms": [
+        "executed"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "death": {
+      "lemma": "death",
+      "pos": "noun",
+      "ko": "죽음",
+      "form": null,
+      "synonyms": [
+        "end",
+        "demise"
+      ],
+      "ipa": "/dɛθ/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~ 때문에, ~의 이유로",
+      "ipa": "/fɔːr/"
+    },
+    "dealings": {
+      "lemma": "dealing",
+      "pos": "noun",
+      "ko": "거래, 관계",
+      "form": "복수형",
+      "synonyms": [
+        "relations",
+        "business"
+      ],
+      "ipa": "/ˈdiːlɪŋz/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "devil": {
+      "lemma": "devil",
+      "pos": "noun",
+      "ko": "악마",
+      "synonyms": [
+        "demon",
+        "Satan"
+      ],
+      "ipa": "/ˈdɛvəl/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~이었다, (수동·진행) ~되었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "found": {
+      "lemma": "find",
+      "pos": "verb",
+      "ko": "(유죄라고) 판결했다",
+      "form": "과거분사",
+      "synonyms": [
+        "judged",
+        "declared"
+      ],
+      "ipa": "/faʊnd/"
+    },
+    "guilty": {
+      "lemma": "guilty",
+      "pos": "adjective",
+      "ko": "유죄의",
+      "synonyms": [
+        "convicted",
+        "to blame"
+      ],
+      "ipa": "/ˈɡɪlti/"
+    },
+    "condemned": {
+      "lemma": "condemn",
+      "pos": "verb",
+      "ko": "(형을) 선고했다",
+      "form": "과거분사",
+      "synonyms": [
+        "sentenced",
+        "doomed"
+      ],
+      "ipa": "/kənˈdɛmd/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "pronoun",
+      "ko": "(one of) ~ 중 한 사람",
+      "ipa": "/wʌn/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "as": {
+      "lemma": "as",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "ipa": "/æz/"
+    },
+    "leaving": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "떠나는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "departing",
+        "exiting"
+      ],
+      "ipa": "/ˈliːvɪŋ/"
+    },
+    "dock": {
+      "lemma": "dock",
+      "pos": "noun",
+      "ko": "(법정의) 피고석",
+      "synonyms": [
+        "prisoner's box"
+      ],
+      "ipa": "/dɑːk/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "say": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하다",
+      "form": null,
+      "synonyms": [
+        "tell",
+        "speak"
+      ],
+      "ipa": "/seɪ/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "(how comes it that) 어째서",
+      "ipa": "/haʊ/"
+    },
+    "comes": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "(how comes it) ~하게 되다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "happens"
+      ],
+      "ipa": "/kʌmz/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그렇다면",
+      "ipa": "/ðɛn/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(have + p.p.) 현재완료",
+      "ipa": "/hæv/"
+    },
+    "failed": {
+      "lemma": "fail",
+      "pos": "verb",
+      "ko": "~하지 못했다, 실패했다",
+      "form": "과거분사",
+      "synonyms": [
+        "been unable"
+      ],
+      "ipa": "/feɪld/"
+    },
+    "disarm": {
+      "lemma": "disarm",
+      "pos": "verb",
+      "ko": "(적의·분노를) 누그러뜨리다",
+      "synonyms": [
+        "soften",
+        "calm"
+      ],
+      "ipa": "/dɪˈsɑːrm/"
+    },
+    "enmity": {
+      "lemma": "enmity",
+      "pos": "noun",
+      "ko": "적개심, 증오",
+      "synonyms": [
+        "hatred",
+        "hostility"
+      ],
+      "ipa": "/ˈɛnməti/"
+    },
+    "men": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "사람들, 인간들",
+      "form": "복수형",
+      "synonyms": [
+        "people",
+        "humans"
+      ],
+      "ipa": "/mɛn/"
+    }
+  }
+}
