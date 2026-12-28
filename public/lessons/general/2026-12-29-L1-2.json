@@ -1,0 +1,998 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-29-L1-2",
+  "date": "2026-12-29",
+  "level": 1,
+  "title": "Three Men of Gotham",
+  "titleKo": "고담의 세 사람",
+  "genre": "short-story",
+  "tags": [
+    "James Baldwin",
+    "legend"
+  ],
+  "source": {
+    "work": "Fifty Famous Stories Retold (Three Men of Gotham)",
+    "author": "James Baldwin",
+    "translator": null,
+    "year": 1896,
+    "edition": "Project Gutenberg #18442",
+    "url": "https://www.gutenberg.org/ebooks/18442",
+    "license": "public-domain",
+    "excerptNote": "'\"Ah, you foolish fellows!\" he cried.'부터 끝까지(앞부분 생략). 앞 이야기: 고담 마을의 호지와 피터가 다리에서 만났다. 피터가 양을 사서 이 다리로 몰고 오겠다고 하자 호지는 안 된다고 했고, 둘은 있지도 않은 양을 두고 싸웠다. 그때 곡물 가루 자루를 말에 실은 다른 고담 사람이 지나가다 멈추어 말을 걸었다. 하이픈이 든 단어는 어린이용 음절 표시로 원문 그대로 둠. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/fifty_famous_stories_lc_librivox/fiftyfamous_10_baldwin.mp3",
+    "mp3Low": "https://archive.org/download/fifty_famous_stories_lc_librivox/fiftyfamous_10_baldwin_64kb.mp3",
+    "pageUrl": "https://librivox.org/fifty-famous-stories-retold-by-james-baldwin/",
+    "reader": "Laura Caldwell",
+    "durationSec": 142,
+    "startSec": 93,
+    "endSec": 137,
+    "note": "Fifty Famous Stories Retold 10번 트랙. 지문은 이야기의 일부이며 시작·끝 시각은 단어 수로 어림한 값"
+  },
+  "wordCount": 120,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "\"아, 이 어리석은 친구들아!\" 그가 외쳤다. \"자네들은 어쩌면 그렇게 지혜라는 걸 배울 줄 모르는지 이상하군. 이리 와, 피터. 내 자루를 어깨에 올리는 것 좀 도와주게.\""
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "피터는 그렇게 했고, 그 남자는 곡물 가루를 다리 옆쪽으로 날랐다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s4",
+        "s5"
+      ],
+      "ko": "\"이제 나를 보게.\" 그가 말했다. \"그리고 교훈을 하나 얻게나.\" 그러고는 자루 아가리를 열어 가루를 몽땅 강물에 쏟아부었다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "\"자, 이웃들.\" 그가 말했다. \"내 자루에 가루가 얼마나 들어 있는지 말할 수 있겠나?\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "\"하나도 없잖아!\" 호지와 피터가 함께 외쳤다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "\"맞았네.\" 그 남자가 말했다. \"그런데 여기 서서 아무것도 아닌 일로 다투는 자네들 머릿속에는, 내 자루 속의 가루만큼이나 분별이 없구먼!\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "\"Ah, you foolish fellows!\" he cried.",
+      "ko": "\"아, 이 어리석은 친구들아!\" 그가 외쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "\"It is strange that you will never learn wisdom.--Come here, Peter, and help me lay my sack on my shoul-der.\"",
+      "ko": "\"자네들은 어쩌면 그렇게 지혜라는 걸 배울 줄 모르는지 이상하군. 이리 와, 피터. 내 자루를 어깨에 올리는 것 좀 도와주게.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "Peter did so, and the man carried his meal to the side of the bridge.",
+      "ko": "피터는 그렇게 했고, 그 남자는 곡물 가루를 다리 옆쪽으로 날랐다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p3",
+      "en": "\"Now look at me,\" he said, \"and learn a lesson.\"",
+      "ko": "\"이제 나를 보게.\" 그가 말했다. \"그리고 교훈을 하나 얻게나.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p3",
+      "en": "And he opened the mouth of the sack, and poured all the meal into the river.",
+      "ko": "그러고는 자루 아가리를 열어 가루를 몽땅 강물에 쏟아부었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p4",
+      "en": "\"Now, neighbors,\" he said, \"can you tell how much meal is in my sack?\"",
+      "ko": "\"자, 이웃들.\" 그가 말했다. \"내 자루에 가루가 얼마나 들어 있는지 말할 수 있겠나?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p5",
+      "en": "\"There is none at all!\" cried Hodge and Peter together.",
+      "ko": "\"하나도 없잖아!\" 호지와 피터가 함께 외쳤다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p6",
+      "en": "\"You are right,\" said the man; \"and you that stand here and quarrel about nothing, have no more sense in your heads than I have meal in my sack!\"",
+      "ko": "\"맞았네.\" 그 남자가 말했다. \"그런데 여기 서서 아무것도 아닌 일로 다투는 자네들 머릿속에는, 내 자루 속의 가루만큼이나 분별이 없구먼!\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "wisdom",
+      "pos": "noun",
+      "meaningKo": "지혜",
+      "ipa": "/ˈwɪzdəm/",
+      "synonyms": [
+        "good sense",
+        "insight"
+      ],
+      "matchText": "wisdom",
+      "sentenceId": "s2",
+      "example": {
+        "en": "People came to her for her wisdom.",
+        "ko": "사람들은 지혜를 구하러 그녀를 찾아왔다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "meal",
+      "pos": "noun",
+      "meaningKo": "곡물 가루 (굵게 간 가루)",
+      "ipa": "/miːl/",
+      "synonyms": [
+        "flour",
+        "ground grain"
+      ],
+      "matchText": "meal",
+      "sentenceId": "s3",
+      "example": {
+        "en": "He made bread from meal and water.",
+        "ko": "그는 곡물 가루와 물로 빵을 만들었다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "pour",
+      "pos": "verb",
+      "meaningKo": "붓다, 쏟다",
+      "ipa": "/pɔːr/",
+      "synonyms": [
+        "empty",
+        "tip"
+      ],
+      "matchText": "poured",
+      "sentenceId": "s5",
+      "example": {
+        "en": "She poured the milk into a cup.",
+        "ko": "그녀는 우유를 컵에 부었다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "quarrel about",
+      "pos": "phrase",
+      "meaningKo": "~을 두고 다투다",
+      "ipa": "/ˈkwɔːrəl əˈbaʊt/",
+      "synonyms": [
+        "argue about",
+        "fight over"
+      ],
+      "matchText": "quarrel about",
+      "sentenceId": "s8",
+      "example": {
+        "en": "Don't quarrel about small things.",
+        "ko": "작은 일로 다투지 마라."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "sense",
+      "pos": "noun",
+      "meaningKo": "분별력, 지각",
+      "ipa": "/sens/",
+      "synonyms": [
+        "wisdom",
+        "judgment"
+      ],
+      "matchText": "sense",
+      "sentenceId": "s8",
+      "example": {
+        "en": "He had the sense to stay home.",
+        "ko": "그는 집에 머무를 만한 분별이 있었다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "Peter",
+          "role": "S",
+          "sub": false,
+          "ko": "피터는"
+        },
+        {
+          "text": "did",
+          "role": "V",
+          "sub": false,
+          "ko": "했다"
+        },
+        {
+          "text": "so,",
+          "role": "M",
+          "sub": false,
+          "ko": "그렇게"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "the man",
+          "role": "S",
+          "sub": false,
+          "ko": "그 남자는"
+        },
+        {
+          "text": "carried",
+          "role": "V",
+          "sub": false,
+          "ko": "날랐다"
+        },
+        {
+          "text": "his meal",
+          "role": "O",
+          "sub": false,
+          "ko": "자기 가루를"
+        },
+        {
+          "text": "to the side",
+          "role": "M",
+          "sub": false,
+          "ko": "옆쪽으로"
+        },
+        {
+          "text": "of the bridge.",
+          "role": "M",
+          "sub": false,
+          "ko": "다리의"
+        }
+      ],
+      "skeleton": "Peter did so, and the man carried his meal",
+      "explanation": "짧은 두 문장이 and로 이어져 있다. did so는 앞에서 부탁받은 일(자루 올리는 것을 돕기)을 했다는 뜻이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "And",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "opened",
+          "role": "V",
+          "sub": false,
+          "ko": "열었다"
+        },
+        {
+          "text": "the mouth of the sack,",
+          "role": "O",
+          "sub": false,
+          "ko": "자루의 아가리를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "poured",
+          "role": "V",
+          "sub": false,
+          "ko": "쏟아부었다"
+        },
+        {
+          "text": "all the meal",
+          "role": "O",
+          "sub": false,
+          "ko": "가루를 모두"
+        },
+        {
+          "text": "into the river.",
+          "role": "M",
+          "sub": false,
+          "ko": "강물 속으로"
+        }
+      ],
+      "skeleton": "he opened the mouth, and poured all the meal",
+      "explanation": "주어 he 하나에 동사 opened와 poured가 and로 이어진다. into the river는 \"어디로\" 쏟았는지 알려 준다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "help + 목적어 + 동사원형",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s2",
+      "highlight": [
+        "help me lay"
+      ],
+      "explanation": "help는 \"~가 …하는 것을 돕다\"라는 뜻으로, 목적어 뒤에 동사원형이나 to부정사를 쓴다.",
+      "example": {
+        "en": "Can you help me carry this box?",
+        "ko": "이 상자 나르는 것 좀 도와줄래?"
+      },
+      "note": "lay는 \"놓다\"로 뒤에 목적어(my sack)가 온다."
+    },
+    {
+      "id": "g2",
+      "title": "간접의문문: 의문사 + 주어 + 동사",
+      "tags": [
+        "어순"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "how much meal is in my sack"
+      ],
+      "explanation": "질문이 다른 문장 속에 들어간 모양이다. 여기서는 how much meal이 주어이므로 바로 뒤에 동사 is가 온다.",
+      "example": {
+        "en": "Tell me how many people are in the room.",
+        "ko": "방에 몇 명이 있는지 말해 줘."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "no more A than B",
+      "tags": [
+        "비교"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "no more sense in your heads than"
+      ],
+      "explanation": "\"B가 없는 것처럼 A도 없다\"는 뜻이다. 빈 자루에 가루가 없듯 머리에 분별도 없다는 놀림이다.",
+      "example": {
+        "en": "I have no more money than you have.",
+        "ko": "너에게 돈이 없듯이 나에게도 없다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "ah": {
+      "lemma": "ah",
+      "pos": "interjection",
+      "ko": "아",
+      "form": null,
+      "ipa": "/ɑː/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "foolish": {
+      "lemma": "foolish",
+      "pos": "adjective",
+      "ko": "어리석은",
+      "form": null,
+      "synonyms": [
+        "silly",
+        "stupid"
+      ],
+      "ipa": "/ˈfuːlɪʃ/"
+    },
+    "fellows": {
+      "lemma": "fellow",
+      "pos": "noun",
+      "ko": "녀석, 놈",
+      "form": "복수형",
+      "synonyms": [
+        "guys",
+        "chaps"
+      ],
+      "ipa": "/ˈfɛloʊz/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "cried": {
+      "lemma": "cry",
+      "pos": "verb",
+      "ko": "외쳤다",
+      "form": "과거형",
+      "synonyms": [
+        "shouted",
+        "exclaimed"
+      ],
+      "ipa": "/kraɪd/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "strange": {
+      "lemma": "strange",
+      "pos": "adjective",
+      "ko": "이상한",
+      "synonyms": [
+        "odd",
+        "peculiar"
+      ],
+      "ipa": "/streɪndʒ/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것; (you that) ~하는 (관계대명사)",
+      "ipa": "/ðæt/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "never": {
+      "lemma": "never",
+      "pos": "adverb",
+      "ko": "결코 ~ 않다",
+      "form": null,
+      "ipa": "/ˈnɛvər/"
+    },
+    "learn": {
+      "lemma": "learn",
+      "pos": "verb",
+      "ko": "배우다, 깨닫다",
+      "synonyms": [
+        "discover",
+        "understand"
+      ],
+      "ipa": "/lɜːrn/"
+    },
+    "wisdom": {
+      "lemma": "wisdom",
+      "pos": "noun",
+      "ko": "지혜",
+      "form": null,
+      "synonyms": [
+        "good sense",
+        "insight"
+      ],
+      "ipa": "/ˈwɪzdəm/"
+    },
+    "come": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "오다",
+      "synonyms": [
+        "approach",
+        "draw near"
+      ],
+      "ipa": "/kʌm/"
+    },
+    "here": {
+      "lemma": "here",
+      "pos": "adverb",
+      "ko": "여기에, 이리로",
+      "ipa": "/hiːr/"
+    },
+    "peter": {
+      "lemma": "Peter",
+      "pos": "proper-noun",
+      "ko": "피터 (고담 사람 이름)",
+      "ipa": "/ˈpiːtər/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "help": {
+      "lemma": "help",
+      "pos": "verb",
+      "ko": "돕다",
+      "synonyms": [
+        "assist",
+        "aid"
+      ],
+      "ipa": "/hɛlp/"
+    },
+    "me": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나를, 나에게",
+      "form": "목적격",
+      "ipa": "/miː/"
+    },
+    "lay": {
+      "lemma": "lay",
+      "pos": "verb",
+      "ko": "올려놓다, 놓다",
+      "synonyms": [
+        "place",
+        "put"
+      ],
+      "ipa": "/leɪ/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "sack": {
+      "lemma": "sack",
+      "pos": "noun",
+      "ko": "자루, 포대",
+      "synonyms": [
+        "bag"
+      ],
+      "ipa": "/sæk/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "shoul-der": {
+      "lemma": "shoulder",
+      "pos": "noun",
+      "ko": "어깨 (음절 표시형)",
+      "ipa": null
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "했다 (did so: 그렇게 했다)",
+      "form": "과거형",
+      "synonyms": [
+        "acted",
+        "performed"
+      ],
+      "ipa": "/dɪd/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그렇게",
+      "ipa": "/soʊ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "ipa": "/ðə/"
+    },
+    "man": {
+      "lemma": "man",
+      "pos": "noun",
+      "ko": "남자, 사람",
+      "form": null,
+      "synonyms": [
+        "person",
+        "fellow"
+      ],
+      "ipa": "/mæn/"
+    },
+    "carried": {
+      "lemma": "carry",
+      "pos": "verb",
+      "ko": "날랐다, 가지고 갔다",
+      "form": "과거형",
+      "synonyms": [
+        "took",
+        "brought"
+      ],
+      "ipa": "/ˈkɛrid/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "meal": {
+      "lemma": "meal",
+      "pos": "noun",
+      "ko": "곡물 가루, 굵은 가루",
+      "synonyms": [
+        "flour",
+        "ground grain"
+      ],
+      "ipa": "/miːl/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~에게, ~으로; (to부정사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "side": {
+      "lemma": "side",
+      "pos": "noun",
+      "ko": "옆, 가장자리",
+      "synonyms": [
+        "edge"
+      ],
+      "ipa": "/saɪd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "bridge": {
+      "lemma": "bridge",
+      "pos": "noun",
+      "ko": "다리",
+      "form": null,
+      "synonyms": [
+        "crossing"
+      ],
+      "ipa": "/brɪdʒ/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "이제",
+      "form": null,
+      "ipa": "/naʊ/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "보다",
+      "synonyms": [
+        "watch",
+        "gaze"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~을; (at all) 조금도",
+      "ipa": "/æt/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "lesson": {
+      "lemma": "lesson",
+      "pos": "noun",
+      "ko": "교훈, 가르침",
+      "form": null,
+      "synonyms": [
+        "teaching",
+        "example"
+      ],
+      "ipa": "/ˈlɛsən/"
+    },
+    "opened": {
+      "lemma": "open",
+      "pos": "verb",
+      "ko": "열었다",
+      "form": "과거형",
+      "synonyms": [
+        "unsealed"
+      ],
+      "ipa": "/ˈoʊpənd/"
+    },
+    "mouth": {
+      "lemma": "mouth",
+      "pos": "noun",
+      "ko": "(자루의) 아가리, 입구",
+      "synonyms": [
+        "opening"
+      ],
+      "ipa": "/maʊθ/"
+    },
+    "poured": {
+      "lemma": "pour",
+      "pos": "verb",
+      "ko": "쏟아부었다",
+      "form": "과거형",
+      "synonyms": [
+        "emptied",
+        "tipped"
+      ],
+      "ipa": "/pɔːrd/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든, 전부의; (at all) 조금도",
+      "ipa": "/ɔːl/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "ipa": "/ˈɪntu/"
+    },
+    "river": {
+      "lemma": "river",
+      "pos": "noun",
+      "ko": "강",
+      "form": null,
+      "synonyms": [
+        "stream"
+      ],
+      "ipa": "/ˈrɪvər/"
+    },
+    "neighbors": {
+      "lemma": "neighbor",
+      "pos": "noun",
+      "ko": "이웃",
+      "form": "복수형",
+      "synonyms": [
+        "neighbours",
+        "people nearby"
+      ],
+      "ipa": "/ˈneɪbərz/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "ipa": "/kæn/"
+    },
+    "tell": {
+      "lemma": "tell",
+      "pos": "verb",
+      "ko": "알다, 말하다",
+      "synonyms": [
+        "say",
+        "know"
+      ],
+      "ipa": "/tɛl/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "(how much) 얼마나",
+      "ipa": "/haʊ/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "pronoun",
+      "ko": "(how much) 얼마만큼; 많은 양",
+      "ipa": "/mʌtʃ/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에서",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there is) ~이 있다",
+      "ipa": "/ðɛr/"
+    },
+    "none": {
+      "lemma": "none",
+      "pos": "pronoun",
+      "ko": "조금도 없음, 하나도 없음",
+      "ipa": "/nʌn/"
+    },
+    "hodge": {
+      "lemma": "Hodge",
+      "pos": "proper-noun",
+      "ko": "호지 (고담 사람 이름)",
+      "ipa": "/hɑːdʒ/"
+    },
+    "together": {
+      "lemma": "together",
+      "pos": "adverb",
+      "ko": "함께, 한목소리로",
+      "synonyms": [
+        "jointly",
+        "as one"
+      ],
+      "ipa": "/təˈɡɛðər/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adjective",
+      "ko": "옳은, 맞는",
+      "synonyms": [
+        "correct"
+      ],
+      "ipa": "/raɪt/"
+    },
+    "stand": {
+      "lemma": "stand",
+      "pos": "verb",
+      "ko": "서 있다",
+      "synonyms": [
+        "stay",
+        "remain"
+      ],
+      "ipa": "/stænd/"
+    },
+    "quarrel": {
+      "lemma": "quarrel",
+      "pos": "verb",
+      "ko": "다투다, 말싸움하다",
+      "synonyms": [
+        "argue",
+        "squabble"
+      ],
+      "ipa": "/ˈkwɔːrəl/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "nothing": {
+      "lemma": "nothing",
+      "pos": "pronoun",
+      "ko": "아무것도 ~ 없음",
+      "form": null,
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있다",
+      "synonyms": [
+        "possess",
+        "hold"
+      ],
+      "ipa": "/hæv/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "determiner",
+      "ko": "더 많은",
+      "form": "비교급",
+      "ipa": "/mɔːr/"
+    },
+    "sense": {
+      "lemma": "sense",
+      "pos": "noun",
+      "ko": "분별력, 지각",
+      "synonyms": [
+        "wisdom",
+        "judgment"
+      ],
+      "ipa": "/sɛns/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "heads": {
+      "lemma": "head",
+      "pos": "noun",
+      "ko": "머리",
+      "form": "복수형",
+      "ipa": "/hɛdz/"
+    },
+    "than": {
+      "lemma": "than",
+      "pos": "conjunction",
+      "ko": "~보다",
+      "form": null,
+      "ipa": "/ðæn/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나",
+      "form": null,
+      "ipa": "/aɪ/"
+    }
+  }
+}
