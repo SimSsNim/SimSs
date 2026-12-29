@@ -1,0 +1,1361 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2026-12-30-L1",
+  "date": "2026-12-30",
+  "level": 1,
+  "title": "The Tale of Peter Rabbit: Don't Go into Mr. McGregor's Garden",
+  "titleKo": "피터 래빗 이야기: 맥그리거 씨네 정원에는 가지 마라",
+  "genre": "fairy-tale",
+  "tags": [
+    "Beatrix Potter",
+    "animals",
+    "children"
+  ],
+  "source": {
+    "work": "The Tale of Peter Rabbit",
+    "author": "Beatrix Potter",
+    "translator": null,
+    "year": 1902,
+    "edition": "Project Gutenberg #14838",
+    "url": "https://www.gutenberg.org/ebooks/14838",
+    "license": "public-domain",
+    "excerptNote": "처음 'Once upon a time'부터 'squeezed under the gate!'까지(뒷부분 생략). 생략한 뒷이야기: 피터는 채소를 실컷 먹다가 맥그리거 씨에게 들켜 쫓기고, 재킷과 신발을 잃어버린 채 겨우 도망쳐 집에 돌아온다. 그림 표시는 빼고 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/potter_treasury_librivox/pottertreasury_01_peterrabbit.mp3",
+    "mp3Low": "https://archive.org/download/potter_treasury_librivox/pottertreasury_01_peterrabbit_64kb.mp3",
+    "pageUrl": "https://librivox.org/great-big-treasury-of-beatrix-potter/",
+    "reader": "Kara Shallenberg",
+    "durationSec": 409,
+    "startSec": 20,
+    "endSec": 82,
+    "note": "Great Big Treasury of Beatrix Potter 1번 트랙. 지문은 이야기의 앞부분이며 시작·끝 시각은 단어 수로 어림한 값"
+  },
+  "wordCount": 150,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "옛날 옛적에 작은 토끼 네 마리가 있었는데, 그들의 이름은"
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "플롭시, 몹시, 코튼테일, 그리고 피터였다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "그들은 아주 커다란 전나무 뿌리 아래 모래 둔덕에서 엄마와 함께 살았다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "\"자, 얘들아.\" 어느 날 아침 늙은 토끼 부인이 말했다. \"들판이나 오솔길로는 가도 되지만, 맥그리거 씨네 정원에는 들어가지 마라. 너희 아버지가 거기서 사고를 당하셨단다. 맥그리거 부인이 아버지를 파이에 넣어 버렸어.\""
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s5",
+        "s6"
+      ],
+      "ko": "\"이제 뛰어가 놀아라. 말썽 부리지 말고. 나는 나갔다 올게.\""
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s7",
+        "s8"
+      ],
+      "ko": "그러고 나서 늙은 토끼 부인은 바구니와 우산을 들고 숲을 지나 빵집으로 갔다. 그녀는 갈색 빵 한 덩어리와 건포도 빵 다섯 개를 샀다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "착한 아기 토끼들인 플롭시와 몹시와 코튼테일은 블랙베리를 따러 오솔길을 내려갔다."
+    },
+    {
+      "id": "p8",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "그러나 아주 말을 안 듣는 피터는 곧장 맥그리거 씨네 정원으로 달려가 문 밑으로 비집고 들어갔다!"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "Once upon a time there were four little Rabbits, and their names were--",
+      "ko": "옛날 옛적에 작은 토끼 네 마리가 있었는데, 그들의 이름은",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "Flopsy, Mopsy, Cotton-tail, and Peter.",
+      "ko": "플롭시, 몹시, 코튼테일, 그리고 피터였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "They lived with their Mother in a sand-bank, underneath the root of a very big fir-tree.",
+      "ko": "그들은 아주 커다란 전나무 뿌리 아래 모래 둔덕에서 엄마와 함께 살았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p4",
+      "en": "'Now my dears,' said old Mrs. Rabbit one morning, 'you may go into the fields or down the lane, but don't go into Mr. McGregor's garden: your Father had an accident there; he was put in a pie by Mrs. McGregor.'",
+      "ko": "\"자, 얘들아.\" 어느 날 아침 늙은 토끼 부인이 말했다. \"들판이나 오솔길로는 가도 되지만, 맥그리거 씨네 정원에는 들어가지 마라. 너희 아버지가 거기서 사고를 당하셨단다. 맥그리거 부인이 아버지를 파이에 넣어 버렸어.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p5",
+      "en": "'Now run along, and don't get into mischief.",
+      "ko": "\"이제 뛰어가 놀아라. 말썽 부리지 말고.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p5",
+      "en": "I am going out.'",
+      "ko": "나는 나갔다 올게.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p6",
+      "en": "Then old Mrs. Rabbit took a basket and her umbrella, and went through the wood to the baker's.",
+      "ko": "그러고 나서 늙은 토끼 부인은 바구니와 우산을 들고 숲을 지나 빵집으로 갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p6",
+      "en": "She bought a loaf of brown bread and five currant buns.",
+      "ko": "그녀는 갈색 빵 한 덩어리와 건포도 빵 다섯 개를 샀다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p7",
+      "en": "Flopsy, Mopsy, and Cottontail, who were good little bunnies, went down the lane to gather blackberries:",
+      "ko": "착한 아기 토끼들인 플롭시와 몹시와 코튼테일은 블랙베리를 따러 오솔길을 내려갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p8",
+      "en": "But Peter, who was very naughty, ran straight away to Mr. McGregor's garden, and squeezed under the gate!",
+      "ko": "그러나 아주 말을 안 듣는 피터는 곧장 맥그리거 씨네 정원으로 달려가 문 밑으로 비집고 들어갔다!",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "get into mischief",
+      "pos": "phrase",
+      "meaningKo": "말썽을 부리다",
+      "ipa": "/ɡet ˈɪntu ˈmɪstʃɪf/",
+      "synonyms": [
+        "make trouble",
+        "misbehave"
+      ],
+      "matchText": "get into mischief",
+      "sentenceId": "s5",
+      "example": {
+        "en": "The puppies always get into mischief.",
+        "ko": "그 강아지들은 늘 말썽을 부린다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "underneath",
+      "pos": "preposition",
+      "meaningKo": "~의 바로 아래에",
+      "ipa": "/ˌʌndərˈniːθ/",
+      "synonyms": [
+        "under",
+        "below",
+        "beneath"
+      ],
+      "matchText": "underneath",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The cat is sleeping underneath the bed.",
+        "ko": "고양이가 침대 밑에서 자고 있다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "gather",
+      "pos": "verb",
+      "meaningKo": "(열매 등을) 따다, 모으다",
+      "ipa": "/ˈɡæðər/",
+      "synonyms": [
+        "pick",
+        "collect"
+      ],
+      "matchText": "gather",
+      "sentenceId": "s9",
+      "example": {
+        "en": "We gathered apples in the garden.",
+        "ko": "우리는 정원에서 사과를 땄다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "naughty",
+      "pos": "adjective",
+      "meaningKo": "말을 안 듣는, 버릇없는",
+      "ipa": "/ˈnɔːti/",
+      "synonyms": [
+        "bad",
+        "disobedient"
+      ],
+      "matchText": "naughty",
+      "sentenceId": "s10",
+      "example": {
+        "en": "The naughty boy hid my shoes.",
+        "ko": "그 장난꾸러기 소년이 내 신발을 숨겼다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "squeeze",
+      "pos": "verb",
+      "meaningKo": "(좁은 곳을) 비집고 들어가다",
+      "ipa": "/skwiːz/",
+      "synonyms": [
+        "push",
+        "crowd"
+      ],
+      "matchText": "squeezed",
+      "sentenceId": "s10",
+      "example": {
+        "en": "She squeezed through the small door.",
+        "ko": "그녀는 작은 문을 비집고 지나갔다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s7",
+      "chunks": [
+        {
+          "text": "Then",
+          "role": "M",
+          "sub": false,
+          "ko": "그러고 나서"
+        },
+        {
+          "text": "old Mrs. Rabbit",
+          "role": "S",
+          "sub": false,
+          "ko": "늙은 토끼 부인은"
+        },
+        {
+          "text": "took",
+          "role": "V",
+          "sub": false,
+          "ko": "집어 들었다"
+        },
+        {
+          "text": "a basket and her umbrella,",
+          "role": "O",
+          "sub": false,
+          "ko": "바구니와 우산을"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "went",
+          "role": "V",
+          "sub": false,
+          "ko": "갔다"
+        },
+        {
+          "text": "through the wood",
+          "role": "M",
+          "sub": false,
+          "ko": "숲을 지나"
+        },
+        {
+          "text": "to the baker's.",
+          "role": "M",
+          "sub": false,
+          "ko": "빵집으로"
+        }
+      ],
+      "skeleton": "old Mrs. Rabbit took ~, and went ~",
+      "explanation": "주어 old Mrs. Rabbit 하나에 동사 took과 went가 and로 이어진다. 한 일을 순서대로 말하는 문장이다. the baker's 뒤에는 shop(가게)이 생략되었다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s10",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "Peter,",
+          "role": "S",
+          "sub": false,
+          "ko": "피터는"
+        },
+        {
+          "text": "who",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그런데 그는"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "sub": true,
+          "ko": "~였다"
+        },
+        {
+          "text": "very naughty,",
+          "role": "C",
+          "sub": true,
+          "ko": "아주 말을 안 듣는"
+        },
+        {
+          "text": "ran",
+          "role": "V",
+          "sub": false,
+          "ko": "달려갔다"
+        },
+        {
+          "text": "straight away",
+          "role": "M",
+          "sub": false,
+          "ko": "곧장"
+        },
+        {
+          "text": "to Mr. McGregor's garden,",
+          "role": "M",
+          "sub": false,
+          "ko": "맥그리거 씨네 정원으로"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "squeezed",
+          "role": "V",
+          "sub": false,
+          "ko": "비집고 들어갔다"
+        },
+        {
+          "text": "under the gate!",
+          "role": "M",
+          "sub": false,
+          "ko": "문 밑으로"
+        }
+      ],
+      "skeleton": "Peter ran ~, and squeezed ~",
+      "explanation": "쉼표 사이의 who was very naughty는 피터가 어떤 토끼인지 덧붙이는 말이다. 이 부분을 빼면 Peter ran ~ and squeezed ~ 라는 뼈대가 보인다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "하지 말라고 할 때: don't + 동사원형",
+      "tags": [
+        "기타"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "don't get into mischief"
+      ],
+      "explanation": "명령문은 주어 없이 동사원형으로 시작한다. \"~하지 마라\"는 앞에 don't를 붙인다.",
+      "example": {
+        "en": "Don't run in the classroom.",
+        "ko": "교실에서 뛰지 마라."
+      },
+      "note": "s4의 don't go into Mr. McGregor's garden도 같은 모양이다."
+    },
+    {
+      "id": "g2",
+      "title": "may + 동사원형: ~해도 된다",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "may go"
+      ],
+      "explanation": "여기서 may는 \"~해도 좋다\"라는 허락을 나타낸다. 뒤에는 동사원형이 온다.",
+      "example": {
+        "en": "You may use my pen.",
+        "ko": "내 펜을 써도 돼."
+      },
+      "note": "may에는 \"~일지도 모른다\"라는 뜻도 있다."
+    },
+    {
+      "id": "g3",
+      "title": "덧붙여 설명하는 who",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s9",
+      "highlight": [
+        "who were good little bunnies"
+      ],
+      "explanation": "쉼표 뒤의 who는 앞에 나온 토끼들을 \"그런데 그들은 ~였다\" 하고 더 설명해 준다.",
+      "example": {
+        "en": "My sister, who is ten, likes rabbits.",
+        "ko": "내 여동생은 열 살인데, 토끼를 좋아한다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "once": {
+      "lemma": "once",
+      "pos": "adverb",
+      "ko": "(once upon a time) 옛날에",
+      "form": null,
+      "synonyms": [
+        "formerly"
+      ],
+      "ipa": "/wʌns/"
+    },
+    "upon": {
+      "lemma": "upon",
+      "pos": "preposition",
+      "ko": "(once upon a time) 옛날 옛적에",
+      "form": null,
+      "ipa": "/əˈpɑːn/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "time": {
+      "lemma": "time",
+      "pos": "noun",
+      "ko": "때, 시간",
+      "form": null,
+      "synonyms": [
+        "day",
+        "age"
+      ],
+      "ipa": "/taɪm/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "adverb",
+      "ko": "(there were) ~이 있었다; 거기에서",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "four": {
+      "lemma": "four",
+      "pos": "number",
+      "ko": "넷의",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "adjective",
+      "ko": "작은, 어린",
+      "form": null,
+      "synonyms": [
+        "small",
+        "tiny"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "rabbits": {
+      "lemma": "rabbit",
+      "pos": "noun",
+      "ko": "토끼들",
+      "form": "복수형",
+      "synonyms": [
+        "bunnies",
+        "hares"
+      ],
+      "ipa": "/ˈræbəts/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "names": {
+      "lemma": "name",
+      "pos": "noun",
+      "ko": "이름들",
+      "form": "복수형",
+      "synonyms": [
+        "titles"
+      ],
+      "ipa": "/neɪmz/"
+    },
+    "flopsy": {
+      "lemma": "Flopsy",
+      "pos": "proper-noun",
+      "ko": "플롭시 (토끼 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "mopsy": {
+      "lemma": "Mopsy",
+      "pos": "proper-noun",
+      "ko": "몹시 (토끼 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "cotton-tail": {
+      "lemma": "Cotton-tail",
+      "pos": "proper-noun",
+      "ko": "코튼테일 (토끼 이름)",
+      "form": null,
+      "ipa": "/ˈkɑːtən-teɪl/"
+    },
+    "peter": {
+      "lemma": "Peter",
+      "pos": "proper-noun",
+      "ko": "피터 (주인공 토끼 이름)",
+      "form": null,
+      "ipa": "/ˈpiːtər/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "lived": {
+      "lemma": "live",
+      "pos": "verb",
+      "ko": "살았다",
+      "form": "과거형",
+      "synonyms": [
+        "dwelt",
+        "stayed"
+      ],
+      "ipa": "/lɪvd/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "mother": {
+      "lemma": "mother",
+      "pos": "noun",
+      "ko": "어머니, 엄마",
+      "form": null,
+      "synonyms": [
+        "mom",
+        "parent"
+      ],
+      "ipa": "/ˈmʌðər/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "sand-bank": {
+      "lemma": "sand-bank",
+      "pos": "noun",
+      "ko": "모래 둔덕",
+      "form": null,
+      "synonyms": [
+        "mound",
+        "dune"
+      ],
+      "ipa": "/sænd-bæŋk/"
+    },
+    "underneath": {
+      "lemma": "underneath",
+      "pos": "preposition",
+      "ko": "~의 바로 아래에",
+      "form": null,
+      "ipa": "/ˌʌndərˈniːθ/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "root": {
+      "lemma": "root",
+      "pos": "noun",
+      "ko": "뿌리",
+      "form": null,
+      "synonyms": [
+        "base"
+      ],
+      "ipa": "/ruːt/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우, 아주",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "big": {
+      "lemma": "big",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "large",
+        "huge"
+      ],
+      "ipa": "/bɪɡ/"
+    },
+    "fir-tree": {
+      "lemma": "fir-tree",
+      "pos": "noun",
+      "ko": "전나무",
+      "form": null,
+      "synonyms": [
+        "evergreen",
+        "conifer"
+      ],
+      "ipa": "/fɜːr-triː/"
+    },
+    "now": {
+      "lemma": "now",
+      "pos": "adverb",
+      "ko": "자, 이제",
+      "form": null,
+      "synonyms": [
+        "well"
+      ],
+      "ipa": "/naʊ/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "dears": {
+      "lemma": "dear",
+      "pos": "noun",
+      "ko": "얘들아, 사랑하는 아이들",
+      "form": "복수형",
+      "synonyms": [
+        "darlings",
+        "loves"
+      ],
+      "ipa": null
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "spoke",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "old": {
+      "lemma": "old",
+      "pos": "adjective",
+      "ko": "늙은",
+      "form": null,
+      "synonyms": [
+        "aged",
+        "elderly"
+      ],
+      "ipa": "/oʊld/"
+    },
+    "mrs": {
+      "lemma": "Mrs.",
+      "pos": "noun",
+      "ko": "~ 부인",
+      "form": null,
+      "synonyms": [
+        "madam"
+      ],
+      "ipa": "/ˈmɪsɪz/"
+    },
+    "rabbit": {
+      "lemma": "Rabbit",
+      "pos": "proper-noun",
+      "ko": "래빗 (토끼 부인의 성)",
+      "form": null,
+      "ipa": "/ˈræbət/"
+    },
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느 (한)",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "synonyms": [
+        "daybreak"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "may": {
+      "lemma": "may",
+      "pos": "auxiliary",
+      "ko": "~해도 된다",
+      "form": null,
+      "ipa": "/meɪ/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "synonyms": [
+        "travel",
+        "walk"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "fields": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "들판",
+      "form": "복수형",
+      "synonyms": [
+        "meadows"
+      ],
+      "ipa": "/fiːldz/"
+    },
+    "or": {
+      "lemma": "or",
+      "pos": "conjunction",
+      "ko": "또는",
+      "form": null,
+      "ipa": "/ɔːr/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "preposition",
+      "ko": "~을 따라 (내려가)",
+      "form": null,
+      "ipa": "/daʊn/"
+    },
+    "lane": {
+      "lemma": "lane",
+      "pos": "noun",
+      "ko": "좁은 길, 오솔길",
+      "form": null,
+      "synonyms": [
+        "path",
+        "road"
+      ],
+      "ipa": "/leɪn/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "don't": {
+      "lemma": "do not",
+      "pos": "auxiliary",
+      "ko": "~하지 마라",
+      "form": "줄임말",
+      "ipa": "/doʊnt/"
+    },
+    "mr": {
+      "lemma": "Mr.",
+      "pos": "noun",
+      "ko": "~ 씨",
+      "form": null,
+      "synonyms": [
+        "sir"
+      ],
+      "ipa": "/ˈmɪstər/"
+    },
+    "mcgregor's": {
+      "lemma": "McGregor",
+      "pos": "proper-noun",
+      "ko": "맥그리거 씨의",
+      "form": "소유격",
+      "ipa": null
+    },
+    "garden": {
+      "lemma": "garden",
+      "pos": "noun",
+      "ko": "정원, 채소밭",
+      "form": null,
+      "synonyms": [
+        "yard",
+        "plot"
+      ],
+      "ipa": "/ˈɡɑːrdən/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너의, 당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "father": {
+      "lemma": "father",
+      "pos": "noun",
+      "ko": "아버지",
+      "form": null,
+      "synonyms": [
+        "dad",
+        "parent"
+      ],
+      "ipa": "/ˈfɑːðər/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(사고를) 당했다",
+      "form": "과거형",
+      "synonyms": [
+        "experienced",
+        "suffered"
+      ],
+      "ipa": "/hæd/"
+    },
+    "an": {
+      "lemma": "an",
+      "pos": "determiner",
+      "ko": "하나의 (모음 소리 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "accident": {
+      "lemma": "accident",
+      "pos": "noun",
+      "ko": "사고",
+      "form": null,
+      "synonyms": [
+        "misfortune"
+      ],
+      "ipa": "/ˈæksədənt/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는, 그가",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다, ~에 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "넣어진 (was put: 넣어졌다)",
+      "form": "과거분사",
+      "synonyms": [
+        "placed"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "pie": {
+      "lemma": "pie",
+      "pos": "noun",
+      "ko": "파이",
+      "form": null,
+      "synonyms": [
+        "pastry"
+      ],
+      "ipa": "/paɪ/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~에 의해, ~ 옆에",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "mcgregor": {
+      "lemma": "McGregor",
+      "pos": "proper-noun",
+      "ko": "맥그리거 (정원 주인의 성)",
+      "form": null,
+      "ipa": "/məˈɡrɛɡər/"
+    },
+    "run": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "뛰어가다 (run along: 가서 놀아라)",
+      "form": null,
+      "synonyms": [
+        "go",
+        "hurry"
+      ],
+      "ipa": "/rʌn/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "adverb",
+      "ko": "(run along) 저리로, 계속",
+      "form": null,
+      "synonyms": [
+        "onward"
+      ],
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "get": {
+      "lemma": "get",
+      "pos": "verb",
+      "ko": "(get into) ~에 빠지다, ~하게 되다",
+      "form": null,
+      "synonyms": [
+        "become",
+        "fall"
+      ],
+      "ipa": "/ɡɛt/"
+    },
+    "mischief": {
+      "lemma": "mischief",
+      "pos": "noun",
+      "ko": "말썽, 장난",
+      "form": null,
+      "synonyms": [
+        "trouble",
+        "naughtiness"
+      ],
+      "ipa": "/ˈmɪstʃəf/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "am": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(am going) ~하려 한다",
+      "form": "1인칭 단수 현재형",
+      "ipa": "/æm/"
+    },
+    "going": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "나가는, 가는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "leaving"
+      ],
+      "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로",
+      "form": null,
+      "synonyms": [
+        "outside"
+      ],
+      "ipa": "/aʊt/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그때, 그러고 나서",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterwards"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "집어 들었다, 가지고 갔다",
+      "form": "과거형",
+      "synonyms": [
+        "grabbed",
+        "carried"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "basket": {
+      "lemma": "basket",
+      "pos": "noun",
+      "ko": "바구니",
+      "form": null,
+      "synonyms": [
+        "hamper"
+      ],
+      "ipa": "/ˈbæskət/"
+    },
+    "her": {
+      "lemma": "her",
+      "pos": "determiner",
+      "ko": "그녀의",
+      "form": null,
+      "ipa": "/hɜːr/"
+    },
+    "umbrella": {
+      "lemma": "umbrella",
+      "pos": "noun",
+      "ko": "우산",
+      "form": null,
+      "synonyms": [
+        "parasol"
+      ],
+      "ipa": "/əmˈbrɛlə/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "갔다",
+      "form": "과거형",
+      "synonyms": [
+        "walked",
+        "travelled"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~을 통과하여",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "wood": {
+      "lemma": "wood",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "forest",
+        "woodland"
+      ],
+      "ipa": "/wʊd/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로; (to부정사) ~하러",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "baker's": {
+      "lemma": "baker",
+      "pos": "noun",
+      "ko": "빵집",
+      "form": "소유격(가게 이름)",
+      "synonyms": [
+        "bakery"
+      ],
+      "ipa": "/ˈbeɪkərz/"
+    },
+    "she": {
+      "lemma": "she",
+      "pos": "pronoun",
+      "ko": "그녀는",
+      "form": null,
+      "ipa": "/ʃiː/"
+    },
+    "bought": {
+      "lemma": "buy",
+      "pos": "verb",
+      "ko": "샀다",
+      "form": "과거형",
+      "synonyms": [
+        "purchased"
+      ],
+      "ipa": "/bɑːt/"
+    },
+    "loaf": {
+      "lemma": "loaf",
+      "pos": "noun",
+      "ko": "(빵) 한 덩어리",
+      "form": null,
+      "synonyms": [
+        "block"
+      ],
+      "ipa": "/loʊf/"
+    },
+    "brown": {
+      "lemma": "brown",
+      "pos": "adjective",
+      "ko": "갈색의",
+      "form": null,
+      "synonyms": [
+        "tan"
+      ],
+      "ipa": "/braʊn/"
+    },
+    "bread": {
+      "lemma": "bread",
+      "pos": "noun",
+      "ko": "빵",
+      "form": null,
+      "synonyms": [
+        "toast"
+      ],
+      "ipa": "/brɛd/"
+    },
+    "five": {
+      "lemma": "five",
+      "pos": "number",
+      "ko": "다섯의",
+      "form": null,
+      "ipa": "/faɪv/"
+    },
+    "currant": {
+      "lemma": "currant",
+      "pos": "noun",
+      "ko": "작은 건포도",
+      "form": null,
+      "synonyms": [
+        "raisin"
+      ],
+      "ipa": "/ˈkɜːrənt/"
+    },
+    "buns": {
+      "lemma": "bun",
+      "pos": "noun",
+      "ko": "작고 둥근 빵",
+      "form": "복수형",
+      "synonyms": [
+        "rolls"
+      ],
+      "ipa": "/bʌnz/"
+    },
+    "cottontail": {
+      "lemma": "Cottontail",
+      "pos": "proper-noun",
+      "ko": "코튼테일 (토끼 이름)",
+      "form": null,
+      "ipa": null
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람) (관계대명사)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "착한",
+      "form": null,
+      "synonyms": [
+        "well-behaved",
+        "obedient"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "bunnies": {
+      "lemma": "bunny",
+      "pos": "noun",
+      "ko": "토끼들 (귀여운 말)",
+      "form": "복수형",
+      "synonyms": [
+        "rabbits"
+      ],
+      "ipa": "/ˈbʌniz/"
+    },
+    "gather": {
+      "lemma": "gather",
+      "pos": "verb",
+      "ko": "따다, 모으다",
+      "form": null,
+      "synonyms": [
+        "pick",
+        "collect"
+      ],
+      "ipa": "/ˈɡæðər/"
+    },
+    "blackberries": {
+      "lemma": "blackberry",
+      "pos": "noun",
+      "ko": "블랙베리 (검은 산딸기)",
+      "form": "복수형",
+      "synonyms": [
+        "brambles"
+      ],
+      "ipa": "/ˈblækˌbɛriz/"
+    },
+    "naughty": {
+      "lemma": "naughty",
+      "pos": "adjective",
+      "ko": "말을 안 듣는",
+      "form": null,
+      "synonyms": [
+        "bad",
+        "disobedient"
+      ],
+      "ipa": "/ˈnɔːti/"
+    },
+    "ran": {
+      "lemma": "run",
+      "pos": "verb",
+      "ko": "달려갔다",
+      "form": "과거형",
+      "synonyms": [
+        "dashed",
+        "rushed"
+      ],
+      "ipa": "/ræn/"
+    },
+    "straight": {
+      "lemma": "straight",
+      "pos": "adverb",
+      "ko": "곧장",
+      "form": null,
+      "synonyms": [
+        "directly"
+      ],
+      "ipa": "/streɪt/"
+    },
+    "away": {
+      "lemma": "away",
+      "pos": "adverb",
+      "ko": "(straight away) 곧바로",
+      "form": null,
+      "synonyms": [
+        "immediately"
+      ],
+      "ipa": "/əˈweɪ/"
+    },
+    "squeezed": {
+      "lemma": "squeeze",
+      "pos": "verb",
+      "ko": "비집고 들어갔다",
+      "form": "과거형",
+      "synonyms": [
+        "pushed",
+        "crowded"
+      ],
+      "ipa": "/skwiːzd/"
+    },
+    "under": {
+      "lemma": "under",
+      "pos": "preposition",
+      "ko": "~ 아래에",
+      "form": null,
+      "ipa": "/ˈʌndər/"
+    },
+    "gate": {
+      "lemma": "gate",
+      "pos": "noun",
+      "ko": "(정원의) 문",
+      "form": null,
+      "synonyms": [
+        "entrance",
+        "door"
+      ],
+      "ipa": "/ɡeɪt/"
+    }
+  }
+}
