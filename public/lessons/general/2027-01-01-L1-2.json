@@ -1,0 +1,982 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2027-01-01-L1-2",
+  "date": "2027-01-01",
+  "level": 1,
+  "title": "The Wolf and the Horse",
+  "titleKo": "늑대와 말",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "animals"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체 + 끝의 교훈 한 줄. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_nine_librivox/fables_09_19_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_nine_librivox/fables_09_19_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-9-fables-201-225",
+    "reader": "Bronwyn Kate Gannan",
+    "durationSec": 63,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 09, 19번 트랙(전체 219번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 99,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "ko": "어슬렁거리며 돌아다니던 늑대가 귀리밭에 이르렀다. 하지만 귀리를 먹을 수 없어서 가던 길을 계속 가려는데, 그때 말 한 마리가 다가왔다. \"이봐.\" 늑대가 말했다. \"여기 좋은 귀리밭이 있어. 너를 위해서 손대지 않고 남겨 두었지. 네 이빨이 잘 익은 곡식을 우적우적 씹는 소리를 나는 아주 즐겁게 들을 거야.\" 그러나 말이 대답했다. \"이 친구야, 만약 늑대가 귀리를 먹을 수 있다면, 너는 네 배를 희생하면서까지 귀를 즐겁게 하지는 않았을 거야.\""
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s5"
+      ],
+      "ko": "자기에게 쓸모없는 것을 남에게 주는 것은 미덕이 아니다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "A Wolf on his rambles came to a field of oats, but, not being able to eat them, he was passing on his way when a Horse came along.",
+      "ko": "어슬렁거리며 돌아다니던 늑대가 귀리밭에 이르렀다. 하지만 귀리를 먹을 수 없어서 가던 길을 계속 가려는데, 그때 말 한 마리가 다가왔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "\"Look,\" said the Wolf, \"here's a fine field of oats.",
+      "ko": "\"이봐.\" 늑대가 말했다. \"여기 좋은 귀리밭이 있어.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "For your sake I have left it untouched, and I shall greatly enjoy the sound of your teeth munching the ripe grain.\"",
+      "ko": "너를 위해서 손대지 않고 남겨 두었지. 네 이빨이 잘 익은 곡식을 우적우적 씹는 소리를 나는 아주 즐겁게 들을 거야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p1",
+      "en": "But the Horse replied, \"If wolves could eat oats, my fine friend, you would hardly have indulged your ears at the cost of your belly.\"",
+      "ko": "그러나 말이 대답했다. \"이 친구야, 만약 늑대가 귀리를 먹을 수 있다면, 너는 네 배를 희생하면서까지 귀를 즐겁게 하지는 않았을 거야.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "There is no virtue in giving to others what is useless to oneself.",
+      "ko": "자기에게 쓸모없는 것을 남에게 주는 것은 미덕이 아니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "be able to",
+      "pos": "phrase",
+      "meaningKo": "~할 수 있다",
+      "ipa": "/bi ˈeɪbəl tə/",
+      "synonyms": [
+        "can"
+      ],
+      "matchText": "being able to",
+      "sentenceId": "s1",
+      "example": {
+        "en": "I am able to swim.",
+        "ko": "나는 수영할 수 있다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "for one's sake",
+      "pos": "idiom",
+      "meaningKo": "~을 위해서",
+      "ipa": "/fər wʌnz ˈseɪk/",
+      "synonyms": [
+        "for one's benefit"
+      ],
+      "matchText": "For your sake",
+      "sentenceId": "s3",
+      "example": {
+        "en": "I did it for your sake.",
+        "ko": "나는 너를 위해 그것을 했다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "untouched",
+      "pos": "adjective",
+      "meaningKo": "손대지 않은",
+      "ipa": "/ʌnˈtʌtʃt/",
+      "synonyms": [
+        "intact"
+      ],
+      "matchText": "untouched",
+      "sentenceId": "s3",
+      "example": {
+        "en": "He left his dinner untouched.",
+        "ko": "그는 저녁을 손대지 않고 남겼다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "munch",
+      "pos": "verb",
+      "meaningKo": "우적우적 씹다",
+      "ipa": "/mʌntʃ/",
+      "synonyms": [
+        "chew",
+        "crunch"
+      ],
+      "matchText": "munching",
+      "sentenceId": "s3",
+      "example": {
+        "en": "The rabbit is munching a carrot.",
+        "ko": "토끼가 당근을 우적우적 씹고 있다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "at the cost of",
+      "pos": "idiom",
+      "meaningKo": "~을 희생하고",
+      "ipa": "/ət ðə ˈkɔːst əv/",
+      "synonyms": [
+        "at the expense of"
+      ],
+      "matchText": "at the cost of",
+      "sentenceId": "s4",
+      "example": {
+        "en": "He won the game at the cost of his health.",
+        "ko": "그는 건강을 희생하고 경기에서 이겼다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "For your sake",
+          "role": "M",
+          "sub": false,
+          "ko": "너를 위해서"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "have left",
+          "role": "V",
+          "sub": false,
+          "ko": "남겨 두었다"
+        },
+        {
+          "text": "it",
+          "role": "O",
+          "sub": false,
+          "ko": "그것을"
+        },
+        {
+          "text": "untouched,",
+          "role": "OC",
+          "sub": false,
+          "ko": "손대지 않은 채로"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "I",
+          "role": "S",
+          "sub": false,
+          "ko": "나는"
+        },
+        {
+          "text": "shall",
+          "role": "V",
+          "sub": false,
+          "ko": "~할 것이다"
+        },
+        {
+          "text": "greatly",
+          "role": "M",
+          "sub": false,
+          "ko": "아주"
+        },
+        {
+          "text": "enjoy",
+          "role": "V",
+          "sub": false,
+          "ko": "즐기다"
+        },
+        {
+          "text": "the sound",
+          "role": "O",
+          "sub": false,
+          "ko": "소리를"
+        },
+        {
+          "text": "of your teeth munching the ripe grain.\"",
+          "role": "M",
+          "sub": false,
+          "ko": "네 이빨이 익은 곡식을 씹는\""
+        }
+      ],
+      "skeleton": "I have left it untouched, and I shall enjoy the sound",
+      "explanation": "left it untouched는 \"그것을 손대지 않은 상태로 두다\"라는 뜻으로, untouched가 it의 상태를 설명한다. of 이하는 어떤 소리인지 꾸민다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s5",
+      "chunks": [
+        {
+          "text": "There",
+          "role": "M",
+          "sub": false,
+          "ko": "(~이 있다)"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": false,
+          "ko": "있다"
+        },
+        {
+          "text": "no virtue",
+          "role": "S",
+          "sub": false,
+          "ko": "미덕이 없다"
+        },
+        {
+          "text": "in giving to others",
+          "role": "M",
+          "sub": false,
+          "ko": "남에게 주는 것에는"
+        },
+        {
+          "text": "what",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~하는 것을"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "useless",
+          "role": "C",
+          "sub": true,
+          "ko": "쓸모없는"
+        },
+        {
+          "text": "to oneself.",
+          "role": "M",
+          "sub": true,
+          "ko": "자기에게"
+        }
+      ],
+      "skeleton": "There is no virtue",
+      "explanation": "There is 문장에서는 진짜 주어가 뒤(no virtue)에 온다. what is useless to oneself는 giving의 목적어로 \"자기에게 쓸모없는 것\"이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "If + 과거형: 만약 ~라면",
+      "tags": [
+        "가정법"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "If wolves could eat oats",
+        "would hardly have indulged"
+      ],
+      "explanation": "사실이 아닌 일을 상상할 때 If 뒤에 과거형을 쓴다. 늑대는 실제로 귀리를 먹을 수 없다. would have + 과거분사는 \"~했을 것이다\"라는 뜻이고, hardly가 있어서 \"~했을 리 없다\"가 된다.",
+      "example": {
+        "en": "If I could fly, I would go to the moon.",
+        "ko": "내가 날 수 있다면 달에 갈 텐데."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "leave + 목적어 + 상태",
+      "tags": [
+        "분사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "left it untouched"
+      ],
+      "explanation": "leave A B는 \"A를 B인 상태로 두다\"라는 뜻이다. untouched는 \"손대지 않은\"이라는 상태를 나타낸다.",
+      "example": {
+        "en": "She left the door open.",
+        "ko": "그녀는 문을 열어 두었다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "what: ~하는 것",
+      "tags": [
+        "관계사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "what is useless to oneself"
+      ],
+      "explanation": "what은 \"~하는 것\"이라는 뜻이다. 그래서 what 덩어리 전체가 명사처럼 쓰인다.",
+      "example": {
+        "en": "This is what I want.",
+        "ko": "이것이 내가 원하는 것이다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "wolf": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대",
+      "form": null,
+      "synonyms": [
+        "wild dog"
+      ],
+      "ipa": "/wʊlf/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~하는 중에; (on his way) 가던 길에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "rambles": {
+      "lemma": "ramble",
+      "pos": "noun",
+      "ko": "어슬렁거리는 산책",
+      "form": "복수형",
+      "synonyms": [
+        "walks",
+        "strolls"
+      ],
+      "ipa": "/ˈræmbəlz/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived",
+        "approached"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게; (to+동사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "field": {
+      "lemma": "field",
+      "pos": "noun",
+      "ko": "밭, 들판",
+      "form": null,
+      "synonyms": [
+        "meadow"
+      ],
+      "ipa": "/fiːld/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "oats": {
+      "lemma": "oat",
+      "pos": "noun",
+      "ko": "귀리",
+      "form": "복수형",
+      "synonyms": [
+        "grain"
+      ],
+      "ipa": "/oʊts/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~이 아닌, ~않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "being": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~여서, ~이므로",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "existing"
+      ],
+      "ipa": "/ˈbiːɪŋ/"
+    },
+    "able": {
+      "lemma": "able",
+      "pos": "adjective",
+      "ko": "~할 수 있는",
+      "form": null,
+      "synonyms": [
+        "capable"
+      ],
+      "ipa": "/ˈeɪbəl/"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": null,
+      "synonyms": [
+        "consume",
+        "devour"
+      ],
+      "ipa": "/iːt/"
+    },
+    "them": {
+      "lemma": "them",
+      "pos": "pronoun",
+      "ko": "그것들을",
+      "form": null,
+      "ipa": "/ðɛm/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(was+-ing) ~하고 있었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "passing": {
+      "lemma": "pass",
+      "pos": "verb",
+      "ko": "지나가는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "going"
+      ],
+      "ipa": "/ˈpæsɪŋ/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길",
+      "form": null,
+      "synonyms": [
+        "road",
+        "path"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "horse": {
+      "lemma": "horse",
+      "pos": "noun",
+      "ko": "말",
+      "form": null,
+      "synonyms": [
+        "steed"
+      ],
+      "ipa": "/hɔːrs/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "adverb",
+      "ko": "(come along) 다가와, 나타나",
+      "form": null,
+      "synonyms": [
+        "over"
+      ],
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "(주의를 끌며) 이봐, 보다",
+      "form": null,
+      "synonyms": [
+        "see",
+        "watch"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "here's": {
+      "lemma": "here is",
+      "pos": "phrase",
+      "ko": "여기 ~이 있다",
+      "form": "줄임말",
+      "ipa": "/hɪrz/"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "좋은, 훌륭한",
+      "form": null,
+      "synonyms": [
+        "good",
+        "excellent"
+      ],
+      "ipa": "/faɪn/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "너의, 당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "sake": {
+      "lemma": "sake",
+      "pos": "noun",
+      "ko": "(for one's sake) ~을 위함",
+      "form": null,
+      "synonyms": [
+        "benefit"
+      ],
+      "ipa": "/seɪk/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(have+과거분사) ~했다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "남겨 두었다",
+      "form": "과거분사",
+      "synonyms": [
+        "kept"
+      ],
+      "ipa": "/lɛft/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "untouched": {
+      "lemma": "untouched",
+      "pos": "adjective",
+      "ko": "손대지 않은",
+      "form": null,
+      "synonyms": [
+        "intact"
+      ],
+      "ipa": "/ənˈtʌtʃt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "greatly": {
+      "lemma": "greatly",
+      "pos": "adverb",
+      "ko": "크게, 대단히",
+      "form": null,
+      "synonyms": [
+        "very much"
+      ],
+      "ipa": "/ˈɡreɪtli/"
+    },
+    "enjoy": {
+      "lemma": "enjoy",
+      "pos": "verb",
+      "ko": "즐기다",
+      "form": null,
+      "synonyms": [
+        "like",
+        "relish"
+      ],
+      "ipa": "/ˌɛnˈdʒɔɪ/"
+    },
+    "sound": {
+      "lemma": "sound",
+      "pos": "noun",
+      "ko": "소리",
+      "form": null,
+      "synonyms": [
+        "noise"
+      ],
+      "ipa": "/saʊnd/"
+    },
+    "teeth": {
+      "lemma": "tooth",
+      "pos": "noun",
+      "ko": "이, 치아",
+      "form": "복수형",
+      "synonyms": [
+        "fangs"
+      ],
+      "ipa": "/tiːθ/"
+    },
+    "munching": {
+      "lemma": "munch",
+      "pos": "verb",
+      "ko": "우적우적 씹는",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "chewing",
+        "crunching"
+      ],
+      "ipa": "/ˈmʌntʃɪŋ/"
+    },
+    "ripe": {
+      "lemma": "ripe",
+      "pos": "adjective",
+      "ko": "잘 익은",
+      "form": null,
+      "synonyms": [
+        "mature"
+      ],
+      "ipa": "/raɪp/"
+    },
+    "grain": {
+      "lemma": "grain",
+      "pos": "noun",
+      "ko": "곡식, 낟알",
+      "form": null,
+      "synonyms": [
+        "cereal",
+        "corn"
+      ],
+      "ipa": "/ɡreɪn/"
+    },
+    "replied": {
+      "lemma": "reply",
+      "pos": "verb",
+      "ko": "대답했다",
+      "form": "과거형",
+      "synonyms": [
+        "answered",
+        "responded"
+      ],
+      "ipa": "/rɪˈplaɪd/"
+    },
+    "if": {
+      "lemma": "if",
+      "pos": "conjunction",
+      "ko": "만약 ~라면",
+      "form": null,
+      "ipa": "/ɪf/"
+    },
+    "wolves": {
+      "lemma": "wolf",
+      "pos": "noun",
+      "ko": "늑대들",
+      "form": "복수형",
+      "synonyms": [
+        "wild dogs"
+      ],
+      "ipa": "/wʊlvz/"
+    },
+    "could": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다면",
+      "form": "과거형",
+      "ipa": "/kʊd/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "friend": {
+      "lemma": "friend",
+      "pos": "noun",
+      "ko": "친구",
+      "form": null,
+      "synonyms": [
+        "pal"
+      ],
+      "ipa": "/frɛnd/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "너, 당신",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "would": {
+      "lemma": "would",
+      "pos": "auxiliary",
+      "ko": "~할 것이다 (will의 과거형)",
+      "form": "과거형",
+      "ipa": "/wʊd/"
+    },
+    "hardly": {
+      "lemma": "hardly",
+      "pos": "adverb",
+      "ko": "(would와 함께) ~했을 리 없다",
+      "form": null,
+      "synonyms": [
+        "scarcely"
+      ],
+      "ipa": "/ˈhɑːrdli/"
+    },
+    "indulged": {
+      "lemma": "indulge",
+      "pos": "verb",
+      "ko": "마음껏 즐기게 한",
+      "form": "과거분사",
+      "synonyms": [
+        "pleased",
+        "gratified"
+      ],
+      "ipa": "/ˌɪnˈdʌldʒd/"
+    },
+    "ears": {
+      "lemma": "ear",
+      "pos": "noun",
+      "ko": "귀",
+      "form": "복수형",
+      "synonyms": [
+        "hearing"
+      ],
+      "ipa": "/ɪrz/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "(at the cost of) ~을 치르고",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "cost": {
+      "lemma": "cost",
+      "pos": "noun",
+      "ko": "대가, 희생",
+      "form": null,
+      "synonyms": [
+        "expense",
+        "price"
+      ],
+      "ipa": "/kɑːst/"
+    },
+    "belly": {
+      "lemma": "belly",
+      "pos": "noun",
+      "ko": "배, 위",
+      "form": null,
+      "synonyms": [
+        "stomach"
+      ],
+      "ipa": "/ˈbɛli/"
+    },
+    "there": {
+      "lemma": "there",
+      "pos": "pronoun",
+      "ko": "(there+be) ~이 있다",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다, 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "exists"
+      ],
+      "ipa": "/ɪz/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "어떤 ~도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "virtue": {
+      "lemma": "virtue",
+      "pos": "noun",
+      "ko": "미덕, 훌륭함",
+      "form": null,
+      "synonyms": [
+        "goodness",
+        "merit"
+      ],
+      "ipa": "/ˈvɜːrtʃu/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "giving": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주는 것",
+      "form": "동명사(-ing)",
+      "synonyms": [
+        "offering"
+      ],
+      "ipa": "/ˈɡɪvɪŋ/"
+    },
+    "others": {
+      "lemma": "other",
+      "pos": "pronoun",
+      "ko": "다른 사람들",
+      "form": "복수형",
+      "ipa": "/ˈʌðərz/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "~하는 것, 무엇",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "useless": {
+      "lemma": "useless",
+      "pos": "adjective",
+      "ko": "쓸모없는",
+      "form": null,
+      "synonyms": [
+        "worthless"
+      ],
+      "ipa": "/ˈjuːsləs/"
+    },
+    "oneself": {
+      "lemma": "oneself",
+      "pos": "pronoun",
+      "ko": "자기 자신",
+      "form": null,
+      "ipa": "/ˌwʌnˈsɛlf/"
+    }
+  }
+}
