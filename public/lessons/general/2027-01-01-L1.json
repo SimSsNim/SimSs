@@ -1,0 +1,1005 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2027-01-01-L1",
+  "date": "2027-01-01",
+  "level": 1,
+  "title": "The Mule",
+  "titleKo": "노새",
+  "genre": "fable",
+  "tags": [
+    "Aesop",
+    "fable",
+    "pride"
+  ],
+  "source": {
+    "work": "Aesop's Fables",
+    "author": "Aesop",
+    "translator": "V. S. Vernon Jones",
+    "year": 1912,
+    "edition": "Project Gutenberg #11339",
+    "url": "https://www.gutenberg.org/ebooks/11339",
+    "license": "public-domain",
+    "excerptNote": "본문 전체. Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_20_aesop.mp3",
+    "mp3Low": "https://archive.org/download/aesop_fables_volume_eight_librivox/fables_08_20_aesop_64kb.mp3",
+    "pageUrl": "https://librivox.org/aesops-fables-volume-8-fables-176-200",
+    "reader": "Mariann Margitics",
+    "durationSec": 81,
+    "startSec": null,
+    "endSec": null,
+    "note": "Aesop's Fables Vol. 08, 20번 트랙(전체 195번 우화). 앞부분에 LibriVox 안내 멘트가 있음"
+  },
+  "wordCount": 98,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "어느 날 아침, 먹을 것은 너무 많고 할 일은 너무 적었던 노새 한 마리가 자기가 정말로 아주 멋진 녀석이라고 생각하기 시작했다. 노새는 이리저리 깡충거리며 말했다. \"우리 아버지는 틀림없이 기운찬 말이었고, 나는 아버지를 쏙 빼닮았어.\" 그러나 바로 얼마 뒤, 노새는 마구를 차고 무거운 짐을 뒤에 매단 채 아주 먼 길을 가야 했다. 하루가 끝날 무렵, 평소에 안 하던 고생으로 녹초가 된 노새는 풀이 죽어 혼잣말을 했다. \"내가 아버지에 대해 잘못 알았던 게 틀림없어. 아버지는 결국 당나귀였을 수밖에 없어.\""
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "One morning a Mule, who had too much to eat and too little to do, began to think himself a very fine fellow indeed, and frisked about saying, \"My father was undoubtedly a high-spirited horse and I take after him entirely.\"",
+      "ko": "어느 날 아침, 먹을 것은 너무 많고 할 일은 너무 적었던 노새 한 마리가 자기가 정말로 아주 멋진 녀석이라고 생각하기 시작했다. 노새는 이리저리 깡충거리며 말했다. \"우리 아버지는 틀림없이 기운찬 말이었고, 나는 아버지를 쏙 빼닮았어.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "But very soon afterwards he was put into the harness and compelled to go a very long way with a heavy load behind him.",
+      "ko": "그러나 바로 얼마 뒤, 노새는 마구를 차고 무거운 짐을 뒤에 매단 채 아주 먼 길을 가야 했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "At the end of the day, exhausted by his unusual exertions, he said dejectedly to himself, \"I must have been mistaken about my father; he can only have been an ass after all.\"",
+      "ko": "하루가 끝날 무렵, 평소에 안 하던 고생으로 녹초가 된 노새는 풀이 죽어 혼잣말을 했다. \"내가 아버지에 대해 잘못 알았던 게 틀림없어. 아버지는 결국 당나귀였을 수밖에 없어.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "frisk",
+      "pos": "verb",
+      "meaningKo": "깡충깡충 뛰어다니다",
+      "ipa": "/frɪsk/",
+      "synonyms": [
+        "romp",
+        "frolic"
+      ],
+      "matchText": "frisked",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The puppies frisked in the garden.",
+        "ko": "강아지들이 정원에서 깡충깡충 뛰어다녔다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "take after",
+      "pos": "phrasal-verb",
+      "meaningKo": "~을 닮다",
+      "ipa": "/ˌteɪk ˈæftər/",
+      "synonyms": [
+        "resemble"
+      ],
+      "matchText": "take after",
+      "sentenceId": "s1",
+      "example": {
+        "en": "I take after my mother.",
+        "ko": "나는 엄마를 닮았다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "compel",
+      "pos": "verb",
+      "meaningKo": "억지로 ~하게 하다",
+      "ipa": "/kəmˈpɛl/",
+      "synonyms": [
+        "force"
+      ],
+      "matchText": "compelled",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The rain compelled us to stay home.",
+        "ko": "비 때문에 우리는 집에 있어야 했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "exhausted",
+      "pos": "adjective",
+      "meaningKo": "몹시 지친",
+      "ipa": "/ɪɡˈzɔːstɪd/",
+      "synonyms": [
+        "tired",
+        "worn-out"
+      ],
+      "matchText": "exhausted",
+      "sentenceId": "s3",
+      "example": {
+        "en": "I was exhausted after the race.",
+        "ko": "나는 달리기 경주 후에 몹시 지쳤다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "after all",
+      "pos": "idiom",
+      "meaningKo": "결국, 알고 보니",
+      "ipa": "/ˌæftər ˈɔːl/",
+      "synonyms": [
+        "in the end"
+      ],
+      "matchText": "after all",
+      "sentenceId": "s3",
+      "example": {
+        "en": "He was right after all.",
+        "ko": "결국 그가 옳았다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s2",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "very soon afterwards",
+          "role": "M",
+          "sub": false,
+          "ko": "바로 얼마 뒤"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는(노새는)"
+        },
+        {
+          "text": "was put",
+          "role": "V",
+          "sub": false,
+          "ko": "놓였다"
+        },
+        {
+          "text": "into the harness",
+          "role": "M",
+          "sub": false,
+          "ko": "마구 안에(마구를 찼다)"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "compelled",
+          "role": "V",
+          "sub": false,
+          "ko": "억지로 ~하게 되었다"
+        },
+        {
+          "text": "to go a very long way",
+          "role": "C",
+          "sub": false,
+          "ko": "아주 먼 길을 가도록"
+        },
+        {
+          "text": "with a heavy load behind him.",
+          "role": "M",
+          "sub": false,
+          "ko": "무거운 짐을 뒤에 매단 채"
+        }
+      ],
+      "skeleton": "he was put ~ and compelled to go",
+      "explanation": "주어 he 하나에 was put과 (was) compelled 두 동사가 and로 이어진다. with a heavy load behind him은 \"짐을 뒤에 단 채\"라는 모습을 덧붙인다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s3",
+      "chunks": [
+        {
+          "text": "At the end of the day,",
+          "role": "M",
+          "sub": false,
+          "ko": "하루가 끝날 때"
+        },
+        {
+          "text": "exhausted by his unusual exertions,",
+          "role": "M",
+          "sub": false,
+          "ko": "평소와 다른 고생으로 지쳐서"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": false,
+          "ko": "그는"
+        },
+        {
+          "text": "said",
+          "role": "V",
+          "sub": false,
+          "ko": "말했다"
+        },
+        {
+          "text": "dejectedly",
+          "role": "M",
+          "sub": false,
+          "ko": "풀이 죽어"
+        },
+        {
+          "text": "to himself,",
+          "role": "M",
+          "sub": false,
+          "ko": "자신에게(혼잣말로)"
+        },
+        {
+          "text": "\"I",
+          "role": "S",
+          "sub": true,
+          "ko": "\"내가"
+        },
+        {
+          "text": "must have been",
+          "role": "V",
+          "sub": true,
+          "ko": "~였음이 틀림없다"
+        },
+        {
+          "text": "mistaken",
+          "role": "C",
+          "sub": true,
+          "ko": "잘못 안"
+        },
+        {
+          "text": "about my father;",
+          "role": "M",
+          "sub": true,
+          "ko": "아버지에 대해"
+        },
+        {
+          "text": "he",
+          "role": "S",
+          "sub": true,
+          "ko": "그는"
+        },
+        {
+          "text": "can only have been",
+          "role": "V",
+          "sub": true,
+          "ko": "~였을 수밖에 없다"
+        },
+        {
+          "text": "an ass",
+          "role": "C",
+          "sub": true,
+          "ko": "당나귀"
+        },
+        {
+          "text": "after all.\"",
+          "role": "M",
+          "sub": true,
+          "ko": "결국\""
+        }
+      ],
+      "skeleton": "he said to himself, \"~\"",
+      "explanation": "중심은 he said이고, 앞의 두 덩어리는 때와 상태를 꾸민다. 따옴표 안이 노새가 한 말이며, 그 안에 S+V 문장이 두 개 있다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "must have + 과거분사: ~였음이 틀림없다",
+      "tags": [
+        "조동사"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "must have been mistaken"
+      ],
+      "explanation": "지난 일을 \"분명히 그랬을 것이다\"라고 짐작할 때 쓴다. 뒤의 can only have been도 \"~였을 수밖에 없다\"라는 비슷한 짐작이다.",
+      "example": {
+        "en": "You must have been tired.",
+        "ko": "너는 피곤했음이 틀림없다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "too much / too little + to부정사",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "too much to eat",
+        "too little to do"
+      ],
+      "explanation": "to eat과 to do가 앞의 말을 뒤에서 꾸민다. \"먹을 것이 너무 많은\", \"할 일이 너무 적은\"이라는 뜻이다.",
+      "example": {
+        "en": "I have too much to read.",
+        "ko": "나는 읽을 것이 너무 많다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "and + 동사 ~ + -ing: ~하면서 말하다",
+      "tags": [
+        "분사구문"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "frisked about saying"
+      ],
+      "explanation": "saying은 \"말하면서\"라는 뜻이다. 뛰어다니는 동작과 말하는 동작이 함께 일어남을 보여 준다.",
+      "example": {
+        "en": "She walked home singing.",
+        "ko": "그녀는 노래하면서 집으로 걸어갔다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "one": {
+      "lemma": "one",
+      "pos": "determiner",
+      "ko": "어느, 하나의",
+      "form": null,
+      "ipa": "/wʌn/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "synonyms": [
+        "dawn"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "mule": {
+      "lemma": "mule",
+      "pos": "noun",
+      "ko": "노새",
+      "form": null,
+      "synonyms": [
+        "pack animal"
+      ],
+      "ipa": "/mjuːl/"
+    },
+    "who": {
+      "lemma": "who",
+      "pos": "pronoun",
+      "ko": "~하는 (사람)",
+      "form": null,
+      "ipa": "/huː/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "~이 있었다, 가졌다",
+      "form": "과거형",
+      "synonyms": [
+        "possessed"
+      ],
+      "ipa": "/hæd/"
+    },
+    "too": {
+      "lemma": "too",
+      "pos": "adverb",
+      "ko": "너무",
+      "form": null,
+      "synonyms": [
+        "excessively"
+      ],
+      "ipa": "/tuː/"
+    },
+    "much": {
+      "lemma": "much",
+      "pos": "pronoun",
+      "ko": "많은 것",
+      "form": null,
+      "ipa": "/mʌtʃ/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "(to+동사) ~할, ~하기; ~에게",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "eat": {
+      "lemma": "eat",
+      "pos": "verb",
+      "ko": "먹다",
+      "form": null,
+      "synonyms": [
+        "consume",
+        "devour"
+      ],
+      "ipa": "/iːt/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "pronoun",
+      "ko": "거의 없는 것, 조금",
+      "form": null,
+      "ipa": "/ˈlɪtəl/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "verb",
+      "ko": "하다",
+      "form": null,
+      "synonyms": [
+        "perform"
+      ],
+      "ipa": "/duː/"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작했다",
+      "form": "과거형",
+      "synonyms": [
+        "started"
+      ],
+      "ipa": "/bɪˈɡæn/"
+    },
+    "think": {
+      "lemma": "think",
+      "pos": "verb",
+      "ko": "생각하다",
+      "form": null,
+      "synonyms": [
+        "consider",
+        "believe"
+      ],
+      "ipa": "/θɪŋk/"
+    },
+    "himself": {
+      "lemma": "himself",
+      "pos": "pronoun",
+      "ko": "자기 자신",
+      "form": null,
+      "ipa": "/hɪmˈsɛlf/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우, 아주",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "fine": {
+      "lemma": "fine",
+      "pos": "adjective",
+      "ko": "좋은, 훌륭한",
+      "form": null,
+      "synonyms": [
+        "good",
+        "excellent"
+      ],
+      "ipa": "/faɪn/"
+    },
+    "fellow": {
+      "lemma": "fellow",
+      "pos": "noun",
+      "ko": "녀석, 친구",
+      "form": null,
+      "synonyms": [
+        "chap",
+        "guy"
+      ],
+      "ipa": "/ˈfɛloʊ/"
+    },
+    "indeed": {
+      "lemma": "indeed",
+      "pos": "adverb",
+      "ko": "정말로",
+      "form": null,
+      "synonyms": [
+        "truly",
+        "really"
+      ],
+      "ipa": "/ˌɪnˈdiːd/"
+    },
+    "frisked": {
+      "lemma": "frisk",
+      "pos": "verb",
+      "ko": "깡충깡충 뛰어다녔다",
+      "form": "과거형",
+      "synonyms": [
+        "romped",
+        "frolicked"
+      ],
+      "ipa": "/frɪskt/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "adverb",
+      "ko": "이리저리",
+      "form": null,
+      "synonyms": [
+        "around"
+      ],
+      "ipa": "/əˈbaʊt/"
+    },
+    "saying": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말하면서",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "remarking"
+      ],
+      "ipa": "/ˈseɪɪŋ/"
+    },
+    "my": {
+      "lemma": "my",
+      "pos": "determiner",
+      "ko": "나의",
+      "form": null,
+      "ipa": "/maɪ/"
+    },
+    "father": {
+      "lemma": "father",
+      "pos": "noun",
+      "ko": "아버지",
+      "form": null,
+      "synonyms": [
+        "dad"
+      ],
+      "ipa": "/ˈfɑːðər/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(was+과거분사) ~되었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "undoubtedly": {
+      "lemma": "undoubtedly",
+      "pos": "adverb",
+      "ko": "의심할 여지 없이",
+      "form": null,
+      "synonyms": [
+        "certainly",
+        "surely"
+      ],
+      "ipa": "/ənˈdaʊtɪdli/"
+    },
+    "high-spirited": {
+      "lemma": "high-spirited",
+      "pos": "adjective",
+      "ko": "기운찬, 혈기 왕성한",
+      "form": null,
+      "synonyms": [
+        "lively",
+        "energetic"
+      ],
+      "ipa": "/ˌhaɪˈspɪrɪtɪd/"
+    },
+    "horse": {
+      "lemma": "horse",
+      "pos": "noun",
+      "ko": "말",
+      "form": null,
+      "synonyms": [
+        "steed"
+      ],
+      "ipa": "/hɔːrs/"
+    },
+    "i": {
+      "lemma": "I",
+      "pos": "pronoun",
+      "ko": "나는",
+      "form": null,
+      "ipa": "/aɪ/"
+    },
+    "take": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "(take after) ~을 닮다",
+      "form": null,
+      "synonyms": [
+        "resemble"
+      ],
+      "ipa": "/teɪk/"
+    },
+    "after": {
+      "lemma": "after",
+      "pos": "preposition",
+      "ko": "(take after) ~을 닮다",
+      "form": null,
+      "ipa": "/ˈæftər/"
+    },
+    "him": {
+      "lemma": "him",
+      "pos": "pronoun",
+      "ko": "그를, 그에게",
+      "form": null,
+      "ipa": "/hɪm/"
+    },
+    "entirely": {
+      "lemma": "entirely",
+      "pos": "adverb",
+      "ko": "완전히, 전적으로",
+      "form": null,
+      "synonyms": [
+        "completely",
+        "totally"
+      ],
+      "ipa": "/ɪnˈtaɪərli/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "soon": {
+      "lemma": "soon",
+      "pos": "adverb",
+      "ko": "곧",
+      "form": null,
+      "synonyms": [
+        "shortly"
+      ],
+      "ipa": "/suːn/"
+    },
+    "afterwards": {
+      "lemma": "afterwards",
+      "pos": "adverb",
+      "ko": "나중에, 그 뒤에",
+      "form": null,
+      "synonyms": [
+        "later"
+      ],
+      "ipa": "/ˈæftərwərdz/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "put": {
+      "lemma": "put",
+      "pos": "verb",
+      "ko": "(마구가) 채워진",
+      "form": "과거분사",
+      "synonyms": [
+        "placed"
+      ],
+      "ipa": "/pʊt/"
+    },
+    "into": {
+      "lemma": "into",
+      "pos": "preposition",
+      "ko": "~ 안으로",
+      "form": null,
+      "ipa": "/ˈɪntu/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "harness": {
+      "lemma": "harness",
+      "pos": "noun",
+      "ko": "마구 (수레를 끌 때 매는 장비)",
+      "form": null,
+      "synonyms": [
+        "gear",
+        "tack"
+      ],
+      "ipa": "/ˈhɑːrnəs/"
+    },
+    "compelled": {
+      "lemma": "compel",
+      "pos": "verb",
+      "ko": "억지로 ~하게 된",
+      "form": "과거분사",
+      "synonyms": [
+        "forced"
+      ],
+      "ipa": "/kəmˈpɛld/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "synonyms": [
+        "travel",
+        "move"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴, 먼",
+      "form": null,
+      "synonyms": [
+        "lengthy"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "way": {
+      "lemma": "way",
+      "pos": "noun",
+      "ko": "길",
+      "form": null,
+      "synonyms": [
+        "road",
+        "path"
+      ],
+      "ipa": "/weɪ/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~와 함께, ~을 가지고",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "heavy": {
+      "lemma": "heavy",
+      "pos": "adjective",
+      "ko": "무거운",
+      "form": null,
+      "synonyms": [
+        "weighty"
+      ],
+      "ipa": "/ˈhɛvi/"
+    },
+    "load": {
+      "lemma": "load",
+      "pos": "noun",
+      "ko": "짐",
+      "form": null,
+      "synonyms": [
+        "burden"
+      ],
+      "ipa": "/loʊd/"
+    },
+    "behind": {
+      "lemma": "behind",
+      "pos": "preposition",
+      "ko": "~ 뒤에",
+      "form": null,
+      "ipa": "/bɪˈhaɪnd/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에; (at the end) 끝에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "end": {
+      "lemma": "end",
+      "pos": "noun",
+      "ko": "끝",
+      "form": null,
+      "synonyms": [
+        "close",
+        "finish"
+      ],
+      "ipa": "/ɛnd/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 하루",
+      "form": null,
+      "synonyms": [
+        "daytime"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "exhausted": {
+      "lemma": "exhausted",
+      "pos": "adjective",
+      "ko": "몹시 지친",
+      "form": null,
+      "synonyms": [
+        "tired",
+        "worn-out"
+      ],
+      "ipa": "/ɪɡˈzɔːstɪd/"
+    },
+    "by": {
+      "lemma": "by",
+      "pos": "preposition",
+      "ko": "~ 때문에, ~에 의해",
+      "form": null,
+      "ipa": "/baɪ/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "unusual": {
+      "lemma": "unusual",
+      "pos": "adjective",
+      "ko": "평소와 다른",
+      "form": null,
+      "synonyms": [
+        "uncommon",
+        "rare"
+      ],
+      "ipa": "/ənˈjuːˌʒuːəl/"
+    },
+    "exertions": {
+      "lemma": "exertion",
+      "pos": "noun",
+      "ko": "힘든 노력, 애씀",
+      "form": "복수형",
+      "synonyms": [
+        "efforts"
+      ],
+      "ipa": "/ɪɡˈzɜːrʃənz/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "stated",
+        "remarked"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "dejectedly": {
+      "lemma": "dejectedly",
+      "pos": "adverb",
+      "ko": "풀이 죽어, 낙담하여",
+      "form": null,
+      "synonyms": [
+        "sadly",
+        "gloomily"
+      ],
+      "ipa": "/dɪˈdʒɛktɪdli/"
+    },
+    "must": {
+      "lemma": "must",
+      "pos": "auxiliary",
+      "ko": "(must have p.p.) ~했음에 틀림없다",
+      "form": null,
+      "ipa": "/mʌst/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(have+과거분사) ~했다",
+      "form": null,
+      "ipa": "/hæv/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~였다",
+      "form": "과거분사",
+      "synonyms": [
+        "existed"
+      ],
+      "ipa": "/bɪn/"
+    },
+    "mistaken": {
+      "lemma": "mistaken",
+      "pos": "adjective",
+      "ko": "잘못 생각한",
+      "form": null,
+      "synonyms": [
+        "wrong",
+        "incorrect"
+      ],
+      "ipa": "/mɪˈsteɪkən/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "(can only have p.p.) ~였을 수밖에",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, 단지",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "an": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤 (모음 앞)",
+      "form": null,
+      "ipa": "/æn/"
+    },
+    "ass": {
+      "lemma": "ass",
+      "pos": "noun",
+      "ko": "당나귀",
+      "form": null,
+      "synonyms": [
+        "donkey"
+      ],
+      "ipa": "/æs/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "pronoun",
+      "ko": "(after all) 결국",
+      "form": null,
+      "ipa": "/ɔːl/"
+    }
+  }
+}
