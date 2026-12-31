@@ -1,0 +1,1531 @@
+{
+  "schemaVersion": 2,
+  "track": "toeic",
+  "chapter": "part5",
+  "id": "2027-01-01-L1-part5",
+  "date": "2027-01-01",
+  "level": 1,
+  "title": "Part 5 Practice Set",
+  "titleKo": "Part 5 단문 빈칸 10문제",
+  "genre": "sentences",
+  "tags": [
+    "TOEIC Part 5"
+  ],
+  "source": {
+    "work": "TOEIC-style practice set",
+    "author": "Claude (AI 작성 연습용 지문)",
+    "translator": null,
+    "year": 2027,
+    "edition": "original",
+    "url": null,
+    "license": "original",
+    "excerptNote": null
+  },
+  "audio": null,
+  "wordCount": 110,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1"
+      ],
+      "ko": "새 대기실의 의자들은 아주 편안하다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s2"
+      ],
+      "ko": "주문하기 전에 각 제품의 설명을 읽어 주세요."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s3"
+      ],
+      "ko": "저희 웹사이트에서 비밀번호를 쉽게 바꿀 수 있습니다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s4"
+      ],
+      "ko": "그 회사는 온라인 상점의 성장에 기뻐하고 있다."
+    },
+    {
+      "id": "p5",
+      "sentenceIds": [
+        "s5"
+      ],
+      "ko": "우리 사무실은 직원 파티 때문에 다음 주 금요일에 일찍 문을 닫을 것이다."
+    },
+    {
+      "id": "p6",
+      "sentenceIds": [
+        "s6"
+      ],
+      "ko": "이 층의 모든 방에는 책상 하나와 큰 창문 하나가 있다."
+    },
+    {
+      "id": "p7",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "안전 강의 동안에는 전화기를 사용하지 마세요."
+    },
+    {
+      "id": "p8",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "식당이 꽉 차서 우리는 밖에서 30분 동안 기다렸다."
+    },
+    {
+      "id": "p9",
+      "sentenceIds": [
+        "s9"
+      ],
+      "ko": "비품실이 거의 비어서 Harmon 씨가 종이를 더 주문할 것이다."
+    },
+    {
+      "id": "p10",
+      "sentenceIds": [
+        "s10"
+      ],
+      "ko": "체크아웃할 때 열쇠를 프런트에 맡겨 주세요."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "The chairs in the new waiting room are very comfortable.",
+      "ko": "새 대기실의 의자들은 아주 편안하다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p2",
+      "en": "Please read the description of each product before you order it.",
+      "ko": "주문하기 전에 각 제품의 설명을 읽어 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p3",
+      "en": "You can easily change your password on our website.",
+      "ko": "저희 웹사이트에서 비밀번호를 쉽게 바꿀 수 있습니다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p4",
+      "en": "The company is happy about the growth of its online store.",
+      "ko": "그 회사는 온라인 상점의 성장에 기뻐하고 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p5",
+      "en": "Our office will close early next Friday for a staff party.",
+      "ko": "우리 사무실은 직원 파티 때문에 다음 주 금요일에 일찍 문을 닫을 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p6",
+      "en": "Every room on this floor has a desk and a large window.",
+      "ko": "이 층의 모든 방에는 책상 하나와 큰 창문 하나가 있다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p7",
+      "en": "Please do not use your phone during the safety lecture.",
+      "ko": "안전 강의 동안에는 전화기를 사용하지 마세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p8",
+      "en": "The restaurant was full, so we waited outside for thirty minutes.",
+      "ko": "식당이 꽉 차서 우리는 밖에서 30분 동안 기다렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p9",
+      "en": "Ms. Harmon will order more paper because the supply room is almost empty.",
+      "ko": "비품실이 거의 비어서 Harmon 씨가 종이를 더 주문할 것이다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p10",
+      "en": "Please leave your key at the front desk when you check out.",
+      "ko": "체크아웃할 때 열쇠를 프런트에 맡겨 주세요.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "description",
+      "pos": "noun",
+      "meaningKo": "설명",
+      "ipa": "/dɪˈskrɪpʃən/",
+      "synonyms": [
+        "explanation"
+      ],
+      "matchText": "description",
+      "sentenceId": "s2",
+      "example": {
+        "en": "The description of the job is on our website.",
+        "ko": "그 일에 대한 설명은 저희 웹사이트에 있습니다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "growth",
+      "pos": "noun",
+      "meaningKo": "성장, 증가",
+      "ipa": "/ɡroʊθ/",
+      "synonyms": [
+        "increase",
+        "expansion"
+      ],
+      "matchText": "growth",
+      "sentenceId": "s4",
+      "example": {
+        "en": "We are surprised by the growth of the city.",
+        "ko": "우리는 그 도시의 성장에 놀랐다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "lecture",
+      "pos": "noun",
+      "meaningKo": "강의, 강연",
+      "ipa": "/ˈlɛktʃər/",
+      "synonyms": [
+        "talk",
+        "presentation"
+      ],
+      "matchText": "lecture",
+      "sentenceId": "s7",
+      "example": {
+        "en": "The lecture starts at ten.",
+        "ko": "강의는 10시에 시작한다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "supply room",
+      "pos": "noun",
+      "meaningKo": "비품실",
+      "ipa": "/səˈplaɪ ruːm/",
+      "synonyms": [
+        "storage room"
+      ],
+      "matchText": "supply room",
+      "sentenceId": "s9",
+      "example": {
+        "en": "The pens are in the supply room.",
+        "ko": "펜은 비품실에 있다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "check out",
+      "pos": "phrasal-verb",
+      "meaningKo": "체크아웃하다, 퇴실하다",
+      "ipa": "/tʃɛk aʊt/",
+      "synonyms": [
+        "leave",
+        "depart"
+      ],
+      "matchText": "check out",
+      "sentenceId": "s10",
+      "example": {
+        "en": "We have to check out by eleven.",
+        "ko": "우리는 11시까지 체크아웃해야 한다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "The restaurant",
+          "role": "S",
+          "ko": "식당이"
+        },
+        {
+          "text": "was",
+          "role": "V",
+          "ko": "~이었다"
+        },
+        {
+          "text": "full,",
+          "role": "C",
+          "ko": "가득 찬"
+        },
+        {
+          "text": "so",
+          "role": "CONJ",
+          "ko": "그래서"
+        },
+        {
+          "text": "we",
+          "role": "S",
+          "ko": "우리는"
+        },
+        {
+          "text": "waited",
+          "role": "V",
+          "ko": "기다렸다"
+        },
+        {
+          "text": "outside",
+          "role": "M",
+          "ko": "밖에서"
+        },
+        {
+          "text": "for thirty minutes.",
+          "role": "M",
+          "ko": "30분 동안"
+        }
+      ],
+      "skeleton": "The restaurant was full, so we waited.",
+      "explanation": "so 앞은 이유, so 뒤는 결과이다. 완전한 문장 두 개를 so가 이어 준다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s9",
+      "chunks": [
+        {
+          "text": "Ms. Harmon",
+          "role": "S",
+          "ko": "Harmon 씨는"
+        },
+        {
+          "text": "will order",
+          "role": "V",
+          "ko": "주문할 것이다"
+        },
+        {
+          "text": "more paper",
+          "role": "O",
+          "ko": "종이를 더"
+        },
+        {
+          "text": "because",
+          "role": "CONJ",
+          "ko": "~ 때문에"
+        },
+        {
+          "text": "the supply room",
+          "role": "S",
+          "sub": true,
+          "ko": "비품실이"
+        },
+        {
+          "text": "is",
+          "role": "V",
+          "sub": true,
+          "ko": "~이다"
+        },
+        {
+          "text": "almost empty.",
+          "role": "C",
+          "sub": true,
+          "ko": "거의 빈"
+        }
+      ],
+      "skeleton": "Ms. Harmon will order more paper.",
+      "explanation": "because 뒤에는 이유를 나타내는 「주어 + 동사」가 온다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "be동사 + very + 형용사",
+      "tags": [
+        "품사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "are very comfortable"
+      ],
+      "explanation": "be동사 뒤에서 주어의 상태를 설명하는 말은 형용사이다. very는 형용사를 강조한다.",
+      "example": {
+        "en": "The new sofa is very soft.",
+        "ko": "새 소파는 아주 부드럽다."
+      },
+      "note": "be동사 + very 뒤 빈칸은 형용사"
+    },
+    {
+      "id": "g2",
+      "title": "미래를 나타내는 will",
+      "tags": [
+        "시제",
+        "조동사"
+      ],
+      "sentenceId": "s5",
+      "highlight": [
+        "will close",
+        "next Friday"
+      ],
+      "explanation": "앞으로 일어날 일은 「will + 동사원형」으로 쓴다. next Friday 같은 말이 단서이다.",
+      "example": {
+        "en": "The shop will open next Monday.",
+        "ko": "그 가게는 다음 주 월요일에 문을 열 것이다."
+      },
+      "note": "next + 때 → 미래 시제"
+    },
+    {
+      "id": "g3",
+      "title": "every + 단수 명사 + 단수 동사",
+      "tags": [
+        "일치"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "Every room",
+        "has"
+      ],
+      "explanation": "every는 \"모든\"이라는 뜻이지만 뒤에 단수 명사와 단수 동사가 온다.",
+      "example": {
+        "en": "Every student has a book.",
+        "ko": "모든 학생이 책을 가지고 있다."
+      },
+      "note": "every, each + 단수 명사 → 단수 동사"
+    }
+  ],
+  "glossary": {
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "chairs": {
+      "lemma": "chair",
+      "pos": "noun",
+      "ko": "의자",
+      "form": "복수형",
+      "synonyms": [
+        "seat"
+      ],
+      "ipa": "/tʃɛrz/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~에, ~ 안에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "new": {
+      "lemma": "new",
+      "pos": "adjective",
+      "ko": "새로운",
+      "form": null,
+      "synonyms": [
+        "latest",
+        "recent"
+      ],
+      "ipa": "/nuː/"
+    },
+    "waiting": {
+      "lemma": "waiting",
+      "pos": "noun",
+      "ko": "기다림 (waiting room: 대기실)",
+      "form": null,
+      "synonyms": [
+        "wait"
+      ],
+      "ipa": "/ˈweɪtɪŋ/"
+    },
+    "room": {
+      "lemma": "room",
+      "pos": "noun",
+      "ko": "방, 실",
+      "form": null,
+      "synonyms": [
+        "space",
+        "hall"
+      ],
+      "ipa": "/ruːm/"
+    },
+    "are": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "복수 현재형",
+      "ipa": "/ɑːr/"
+    },
+    "very": {
+      "lemma": "very",
+      "pos": "adverb",
+      "ko": "매우",
+      "form": null,
+      "synonyms": [
+        "really",
+        "extremely"
+      ],
+      "ipa": "/ˈvɛri/"
+    },
+    "comfortable": {
+      "lemma": "comfortable",
+      "pos": "adjective",
+      "ko": "편안한",
+      "form": null,
+      "synonyms": [
+        "cozy",
+        "pleasant"
+      ],
+      "ipa": "/ˈkʌmfərtəbəl/"
+    },
+    "please": {
+      "lemma": "please",
+      "pos": "adverb",
+      "ko": "~해 주세요",
+      "form": null,
+      "ipa": "/pliːz/"
+    },
+    "read": {
+      "lemma": "read",
+      "pos": "verb",
+      "ko": "읽다",
+      "form": null,
+      "synonyms": [
+        "look over",
+        "review"
+      ],
+      "ipa": "/riːd/"
+    },
+    "description": {
+      "lemma": "description",
+      "pos": "noun",
+      "ko": "설명, 묘사",
+      "form": null,
+      "synonyms": [
+        "explanation",
+        "account"
+      ],
+      "ipa": "/dɪˈskrɪpʃən/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~에 대한",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각의",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "product": {
+      "lemma": "product",
+      "pos": "noun",
+      "ko": "제품",
+      "form": null,
+      "synonyms": [
+        "item",
+        "goods"
+      ],
+      "ipa": "/ˈprɑːdəkt/"
+    },
+    "before": {
+      "lemma": "before",
+      "pos": "conjunction",
+      "ko": "~하기 전에",
+      "form": null,
+      "ipa": "/bɪˈfɔːr/"
+    },
+    "you": {
+      "lemma": "you",
+      "pos": "pronoun",
+      "ko": "당신, 여러분",
+      "form": null,
+      "ipa": "/juː/"
+    },
+    "order": {
+      "lemma": "order",
+      "pos": "verb",
+      "ko": "주문하다",
+      "form": null,
+      "synonyms": [
+        "buy",
+        "purchase"
+      ],
+      "ipa": "/ˈɔːrdər/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "can": {
+      "lemma": "can",
+      "pos": "auxiliary",
+      "ko": "~할 수 있다",
+      "form": null,
+      "ipa": "/kæn/"
+    },
+    "easily": {
+      "lemma": "easily",
+      "pos": "adverb",
+      "ko": "쉽게",
+      "form": null,
+      "synonyms": [
+        "simply",
+        "effortlessly"
+      ],
+      "ipa": "/ˈiːzəli/"
+    },
+    "change": {
+      "lemma": "change",
+      "pos": "verb",
+      "ko": "바꾸다",
+      "form": null,
+      "synonyms": [
+        "update",
+        "replace"
+      ],
+      "ipa": "/tʃeɪndʒ/"
+    },
+    "your": {
+      "lemma": "your",
+      "pos": "determiner",
+      "ko": "당신의",
+      "form": null,
+      "ipa": "/jɔːr/"
+    },
+    "password": {
+      "lemma": "password",
+      "pos": "noun",
+      "ko": "비밀번호",
+      "form": null,
+      "synonyms": [
+        "passcode"
+      ],
+      "ipa": "/ˈpæˌswɜːrd/"
+    },
+    "on": {
+      "lemma": "on",
+      "pos": "preposition",
+      "ko": "~에, ~ 위에",
+      "form": null,
+      "ipa": "/ɑːn/"
+    },
+    "our": {
+      "lemma": "our",
+      "pos": "determiner",
+      "ko": "우리의",
+      "form": null,
+      "ipa": "/ˈaʊər/"
+    },
+    "website": {
+      "lemma": "website",
+      "pos": "noun",
+      "ko": "웹사이트",
+      "form": null,
+      "synonyms": [
+        "site",
+        "web page"
+      ],
+      "ipa": "/ˈwɛbˌsaɪt/"
+    },
+    "company": {
+      "lemma": "company",
+      "pos": "noun",
+      "ko": "회사",
+      "form": null,
+      "synonyms": [
+        "firm",
+        "business"
+      ],
+      "ipa": "/ˈkʌmpəˌniː/"
+    },
+    "is": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이다",
+      "form": "3인칭 단수",
+      "ipa": "/ɪz/"
+    },
+    "happy": {
+      "lemma": "happy",
+      "pos": "adjective",
+      "ko": "기쁜",
+      "form": null,
+      "synonyms": [
+        "glad",
+        "pleased"
+      ],
+      "ipa": "/ˈhæpi/"
+    },
+    "about": {
+      "lemma": "about",
+      "pos": "preposition",
+      "ko": "~에 대해",
+      "form": null,
+      "ipa": "/əˈbaʊt/"
+    },
+    "growth": {
+      "lemma": "growth",
+      "pos": "noun",
+      "ko": "성장",
+      "form": null,
+      "synonyms": [
+        "increase",
+        "expansion"
+      ],
+      "ipa": "/ɡroʊθ/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "online": {
+      "lemma": "online",
+      "pos": "adjective",
+      "ko": "온라인의",
+      "form": null,
+      "synonyms": [
+        "web-based",
+        "digital"
+      ],
+      "ipa": "/ˈɔːnˌlaɪn/"
+    },
+    "store": {
+      "lemma": "store",
+      "pos": "noun",
+      "ko": "가게, 매장",
+      "form": null,
+      "synonyms": [
+        "shop",
+        "outlet"
+      ],
+      "ipa": "/stɔːr/"
+    },
+    "office": {
+      "lemma": "office",
+      "pos": "noun",
+      "ko": "사무실",
+      "form": null,
+      "synonyms": [
+        "workplace"
+      ],
+      "ipa": "/ˈɔːfɪs/"
+    },
+    "will": {
+      "lemma": "will",
+      "pos": "auxiliary",
+      "ko": "~할 것이다",
+      "form": null,
+      "ipa": "/wɪl/"
+    },
+    "close": {
+      "lemma": "close",
+      "pos": "verb",
+      "ko": "문을 닫다",
+      "form": null,
+      "synonyms": [
+        "shut"
+      ],
+      "ipa": "/kloʊz/"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adverb",
+      "ko": "일찍",
+      "form": null,
+      "synonyms": [
+        "ahead of time"
+      ],
+      "ipa": "/ˈɜːrli/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following",
+        "coming"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "friday": {
+      "lemma": "Friday",
+      "pos": "proper-noun",
+      "ko": "금요일",
+      "form": null,
+      "ipa": "/ˈfraɪdi/"
+    },
+    "for": {
+      "lemma": "for",
+      "pos": "preposition",
+      "ko": "~을 위해, ~ 때문에, ~ 동안",
+      "form": null,
+      "ipa": "/fɔːr/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의 (부정관사)",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "staff": {
+      "lemma": "staff",
+      "pos": "noun",
+      "ko": "직원",
+      "form": null,
+      "synonyms": [
+        "employees",
+        "personnel"
+      ],
+      "ipa": "/stæf/"
+    },
+    "party": {
+      "lemma": "party",
+      "pos": "noun",
+      "ko": "파티",
+      "form": null,
+      "synonyms": [
+        "celebration",
+        "gathering"
+      ],
+      "ipa": "/ˈpɑːrti/"
+    },
+    "every": {
+      "lemma": "every",
+      "pos": "determiner",
+      "ko": "매 ~, 모든",
+      "form": null,
+      "ipa": "/ˈɛvəri/"
+    },
+    "this": {
+      "lemma": "this",
+      "pos": "determiner",
+      "ko": "이",
+      "form": null,
+      "ipa": "/ðɪs/"
+    },
+    "floor": {
+      "lemma": "floor",
+      "pos": "noun",
+      "ko": "층",
+      "form": null,
+      "synonyms": [
+        "level",
+        "story"
+      ],
+      "ipa": "/flɔːr/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "own",
+        "contain"
+      ],
+      "ipa": "/hæz/"
+    },
+    "desk": {
+      "lemma": "desk",
+      "pos": "noun",
+      "ko": "책상, (front desk) 접수대",
+      "form": null,
+      "synonyms": [
+        "table",
+        "counter"
+      ],
+      "ipa": "/dɛsk/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "large": {
+      "lemma": "large",
+      "pos": "adjective",
+      "ko": "큰",
+      "form": null,
+      "synonyms": [
+        "big",
+        "huge"
+      ],
+      "ipa": "/lɑːrdʒ/"
+    },
+    "window": {
+      "lemma": "window",
+      "pos": "noun",
+      "ko": "창문",
+      "form": null,
+      "synonyms": [
+        "windowpane"
+      ],
+      "ipa": "/ˈwɪndoʊ/"
+    },
+    "do": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정문을 만드는 조동사)",
+      "form": null,
+      "ipa": "/duː/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "use": {
+      "lemma": "use",
+      "pos": "verb",
+      "ko": "사용하다",
+      "form": null,
+      "synonyms": [
+        "operate",
+        "utilize"
+      ],
+      "ipa": "/juːz/"
+    },
+    "phone": {
+      "lemma": "phone",
+      "pos": "noun",
+      "ko": "전화기",
+      "form": null,
+      "synonyms": [
+        "telephone"
+      ],
+      "ipa": "/foʊn/"
+    },
+    "during": {
+      "lemma": "during",
+      "pos": "preposition",
+      "ko": "~ 동안",
+      "form": null,
+      "ipa": "/ˈdʊrɪŋ/"
+    },
+    "safety": {
+      "lemma": "safety",
+      "pos": "noun",
+      "ko": "안전",
+      "form": null,
+      "synonyms": [
+        "security",
+        "protection"
+      ],
+      "ipa": "/ˈseɪfti/"
+    },
+    "lecture": {
+      "lemma": "lecture",
+      "pos": "noun",
+      "ko": "강의, 강연",
+      "form": null,
+      "synonyms": [
+        "talk",
+        "presentation"
+      ],
+      "ipa": "/ˈlɛktʃər/"
+    },
+    "restaurant": {
+      "lemma": "restaurant",
+      "pos": "noun",
+      "ko": "식당",
+      "form": null,
+      "synonyms": [
+        "eatery",
+        "diner"
+      ],
+      "ipa": "/ˈrɛstəˌrɑːnt/"
+    },
+    "was": {
+      "lemma": "be",
+      "pos": "verb",
+      "ko": "~이었다",
+      "form": "과거형",
+      "ipa": "/wɑːz/"
+    },
+    "full": {
+      "lemma": "full",
+      "pos": "adjective",
+      "ko": "가득 찬",
+      "form": null,
+      "synonyms": [
+        "packed",
+        "crowded"
+      ],
+      "ipa": "/fʊl/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "waited": {
+      "lemma": "wait",
+      "pos": "verb",
+      "ko": "기다리다",
+      "form": "과거형",
+      "synonyms": [
+        "stay",
+        "remain"
+      ],
+      "ipa": "/ˈweɪtɪd/"
+    },
+    "outside": {
+      "lemma": "outside",
+      "pos": "adverb",
+      "ko": "밖에서",
+      "form": null,
+      "synonyms": [
+        "outdoors"
+      ],
+      "ipa": "/ˈaʊtˈsaɪd/"
+    },
+    "thirty": {
+      "lemma": "thirty",
+      "pos": "number",
+      "ko": "30, 서른",
+      "form": null,
+      "ipa": "/ˈθɜːrˌdiː/"
+    },
+    "minutes": {
+      "lemma": "minute",
+      "pos": "noun",
+      "ko": "분",
+      "form": "복수형",
+      "ipa": "/ˈmɪnəts/",
+      "synonyms": [
+        "moment"
+      ]
+    },
+    "ms": {
+      "lemma": "Ms.",
+      "pos": "noun",
+      "ko": "~씨 (여성 존칭)",
+      "form": "줄임말",
+      "ipa": "/mɪz/"
+    },
+    "harmon": {
+      "lemma": "Harmon",
+      "pos": "proper-noun",
+      "ko": "하먼 (사람 성)",
+      "form": null,
+      "ipa": "/ˈhɑːrmən/"
+    },
+    "more": {
+      "lemma": "more",
+      "pos": "determiner",
+      "ko": "더 많은",
+      "form": null,
+      "ipa": "/mɔːr/"
+    },
+    "paper": {
+      "lemma": "paper",
+      "pos": "noun",
+      "ko": "종이",
+      "form": null,
+      "synonyms": [
+        "printed sheet"
+      ],
+      "ipa": "/ˈpeɪpər/"
+    },
+    "because": {
+      "lemma": "because",
+      "pos": "conjunction",
+      "ko": "~ 때문에",
+      "form": null,
+      "ipa": "/bɪˈkɔːz/"
+    },
+    "supply": {
+      "lemma": "supply",
+      "pos": "noun",
+      "ko": "비품, 용품 (supply room: 비품실)",
+      "form": null,
+      "synonyms": [
+        "stock",
+        "materials"
+      ],
+      "ipa": "/səˈplaɪ/"
+    },
+    "almost": {
+      "lemma": "almost",
+      "pos": "adverb",
+      "ko": "거의",
+      "form": null,
+      "synonyms": [
+        "nearly"
+      ],
+      "ipa": "/ˈɔːlˌmoʊst/"
+    },
+    "empty": {
+      "lemma": "empty",
+      "pos": "adjective",
+      "ko": "빈",
+      "form": null,
+      "synonyms": [
+        "unused",
+        "vacant"
+      ],
+      "ipa": "/ˈɛmpti/"
+    },
+    "leave": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "두고 가다, 맡기다",
+      "form": null,
+      "synonyms": [
+        "place",
+        "put"
+      ],
+      "ipa": "/liːv/"
+    },
+    "key": {
+      "lemma": "key",
+      "pos": "noun",
+      "ko": "열쇠",
+      "form": null,
+      "ipa": "/kiː/",
+      "synonyms": [
+        "room key"
+      ]
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에서",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "front": {
+      "lemma": "front",
+      "pos": "adjective",
+      "ko": "앞쪽의 (front desk: 프런트)",
+      "form": null,
+      "synonyms": [
+        "main"
+      ],
+      "ipa": "/frʌnt/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "check": {
+      "lemma": "check",
+      "pos": "verb",
+      "ko": "(check out) 체크아웃하다, 퇴실하다",
+      "form": null,
+      "synonyms": [
+        "depart"
+      ],
+      "ipa": "/tʃɛk/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "(check out) 밖으로, 나가는",
+      "form": null,
+      "ipa": "/aʊt/"
+    }
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "type": "part5-word-form",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s1",
+        "answerText": "comfortable"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "comfort"
+        },
+        {
+          "key": "B",
+          "text": "comforts"
+        },
+        {
+          "key": "C",
+          "text": "comfortable"
+        },
+        {
+          "key": "D",
+          "text": "comfortably"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "be동사 are와 very 뒤에서 주어(The chairs)의 상태를 설명하는 형용사 자리이다. comfortable(편안한)이 정답.",
+      "choiceNotesKo": {
+        "A": "comfort는 명사(편안함) 또는 동사(위로하다)이다. very가 꾸밀 수 없다.",
+        "D": "comfortably는 부사이다. 의자의 상태를 설명할 때는 형용사를 쓴다."
+      },
+      "skill": "형용사 자리(be + very + ___)"
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "type": "part5-word-form",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s2",
+        "answerText": "description"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "description"
+        },
+        {
+          "key": "B",
+          "text": "describe"
+        },
+        {
+          "key": "C",
+          "text": "descriptive"
+        },
+        {
+          "key": "D",
+          "text": "describes"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "the와 of 사이는 명사 자리이다. description(설명)이 정답.",
+      "choiceNotesKo": {
+        "B": "describe는 동사(설명하다)이다. the 바로 뒤에 올 수 없다.",
+        "C": "descriptive는 형용사라서 뒤에 명사가 필요하다."
+      },
+      "skill": "명사 자리(the ___ of)"
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "type": "part5-word-form",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s3",
+        "answerText": "easily"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "easy"
+        },
+        {
+          "key": "B",
+          "text": "ease"
+        },
+        {
+          "key": "C",
+          "text": "easier"
+        },
+        {
+          "key": "D",
+          "text": "easily"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "조동사 can과 동사 change 사이에서 동사를 꾸미는 부사 자리이다. easily(쉽게)가 정답.",
+      "choiceNotesKo": {
+        "A": "easy는 형용사라서 동사 change를 꾸밀 수 없다.",
+        "C": "easier는 비교급 형용사이다."
+      },
+      "skill": "부사 자리(can + ___ + 동사)"
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "type": "part5-word-form",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s4",
+        "answerText": "growth"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "grow"
+        },
+        {
+          "key": "B",
+          "text": "growth"
+        },
+        {
+          "key": "C",
+          "text": "grew"
+        },
+        {
+          "key": "D",
+          "text": "grown"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "the와 of 사이는 명사 자리이다. growth(성장)가 정답.",
+      "choiceNotesKo": {
+        "A": "grow는 동사(자라다)이다.",
+        "D": "grown은 과거분사이다. 혼자서 명사로 쓸 수 없다."
+      },
+      "skill": "명사 자리(the ___ of)"
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "type": "part5-grammar",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s5",
+        "answerText": "will close"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "closed"
+        },
+        {
+          "key": "B",
+          "text": "will close"
+        },
+        {
+          "key": "C",
+          "text": "has closed"
+        },
+        {
+          "key": "D",
+          "text": "closing"
+        }
+      ],
+      "answer": "B",
+      "explanationKo": "next Friday(다음 주 금요일)는 미래를 나타낸다. 미래 시제 will close가 정답.",
+      "choiceNotesKo": {
+        "A": "closed는 과거형이라 next Friday와 함께 쓸 수 없다.",
+        "D": "closing은 혼자서 문장의 동사가 될 수 없다."
+      },
+      "skill": "미래 시제(next Friday 단서)"
+    },
+    {
+      "id": "q6",
+      "number": 6,
+      "type": "part5-grammar",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s6",
+        "answerText": "has"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "have"
+        },
+        {
+          "key": "B",
+          "text": "having"
+        },
+        {
+          "key": "C",
+          "text": "to have"
+        },
+        {
+          "key": "D",
+          "text": "has"
+        }
+      ],
+      "answer": "D",
+      "explanationKo": "주어는 Every room이다. every 뒤에는 단수 명사가 오고 동사도 단수로 쓴다. has가 정답.",
+      "choiceNotesKo": {
+        "A": "have는 복수 주어와 쓴다. All rooms라면 have가 맞다.",
+        "B": "having은 혼자서 문장의 동사가 될 수 없다."
+      },
+      "skill": "주어와 동사의 수 일치(every)"
+    },
+    {
+      "id": "q7",
+      "number": 7,
+      "type": "part5-connector",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s7",
+        "answerText": "during"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "during"
+        },
+        {
+          "key": "B",
+          "text": "while"
+        },
+        {
+          "key": "C",
+          "text": "among"
+        },
+        {
+          "key": "D",
+          "text": "because"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "빈칸 뒤에 명사(the safety lecture)만 있으므로 전치사가 필요하다. \"강의 동안\"이라는 뜻의 during이 정답.",
+      "choiceNotesKo": {
+        "B": "while도 \"~하는 동안\"이지만 접속사라서 뒤에 「주어 + 동사」가 온다.",
+        "C": "among은 \"(여럿) 사이에\"라는 뜻이다."
+      },
+      "skill": "전치사 vs 접속사(during vs while)"
+    },
+    {
+      "id": "q8",
+      "number": 8,
+      "type": "part5-connector",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s8",
+        "answerText": "so"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "if"
+        },
+        {
+          "key": "B",
+          "text": "until"
+        },
+        {
+          "key": "C",
+          "text": "so"
+        },
+        {
+          "key": "D",
+          "text": "or"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "식당이 꽉 찬 것이 이유이고, 밖에서 기다린 것이 결과이다. 결과를 이어 주는 so(그래서)가 정답.",
+      "choiceNotesKo": {
+        "A": "if는 \"만약 ~라면\"이라는 뜻이라 이미 일어난 결과를 말할 수 없다.",
+        "D": "or는 \"또는\"이라는 뜻으로 둘 중 하나를 고를 때 쓴다."
+      },
+      "skill": "결과 접속사 so"
+    },
+    {
+      "id": "q9",
+      "number": 9,
+      "type": "part5-vocabulary",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s9",
+        "answerText": "order"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "arrive"
+        },
+        {
+          "key": "B",
+          "text": "listen"
+        },
+        {
+          "key": "C",
+          "text": "order"
+        },
+        {
+          "key": "D",
+          "text": "agree"
+        }
+      ],
+      "answer": "C",
+      "explanationKo": "비품실이 거의 비었으므로 종이를 더 \"주문한다\"가 자연스럽다. order(주문하다)가 정답.",
+      "choiceNotesKo": {
+        "A": "arrive(도착하다)는 바로 뒤에 목적어가 올 수 없다.",
+        "B": "listen은 listen to처럼 쓰고, 뜻도 맞지 않는다."
+      },
+      "skill": "동사 어휘(order paper)"
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "type": "part5-vocabulary",
+      "prompt": null,
+      "blank": {
+        "sentenceId": "s10",
+        "answerText": "key"
+      },
+      "choices": [
+        {
+          "key": "A",
+          "text": "key"
+        },
+        {
+          "key": "B",
+          "text": "floor"
+        },
+        {
+          "key": "C",
+          "text": "window"
+        },
+        {
+          "key": "D",
+          "text": "elevator"
+        }
+      ],
+      "answer": "A",
+      "explanationKo": "체크아웃할 때 프런트에 맡길 수 있는 것은 열쇠이다. key가 정답.",
+      "choiceNotesKo": {
+        "B": "floor(층, 바닥)는 맡길 수 있는 물건이 아니다."
+      },
+      "skill": "명사 어휘(leave your key)"
+    }
+  ]
+}
