@@ -1,0 +1,1059 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2027-01-02-L1-3",
+  "date": "2027-01-02",
+  "level": 1,
+  "title": "Beauty and Brownie",
+  "titleKo": "뷰티와 브라우니",
+  "genre": "fable",
+  "tags": [
+    "Jataka",
+    "fable",
+    "animals"
+  ],
+  "source": {
+    "work": "More Jataka Tales (Beauty and Brownie)",
+    "author": "Ellen C. Babbitt (retold)",
+    "translator": null,
+    "year": 1922,
+    "edition": "Project Gutenberg #7518",
+    "url": "https://www.gutenberg.org/ebooks/7518",
+    "license": "public-domain",
+    "excerptNote": "'Beauty and Brownie'의 마지막 세 단락. 아버지 사슴이 두 아들에게, 곡식이 익는 동안 무리를 데리고 높은 산으로 가되 밤에만 움직이고 마을 가까이 가지 말라고 이른 다음 장면 (전체 365단어 중 139단어). Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/more_jataka_tales_1308_librivox/more_jataka_tales_20_babbitt_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/more_jataka_tales_1308_librivox/more_jataka_tales_20_babbitt_64kb.mp3",
+    "pageUrl": "https://librivox.org/more-jataka-tales-by-ellen-c-babbitt/",
+    "reader": "Anastasiia Solokha",
+    "durationSec": 189,
+    "startSec": 122,
+    "endSec": 184,
+    "note": "LibriVox More Jataka Tales 20번 트랙. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 139,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "ko": "그래서 뷰티와 브라우니는 자기 무리를 데리고 길을 떠났다. 뷰티는 밤에 이동했고 어떤 마을에도 가까이 가지 않았으며, 마침내 무리를 높은 산으로 안전하게 데려갔다. 뷰티는 사슴을 단 한 마리도 잃지 않았다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "ko": "그러나 브라우니는 아버지가 한 말을 잊어버렸다. 그는 매일 아침 일찍 무리와 함께 출발해서 온종일 계속 걸었다. 마을이 보이면 무리를 이끌고 마을 바로 옆을 지나갔다. 사냥꾼들은 몇 번이고 그 무리를 보았고, 브라우니 무리의 사슴을 아주 많이 죽였다."
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "ko": "농작물을 다 거두어들이자, 사슴들은 숲으로 돌아가기 시작했다. 뷰티는 무리를 모두 이끌고 돌아왔지만, 어리석은 브라우니는 낮에 이동했고 또다시 무리를 데리고 마을들을 지나갔다. 그가 숲에 도착했을 때, 브라우니의 그 많던 무리 중에 겨우 몇 마리만 남아 있었다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "So Beauty and Brownie and their herds set out.",
+      "ko": "그래서 뷰티와 브라우니는 자기 무리를 데리고 길을 떠났다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "Beauty traveled at night and did not go near any villages, and at last brought his herd safely to the high hills.",
+      "ko": "뷰티는 밤에 이동했고 어떤 마을에도 가까이 가지 않았으며, 마침내 무리를 높은 산으로 안전하게 데려갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p1",
+      "en": "Not a single Deer did Beauty lose.",
+      "ko": "뷰티는 사슴을 단 한 마리도 잃지 않았다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "But Brownie forgot what his father had said.",
+      "ko": "그러나 브라우니는 아버지가 한 말을 잊어버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "Early each morning he started off with his herd, going along all through the day.",
+      "ko": "그는 매일 아침 일찍 무리와 함께 출발해서 온종일 계속 걸었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "When he saw a village, he led his herd right past it.",
+      "ko": "마을이 보이면 무리를 이끌고 마을 바로 옆을 지나갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p2",
+      "en": "Again and again hunters saw the herd, and they killed many, many of the Deer in Brownie's herd.",
+      "ko": "사냥꾼들은 몇 번이고 그 무리를 보았고, 브라우니 무리의 사슴을 아주 많이 죽였다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p3",
+      "en": "When crops had been cut, the Deer started back to the forest.",
+      "ko": "농작물을 다 거두어들이자, 사슴들은 숲으로 돌아가기 시작했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s9",
+      "paragraphId": "p3",
+      "en": "Beauty led all his herd back, but stupid Brownie traveled in the daytime, and again he took his herd past the villages.",
+      "ko": "뷰티는 무리를 모두 이끌고 돌아왔지만, 어리석은 브라우니는 낮에 이동했고 또다시 무리를 데리고 마을들을 지나갔다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s10",
+      "paragraphId": "p3",
+      "en": "When he reached the forest only a few were left of all Brownie's herd.",
+      "ko": "그가 숲에 도착했을 때, 브라우니의 그 많던 무리 중에 겨우 몇 마리만 남아 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "set out",
+      "pos": "phrasal-verb",
+      "meaningKo": "길을 떠나다, 출발하다",
+      "ipa": "/ˌsɛt ˈaʊt/",
+      "synonyms": [
+        "leave",
+        "start off"
+      ],
+      "matchText": "set out",
+      "sentenceId": "s1",
+      "example": {
+        "en": "We set out early in the morning.",
+        "ko": "우리는 아침 일찍 길을 떠났다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "herd",
+      "pos": "noun",
+      "meaningKo": "(짐승의) 무리, 떼",
+      "ipa": "/hɜːrd/",
+      "synonyms": [
+        "group",
+        "pack"
+      ],
+      "matchText": "herd",
+      "sentenceId": "s2",
+      "example": {
+        "en": "A herd of cows is in the field.",
+        "ko": "소 떼가 들판에 있다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "at last",
+      "pos": "idiom",
+      "meaningKo": "마침내",
+      "ipa": "/ət ˈlæst/",
+      "synonyms": [
+        "finally",
+        "in the end"
+      ],
+      "matchText": "at last",
+      "sentenceId": "s2",
+      "example": {
+        "en": "At last, we got home.",
+        "ko": "마침내 우리는 집에 도착했다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "again and again",
+      "pos": "idiom",
+      "meaningKo": "몇 번이고, 되풀이해서",
+      "ipa": "/əˌɡɛn ənd əˈɡɛn/",
+      "synonyms": [
+        "repeatedly",
+        "over and over"
+      ],
+      "matchText": "Again and again",
+      "sentenceId": "s7",
+      "example": {
+        "en": "She read the book again and again.",
+        "ko": "그녀는 그 책을 몇 번이고 읽었다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "crop",
+      "pos": "noun",
+      "meaningKo": "농작물",
+      "ipa": "/krɑːp/",
+      "synonyms": [
+        "harvest",
+        "produce"
+      ],
+      "matchText": "crops",
+      "sentenceId": "s8",
+      "example": {
+        "en": "The farmer grows many crops.",
+        "ko": "그 농부는 많은 농작물을 기른다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s4",
+      "chunks": [
+        {
+          "text": "But",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그러나"
+        },
+        {
+          "text": "Brownie",
+          "role": "S",
+          "sub": false,
+          "ko": "브라우니는"
+        },
+        {
+          "text": "forgot",
+          "role": "V",
+          "sub": false,
+          "ko": "잊었다"
+        },
+        {
+          "text": "what",
+          "role": "O",
+          "sub": true,
+          "ko": "~한 것을"
+        },
+        {
+          "text": "his father",
+          "role": "S",
+          "sub": true,
+          "ko": "아버지가"
+        },
+        {
+          "text": "had said.",
+          "role": "V",
+          "sub": true,
+          "ko": "말했다"
+        }
+      ],
+      "skeleton": "Brownie forgot ~",
+      "explanation": "what his father had said(아버지가 말한 것) 전체가 forgot의 목적어이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~했을 때"
+        },
+        {
+          "text": "crops",
+          "role": "S",
+          "sub": true,
+          "ko": "농작물이"
+        },
+        {
+          "text": "had been cut,",
+          "role": "V",
+          "sub": true,
+          "ko": "다 베어졌다"
+        },
+        {
+          "text": "the Deer",
+          "role": "S",
+          "sub": false,
+          "ko": "사슴들은"
+        },
+        {
+          "text": "started",
+          "role": "V",
+          "sub": false,
+          "ko": "출발했다"
+        },
+        {
+          "text": "back",
+          "role": "M",
+          "sub": false,
+          "ko": "돌아서"
+        },
+        {
+          "text": "to the forest.",
+          "role": "M",
+          "sub": false,
+          "ko": "숲으로"
+        }
+      ],
+      "skeleton": "the Deer started back",
+      "explanation": "중심은 the Deer started back(사슴들은 돌아가기 시작했다)이다. Deer는 한 마리일 때도 여러 마리일 때도 모양이 같다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "강조를 위한 도치",
+      "tags": [
+        "도치",
+        "강조"
+      ],
+      "sentenceId": "s3",
+      "highlight": [
+        "Not a single Deer did Beauty lose"
+      ],
+      "explanation": "원래는 Beauty did not lose a single Deer이다. \"단 한 마리도 ~ 않다\"를 강조하려고 Not a single Deer를 맨 앞에 두어서, did가 주어 Beauty 앞으로 나왔다.",
+      "example": {
+        "en": "Not a single word did he say.",
+        "ko": "그는 단 한 마디도 하지 않았다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "관계대명사 what: ~하는 것",
+      "tags": [
+        "관계사",
+        "명사절"
+      ],
+      "sentenceId": "s4",
+      "highlight": [
+        "what his father had said"
+      ],
+      "explanation": "what은 \"~하는 것\"이라는 뜻이다. what + 주어 + 동사가 한 덩어리로 명사처럼 쓰인다.",
+      "example": {
+        "en": "I remember what you said.",
+        "ko": "나는 네가 한 말을 기억한다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "과거완료 수동태",
+      "tags": [
+        "시제",
+        "수동태"
+      ],
+      "sentenceId": "s8",
+      "highlight": [
+        "had been cut"
+      ],
+      "explanation": "had been + 과거분사는 \"(그 전에 이미) ~되었다\"라는 뜻이다. 농작물이 베어진 일이 사슴이 출발한 일보다 먼저 일어났다.",
+      "example": {
+        "en": "The room had been cleaned before we came.",
+        "ko": "우리가 오기 전에 방은 청소되어 있었다."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "so": {
+      "lemma": "so",
+      "pos": "adverb",
+      "ko": "그래서, 그리하여",
+      "form": null,
+      "synonyms": [
+        "thus"
+      ],
+      "ipa": "/soʊ/"
+    },
+    "beauty": {
+      "lemma": "Beauty",
+      "pos": "proper-noun",
+      "ko": "뷰티 (사슴 이름)",
+      "form": null,
+      "ipa": "/ˈbjuːti/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "brownie": {
+      "lemma": "Brownie",
+      "pos": "proper-noun",
+      "ko": "브라우니 (사슴 이름)",
+      "form": null,
+      "ipa": "/ˈbraʊni/"
+    },
+    "their": {
+      "lemma": "their",
+      "pos": "determiner",
+      "ko": "그들의",
+      "form": null,
+      "ipa": "/ðɛr/"
+    },
+    "herds": {
+      "lemma": "herd",
+      "pos": "noun",
+      "ko": "무리들",
+      "form": "복수형",
+      "synonyms": [
+        "groups",
+        "packs"
+      ],
+      "ipa": "/hɜːrdz/"
+    },
+    "set": {
+      "lemma": "set",
+      "pos": "verb",
+      "ko": "(set out) 출발했다",
+      "form": "과거형",
+      "synonyms": [
+        "started",
+        "left"
+      ],
+      "ipa": "/sɛt/"
+    },
+    "out": {
+      "lemma": "out",
+      "pos": "adverb",
+      "ko": "밖으로; (set out) 길을 떠나",
+      "form": null,
+      "ipa": "/aʊt/"
+    },
+    "traveled": {
+      "lemma": "travel",
+      "pos": "verb",
+      "ko": "이동했다",
+      "form": "과거형",
+      "synonyms": [
+        "journeyed",
+        "moved"
+      ],
+      "ipa": "/ˈtrævəld/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~에; (at last) 마침내",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "night": {
+      "lemma": "night",
+      "pos": "noun",
+      "ko": "밤",
+      "form": null,
+      "synonyms": [
+        "nighttime"
+      ],
+      "ipa": "/naɪt/"
+    },
+    "did": {
+      "lemma": "do",
+      "pos": "auxiliary",
+      "ko": "(부정·의문·강조를 돕는 말) ~했다",
+      "form": "과거형",
+      "ipa": "/dɪd/"
+    },
+    "not": {
+      "lemma": "not",
+      "pos": "adverb",
+      "ko": "~ 아니다, ~ 않다",
+      "form": null,
+      "ipa": "/nɑːt/"
+    },
+    "go": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가다",
+      "form": null,
+      "synonyms": [
+        "move",
+        "leave"
+      ],
+      "ipa": "/ɡoʊ/"
+    },
+    "near": {
+      "lemma": "near",
+      "pos": "preposition",
+      "ko": "~ 가까이에",
+      "form": null,
+      "ipa": "/nɪr/"
+    },
+    "any": {
+      "lemma": "any",
+      "pos": "determiner",
+      "ko": "어떤 ~도",
+      "form": null,
+      "ipa": "/ˈɛni/"
+    },
+    "villages": {
+      "lemma": "village",
+      "pos": "noun",
+      "ko": "마을들",
+      "form": "복수형",
+      "synonyms": [
+        "hamlets"
+      ],
+      "ipa": "/ˈvɪlədʒəz/"
+    },
+    "last": {
+      "lemma": "last",
+      "pos": "noun",
+      "ko": "(at last) 마침내",
+      "form": null,
+      "synonyms": [
+        "end"
+      ],
+      "ipa": "/læst/"
+    },
+    "brought": {
+      "lemma": "bring",
+      "pos": "verb",
+      "ko": "데려왔다",
+      "form": "과거형",
+      "synonyms": [
+        "led",
+        "took"
+      ],
+      "ipa": "/brɔːt/"
+    },
+    "his": {
+      "lemma": "his",
+      "pos": "determiner",
+      "ko": "그의",
+      "form": null,
+      "ipa": "/hɪz/"
+    },
+    "herd": {
+      "lemma": "herd",
+      "pos": "noun",
+      "ko": "무리, 떼",
+      "form": null,
+      "synonyms": [
+        "group",
+        "pack"
+      ],
+      "ipa": "/hɜːrd/"
+    },
+    "safely": {
+      "lemma": "safely",
+      "pos": "adverb",
+      "ko": "안전하게",
+      "form": null,
+      "synonyms": [
+        "securely"
+      ],
+      "ipa": "/ˈseɪfli/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게; (to+동사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "high": {
+      "lemma": "high",
+      "pos": "adjective",
+      "ko": "높은",
+      "form": null,
+      "synonyms": [
+        "tall",
+        "lofty"
+      ],
+      "ipa": "/haɪ/"
+    },
+    "hills": {
+      "lemma": "hill",
+      "pos": "noun",
+      "ko": "언덕들, 산지",
+      "form": "복수형",
+      "synonyms": [
+        "heights"
+      ],
+      "ipa": "/hɪlz/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "single": {
+      "lemma": "single",
+      "pos": "adjective",
+      "ko": "단 하나의",
+      "form": null,
+      "synonyms": [
+        "sole",
+        "lone"
+      ],
+      "ipa": "/ˈsɪŋɡəl/"
+    },
+    "deer": {
+      "lemma": "deer",
+      "pos": "noun",
+      "ko": "사슴 (단수·복수 같음)",
+      "form": null,
+      "ipa": "/dɪr/"
+    },
+    "lose": {
+      "lemma": "lose",
+      "pos": "verb",
+      "ko": "잃다",
+      "form": null,
+      "ipa": "/luːz/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "forgot": {
+      "lemma": "forget",
+      "pos": "verb",
+      "ko": "잊었다",
+      "form": "과거형",
+      "synonyms": [
+        "overlooked"
+      ],
+      "ipa": "/fərˈɡɑːt/"
+    },
+    "what": {
+      "lemma": "what",
+      "pos": "pronoun",
+      "ko": "~하는 것",
+      "form": null,
+      "ipa": "/wʌt/"
+    },
+    "father": {
+      "lemma": "father",
+      "pos": "noun",
+      "ko": "아버지",
+      "form": null,
+      "synonyms": [
+        "dad"
+      ],
+      "ipa": "/ˈfɑːðər/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "auxiliary",
+      "ko": "(had+과거분사) ~했었다",
+      "form": "과거형",
+      "ipa": "/hæd/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "early": {
+      "lemma": "early",
+      "pos": "adverb",
+      "ko": "일찍",
+      "form": null,
+      "ipa": "/ˈɜːrli/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각의",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "morning": {
+      "lemma": "morning",
+      "pos": "noun",
+      "ko": "아침",
+      "form": null,
+      "synonyms": [
+        "dawn"
+      ],
+      "ipa": "/ˈmɔːrnɪŋ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "started": {
+      "lemma": "start",
+      "pos": "verb",
+      "ko": "출발했다",
+      "form": "과거형",
+      "synonyms": [
+        "set out",
+        "left"
+      ],
+      "ipa": "/ˈstɑːrtɪd/"
+    },
+    "off": {
+      "lemma": "off",
+      "pos": "adverb",
+      "ko": "떠나서, 떨어져",
+      "form": null,
+      "synonyms": [
+        "away"
+      ],
+      "ipa": "/ɔːf/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~이 있는, ~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "going": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "가면서",
+      "form": "현재분사(-ing)",
+      "synonyms": [
+        "moving",
+        "traveling"
+      ],
+      "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "along": {
+      "lemma": "along",
+      "pos": "adverb",
+      "ko": "앞으로 계속, 길을 따라",
+      "form": null,
+      "synonyms": [
+        "onward"
+      ],
+      "ipa": "/əˈlɔːŋ/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든, 전부",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "through": {
+      "lemma": "through",
+      "pos": "preposition",
+      "ko": "~ 내내",
+      "form": null,
+      "ipa": "/θruː/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 낮",
+      "form": null,
+      "synonyms": [
+        "date"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "saw": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "보았다",
+      "form": "과거형",
+      "synonyms": [
+        "noticed",
+        "spotted"
+      ],
+      "ipa": "/sɔː/"
+    },
+    "village": {
+      "lemma": "village",
+      "pos": "noun",
+      "ko": "마을",
+      "form": null,
+      "synonyms": [
+        "hamlet"
+      ],
+      "ipa": "/ˈvɪlədʒ/"
+    },
+    "led": {
+      "lemma": "lead",
+      "pos": "verb",
+      "ko": "이끌었다",
+      "form": "과거형",
+      "synonyms": [
+        "guided"
+      ],
+      "ipa": "/lɛd/"
+    },
+    "right": {
+      "lemma": "right",
+      "pos": "adverb",
+      "ko": "바로, 곧장",
+      "form": null,
+      "synonyms": [
+        "directly",
+        "straight"
+      ],
+      "ipa": "/raɪt/"
+    },
+    "past": {
+      "lemma": "past",
+      "pos": "preposition",
+      "ko": "~을 지나서",
+      "form": null,
+      "ipa": "/pæst/"
+    },
+    "it": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "ko": "그것",
+      "form": null,
+      "ipa": "/ɪt/"
+    },
+    "again": {
+      "lemma": "again",
+      "pos": "adverb",
+      "ko": "다시, 또",
+      "form": null,
+      "synonyms": [
+        "once more"
+      ],
+      "ipa": "/əˈɡɛn/"
+    },
+    "hunters": {
+      "lemma": "hunter",
+      "pos": "noun",
+      "ko": "사냥꾼들",
+      "form": "복수형",
+      "synonyms": [
+        "huntsmen"
+      ],
+      "ipa": "/ˈhʌntərz/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "killed": {
+      "lemma": "kill",
+      "pos": "verb",
+      "ko": "죽였다",
+      "form": "과거형",
+      "synonyms": [
+        "slew"
+      ],
+      "ipa": "/kɪld/"
+    },
+    "many": {
+      "lemma": "many",
+      "pos": "determiner",
+      "ko": "많은",
+      "form": null,
+      "ipa": "/ˈmɛni/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "in": {
+      "lemma": "in",
+      "pos": "preposition",
+      "ko": "~ 안에, ~에",
+      "form": null,
+      "ipa": "/ɪn/"
+    },
+    "brownie's": {
+      "lemma": "Brownie",
+      "pos": "proper-noun",
+      "ko": "브라우니의",
+      "form": "소유격",
+      "ipa": null
+    },
+    "crops": {
+      "lemma": "crop",
+      "pos": "noun",
+      "ko": "농작물",
+      "form": "복수형",
+      "synonyms": [
+        "harvest"
+      ],
+      "ipa": "/krɑːps/"
+    },
+    "been": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "(had been+과거분사) ~되었다",
+      "form": "과거분사",
+      "ipa": "/bɪn/"
+    },
+    "cut": {
+      "lemma": "cut",
+      "pos": "verb",
+      "ko": "베어진, 수확된",
+      "form": "과거분사",
+      "synonyms": [
+        "harvested",
+        "reaped"
+      ],
+      "ipa": "/kʌt/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "돌아서, 다시",
+      "form": null,
+      "synonyms": [
+        "home",
+        "again"
+      ],
+      "ipa": "/bæk/"
+    },
+    "forest": {
+      "lemma": "forest",
+      "pos": "noun",
+      "ko": "숲",
+      "form": null,
+      "synonyms": [
+        "woods"
+      ],
+      "ipa": "/ˈfɔːrəst/"
+    },
+    "stupid": {
+      "lemma": "stupid",
+      "pos": "adjective",
+      "ko": "어리석은",
+      "form": null,
+      "synonyms": [
+        "foolish",
+        "silly"
+      ],
+      "ipa": "/ˈstuːpəd/"
+    },
+    "daytime": {
+      "lemma": "daytime",
+      "pos": "noun",
+      "ko": "낮",
+      "form": null,
+      "synonyms": [
+        "day"
+      ],
+      "ipa": "/ˈdeɪˌtaɪm/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "데려갔다",
+      "form": "과거형",
+      "synonyms": [
+        "led"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "reached": {
+      "lemma": "reach",
+      "pos": "verb",
+      "ko": "도착했다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived at",
+        "got to"
+      ],
+      "ipa": "/riːtʃt/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, ~만",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "few": {
+      "lemma": "few",
+      "pos": "pronoun",
+      "ko": "몇몇, 소수",
+      "form": null,
+      "ipa": "/fjuː/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~였다, ~이 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "left": {
+      "lemma": "leave",
+      "pos": "verb",
+      "ko": "남겨진",
+      "form": "과거분사",
+      "synonyms": [
+        "remaining"
+      ],
+      "ipa": "/lɛft/"
+    }
+  }
+}
