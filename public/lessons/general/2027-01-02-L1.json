@@ -1,0 +1,1011 @@
+{
+  "schemaVersion": 2,
+  "track": "general",
+  "id": "2027-01-02-L1",
+  "date": "2027-01-02",
+  "level": 1,
+  "title": "The Stupid Monkeys",
+  "titleKo": "어리석은 원숭이들",
+  "genre": "fable",
+  "tags": [
+    "Jataka",
+    "fable",
+    "animals"
+  ],
+  "source": {
+    "work": "More Jataka Tales (The Stupid Monkeys)",
+    "author": "Ellen C. Babbitt (retold)",
+    "translator": null,
+    "year": 1922,
+    "edition": "Project Gutenberg #7518",
+    "url": "https://www.gutenberg.org/ebooks/7518",
+    "license": "public-domain",
+    "excerptNote": "'The Stupid Monkeys'의 마지막 네 단락. 휴일에 놀러 가고 싶은 왕의 정원사가 원숭이들에게 어린나무에 물을 주되 너무 많이 주지는 말라고 부탁하고 떠난 다음 장면 (전체 356단어 중 125단어). Project Gutenberg 원문에서 줄바꿈만 공백 하나로 이음"
+  },
+  "audio": {
+    "mp3": "https://www.archive.org/download/more_jataka_tales_1308_librivox/more_jataka_tales_06_babbitt_128kb.mp3",
+    "mp3Low": "https://www.archive.org/download/more_jataka_tales_1308_librivox/more_jataka_tales_06_babbitt_64kb.mp3",
+    "pageUrl": "https://librivox.org/more-jataka-tales-by-ellen-c-babbitt/",
+    "reader": "Susan Morin",
+    "durationSec": 204,
+    "startSec": 136,
+    "endSec": 199,
+    "note": "LibriVox More Jataka Tales 06번 트랙. 시작·끝 초는 단어 수로 어림한 추정값"
+  },
+  "wordCount": 125,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentenceIds": [
+        "s1",
+        "s2"
+      ],
+      "ko": "해가 지자 원숭이들은 물뿌리개를 들고 어린나무들에 물을 주기 시작했다. \"나무마다 물이 충분한지 잘 살펴라.\" 원숭이 대장이 말했다."
+    },
+    {
+      "id": "p2",
+      "sentenceIds": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "ko": "\"나무마다 물이 충분한지 어떻게 알죠?\" 원숭이들이 물었다. 원숭이 대장은 좋은 답이 없어서 이렇게 말했다. \"어린나무를 하나하나 뽑아서 뿌리 길이를 보아라. 뿌리가 긴 나무에는 물을 아주 많이 주고, 뿌리가 짧은 나무에는 조금만 주어라.\""
+    },
+    {
+      "id": "p3",
+      "sentenceIds": [
+        "s7"
+      ],
+      "ko": "그러자 그 어리석은 원숭이들은 어느 나무의 뿌리가 길고 어느 나무의 뿌리가 짧은지 보려고 어린나무를 모두 뽑아 버렸다."
+    },
+    {
+      "id": "p4",
+      "sentenceIds": [
+        "s8"
+      ],
+      "ko": "다음 날 정원사가 돌아왔을 때, 불쌍한 어린나무들은 모두 죽어 있었다."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "paragraphId": "p1",
+      "en": "When the sun went down the Monkeys took the watering-pots, and began to water the young trees.",
+      "ko": "해가 지자 원숭이들은 물뿌리개를 들고 어린나무들에 물을 주기 시작했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s2",
+      "paragraphId": "p1",
+      "en": "\"See that each tree has enough water,\" said the Chief of the Monkeys.",
+      "ko": "\"나무마다 물이 충분한지 잘 살펴라.\" 원숭이 대장이 말했다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s3",
+      "paragraphId": "p2",
+      "en": "\"How shall we know when each tree has enough?\"",
+      "ko": "\"나무마다 물이 충분한지 어떻게 알죠?\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s4",
+      "paragraphId": "p2",
+      "en": "they asked.",
+      "ko": "원숭이들이 물었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s5",
+      "paragraphId": "p2",
+      "en": "The Chief of the Monkeys had no good answer, so he said: \"Pull up each young tree and look at the length of its roots.",
+      "ko": "원숭이 대장은 좋은 답이 없어서 이렇게 말했다. \"어린나무를 하나하나 뽑아서 뿌리 길이를 보아라.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s6",
+      "paragraphId": "p2",
+      "en": "Give a great deal of water to those with long roots, but only a little to those trees that have short roots.\"",
+      "ko": "뿌리가 긴 나무에는 물을 아주 많이 주고, 뿌리가 짧은 나무에는 조금만 주어라.\"",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s7",
+      "paragraphId": "p3",
+      "en": "Then those stupid Monkeys pulled up all the young trees to see which trees had long roots and which had short roots.",
+      "ko": "그러자 그 어리석은 원숭이들은 어느 나무의 뿌리가 길고 어느 나무의 뿌리가 짧은지 보려고 어린나무를 모두 뽑아 버렸다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    },
+    {
+      "id": "s8",
+      "paragraphId": "p4",
+      "en": "When the gardener came back the next day, the poor young trees were all dead.",
+      "ko": "다음 날 정원사가 돌아왔을 때, 불쌍한 어린나무들은 모두 죽어 있었다.",
+      "audioStartSec": null,
+      "audioEndSec": null
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v1",
+      "term": "go down",
+      "pos": "phrasal-verb",
+      "meaningKo": "(해가) 지다, 내려가다",
+      "ipa": "/ˌɡoʊ ˈdaʊn/",
+      "synonyms": [
+        "set",
+        "sink"
+      ],
+      "matchText": "went down",
+      "sentenceId": "s1",
+      "example": {
+        "en": "The sun goes down early in winter.",
+        "ko": "겨울에는 해가 일찍 진다."
+      }
+    },
+    {
+      "id": "v2",
+      "term": "enough",
+      "pos": "adjective",
+      "meaningKo": "충분한",
+      "ipa": "/ɪˈnʌf/",
+      "synonyms": [
+        "sufficient",
+        "plenty of"
+      ],
+      "matchText": "enough",
+      "sentenceId": "s2",
+      "example": {
+        "en": "We have enough time.",
+        "ko": "우리는 시간이 충분하다."
+      }
+    },
+    {
+      "id": "v3",
+      "term": "pull up",
+      "pos": "phrasal-verb",
+      "meaningKo": "뽑다, 잡아 올리다",
+      "ipa": "/ˌpʊl ˈʌp/",
+      "synonyms": [
+        "uproot",
+        "pull out"
+      ],
+      "matchText": "Pull up",
+      "sentenceId": "s5",
+      "example": {
+        "en": "She pulled up the weeds.",
+        "ko": "그녀는 잡초를 뽑았다."
+      }
+    },
+    {
+      "id": "v4",
+      "term": "root",
+      "pos": "noun",
+      "meaningKo": "뿌리",
+      "ipa": "/ruːt/",
+      "synonyms": [
+        "base"
+      ],
+      "matchText": "roots",
+      "sentenceId": "s5",
+      "example": {
+        "en": "This plant has long roots.",
+        "ko": "이 식물은 뿌리가 길다."
+      }
+    },
+    {
+      "id": "v5",
+      "term": "a great deal of",
+      "pos": "phrase",
+      "meaningKo": "많은 (양의)",
+      "ipa": "/ə ˌɡreɪt ˈdiːl əv/",
+      "synonyms": [
+        "a lot of",
+        "much"
+      ],
+      "matchText": "a great deal of",
+      "sentenceId": "s6",
+      "example": {
+        "en": "He drinks a great deal of milk.",
+        "ko": "그는 우유를 아주 많이 마신다."
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "st1",
+      "sentenceId": "s1",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~할 때"
+        },
+        {
+          "text": "the sun",
+          "role": "S",
+          "sub": true,
+          "ko": "해가"
+        },
+        {
+          "text": "went down",
+          "role": "V",
+          "sub": true,
+          "ko": "졌다"
+        },
+        {
+          "text": "the Monkeys",
+          "role": "S",
+          "sub": false,
+          "ko": "원숭이들은"
+        },
+        {
+          "text": "took",
+          "role": "V",
+          "sub": false,
+          "ko": "들었다"
+        },
+        {
+          "text": "the watering-pots,",
+          "role": "O",
+          "sub": false,
+          "ko": "물뿌리개를"
+        },
+        {
+          "text": "and",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "그리고"
+        },
+        {
+          "text": "began",
+          "role": "V",
+          "sub": false,
+          "ko": "시작했다"
+        },
+        {
+          "text": "to water the young trees.",
+          "role": "O",
+          "sub": false,
+          "ko": "어린나무에 물 주는 것을"
+        }
+      ],
+      "skeleton": "the Monkeys took ~, and began ~",
+      "explanation": "주어 the Monkeys 하나에 동사 took과 began이 and로 이어진다. When the sun went down은 때를 알려 주는 부분이다."
+    },
+    {
+      "id": "st2",
+      "sentenceId": "s8",
+      "chunks": [
+        {
+          "text": "When",
+          "role": "CONJ",
+          "sub": false,
+          "ko": "~할 때"
+        },
+        {
+          "text": "the gardener",
+          "role": "S",
+          "sub": true,
+          "ko": "정원사가"
+        },
+        {
+          "text": "came back",
+          "role": "V",
+          "sub": true,
+          "ko": "돌아왔다"
+        },
+        {
+          "text": "the next day,",
+          "role": "M",
+          "sub": true,
+          "ko": "다음 날"
+        },
+        {
+          "text": "the poor young trees",
+          "role": "S",
+          "sub": false,
+          "ko": "불쌍한 어린나무들은"
+        },
+        {
+          "text": "were",
+          "role": "V",
+          "sub": false,
+          "ko": "~였다"
+        },
+        {
+          "text": "all",
+          "role": "M",
+          "sub": false,
+          "ko": "모두"
+        },
+        {
+          "text": "dead.",
+          "role": "C",
+          "sub": false,
+          "ko": "죽은"
+        }
+      ],
+      "skeleton": "the trees were dead",
+      "explanation": "중심은 the trees were dead(나무들은 죽어 있었다)이다. dead는 주어의 상태를 설명하는 보어이다."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "water: 명사와 동사",
+      "tags": [
+        "품사"
+      ],
+      "sentenceId": "s1",
+      "highlight": [
+        "to water the young trees"
+      ],
+      "explanation": "water는 \"물\"이라는 명사이지만, 여기서는 \"물을 주다\"라는 동사로 쓰였다. 앞의 to와 함께 \"물 주는 것을\"이라는 뜻이 된다.",
+      "example": {
+        "en": "I water the flowers every day.",
+        "ko": "나는 매일 꽃에 물을 준다."
+      },
+      "note": null
+    },
+    {
+      "id": "g2",
+      "title": "to부정사: ~하기 위해",
+      "tags": [
+        "to부정사"
+      ],
+      "sentenceId": "s7",
+      "highlight": [
+        "to see which trees had long roots"
+      ],
+      "explanation": "to + 동사원형이 \"~하기 위해, ~하려고\"라는 목적을 나타낸다. 원숭이들은 뿌리 길이를 \"보려고\" 나무를 뽑았다.",
+      "example": {
+        "en": "I went to the park to see my friend.",
+        "ko": "나는 친구를 보려고 공원에 갔다."
+      },
+      "note": null
+    },
+    {
+      "id": "g3",
+      "title": "명령문",
+      "tags": [
+        "기타"
+      ],
+      "sentenceId": "s6",
+      "highlight": [
+        "Give a great deal of water"
+      ],
+      "explanation": "주어 You를 빼고 동사원형으로 시작하면 \"~해라\"라는 명령문이 된다. s5의 Pull up과 look도 같은 명령문이다.",
+      "example": {
+        "en": "Give me your hand.",
+        "ko": "내게 손을 줘."
+      },
+      "note": null
+    }
+  ],
+  "glossary": {
+    "when": {
+      "lemma": "when",
+      "pos": "conjunction",
+      "ko": "~할 때",
+      "form": null,
+      "ipa": "/wɛn/"
+    },
+    "the": {
+      "lemma": "the",
+      "pos": "determiner",
+      "ko": "그 (정관사)",
+      "form": null,
+      "ipa": "/ðə/"
+    },
+    "sun": {
+      "lemma": "sun",
+      "pos": "noun",
+      "ko": "해, 태양",
+      "form": null,
+      "synonyms": [
+        "daystar"
+      ],
+      "ipa": "/sʌn/"
+    },
+    "went": {
+      "lemma": "go",
+      "pos": "verb",
+      "ko": "(go down) (해가) 졌다",
+      "form": "과거형",
+      "synonyms": [
+        "sank",
+        "set"
+      ],
+      "ipa": "/wɛnt/"
+    },
+    "down": {
+      "lemma": "down",
+      "pos": "adverb",
+      "ko": "아래로",
+      "form": null,
+      "synonyms": [
+        "downward"
+      ],
+      "ipa": "/daʊn/"
+    },
+    "monkeys": {
+      "lemma": "monkey",
+      "pos": "noun",
+      "ko": "원숭이들",
+      "form": "복수형",
+      "synonyms": [
+        "apes"
+      ],
+      "ipa": "/ˈmʌŋkiz/"
+    },
+    "took": {
+      "lemma": "take",
+      "pos": "verb",
+      "ko": "가져갔다, 집어 들었다",
+      "form": "과거형",
+      "synonyms": [
+        "grabbed",
+        "picked up"
+      ],
+      "ipa": "/tʊk/"
+    },
+    "watering-pots": {
+      "lemma": "watering-pot",
+      "pos": "noun",
+      "ko": "물뿌리개들",
+      "form": "복수형",
+      "synonyms": [
+        "watering cans"
+      ],
+      "ipa": "/ˈwɔːtərɪŋ-pɑːts/"
+    },
+    "and": {
+      "lemma": "and",
+      "pos": "conjunction",
+      "ko": "그리고, ~와",
+      "form": null,
+      "ipa": "/ənd/"
+    },
+    "began": {
+      "lemma": "begin",
+      "pos": "verb",
+      "ko": "시작했다",
+      "form": "과거형",
+      "synonyms": [
+        "started"
+      ],
+      "ipa": "/bɪˈɡæn/"
+    },
+    "to": {
+      "lemma": "to",
+      "pos": "preposition",
+      "ko": "~로, ~에게; (to+동사) ~하기",
+      "form": null,
+      "ipa": "/tuː/"
+    },
+    "water": {
+      "lemma": "water",
+      "pos": "noun",
+      "ko": "물; (동사로) 물을 주다",
+      "form": null,
+      "ipa": "/ˈwɔːtər/"
+    },
+    "young": {
+      "lemma": "young",
+      "pos": "adjective",
+      "ko": "어린",
+      "form": null,
+      "synonyms": [
+        "little",
+        "new"
+      ],
+      "ipa": "/jʌŋ/"
+    },
+    "trees": {
+      "lemma": "tree",
+      "pos": "noun",
+      "ko": "나무들",
+      "form": "복수형",
+      "synonyms": [
+        "plants"
+      ],
+      "ipa": "/triːz/"
+    },
+    "see": {
+      "lemma": "see",
+      "pos": "verb",
+      "ko": "(see that) ~하도록 살피다; 알아보다",
+      "form": null,
+      "synonyms": [
+        "make sure",
+        "check"
+      ],
+      "ipa": "/siː/"
+    },
+    "that": {
+      "lemma": "that",
+      "pos": "conjunction",
+      "ko": "~라는 것, ~하도록",
+      "form": null,
+      "ipa": "/ðæt/"
+    },
+    "each": {
+      "lemma": "each",
+      "pos": "determiner",
+      "ko": "각각의",
+      "form": null,
+      "ipa": "/iːtʃ/"
+    },
+    "tree": {
+      "lemma": "tree",
+      "pos": "noun",
+      "ko": "나무",
+      "form": null,
+      "synonyms": [
+        "plant"
+      ],
+      "ipa": "/triː/"
+    },
+    "has": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있다, ~이 있다",
+      "form": "3인칭 단수",
+      "synonyms": [
+        "owns",
+        "holds"
+      ],
+      "ipa": "/hæz/"
+    },
+    "enough": {
+      "lemma": "enough",
+      "pos": "determiner",
+      "ko": "충분한",
+      "form": null,
+      "ipa": "/ɪˈnʌf/"
+    },
+    "said": {
+      "lemma": "say",
+      "pos": "verb",
+      "ko": "말했다",
+      "form": "과거형",
+      "synonyms": [
+        "told",
+        "spoke"
+      ],
+      "ipa": "/sɛd/"
+    },
+    "chief": {
+      "lemma": "chief",
+      "pos": "noun",
+      "ko": "우두머리, 대장",
+      "form": null,
+      "synonyms": [
+        "leader",
+        "head"
+      ],
+      "ipa": "/tʃiːf/"
+    },
+    "of": {
+      "lemma": "of",
+      "pos": "preposition",
+      "ko": "~의, ~ 중의",
+      "form": null,
+      "ipa": "/ʌv/"
+    },
+    "how": {
+      "lemma": "how",
+      "pos": "adverb",
+      "ko": "어떻게",
+      "form": null,
+      "ipa": "/haʊ/"
+    },
+    "shall": {
+      "lemma": "shall",
+      "pos": "auxiliary",
+      "ko": "~할까, ~할 것이다",
+      "form": null,
+      "ipa": "/ʃæl/"
+    },
+    "we": {
+      "lemma": "we",
+      "pos": "pronoun",
+      "ko": "우리는",
+      "form": null,
+      "ipa": "/wiː/"
+    },
+    "know": {
+      "lemma": "know",
+      "pos": "verb",
+      "ko": "알다",
+      "form": null,
+      "synonyms": [
+        "understand",
+        "tell"
+      ],
+      "ipa": "/noʊ/"
+    },
+    "they": {
+      "lemma": "they",
+      "pos": "pronoun",
+      "ko": "그들은",
+      "form": null,
+      "ipa": "/ðeɪ/"
+    },
+    "asked": {
+      "lemma": "ask",
+      "pos": "verb",
+      "ko": "물었다",
+      "form": "과거형",
+      "synonyms": [
+        "questioned",
+        "inquired"
+      ],
+      "ipa": "/æskt/"
+    },
+    "had": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "(답이) 있었다",
+      "form": "과거형",
+      "synonyms": [
+        "possessed"
+      ],
+      "ipa": "/hæd/"
+    },
+    "no": {
+      "lemma": "no",
+      "pos": "determiner",
+      "ko": "하나도 없는",
+      "form": null,
+      "ipa": "/noʊ/"
+    },
+    "good": {
+      "lemma": "good",
+      "pos": "adjective",
+      "ko": "좋은, 훌륭한",
+      "form": null,
+      "synonyms": [
+        "fine",
+        "right"
+      ],
+      "ipa": "/ɡʊd/"
+    },
+    "answer": {
+      "lemma": "answer",
+      "pos": "noun",
+      "ko": "대답, 답",
+      "form": null,
+      "synonyms": [
+        "reply",
+        "response"
+      ],
+      "ipa": "/ˈænsər/"
+    },
+    "so": {
+      "lemma": "so",
+      "pos": "conjunction",
+      "ko": "그래서",
+      "form": null,
+      "ipa": "/soʊ/"
+    },
+    "he": {
+      "lemma": "he",
+      "pos": "pronoun",
+      "ko": "그는",
+      "form": null,
+      "ipa": "/hiː/"
+    },
+    "pull": {
+      "lemma": "pull",
+      "pos": "verb",
+      "ko": "(pull up) 뽑다",
+      "form": null,
+      "synonyms": [
+        "uproot",
+        "tug"
+      ],
+      "ipa": "/pʊl/"
+    },
+    "up": {
+      "lemma": "up",
+      "pos": "adverb",
+      "ko": "위로",
+      "form": null,
+      "synonyms": [
+        "upward"
+      ],
+      "ipa": "/ʌp/"
+    },
+    "look": {
+      "lemma": "look",
+      "pos": "verb",
+      "ko": "보다",
+      "form": null,
+      "synonyms": [
+        "gaze",
+        "glance"
+      ],
+      "ipa": "/lʊk/"
+    },
+    "at": {
+      "lemma": "at",
+      "pos": "preposition",
+      "ko": "~을 (향해), ~에",
+      "form": null,
+      "ipa": "/æt/"
+    },
+    "length": {
+      "lemma": "length",
+      "pos": "noun",
+      "ko": "길이",
+      "form": null,
+      "synonyms": [
+        "extent"
+      ],
+      "ipa": "/lɛŋkθ/"
+    },
+    "its": {
+      "lemma": "its",
+      "pos": "determiner",
+      "ko": "그것의",
+      "form": null,
+      "ipa": "/ɪts/"
+    },
+    "roots": {
+      "lemma": "root",
+      "pos": "noun",
+      "ko": "뿌리들",
+      "form": "복수형",
+      "synonyms": [
+        "rootlets"
+      ],
+      "ipa": "/ruːts/"
+    },
+    "give": {
+      "lemma": "give",
+      "pos": "verb",
+      "ko": "주다",
+      "form": null,
+      "synonyms": [
+        "supply",
+        "provide"
+      ],
+      "ipa": "/ɡɪv/"
+    },
+    "a": {
+      "lemma": "a",
+      "pos": "determiner",
+      "ko": "하나의, 어떤",
+      "form": null,
+      "ipa": "/ə/"
+    },
+    "great": {
+      "lemma": "great",
+      "pos": "adjective",
+      "ko": "큰, 엄청난",
+      "form": null,
+      "synonyms": [
+        "large",
+        "big"
+      ],
+      "ipa": "/ɡreɪt/"
+    },
+    "deal": {
+      "lemma": "deal",
+      "pos": "noun",
+      "ko": "(a great deal of) 많은 양",
+      "form": null,
+      "synonyms": [
+        "amount",
+        "lot"
+      ],
+      "ipa": "/diːl/"
+    },
+    "those": {
+      "lemma": "those",
+      "pos": "pronoun",
+      "ko": "~한 것들",
+      "form": null,
+      "ipa": "/ðoʊz/"
+    },
+    "with": {
+      "lemma": "with",
+      "pos": "preposition",
+      "ko": "~이 있는, ~와 함께",
+      "form": null,
+      "ipa": "/wɪð/"
+    },
+    "long": {
+      "lemma": "long",
+      "pos": "adjective",
+      "ko": "긴",
+      "form": null,
+      "synonyms": [
+        "lengthy"
+      ],
+      "ipa": "/lɔːŋ/"
+    },
+    "but": {
+      "lemma": "but",
+      "pos": "conjunction",
+      "ko": "그러나, 하지만",
+      "form": null,
+      "ipa": "/bʌt/"
+    },
+    "only": {
+      "lemma": "only",
+      "pos": "adverb",
+      "ko": "오직, ~만",
+      "form": null,
+      "synonyms": [
+        "just",
+        "merely"
+      ],
+      "ipa": "/ˈoʊnli/"
+    },
+    "little": {
+      "lemma": "little",
+      "pos": "noun",
+      "ko": "(a little) 조금",
+      "form": null,
+      "synonyms": [
+        "bit"
+      ],
+      "ipa": "/ˈlɪtəl/"
+    },
+    "have": {
+      "lemma": "have",
+      "pos": "verb",
+      "ko": "가지고 있다",
+      "form": null,
+      "synonyms": [
+        "own",
+        "hold"
+      ],
+      "ipa": "/hæv/"
+    },
+    "short": {
+      "lemma": "short",
+      "pos": "adjective",
+      "ko": "짧은",
+      "form": null,
+      "synonyms": [
+        "small"
+      ],
+      "ipa": "/ʃɔːrt/"
+    },
+    "then": {
+      "lemma": "then",
+      "pos": "adverb",
+      "ko": "그때, 그러고 나서",
+      "form": null,
+      "synonyms": [
+        "next",
+        "afterward"
+      ],
+      "ipa": "/ðɛn/"
+    },
+    "stupid": {
+      "lemma": "stupid",
+      "pos": "adjective",
+      "ko": "어리석은",
+      "form": null,
+      "synonyms": [
+        "foolish",
+        "silly"
+      ],
+      "ipa": "/ˈstuːpəd/"
+    },
+    "pulled": {
+      "lemma": "pull",
+      "pos": "verb",
+      "ko": "(pull up) 뽑았다",
+      "form": "과거형",
+      "synonyms": [
+        "uprooted",
+        "tugged"
+      ],
+      "ipa": "/pʊld/"
+    },
+    "all": {
+      "lemma": "all",
+      "pos": "determiner",
+      "ko": "모든",
+      "form": null,
+      "ipa": "/ɔːl/"
+    },
+    "which": {
+      "lemma": "which",
+      "pos": "determiner",
+      "ko": "어느, 어떤",
+      "form": null,
+      "ipa": "/wɪtʃ/"
+    },
+    "gardener": {
+      "lemma": "gardener",
+      "pos": "noun",
+      "ko": "정원사",
+      "form": null,
+      "synonyms": [
+        "groundskeeper"
+      ],
+      "ipa": "/ˈɡɑːrdənər/"
+    },
+    "came": {
+      "lemma": "come",
+      "pos": "verb",
+      "ko": "왔다",
+      "form": "과거형",
+      "synonyms": [
+        "arrived"
+      ],
+      "ipa": "/keɪm/"
+    },
+    "back": {
+      "lemma": "back",
+      "pos": "adverb",
+      "ko": "(come back) 돌아와",
+      "form": null,
+      "ipa": "/bæk/"
+    },
+    "next": {
+      "lemma": "next",
+      "pos": "adjective",
+      "ko": "다음의",
+      "form": null,
+      "synonyms": [
+        "following"
+      ],
+      "ipa": "/nɛkst/"
+    },
+    "day": {
+      "lemma": "day",
+      "pos": "noun",
+      "ko": "날, 낮",
+      "form": null,
+      "synonyms": [
+        "date"
+      ],
+      "ipa": "/deɪ/"
+    },
+    "poor": {
+      "lemma": "poor",
+      "pos": "adjective",
+      "ko": "불쌍한",
+      "form": null,
+      "synonyms": [
+        "unlucky",
+        "pitiful"
+      ],
+      "ipa": "/puːr/"
+    },
+    "were": {
+      "lemma": "be",
+      "pos": "auxiliary",
+      "ko": "~였다, ~이 있었다",
+      "form": "과거형",
+      "ipa": "/wɜːr/"
+    },
+    "dead": {
+      "lemma": "dead",
+      "pos": "adjective",
+      "ko": "죽은",
+      "form": null,
+      "synonyms": [
+        "lifeless"
+      ],
+      "ipa": "/dɛd/"
+    }
+  }
+}
